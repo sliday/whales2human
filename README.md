@@ -38,7 +38,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/)
 
-*Reviewed 2026-12-20. In [#94](https://github.com/DenisSergeevitch/whales2human/pull/94), @sliday qualifies [W02](discoveries/dive.md#hold-earlier-movement-fixed). We made no change to the discoveries after the local [depth](theories/current/dive-visibility.md), [timing](theories/failed/descent-phase.md) and [caller](theories/failed/caller-context.md) checks. See [the evidence we need for translation](theories/current/dive-intention.md#evidence-for-translation).*
+*Reviewed 2026-12-20. In [#94](https://github.com/DenisSergeevitch/whales2human/pull/94), @sliday qualifies [W02](discoveries/dive.md#hold-earlier-movement-fixed). We made no change to the discoveries after the local [depth](theories/current/dive-visibility.md), [timing](theories/failed/descent-phase.md) and [caller](theories/failed/caller-context.md) checks. We found no reliable [caller identification](theories/failed/caller-identification.md) or verified [reply on paired tags](theories/current/paired-voices.md). See [the evidence we need for translation](theories/current/dive-intention.md#evidence-for-translation).*
 
 ## How to join the research
 

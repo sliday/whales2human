@@ -11,6 +11,10 @@ At [similar depths](dive-visibility.md), we found fast openings on 15 of 77 desc
 In a [comparison of two minutes at similar speeds](../failed/descent-phase.md), we found no excess of fast calls in the first minute.
 In a [separate check across depths](../failed/caller-context.md), we found two similar five-click calls during different movements.
 
+Two tags shared [17 fast openings](paired-voices.md) after paired departures.
+We could assess the next caller on only one departure. Both records credited the same wearer again.
+We could not resolve the disputed credits with [timing alone](../failed/caller-identification.md).
+
 ## Evidence for translation
 
 We have no verified translation in either direction. We can test a narrow

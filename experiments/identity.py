@@ -84,7 +84,7 @@ def credit_for(x, correct, rival):
     return .5 if abs(own-other) <= TOL else int(own < other)
 
 
-def evaluate(groups, split="date", details=False):
+def evaluate(groups, split="date", details=None):
     history = defaultdict(dict)
     for (unit, date), labels in groups.items():
         for label, (center, _) in labels.items():
@@ -107,7 +107,7 @@ def evaluate(groups, split="date", details=False):
                     hits.append(credit)
                     covered.add(row)
                     if details:
-                        print("decision", unit, day, correct, rival, row, credit)
+                        print("decision", details, unit, day, correct, rival, row, credit)
                 both.append(fmean(hits))
             scores[unit, day, a, b] = fmean(both)
     return scores, covered
@@ -124,7 +124,7 @@ def report(name, records, split="date", kind=None, details=False):
     tables = []
     for feature in ("raw", "duration", "shape"):
         groups = group(records, feature, kind)
-        scores, covered = evaluate(groups, split, details and feature == "raw")
+        scores, covered = evaluate(groups, split, name if details and feature == "raw" else None)
         tables.append(scores)
     results = list(map(by_date, tables))
     eligible = sum(len(bundle[1]) for labels in groups.values() for bundle in labels.values())
@@ -179,50 +179,125 @@ def primary_checks(groups):
     print(f"Refitted permutations mean={fmean(null):.8f} tail={count}/2000")
 
 
-def later(root, records):
-    earlier = {(u, who) for u, _, who, _, _, _ in records}
-    present, starts, targets = defaultdict(set), defaultdict(list), []
+def tag_records(root, earlier, details):
+    present, starts, targets, counts = defaultdict(set), defaultdict(list), [], Counter()
+    by_day = defaultdict(list)
     rows = load(root, "S22/dswp-2014-2016-retagged-maor-2025.csv")
     for i, row in enumerate(rows, 2):
-        key = row["Unit"], row["IDN"]
         tag, start = row["REC"][:6], float(row["TsTo"])
         starts[tag].append((i, start))
-        if (key in earlier and row["Focal"] == "1.0" and int(row["nClicks"]) == 5
-                and all(float(row[f"ICI{k}"] or 0) > 0 for k in range(1, 5))):
-            # Both tag suffixes on a day share the year and day-of-year code.
-            present[row["Date"][-4:], row["REC"][:5], row["Unit"]].add(row["IDN"])
-            if tag in ("sw100a", "sw100b"):
-                gaps = tuple(float(row[f"ICI{k}"]) for k in range(1, 5))
-                targets.append((i, tag, start, key[1], gaps))
+        if row["Focal"] != "1.0" or int(row["nClicks"]) != 5:
+            counts["role or length"] += 1
+            continue
+        day = datetime.strptime(row["Date"][-4:] + tag[2:5], "%Y%j").date().isoformat()
+        gaps = tuple(float(row[f"ICI{k}"] or 0) for k in range(1, 5))
+        by_day[day].append((tag, gaps))
+        label, unit = row["IDN"], row["Unit"]
+        if len(label) != 4 or not label.isdigit() or label in ("0000", "9999") or unit == "ZZZ":
+            counts["unknown ID"] += 1
+        elif min(gaps) <= 0:
+            counts["invalid"] += 1
+        else:
+            targets.append((unit, day, label, tag, i, start, gaps))
+            if (unit, label) in earlier:
+                present[day, unit].add(label)
     print("S22 recurring labels on five-click calls", len(set().union(*present.values())))
     print("S22 candidate pairs", [(key, a, b) for key, ids in sorted(present.items())
                                   for a, b in combinations(sorted(ids), 2)])
-    selected, separated = [], []
-    for i, tag, start, label, gaps in targets:
+    all_marks, selected, separated = [], [], []
+    for unit, day, label, tag, i, start, gaps in targets:
+        item = (unit, day, label, "", i, gaps)
+        all_marks.append(item)
         others = [t for j, t in starts[tag] if j != i]
         if any(start <= t <= start + sum(gaps) for t in others):
+            counts["competing"] += 1
+        elif any(peer != tag and max(abs(a-b) for a, b in zip(gaps, other)) < .002
+                 for peer, other in by_day[day]):
+            counts["double"] += 1
+        else:
+            selected.append(item)
+            if start >= 60 and not any(start-60 <= t < start for t in others):
+                separated.append(item)
+            if details:
+                print("selected", day, unit, label, i, tag, start)
+    print("Selection", len(rows), dict(counts), "survived", len(selected))
+    return {"all": all_marks, "filtered": selected, "separated": separated}
+
+
+def profiles(records, feature):
+    history = defaultdict(lambda: defaultdict(list))
+    for (unit, _), bundle in group(records, feature).items():
+        for label, (center, _) in bundle.items():
+            history[unit][label].append(center)
+    return {unit: {label: tuple(map(fmean, zip(*days))) for label, days in labels.items()
+                   if len(days) >= 2} for unit, labels in history.items()}
+
+
+def transfer(centers, sets, feature, details):
+    for name, calls in sets.items():
+        labels = group(calls, feature).get(("J", "2015-04-10"), {})
+        rate = {}
+        for who, rival in (("5979", "5981"), ("5981", "5979")):
+            if who in labels:
+                hits = []
+                for i, x in labels[who][1]:
+                    hit = credit_for(x, centers[who], centers[rival])
+                    hits.append(hit)
+                    if details and name == "filtered":
+                        print("transfer decision", feature, who, i, hit)
+                rate[who] = sum(hits), len(hits)
+        score = fmean(n/d for n, d in rate.values()) if len(rate) == 2 else None
+        print("Transfer", name, feature, rate, score)
+
+
+def roster(centers, selected, feature, frequencies, details):
+    days, april = defaultdict(Counter), defaultdict(list)
+    skipped = Counter()
+    for (unit, day), bundle in group(selected, feature).items():
+        choices = centers.get(unit, {})
+        if len(choices) < 2:
+            skipped[unit] += sum(len(rows) for _, rows in bundle.values())
             continue
-        if any(peer != tag and max(abs(a-b) for a, b in zip(gaps, other)) < .002
-               for _, peer, _, _, other in targets):
-            continue
-        selected.append((i, tag, start, label, gaps))
-        if start >= 60 and not any(start-60 <= t < start for t in others):
-            separated.append(selected[-1])
-    for feature in ("raw", "duration", "shape"):
-        training = group(records, feature)
-        centers = {who: tuple(map(fmean, zip(*(labels[who][0]
-                   for (unit, _), labels in training.items() if unit == "J" and who in labels))))
-                   for who in ("5979", "5981")}
-        for name, calls in (("all", targets), ("filtered", selected), ("separated", separated)):
-            test = group([("J", "2015-04-10", who, "", i, x) for i, _, _, who, x in calls], feature)
-            labels = test.get(("J", "2015-04-10"), {})
-            rate = {}
-            for who, rival in (("5979", "5981"), ("5981", "5979")):
-                if who in labels:
-                    hits = [credit_for(x, centers[who], centers[rival]) for _, x in labels[who][1]]
-                    rate[who] = sum(hits), len(hits)
-            score = fmean(n/d for n, d in rate.values()) if len(rate) == 2 else None
-            print("Transfer", name, feature, rate, score)
+        popular = max(frequencies[unit, k] for k in choices)
+        leaders = [k for k in choices if frequencies[unit, k] == popular]
+        for label, (_, rows) in bundle.items():
+            known = label in choices
+            category = "known" if known else "unseen"
+            counts = days[category, day]
+            for i, x in rows:
+                distances = sorted((sum(abs(a-b) for a, b in zip(x, c)), k)
+                                   for k, c in choices.items())
+                best = distances[0][0]
+                winners = [k for d, k in distances if d-best <= TOL]
+                hit = int(label in winners)/len(winners)
+                if day == "2015-04-10" and unit == "J":
+                    april[label].append(hit)
+                answer = len(winners) == 1 and 2*best <= distances[1][0] + TOL
+                counts.update(n=1, correct=hit, uniform=int(known)/len(choices),
+                              frequent=int(label in leaders)/len(leaders))
+                if feature == "raw" and answer:
+                    counts.update(answered=1, right=hit)
+                if details:
+                    print("roster", feature, day, unit, label, i, category,
+                          ",".join(winners), hit, answer if feature == "raw" else "-")
+    print("Roster", feature, "unsupported", dict(skipped))
+    print("  April pair with full roster", {k: (sum(v), len(v)) for k, v in april.items()},
+          "balanced", fmean(map(fmean, april.values())))
+    for category in ("known", "unseen"):
+        total = Counter()
+        accuracy, uniform = [], []
+        for (status, day), counts in sorted(days.items()):
+            if status == category:
+                total.update(counts)
+                accuracy.append(counts["correct"]/counts["n"])
+                uniform.append(counts["uniform"]/counts["n"])
+                print("  ", day, dict(counts))
+        print("  total", category, dict(total))
+        if len(accuracy) > 1:
+            gains = [a-b for a, b in zip(accuracy, uniform)]
+            omit = [(sum(gains)-x)/(len(gains)-1) for x in gains]
+            print("  equal dates", fmean(accuracy), "vs", fmean(uniform),
+                  "gain after omissions", min(omit), max(omit))
 
 
 if __name__ == "__main__":
@@ -236,5 +311,10 @@ if __name__ == "__main__":
         report(split, records, split=split, details=args.details)
     for form in ("5R1", "1+1+3"):
         report(form, records, kind=form, details=args.details)
-    later(args.root, records)
+    frequencies = Counter((u, who) for u, _, who, _, _, _ in records)
+    sets = tag_records(args.root, frequencies, args.details)
+    for feature in ("raw", "duration", "shape"):
+        centers = profiles(records, feature)
+        transfer(centers["J"], sets, feature, args.details)
+        roster(centers, sets["filtered"], feature, frequencies, args.details)
     primary_checks(group(records))

@@ -19,6 +19,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @sliday · [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/failed/fast-departure.md), [W02](discoveries/dive.md#hold-earlier-movement-fixed) | We reused [S01](#s01-dominica-dialogues) roles, gaps and times with [S06](#s06-depth-and-posture) pressure from 12 launch tags and 11 additional files. We compared [S22](#s22-retagged-dominica-codas) openings and repeated W02 within descent classes. We used the [S12](#s12-autoresearch) research loop. |
 | 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/current/dive-visibility.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) marks with [S06](#s06-depth-and-posture) pressure across 23 files. We matched depth and compared tags. We checked the S06 inventory and the [S07](#s07-wham-clips) card for continuous audio. We used [S12](#s12-autoresearch). |
 | 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01 timing](theories/failed/descent-phase.md), [T01 context](theories/failed/caller-context.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) starts, gaps and roles with [S06](#s06-depth-and-posture) pressure. We compared minutes on 23 tags and tested forecasts and prior movement on 20. We used the [S12](#s12-autoresearch) method. |
+| 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01 identity](theories/failed/caller-identification.md), [T01 paired voices](theories/current/paired-voices.md) | We used earlier [S01](#s01-dominica-dialogues) labels and five-click gaps to build caller profiles. We tested on [S22](#s22-retagged-dominica-codas) tag labels. We compared both tables during [S06](#s06-depth-and-posture) departures. We used the [S12](#s12-autoresearch) method. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -29,6 +30,16 @@ For a new entry use the date, owner, linked PR number, experiment ID, linked sou
 - [sperm-whale-dialogues.csv](https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv) supplies timing, deployment and local role labels. SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`.
 - [DominicaCodas.csv](https://github.com/Project-CETI/sw-combinatoriality/blob/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv) supplies the older 2005–2012 subset in W04. SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`.
 - The paper carries CC BY 4.0. We found no standalone license in this code repository at that revision. We link to its files and do not bundle them. The replay scripts use the seven development dates in [the methods](experiments/README.md#which-recordings-count). F04 preserves the original one-time score on six later dates.
+
+For [T01 caller identification](theories/failed/caller-identification.md), we used dates through 2012 in the same catalogue.
+We used the unit, IDN, click count, call type and four intervals.
+All eligible labelled calls came from 2005–2010.
+Shane Gero, Hal Whitehead and Luke Rendell describe the earlier fieldwork and attribution in
+[Individual, unit and vocal clan level identity cues in sperm whale codas](https://doi.org/10.1098/rsos.150372),
+*Royal Society Open Science* (2016). See their [methods and results](https://pmc.ncbi.nlm.nih.gov/articles/PMC4736920/).
+We used the paper for the attribution method and type comparisons. We used the versioned S01 table for all earlier calculations.
+We could not verify row equivalence with the [original Dryad workbook](https://doi.org/10.5061/dryad.ck4h0).
+We treated the two sources as overlapping.
 
 ## S02 Pacific codas
 

@@ -222,6 +222,55 @@ We use one-sided sign reversals of whole dates for each stated direction.
 They assume the signs are exchangeable under the comparison.
 We kept the [later dates](#which-recordings-count) separate in all three tests.
 
+## Caller identification
+
+Set `D` as above. Retrieve [S22](../SOURCES.md#s22-retagged-dominica-codas)
+with the [departure instructions](#departure-coverage). Use the older
+[S01 catalogue](../SOURCES.md#s01-dominica-dialogues) in addition.
+Run the following commands at the repository root with Python 3.11 or newer.
+
+```sh
+mkdir -p "$D/S01"
+curl -fLsS https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv -o "$D/S01/DominicaCodas.csv"
+python3 -I experiments/identity.py "$D"
+```
+
+We checked file versions against [inputs.sha256](inputs.sha256).
+We used the standard library. The [plan](voices-plan.md) distinguishes
+the initial two-candidate comparison from the later tests.
+We verified 63 original pairs against a [separate calculation](identity-pairs.csv).
+Each row gives two labels, their test counts and balanced accuracy
+for four gaps, duration and the proportions of the four gaps.
+
+Expect 66.94% for four gaps and 64.14% for duration on 23 dates.
+We used seed 1701 for 1,999 shuffles and refitted the held-out profiles.
+We got a one-sided fraction of 1/2,000. For later dates, expect 71
+correct on 368 familiar calls with the full roster.
+The selective rule gives 46 correct on 130 answers across 383 calls.
+Use `--details` for source rows and individual decisions.
+Count the header as row one. See [errors and coverage](../theories/failed/caller-identification.md).
+
+## Paired voices
+
+Use the [departure environment](#departure-coverage), both annotation
+tables and the 12 original pressure files. Run from the repository root.
+
+```sh
+.venv/bin/python -I experiments/paired_voices.py "$D" --details
+```
+
+We rebuilt the 87 exits and the three [clock offsets](#depth-and-detection).
+We counted 17 matching fast openings on five paired departures.
+Twenty displaced offsets per comparison gave no matches.
+Expect only one departure with a candidate caller. The next mark
+retained the same role. In the output, W denotes wearer credit,
+N denotes another role and ? denotes an unresolved label.
+We report clock residuals in seconds. See [source rows and exclusions](../theories/current/paired-voices.md).
+
+Separate implementations agreed on 265 pair scores across the six
+identity comparisons and 252 windows across the two tables and three clock settings.
+These counts include repeated checks of the same observations.
+
 ## Paired starts
 
 ```sh
