@@ -94,3 +94,27 @@ Replay with NumPy and SciPy from the repository root.
 ```sh
 python3 -I experiments/paired_motion.py "$D" --details
 ```
+
+## Can any linear correction to the speed forecast meet the target here?
+
+We saw the independent replay of the first test at `f1efc73`.
+The 137 returns on four dates gave errors of 7.469 m² for speed, 8.590 for history and 9.668 with h.
+We know the worst errors and the timing ranges. We keep the original decision.
+
+We now ask whether the regression hid a useful correction to the stronger speed forecast.
+Keep its coefficient fixed at one. Use the same events and outcome. Weight dates equally.
+Compare three corrections to the predicted change in depth.
+
+1. Fit a constant bias.
+2. Fit a constant plus a slope on h. Allow either direction.
+3. Fit a constant plus slopes on the first three gap fractions. The fourth equals one minus their sum.
+
+Minimize squared error on the entire sample for each rule.
+These scores give the greatest possible savings on these examples, even with access to the outcomes.
+Use the constant correction as the reference to isolate the contribution from timing.
+Compare with uncorrected speed too. Retain the 5% target.
+If the best possible saving falls short, rule out that size of gain for this family on these cases.
+Otherwise check whether a fit on the other dates reaches 5% and wins on each date.
+Report those forecasts in either case. Use ordinary least squares with equal total weight per training date.
+Repeat on first calls per run and on full matches. Show the effect of deleting each date on the full sample bound.
+We cannot extend this bound to other populations, nonlinear rules or a different movement forecast.
