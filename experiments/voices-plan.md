@@ -81,3 +81,29 @@ This is a case audit on selected dives, not a population test.
   even a case candidate. Examine its timing, echo and role alternatives.
   Two recording dates cannot establish that the whales exchanged a
   message. Do not infer simultaneous departures from two microphones.
+
+## After the primary identification test
+
+We observed 66.94% for the raw gaps, 64.14% for duration and 74.25%
+for normalized gaps. The raw gain over duration missed five points.
+We saw 82.81% within 5R1 and 56.94% within 1+1+3 on different subsets.
+We found one later same-unit pair on 10 April 2015. We know the counts
+and two conflicting starts. We have not scored that pair.
+
+- Compare a repertoire rule on the original choices. Learn the fraction
+  of each candidate's five-click calls in each published type on other
+  dates. Average fractions across training dates per candidate. Choose
+  the more likely caller for the observed type. Count ties as half.
+  The published types use the corpus. Treat this as a diagnostic only.
+- Check the three gap rules with at least two training dates per
+  candidate. Also train on earlier dates alone, with one or more
+  earlier dates per candidate. Report losses of coverage.
+- Apply all three original gap rules to the one later pair. Train only on
+  the older records. Use S22 focal marks with positive gaps on `sw100a`
+  and `sw100b`. Exclude competing starts on the tag during each call
+  and possible double credits with all four gaps within 2 ms on the
+  other tag. Also report all 71 marks. Show performance by label,
+  and count repeated calls after a gap of at least 60 seconds from any
+  preceding marked start. One date cannot confirm transfer.
+- Keep the original result. No threshold changes. We cannot assign
+  individual identity to a later nonfocal mark from the deployment name.
