@@ -59,3 +59,38 @@ We distinguish the fast count from a claim about tempo. To support a
 specific change in tempo, require ≥10 pairs with fifths in both minutes
 across ≥5 dates. Apply the same difference and sign criteria to those
 pairs. Treat this subset as descriptive because it conditions on later calls.
+
+## Follow-up after the two-minute result
+
+We found 14 fast first minutes and 18 fast second minutes on 81 dives.
+Thirteen had both. On the later dates we found seven, nine and seven.
+The predicted first-minute excess failed. We saw counts for minutes
+two and three and produced individual timelines. We did not score the
+forecast below. This new question is exploratory.
+
+Can we forecast another annotated fast opening after a full minute's gap?
+Does knowing the tempo help beyond knowing that a call started?
+
+- Begin with all departures from a five-second visit to the top 10 m.
+  At 60 seconds require ≥0.9 m/s net descent over the first minute.
+  Require at least 120 seconds of prior sensor history before departure.
+  Exclude a new five-second shallow visit completed by forecast time.
+  Require sensor coverage through 180 seconds for evaluation.
+  Do not require a later depth, later speed or the original 100 m target.
+- At 60 seconds predict a fast fifth in [120, 180) seconds if one
+  arrived in [0, 60). Compare with a constant negative forecast and
+  a positive forecast after any first click in [0, 60). Also compare
+  with any fifth. Count each forecast once. Report false alarms and
+  misses. Check clock shifts of ±2 seconds on the primary data.
+- For a movement comparison, exchange the fast forecast within tag and
+  first-minute speed class (below 1.3 m/s or at least that fast).
+  We chose the split after seeing rates in the first test.
+  Keep the number of alarms per class. Calculate expected correct
+  predictions exactly. This assumption cannot control changes in activity.
+- Compare accuracy by date. Give dates equal weight. For each comparison
+  require ≥5 percentage points gain, one-sided whole-date sign reversals
+  ≤0.05 and positive gain after each date deletion. Require ≥30 forecasts
+  on ≥5 dates and the same direction in S22. Require success against
+  both activity controls before crediting tempo. Check the first tag
+  per date. Retain all comparisons and report the later dates apart.
+  No tuning or training. Do not infer hearing, silence or a response.
