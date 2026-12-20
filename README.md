@@ -46,6 +46,8 @@ See [the combined findings](experiments/combined-findings.md) for the controls, 
 
 *Reviewed 2026-12-20 in [PR #5](https://github.com/DenisSergeevitch/whales2human/pull/5). No discovery changed. The last gap assigned to the wearer beat the [updated forecast](theories/failed/latest-gap.md) on each date. The [earlier listener test](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) remains unchanged. The [overlap result](theories/failed/overlap.md) in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11) is unchanged.*
 
+*Reviewed 2026-12-20 in [PR #18](https://github.com/DenisSergeevitch/whales2human/pull/18). The [T-18 acceleration forecast](theories/failed/acceleration.md) leaves the four discoveries unchanged. The [movement test](theories/current/entry-motion.md) in [#37](https://github.com/DenisSergeevitch/whales2human/pull/37) remains inconclusive. The [April array check](theories/failed/vertical-order.md) in [#43](https://github.com/DenisSergeevitch/whales2human/pull/43) found no usable pair. The [Hawaii forecast](theories/current/pacific-arrival.md) in [#55](https://github.com/DenisSergeevitch/whales2human/pull/55) lacked paired trains on the reserved dates.*
+
 *Reviewed 2026-12-20 in [PR #88](https://github.com/DenisSergeevitch/whales2human/pull/88). The [third-click test](theories/failed/third-click.md) leaves the four [launch findings](LOG.md#launch) unchanged.*
 
 *On 2026-12-20 @sliday qualified [W02](discoveries/dive.md#hold-earlier-movement-fixed) in [#94](https://github.com/DenisSergeevitch/whales2human/pull/94). The follow-ups add no discovery. See the [requirements for translation](theories/current/dive-intention.md#evidence-for-translation).*

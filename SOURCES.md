@@ -24,6 +24,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @vezmenov · [#43](https://github.com/DenisSergeevitch/whales2human/pull/43) | [W03](theories/failed/vertical-order.md) | Use [S06](#s06-depth-and-posture) v2 deployment 1 WAVs for a separate April 2018 timing check. Compute cross-channel delays, physical bounds and train assignments. |
 | 2026-12-20 | @vezmenov · [#55](https://github.com/DenisSergeevitch/whales2human/pull/55) | [T02](theories/current/pacific-arrival.md) | Reuse [S08](#s08-hawaiian-array) from F01 on nine other dates. Match the survey workbook to 29 one-minute files, assign paths by delay and forecast acoustic arrivals. |
 | 2026-12-20 | @vezmenov · [#58](https://github.com/DenisSergeevitch/whales2human/pull/58) | [T-58](theories/current/spectral-entry.md) | Reuse [S06](#s06-depth-and-posture) from W02 and [S19A](#s19a-retagged-deployment) from [#19](https://github.com/DenisSergeevitch/whales2human/pull/19). Match [S58B](#s58b-spectral-labels) labels and timing types to pressure, pitch and starts on eight dates. |
+| 2026-12-20 | @DenisSamilton · [#18](https://github.com/DenisSergeevitch/whales2human/pull/18) | [T-18](theories/failed/acceleration.md) | Reuse [W02](discoveries/dive.md) sources. [S01](#s01-dominica-dialogues) roles, click times and recent starts aligned to [S06](#s06-depth-and-posture) acceleration, depth and pitch on [seven tags](experiments/README.md#recipient-acceleration). Tested the fixed +25% adjustment on 64 fast openings and fitted the effect using all 376 eligible cases. [S18](#s18-tag-fields) for field meanings. Replayed W02 on all 12 tags as a check. |
 | 2026-12-20 | @vezmenov · [#62](https://github.com/DenisSergeevitch/whales2human/pull/62) | [T02](theories/current/paired-opening.md) | Use [S01](#s01-dominica-dialogues) development and [S04](#s04-may-recordings) launch sheets from W03 plus [S19A](#s19a-retagged-deployment) from [#19](https://github.com/DenisSergeevitch/whales2human/pull/19). Predict second clicks. Check anonymous starts in [S05](#s05-birth-encounter) from W01 and [S62R](#s62r-remote-codas), with a waveform check on S62R. |
 | 2026-12-20 | @vezmenov · [#70](https://github.com/DenisSergeevitch/whales2human/pull/70) | [T02](theories/current/bottom-pressure.md) | Reuse [S09](#s09-whalesonic) from F01. Match pulses from ten bottom recordings by two delays. Forecast irregular gaps and check competing waveforms, timing and buoy controls. |
 | 2026-12-20 | @vezmenov · [#82](https://github.com/DenisSergeevitch/whales2human/pull/82) | [T-82](theories/failed/later-repertoire.md) | Reuse [S01](#s01-dominica-dialogues) from W04 with [S82R](#s82r-recording-identifiers) to identify companions and forecast the next observed date, keys 1–4930. |
@@ -132,6 +133,15 @@ The maintainer supplied the original 2688 × 1376 illustration. We used OpenAI i
 ## S12 Autoresearch
 
 Udit Goenka, [Autoresearch v2.2.2](https://github.com/uditgoenka/autoresearch/tree/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch) (2026), [MIT license and copyright notice](.agents/skills/autoresearch/LICENSE). The [bundled skill](.agents/skills/autoresearch/SKILL.md) adapts the [Classic loop](https://github.com/uditgoenka/autoresearch/blob/050e30dc4ba0974b03f2873111b9901ec3211390/.agents/skills/autoresearch/autoresearch.md) for whale communication research. It derives the study design from the repository, records failed predictions, checks independent encounters and prepares a single contribution. Only the research workflow is included. This is a method credit.
+
+## S18 Tag fields
+
+**Mark Johnson**, Sea Mammal Research Unit, University of St Andrews.
+[Calibrating DTAG-3 sensor data](https://soundtags.wp.st-andrews.ac.uk/files/2013/03/d3tag2whale.pdf)
+(February 2013, steps 5–7 and 11). Used to interpret the three columns of
+`A` and the sampling rate `fs` in the processed [S06](#s06-depth-and-posture)
+files. The document describes the toolbox license. Separate reuse terms for
+the guide are unclear. We link to it and use no toolbox code.
 
 ## S19A Retagged deployment
 

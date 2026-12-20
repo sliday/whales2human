@@ -44,6 +44,10 @@ On 213 development returns, repeating the wearer's last gap gave 17.68 ms mean a
 On 61 May returns, the corresponding errors were 19.49 and 44.62 ms.
 This forecast starts at the other voice's second click. Our spacing forecast starts at the wearer's return.
 
+We replayed [@DenisSamilton's acceleration test](../theories/failed/acceleration.md) from [PR #18](https://github.com/DenisSergeevitch/whales2human/pull/18).
+On 64 fast openings, a fixed 25% increase in predicted acceleration helped 26 times and hurt 38 times.
+That test measures acceleration. Our paired test measures a change in depth.
+
 ## Earlier results on this branch
 
 | Question | Result |
