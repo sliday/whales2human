@@ -1,0 +1,83 @@
+# Do these five clicks tell us who called?
+
+2026-12-20 · @sliday with Codex · exploratory · [T01](../theories/current/dive-intention.md)
+
+We know [earlier timing results](../theories/failed/descent-phase.md),
+the three [clock offsets](../theories/current/dive-visibility.md),
+five paired exits and the example of rows 2184 and 2472 in
+[#14](https://github.com/DenisSergeevitch/whales2human/pull/14).
+We read [Gero, Whitehead and Rendell](https://doi.org/10.1098/rsos.150372)
+and counted dates, labels and call lengths. We did not score the tests below.
+We cannot infer what a whale understands from a correct label.
+
+## Individual timing or a shared repertoire?
+
+We expect the timing of five-click calls to help identify an individual
+within a social unit across dates. A shared repertoire, encounter or
+tempo could give the same impression.
+
+- Use [S01 DominicaCodas.csv](../SOURCES.md#s01-dominica-dialogues)
+  through 2012. Use exact five-click calls, four positive gaps,
+  and a four-digit IDN other than 0000 or 9999. Treat the labels as
+  provisional. Count exclusions. Do not use pulse intervals within clicks.
+- At the annotated end of a call, choose between two known members
+  of the same unit who each have eligible calls on the test date
+  and at least one other date. This is a retrospective identification
+  test with known candidates. No receiver response or future action.
+- Hold out the entire calendar date. For each candidate take the mean
+  of the four gaps on each other date, then average the daily vectors.
+  Predict the nearer vector by sum of absolute differences. Use the same
+  method on total duration alone and on four gaps divided by their sum.
+  Normalize each call before averaging. Give ties half credit.
+- Average within each label in a pair, then across both labels, pairs
+  within a date and dates. Count reused calls once for coverage.
+  Compare with 50% and with total duration. Give per-date scores,
+  single-date and single-unit omissions. Hold out calendar years as
+  a sensitivity check. Check the two published types 5R1 and 1+1+3
+  separately, including training. Those labels use the corpus.
+- Test the primary score with 1,999 permutations. Within each unit and
+  date shuffle whole bundles of calls between the labels present.
+  Refit all folds. Use Python Random(1701), ordered unit/date groups
+  and sorted IDs. Count ties with the observed value within 1e-10.
+  Add one to numerator and denominator. Require ≥10 dates, ≥2 units,
+  ≥60% accuracy, a one-sided fraction ≤0.05 and >50% after each
+  date or unit omission. Require a five-point gain over duration to
+  credit the four gaps beyond tempo. Otherwise withhold that claim.
+- Keep later [S22](../SOURCES.md#s22-retagged-dominica-codas) tag
+  records separate. Ask if at least two older candidate labels in one
+  unit recur on a single newer date. Count potential comparisons.
+  Do not treat a second copy of the same label as independent evidence.
+
+## Coordination and contact at departure
+
+We know that several exits overlap. Two tags may record one emission.
+Test the specific idea that paired fast marks reflect a prompt exchange.
+This is a case audit on selected dives, not a population test.
+
+- Use all 87 pressure-defined [#94 exits](departure-events.csv) and
+  the three linked pairs. Use the previous median second-minus-first
+  offsets. Flag pairs within 60 seconds, then 120 as a check.
+  Use the later exit as zero on a shared clock. For an isolated exit
+  use that exit. Require [S06](../SOURCES.md#s06-depth-and-posture)
+  coverage on both tags from −60 through +70 seconds.
+  Report extrapolation outside the span of the clock anchors.
+- In [0,60) count fast fifths on each recorder. Keep all roles.
+  For each first-tag fast fifth look for one second-tag fast fifth
+  in this window. Require start residual ≤0.5 seconds and differences
+  <2 ms in each of four positive gaps. Require one-to-one links.
+  A strict link also needs equal length and differences <2 ms for
+  every gap. Compare with offsets displaced by ±1 through ±10 s,
+  holding the selected windows fixed. Shift the window by ±2 s.
+  Repeat with S22. Compare paired departures with isolated ones.
+- A contact candidate needs a shared fast opening with one wearer
+  and one explicit nonwearer credit. Take the earliest such opening
+  per event. On each tag take the first subsequent start after click
+  five within eight seconds. Require the same unique four-gap match,
+  reversed credits and agreement across tables. Flag competing starts
+  during the cue, unresolved marks and differences in full length.
+  Report prior movement of both wearers from six to one seconds before
+  the opening. Do not call a shared emission or a missing mark a reply.
+- Require at least one unambiguous reversal in both tables to retain
+  even a case candidate. Examine its timing, echo and role alternatives.
+  Two recording dates cannot establish that the whales exchanged a
+  message. Do not infer simultaneous departures from two microphones.
