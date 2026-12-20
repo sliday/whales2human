@@ -67,3 +67,25 @@ mark, not that the first tag recorded it or that a whale heard it.
 Run `python3 -I experiments/visibility.py "$D" --details` with the
 [#94 inputs](README.md#departure-coverage). Verify counts with a separate
 implementation. Log failed attempts, coverage limits and decisions.
+
+## After the primary comparison
+
+We found at least one fast fifth on 15 of 77 descents and on zero
+matched ascents. Slow fifths occurred on five descents and ten ascents.
+The two tables agreed at the dive level. One deployment disagreed
+on other-voice labels. Show results by role as exploratory checks.
+
+Apply the same 5 m bins, 20 s floor and scoring rules to the six
+previously scored dates in F04. We know the #94 departure counts there
+(0 before and 7 after outside sw133a). We have not scored matched
+ascents on these dates. Use file end when W02 lacks a release flag.
+Use the actual sample rate, including 12.5 Hz. Treat each table
+separately on sw133a and keep that tag outside the aggregate.
+Report the extra tags sw114a and sw103a apart. Keep the decision
+threshold unchanged. A failure here limits transfer even if the primary
+comparison passed. These checks cannot supply independent confirmation.
+
+Count starts and slow fifths on returns as controls for marks at depth.
+Show the number of dives with any fifth on both sides. Show how
+many contain fast fifths on each side in that subset. This uses
+future marks and may select unusually vocal dives. Keep it descriptive.
