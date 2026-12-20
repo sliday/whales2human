@@ -118,3 +118,18 @@ Otherwise check whether a fit on the other dates reaches 5% and wins on each dat
 Report those forecasts in either case. Use ordinary least squares with equal total weight per training date.
 Repeat on first calls per run and on full matches. Show the effect of deleting each date on the full sample bound.
 We cannot extend this bound to other populations, nonlinear rules or a different movement forecast.
+
+## Does a surface limit explain the apparent improvement?
+
+We saw 20.21% lower held-out error against the bias correction with all 137 openings.
+With 133 full matches, the same correction raised error by 19.80%.
+We saw four partial matches. On March 19, rows 1350 and 1501, speed predicted a 7.43 m ascent.
+The recipient rose 0.08 m. We suspect that projecting an ascent past the surface helps the gap rule look useful.
+We have not checked the depth at this decision or scored a surface limit.
+
+Report the two click counts on each partial match and the result of removing each one before the fits.
+Keep the original models. For a separate physical check, limit predicted final depth to at least zero metres.
+Apply the limit after prediction to all four held-out rules. Keep measured depth unchanged.
+Use B's trailing median at the decision as the initial depth.
+Count negative final predictions and report changes to the comparison with the constant bias and with raw speed.
+Show the result on all openings and on full matches. No new claim of a positive effect can follow from this check.
