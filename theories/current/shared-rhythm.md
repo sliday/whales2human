@@ -4,6 +4,9 @@
 
 In [W03](../../discoveries/paired-starts.md), both voices sometimes began the new pattern before the first new gap was complete. A pair could share a schedule, each continuing its own rhythm. [Rapid repetition alone](../failed/rapid-invitation.md) failed to distinguish the two explanations.
 
+We tested [smaller changes in the first two gaps](early-share.md) after we accounted for movement.
+We got lower error from the last opening alone on the development dates.
+
 ## Proposed test
 
 1. Choose a new encounter with independent evidence for two callers. Identify tracks by direction, waveform or tags, without using the timing match you want to test.

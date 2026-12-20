@@ -17,6 +17,9 @@ Two tags shared [17 fast openings](paired-voices.md) after paired departures.
 We could assess the next caller on only one departure. Both records credited the same wearer again.
 We could not resolve the disputed credits with [timing alone](../failed/caller-identification.md).
 
+We tested the [next 20 seconds of movement](../failed/paired-motion.md) on four pairs of tags.
+The gain from a separate correction to speed vanished with a [surface limit](../failed/speed-correction.md).
+
 ## Evidence for translation
 
 We have no verified translation in either direction. We can test a narrow

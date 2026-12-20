@@ -304,9 +304,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--details", action="store_true")
+    parser.add_argument("--drop-disputed", action="store_true",
+                        help="Remove both labels for the duplicate in S01 rows 3382 and 3387.")
     args = parser.parse_args()
     records = catalogue(load(args.root, "S01/DominicaCodas.csv"))
-    report("primary", records, details=args.details)
+    if args.drop_disputed:
+        records = [r for r in records if r[4] not in (3382, 3387)]
+        print("After excluding disputed labels", len(records))
+    report("without-disputed" if args.drop_disputed else "primary", records, details=args.details)
     for split in ("year", "two", "earlier"):
         report(split, records, split=split, details=args.details)
     for form in ("5R1", "1+1+3"):

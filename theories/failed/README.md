@@ -4,6 +4,8 @@ A failed prediction rules out a particular explanation under particular conditio
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T01 · Click spacing improves a depth forecast](paired-motion.md) | Error rose from 8.59 to 9.67 m² on 137 calls. | Use the recipient's own recent speed. |
+| [T01 · Gap proportions correct the speed forecast](speed-correction.md) | One ascent past the surface in the forecast accounted for the apparent gain. | Set the surface limit before the next test. |
 | [F01 · A fast repeat brings the other whale in](rapid-invitation.md) | Similar break rates after ordinary clicks. One apparent reply reached another buoy before the proposed cue. | Verify arrival order and compare the other whale's own pace. |
 | [F02 · A change of call initiates a dive](descent-command.md) | In two compelling examples the listener had already tilted downward. | Look for earlier cues and measure posture as well as depth. |
 | [F03 · Exactly one click remains](one-click-left.md) | In the Pacific many sequences ended on the long gap itself. | The weaker forecast of zero to two more clicks transferred better. |

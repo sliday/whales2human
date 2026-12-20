@@ -5,6 +5,9 @@ We compared the same tag on the same dive, with equal time in each 5 m depth ban
 Two missed fast ascents on one date could put the result outside our statistical cutoff.
 We cannot separate changes in calling from changes in detection.
 
+We compared [depth with elapsed time](depth-clock.md) on 16 post-departure calls.
+Neither rule kept an advantage when we removed one date at a time.
+
 ## The question
 
 In [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) we

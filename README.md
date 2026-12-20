@@ -27,6 +27,12 @@ A sperm whale makes short groups of clicks called **codas**. Imagine hearing fiv
 
 Our first goal is to find a sound that predicts **what a second whale does next**, across independent encounters, after accounting for its earlier movements and what both animals were experiencing. We can predict some timing patterns. We have yet to demonstrate a translation.
 
+## Combined results for T01 and T02
+
+**We found no reliable translation.** [One ascent](theories/failed/speed-correction.md) accounted for the apparent gain from click spacing.
+We compared 137 calls across four pairs of tags. With a surface limit, the best depth forecast used the recipient's recent speed.
+See [the combined findings](experiments/combined-findings.md) for the controls, earlier results and replay commands.
+
 ## Discoveries so far
 
 | What we heard | What the evidence supports |
@@ -42,7 +48,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 *Reviewed 2026-12-20 in [PR #88](https://github.com/DenisSergeevitch/whales2human/pull/88). The [third-click test](theories/failed/third-click.md) leaves the four [launch findings](LOG.md#launch) unchanged.*
 
-*On 2026-12-20 @sliday qualified [W02](discoveries/dive.md#hold-earlier-movement-fixed) in [#94](https://github.com/DenisSergeevitch/whales2human/pull/94). See the [combined results](experiments/combined-findings.md) and [requirements for translation](theories/current/dive-intention.md#evidence-for-translation).*
+*On 2026-12-20 @sliday qualified [W02](discoveries/dive.md#hold-earlier-movement-fixed) in [#94](https://github.com/DenisSergeevitch/whales2human/pull/94). The follow-ups add no discovery. See the [requirements for translation](theories/current/dive-intention.md#evidence-for-translation).*
 
 ## How to join the research
 

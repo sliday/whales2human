@@ -145,6 +145,14 @@ In a later diagnostic, we chose the caller who used the published call type more
 We scored 77.17%. The type labels use the corpus. The within-type tests also involve different animals and dates.
 We cannot separate repertoire preferences from an individual signature in these comparisons.
 
+### Two labels for one pattern
+
+[The later repertoire study](later-repertoire.md) identified identical gaps under different labels.
+We removed both rows (3382 and 3387 in the older S01 catalogue) before we rebuilt the reference profiles.
+We kept 914 test calls across the same 63 pairs on 23 dates.
+Raw gaps scored 66.63%, duration 64.24% and proportions 74.25%. The full roster score stayed at 71/368.
+This sensitivity check leaves the original decision unchanged.
+
 ## Decision
 
 Keep the evidence that timing helps in a constrained choice between familiar candidates.

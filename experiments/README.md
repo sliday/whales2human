@@ -2,6 +2,8 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+[Combined results for T01 and T02](combined-findings.md)
+
 ## Start with one file
 
 This reproduces the Dominica part of [W01](../discoveries/closing.md) and [F03](../theories/failed/one-click-left.md) from [Sharma et al.](../SOURCES.md#s01-dominica-dialogues). It needs no model, account or third-party Python package.
@@ -152,6 +154,17 @@ apart from `sw133a`. The script reports both clocks for that tag.
 We used 12.5 Hz for `sw133b` and `sw134a`, and 10 Hz elsewhere.
 We applied W02 release limits where available and used file end elsewhere.
 
+## Depth and elapsed time
+
+Use the [departure inputs](#departure-coverage) for the 12 original tags.
+
+```sh
+python3 -I experiments/depth_clock.py "$D"
+```
+
+Expect 16 fast starts and 85 of 160 rotations at least as favorable for depth.
+We compared the same 16 marks in both tables. See [the errors by date](../theories/current/depth-clock.md).
+
 ## Depth and detection
 
 Use the [departure inputs](#departure-coverage) and the same environment.
@@ -274,6 +287,32 @@ correct on 368 familiar calls with the full roster.
 The selective rule gives 46 correct on 130 answers across 383 calls.
 Use `--details` for source rows and individual decisions.
 Count the header as row one. See [errors and coverage](../theories/failed/caller-identification.md).
+
+Use `python3 -I experiments/identity.py "$D" --drop-disputed` to omit both conflicting labels from the older catalogue.
+Expect 914 test calls across 63 pairs and 66.63% on raw gaps.
+The original pair table applies to the primary run.
+
+## Paired motion
+
+Use the [departure inputs](#departure-coverage), including the two additional files for 091a and 091b.
+The [plan](paired-motion-plan.md) names the eight tags. We used the [original checksums](inputs.sha256).
+
+```sh
+python3 -I experiments/paired_motion.py "$D" --details
+python3 -I experiments/speed_correction.py "$D"
+```
+
+Expect 137 shared openings, 133 full matches and 19 runs.
+The [first test](../theories/failed/paired-motion.md) gives mean squared errors of 8.590 and 9.668 m².
+The [speed comparison](../theories/failed/speed-correction.md) gives errors in this order.
+
+1. Continue the speed from the previous two seconds.
+2. Add a constant.
+3. Use a constant and the share before click three.
+4. Use a constant and the proportions of the four gaps.
+
+Use `held` for predictions on other dates and `bound` for fits on the same observations.
+Use `bounded` for held-out predictions with a surface limit. Expect 4.748, 5.034, 5.311 and 5.086 m².
 
 ## Paired voices
 
@@ -710,6 +749,21 @@ In `pulse` lines read tag, row, pulse estimate in ms, reference count, reference
 
 We checked 566 predictions, 144 unscored decisions and 25 clock comparisons against separate calculations.
 These checks use the same recordings. We made no manual timing adjustments.
+
+## Early share
+
+Use the [late return inputs](#late-returns) and the [steady beat selection](#steady-beat).
+The [plan](early-share-plan.md) specifies how we forecast the fraction before click three.
+
+```sh
+python3 -I experiments/early_share.py "$D" --details
+```
+
+Expect 89 development forecasts and 23 later forecasts. The added fraction reduced error by 2.76% and 0.48%.
+Read each `case` as sample, tag, P/Q/A/R rows, observed fraction, baseline, expected A, A residual, update and saving.
+The last flags indicate separate openings and distinct pulse estimates.
+The `ceiling` rows give the best weight and its saving after we saw the answers.
+See [date scores and counterexamples](../theories/current/early-share.md).
 
 ## Steady beat
 
