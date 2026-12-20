@@ -46,13 +46,18 @@ def catalogue(rows):
 
 def group(records, feature="raw", kind=None):
     calls = defaultdict(lambda: defaultdict(list))
+    forms = sorted({r[3] for r in records}) if feature == "type" else []
     for unit, day, label, form, row, gaps in records:
         if kind is not None and form != kind:
             continue
         if feature == "duration":
             gaps = (sum(gaps),)
         elif feature == "shape":
-            gaps = tuple(x/sum(gaps) for x in gaps)
+            duration = sum(gaps)
+            gaps = tuple(x/duration for x in gaps)
+        elif feature == "type":
+            # L1 to a mean one-hot vector is twice one minus the frequency.
+            gaps = tuple(int(form == f) for f in forms)
         calls[unit, day][label].append((row, gaps))
     result = {}
     for key, labels in sorted(calls.items()):
@@ -73,7 +78,13 @@ def shuffle(groups, rng):
     return result
 
 
-def evaluate(groups, year=False, details=False):
+def credit_for(x, correct, rival):
+    own = sum(abs(v-w) for v, w in zip(x, correct))
+    other = sum(abs(v-w) for v, w in zip(x, rival))
+    return .5 if abs(own-other) <= TOL else int(own < other)
+
+
+def evaluate(groups, split="date", details=False):
     history = defaultdict(dict)
     for (unit, date), labels in groups.items():
         for label, (center, _) in labels.items():
@@ -82,18 +93,17 @@ def evaluate(groups, year=False, details=False):
     for (unit, day), labels in groups.items():
         centers = {}
         for label in labels:
-            training = [c for d, c in history[unit, label].items()
-                        if (d[:4] != day[:4] if year else d != day)]
-            if training:
+            training = [c for d, c in history[unit, label].items() if d != day
+                        and (split != "year" or d[:4] != day[:4])
+                        and (split != "earlier" or d < day)]
+            if len(training) >= (2 if split == "two" else 1):
                 centers[label] = tuple(map(fmean, zip(*training)))
         for a, b in combinations(centers, 2):
             both = []
             for correct, rival in ((a, b), (b, a)):
                 hits = []
                 for row, x in labels[correct][1]:
-                    own = sum(abs(v-w) for v, w in zip(x, centers[correct]))
-                    other = sum(abs(v-w) for v, w in zip(x, centers[rival]))
-                    credit = .5 if abs(own-other) <= TOL else int(own < other)
+                    credit = credit_for(x, centers[correct], centers[rival])
                     hits.append(credit)
                     covered.add(row)
                     if details:
@@ -110,11 +120,11 @@ def by_date(scores):
     return {day: fmean(v) for day, v in sorted(by_day.items())}
 
 
-def report(name, records, year=False, kind=None, details=False):
+def report(name, records, split="date", kind=None, details=False):
     tables = []
     for feature in ("raw", "duration", "shape"):
         groups = group(records, feature, kind)
-        scores, covered = evaluate(groups, year, details and feature == "raw")
+        scores, covered = evaluate(groups, split, details and feature == "raw")
         tables.append(scores)
     results = list(map(by_date, tables))
     eligible = sum(len(bundle[1]) for labels in groups.values() for bundle in labels.values())
@@ -122,6 +132,23 @@ def report(name, records, year=False, kind=None, details=False):
           "dates", len(results[0]), "units", sorted({key[0] for key in scores}))
     if not scores:
         return
+    if name == "primary":
+        types = evaluate(group(records, "type"))[0]
+        print(f"  repertoire={fmean(by_date(types).values()):.8f}")
+        with (HERE / "identity-pairs.csv").open(newline="") as stream:
+            expected = {}
+            for r in csv.DictReader(stream):
+                key = r["unit"], r["date"], r["id1"], r["id2"]
+                expected[key] = r
+        if scores.keys() != expected.keys():
+            raise ValueError("Check the set of caller pairs")
+        for key, r in expected.items():
+            sizes = [len(groups[key[:2]][label][1]) for label in key[2:]]
+            if sizes != [int(r["n1"]), int(r["n2"])] or any(
+                abs(t[key] - float(r[col])) > TOL
+                for t, col in zip(tables, ("raw", "duration", "shape"))
+            ):
+                raise ValueError(f"Check pair {key}")
     print("  raw duration shape", *(f"{fmean(t.values()):.8f}" for t in results))
     for day in results[0]:
         print(" ", day, *(f"{t[day]:.8f}" for t in results))
@@ -154,16 +181,48 @@ def primary_checks(groups):
 
 def later(root, records):
     earlier = {(u, who) for u, _, who, _, _, _ in records}
-    present = defaultdict(set)
-    for row in load(root, "S22/dswp-2014-2016-retagged-maor-2025.csv"):
+    present, starts, targets = defaultdict(set), defaultdict(list), []
+    rows = load(root, "S22/dswp-2014-2016-retagged-maor-2025.csv")
+    for i, row in enumerate(rows, 2):
         key = row["Unit"], row["IDN"]
+        tag, start = row["REC"][:6], float(row["TsTo"])
+        starts[tag].append((i, start))
         if (key in earlier and row["Focal"] == "1.0" and int(row["nClicks"]) == 5
                 and all(float(row[f"ICI{k}"] or 0) > 0 for k in range(1, 5))):
             # Both tag suffixes on a day share the year and day-of-year code.
             present[row["Date"][-4:], row["REC"][:5], row["Unit"]].add(row["IDN"])
+            if tag in ("sw100a", "sw100b"):
+                gaps = tuple(float(row[f"ICI{k}"]) for k in range(1, 5))
+                targets.append((i, tag, start, key[1], gaps))
     print("S22 recurring labels on five-click calls", len(set().union(*present.values())))
     print("S22 candidate pairs", [(key, a, b) for key, ids in sorted(present.items())
                                   for a, b in combinations(sorted(ids), 2)])
+    selected, separated = [], []
+    for i, tag, start, label, gaps in targets:
+        others = [t for j, t in starts[tag] if j != i]
+        if any(start <= t <= start + sum(gaps) for t in others):
+            continue
+        if any(peer != tag and max(abs(a-b) for a, b in zip(gaps, other)) < .002
+               for _, peer, _, _, other in targets):
+            continue
+        selected.append((i, tag, start, label, gaps))
+        if start >= 60 and not any(start-60 <= t < start for t in others):
+            separated.append(selected[-1])
+    for feature in ("raw", "duration", "shape"):
+        training = group(records, feature)
+        centers = {who: tuple(map(fmean, zip(*(labels[who][0]
+                   for (unit, _), labels in training.items() if unit == "J" and who in labels))))
+                   for who in ("5979", "5981")}
+        for name, calls in (("all", targets), ("filtered", selected), ("separated", separated)):
+            test = group([("J", "2015-04-10", who, "", i, x) for i, _, _, who, x in calls], feature)
+            labels = test.get(("J", "2015-04-10"), {})
+            rate = {}
+            for who, rival in (("5979", "5981"), ("5981", "5979")):
+                if who in labels:
+                    hits = [credit_for(x, centers[who], centers[rival]) for _, x in labels[who][1]]
+                    rate[who] = sum(hits), len(hits)
+            score = fmean(n/d for n, d in rate.values()) if len(rate) == 2 else None
+            print("Transfer", name, feature, rate, score)
 
 
 if __name__ == "__main__":
@@ -173,7 +232,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     records = catalogue(load(args.root, "S01/DominicaCodas.csv"))
     report("primary", records, details=args.details)
-    report("year", records, year=True, details=args.details)
+    for split in ("year", "two", "earlier"):
+        report(split, records, split=split, details=args.details)
     for form in ("5R1", "1+1+3"):
         report(form, records, kind=form, details=args.details)
     later(args.root, records)

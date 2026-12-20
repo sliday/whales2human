@@ -107,3 +107,34 @@ and two conflicting starts. We have not scored that pair.
   preceding marked start. One date cannot confirm transfer.
 - Keep the original result. No threshold changes. We cannot assign
   individual identity to a later nonfocal mark from the deployment name.
+
+## Remove knowledge of the two names
+
+The type control scored 77.17%. On the one later pair, raw gaps
+scored 60.25% after exclusions. We knew which two animals to compare.
+We now know older labels, later unit membership and recurrence.
+We did not score the full roster. This stress test addresses an obstacle
+to using the two-choice result outside the recordings.
+
+- For each social unit, learn one profile for each older IDN with five
+  valid clicks on at least two dates. Use all such labels regardless
+  of later presence. Use a known unit as side information, never a
+  tag name or later caller list. Fix the profiles through 2012.
+- On all S22 focal five-click rows with valid four-digit labels,
+  positive gaps and a known unit, remove competing starts through the
+  last click and double credits as above. Exclude both claims for an
+  equal-length focal match on another tag that day with all gaps <2 ms
+  apart. Exclude unspecified labels including 9999. Count exclusions.
+- Require two or more reference labels in the unit. Count the rest
+  as unsupported. Evaluate unseen labels from supported units as a
+  separate test of false recognition. Do not silently drop them.
+- Use raw gaps, duration and normalized gaps as before. Give equal
+  credit to tied nearest candidates. For the raw rule also abstain
+  unless a unique winner has at most half the distance of the runner-up.
+  Report a uniform choice and the most frequent label by training
+  call count as baselines. Split ties. Show per-date and pooled results.
+- Call the selective rule reliable only if it answers at least half the
+  supported calls, achieves ≥90% precision, rejects ≥90% of unseen-label
+  calls and has at least five dates each with known and unseen examples.
+  Treat a missing group as inconclusive. Keep errors and abstentions.
+  No further changes to the profiles, thresholds or test set.
