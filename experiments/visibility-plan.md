@@ -44,7 +44,7 @@ symmetry prediction, not a message to another whale.
   and with a symmetric ascent requirement. For the latter, read the
   excursion backward from the last sample before return. Require 30 m
   within 60 s, then >20 m for 10 s and 100 m within 300 s, as in #94.
-  Keep the original result. Require no sensitivity to establish hearing.
+  Keep the original result. These checks cannot establish hearing.
 
 ## Other-tag check
 
@@ -89,3 +89,16 @@ Count starts and slow fifths on returns as controls for marks at depth.
 Show the number of dives with any fifth on both sides. Show how
 many contain fast fifths on each side in that subset. This uses
 future marks and may select unusually vocal dives. Keep it descriptive.
+
+## After the later comparison
+
+We counted six fast descents and zero fast ascents on 37 later dives.
+The sign test missed the cutoff. The two tables gave zero companion
+marks in 12 windows on one date. Neither test measures missed calls.
+
+Add a sensitivity check on the 77 primary pairs. Keep the 15 fast descents
+fixed. Suppose we missed fast openings on distinct ascents. Vary their
+dates without changing exposure. Find the fewest missed ascents that
+could raise the sign-flip tail above 0.05, lower the equal-date excess
+below ten points or remove it. This is a calculation with hypothetical
+errors after we saw the results. It cannot estimate a detection rate.

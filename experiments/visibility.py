@@ -2,6 +2,7 @@
 import argparse
 import csv
 from collections import Counter, defaultdict
+from datetime import datetime
 from itertools import pairwise, product
 from math import floor
 from pathlib import Path
@@ -12,14 +13,13 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 base = run_path(str(HERE / "departure.py"))
-MINUTE = 600
 
 
-def match(depth, down, up, width):
+def match(depth, down, up, width, minute):
     """Retain the middle of each depth bin, with equal time on both sides."""
     def strata(start):
         bins = defaultdict(list)
-        for i in range(start, start + MINUTE):
+        for i in range(start, start + minute):
             if depth[i] > 10:
                 bins[floor((depth[i] - 10) / width)].append(i)
         return bins
@@ -34,24 +34,28 @@ def match(depth, down, up, width):
     return a, b
 
 
-def mirror(trip):
+def mirror(trip, fs):
     back = trip[::-1]
-    crossings = np.flatnonzero(back[:601] >= 30)
+    crossings = np.flatnonzero(back[:int(60 * fs) + 1] >= 30)
     if not len(crossings):
         return False
-    hold = back[crossings[0]:crossings[0] + 100]
-    return len(hold) == 100 and min(hold) > 20 and max(back[:3001]) >= 100
+    n = int(10 * fs)
+    hold = back[crossings[0]:crossings[0] + n]
+    return len(hold) == n and min(hold) > 20 and max(back[:int(300 * fs) + 1]) >= 100
 
 
-def index(calls, source):
+def index(calls, source, fs):
     marks = defaultdict(lambda: defaultdict(list))
     for call in calls:
         if call.source != source:
             continue
-        marks[floor(10 * call.start)]["start"].append(call.row)
+        marks[floor(fs * call.start)]["start"].append(call.row)
         if call.span is not None:
             key = "fast" if call.span < .5 else "slow"
-            marks[floor(10 * (call.start + call.span))][key].append(call.row)
+            sample = floor(fs * (call.start + call.span))
+            marks[sample][key].append(call.row)
+            if call.other and key == "fast":
+                marks[sample]["other"].append(call.row)
     return marks
 
 
@@ -67,10 +71,14 @@ def report(label, pairs):
     days = defaultdict(list)
     for day, size, a, b in pairs:
         days[day].append((a, b))
-    print(f"\n{label}: {len(pairs)} dives, {len(days)} dates, {sum(p[1] for p in pairs)/10:.1f} s per side")
+    print(f"\n{label}: {len(pairs)} dives, dates={len(days)}, {sum(p[1] for p in pairs):.2f} s per side")
     if not pairs:
         return
-    for kind in ("fast", "slow", "start"):
+    both_sides = [(a, b) for _, _, a, b in pairs if ("fast" in a or "slow" in a)
+                  and ("fast" in b or "slow" in b)]
+    print(f"Fifths on both sides: {len(both_sides)}, fast "
+          f"{sum('fast' in a for a, _ in both_sides)} vs {sum('fast' in b for _, b in both_sides)}")
+    for kind in ("fast", "slow", "start", "other"):
         effects = []
         total = Counter()
         for day, group in sorted(days.items()):
@@ -92,9 +100,20 @@ def report(label, pairs):
             print(f"  omit one: {min(omit):+.5f} to {max(omit):+.5f}")
 
 
-def main(root, details):
+def verify(records, extra):
+    with (HERE / "visibility-events.csv").open(newline="") as stream:
+        rows = csv.reader(stream)
+        next(rows)
+        expected = [tuple(row) for row in rows if extra or row[0] == "primary"]
+    if sorted(expected) != sorted(records):
+        diff = set(expected).symmetric_difference(records)
+        raise ValueError(f"Check the number of dives, samples and flags: {sorted(diff)[:4]}")
+    print(f"Verified {len(expected)} dive pairs against the independent count.")
+
+
+def main(root, details, extra):
     calls, files = defaultdict(list), {}
-    for path in base["inputs"](root, False):
+    for path in base["inputs"](root, extra):
         if path.suffix == ".csv":
             base["read_calls"](path, calls)
         else:
@@ -103,67 +122,89 @@ def main(root, details):
     with (HERE / "departure-events.csv").open(newline="") as stream:
         for row in csv.DictReader(stream):
             exits[row["tag"]].append((row["date"], int(row["sample"])))
-    if exits.keys() != files.keys():
+    if len(exits) != 12 or not exits.keys() <= files.keys():
         raise ValueError("Check the 12 primary tag files")
-    groups, exclusions = defaultdict(list), Counter()
+    groups, exclusions = defaultdict(list), defaultdict(Counter)
+    records = []
     seen = set()
     for tag in sorted(files):
         depth, fs = base["pressure"](files[tag], tag)
-        if fs != 10:
-            raise ValueError("Expected 10 Hz pressure")
+        minute = int(60 * fs)
+        primary = tag in exits
+        group = tag if tag in ("sw114a", "sw103a", "sw133a") else "spent"
+        if primary:
+            group = "primary"
+        day = datetime.strptime(files[tag].name[2:4] + tag[2:5], "%y%j").date().isoformat()
+        targets = [(day, i) for i, decision in base["departures"](depth, fs) if decision == "deep"]
+        if primary and targets != exits[tag]:
+            raise ValueError(f"{tag}: departures differ from #94")
+        if details:
+            print("targets", tag, len(targets))
         runs = base["visits"](depth, fs, 10)
         returns = {end: start for (_, end), (start, _) in pairwise(runs)}
-        tables = {src: index(calls[tag], src) for src in ("S01", "S22")}
-        first = exits[tag][0][0] not in seen
-        seen.add(exits[tag][0][0])
-        for day, start in exits[tag]:
+        tables = {src: index(calls[tag], src, fs) for src in ("S01", "S22")}
+        first = primary and day not in seen
+        if primary:
+            seen.add(day)
+        for day, start in targets:
             end = returns.get(start)
             reason = None
             if end is None:
                 reason = "no return"
-            elif end + MINUTE > len(depth):
+            elif end + minute > len(depth):
                 reason = "incomplete"
-            elif end - start < 2 * MINUTE:
+            elif end - start < 2 * minute:
                 reason = "overlap"
             if reason:
-                exclusions[reason] += 1
+                exclusions[group][reason] += 1
                 if details:
                     print("exclude", tag, start, reason)
                 continue
-            down, up = match(depth, start, end - MINUTE, 5)
-            if len(down) < 200:
-                exclusions["short match"] += 1
+            down, up = match(depth, start, end - minute, 5, minute)
+            if len(down) < 20 * fs:
+                exclusions[group]["short match"] += 1
                 if details:
                     print("exclude", tag, start, end, "short match", len(down))
                 continue
 
-            windows = {
-                "matched": (down, up),
-                "retagged": (down, up),
-                "untrimmed": (set(range(start, start + MINUTE)), set(range(end - MINUTE, end))),
-                "outside": (set(range(start - MINUTE, start)), set(range(end, end + MINUTE))),
-            }
-            small = match(depth, start, end - MINUTE, 2)
-            if len(small[0]) >= 200:
-                windows["2m"] = small
-            if first:
-                windows["first"] = down, up
-            if mirror(depth[start:end]):
-                windows["symmetric"] = down, up
+            if primary:
+                windows = {
+                    "matched": (down, up),
+                    "retagged": (down, up),
+                    "untrimmed": (set(range(start, start + minute)), set(range(end - minute, end))),
+                    "outside": (set(range(start - minute, start)), set(range(end, end + minute))),
+                }
+                small = match(depth, start, end - minute, 2, minute)
+                if len(small[0]) >= 20 * fs:
+                    windows["2m"] = small
+                if first:
+                    windows["first"] = down, up
+                if mirror(depth[start:end], fs):
+                    windows["symmetric"] = down, up
+            else:
+                windows = {f"{group}-{src}": (down, up) for src in tables if tables[src]}
             for name, (a, b) in windows.items():
-                marks = tables["S22" if name == "retagged" else "S01"]
+                source = "S22" if name == "retagged" or name.endswith("-S22") else "S01"
+                marks = tables[source]
                 left, right = select(marks, a), select(marks, b)
-                groups[name].append((day, len(a), left, right))
+                groups[name].append((day, len(a) / fs, left, right))
+                if name == "matched" or (not primary and source == ("S22" if tag == "sw103a" else "S01")):
+                    flags = [int(k in side) for k in ("fast", "slow", "start") for side in (left, right)]
+                    row = (group.removeprefix("sw"), day, tag, start, end, len(a), f"{fs:g}", source, *flags)
+                    records.append(tuple(map(str, row)))
                 if details:
                     print(name, tag, start, end, len(a), left, right)
-    print("Exclusions:", dict(exclusions))
-    for name in ("matched", "retagged", "untrimmed", "outside", "2m", "first", "symmetric"):
-        report(name, groups[name])
+    verify(records, extra)
+    for label, counts in exclusions.items():
+        print("Exclusions:", label, dict(counts))
+    for name, pairs in groups.items():
+        report(name, pairs)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--details", action="store_true")
+    parser.add_argument("--extra", action="store_true", help="show the later and supplementary tags separately")
     args = parser.parse_args()
-    main(args.root, args.details)
+    main(args.root, args.details, args.extra)
