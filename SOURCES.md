@@ -29,6 +29,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @vezmenov · [#82](https://github.com/DenisSergeevitch/whales2human/pull/82) | [T-82](theories/failed/later-repertoire.md) | Reuse [S01](#s01-dominica-dialogues) from W04 with [S82R](#s82r-recording-identifiers) to identify companions and forecast the next observed date, keys 1–4930. |
 | 2026-12-20 | @vezmenov · [#87](https://github.com/DenisSergeevitch/whales2human/pull/87) | [T02](theories/current/close-lead.md) | Reuse [S09](#s09-whalesonic) from F01 for synchronized peaks, station tracks and local lags. Match [S87M](#s87m-norway-annotations) WAV and human boxes to the original December file. |
 | 2026-12-20 | @vezmenov · [#95](https://github.com/DenisSergeevitch/whales2human/pull/95) | [T-95](theories/failed/shared-foraging.md) | Reuse [S23](#s23-norway-sonar-states) from [#89](https://github.com/DenisSergeevitch/whales2human/pull/89), fit on nine other tags, align three simultaneous tags with [S95T](#s95t-norway-deployment-clocks) and forecast terminal buzz indicators. |
+| 2026-12-20 | @sliday · Local follow-up to [#88](https://github.com/DenisSergeevitch/whales2human/pull/88) | [T02](theories/failed/steady-beat.md) | We used [S19A](#s19a-retagged-deployment) from T-58 for roles, gaps and pulse estimates. We used [S04](#s04-may-recordings) from W03 for May times and waveform checks. We used [S01](#s01-dominica-dialogues) for the rhythm distinction and [S12](#s12-autoresearch) for the method. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -55,6 +56,13 @@ For a new entry use the date, owner, linked PR number, experiment ID, linked sou
 **Guy Gubnitsky, Yaly Mevorach, Shane Gero, David F. Gruber and Roee Diamant**. [Automatic detection and annotation of eastern Caribbean sperm whale codas](https://doi.org/10.1038/s41598-025-97009-z), *Scientific Reports* (2025). [Annotation worksheets](https://drive.google.com/drive/folders/18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K) and [audio](https://drive.google.com/drive/folders/1Q6jTnLI9OhtLmjRDMKodFG4sNUi2bCUE).
 
 May 20 and 23, 2018. [Input inventory](experiments/README.md#other-recordings) identifies the first worksheet of each selected file. W03 uses an acoustic reassessment of `sw140b_Coda_27`. We preserve the distinction between the recording and its original labels. Use the source terms for the public folders. No audio or spreadsheets are included here.
+
+For [steady returns](theories/failed/steady-beat.md), we read the 27 first worksheets and 17 mono FLAC files.
+We used the authors' times, focal labels and pulse estimates. We computed correlations and checked nearby peaks.
+We followed [#48](https://github.com/DenisSergeevitch/whales2human/pull/48) for exclusions and checked audio against its [manifest](https://github.com/flowghost/whales2human/blob/f80aa6eb8c1869fa102904e947e7852fdae5bb68/experiments/overdue-audio.sha256).
+See the [file list and pinned versions](experiments/README.md#steady-beat).
+We adapted the [T-88 waveform check](experiments/third_click_transfer.py) by @GusevV1987.
+We found no separate license for the folders. We link the originals and share our calculations only.
 
 ## S05 Birth encounter
 
@@ -109,6 +117,12 @@ Udit Goenka, [Autoresearch v2.2.2](https://github.com/uditgoenka/autoresearch/tr
 **Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant**. [Exploring statistical relations between coda sequences of Dominica sperm whale pairs](https://doi.org/10.1080/09524622.2026.2684665), *Bioacoustics* (2026). Field recordings by the Dominica Sperm Whale Project. We use the authors’ [retagged table](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv), SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`. Only sw103a, 12 April 2016, using their focal assignment, REC, start times and click intervals. We reconstruct click times and discard pairing and derived history fields. Other tags overlap earlier material. The [repository license](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/LICENSE) is Apache 2.0. No separate dataset license identified. Link only.
 
 T-58 uses focal assignment, local roles, REC, start times and click intervals for 106a, 114b, 119b, 061b, 078a, 085a, 090a and sw103a, plus simultaneous tags only to flag duplicate credits.
+
+For [steady returns](theories/failed/steady-beat.md) we checked the full table for double wearer credits.
+We used the 14 primary tags in the [plan](experiments/steady-beat-plan.md).
+We calculated the four gap proportions from the intervals between clicks.
+We checked continuity with pulse intervals within clicks. We excluded 65535.
+See the [earlier pulse audit](https://github.com/DenisSergeevitch/whales2human/pull/71).
 
 ## S58B Spectral labels
 

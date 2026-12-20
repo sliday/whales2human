@@ -24,3 +24,6 @@ A [quick second click test](paired-opening.md) at the next start missed the deve
 The [bottom pressure test](bottom-pressure.md) found two apparent breaks that depended on peak selection. Independent pulse marks remain essential.
 
 The [short lead test](close-lead.md) isolated only two close pairs with human species marks. Its January order reversal failed a waveform check.
+
+We found [stable four-gap proportions](../failed/steady-beat.md) at a steady beat.
+The forecast using the other voice missed its target. Check the two sources before interpreting the May 23 resemblance.

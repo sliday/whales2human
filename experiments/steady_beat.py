@@ -4,7 +4,7 @@ import csv
 import hashlib
 from collections import Counter, defaultdict
 from dataclasses import dataclass
-from itertools import accumulate, pairwise, product
+from itertools import accumulate, combinations, pairwise, product
 from math import log
 from pathlib import Path
 from statistics import mean, median
@@ -118,6 +118,14 @@ def may_inputs(root):
     return records
 
 
+def correlation(x, y):
+    import numpy as np
+
+    if x is None or y is None:
+        return 0.
+    return max(abs(np.correlate(x, y, "full")[509:570]))
+
+
 def audio_check(root, rows, details):
     import numpy as np
     import soundfile as sf
@@ -131,13 +139,8 @@ def audio_check(root, rows, details):
         norm = np.linalg.norm(x)
         return x/norm if norm else None
 
-    def corr(x, y):
-        if x is None or y is None:
-            return 0.
-        return max(abs(np.correlate(x, y, "full")[509:570]))
-
     def between(c, d):
-        return median(corr(x, y) for x in clips[c] for y in clips[d])
+        return median(correlation(x, y) for x in clips[c] for y in clips[d])
 
     clips = {}
     by_rec = defaultdict(set)
@@ -157,10 +160,10 @@ def audio_check(root, rows, details):
         for t in rows:
             if t.r.tag != tag or not t.steady:
                 continue
-            within = min(corr(*clips[c]) for c in (t.p, t.q, t.r))
+            within = min(correlation(*clips[c]) for c in (t.p, t.q, t.r))
             similar = min(between(t.p, t.q), between(t.q, t.r), between(t.p, t.r))
             wearer = bool(min(within, similar) >= .5)
-            partner = bool(wearer and t.a and corr(*clips[t.a]) >= .5 and
+            partner = bool(wearer and t.a and correlation(*clips[t.a]) >= .5 and
                            similar - max(between(t.a, c) for c in (t.p, t.q, t.r)) >= .1)
             if partner:
                 supported.add(t.r.row)
@@ -172,6 +175,50 @@ def audio_check(root, rows, details):
                 print("audio", t.r.row, int(wearer), int(partner), f"{within:.7f}", f"{similar:.7f}")
         print("audio-support", tag, dict(counts))
     return supported
+
+
+def audit_may(root, records):
+    import numpy as np
+    import soundfile as sf
+
+    rec = "sw143a_Coda_5"
+    calls = {int(c.row.split("/")[-1]): c for c in records["143a", rec] if c.usable()}
+    pcm, rate = sf.read(root/"S04"/f"{rec}.flac", dtype="int16")
+    signal = pcm.astype(float)
+    if rate != 60_000 or pcm.ndim != 1:
+        raise ValueError(f"Expected 60 kHz mono for {rec}")
+    for i, c in sorted(calls.items()):
+        print("neighbor", i, c.role, (c.start-calls[7].start)/S, c.span/S,
+              distance(c.shape, calls[7].shape))
+
+    clips, peaks = {}, {}
+    for i in (2, 4, 6, 7):
+        windows, marks = [], []
+        clipped = 0
+        for ns in accumulate(calls[i].gaps[:4], initial=calls[i].start):
+            k = round(ns*rate/S)
+            samples = signal[k-60:k+480]
+            clipped += int(samples.min() <= -32768 or samples.max() >= 32767)
+            centered = samples-samples.mean()
+            windows.append(centered/np.linalg.norm(centered))
+            marks.append(k-120 + int(np.argmax(abs(signal[k-120:k+121]))))
+        peaks[i] = tuple((b-a)/(marks[-1]-marks[0]) for a, b in pairwise(marks))
+        clips[i] = windows
+        print("full-wave", i, "clipped", clipped, "within",
+              median(correlation(x, y) for x, y in combinations(windows, 2)))
+    for i, j in combinations(clips, 2):
+        print("between", i, j, median(correlation(x, y) for x in clips[i] for y in clips[j]))
+
+    def limits(c):
+        return [((g-TOL)/(c.span+2*TOL), (g+TOL)/(c.span-2*TOL)) for g in c.gaps[:4]]
+
+    for i in (2, 4, 6):
+        bounds = list(zip(limits(calls[i]), limits(calls[7])))
+        low = sum(max(0., a-d, c-b) for (a, b), (c, d) in bounds)/2
+        high = sum(max(abs(a-d), abs(b-c)) for (a, b), (c, d) in bounds)/2
+        subset = difference(calls[i], calls[7])[1]
+        print("vs-return", i, "peak", distance(peaks[i], peaks[7]), "range", low, high,
+              "subset lower", subset)
 
 
 def difference(q, r):
@@ -228,7 +275,7 @@ def select(records, disputed, tags, veto, details):
                 elif not (p.usable() and q.usable() and p.span < old and q.span < new):
                     counts["history"] += 1
                 elif not r.usable():
-                    counts["unusable_return"] += 1
+                    counts["steady_unusable" if abs(new-old) <= S//2 else "off_unusable"] += 1
                 else:
                     steady = abs(new-old) <= S//2
                     key = "steady" if steady else "off"
@@ -274,8 +321,9 @@ def changes(label, rows):
           "dates", len({c.r.tag for c in kept}), "checked", len(checked),
           "max_bound", max((c.bound for c in checked), default=None))
     if checked:
-        top = max(checked, key=lambda c: c.bound)
-        print("strongest", label, top.r.tag, top.p.row, top.q.row, top.r.row, top.change, top.bound)
+        for field in ("change", "bound"):
+            top = max(checked, key=lambda c: getattr(c, field))
+            print("strongest", label, field, top.r.tag, top.p.row, top.q.row, top.r.row, top.change, top.bound)
 
 
 def mix(x, y, weight):
@@ -366,10 +414,14 @@ def persistence(label, rows, details):
 def compare_roles(label, rows, details, audio=None):
     steady = [c for c in rows if c.steady]
     samples = defaultdict(lambda: defaultdict(list))
+    overlap = collision = 0
     for c in steady:
         if not c.a:
             continue
         q, a, r = c.q, c.a, c.r
+        overlap += a.start < q.start + q.span
+        collision += any(abs(x-y) <= TOL for x in accumulate(q.gaps[:4], initial=q.start)
+                         for y in accumulate(a.gaps[:4], initial=a.start))
         dq = c.change
         da = distance(a.shape, r.shape)
         samples["shape"][r.tag].append((dq, da))
@@ -396,6 +448,7 @@ def compare_roles(label, rows, details, audio=None):
             samples["cue-order"][r.tag].append((da, other_a))
         if details:
             print("contrast", label, r.row, dq, da, int(matched), int(supported), other_q, other_a)
+    print("openings", label, "A before Q5", overlap, "click collisions", collision)
     for key, days in samples.items():
         pairs = [p for day in days.values() for p in day]
         wins = sum(x < y-1e-12 for x, y in pairs)
@@ -447,6 +500,7 @@ def main():
         alternate = report("alternate", may, ["140a"], args.details)
         supported = audio_check(args.root, primary+alternate, args.details)
         compare_roles("May", primary, args.details, supported)
+        audit_may(args.root, may)
 
 
 if __name__ == "__main__":
