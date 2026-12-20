@@ -122,3 +122,17 @@ This is a retrospective audit. Do not select by the error or use these data to r
   With direct paths and nearby tags, B should arrive relatively earlier on its own tag.
   A reversal challenges this interpretation. Clock drift and motion can also change the difference.
   Do not equate compatible times with proof of direction or hearing.
+
+## Follow the pulse discrepancy
+
+Both reciprocal triples fell below the delay threshold. Neither passed the pulse screen.
+We saw unstable pulse readings on 3608 and 2688, and stable readings on the companion.
+We also know about the two late pulse cases on 091a.
+
+Keep the original screen and scores. Trace the five pulse readings at each reciprocal cue.
+For a separate diagnostic, check the tag that credits its own wearer at each of the three starts.
+Use the median pulse estimate above. Compare each value with the median on that tag's other recordings.
+Use one value per eligible, undisputed wearer call. Exclude the entire REC under examination.
+Require five reference calls and flag differences over 0.10 ms. Report absent references.
+Show the same check for any other uniquely matched cue with wearer credit on the second tag.
+These checks use later observations. They cannot change an earlier forecast or prove a caller label.

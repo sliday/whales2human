@@ -63,8 +63,7 @@ def read_calls(root):
             c = Call(i, tag, round(float(r["TsTo"]) * S), role, gaps, pulse(r, n))
             if role == "B" and gaps:
                 focal[tag[:3], n].append(c)
-            if tag in DEV + LATER:
-                records[tag, r["REC"]].append(c)
+            records[tag, r["REC"]].append(c)
     disputed = set()
     for calls in focal.values():
         for i, a in enumerate(calls):
@@ -72,6 +71,73 @@ def read_calls(root):
                 if a.tag != b.tag and all(abs(x-y) <= 2_000_000 for x, y in zip(a.gaps, b.gaps)):
                     disputed.update((a.row, b.row))
     return records, disputed
+
+
+def align(primary, companion, start, end):
+    bins = defaultdict(list)
+    for b in primary:
+        if not start <= b.start <= end:
+            for c in companion:
+                bins[round((c.start-b.start)/S)].append((b, c))
+    best, offset = 4, None
+    for pairs in bins.values():
+        if len(pairs) < best:
+            continue
+        count = Counter(c.row for pair in pairs for c in pair)
+        gaps = [c.start-b.start for b, c in pairs if count[b.row] == count[c.row] == 1]
+        if len(gaps) > best:
+            best, offset = len(gaps), median(gaps)
+        elif len(gaps) == best:
+            offset = None
+    return best, offset
+
+
+def audit(records, trials, details):
+    tags = defaultdict(list)
+    rows = {}
+    for (tag, _), calls in records.items():
+        tags[tag].extend(calls)
+        rows.update((c.row, c) for c in calls)
+    counts = Counter()
+    for r in trials:
+        if not r.cue:
+            continue
+        calls = [rows[i] for i in (r.previous, r.current, r.cue, r.target)]
+        primary = tags[r.tag]
+        level = 0
+        for tag, other in sorted(tags.items()):
+            if tag == r.tag or tag[:3] != r.tag[:3]:
+                continue
+            n, offset = align(primary, other, calls[0].start, calls[-1].start)
+            level = max(level, 1)
+            if offset is None:
+                if details:
+                    print("clock", r.current, tag, "unresolved")
+                continue
+            level = max(level, 2)
+            links = []
+            for b in calls:
+                hits = [c for c in other if abs(c.start-b.start-offset) <= S//5]
+                if len(hits) == 1 and sum(abs(hits[0].start-c.start-offset) <= S//5 for c in primary) == 1:
+                    links.append(hits[0])
+                else:
+                    links.append(None)
+            roles = "".join(c.role if c else "-" for c in links)
+            if details:
+                print("clock", r.current, tag, n, offset/S, roles, *(c.row if c else 0 for c in links))
+            if "-" not in roles[1:]:
+                level = max(level, 3)
+            if roles[1:] == "ABA":
+                level = max(level, 4)
+                pairs = list(zip(calls[1:], links[1:]))
+                strict = all(b.gaps and len(b.gaps) == len(c.gaps)
+                             and max(abs(x-y) for x, y in zip(b.gaps, c.gaps)) <= 2_000_000
+                             for b, c in pairs)
+                d, a, t = [c.start-b.start for b, c in pairs]
+                print("reciprocal", r.tag, r.current, r.cue, r.target, tag,
+                      "prior", roles[0], "gaps", strict, "B-A ms", (d-a)/1e6, (t-a)/1e6)
+        counts[("no companion", "no clock", "partial", "role conflict", "reciprocal")[level]] += 1
+    print("companions", dict(counts))
 
 
 def sensors(root, tag):
@@ -249,12 +315,14 @@ def main():
     dev, missed = select(args.root, records, disputed, DEV)
     print("Scores: training fraction, baseline, update, saving, rotation, pulse-screen saving")
     evaluate("development", dev, dev, missed, DEV, args.details)
+    audit(records, dev, args.details)
     busiest = Counter(r.tag for r in dev).most_common(1)[0][0]
     reduced = [r for r in dev if r.tag != busiest]
     evaluate("omit-"+busiest, reduced, reduced, missed, [t for t in DEV if t != busiest], False)
     if args.later:
         later, unknown = select(args.root, records, disputed, LATER)
         evaluate("later", dev, later, unknown, LATER, args.details)
+        audit(records, later, args.details)
 
 
 if __name__ == "__main__":
