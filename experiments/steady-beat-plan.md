@@ -80,3 +80,56 @@ The pace restriction and rotation cannot exclude shared movement, missed marks, 
 Use `python3 -I experiments/steady_beat.py "$D" --details --later`.
 Keep source locators, date results, exclusions and counterexamples.
 Check the reconstruction and forecasts with separate implementations.
+
+## What changed after we saw the S19A results?
+
+Among steady returns we saw 8/331 large changes in development and 1/75 later.
+None remained among 255 and 57 triples of five-click calls at similar spans.
+One example (483, 485, 487) failed because P had six clicks.
+Another (1760–1762) failed because R was much shorter.
+On 90 forecasts we saved 2.65% against Q by using A, with gains on just one date.
+Averaging P and Q beat both. The later check had 24 forecasts.
+We keep these results and thresholds. The original prediction remains inconclusive.
+
+### Can we predict the shape by repeating the wearer?
+
+Try a simpler description. At R's first click predict that its four proportions stay
+within distance .10 of Q. Do not select by R's eventual duration or exact count.
+Use all steady returns with five usable opening clicks.
+Count all misses, including calls with more than five clicks.
+Require at least 90% hits on each sample with equal date weights and ≥30 returns per sample.
+Show the worst date. Compare with equal gaps, with P and, where available, with A.
+Report wins and ties by absolute distance. Compare Q against other B openings in the same REC
+by averaging over all eligible Q positions except the target row itself and its actual Q.
+Keep repeated positions in that historical list once. Use only steady cases with a decoy.
+This last comparison is retrospective. It tests proximity against the local repertoire.
+Check the score with and without cued cases, and separately for off-beat returns.
+We chose this after the S19A counts. Use May as a separate test, with two dates at most.
+Do not treat broad accuracy as evidence of turn-specific information if the alternatives tie.
+
+### May, two additional recording dates
+
+We inspected file availability, annotation counts, roles, format and audio coverage.
+We know [W03](../discoveries/paired-starts.md), [#48](https://github.com/DenisSergeevitch/whales2human/pull/48)
+and [T-88](../theories/failed/third-click.md). We have not scored these tests in May.
+
+Use the 27 [S04](../SOURCES.md#s04-may-recordings) first worksheets.
+Omit 140b/27 and 143a/8 for disputed roles and the eight worksheets without focal assignments.
+Keep sw140b/11,12,13,14,25 on 20 May 2018 and sw143a/1–7,9 on 23 May.
+Reserve sw140a/2,3,15,16 for duplicate detection and an alternate view of May 20.
+Use numeric Focal 1 for B, 0 for A. Use one file per REC.
+Take the declared number of click times from column E. Count the header as row one.
+Apply the same rules for duplicate credits, time limits, scores and changes.
+Keep the original S19A pulse check separate. S04 supplies one estimate per call.
+Check that each wearer estimate is positive and within .10 ms of the median of at least five
+undisputed positive wearer estimates on that tag outside the worksheet.
+
+Independently check the first two clicks in the matching mono FLAC files.
+Use [the T-88 windows](third_click_transfer.py) from −1 to +8 ms at 60 kHz.
+Subtract the window mean and normalize to unit norm.
+Use maximum absolute correlation at lags from −30 through +30 samples with zero padding.
+Require ≥.50 within each of P, Q and R and ≥.50 for each of the three between-call medians
+over the four first-two combinations. Keep failures in the original score.
+For available A require ≥.50 within A and the weakest wearer median to exceed the strongest A-to-wearer median by ≥.10.
+Report how many steady returns and forecasts retain this support. This is a retrospective check, not a location.
+Confirm individually whether any large change survives the span, pulse, collision and waveform checks.
