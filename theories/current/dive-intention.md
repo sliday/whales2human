@@ -8,6 +8,35 @@ We found fast calls in the minute before [1 of 87 departures](../failed/fast-dep
 
 At [similar depths](dive-visibility.md), we found fast openings on 15 of 77 descents and zero matched ascents. On later dates we missed our statistical cutoff. On a separate tag we found a fast opening about 20 seconds before return. We need to measure how often observers miss calls in each direction.
 
+In a [comparison of two minutes at similar speeds](../failed/descent-phase.md), we found no excess of fast calls in the first minute.
+In a [separate check across depths](../failed/caller-context.md), we found two similar five-click calls during different movements.
+
+## Evidence for translation
+
+We have no verified translation in either direction. We can test a narrow
+claim if observers can identify two alternatives without hearing the call.
+For example, distinguish a new joint departure from one animal leaving
+while its companion stays near the surface. Keep ambiguous cases separate.
+
+1. **Establish the event.** Use clocks, independent locations and movement
+   records for both animals. Have observers label the event without audio.
+   Record uncertainty about which whale made each call.
+2. **Whale to human.** Hide the outcome from the analyst. Predict the
+   event from calls on new encounters. Compare with prior motion,
+   earlier calls, identity and shared activity. Check whether a recipient
+   distinguishes the alternatives before direct cues give the answer away.
+3. **Human to whale.** Require independent evidence that a whale identifies
+   the intended alternative from a human-selected signal. Compare with
+   similar signals for other alternatives. A reply alone cannot distinguish
+   comprehension from attention. This project uses existing observations.
+4. **Test reliability.** Fix the required accuracy and coverage before
+   scoring. Include an unknown option. Count errors, abstentions and
+   false accepts on unrelated events. Report results per date and caller.
+   Repeat both directions on independent encounters.
+
+We lack a test of a whale's interpretation of a human-selected signal.
+Reconstructing a sound or passing it through two models cannot supply that evidence.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.

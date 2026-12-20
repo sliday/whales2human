@@ -110,7 +110,7 @@ def verify(filename, records, extra):
         expected = [tuple(row) for row in rows if extra or row[0] == "primary"]
     if sorted(expected) != sorted(records):
         raise ValueError(f"Check exits and flags against {filename}")
-    print(f"Verified {len(records)} exit records.")
+    print(f"Verified {len(records)} records against {filename}.")
 
 
 def main(root, extra, details):

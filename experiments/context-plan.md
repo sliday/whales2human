@@ -58,3 +58,13 @@ of the speed cutoff, at least 60 seconds apart. Minimize the maximum
 absolute difference of the four gaps. Report the two rows and their
 speeds. Report the wider sample apart. Do not equate similar openings
 with identical calls, voices or meanings.
+
+## After the first comparison
+
+We found a pair whose first four gaps differed by at most 0.7251 ms.
+One call had nine clicks and the other had 18. During the independent
+check we also saw similar five-click calls. We then counted complete
+fast calls of equal length with all gaps less than 2 ms apart, on the
+same tag at least 60 seconds apart. We inspected rows 1778 and 1889
+for competing marks, agreement between tables, a ±2 s clock shift
+and maximum depth through 180 seconds. This is a retrospective example.

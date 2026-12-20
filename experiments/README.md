@@ -175,6 +175,53 @@ failure of the sign test. To minimize the mean, we assigned misses to the
 smallest dates first. Expect two misses for the statistical cutoff,
 five for the ten-point target and nine for a reversal.
 
+## Descent phase
+
+Use the [departure inputs](#departure-coverage) and the same environment.
+Run the commands from the repository root. Omit `--extra` for the
+12 original tags. Use all 23 files for the full check.
+
+```sh
+.venv/bin/python -I experiments/phase.py "$D" --extra --details
+.venv/bin/python -I experiments/phase.py "$D" --extra --details --forecast
+```
+
+In the first comparison, expect 14 versus 18 on 81 dives and seven
+versus nine on 38 later dives. In [phase-events.csv](phase-events.csv),
+we record both minutes even when rates differ. Use `status=matched`
+for the main comparison. The `source` column identifies the table.
+The [plan](phase-plan.md) gives time boundaries and speed limits.
+
+The second command uses only the first minute for its forecast.
+We scored 68/85 and 36/40 with either fast openings or any start.
+In [phase-forecast.csv](phase-forecast.csv), `high` means ≥1.3 m/s,
+`fast`, `start` and `fifth` refer to minute one, and `target` marks
+a fast fifth in minute three. We used S01 for the CSV and checked
+S22 on the same recordings. See the [errors](../theories/failed/descent-phase.md).
+
+## Caller context
+
+Use the same inputs. Include all depths.
+
+```sh
+.venv/bin/python -I experiments/caller_context.py "$D" --extra --details
+```
+
+Expect 11 hits and seven false alarms on the original 18 fast openings
+after gaps in the annotations. Use [the plan](context-plan.md) for role
+checks and [the report](../theories/failed/caller-context.md) for exclusions.
+In [context-events.csv](context-events.csv), `row` refers to S01.
+Count the header as row one. Use `strict=1` for the main sample.
+The `descending` flag requires a prior rate of at least 0.9 m/s.
+
+We compared two calculations for all 148 phase records, 125 forecasts
+and 863 retained calls. The second analyst used decimal times, sorted
+pressure windows and direct scans of consecutive samples. The commands
+check the resulting classifications. No manual annotation is necessary.
+We use one-sided sign reversals of whole dates for each stated direction.
+They assume the signs are exchangeable under the comparison.
+We kept the [later dates](#which-recordings-count) separate in all three tests.
+
 ## Paired starts
 
 ```sh
