@@ -160,3 +160,25 @@ Summarize within each sample, weight dates equally, omit each date in turn and r
 Check the one-sided sign fraction by reversing whole-date differences between mean distances to Q and A.
 These are exploratory checks of associations. Neither A nor Q is a random assignment.
 Keep the original forecast decision, even if a diagnostic gives a smaller error.
+
+## Challenge the one May case that favors A
+
+Q was nearer on six of seven May forecasts. Total span picked the same winners.
+The only exception to Q occurred in `sw143a_Coda_5`, P2, Q4, A6, R7.
+Both roles passed the first-two waveform check. The four shapes, spans, roles,
+onsets and published pulse estimates are known. The spacing of pulses on the two roles is similar.
+We selected this exception after scoring. It cannot confirm matching.
+
+- Use all annotated openings in that file. Rank A6 against every other usable row except R7
+  by distance to R7. Keep earlier and later rows separate. Check the nearest preceding and
+  following nonwearer and the next two wearer calls. Could another row explain the resemblance?
+- Extend the waveform check to all five opening clicks. Use the same windows, lags and cutoffs.
+  Use the median of ten pairs within each call and 25 cross pairs between calls.
+  Report the weakest wearer comparison, strongest comparison to A and any clipped windows
+  (at least one PCM sample at either 16-bit rail).
+- For each of the 20 marks pick the largest absolute sample within ±2 ms, ties to the earlier sample.
+  Recompute the distances. Also allow an independent ±2 ms per marked gap.
+  Bound each normalized share by moving that gap up and the others down, then vice versa.
+  Sum the smallest and largest possible absolute differences per share and halve both sums.
+  These are conservative bounds. Report whether the preference survives both checks.
+  Do not treat agreement as evidence that A caused the change.

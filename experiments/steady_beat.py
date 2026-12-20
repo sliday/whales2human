@@ -5,6 +5,7 @@ import hashlib
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from itertools import accumulate, pairwise, product
+from math import log
 from pathlib import Path
 from statistics import mean, median
 
@@ -150,6 +151,7 @@ def audio_check(root, rows, details):
             raise ValueError(f"Expected 60 kHz mono for {rec}")
         for c in calls:
             clips[c] = (window(c.start), window(c.start+c.gaps[0]))
+    supported = set()
     for tag in sorted({c.r.tag for c in rows}):
         counts = Counter()
         for t in rows:
@@ -160,6 +162,8 @@ def audio_check(root, rows, details):
             wearer = bool(min(within, similar) >= .5)
             partner = bool(wearer and t.a and corr(*clips[t.a]) >= .5 and
                            similar - max(between(t.a, c) for c in (t.p, t.q, t.r)) >= .1)
+            if partner:
+                supported.add(t.r.row)
             counts.update(steady=1, wearer=int(wearer), forecasts=int(bool(t.a)), partner=int(partner),
                           changes=int(t.change >= .1-1e-12 and wearer),
                           kept=int(wearer and t.stable and t.clear and t.same_length
@@ -167,6 +171,7 @@ def audio_check(root, rows, details):
             if details:
                 print("audio", t.r.row, int(wearer), int(partner), f"{within:.7f}", f"{similar:.7f}")
         print("audio-support", tag, dict(counts))
+    return supported
 
 
 def difference(q, r):
@@ -326,19 +331,21 @@ def evaluate(label, cases, tags, details):
         print("ceiling", label, start, w, w*linear - w*w*quadratic)
 
 
+def distance(shape, target):
+    return sum(abs(x-y) for x, y in zip(shape, target)) / 2
+
+
 def persistence(label, rows, details):
     pool, results = defaultdict(dict), defaultdict(lambda: defaultdict(list))
     for c in rows:
         pool[c.r.rec][c.q.row] = c.q
     for c in rows:
-        def distance(shape, target=c.r.shape):
-            return sum(abs(x-y) for x, y in zip(shape, target)) / 2
-
+        target = c.r.shape
         q = c.change
-        p = distance(c.p.shape)
-        flat = distance((.25,)*4)
-        cue = distance(c.a.shape) if c.a else None
-        donors = [distance(d.shape) for d in pool[c.r.rec].values() if d.row not in (c.r.row, c.q.row)]
+        p = distance(c.p.shape, target)
+        flat = distance((.25,)*4, target)
+        cue = distance(c.a.shape, target) if c.a else None
+        donors = [distance(d.shape, target) for d in pool[c.r.rec].values() if d.row not in (c.r.row, c.q.row)]
         if details:
             print("distance", label, c.r.row, q, p, flat, cue, len(donors), mean(donors) if donors else None)
         for comparison, other in [("P", [p]), ("equal", [flat]),
@@ -356,6 +363,53 @@ def persistence(label, rows, details):
               "wins/ties", *total[4:], "worst", min(d[2] for d in days))
 
 
+def compare_roles(label, rows, details, audio=None):
+    steady = [c for c in rows if c.steady]
+    samples = defaultdict(lambda: defaultdict(list))
+    for c in steady:
+        if not c.a:
+            continue
+        q, a, r = c.q, c.a, c.r
+        dq = c.change
+        da = distance(a.shape, r.shape)
+        samples["shape"][r.tag].append((dq, da))
+        samples["span"][r.tag].append((abs(log(q.span/r.span)), abs(log(a.span/r.span))))
+        samples["older"][r.tag].append((distance(c.p.shape, r.shape), da))
+        matched = q.length == a.length == 5 and 10*abs(a.span-q.span) <= q.span
+        if matched:
+            samples["matched"][r.tag].append((dq, da))
+        if audio is None:
+            supported = c.stable and a.pulse is not None and abs(a.pulse-q.pulse) > .2+1e-10
+        else:
+            supported = r.row in audio
+        if supported:
+            samples["source"][r.tag].append((dq, da))
+        group = [d for d in steady if d.r.rec == r.rec]
+        q_alt = {d.q for d in group if d.q not in (q, r)}
+        a_alt = {d.a for d in group if d.a and d.a != a}
+        other_q = mean(distance(d.shape, r.shape) for d in q_alt) if q_alt else None
+        other_a = mean(distance(d.shape, r.shape) for d in a_alt) if a_alt else None
+        if q_alt:
+            samples["other-Q"][r.tag].append((other_q, da))
+            samples["recency"][r.tag].append((dq, other_q))
+        if a_alt:
+            samples["cue-order"][r.tag].append((da, other_a))
+        if details:
+            print("contrast", label, r.row, dq, da, int(matched), int(supported), other_q, other_a)
+    for key, days in samples.items():
+        pairs = [p for day in days.values() for p in day]
+        wins = sum(x < y-1e-12 for x, y in pairs)
+        ties = sum(abs(x-y) <= 1e-12 for x, y in pairs)
+        daily = [mean(y-x for x, y in day) for day in days.values()]
+        rates = [mean(.5 if abs(x-y) <= 1e-12 else int(x < y) for x, y in day) for day in days.values()]
+        omitted = [(sum(daily)-x)/(len(daily)-1) for x in daily] if len(daily) > 1 else [None]
+        tail = mean(sum(x*s for x, s in zip(daily, signs)) >= sum(daily)-1e-12
+                    for signs in product((-1, 1), repeat=len(days)))
+        print("comparison", label, key, len(pairs), len(days), "wins/ties", wins, ties,
+              "rate", mean(rates), "advantage", mean(daily), "omit", min(omitted), max(omitted),
+              "tail", tail)
+
+
 def report(name, records, tags, details):
     disputed = conflicts(records)
     rows = select(records, disputed, tags, True, details)
@@ -370,6 +424,8 @@ def report(name, records, tags, details):
             evaluate(label+"-pulse", [c for c in sample if c.stable], tags, False)
     raw = select(records, disputed, tags, False, False)
     changes(name+"-allow-disputes", [c for c in raw if c.steady])
+    if tags in (DEV, LATER):
+        compare_roles(name, rows, details)
     return rows
 
 
@@ -389,7 +445,8 @@ def main():
         may = may_inputs(args.root)
         primary = report("May", may, ["140b", "143a"], args.details)
         alternate = report("alternate", may, ["140a"], args.details)
-        audio_check(args.root, primary+alternate, args.details)
+        supported = audio_check(args.root, primary+alternate, args.details)
+        compare_roles("May", primary, args.details, supported)
 
 
 if __name__ == "__main__":
