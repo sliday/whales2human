@@ -133,3 +133,30 @@ over the four first-two combinations. Keep failures in the original score.
 For available A require ≥.50 within A and the weakest wearer median to exceed the strongest A-to-wearer median by ≥.10.
 Report how many steady returns and forecasts retain this support. This is a retrospective check, not a location.
 Confirm individually whether any large change survives the span, pulse, collision and waveform checks.
+
+## What survives a stronger comparison?
+
+We set the May test at `1b15810`. Q hit on 41/41 steady May returns.
+We found 28 with waveform support and seven forecasts, two with waveform support for both roles.
+On the later S19A dates, the corresponding hits for Q and a same-recording decoy were 99.21% and 99.19%.
+The .10 tolerance may hide differences. We will not change it.
+
+On the 90, 24 and seven eligible steady forecasts, R was nearer Q than A in 79, 19 and six cases.
+We saw these counts. Check two explanations for that pattern on the same recordings.
+
+1. **Voice or duration?** For each steady forecast compare the distances of R from Q and A.
+   Count ties as half a win for Q. Compare absolute differences in log opening span as a second rule.
+   Repeat where A and Q spans differ by at most 10% of Q and both have exactly five clicks.
+   Check a separate subset with consistent B pulses and a stable A pulse more than .20 ms from Q.
+   In May use the two-role waveform check instead. We cannot infer a permanent identity.
+2. **Recency or local repertoire?** For the same forecasts, replace Q by each other eligible steady Q
+   in this REC, excluding the actual Q and R. Compare the mean distance to R against A.
+   Report the same test for P on all forecasts. Use only a second call from the same REC
+   with a complete five-click opening for each decoy. Keep one position per row.
+   Compare the real A with the other eligible A openings from steady forecasts in this REC.
+   Exclude the actual A. Average over those alternatives per target. Report lack of alternatives.
+
+Summarize within each sample, weight dates equally, omit each date in turn and report all ties.
+Check the one-sided sign fraction by reversing whole-date differences between mean distances to Q and A.
+These are exploratory checks of associations. Neither A nor Q is a random assignment.
+Keep the original forecast decision, even if a diagnostic gives a smaller error.

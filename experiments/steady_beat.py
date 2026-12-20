@@ -4,7 +4,7 @@ import csv
 import hashlib
 from collections import Counter, defaultdict
 from dataclasses import dataclass
-from itertools import accumulate, product
+from itertools import accumulate, pairwise, product
 from pathlib import Path
 from statistics import mean, median
 
@@ -18,7 +18,7 @@ SHA = "17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856"
 
 @dataclass(frozen=True)
 class Call:
-    row: int
+    row: int | str
     tag: str
     rec: str
     role: str
@@ -52,7 +52,7 @@ def read(root):
     path = root / TABLE
     if hashlib.sha256(path.read_bytes()).hexdigest() != SHA:
         raise ValueError(f"Expected the S19A release of {TABLE}")
-    records, wearers = defaultdict(list), defaultdict(list)
+    records = defaultdict(list)
     with path.open(newline="") as stream:
         for i, r in enumerate(csv.DictReader(stream), 2):
             tag = r["Tag"][2:]
@@ -62,15 +62,111 @@ def read(root):
             gaps = tuple(round(float(r[f"ICI{k}"])*S) for k in range(1, min(n, 41)))
             c = Call(i, tag, r["REC"], role, round(float(r["TsTo"])*S), n, gaps, pulse(r, n))
             records[tag, c.rec].append(c)
-            if role == "B" and n <= 41:
-                wearers[tag[:3], n].append(c)
+    return records
+
+
+def conflicts(records):
+    wearers = defaultdict(list)
+    for calls in records.values():
+        for c in calls:
+            if c.role == "B" and len(c.gaps) == c.length-1:
+                wearers[c.tag[:3], c.length].append(c)
     disputed = set()
     for group in wearers.values():
         for i, a in enumerate(group):
             for b in group[:i]:
                 if a.tag != b.tag and all(abs(x-y) <= TOL for x, y in zip(a.gaps, b.gaps)):
                     disputed.update((a.row, b.row))
-    return records, disputed
+    return disputed
+
+
+def may_inputs(root):
+    import xlrd
+
+    hashes = {}
+    for name in ("inputs.sha256", "third-click-audio.sha256", "steady-beat.sha256"):
+        for line in Path(__file__).with_name(name).read_text().splitlines():
+            digest, file = line.split()
+            if file.startswith("S04/"):
+                hashes[file] = digest
+    for file, digest in hashes.items():
+        if hashlib.sha256((root/file).read_bytes()).hexdigest() != digest:
+            raise ValueError(f"Check S04 input: {file}")
+    records, skipped = defaultdict(list), Counter()
+    for file in sorted(hashes):
+        if not file.endswith(".xls"):
+            continue
+        rec = Path(file).stem
+        tag, _, number = rec[2:].split("_")
+        sheet = xlrd.open_workbook(str(root/file)).sheet_by_index(0)
+        if rec in ("sw140b_Coda_27", "sw143a_Coda_8"):
+            skipped["disputed_roles"] += sheet.nrows-1
+            continue
+        if not set(sheet.col_values(1)[1:]) <= {0, 1}:
+            skipped["unlabelled"] += sheet.nrows-1
+            continue
+        for i in range(1, sheet.nrows):
+            n = int(sheet.cell_value(i, 0))
+            times = [round(x*S) for x in sheet.row_values(i, 4, 4+n)]
+            gaps = tuple(b-a for a, b in pairwise(times))
+            role = "B" if sheet.cell_value(i, 1) == 1 else "A"
+            ipi = sheet.cell_value(i, 3)
+            call = Call(f"{tag}/{number}/{i+1}", tag, rec, role, times[0], n, gaps, ipi if ipi > 0 else None)
+            records[tag, rec].append(call)
+    print("May omissions", dict(skipped))
+    return records
+
+
+def audio_check(root, rows, details):
+    import numpy as np
+    import soundfile as sf
+
+    def window(ns):
+        k = round(ns*60_000/S)
+        if k < 60 or k+480 > len(signal):
+            return None
+        x = signal[k-60:k+480]
+        x = x - x.mean()
+        norm = np.linalg.norm(x)
+        return x/norm if norm else None
+
+    def corr(x, y):
+        if x is None or y is None:
+            return 0.
+        return max(abs(np.correlate(x, y, "full")[509:570]))
+
+    def between(c, d):
+        return median(corr(x, y) for x in clips[c] for y in clips[d])
+
+    clips = {}
+    by_rec = defaultdict(set)
+    for t in rows:
+        by_rec[t.r.rec].update((t.p, t.q, t.r))
+        if t.a:
+            by_rec[t.r.rec].add(t.a)
+    for rec, calls in by_rec.items():
+        signal, rate = sf.read(root/"S04"/f"{rec}.flac")
+        if rate != 60_000 or signal.ndim != 1:
+            raise ValueError(f"Expected 60 kHz mono for {rec}")
+        for c in calls:
+            clips[c] = (window(c.start), window(c.start+c.gaps[0]))
+    for tag in sorted({c.r.tag for c in rows}):
+        counts = Counter()
+        for t in rows:
+            if t.r.tag != tag or not t.steady:
+                continue
+            within = min(corr(*clips[c]) for c in (t.p, t.q, t.r))
+            similar = min(between(t.p, t.q), between(t.q, t.r), between(t.p, t.r))
+            wearer = bool(min(within, similar) >= .5)
+            partner = bool(wearer and t.a and corr(*clips[t.a]) >= .5 and
+                           similar - max(between(t.a, c) for c in (t.p, t.q, t.r)) >= .1)
+            counts.update(steady=1, wearer=int(wearer), forecasts=int(bool(t.a)), partner=int(partner),
+                          changes=int(t.change >= .1-1e-12 and wearer),
+                          kept=int(wearer and t.stable and t.clear and t.same_length
+                                   and t.same_span and t.bound >= .1-1e-12))
+            if details:
+                print("audio", t.r.row, int(wearer), int(partner), f"{within:.7f}", f"{similar:.7f}")
+        print("audio-support", tag, dict(counts))
 
 
 def difference(q, r):
@@ -230,28 +326,70 @@ def evaluate(label, cases, tags, details):
         print("ceiling", label, start, w, w*linear - w*w*quadratic)
 
 
+def persistence(label, rows, details):
+    pool, results = defaultdict(dict), defaultdict(lambda: defaultdict(list))
+    for c in rows:
+        pool[c.r.rec][c.q.row] = c.q
+    for c in rows:
+        def distance(shape, target=c.r.shape):
+            return sum(abs(x-y) for x, y in zip(shape, target)) / 2
+
+        q = c.change
+        p = distance(c.p.shape)
+        flat = distance((.25,)*4)
+        cue = distance(c.a.shape) if c.a else None
+        donors = [distance(d.shape) for d in pool[c.r.rec].values() if d.row not in (c.r.row, c.q.row)]
+        if details:
+            print("distance", label, c.r.row, q, p, flat, cue, len(donors), mean(donors) if donors else None)
+        for comparison, other in [("P", [p]), ("equal", [flat]),
+                                  ("A" if c.a else "no-cue-P", [cue] if c.a else [p]),
+                                  ("local", donors)]:
+            if other:
+                results[comparison][c.r.tag].append((
+                    q, mean(other), int(q < .1-1e-12), mean(v < .1-1e-12 for v in other),
+                    int(q < mean(other)-1e-12), int(abs(q-mean(other)) <= 1e-12)))
+    for comparison, dates in results.items():
+        days = [[mean(col) for col in zip(*v)] for v in dates.values()]
+        total = [sum(col) for col in zip(*(x for group in dates.values() for x in group))]
+        print("repeat", label, comparison, sum(map(len, dates.values())), len(days),
+              "distances/hits", *(f"{mean(col):.7f}" for col in list(zip(*days))[:4]),
+              "wins/ties", *total[4:], "worst", min(d[2] for d in days))
+
+
+def report(name, records, tags, details):
+    disputed = conflicts(records)
+    rows = select(records, disputed, tags, True, details)
+    for tag in tags:
+        changes(tag, [c for c in rows if c.steady and c.r.tag == tag])
+    for on, label in [(True, name), (False, name+"-off")]:
+        sample = [c for c in rows if c.steady == on]
+        changes(label, sample)
+        evaluate(label, sample, tags, details)
+        persistence(label, sample, details)
+        if on:
+            evaluate(label+"-pulse", [c for c in sample if c.stable], tags, False)
+    raw = select(records, disputed, tags, False, False)
+    changes(name+"-allow-disputes", [c for c in raw if c.steady])
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--details", action="store_true")
     parser.add_argument("--later", action="store_true")
+    parser.add_argument("--may", action="store_true")
     args = parser.parse_args()
-    records, disputed = read(args.root)
+    records = read(args.root)
     print("Forecast errors: repeat, quarter, average, average-quarter, rotation")
-    for name, tags in [("development", DEV), ("later", LATER)]:
-        if name == "later" and not args.later:
-            break
-        rows = select(records, disputed, tags, True, args.details)
-        for tag in tags:
-            changes(tag, [c for c in rows if c.steady and c.r.tag == tag])
-        for on, label in [(True, name), (False, name+"-off")]:
-            sample = [c for c in rows if c.steady == on]
-            changes(label, sample)
-            evaluate(label, sample, tags, args.details)
-            if on:
-                evaluate(label+"-pulse", [c for c in sample if c.stable], tags, False)
-        raw = select(records, disputed, tags, False, False)
-        changes(name+"-allow-disputes", [c for c in raw if c.steady])
+    report("development", records, DEV, args.details)
+    if args.later:
+        report("later", records, LATER, args.details)
+    if args.may:
+        may = may_inputs(args.root)
+        primary = report("May", may, ["140b", "143a"], args.details)
+        alternate = report("alternate", may, ["140a"], args.details)
+        audio_check(args.root, primary+alternate, args.details)
 
 
 if __name__ == "__main__":
