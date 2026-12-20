@@ -17,6 +17,7 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @DenisSergeevitch · launch | [Current theories](theories/current/) and [README](README.md) | S01–S10 as linked above, [S11](#s11-cover) for artwork |
 | 2026-12-20 | @DenisSergeevitch · direct maintainer update | [Agent instructions and cover](LOG.md#contributions) | [S11](#s11-cover) · Restored the illustration for high-density displays. [S12](#s12-autoresearch) · Adapted the research loop for agents. No new whale data. |
 | 2026-12-20 | @sliday · [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/failed/fast-departure.md), [W02](discoveries/dive.md#hold-earlier-movement-fixed) | We reused [S01](#s01-dominica-dialogues) roles, gaps and times with [S06](#s06-depth-and-posture) pressure from 12 launch tags and 11 additional files. We compared [S22](#s22-retagged-dominica-codas) openings and repeated W02 within descent classes. We used the [S12](#s12-autoresearch) research loop. |
+| 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/current/dive-visibility.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) marks with [S06](#s06-depth-and-posture) pressure across 23 files. We matched depth and compared tags. We checked the S06 inventory and the [S07](#s07-wham-clips) card for continuous audio. We used [S12](#s12-autoresearch). |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -59,6 +60,8 @@ We aligned 10 Hz pressure and orientation measurements with S01. We filtered dep
 ## S07 WhAM clips
 
 **Orr Paradise, Pranav Muralikrishnan, Liangyuan Chen, Hugo Flores García, Bryan Pardo, Roee Diamant, David F. Gruber, Shane Gero and Shafi Goldwasser**. [WhAM](https://arxiv.org/abs/2512.02206), NeurIPS 2025. Audio collected by the [Dominica Sperm Whale Project](https://www.thespermwhaleproject.org/). [DSWP dataset](https://huggingface.co/datasets/orrp/DSWP), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). W04 uses our reassignment of a quieter, overlapping series in stereo clip `1301.wav`. No sound is redistributed.
+
+For [T01](theories/current/dive-visibility.md), we checked the [DSWP card at revision a2e5d6d](https://huggingface.co/datasets/orrp/DSWP/blob/a2e5d6dd02fc60343e1288c33314e14e8b7aa5be/README.md). We found no deployment and time keys to connect the clips to the target minutes.
 
 ## S08 Hawaiian array
 

@@ -4,7 +4,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 | Track | What a new contributor could bring |
 | --- | --- |
-| [T01 · Dive intentions](dive-intention.md) | A new encounter with an identifiable listener and earlier movement. This is the priority. |
+| [T01 · Dive intentions](dive-intention.md) | A new encounter with an identifiable listener and earlier movement. Check [detection on descent and ascent](dive-visibility.md) with continuous audio. |
 | [T02 · Shared rhythm](shared-rhythm.md) | A timing prediction that works before the second voice enters. |
 | [T03 · Endings](endings.md) | Independent boundaries for a call, preferably from another recording team. |
 

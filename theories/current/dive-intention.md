@@ -6,6 +6,8 @@
 
 We found fast calls in the minute before [1 of 87 departures](../failed/fast-departure.md), even with all roles. The two tables share recordings. New encounters need continuous audio before the wearer leaves the surface.
 
+At [similar depths](dive-visibility.md), we found fast openings on 15 of 77 descents and zero matched ascents. On later dates we missed our statistical cutoff. On a separate tag we found a fast opening about 20 seconds before return. We need to measure how often observers miss calls in each direction.
+
 ## Proposed test
 
 - Find independently identifiable callers and listeners with synchronized clocks and movement records. Document the uncertainty in role and propagation time. Use an existing observational recording.

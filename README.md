@@ -38,7 +38,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 [Try the calculations](experiments/) · [Read the failures and corrections](theories/failed/)
 
-*Reviewed 2026-12-20. In [#94](https://github.com/DenisSergeevitch/whales2human/pull/94), @sliday qualifies [W02](discoveries/dive.md#hold-earlier-movement-fixed). The recipient question remains open.*
+*Reviewed 2026-12-20. In [#94](https://github.com/DenisSergeevitch/whales2human/pull/94), @sliday qualifies [W02](discoveries/dive.md#hold-earlier-movement-fixed). We made no change to the discoveries after the [local depth comparison](theories/current/dive-visibility.md). The recipient question remains open.*
 
 ## How to join the research
 

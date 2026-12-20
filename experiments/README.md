@@ -127,6 +127,54 @@ apart from `sw133a`. The script reports both clocks for that tag.
 We used 12.5 Hz for `sw133b` and `sw134a`, and 10 Hz elsewhere.
 We applied W02 release limits where available and used file end elsewhere.
 
+## Depth and detection
+
+Use the [departure inputs](#departure-coverage) and the same environment.
+Run these commands from the repository root.
+
+```sh
+.venv/bin/python -I experiments/visibility.py "$D" --details
+.venv/bin/python -I experiments/visibility.py "$D" --extra --details
+python3 -I experiments/other_tag.py "$D" --details
+python3 -I experiments/missed_ascents.py
+```
+
+The first command requires 12 tags. The second requires all 23.
+We matched the time in each 5 m band across the two legs of a dive.
+See the [plan](visibility-plan.md) for the selection rules.
+Expect 15 fast descents versus zero fast ascents in 77 primary pairs.
+On the later dates expect six versus zero in 37 pairs.
+On `sw103a` expect zero versus one in six pairs.
+
+We checked the [per-dive counts](visibility-events.csv) with a separate
+calculation. We sorted pressure samples in groups of five for the trailing
+median. We scanned for shallow visits and used decimal times for arrivals.
+The two calculations agreed on the source rows for all 609 comparisons,
+including repeat checks of the same dives. Use `--details` for the
+source rows and exclusions. Count the header as row one.
+
+The CSV has one row per tag and dive. We used S01 except on `sw103a`,
+where we used S22. We kept `sw133a` outside the later group (`spent`).
+Sample numbers start at zero. Divide `samples_per_side` by `hz` for seconds.
+Each flag indicates at least one mark in the retained samples.
+We used arrival times for first clicks (`start`) and fifth clicks
+(`fast` or `slow`). A zero cannot establish silence.
+
+The last two commands use the standard library. For the companion check,
+use both annotation tables. We took pressure limits from the 12 W02 files.
+We excluded openings within 120 seconds of an exit on their own tag.
+We matched four gaps with differences under 2 ms, then under 1 ms.
+We required a unique peak in one-second bins and at least five
+one-to-one matches. We compared the peak with shifts of 1–10 seconds.
+Expect three tag pairs and 12 windows between clock anchors, with zero
+companion starts. See the [clock offsets and limits](../theories/current/dive-visibility.md#did-another-tag-pick-up-a-missing-call).
+
+For the [hypothetical misses](../theories/current/dive-visibility.md#how-many-missed-fast-ascents-would-change-the-result),
+use the local CSV alone. We tried all date allocations through the first
+failure of the sign test. To minimize the mean, we assigned misses to the
+smallest dates first. Expect two misses for the statistical cutoff,
+five for the ten-point target and nine for a reversal.
+
 ## Paired starts
 
 ```sh
