@@ -94,13 +94,13 @@ class Trial:
     current: int
     cue: int
     target: int
-    offset: int
+    offset: int | None
     distinct: bool
     features: tuple
 
 
 def select(root, records, disputed, tags):
-    trials = []
+    trials, unknown = [], []
     for tag in tags:
         x, fs = sensors(root, tag)
         counts = Counter()
@@ -135,28 +135,30 @@ def select(root, records, disputed, tags):
                         continue
                     others = [c for c in calls if c.role == "A" and boundary < c.start <= now]
                     a = others[-1] if others else None
-                    if not nxt or nxt.start > now + 8*S:
-                        counts["missing_cue" if a else "missing_other"] += 1
-                        continue
-                    if nxt.row in disputed or times[nxt.start] > 1:
-                        counts["bad_target_cue" if a else "bad_target_other"] += 1
-                        continue
                     history = [c for c in calls if boundary - 10*S < c.start <= boundary]
                     ages = [(boundary - c.start)/S for c in history if c.role == "A"]
                     p = period/S
                     features = (p, p*p, sum(cur.gaps)/S, len(cur.gaps)+1, sum(prev.gaps)/S,
                                 sum(c.role == "B" for c in history), len(ages), min(ages, default=10),
                                 *x[k], *(x[k] - x[j]))
+                    key = (tag, rec, prev.row, cur.row, a.row if a else 0)
+                    if not nxt or nxt.start > now + 8*S:
+                        counts["missing_cue" if a else "missing_other"] += 1
+                        unknown.append(Trial(*key, 0, None, False, features))
+                        continue
+                    if nxt.row in disputed or times[nxt.start] > 1:
+                        counts["bad_target_cue" if a else "bad_target_other"] += 1
+                        unknown.append(Trial(*key, nxt.row, None, False, features))
+                        continue
                     distinct = (a is not None and None not in (a.pulse, cur.pulse, nxt.pulse)
                                 and abs(a.pulse - cur.pulse) > .2 + 1e-10
                                 and abs(nxt.pulse - cur.pulse) <= .1 + 1e-10)
-                    trials.append(Trial(tag, rec, prev.row, cur.row, a.row if a else 0,
-                                        nxt.row, nxt.start - beat, distinct, features))
+                    trials.append(Trial(*key, nxt.row, nxt.start - beat, distinct, features))
                     counts["scored"] += 1
         print("selection", tag, dict(counts))
     if len({r.target for r in trials}) != len(trials):
         raise ValueError("Repeated target")
-    return trials
+    return trials, unknown
 
 
 def predict(train, test):
@@ -179,20 +181,38 @@ def predict(train, test):
     raise RuntimeError("The baseline fit did not converge")
 
 
-def evaluate(name, train, test, tags, details):
+def diagnose(rows, unknown, y, cue, prior, base, gain, missing_base):
+    terms = []
+    for p in (base, prior):
+        terms.extend((2*np.mean(cue*(y-p)*(1-p)), np.mean(cue*(1-p)**2)))
+    exposed = missing_base[[bool(r.cue) for r in unknown]]
+    for late in (0, 1):
+        extra = (exposed-late)**2 - (2*exposed/(1+exposed)-late)**2
+        terms.append((gain[cue].sum() + extra.sum()) / (len(rows)+len(unknown)))
+    return terms
+
+
+def evaluate(name, train, test, unknown, tags, details):
     scores = []
+    checks = []
     for tag in tags:
         rows = [r for r in test if r.tag == tag]
         if not rows:
             print(name, tag, "no scored cases")
             continue
-        prior, base = predict([r for r in train if r.tag != tag], rows)
+        missing = [r for r in unknown if r.tag == tag]
+        prior, probs = predict([r for r in train if r.tag != tag], rows + missing)
+        base = probs[:len(rows)]
         cue = np.array([bool(r.cue) for r in rows])
         distinct = np.array([r.distinct for r in rows])
         y = np.array([r.offset >= S//2 for r in rows], float)
         raised = 2*base / (1 + base)
         update = np.where(cue, raised, base)
         gain = (base-y)**2 - (raised-y)**2
+        checks.append(diagnose(rows, missing, y, cue, prior, base, gain, probs[len(rows):]))
+        if details:
+            for r, p in zip(missing, probs[len(rows):]):
+                print("unknown", name, tag, r.previous, r.current, r.cue, r.target, f"{p:.12f}")
         groups = defaultdict(list)
         for i, r in enumerate(rows):
             groups[r.rec].append(i)
@@ -215,6 +235,8 @@ def evaluate(name, train, test, tags, details):
     omit = (savings.sum() - savings) / (len(savings)-1)
     print(name, "mean", *[f"{v:.8f}" for v in np.mean(scores, axis=0)],
           "sign", tail, "omit", omit.min(), omit.max())
+    print(name, "linear and quadratic terms (baseline, fraction), missing bounds",
+          *[f"{v:.8f}" for v in np.mean(checks, axis=0)])
 
 
 def main():
@@ -224,15 +246,15 @@ def main():
     parser.add_argument("--details", action="store_true")
     args = parser.parse_args()
     records, disputed = read_calls(args.root)
-    dev = select(args.root, records, disputed, DEV)
+    dev, missed = select(args.root, records, disputed, DEV)
     print("Scores: training fraction, baseline, update, saving, rotation, pulse-screen saving")
-    evaluate("development", dev, dev, DEV, args.details)
+    evaluate("development", dev, dev, missed, DEV, args.details)
     busiest = Counter(r.tag for r in dev).most_common(1)[0][0]
     reduced = [r for r in dev if r.tag != busiest]
-    evaluate("omit-"+busiest, reduced, reduced, [t for t in DEV if t != busiest], False)
+    evaluate("omit-"+busiest, reduced, reduced, missed, [t for t in DEV if t != busiest], False)
     if args.later:
-        later = select(args.root, records, disputed, LATER)
-        evaluate("later", dev, later, LATER, args.details)
+        later, unknown = select(args.root, records, disputed, LATER)
+        evaluate("later", dev, later, unknown, LATER, args.details)
 
 
 if __name__ == "__main__":

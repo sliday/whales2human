@@ -96,3 +96,29 @@ These checks are exploratory and do not rescue the original rule.
    This cannot address unmarked calls that change the history itself.
 
 Report the later check in its own column. Keep pulse checks retrospective.
+
+## Can we verify the apparent replies on another tag?
+
+The development saving ranged from −.006014 to −.002609 across the missing-return extremes.
+The later saving was −.000561. Only seven later cues on three dates qualified.
+Two cases passed the pulse screen, both late on 091a.
+A separate feasibility check found reciprocal labels on a few sequences of three disjoint calls,
+including 090a and 091a. We do not know the overlap with our eligible cases.
+
+Test the source interpretation of **all** scored cues with a companion tag, including development.
+This is a retrospective audit. Do not select by the error or use these data to refit.
+
+- Use the full time series per tag on that date. Compare starts in integer nanoseconds.
+  Remove primary marks from the previous B through the target B inclusive before estimating the offset.
+  Bin all remaining companion minus primary start differences to nearest second, ties to even.
+  Count pairs unique at both ends within each bin. Require a unique maximum with at least five pairs.
+  Use the median difference in that bin as the offset. Report failures.
+- Restore the omitted rows. Require a unique start in both directions within 200 ms after alignment.
+  Require nonwearer, wearer, nonwearer on the companion for current B, last A and returning B.
+  Check the previous B separately. Count each forecast once even with two possible companions.
+  Use no click gaps, pulse widths or role numbers to match times.
+- For reciprocal triples compare click counts and all gaps (within 2 ms) as a check on the match.
+  Report the difference between the two tag offsets at each B and the offset at A.
+  With direct paths and nearby tags, B should arrive relatively earlier on its own tag.
+  A reversal challenges this interpretation. Clock drift and motion can also change the difference.
+  Do not equate compatible times with proof of direction or hearing.
