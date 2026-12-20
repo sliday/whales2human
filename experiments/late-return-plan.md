@@ -73,3 +73,26 @@ Report whether any saving survives this check. Do not infer receipt, causation o
 Run `.venv/bin/python -I experiments/late_return.py "$D" --details` with the versioned inputs.
 Inspect the date scores and compare individual cases against a separate implementation.
 Keep the later outcomes separate from development. Change no threshold after scoring.
+
+## Development result and further checks
+
+We saved the rule at `0ca0cdc`. On 460 returns we got 15/79 late after a cue and 105/381 otherwise.
+Doubling the odds raised mean error from .215689 to .221626. Each of six cued dates lost.
+The training fraction (.208964) beat the baseline. We lacked follow-up on 13 cued occasions.
+We have not used later scores to choose this analysis.
+
+We will keep the primary score and diagnose two risks before we interpret it.
+These checks are exploratory and do not rescue the original rule.
+
+1. **Overcorrection.** At a cue, move the baseline probability p a fraction w toward one.
+   For all w in (0,1], the mean saving is 2w times the mean of (y − p)(1 − p)
+   minus w² times the mean of (1 − p)². Set both terms to zero without a cue.
+   Average within date first. Report both coefficients for the baseline and the training fraction.
+   A nonpositive linear term rules out any gain for this family on this sample.
+2. **Missing follow-up.** Keep the original fits. Add the unscored decisions after the sensor check,
+   including disputed returns, to the evaluation denominator. Set each missing cued outcome to zero,
+   then to one. These bound the saving from doubling the odds on these decisions.
+   A missing uncued outcome cannot change the paired loss difference.
+   This cannot address unmarked calls that change the history itself.
+
+Report the later check in its own column. Keep pulse checks retrospective.
