@@ -39,6 +39,11 @@ and [S19A annotations](../SOURCES.md#s19a-retagged-deployment). S22 is another p
 We checked calculations in separate implementations. Several tests use the same recordings.
 Two tags that record one call do not supply two independent events.
 
+We also replayed [@vezmenov's first-gap test](../theories/failed/latest-gap.md) from [PR #5](https://github.com/DenisSergeevitch/whales2human/pull/5).
+On 213 development returns, repeating the wearer's last gap gave 17.68 ms mean absolute error against 34.92 ms with the update.
+On 61 May returns, the corresponding errors were 19.49 and 44.62 ms.
+This forecast starts at the other voice's second click. Our spacing forecast starts at the wearer's return.
+
 ## Earlier results on this branch
 
 | Question | Result |

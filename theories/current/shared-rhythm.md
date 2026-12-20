@@ -7,6 +7,8 @@ In [W03](../../discoveries/paired-starts.md), both voices sometimes began the ne
 We tested [smaller changes in the first two gaps](early-share.md) after we accounted for movement.
 We got lower error from the last opening alone on the development dates.
 
+[A related first-gap forecast](../failed/latest-gap.md) lost to the last opening assigned to the wearer. Whether both voices will change together remains open.
+
 ## Proposed test
 
 1. Choose a new encounter with independent evidence for two callers. Identify tracks by direction, waveform or tags, without using the timing match you want to test.

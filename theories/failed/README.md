@@ -22,5 +22,6 @@ A failed prediction rules out a particular explanation under particular conditio
 | [T01 · A fast opening identifies rapid descent](caller-context.md) | Seven of 18 fast openings gave false alarms in the main sample. | Compare similar complete calls in different situations. |
 | [T01 · Timing reliably identifies the caller](caller-identification.md) | With a full list of familiar candidates, four gaps scored 71/368 against 81.93 expected. | Keep the two-candidate result separate. Count false identifications of unfamiliar callers. |
 | [T02 · An entry delays the next call](late-return.md) | Raising the odds of delay worsened forecasts on all six development dates with cues. | Check both tags. On 1 April the wearer returned 49.6 ms after its expected beat. |
+| [T02 · Use the latest non-focal opening](latest-gap.md) | The update lost on both May dates. | Repeating the last role-1 gap was more accurate on every date. |
 
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)
