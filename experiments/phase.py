@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 from datetime import datetime
 from fractions import Fraction
 from itertools import pairwise, product
+from math import ceil
 from pathlib import Path
 from runpy import run_path
 from statistics import mean
@@ -39,6 +40,17 @@ def marks(calls, start):
     return list(map(dict, minutes))
 
 
+def compare(effects):
+    observed = sum(effects)
+    tail = sum(sum(s*x for s, x in zip(signs, effects)) >= observed
+               for signs in product((-1, 1), repeat=len(effects)))
+    omit = [(observed - x) / (len(effects)-1) for x in effects] if len(effects) > 1 else []
+    summary = f"gain={float(mean(effects)):+.6f} flips={tail}/{2**len(effects)}"
+    if omit:
+        summary += f" omit={float(min(omit)):+.6f} to {float(max(omit)):+.6f}"
+    return summary
+
+
 def report(name, pairs, details=False):
     days = defaultdict(list)
     for (date, tag, sample), (a, b) in sorted(pairs.items()):
@@ -58,13 +70,8 @@ def report(name, pairs, details=False):
             effects.append(Fraction(first - second, len(rows)))
             if kind == "fast":
                 print(f"  {day} n={len(rows)} first={first} second={second} both={both}")
-        observed = sum(effects)
-        tail = sum(sum(s*x for s, x in zip(signs, effects)) >= observed
-                   for signs in product((-1, 1), repeat=len(days)))
-        omit = [(observed - x) / (len(days)-1) for x in effects] if len(days) > 1 else []
-        print(f"  {kind} {totals['first']} vs {totals['second']} both={totals['both']} "
-              f"gain={float(mean(effects)):+.6f} flips={tail}/{2**len(days)}",
-              f"omit={float(min(omit)):+.6f} to {float(max(omit)):+.6f}" if omit else "")
+        print(f"  {kind} {totals['first']} vs {totals['second']} both={totals['both']}",
+              compare(effects))
 
 
 def duplicates(pairs, limit):
@@ -80,28 +87,43 @@ def duplicates(pairs, limit):
     return kept
 
 
-def main(root, extra, details):
+def deployments(root, extra):
     calls, files = defaultdict(list), {}
     for path in base["inputs"](root, extra):
         if path.suffix == ".csv":
             base["read_calls"](path, calls)
         else:
             files["sw" + path.name[5:9]] = path
-    with (HERE / "departure-events.csv").open(newline="") as stream:
-        primary = {(r["date"], r["tag"], int(r["sample"])) for r in csv.DictReader(stream)}
-    groups, counts, first = defaultdict(dict), defaultdict(Counter), {}
-    records = []
     for tag, path in sorted(files.items()):
         day = datetime.strptime(path.name[2:4] + tag[2:5], "%y%j").date().isoformat()
         group = tag if tag in ("sw114a", "sw103a", "sw133a") else (
             "primary" if day < "2015-04-01" else "spent")
+        depth, fs = base["pressure"](path, tag)
+        tables = {src: [c for c in calls[tag] if c.source == src] for src in ("S01", "S22")}
+        yield group, day, tag, depth, fs, tables
+
+
+def verify(filename, records, extra):
+    with (HERE / filename).open(newline="") as stream:
+        rows = csv.reader(stream)
+        next(rows)
+        expected = [tuple(row) for row in rows if extra or row[0] == "primary"]
+    if sorted(expected) != sorted(records):
+        raise ValueError(f"Check exits and flags against {filename}")
+    print(f"Verified {len(records)} exit records.")
+
+
+def main(root, extra, details):
+    with (HERE / "departure-events.csv").open(newline="") as stream:
+        primary = {(r["date"], r["tag"], int(r["sample"])) for r in csv.DictReader(stream)}
+    groups, counts, first = defaultdict(dict), defaultdict(Counter), {}
+    records = []
+    for group, day, tag, depth, fs, tables in deployments(root, extra):
         if group == "primary":
             first.setdefault(day, tag)
-        depth, fs = base["pressure"](path, tag)
         minute = int(60 * fs)
         visits = base["visits"](depth, fs, 10)
         returns = {b: c for (_, b), (c, _) in pairwise(visits)}
-        tables = {src: [c for c in calls[tag] if c.source == src] for src in ("S01", "S22")}
         for i, decision in base["departures"](depth, fs):
             if decision != "deep":
                 continue
@@ -144,13 +166,7 @@ def main(root, extra, details):
                         groups["minutes-2-3"][key] = b, c
     if primary:
         raise ValueError(f"Missing #94 exits: {sorted(primary)}")
-    with (HERE / "phase-events.csv").open(newline="") as stream:
-        rows = csv.reader(stream)
-        next(rows)
-        expected = [tuple(row) for row in rows if extra or row[0] == "primary"]
-    if sorted(expected) != sorted(records):
-        raise ValueError("Check phase exclusions and flags against the independent calculation")
-    print(f"Verified {len(records)} exit records.")
+    verify("phase-events.csv", records, extra)
     for group, reasons in counts.items():
         print("Selection", group, dict(reasons))
     for label in ("primary-S01", "primary-S22", "spent-S01", "spent-S22"):
@@ -162,10 +178,102 @@ def main(root, extra, details):
         report(name, groups[name], details)
 
 
+def score(name, events):
+    days = defaultdict(list)
+    for (day, tag, sample), (high, cues, target) in sorted(events.items()):
+        days[day].append(((tag, high), cues, target))
+    print(f"{name}: {len(events)} forecasts, {len(days)} dates")
+    totals, effects = defaultdict(Counter), defaultdict(list)
+    changes = defaultdict(list)
+    for day, rows in days.items():
+        classes = defaultdict(list)
+        for key, cues, target in rows:
+            classes[key].append((cues, target))
+        # Preserve the number of alarms and outcomes in each tag and speed class.
+        correct = Counter()
+        for cohort in classes.values():
+            alarms = sum("fast" in cues for cues, _ in cohort)
+            actual = sum(target for _, target in cohort)
+            hits = Fraction(alarms * actual, len(cohort))
+            correct["exchange"] += len(cohort) - alarms - actual + 2*hits
+        for rule in ("fast", "start", "fifth", "negative"):
+            table = Counter((rule in cues, target) for _, cues, target in rows)
+            correct[rule] = table[True, True] + table[False, False]
+            totals[rule].update(table)
+        for rule in ("negative", "exchange", "start", "fifth"):
+            effects[rule].append(Fraction(correct["fast"] - correct[rule], len(rows)))
+        for rule in ("start", "fifth"):
+            changes[rule].append((sum(("fast" in cues) != (rule in cues)
+                                      for _, cues, _ in rows), len(rows)))
+        print(f"  {day} n={len(rows)}", *(f"{k}={float(v):.3f}" for k, v in correct.items()))
+    for rule, table in totals.items():
+        print(f"  {rule} hits={table[True, True]} false={table[True, False]}",
+              f"misses={table[False, True]} correct_negative={table[False, False]}")
+    for rule, differences in effects.items():
+        print(f"  fast vs {rule}", compare(differences))
+    for rule, counts in changes.items():
+        # A rule can only gain on decisions where the forecasts differ.
+        maximum = mean(Fraction(n, size) for n, size in counts)
+        dates = sum(n > 0 for n, _ in counts)
+        print(f"  vs {rule}: {sum(n for n, _ in counts)} changed on {dates} dates,",
+              f"max gain={float(maximum):.6f} minimum tail=1/{2**dates}")
+
+
+def forecast(root, extra, details):
+    results, counts, first = defaultdict(dict), defaultdict(Counter), {}
+    records = []
+    for group, day, tag, depth, fs, tables in deployments(root, extra):
+        if group not in ("primary", "spent"):
+            continue
+        first.setdefault(day, tag)
+        minute = int(60 * fs)
+        visits = base["visits"](depth, fs, 10)
+        returns = {b: c for (_, b), (c, _) in pairwise(visits)}
+        for _, i in visits:
+            if i == len(depth):
+                continue
+            if i - 2*minute < 4 or i + 3*minute >= len(depth):
+                counts[group]["incomplete"] += 1
+                continue
+            speed = float(depth[i+minute] - depth[i]) / 60
+            if speed < .9:
+                counts[group]["rate"] += 1
+                continue
+            if i in returns and returns[i] + ceil(5*fs) - 1 <= i + minute:
+                counts[group]["returned"] += 1
+                continue
+            counts[group]["scored"] += 1
+            high = speed >= 1.3
+            key = day, tag, int(i)
+            for src, table in tables.items():
+                for shift in ((0, -2, 2) if group == "primary" else (0,)):
+                    cues, _, future = marks(table, i/fs-shift)
+                    target = "fast" in future
+                    label = f"{group}-{src}" + (f"{shift:+}" if shift else "")
+                    results[label][key] = high, cues, target
+                    if details:
+                        print(label, *key, f"{speed:.5f}", cues, future)
+                    if src == "S01" and not shift:
+                        flags = [int(k in cues) for k in ("fast", "start", "fifth")]
+                        row = (group, *key, int(high), *flags, int(target))
+                        records.append(tuple(map(str, row)))
+                        if first[day] == tag:
+                            results[group+"-first"][key] = high, cues, target
+    for label, reasons in counts.items():
+        print("Forecast selection", label, dict(reasons))
+    for label in sorted(results):
+        score(label, results[label])
+    verify("phase-forecast.csv", records, extra)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--details", action="store_true")
     parser.add_argument("--extra", action="store_true")
+    parser.add_argument("--forecast", action="store_true", help="forecast minute three from minute one")
     args = parser.parse_args()
-    main(args.root, args.extra, args.details)
+    if args.forecast:
+        forecast(args.root, args.extra, args.details)
+    else:
+        main(args.root, args.extra, args.details)
