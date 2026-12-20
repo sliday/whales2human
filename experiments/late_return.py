@@ -92,7 +92,17 @@ def align(primary, companion, start, end):
     return best, offset
 
 
-def audit(records, trials, details):
+def check_pulse(c, records, disputed):
+    refs = [other.pulse for (tag, _), calls in records.items() if tag == c.tag and c not in calls
+            for other in calls if other.role == "B" and other.row not in disputed and other.pulse is not None]
+    reference = median(refs) if len(refs) >= 5 else None
+    status = "unknown"
+    if reference is not None and c.pulse is not None:
+        status = "flag" if abs(c.pulse-reference) > .1 + 1e-10 else "consistent"
+    print("pulse", c.tag, c.row, c.pulse, len(refs), reference, status)
+
+
+def audit(records, disputed, trials, details):
     tags = defaultdict(list)
     rows = {}
     for (tag, _), calls in records.items():
@@ -103,6 +113,12 @@ def audit(records, trials, details):
         if not r.cue:
             continue
         calls = [rows[i] for i in (r.previous, r.current, r.cue, r.target)]
+        cue, reply = calls[2:]
+        if details:
+            decision = reply.start - r.offset - S//2
+            print("timing", r.cue, r.target, "start to return", (reply.start-cue.start)/S,
+                  "end to return", (reply.start-cue.start-sum(cue.gaps))/S if cue.gaps else None,
+                  "unfinished at decision", cue.start + sum(cue.gaps) > decision if cue.gaps else None)
         primary = tags[r.tag]
         level = 0
         for tag, other in sorted(tags.items()):
@@ -127,8 +143,14 @@ def audit(records, trials, details):
                 print("clock", r.current, tag, n, offset/S, roles, *(c.row if c else 0 for c in links))
             if "-" not in roles[1:]:
                 level = max(level, 3)
+            if roles[2] == "B":
+                print("matched cue", r.cue, "primary pulse", cue.pulse,
+                      "click counts", len(cue.gaps)+1, len(links[2].gaps)+1)
+                check_pulse(links[2], records, disputed)
             if roles[1:] == "ABA":
                 level = max(level, 4)
+                for b in (calls[1], calls[-1]):
+                    check_pulse(b, records, disputed)
                 pairs = list(zip(calls[1:], links[1:]))
                 strict = all(b.gaps and len(b.gaps) == len(c.gaps)
                              and max(abs(x-y) for x, y in zip(b.gaps, c.gaps)) <= 2_000_000
@@ -315,14 +337,14 @@ def main():
     dev, missed = select(args.root, records, disputed, DEV)
     print("Scores: training fraction, baseline, update, saving, rotation, pulse-screen saving")
     evaluate("development", dev, dev, missed, DEV, args.details)
-    audit(records, dev, args.details)
+    audit(records, disputed, dev, args.details)
     busiest = Counter(r.tag for r in dev).most_common(1)[0][0]
     reduced = [r for r in dev if r.tag != busiest]
     evaluate("omit-"+busiest, reduced, reduced, missed, [t for t in DEV if t != busiest], False)
     if args.later:
         later, unknown = select(args.root, records, disputed, LATER)
         evaluate("later", dev, later, unknown, LATER, args.details)
-        audit(records, later, args.details)
+        audit(records, disputed, later, args.details)
 
 
 if __name__ == "__main__":

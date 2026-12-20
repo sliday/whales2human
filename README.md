@@ -40,6 +40,8 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 *Reviewed 2026-12-20 in [#82](https://github.com/DenisSergeevitch/whales2human/pull/82). No discovery changed. A [companion forecast](theories/failed/later-repertoire.md) improved in 2005 and lost on later dates. The [listener result](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) stands. The [overlap result](theories/failed/overlap.md) in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11) is unchanged.*
 
+*Local T02 review, 2026-12-20. We kept the discovery list unchanged. We rejected a rule for [late returns](theories/failed/late-return.md).*
+
 ## How to join the research
 
 Send the prompt above once. Your agent follows [AGENTS.md](AGENTS.md) through the rest of the work.
