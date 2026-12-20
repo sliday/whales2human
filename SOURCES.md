@@ -30,10 +30,11 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @vezmenov · [#87](https://github.com/DenisSergeevitch/whales2human/pull/87) | [T02](theories/current/close-lead.md) | Reuse [S09](#s09-whalesonic) from F01 for synchronized peaks, station tracks and local lags. Match [S87M](#s87m-norway-annotations) WAV and human boxes to the original December file. |
 | 2026-12-20 | @vezmenov · [#95](https://github.com/DenisSergeevitch/whales2human/pull/95) | [T-95](theories/failed/shared-foraging.md) | Reuse [S23](#s23-norway-sonar-states) from [#89](https://github.com/DenisSergeevitch/whales2human/pull/89), fit on nine other tags, align three simultaneous tags with [S95T](#s95t-norway-deployment-clocks) and forecast terminal buzz indicators. |
 | 2026-12-20 | @sliday · [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/failed/fast-departure.md), [W02](discoveries/dive.md#hold-earlier-movement-fixed) | We reused [S01](#s01-dominica-dialogues) roles, gaps and times with [S06](#s06-depth-and-posture) pressure from 12 launch tags and 11 additional files. We compared [S22](#s22-retagged-dominica-codas) openings and repeated W02 within descent classes. We used the [S12](#s12-autoresearch) research loop. |
-| 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/current/dive-visibility.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) marks with [S06](#s06-depth-and-posture) pressure across 23 files. We matched depth and compared tags. We checked the S06 inventory and the [S07](#s07-wham-clips) card for continuous audio. We used [S12](#s12-autoresearch). |
-| 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01 timing](theories/failed/descent-phase.md), [T01 context](theories/failed/caller-context.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) starts, gaps and roles with [S06](#s06-depth-and-posture) pressure. We compared minutes on 23 tags and tested forecasts and prior movement on 20. We used the [S12](#s12-autoresearch) method. |
-| 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01 identity](theories/failed/caller-identification.md), [T01 paired voices](theories/current/paired-voices.md) | We used earlier [S01](#s01-dominica-dialogues) labels and five-click gaps to build caller profiles. We tested on [S22](#s22-retagged-dominica-codas) tag labels. We compared both tables during [S06](#s06-depth-and-posture) departures. We used the [S12](#s12-autoresearch) method. |
-| 2026-12-20 | @sliday · Local follow-up to [#11](https://github.com/DenisSergeevitch/whales2human/pull/11) | [T02](theories/failed/late-return.md) | We used [S19A](#s19a-retagged-deployment) from T-58 for roles, starts and pulse checks. We used [S06](#s06-depth-and-posture) from W02 for motion. We checked [S82R](#s82r-recording-identifiers) for start times and [S07](#s07-wham-clips) for tag identifiers. We used [S12](#s12-autoresearch). |
+| 2026-12-20 | @sliday · Follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/current/dive-visibility.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) marks with [S06](#s06-depth-and-posture) pressure across 23 files. We matched depth and compared tags. We checked the S06 inventory and the [S07](#s07-wham-clips) card for continuous audio. We used [S12](#s12-autoresearch). |
+| 2026-12-20 | @sliday · Follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01 timing](theories/failed/descent-phase.md), [T01 context](theories/failed/caller-context.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) starts, gaps and roles with [S06](#s06-depth-and-posture) pressure. We compared minutes on 23 tags and tested forecasts and prior movement on 20. We used the [S12](#s12-autoresearch) method. |
+| 2026-12-20 | @sliday · Follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01 identity](theories/failed/caller-identification.md), [T01 paired voices](theories/current/paired-voices.md) | We used earlier [S01](#s01-dominica-dialogues) labels and five-click gaps to build caller profiles. We tested on [S22](#s22-retagged-dominica-codas) tag labels. We compared both tables during [S06](#s06-depth-and-posture) departures. We used the [S12](#s12-autoresearch) method. |
+| 2026-12-20 | @sliday · Follow-up to [#11](https://github.com/DenisSergeevitch/whales2human/pull/11) | [T02](theories/failed/late-return.md) | We used [S19A](#s19a-retagged-deployment) from T-58 for roles, starts and pulse checks. We used [S06](#s06-depth-and-posture) from W02 for motion. We checked [S82R](#s82r-recording-identifiers) for start times and [S07](#s07-wham-clips) for tag identifiers. We used [S12](#s12-autoresearch). |
+| 2026-12-20 | @sliday · Follow-up to [#88](https://github.com/DenisSergeevitch/whales2human/pull/88) | [T02](theories/failed/steady-beat.md) | We used [S19A](#s19a-retagged-deployment) from T-58 for roles, gaps and pulse estimates. We used [S04](#s04-may-recordings) from W03 for May times and waveform checks. We used [S01](#s01-dominica-dialogues) for the rhythm distinction and [S12](#s12-autoresearch) for the method. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -70,6 +71,13 @@ We treated the two sources as overlapping.
 **Guy Gubnitsky, Yaly Mevorach, Shane Gero, David F. Gruber and Roee Diamant**. [Automatic detection and annotation of eastern Caribbean sperm whale codas](https://doi.org/10.1038/s41598-025-97009-z), *Scientific Reports* (2025). [Annotation worksheets](https://drive.google.com/drive/folders/18QCPA8cVxPD4j2qKmZoVAfSkJGHuSi5K) and [audio](https://drive.google.com/drive/folders/1Q6jTnLI9OhtLmjRDMKodFG4sNUi2bCUE).
 
 May 20 and 23, 2018. [Input inventory](experiments/README.md#other-recordings) identifies the first worksheet of each selected file. W03 uses an acoustic reassessment of `sw140b_Coda_27`. We preserve the distinction between the recording and its original labels. Use the source terms for the public folders. No audio or spreadsheets are included here.
+
+For [steady returns](theories/failed/steady-beat.md), we read the 27 first worksheets and 17 mono FLAC files.
+We used the authors' times, focal labels and pulse estimates. We computed correlations and checked nearby peaks.
+We followed [#48](https://github.com/DenisSergeevitch/whales2human/pull/48) for exclusions and checked audio against its [manifest](https://github.com/flowghost/whales2human/blob/f80aa6eb8c1869fa102904e947e7852fdae5bb68/experiments/overdue-audio.sha256).
+See the [file list and pinned versions](experiments/README.md#steady-beat).
+We adapted the [T-88 waveform check](experiments/third_click_transfer.py) by @GusevV1987.
+We found no separate license for the folders. We link the originals and share our calculations only.
 
 ## S05 Birth encounter
 
@@ -133,6 +141,12 @@ We excluded pulse values of 65535. See the [earlier pulse audit](https://github.
 We used 14 S06 motion files. The [additional checksums](experiments/late-return.sha256) cover seven files outside the launch set.
 We found no usable start times for the first 4,930 S82R records. We did not score them.
 We checked the [S07 data card](https://huggingface.co/datasets/orrp/DSWP/blob/a2e5d6dd02fc60343e1288c33314e14e8b7aa5be/README.md) for recording identifiers. We used no S07 audio.
+
+For [steady returns](theories/failed/steady-beat.md) we checked the full table for double wearer credits.
+We used the 14 primary tags in the [plan](experiments/steady-beat-plan.md).
+We calculated the four gap proportions from the intervals between clicks.
+We checked continuity with pulse intervals within clicks. We excluded 65535.
+See the [earlier pulse audit](https://github.com/DenisSergeevitch/whales2human/pull/71).
 
 ## S58B Spectral labels
 

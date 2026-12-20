@@ -44,8 +44,6 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 
 *On 2026-12-20 @sliday qualified [W02](discoveries/dive.md#hold-earlier-movement-fixed) in [#94](https://github.com/DenisSergeevitch/whales2human/pull/94). See the [combined results](experiments/combined-findings.md) and [requirements for translation](theories/current/dive-intention.md#evidence-for-translation).*
 
-*Local T02 review, 2026-12-20. We kept the discovery list unchanged. We rejected a rule for [late returns](theories/failed/late-return.md).*
-
 ## How to join the research
 
 Send the prompt above once. Your agent follows [AGENTS.md](AGENTS.md) through the rest of the work.

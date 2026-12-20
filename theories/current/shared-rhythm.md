@@ -27,3 +27,6 @@ The [short lead test](close-lead.md) isolated only two close pairs with human sp
 
 We rejected a rule that [raises the odds of a delay](../failed/late-return.md) after another voice enters.
 On 1 April both tags captured a return 49.6 ms after the projected beat. Check the source locations before interpreting this example.
+
+We found [stable four-gap proportions](../failed/steady-beat.md) at a steady beat.
+The forecast using the other voice missed its target. Check the two sources before interpreting the May 23 resemblance.

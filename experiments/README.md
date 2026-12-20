@@ -711,6 +711,52 @@ In `pulse` lines read tag, row, pulse estimate in ms, reference count, reference
 We checked 566 predictions, 144 unscored decisions and 25 clock comparisons against separate calculations.
 These checks use the same recordings. We made no manual timing adjustments.
 
+## Steady beat
+
+[Plan](steady-beat-plan.md) · [analysis](steady_beat.py) · [scores and counterexamples](../theories/failed/steady-beat.md)
+
+Set `D` outside the checkout. Use Python 3.11 or newer.
+Fetch the [S19A table](../SOURCES.md#s19a-retagged-deployment) for the first two samples.
+We used Python 3.12.11 and the standard library for these commands.
+
+```sh
+mkdir -p "$D"
+f=dswp-2014-2016-retagged-maor-2025.csv
+curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$f" -o "$D/$f"
+python3 -I experiments/steady_beat.py "$D"
+python3 -I experiments/steady_beat.py "$D" --details --later
+```
+
+For May, retrieve the [27 launch worksheets](#other-recordings) into `$D/S04`.
+Use the [original FLAC files](../SOURCES.md#s04-may-recordings) with matching names in that folder.
+We need 140a/2,3,15,16, 140b/11,12,13,14,25 and 143a/1–7,9.
+We check [workbook](inputs.sha256), [T-88 audio](third-click-audio.sha256) and [additional audio](steady-beat.sha256) checksums.
+Use these commands for the full check.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install numpy==2.4.6 xlrd==2.0.2 soundfile==0.13.1
+.venv/bin/python -I experiments/steady_beat.py "$D" --details --later --may
+```
+
+We tested these package versions with Python 3.12.11.
+Expect 331, 75 and 41 steady returns. Expect 90, 24 and seven partner forecasts.
+We found no large change in 255, 57 and 15 comparable five-click triples.
+May includes two dates. We show 140a as a separate view of May 20.
+
+- `case` gives the tag, P/Q/R rows, beat group, two periods in seconds, cue status and last A row (zero if absent).
+  Then read Q and R spans, change, lower bound and flags for count, duration, collision-free clicks and pulse agreement.
+  May row labels contain tag, file number and worksheet row. Count headers as row one.
+- `forecast` gives tag, R and A rows and five errors in the printed order.
+  `distance` gives sample, R row, distances to Q, P, equal gaps and A, then decoy count and mean distance.
+  `contrast` gives sample, R, distances to Q and A, duration match, source check and mean distances to other Q and A calls.
+- `audio` gives R row, wearer and two-role flags, weakest within-call and weakest between-call correlations for the wearer.
+  `neighbor` gives the row in 143a/5, role, start relative to row 7, span in seconds and distance to row 7.
+  `vs-return` compares the peak estimate with the interval bounds. Use the larger of the two lower bounds.
+
+Separate implementations checked the selected calls and scores on the same recordings.
+We did not move marks by ear. We kept the original labels even where the waveform check failed.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
