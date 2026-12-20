@@ -29,6 +29,10 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @vezmenov · [#82](https://github.com/DenisSergeevitch/whales2human/pull/82) | [T-82](theories/failed/later-repertoire.md) | Reuse [S01](#s01-dominica-dialogues) from W04 with [S82R](#s82r-recording-identifiers) to identify companions and forecast the next observed date, keys 1–4930. |
 | 2026-12-20 | @vezmenov · [#87](https://github.com/DenisSergeevitch/whales2human/pull/87) | [T02](theories/current/close-lead.md) | Reuse [S09](#s09-whalesonic) from F01 for synchronized peaks, station tracks and local lags. Match [S87M](#s87m-norway-annotations) WAV and human boxes to the original December file. |
 | 2026-12-20 | @vezmenov · [#95](https://github.com/DenisSergeevitch/whales2human/pull/95) | [T-95](theories/failed/shared-foraging.md) | Reuse [S23](#s23-norway-sonar-states) from [#89](https://github.com/DenisSergeevitch/whales2human/pull/89), fit on nine other tags, align three simultaneous tags with [S95T](#s95t-norway-deployment-clocks) and forecast terminal buzz indicators. |
+| 2026-12-20 | @sliday · [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/failed/fast-departure.md), [W02](discoveries/dive.md#hold-earlier-movement-fixed) | We reused [S01](#s01-dominica-dialogues) roles, gaps and times with [S06](#s06-depth-and-posture) pressure from 12 launch tags and 11 additional files. We compared [S22](#s22-retagged-dominica-codas) openings and repeated W02 within descent classes. We used the [S12](#s12-autoresearch) research loop. |
+| 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01](theories/current/dive-visibility.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) marks with [S06](#s06-depth-and-posture) pressure across 23 files. We matched depth and compared tags. We checked the S06 inventory and the [S07](#s07-wham-clips) card for continuous audio. We used [S12](#s12-autoresearch). |
+| 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01 timing](theories/failed/descent-phase.md), [T01 context](theories/failed/caller-context.md) | We reused [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas) starts, gaps and roles with [S06](#s06-depth-and-posture) pressure. We compared minutes on 23 tags and tested forecasts and prior movement on 20. We used the [S12](#s12-autoresearch) method. |
+| 2026-12-20 | @sliday · Local follow-up to [#94](https://github.com/DenisSergeevitch/whales2human/pull/94) | [T01 identity](theories/failed/caller-identification.md), [T01 paired voices](theories/current/paired-voices.md) | We used earlier [S01](#s01-dominica-dialogues) labels and five-click gaps to build caller profiles. We tested on [S22](#s22-retagged-dominica-codas) tag labels. We compared both tables during [S06](#s06-depth-and-posture) departures. We used the [S12](#s12-autoresearch) method. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -39,6 +43,16 @@ For a new entry use the date, owner, linked PR number, experiment ID, linked sou
 - [sperm-whale-dialogues.csv](https://raw.githubusercontent.com/Project-CETI/sw-combinatoriality/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/sperm-whale-dialogues.csv) supplies timing, deployment and local role labels. SHA-256 `1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2`.
 - [DominicaCodas.csv](https://github.com/Project-CETI/sw-combinatoriality/blob/7228c8eed2cc27ddd23b74c51aeccec9d762389e/data/DominicaCodas.csv) supplies the older 2005–2012 subset in W04. SHA-256 `53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45`.
 - The paper carries CC BY 4.0. We found no standalone license in this code repository at that revision. We link to its files and do not bundle them. The replay scripts use the seven development dates in [the methods](experiments/README.md#which-recordings-count). F04 preserves the original one-time score on six later dates.
+
+For [T01 caller identification](theories/failed/caller-identification.md), we used dates through 2012 in the same catalogue.
+We used the unit, IDN, click count, call type and four intervals.
+All eligible labelled calls came from 2005–2010.
+Shane Gero, Hal Whitehead and Luke Rendell describe the earlier fieldwork and attribution in
+[Individual, unit and vocal clan level identity cues in sperm whale codas](https://doi.org/10.1098/rsos.150372),
+*Royal Society Open Science* (2016). See their [methods and results](https://pmc.ncbi.nlm.nih.gov/articles/PMC4736920/).
+We used the paper for the attribution method and type comparisons. We used the versioned S01 table for all earlier calculations.
+We could not verify row equivalence with the [original Dryad workbook](https://doi.org/10.5061/dryad.ck4h0).
+We treated the two sources as overlapping.
 
 ## S02 Pacific codas
 
@@ -77,6 +91,8 @@ The [W03 array test](theories/failed/vertical-order.md) uses the same team's sep
 ## S07 WhAM clips
 
 **Orr Paradise, Pranav Muralikrishnan, Liangyuan Chen, Hugo Flores García, Bryan Pardo, Roee Diamant, David F. Gruber, Shane Gero and Shafi Goldwasser**. [WhAM](https://arxiv.org/abs/2512.02206), NeurIPS 2025. Audio collected by the [Dominica Sperm Whale Project](https://www.thespermwhaleproject.org/). [DSWP dataset](https://huggingface.co/datasets/orrp/DSWP), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). W04 uses our reassignment of a quieter, overlapping series in stereo clip `1301.wav`. No sound is redistributed.
+
+For [T01](theories/current/dive-visibility.md), we checked the [DSWP card at revision a2e5d6d](https://huggingface.co/datasets/orrp/DSWP/blob/a2e5d6dd02fc60343e1288c33314e14e8b7aa5be/README.md). We found no deployment and time keys to connect the clips to the target minutes.
 
 ## S08 Hawaiian array
 
@@ -186,6 +202,26 @@ attachment times for 199a, b and c in Table 1, the description
 of focal click detection and the visual observation limits. No
 separate open article license assumed. Only derived summaries
 and original timing and forecast code are included.
+
+## S22 Retagged Dominica codas
+
+S22 and [S19A](#s19a-retagged-deployment) refer to the same file. We keep both paths for the original analyses.
+
+Maor Assayag, Shane Gero, Orr Paradise and Roee Diamant,
+[Exploring statistical relations between coda sequences of Dominica sperm whale pairs](https://doi.org/10.1080/09524622.2026.2684665),
+*Bioacoustics* (2026). The Dominica Sperm Whale Project collected the
+recordings. We used the authors' [2014–2016 table](https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/dswp-2014-2016-retagged-maor-2025.csv)
+at revision `aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93`.
+SHA-256 `17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856`.
+
+We compared tag, onset, focal status, click count and four gaps with S01.
+We used S22 alone for `sw103a`. We kept the two `sw133a` clocks apart.
+See the related [role audit](https://github.com/DenisSergeevitch/whales2human/pull/71)
+and [annotation replay](https://github.com/DenisSergeevitch/whales2human/pull/78).
+The [license file](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/LICENSE)
+contains Apache 2.0. The authors mention MIT in the
+[README](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/README.md).
+Separate table terms remain unclear. We share our classifications and source locators only.
 
 ## Adding credit
 

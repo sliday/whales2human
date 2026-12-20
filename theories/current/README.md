@@ -4,7 +4,7 @@ These are open questions. Each page proposes a test. No result has been counted 
 
 | Track | What a new contributor could bring |
 | --- | --- |
-| [T01 · Dive intentions](dive-intention.md) | A new encounter with an identifiable listener and earlier movement. This is the priority. |
+| [T01 · Dive intentions](dive-intention.md) | A new encounter with an identifiable listener and earlier movement. Compare [paired voices](paired-voices.md) and [detection on descent and ascent](dive-visibility.md) with continuous audio. |
 | [T02 · Shared rhythm](shared-rhythm.md) | A timing prediction that works before the second voice enters. Check the [two-buoy test](array-pace.md) with independent locations. Check [near arrivals](pacific-arrival.md) on assigned pairs. Check [quick second clicks](paired-opening.md) independently. Check the [level test](bottom-pressure.md) with independent pulse labels. Check [short leads](close-lead.md) with known source locations. |
 | [T03 · Endings](endings.md) | Independent boundaries for a call, preferably from another recording team. |
 | [T-37 · Entry and movement](entry-motion.md) | Independent clocks, movement and background noise at the start of a wearer series. |

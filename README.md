@@ -32,7 +32,7 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 | What we heard | What the evidence supports |
 | --- | --- |
 | [A slowdown near the end](discoveries/closing.md) | In fast sequences, a long gap from click nine onward often leaves at most two more clicks. The forecast worked in **154 of 162** Caribbean cases and **268 of 285** in the main Pacific sample. Counting alone explains part of that success. |
-| [Five clicks and a long dive](discoveries/dive.md) | After a fast opening, the tagged caller stayed below the top 10 m for at least 20 minutes on **19 of 20** trips. After a slower one, it did so on **2 of 25**. Earlier swimming speed predicted the outcome just as well. |
+| [Five clicks and a long dive](discoveries/dive.md) | After fast openings, the presumed caller stayed below 10 m for at least 20 minutes on **19 of 20** trips. After slower openings it did so on **2 of 25**. Earlier speed and speed plus sound each scored **43/45** across held-out dates. We found a fast call in the minute before [1 of 87 departures](theories/failed/fast-departure.md). |
 | [Two voices change together](discoveries/paired-starts.md) | On two dates the later voice started a new rhythm **before the earlier voice's second click** reached the recorder. That rules out one simple explanation for how they coordinated, subject to the sound paths being direct. |
 | [A clue in the fourth click](discoveries/fourth-click.md) | After two long gaps, a sharper acceleration often led to a longer call. In matched Caribbean examples **48 of 99** reached seven clicks, against **12 expected** from similar openings. The Pacific comparison was much weaker. |
 
@@ -41,6 +41,8 @@ Our first goal is to find a sound that predicts **what a second whale does next*
 *Reviewed 2026-12-20 in [#95](https://github.com/DenisSergeevitch/whales2human/pull/95). No discovery changed. Recent [feeding buzzes on two tags](theories/failed/shared-foraging.md) did not improve the third whale’s forecast. The [listener result](theories/failed/fast-listener.md) in [PR #1](https://github.com/DenisSergeevitch/whales2human/pull/1) stands. The [overlap result](theories/failed/overlap.md) in [PR #11](https://github.com/DenisSergeevitch/whales2human/pull/11) is unchanged.*
 
 *Reviewed 2026-12-20 in [PR #88](https://github.com/DenisSergeevitch/whales2human/pull/88). The [third-click test](theories/failed/third-click.md) leaves the four [launch findings](LOG.md#launch) unchanged.*
+
+*On 2026-12-20 @sliday qualified [W02](discoveries/dive.md#hold-earlier-movement-fixed) in [#94](https://github.com/DenisSergeevitch/whales2human/pull/94). See the [combined results](experiments/combined-findings.md) and [requirements for translation](theories/current/dive-intention.md#evidence-for-translation).*
 
 ## How to join the research
 

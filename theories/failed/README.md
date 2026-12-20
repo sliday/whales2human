@@ -14,5 +14,9 @@ A failed prediction rules out a particular explanation under particular conditio
 | [W03 · Similar waves establish a direct path](vertical-order.md) | A high-correlation match exceeded the full array travel time. | Screen assignments against physical bounds before scoring responses. |
 | [T-82 · Today’s companion predicts later rhythm](later-repertoire.md) | The early advantage reversed, even in the same unit. | Check repeated short lags against both animals’ histories. |
 | [T-95 · Other whales’ recent feeding buzzes improve a forecast](shared-foraging.md) | Error increased on two of three recipients and overall. | Independent tag clocks and a full minute between donor data and target. |
+| [T01 · A fast opening warns of most departures](fast-departure.md) | We found a fast mark in the minute before 1/87 exits and after 16/87. | Check continuous audio and earlier movement. |
+| [T01 · Fast openings cluster in the first minute](descent-phase.md) | We found 14 fast first minutes and 18 fast second minutes on 81 descents. | Count how often tempo changes a prediction beyond any call. |
+| [T01 · A fast opening identifies rapid descent](caller-context.md) | Seven of 18 fast openings gave false alarms in the main sample. | Compare similar complete calls in different situations. |
+| [T01 · Timing reliably identifies the caller](caller-identification.md) | With a full list of familiar candidates, four gaps scored 71/368 against 81.93 expected. | Keep the two-candidate result separate. Count false identifications of unfamiliar callers. |
 
 [Live questions](../current/) · [Experiment log](../../LOG.md) · [Source credits](../../SOURCES.md)

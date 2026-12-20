@@ -30,4 +30,35 @@ These are the trips a critic should examine first. A large raw association leave
 
 The half-second rule and the 20-minute horizon were specified after earlier explorations of these dates. The longest short trip had 13.43 minutes remaining and the shortest long trip 36.44 minutes. A wide range of cutoffs would separate them. There is no basis for a precise time message. Repeated tags may capture the same exchange, and a tag label can misidentify the caller.
 
+## Hold earlier movement fixed
+
+We reconstructed all 45 decisions from the source files. In an exploratory
+[second comparison](../experiments/dive_conditional.py), we exchanged fast
+labels within each tag **and** prior descent class. Expected sound hits
+rose from 26.24 to **40.80**. Of 80 possible assignments, 32 gave the
+observed 42 hits and 48 gave 40.
+
+Only five trips on one tag could change that score. On `sw061b`, rows
+232, 459, 514, 800 and 942 fell below the speed threshold. Two openings
+were fast. Only row 232 preceded a long absence. Four of ten ways to
+place the two fast labels include that trip. The comparison assumes
+exchangeable trips within each group. It leaves continuous speed and
+shared activity unresolved.
+
+Even with all outcomes visible, the best of 16 binary rules on the two
+flags scored 44 against 43 for descent. Removing March 31 erased the gain.
+We fitted cell majorities on six dates and tested on the seventh in turn.
+Both methods scored 43/45. Movement missed rows 232 and 2472.
+The joint rule missed 514 and 2472.
+
+With equal weight per date, the joint probability forecast reduced mean
+squared error from 0.03190 to 0.01761. The same 32 assignments matched
+that improvement. Removing rows 2100 and 2152 after the
+[voice challenge](https://github.com/DenisSergeevitch/whales2human/pull/71)
+left both methods at 41/43 and the same 32/80 comparison.
+
+We cannot separate an added effect of sound from prior descent with
+these two flags. The [departure check](../theories/failed/fast-departure.md)
+starts from all qualifying trips on these tags, including those without a call.
+
 [Sharma et al. dialogue records](../SOURCES.md#s01-dominica-dialogues) · [Jacobs et al. sensor data](../SOURCES.md#s06-depth-and-posture) · [The posture counterexample](../theories/failed/descent-command.md) · [How to test for a listener response](../theories/current/dive-intention.md)
