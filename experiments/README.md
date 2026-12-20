@@ -667,6 +667,50 @@ in seconds, baseline and updated quick probabilities, and Brier
 saving. Audio rows give recording, row pair, minimum within-series
 and maximum between-series correlations. Remote sheets have no header.
 
+## Late returns
+
+[Plan](late-return-plan.md) · [analysis](late_return.py) · [date scores and counterexamples](../theories/failed/late-return.md)
+
+Set `D` outside the checkout. Use the [dive environment](#dive-forecasts) with NumPy and SciPy.
+We used Python 3.12.11, NumPy 2.4.6 and SciPy 1.15.3.
+Download the [S19A annotations](../SOURCES.md#s19a-retagged-deployment) into that directory.
+
+```sh
+mkdir -p "$D/S06"
+f=dswp-2014-2016-retagged-maor-2025.csv
+curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$f" -o "$D/$f"
+```
+
+Put these original [S06 version 2](../SOURCES.md#s06-depth-and-posture) files under `$D/S06`.
+Use names like `sw14_106aprh10.mat`. The last tag uses `sw16_134aprh13.mat`.
+
+- Development uses 14_106a, 14_114b, 14_119b, 15_061b, 15_078a, 15_085a and 15_090a.
+- The later check adds 15_091a, 15_097a, 15_100b, 16_103a, 16_115b, 16_133a and 16_134a.
+
+Run the first command for development. Use the second for the complete replay.
+
+```sh
+.venv/bin/python -I experiments/late_return.py "$D"
+.venv/bin/python -I experiments/late_return.py "$D" --details --later
+```
+
+We check [launch](inputs.sha256), [table](paired-opening.sha256) and [additional](late-return.sha256) checksums.
+Expect 460 development returns, 79 cues and mean savings of −.00593722.
+Expect 106 later returns, seven cues and −.00056074.
+We found reciprocal triples at rows 3607–3609 and 2687–2689.
+The two samples have one tag per date. We use companion tags for checks.
+
+For `case` lines read set, tag, previous B, current B, last A and next B rows.
+Count the header as row one. Zero for A means no marked cue.
+Then read seconds from projected beat, delay and pulse flags, baseline probability and updated probability.
+For `unknown`, the last number gives the baseline probability. Zero for the target means no return within the horizon.
+The pulse score uses the original denominator and raises odds only for cues that pass the retrospective check.
+In `clock` lines A means nonwearer, B means wearer, and a dash marks an unresolved match on that recorder.
+In `pulse` lines read tag, row, pulse estimate in ms, reference count, reference median and status.
+
+We checked 566 predictions, 144 unscored decisions and 25 clock comparisons against separate calculations.
+These checks use the same recordings. We made no manual timing adjustments.
+
 ## Contributions
 
 When reporting a discrepancy, give the source release, command, environment, observed value and comparison. Include the failing case in your PR. Preserve the public launch result when proposing a correction and link the two records in [LOG.md](../LOG.md).
