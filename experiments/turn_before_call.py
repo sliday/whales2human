@@ -183,6 +183,59 @@ def predict(x, y, groups):
     return p
 
 
+def recent_credit(counts, ages):
+    observed = np.where(counts > 0, ages, np.inf)
+    return (observed[:, 0] < observed[:, 1]) + 0.5*(observed[:, 0] == observed[:, 1])
+
+
+def curve(d, p, y, weight, test):
+    """Pool adjacent blocks until the fitted response to absolute contrast is monotone."""
+    scale = np.sign(d)*p*(1-p)
+    x, group = np.unique(abs(d), return_inverse=True)
+    numerator = np.bincount(group, weights=weight*scale*(y-p))
+    denominator = np.bincount(group, weights=weight*scale**2)
+    blocks = []
+    for level, n, z in zip(x, numerator, denominator):
+        if not z:
+            continue
+        while blocks and blocks[-1][1]*z > n*blocks[-1][2]:
+            level, add_n, add_z = blocks.pop()
+            n += add_n
+            z += add_z
+        blocks.append((level, n, z))
+    edges = [level for level, _, _ in blocks]
+    fitted = np.clip([0.] + [n/z for _, n, z in blocks], 0, 1)
+    return fitted[np.searchsorted(edges, abs(test), side="right")]
+
+
+def share_check(label, share, y, groups, days, delta, old, weight):
+    scale = share*(1-share)
+    step = scale*delta
+    linear = weight @ ((y-share)*step)
+    square = weight @ step**2
+    best = np.clip(linear/square, 0, 1) if square else 0
+    optimum = curve(delta, share, y, weight, delta)
+    held = np.empty_like(share)
+    for group in np.unique(groups):
+        test = groups == group
+        held[test] = curve(delta[~test], share[~test], y[~test], weight[~test], delta[test])
+    update = share+0.5*step
+    predictions = np.column_stack((share, update, share-0.5*step, share+0.5*scale*old,
+                                   share+best*step, share+np.sign(delta)*scale*optimum,
+                                   share+np.sign(delta)*scale*held))
+    errors = (predictions-y[:, None])**2
+    loss = weight @ errors
+    print("share check", label, len(y), "Brier", *loss, "best weight", best,
+          "percent fixed, ceiling, held", *(100*(loss[0]-loss[[1, 5, 6]])/loss[0]))
+    if label == "primary":
+        for field in (days, groups):
+            for name in np.unique(field):
+                mask = field == name
+                print("share breakdown", name, *np.average(errors[mask], weights=weight[mask], axis=0))
+        for name, mask in (("tied", share == 0.5), ("switched", (share-0.5)*(update-0.5) < 0)):
+            print(name, mask.sum(), "right prediction count", ((update[mask]-0.5)*(y[mask]-0.5) > 0).sum())
+
+
 def score(label, rows, details=False, by_date=False):
     days = np.array([e.day for e in rows])
     groups = days if by_date else np.array([e.group for e in rows])
@@ -196,7 +249,7 @@ def score(label, rows, details=False, by_date=False):
     np.testing.assert_allclose(p, 1-predict(-contrast, 1-y, groups), atol=1e-12)
     counts = x[:, :, 1]
     share = (counts[:, 0]+1)/(counts.sum(axis=1)+2)
-    recent = 0.5-0.5*np.sign(contrast[:, 2])
+    recent = recent_credit(counts, x[:, :, 2])
     turns = np.array([e.turns for e in rows])
     q = turns/(10+turns)
     delta, old = (q[:, 1]-q[:, 0]).T
@@ -213,11 +266,14 @@ def score(label, rows, details=False, by_date=False):
     ceiling = 2*best*linear-best**2*quadratic
     print(label, len(rows), "Brier", *(weight @ errors), "saving", weight @ gain,
           "percent", 100*(weight @ gain)/base, "best weight", best, "best percent", 100*ceiling/base)
+    if not by_date:
+        share_check(label, share, y, groups, days, delta, old, weight)
     if label != "primary":
         return
     for m in masks:
         times = [r.time for r in rows if r.day == days[m][0]]
-        print("date", days[m][0], m.sum(), "left", int(y[m].sum()), "adjacent overlaps", sum(np.diff(times) < NS),
+        print("date", days[m][0], m.sum(), "left", int(y[m].sum()), "adjacent under 1 s", sum(np.diff(times) < NS),
+              "adjacent under 1.4 s", sum(np.diff(times) < 14*STEP),
               "Brier", *errors[m].mean(axis=0), "saving", gain[m].mean())
     print("wins losses ties", (gain > 0).sum(), (gain < 0).sum(), (gain == 0).sum())
     for i, row in enumerate(rows):
@@ -237,6 +293,7 @@ def score(label, rows, details=False, by_date=False):
 def main(root, details):
     rows = events(root)
     print("Brier order: half, share, recent, baseline, partner, self, earlier")
+    print("Share order: share, partner, self, earlier, best weight, fitted curve, held curve")
     score("primary", rows, details)
     for day, *_ in PAIRS:
         score("omit "+day, [e for e in rows if e.day != day])
@@ -248,6 +305,12 @@ def main(root, details):
         if not apart or e.day != apart[-1].day or e.time-apart[-1].time >= 6*NS:
             apart.append(e)
     score("six seconds", apart)
+    table = calls(root / "S01/sperm-whale-dialogues.csv")
+    history_disputes = defaultdict(list)
+    for day, left, right, offset, _ in PAIRS:
+        for tag, lag in ((left, 0), (right, offset)):
+            history_disputes[day].extend(c.start-lag for c in table[tag] if c.wearer and disputed(c, table))
+    score("clean history", [e for e in rows if not any(e.time-30*NS <= t < e.time for t in history_disputes[e.day])])
     score("date holdout", rows, by_date=True)
 
 

@@ -108,3 +108,24 @@ We keep the first decision. We now use the share as p in a sensitivity analysis 
 
 Report both the direct scores and the limit of this family of updates.
 Do not tune a response to this sample or promote the earlier turn to an announcement.
+
+## Can turn size break a tie in recent activity?
+
+We set the share check in `f74cb047`. We saw 15 correct credits among 18 ties.
+The fixed adjustment never changed a strict majority. The flexible fit reduced error by 5.61% on these same examples.
+On the other group it raised error by 10.21%. We know all aggregate controls and the participant counts.
+The tie check is post hoc. We do not change the original verdict.
+
+For each exact tie in 30-second wearer counts, choose the tag with smaller T. Give half credit for equal turns.
+Show the S01 rows, date, actual side, counts, both turns and correctness. Split zero histories from equal positive counts.
+Compare smaller turns five seconds earlier, smaller mean turns in the earlier five seconds and the more recent wearer.
+Report each date, group, full matches, clear intervals, lower pitch, clean histories and first eligible tie per run.
+Define a new run at a gap over 60 seconds between consecutive eligible decisions, not just ties.
+
+Count the best constant side for each date with hindsight.
+Rotate the smaller-turn predictions over the tied calls in chronological order within each date.
+Enumerate the product of offsets, including identity. Count rotations matching or beating the observed total.
+Also check the same rule with the final turn ending 1, 2, 3, 4 and 5 seconds earlier.
+Keep the targets and ties fixed. If a delayed measurement matches the score or one group fails to beat half, timing lacks support.
+Do not treat a clock-specific win on this subset as replication.
+Stop after this challenge. A new test requires new observations.
