@@ -77,3 +77,11 @@ With equal click counts it became −0.03199 on 60 of 67 returns. We keep the or
    Show which recordings contribute the six possible direct flips. Report the two S19A flips by row.
 3. Link dates that share a named S19A wearer on our chosen tags. Repeat the date sign calculation with shared signs.
    These checks use outcomes we already saw. They cannot establish a semantic or causal claim.
+
+## A simpler bound after the assignment check
+
+We found a maximum S19A gain of 0.01624, or 0.01671 with reuse against the remaining menu.
+The independent check also bounded the result against the least favorable comparison for the actual lengths.
+For a short certificate, allow both sides to choose any entry from each fixed menu, including the original.
+Sum the largest minus smallest score for each row and average by date. This bounds any contrast on the fixed menus.
+Report how many rows move one step or two on each date. Keep the outcome and the first cutoffs.

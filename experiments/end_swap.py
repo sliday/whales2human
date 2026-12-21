@@ -59,7 +59,7 @@ def ns(value):
     return round(Decimal(str(value or 0)) * NS)
 
 
-def read(root, source):
+def read(root, source, names=None):
     def checked(key, path):
         if hashlib.sha256(path.read_bytes()).hexdigest() != hashes[key]:
             raise ValueError(f"Unexpected data for {key}")
@@ -75,6 +75,8 @@ def read(root, source):
             for i, r in enumerate(csv.DictReader(stream), 2):
                 tag = r["Tag"]
                 day = datetime.strptime(r["Date"][-4:]+tag[2:5], "%Y%j").date().isoformat()
+                if names is not None and names.setdefault(tag, r["Name"]) != r["Name"]:
+                    raise ValueError(f"Inconsistent name for {tag}")
                 gaps = tuple(ns(r.get(f"ICI{k}")) for k in range(1, int(r["nClicks"])))
                 role = {"": 0, "0.0": int(r["Whale"]), "1.0": 1}[r["Focal"]]
                 yield Call(day, tag, r["REC"], r["Bout"], i, ns(r["TsTo"]), ns(r["Duration"]), gaps, role)
@@ -182,21 +184,82 @@ def exchange(rows, mode="main"):
             donors[b].append(a)
     return donors
 
-def extrema(donors):
-    # Optimize each quantity separately, with one copy of each observed length.
+
+def matrices(donors):
     groups = defaultdict(list)
     for r in donors:
         c = r.cue
         groups[c.day, c.tag, c.rec, c.bout, c.role].append(r)
-    totals = np.zeros(4, dtype=int)
     for rows in groups.values():
         legal = np.array([[a == b or b in donors[a] for b in rows] for a in rows])
         score = np.array([[a.score(b.cue.duration) for b in rows] for a in rows])
+        yield rows, legal, score
+
+
+def extrema(donors):
+    # Optimize each quantity separately, with one copy of each observed length.
+    totals = np.zeros(4, dtype=int)
+    for rows, legal, score in matrices(donors):
         change = abs(score - score.diagonal()[:, None])
         for k, cost in enumerate((score, -score, -(change > 0).astype(int), -(change == 2).astype(int))):
             i, j = linear_sum_assignment(np.where(legal, cost, np.inf))
             totals[k] += cost[i, j].sum() * (1 if k == 0 else -1)
     return tuple(map(int, totals))
+
+
+def bounds(donors):
+    # Hold the menus fixed. Replacing a row's choice returns its old duration to its alternatives.
+    n = Counter(r.cue.day for r in donors)
+    totals = np.zeros(4)
+    for rows, legal, score in matrices(donors):
+        size = legal.sum(axis=1, keepdims=True)
+        other = ((score * legal).sum(axis=1, keepdims=True) - score) / (size - 1)
+        gain = score - other
+        weight = 1 / (len(n) * n[rows[0].cue.day])
+        for k, cost in enumerate((score, -score, -gain)):
+            i, j = linear_sum_assignment(np.where(legal, cost, np.inf))
+            totals[k] += weight * cost[i, j].sum() * (1 if k == 0 else -1)
+        totals[3] += weight * np.where(legal, gain, -np.inf).max(axis=1).sum()
+    return totals
+
+
+def average(gains):
+    days = defaultdict(list)
+    for r, gain in gains.items():
+        days[r.cue.day].append(gain)
+    return mean(mean(v) for v in days.values())
+
+
+def sign_count(gains):
+    tail = sum(sum(g*s for g, s in zip(gains, signs)) >= sum(gains)-1e-12
+               for signs in product([-1, 1], repeat=len(gains)))
+    return tail, 2**len(gains)
+
+
+def followup(rows, source, names):
+    donors = exchange(rows)
+    gains = {a: a.score(a.cue.duration) - mean(a.score(b.cue.duration) for b in ds)
+             for a, ds in donors.items()}
+    same = exchange(rows, "clicks")
+    print("score range, best gain with and without reuse", *bounds(donors))
+    print("unrestricted on equal-count rows", len(same), average({a: gains[a] for a in same}))
+    if source == "S19A":
+        # One tag per day. Preserve the date weights when two dates share a name.
+        days = defaultdict(list)
+        for a, gain in gains.items():
+            days[a.cue.tag].append(gain)
+        blocks = defaultdict(float)
+        for tag, values in days.items():
+            blocks[names[tag]] += mean(values)
+        print("wearer signs", *sign_count(list(blocks.values())))
+    else:
+        for rec in sorted({a.cue.rec for a in donors}):
+            print("omit sheet", rec, average({a: g for a, g in gains.items() if a.cue.rec != rec}))
+    for r, ds in donors.items():
+        actual = r.score(r.cue.duration)
+        flips = [b.cue.row for b in ds if actual and r.score(b.cue.duration) == -actual]
+        if flips:
+            print("cross", r.cue.rec, r.cue.row, actual, sorted(flips))
 
 
 def analyze(rows, mode="main", details=False):
@@ -231,9 +294,7 @@ def analyze(rows, mode="main", details=False):
     print("totals", *np.sum([e for entries in dates.values() for e in entries], axis=0))
     print("date means", *np.mean([np.mean(e, axis=0) for e in dates.values()], axis=0))
     print("assignment", *extrema(donors))
-    tail = sum(sum(g*s for g, s in zip(gains, signs)) >= sum(gains)-1e-12
-               for signs in product([-1, 1], repeat=len(gains)))
-    print("signs", tail, "of", 2**len(gains))
+    print("signs", *sign_count(gains))
     if len(gains) > 1:
         for i, d in enumerate(sorted(dates)):
             print("omit date", d, mean(gains[:i]+gains[i+1:]))
@@ -242,9 +303,11 @@ def analyze(rows, mode="main", details=False):
 def main(root, details):
     for source in ("S19A", "S04"):
         print("source", source)
-        rows = gaps(list(read(root, source)))
+        names = {}
+        rows = gaps(list(read(root, source, names)))
         for mode in ("main", "age", "clicks", "single", "omit"):
             analyze(rows, mode, details)
+        followup(rows, source, names)
 
 
 if __name__ == "__main__":
