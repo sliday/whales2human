@@ -143,8 +143,8 @@ adult-to-calf matches give calf time minus adult time −109.238 s.
 The uncorrected rule gives −7,555.5735 s and one shallow exclusion.
 
 Of 31 prospective calls three conflict, one is shallow and 24
-are later. All three eligible openings come from 133a. The 12.5 Hz
-calf file lacks pitch, so only pressure could be used. The required
+are later. All three eligible openings come from 133a. We [verified pitch](../failed/within-tag-turn.md#pitch-correction)
+in the 12.5 Hz calf file on 21 December 2026. The required
 1,205 s follow-up excludes the final uninterrupted shallow interval
 as in #325. Usable calf coverage ends at file second 16,785.76.
 

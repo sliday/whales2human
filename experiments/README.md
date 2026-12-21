@@ -732,6 +732,47 @@ python3 -m venv "$D/overlap-env"
 
 [Plan and checks](overlap-plan.md). Expect 38 tagged pairs, 24 complete (12 vs 12 breaks) and 382 birth pairs, 181 complete (120 vs 125). Each `pair` line gives date, recording, recipient row, click number, entrant row, reference row, entrant lead in ms, exposed and reference outcomes, then the earlier check if possible. Rows include the header. One means a break. `end` and `conflict` are unknown. A separate local recount using full timestamp arrays and a direct match search agreed on all 420 pairs and their outcomes. No manual matching required.
 
+## Within-tag turns
+
+Use the [S01 CSV](#start-with-one-file) and keep `D` set.
+Place these 13 files from [Jacobs et al. v2](../SOURCES.md#s06-depth-and-posture) in `$D/S06`.
+
+```text
+sw14_106aprh10.mat  sw14_106bprh10.mat  sw14_114bprh10.mat
+sw15_061bprh10.mat  sw15_085aprh10.mat  sw15_097aprh10.mat
+sw15_100aprh10.mat  sw15_100bprh10.mat  sw16_103aprh10.mat
+sw16_115bprh10.mat  sw16_133aprh10.mat  sw16_133bprh13.mat
+sw16_134aprh13.mat
+```
+
+Keep the [S19A table](../SOURCES.md#s19a-retagged-deployment) under `$D/S22` for compatibility with the earlier analysis.
+We checked all 15 inputs against [inputs.sha256](inputs.sha256) and [recipient-pace.sha256](recipient-pace.sha256), with the `retagged/` entry for S19A.
+We used Python 3.12.11. Run from the repository root.
+
+```sh
+python3.12 -m venv "$D/turn-env"
+P="$D/turn-env/bin/python"
+"$P" -m pip install numpy==2.4.6 scipy==1.15.3
+mkdir -p "$D/S22"
+F=dswp-2014-2016-retagged-maor-2025.csv
+test -f "$D/S22/$F" || curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$F" -o "$D/S22/$F"
+"$P" -IB experiments/test_within_tag_turn.py
+"$P" -IB experiments/within_tag_turn.py "$D" > "$D/within-tag-turn.txt"
+awk '$1 != "pair" || $NF == 0' "$D/within-tag-turn.txt"
+```
+
+Expect seven tests and 888 eligible openings. We scored 52 of 121 pairs, or 36.38% by date.
+The last command shows summaries and all 69 misses.
+Read each `pair` line in wearer then other order within each field.
+We give the date, tag, S01 rows, S19A rows, two prior counts per opening and both final turns.
+The last seven values are six differences (other minus wearer at lags zero through five) and the score.
+Count each CSV header as row one.
+
+The [plan](within-tag-turn-plan.md) includes the later check across six times.
+Expect 56/64 for the original comparison and 12/16 for the later check.
+See the [report](../theories/failed/within-tag-turn.md) and the separate [calf stay replay](#calf-stay) for the pitch correction.
+No manual matching is necessary.
+
 ## Paired orientation
 
 For [T-90](../theories/failed/alignment.md), start with the [S01 CSV](#start-with-one-file)

@@ -30,6 +30,7 @@ class Mark(NamedTuple):
     end: int
     gaps: tuple
     wearer: bool | None
+    name: str = ""
 
 
 class Opening(NamedTuple):
@@ -62,7 +63,8 @@ def read_marks(path, retagged=False):
                 start -= 7446335500000
             gaps = tuple(ns(row.get(f"ICI{k}")) for k in range(1, int(row["nClicks"])))
             wearer = {"0.0": False, "1.0": True}.get(row["Focal"]) if retagged else row["Whale"] == "1"
-            table[tag].append(Mark(i, tag, row["REC"], start, start+ns(row["Duration"]), gaps, wearer))
+            table[tag].append(Mark(i, tag, row["REC"], start, start+ns(row["Duration"]), gaps, wearer,
+                                   row.get("Name", "")))
     return table
 
 
@@ -121,7 +123,7 @@ def select(primary, secondary, tag, valid, step):
         prior = [c for c in a if c.start < t]
         counts = tuple(sum(c.wearer == role and c.start >= t-30*NS for c in prior) for role in (True, False))
         clear = all(c.end <= t-300*MS for c in prior)
-        kept.append(Opening(m, n.row, t, counts, m.rec == n.rec, clear))
+        kept.append(Opening(m._replace(name=n.name), n.row, t, counts, m.rec == n.rec, clear))
     print("selection", tag, len(a), dict(cuts), "kept", len(kept), "wearer", sum(e.mark.wearer for e in kept))
     return kept
 
@@ -206,6 +208,24 @@ def pairs(root):
     return result
 
 
+def time_check(rows, unique, by_day):
+    # Keep a date intact even if it connects two different repeat wearers.
+    dates = defaultdict(set)
+    for r in rows:
+        dates[r.wearer.mark.name].add(r.day)
+    groups = []
+    for group in dates.values():
+        joined = group.union(*(g for g in groups if g & group))
+        groups = [g for g in groups if not g & group] + [joined]
+    blocks = [next(i for i, g in enumerate(groups) if d in g) for d in unique]
+    centered = by_day[:, :6] - .5
+    observed = abs(centered.mean(axis=0)).max()
+    maxima = [abs(np.array(signs)[blocks] @ centered / len(unique)).max()
+              for signs in product([-1, 1], repeat=len(groups))]
+    print("wearer groups", *map(sorted, groups))
+    print("largest deviation", observed, "as large", sum(m >= observed-1e-12 for m in maxima), "of", len(maxima))
+
+
 def summary(label, rows):
     if not rows:
         print(label, "no pairs")
@@ -222,6 +242,8 @@ def summary(label, rows):
     unique = np.unique(days)
     by_day = np.array([hit[days == d].mean(axis=0) for d in unique])
     print(label, len(rows), "dates", len(unique), "hits", hit[:, 0].sum(), "balanced", *by_day.mean(axis=0))
+    if label in ("primary", "without 061b", "no overlap"):
+        print("pooled hits", *hit[:, :6].sum(axis=0))
     if label != "primary":
         return
     rec = np.array([r.wearer.mark.rec for r in rows])
@@ -243,10 +265,15 @@ def summary(label, rows):
         a, b = r.wearer, r.other
         print("pair", r.day, a.mark.tag, a.mark.row, b.mark.row, a.other_row, b.other_row,
               *a.counts, *b.counts, *r.turns[:, 0], *diff[i], hit[i, 0])
-        times[a.mark.tag].extend([a.issue, b.issue])
+        times[a.mark.tag].extend([(a.issue, i), (b.issue, i)])
     # On a half-second grid, both sample rates overlap only at separations of 0, 0.5 or 1 s.
-    overlaps = sum(abs(x-y) <= NS for starts in times.values() for i, x in enumerate(starts) for y in starts[:i])
-    print("overlapping windows", overlaps)
+    overlaps = [(i, j) for starts in times.values() for k, (x, i) in enumerate(starts)
+                for y, j in starts[:k] if abs(x-y) <= NS]
+    omitted = {i for link in overlaps for i in link}
+    print("overlapping windows", len(overlaps), "pairs involved", len(omitted))
+    time_check(rows, unique, by_day)
+    summary("without 061b", [r for r in rows if r.wearer.mark.tag != "sw061b"])
+    summary("no overlap", [r for i, r in enumerate(rows) if i not in omitted])
 
 
 def main(root):

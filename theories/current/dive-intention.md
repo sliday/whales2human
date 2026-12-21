@@ -20,6 +20,9 @@ A [20-minute stay check](calf-stay.md) found the potential recipients
 already 589 and 890 m deep in both cases where tempo beat their speed.
 The 12 outcomes also matched a forecast from prior depth and speed.
 
+In the [within-tag comparison](../failed/within-tag-turn.md), we tested whether callers turn less before their own calls.
+We picked the credited opening in 52 of 121 pairs. We cannot use that rule to identify a listener.
+
 ## What the one-minute test added
 
 In the [one-minute forecast](one-minute-departure.md), six shallow windows ended in just two 30 m crossings on one date. The wearer had already tilted down before the first click in all six. The forecast missed its target. All six eligible openings on the later primary tags were slow, and the one fast opening on the alternate tags had no departure.

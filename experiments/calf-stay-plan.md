@@ -136,3 +136,10 @@ separation. Report the spread of acoustic offsets and how far the
 nearest anchors lie from this event. Do not equate a lag inferred
 from other calls with a synchronized emission clock. These are
 conditional scales, never proof that a click did not arrive.
+
+## Correction on 21 December 2026
+
+We found pitch in both files from the [original manifest](calf-stay.sha256).
+The [input exception](#input-exception-before-scoring) above records the initial assumption.
+We checked 382,230 finite samples on 100b and 411,041 on 133b.
+Neither date contributed a scored case. See the [replay and exclusions](../theories/failed/within-tag-turn.md#pitch-correction).
