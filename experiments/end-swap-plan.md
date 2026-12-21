@@ -61,3 +61,19 @@ and without sw061b00. Recompute partners separately. Report deletion of the domi
 Recount with a separate implementation and check the extrema on small exhaustive examples.
 Replay with Python 3.12, NumPy, SciPy and xlrd from the repository root.
 Run `python3 -IB experiments/end_swap.py "$D" --details` with the original input hashes.
+
+## After the first scores
+
+We saw the complete primary results and planned checks. The S19A gain was 0.00581.
+Only 23 of 345 scores could change with any eligible donor. On S04 the gain was 0.08868.
+With equal click counts it became −0.03199 on 60 of 67 returns. We keep the original verdict and thresholds.
+
+1. Can this design reach 0.05 on S19A? Fix the original opportunities, starts, exchange edges and local lengths.
+   For each allowable assignment compare each assigned length with all remaining lengths on its original list, including its original length if displaced.
+   Maximize this date-weighted gain both with and without the one-use restriction.
+   Also bound the raw date-weighted score under assignments. This is a fixed-choice calculation, not a new randomization test.
+2. On returns that admit an equal-count donor, compare unrestricted versus equal-count donors on exactly those same rows.
+   Separate loss of opportunities from loss of contrasts. Delete each S04 sheet in turn, retaining both dates when possible.
+   Show which recordings contribute the six possible direct flips. Report the two S19A flips by row.
+3. Link dates that share a named S19A wearer on our chosen tags. Repeat the date sign calculation with shared signs.
+   These checks use outcomes we already saw. They cannot establish a semantic or causal claim.
