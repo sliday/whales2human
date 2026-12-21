@@ -1,0 +1,70 @@
+# T01 · Does a creak mark precede a shorter distance to the source?
+
+2026-12-21 · @sliday with Codex · exploratory
+
+We expect the other two whales to be nearer the marked source two minutes later than their prior movement predicts.
+Both companions could follow the same prey or turn during a shared dive.
+We predict distance between tags. A change does not tell us which whale moved.
+We cannot establish who heard the sound.
+
+We know the clock, the coverage of the source plots and the candidate mark counts.
+We read [#344](https://github.com/DenisSergeevitch/whales2human/pull/344) on companion depth
+and [#351](https://github.com/DenisSergeevitch/whales2human/pull/351) on ascent after approach.
+We have not scored this distance forecast. These records cover one trio on one day.
+The marks indicate possible feeding creaks. This is a separate test from social codas.
+
+## Records and clock
+
+- Use the SWSS report (S174G, Figure 5.7.6) and LATTE appendix (S344L, Figure 1) from #344.
+  Use the same checksums, pixel template, axis calibration and alignment.
+  We infer a common encounter on 11 September 2002. The LATTE appendix lacks the field date.
+- Read plotted depths A, B and C and ranges AB, BC and AC every three seconds.
+  Reject a range more than 20 m below the absolute depth gap or without both depths.
+  Omit a complete triangle if the longest side exceeds the others' sum by more than 20 m.
+  Do not fill missing measurements.
+- Require the depth-only alignment of #344, upper to lower B, C, A with local seconds equal to LATTE seconds plus 37,732.
+  Refit all six permutations and three-second offsets with full clock coverage, using 11:15 through 13:15 inclusive.
+  Use mean absolute depth error across the three profiles with equal panel weights.
+  The rival excludes offsets within 300 s of the best for that permutation.
+  Require pooled depth error below 25 m on 13:16 through 15:30 and at least 20 m better than the rival.
+  Otherwise stop at the clock check.
+
+## Decisions
+
+Use local minute boundaries t from 13:16 through 15:28 inclusive.
+Use 11:15 through 13:15 separately as a timing check. Allow only marks in the minute from t−120 s through t−60 s, excluding the end.
+Keep one flag per panel per minute, regardless of adjacent pixels. Require exactly one marked panel.
+No mark does not establish silence. Leave one full minute between the marked interval and the forecast.
+
+Use samples on the clock grid at t−120 s, t and t+120 s.
+Require three valid distances at each time. Count missing history and outcomes separately.
+Require all three depths at t to reach 50 m for the primary test.
+Count one decision per minute. Include both distances from the marked source, with equal weights.
+Score mean absolute error against the two measured ranges at t+120 s.
+
+1. Hold each current distance fixed.
+2. Derive each horizontal distance as the square root of the squared range minus the squared depth gap.
+   Limit the radicand to zero from below. Project each horizontal distance and each depth by half its prior two-minute change.
+   Limit each projection at zero. Combine the two projected depths and horizontal distance to obtain predicted range.
+3. Reduce both horizontal distances to the marked source by another 20 m before recombination. Stop at zero.
+   Keep the same depth forecasts. We expect smaller errors than in both earlier rules.
+
+## Challenges and decision
+
+For specificity score all three edges. Compare the reduction toward the marked source with the same reduction toward each unmarked source.
+Average the two alternative errors per minute. Also test a reduction toward all three.
+Hold times, ranges and coverage fixed. The sources differ in behavior, so assignments are not exchangeable.
+
+Report the number of sources and minutes, the largest gain and loss, ties, errors by source and gains after deleting each source.
+Repeat with clocks shifted by plus or minus 30 s, keeping the marked minute fixed.
+Split the primary window into successive 20-minute blocks. Report savings by block and after omitting each block.
+Repeat with decisions at least two minutes apart, keeping the first then skipping the next minute.
+Check the result without the depth requirement and at a template threshold of 32 instead of 31.
+Show the best constant reduction on a 0 to 100 m grid in 1 m increments after scoring as a diagnostic.
+
+Require at least 20 scored minutes, two sources and three blocks for a decision.
+Retire the 20 m correction here for nonpositive saving over movement with that support.
+For a candidate require at least 5% lower error than movement and an improvement over unchanged ranges.
+Require lower error on all edges than the alternatives and positive gains under source and block deletions, clock changes and thinning.
+Otherwise call the result inconclusive. The scores cannot provide independent biological replication.
+The plots could use later observations. Treat results as retrospective tests of timing, not live forecasts.
