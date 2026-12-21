@@ -84,3 +84,27 @@ Minimize the quadratic on these scores as an optimistic bound. Do not select a n
   A candidate needs positive savings in these controls too.
 
 Compare against an independent calculation. These four dates saw prior analyses. A candidate needs independent observations before a claim of transfer.
+
+## Can turn size improve the stronger baseline?
+
+We set the first comparison in `e005a750`. We saw the 104 forecasts, all primary checks, extremes and the March example.
+The movement baseline scored 0.23210 and the partner update 0.23141. The 30-second share scored 0.17550.
+We keep the first decision. We now use the share as p in a sensitivity analysis on these same examples.
+
+1. Repeat the fixed partner, self, earlier and best common weight comparisons with this p.
+   Count which direction received credit when the partner update changed the more likely tag.
+   Separate decisions with p equal to 0.5. Report both named groups and all four dates.
+2. Bound the largest possible improvement from any nondecreasing response to the absolute contrast.
+   Use p + sign(d) p(1−p) f(|d|), where f ranges from 0 to 1. This includes the original f(x) = x/2.
+   Require one common curve across tags and dates. A tie gives no adjustment.
+   Pool tied contrasts and adjacent violations in order of increasing |d|.
+   Minimize date-balanced squared error using all outcomes, then report this optimistic ceiling.
+   Compare with the 5% target. Also train this curve on the other group alone.
+   For unseen contrasts use the value at the largest training contrast no greater than the new contrast, or zero below the first.
+3. Use the same controls on full matches, the six-second subset and after excluding rows 1350/1501.
+   We know nine decisions with potentially disputed credits in the preceding 30 seconds.
+   Repeat without those decisions using the S01 full-day screen for prior wearer starts.
+   This check uses later annotations. Also repeat after removing each date.
+
+Report both the direct scores and the limit of this family of updates.
+Do not tune a response to this sample or promote the earlier turn to an announcement.
