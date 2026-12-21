@@ -23,8 +23,8 @@ class Event(NamedTuple):
     steep: bool
 
 
-def turns(head, pitch, start):
-    samples = start + 10*np.arange(6)[:, None] + np.arange(-4, 1)
+def turns(head, pitch, start, count=5):
+    samples = start + 10*np.arange(count+1)[:, None] + np.arange(-4, 1)
     axis = (np.cos(pitch[samples])*np.exp(1j*head[samples])).mean(axis=1)
     return 100*(axis[:-1].conj()*axis[1:]).imag
 
@@ -42,8 +42,32 @@ def compare(a, b):
 EXAMPLE = (1350, 1501)
 
 
+def chronology(call, t, shift, head, pitch):
+    decision, first = (t-1)//STEP, (call.start-1)//STEP
+
+    def ending(i):
+        return turns(head, pitch, i-10, count=1)[0]
+
+    if shift == 0:
+        # Plot the selected example against the local first click on each tag.
+        for i in range(first-19, decision+21):
+            print("plot", call.tag, (i*STEP-call.start)/NS, ending(i))
+    end = decision+20
+    if ending(end) >= 0:
+        print("no negative stretch", call.tag, shift)
+        return
+    while end > decision-80 and ending(end-1) < 0:
+        end -= 1
+    print("chronology", call.tag, shift, "censored", end == decision-80,
+          "seconds from first and decision", (end*STEP-call.start)/NS, (end*STEP-t)/NS,
+          "scores before first and decision", ending(first), ending(decision))
+
+
 def example(a, b, time, motion, heads):
     for shift in range(-5, 6):
+        chronology(a, time+shift*STEP, shift, heads[a.tag], motion[a.tag][1])
+        if shift == 0:
+            chronology(b, b.fifth, 0, heads[b.tag], motion[b.tag][1])
         scores = []
         for start in (-80, 10):
             pair = []
@@ -138,6 +162,8 @@ def influence(rows):
     full = np.array([r.case.full for r in rows])
     all_rows = np.ones(len(rows), dtype=bool)
     folds = [dates == d for d in np.unique(dates)]
+    if full.all() or any((held & full).sum() < 2 for held in folds):
+        raise ValueError("Check partial matches and coverage before deleting observations")
 
     def errors(keep):
         losses = np.empty((len(rows), 2))
@@ -177,6 +203,8 @@ def influence(rows):
     for flag in (False, True):
         i = max(np.flatnonzero(full == flag), key=lambda j: abs(changes[j]))
         print("largest absolute influence", "full" if flag else "partial", *rows[i].case.rows[:2], changes[i])
+    print("range without one full match", a+min(np.array(changes)[full]), a+max(np.array(changes)[full]))
+    print("single omissions reversing gain", [rows[i].case.rows[:2] for i, v in enumerate(changes) if a*(a+v) < 0])
 
 
 def score(label, rows, details=False, rotations=0):

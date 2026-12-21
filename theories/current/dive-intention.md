@@ -20,6 +20,9 @@ We could not resolve the disputed credits with [timing alone](../failed/caller-i
 We tested the [next 20 seconds of movement](../failed/paired-motion.md) on four pairs of tags.
 The gain from a separate correction to speed vanished with a [surface limit](../failed/speed-correction.md).
 
+In the [turn comparison](../failed/coordinated-turns.md), one disputed opening reversed the small gain over movement.
+The possible recipient's turn score changed sign before the first click. Check for changes in progress before each arrival.
+
 ## Evidence for translation
 
 We have no verified translation in either direction. We can test a narrow

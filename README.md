@@ -35,6 +35,9 @@ See [the combined findings](experiments/combined-findings.md) for the controls, 
 
 ## Discoveries so far
 
+*On 2026-12-21, @sliday reviewed the four discoveries on the [turn branch](https://github.com/sliday/whales2human/tree/research/coordinated-turns).
+We found no change. In the [most influential example](theories/failed/coordinated-turns.md), the possible recipient's turn score changed sign before the first click.*
+
 *On 2026-12-21, @sliday reviewed the four discoveries on the [separation branch](https://github.com/sliday/whales2human/tree/research/pair-separation).
 We found no change after the [depth gap](theories/failed/vertical-gap.md) and [Gulf distance](theories/failed/gulf-range.md) tests.*
 

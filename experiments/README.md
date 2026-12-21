@@ -314,6 +314,28 @@ The [speed comparison](../theories/failed/speed-correction.md) gives errors in t
 Use `held` for predictions on other dates and `bound` for fits on the same observations.
 Use `bounded` for held-out predictions with a surface limit. Expect 4.748, 5.034, 5.311 and 5.086 m².
 
+## Coordinated turns
+
+Use the [paired motion inputs](#paired-motion) with Python 3.12.11, NumPy 2.4.6 and SciPy 1.15.3.
+Run from the repository root. The [synthetic tests](test_coordinated_turns.py) need no recordings.
+
+```sh
+python3 -IB experiments/test_coordinated_turns.py
+python3 -IB experiments/coordinated_turns.py "$D" --details
+```
+
+Expect six passing tests. The [plan](coordinated-turns-plan.md) defines the signed scores and the control with unequal times.
+The [analysis](coordinated_turns.py) uses the same ten input checksums as paired motion.
+The four mean squared errors cover zero, previous coordination, movement history and movement with click spacing.
+Expect 1.899, 2.709, 2.035 and 1.985 on 137 calls.
+Expect 146 of 999 rotations to match or exceed the gain.
+
+Use `case` for the date, caller, S01 and S22 row pairs, gap fraction, simultaneous score, unequal score and difference.
+The last three values give the movement forecast, updated forecast and error saved.
+Use `plot` for the tag, seconds from the local first click and one-second score in the [chart](coordinated-turns.png).
+Use `chronology` for the start of each negative sequence.
+Expect [one reversal](../theories/failed/coordinated-turns.md) after individual omissions, at S01 rows 1350 and 1501.
+
 ## Vertical gap
 
 Use the [paired motion inputs](#paired-motion) and the same Python environment.

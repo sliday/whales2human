@@ -12,6 +12,9 @@ We found that 25 of 63 improvements in the [vertical gap](../theories/failed/ver
 On [one Gulf trio](../theories/failed/gulf-range.md), a fixed approach after possible feeding creaks missed our 5% target at all 21 clock settings.
 Neither test establishes who moved toward whom.
 
+The same March opening also reversed the [turn comparison](../theories/failed/coordinated-turns.md) when we removed it.
+The possible recipient's negative turn scores began before its tag recorded the opening.
+
 ## One call changed the depth result
 
 On 19 March 2015, a tag measured a depth of 1.01 m at click five and 0.93 m 20 seconds later.
