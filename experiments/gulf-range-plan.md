@@ -68,3 +68,23 @@ For a candidate require at least 5% lower error than movement and an improvement
 Require lower error on all edges than the alternatives and positive gains under source and block deletions, clock changes and thinning.
 Otherwise call the result inconclusive. The scores cannot provide independent biological replication.
 The plots could use later observations. Treat results as retrospective tests of timing, not live forecasts.
+
+## Can timing uncertainty or a smaller correction change the decision?
+
+We set the first rule in `4f05d99a`. We saw 29 decisions with 57.42 m error from movement and 59.05 m after the cue.
+We saw individual errors, two examples and the best integer reduction (2 m).
+Moving the clock offset down by 30 s reversed the sign. Choosing the other sources still gave lower error.
+We keep the first decision. We now ask whether this clock shift changed the sample or changed the result on shared minutes.
+
+1. Use each three-second offset from −30 through +30 s. Keep marks fixed.
+   Report both available minutes and the intersection across all 21 offsets.
+   At each offset compare 20 m with movement and the other source assignments.
+   Check for any offset with a 5% gain and lower all-edge error than the two alternative assignments on average.
+2. Bound the best possible error for any fixed horizontal reduction from 0 to 100 m at each offset.
+   Use a 0.1 m grid. Changing the reduction by d changes each predicted range by at most d.
+   Thus the minimum grid error minus 0.05 m is a lower bound, even after we see the outcomes.
+   Report whether a single correction could reach 5% on all offsets. Do not select a new clock.
+3. For the primary minutes, count actual decreases greater than 20 m in both, one or neither source distance.
+   Count these changes over the two minutes before and after each decision. Compare with the other edge.
+   Count cases that lose the two-distance decrease at any tested offset on the shared minutes.
+   A decrease can reflect motion by the source or a shared dive. It cannot establish a social approach.
