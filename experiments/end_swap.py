@@ -78,7 +78,9 @@ def read(root, source, names=None):
                 if names is not None and names.setdefault(tag, r["Name"]) != r["Name"]:
                     raise ValueError(f"Inconsistent name for {tag}")
                 gaps = tuple(ns(r.get(f"ICI{k}")) for k in range(1, int(r["nClicks"])))
-                role = {"": 0, "0.0": int(r["Whale"]), "1.0": 1}[r["Focal"]]
+                role = int(r["Whale"]) if r["Focal"] else 0
+                if r["Focal"] and (role < 1 or float(r["Focal"]) != int(role == 1)):
+                    raise ValueError(f"Check role at row {i}")
                 yield Call(day, tag, r["REC"], r["Bout"], i, ns(r["TsTo"]), ns(r["Duration"]), gaps, role)
         return
     for key in hashes:
@@ -101,7 +103,7 @@ def read(root, source, names=None):
 def disputes(calls):
     by_size = defaultdict(list)
     for c in calls:
-        if c.role == 1 and c.complete():
+        if c.role == 1 and c.gaps and c.complete():
             by_size[c.day, len(c.gaps)].append(c)
     bad = set()
     for views in by_size.values():
@@ -236,10 +238,25 @@ def sign_count(gains):
     return tail, 2**len(gains)
 
 
+def spread(donors):
+    # Even if both sides choose independently, no score difference exceeds this row's range.
+    result = {}
+    for a, ds in donors.items():
+        scores = [a.score(b.cue.duration) for b in [a, *ds]]
+        result[a] = max(scores) - min(scores)
+    return result
+
+
 def followup(rows, source, names):
     donors = exchange(rows)
     gains = {a: a.score(a.cue.duration) - mean(a.score(b.cue.duration) for b in ds)
              for a, ds in donors.items()}
+    widths = spread(donors)
+    for day in sorted({a.cue.day for a in donors}):
+        n = Counter(w for a, w in widths.items() if a.cue.day == day)
+        print("width", day, n[0], n[1], n[2])
+    print("any contrast at most", average(widths))
+    print("return before cue end", sum(r.target.start < r.cue.start+r.cue.duration for r in donors))
     same = exchange(rows, "clicks")
     print("score range, best gain with and without reuse", *bounds(donors))
     print("unrestricted on equal-count rows", len(same), average({a: gains[a] for a in same}))

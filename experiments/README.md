@@ -4148,6 +4148,38 @@ The first two commands after downloading score the next role. Expect history →
 
 The last two commands audit recorded series. Expect 225 initial links, 186 usable pairs, RR/RS/SR/SS = 122/2/4/58. Of 64 with any switch, 37 agree on both the switch and next train. The primary program prints date, A and B anchors, A and B successors, flags and first disagreement. The independent decimal recount prints A anchor, A successor, B anchor, B successor, flags and first disagreement. Its “ok” means “match”. CSV line numbers include the header. The two audit programs use the same data, with no manual assignments. The optional post hoc check finds six of 20 gap discrepancies consistent with changing one interior click.
 
+## End swaps
+
+Use the 27 original May spreadsheets from [S04](../SOURCES.md#s04-may-recordings).
+Put the files listed under `S04/` with suffix `.xls` in [inputs.sha256](inputs.sha256) in `$D/S04`.
+Keep the source names, including the sheets we use for conflicts alone.
+Use [S19A](../SOURCES.md#s19a-retagged-deployment) from the pinned revision below.
+The [script](end_swap.py) checks all 28 hashes, using the `retagged/` entry for the table under `S22/`.
+We used Python 3.12.11 on the original worksheet values. Run from the repository root with an external directory.
+
+```sh
+D="$HOME/whales2human-inputs"
+mkdir -p "$D/S22" "$D/S04"
+F=dswp-2014-2016-retagged-maor-2025.csv
+test -f "$D/S22/$F" || curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$F" -o "$D/S22/$F"
+python3.12 -m venv "$D/end-env"
+P="$D/end-env/bin/python"
+"$P" -m pip install numpy==2.4.6 scipy==1.15.3 xlrd==2.0.2
+"$P" -IB experiments/test_end_swap.py
+"$P" -IB experiments/end_swap.py "$D" --details > "$D/end-swap.txt"
+awk '$1 != "case" || $NF < 0' "$D/end-swap.txt"
+```
+
+Expect seven tests and 345 S19A comparisons with gain 0.00581. Expect 67 S04 comparisons with gain 0.08868.
+The last command shows summaries and the losses against exchanged lengths.
+Each `case` lists date, recording, previous wearer row, other row, return row, other duration and delay from other onset in seconds.
+Then read the number of partners, actual score, early and late fractions among alternatives and gain.
+Count the header as row one. We require no manual matching.
+
+Each `date` lists returns, actual early and late counts, exchange means, gain, total with one-second lengths, movable rows and direct switches.
+Each `width` lists the counts with possible score changes of zero, one and two.
+See the [plan](end-swap-plan.md) and [report](../theories/current/end-swap.md) for exclusions and a hand check of the upper bound.
+
 ## Fixed starts
 
 [T-294](../theories/failed/fixed-starts.md) holds the timing of every
