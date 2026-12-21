@@ -88,3 +88,25 @@ We keep the first decision. We now ask whether this clock shift changed the samp
    Count these changes over the two minutes before and after each decision. Compare with the other edge.
    Count cases that lose the two-distance decrease at any tested offset on the shared minutes.
    A decrease can reflect motion by the source or a shared dive. It cannot establish a social approach.
+
+## Did both distances reverse direction?
+
+We saw six two-distance decreases and two that survived every tested clock.
+At 14:19, one source distance had decreased by 113 m before the marked minute.
+At 15:11, both distances had increased by over 140 m in that earlier window.
+All three distances then fell by over 20 m during the forecast. We selected this example after scoring.
+This is a check on a trajectory, not another test of forecast skill.
+
+Use the two minutes ending at the start of the marked minute and the two minutes following the decision.
+Require increases over 20 m for both source distances before the mark and decreases over 20 m after the decision.
+Require the same reversal at all 21 offsets. Count missing history and failures separately.
+Check the identical rule for each other tag as the putative source. Also check minutes with no mark or several marks.
+Preserve the same depth and range requirements. These comparisons cannot establish silence.
+
+For each survivor, split each change at the fitted clock into vertical and horizontal contributions.
+Derive horizontal separation from reported range and the depth difference.
+Average each component's effect on range over both orders of substitution.
+Report any impossible vertical lengths. Inspect distance trends in the minute before the mark
+and in each minute up to the decision. Report when each pair attained its maximum from t−240 to t+120 s.
+Check whether the earliest possible cue could precede each maximum at each offset.
+Treat missing points and tied peaks as unresolved. We cannot infer who turned or why.

@@ -65,7 +65,8 @@ def panels(root):
     marks = [Counter() for _ in range(3)]
     for panel, zero in enumerate((68, 334, 600)):
         strength = score[zero+20:zero+185].max(axis=0)
-        for x in np.flatnonzero(strength >= 31):
+        # Restrict symbol centres to the time axis, excluding lettering outside the plot.
+        for x in np.flatnonzero(strength[157:1086] >= 31) + 157:
             minute = 660 + (int(x)-249)*240//717
             marks[panel][minute] = max(marks[panel][minute], int(strength[x]))
         for k, x in enumerate(cols):
@@ -110,6 +111,7 @@ def clock(z, profiles):
 class Decision:
     minute: int
     source: str
+    past: np.ndarray
     current: np.ndarray
     horizontal: np.ndarray
     vertical: np.ndarray
@@ -120,7 +122,7 @@ class Decision:
         return np.hypot(np.maximum(0, self.horizontal-shift), self.vertical)
 
 
-def select(z, r, marks, offset, window, threshold=31, deep=True):
+def select(z, r, marks, offset, window, threshold=31, deep=True, quiet=False):
     cuts, rows = Counter(), []
     for minute in window:
         tags = [k for k in "ABC" if marks[k][minute-2] >= threshold]
@@ -143,9 +145,10 @@ def select(z, r, marks, offset, window, threshold=31, deep=True):
         vertical = depth - np.roll(depth, -1, axis=0)
         horizontal = np.sqrt(np.maximum(0, r[:, past]**2 - vertical**2))
         predicted = np.maximum(0, 1.5*depth[:, 1] - .5*depth[:, 0])
-        rows.append(Decision(minute, tags[0], r[:, i], 1.5*horizontal[:, 1] - .5*horizontal[:, 0],
+        rows.append(Decision(minute, tags[0], r[:, past[0]], r[:, i], 1.5*horizontal[:, 1] - .5*horizontal[:, 0],
                              predicted - np.roll(predicted, -1), r[:, end]))
-    print("selection", len(window), dict(cuts), "scored", len(rows))
+    if not quiet:
+        print("selection", len(window), dict(cuts), "scored", len(rows))
     return rows
 
 
@@ -182,6 +185,57 @@ def report(label, rows, details=False):
     print("best grid reduction", np.argmin(costs), "error", min(costs))
 
 
+def closing(row, before=False):
+    drop = row.past-row.current if before else row.current-row.outcome
+    involved = [row.source in pair for pair in PAIRS]
+    return int(sum(drop[involved] > 20)), int(drop[involved.index(False)] > 20)
+
+
+def grid(rows):
+    # One common correction for both source distances at every minute.
+    h, v, target = np.array([(row.horizontal[i], row.vertical[i], row.outcome[i])
+                             for row in rows for i, pair in enumerate(PAIRS) if row.source in pair]).T
+    steps = np.arange(1001) / 10
+    forecasts = np.hypot(np.maximum(0, h[:, None]-steps), v[:, None])
+    cost = abs(forecasts-target[:, None]).mean(axis=0)
+    return steps[cost.argmin()], cost.min(), cost.min()-.05
+
+
+def episodes(trials, minutes, ranges, offset):
+    # Descriptive checks on the two-distance decreases, including a window before the cue minute.
+    for minute in sorted(minutes):
+        examples = [row for rows in trials.values() for row in rows if row.minute == minute]
+        center = next(row for row in trials[0] if row.minute == minute)
+        i = (minute*60-offset-FIRST)//STEP
+        drops = np.array([c.current-c.outcome for c in examples])
+        print("episode", minute, center.source, "pre-cue", *(ranges[:, i-240//STEP]-center.past),
+              "prior", *(center.past-center.current), "after", *(center.current-center.outcome),
+              "minimum", *drops.min(axis=0), "over20", *(drops > 20).sum(axis=0))
+
+
+def clock_check(z, r, marks, offset, window):
+    trials = {lag: select(z, r, marks, offset+lag, window, quiet=True)
+              for lag in range(-30, 31, STEP)}
+    shared = set.intersection(*({row.minute for row in rows} for rows in trials.values()))
+    print("common minutes", len(shared), *sorted(shared))
+    for before in (True, False):
+        drops = [closing(row, before) for row in trials[0]]
+        print("before" if before else "after", dict(Counter(d[0] for d in drops)),
+              "other edge", sum(d[1] for d in drops))
+    both = [{row.minute for row in rows if closing(row)[0] == 2} for rows in trials.values()]
+    stable = set.intersection(*both)
+    print("both on shared minutes", sorted(shared & both[len(both)//2]), "every offset", sorted(stable))
+    episodes(trials, stable, r, offset)
+    for lag, rows in trials.items():
+        for label, sample in (("available", rows), ("common", [c for c in rows if c.minute in shared])):
+            if not sample:
+                continue
+            scores = np.mean([errors(c) for c in sample], axis=0)
+            step, minimum, lower = grid(sample)
+            print("clock", lag, label, len(sample), *scores[1:6], step, minimum, lower,
+                  "gain ceiling %", 100*(1-lower/scores[1]))
+
+
 def main(root):
     z, r = tracks(root)
     profiles, panels_by_minute = panels(root)
@@ -201,6 +255,7 @@ def main(root):
     report("all depths", select(z, r, marks, offset, window, deep=False))
     report("template32", select(z, r, marks, offset, window, threshold=32))
     report("early", select(z, r, marks, offset, range(675, 796)))
+    clock_check(z, r, marks, offset, window)
 
 
 if __name__ == "__main__":
