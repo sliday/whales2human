@@ -110,3 +110,23 @@ Report any impossible vertical lengths. Inspect distance trends in the minute be
 and in each minute up to the decision. Report when each pair attained its maximum from t−240 to t+120 s.
 Check whether the earliest possible cue could precede each maximum at each offset.
 Treat missing points and tied peaks as unresolved. We cannot infer who turned or why.
+
+## Can an earlier portion challenge the apparent association?
+
+We found three reversals on the later portion. The panel with the two reversing ranges had a mark in all three.
+Two minutes had more than one marked panel. We know the earlier period's aggregate forecast score and clock fit.
+We have not counted earlier reversals. These are exploratory checks within one encounter.
+
+Keep the reversal rule and the 21 offsets unchanged. Repeat it for decisions from 11:15 through 13:09.
+That leaves room for the four-minute history and two-minute outcome of the later comparison.
+Require at least three reversal cases on two tags in this earlier portion to assess consistency.
+Any reversal without a mark on that panel refutes perfect coverage in the plot.
+Lack of a mark would not establish a silent whale.
+
+In each period group all three mark flags into one vector per fully eligible minute.
+Rotate this sequence jointly over the eligible minutes in time order, including zero displacement.
+Keep all reversal events and tag labels fixed. Count offsets that cover as many reversals as the original flags.
+Compare marks on those tags one and two minutes before and after the chosen mark window as timing controls.
+Keep all four steps separate. Rotations preserve the pattern of marks within the eligible sequence,
+but can move a mark between dives. The fraction is descriptive and cannot establish causation.
+Stop here. Any subsequent claim of transfer needs a new encounter.

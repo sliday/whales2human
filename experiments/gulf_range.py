@@ -2,7 +2,7 @@
 import argparse
 import hashlib
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from dataclasses import dataclass
 from io import BytesIO
 from itertools import permutations
@@ -236,6 +236,71 @@ def clock_check(z, r, marks, offset, window):
                   "gain ceiling %", 100*(1-lower/scores[1]))
 
 
+def describe_reversal(z, r, minute, source, times):
+    """Positive values mean the tags drew nearer. Peak times are relative to the decision."""
+    i = times[len(times)//2]
+    for k, edge in enumerate(PAIRS):
+        if source not in edge:
+            continue
+        x, y = map("ABC".index, edge)
+        distance = r[k]
+        vertical = abs(z[x]-z[y])
+        knots = i + np.arange(-4, 3)*60//STEP
+        print("reversal", minute, source, edge, "minute drops", *-np.diff(distance[knots]))
+        for label, pair in (("before", knots[[0, 2]]), ("after", knots[[4, 6]])):
+            lengths, heights = distance[pair], vertical[pair]
+            if np.any(heights > lengths):
+                print(label, "inconsistent geometry")
+                continue
+            horizontal = np.sqrt(lengths**2-heights**2)
+            mixed = np.hypot(horizontal, heights[::-1])
+            drop = lengths[0]-lengths[1]
+            height_effect = (drop+mixed[1]-mixed[0])/2
+            print(label, "vertical horizontal", height_effect, drop-height_effect)
+        peaks = []
+        for index in times:
+            segment = distance[index-240//STEP:index+120//STEP+1]
+            if np.isfinite(segment).all() and (segment == segment.max()).sum() == 1:
+                peaks.append(int(segment.argmax())*STEP-240)
+        if peaks:
+            print("peak seconds", min(peaks), max(peaks), "after earliest cue",
+                  sum(t > -120 for t in peaks), "unresolved", len(times)-len(peaks))
+        else:
+            print("unresolved peaks", len(times))
+
+
+def reversals(z, r, marks, offset, window):
+    counts = defaultdict(Counter)
+    for minute in window:
+        tags = [k for k in "ABC" if marks[k][minute-2] >= 31]
+        stats = counts[min(len(tags), 2)]
+        times = (minute*60-offset-FIRST-np.arange(-30, 31, STEP)) // STEP
+        if not np.isfinite(r[:, times[:, None]+np.array([-40, 0, 40])]).all():
+            stats["missing forecast ranges"] += 1
+            continue
+        if z[:, times].min() < 50:
+            stats["shallow"] += 1
+            continue
+        if not np.isfinite(r[:, times-80]).all():
+            stats["missing earlier history"] += 1
+            continue
+        stats["minutes"] += 1
+        outward = r[:, times-40] - r[:, times-80]
+        inward = r[:, times] - r[:, times+40]
+        for source in "ABC":
+            sides = [k for k, edge in enumerate(PAIRS) if source in edge]
+            passed = (outward[sides] > 20).all() and (inward[sides] > 20).all()
+            role = "marked" if source in tags else "other"
+            stats[(role, bool(passed))] += 1
+            if passed:
+                print("survivor", minute, source, "flags", "".join(tags) or "none",
+                      "minimum increases", *outward[sides].min(axis=1),
+                      "minimum decreases", *inward[sides].min(axis=1))
+                describe_reversal(z, r, minute, source, times)
+    for n, stats in sorted(counts.items()):
+        print("reversal counts", n, dict(stats))
+
+
 def main(root):
     z, r = tracks(root)
     profiles, panels_by_minute = panels(root)
@@ -256,6 +321,7 @@ def main(root):
     report("template32", select(z, r, marks, offset, window, threshold=32))
     report("early", select(z, r, marks, offset, range(675, 796)))
     clock_check(z, r, marks, offset, window)
+    reversals(z, r, marks, offset, window)
 
 
 if __name__ == "__main__":
