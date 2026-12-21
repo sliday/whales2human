@@ -732,6 +732,30 @@ python3 -m venv "$D/overlap-env"
 
 [Plan and checks](overlap-plan.md). Expect 38 tagged pairs, 24 complete (12 vs 12 breaks) and 382 birth pairs, 181 complete (120 vs 125). Each `pair` line gives date, recording, recipient row, click number, entrant row, reference row, entrant lead in ms, exposed and reference outcomes, then the earlier check if possible. Rows include the header. One means a break. `end` and `conflict` are unknown. A separate local recount using full timestamp arrays and a direct match search agreed on all 420 pairs and their outcomes. No manual matching required.
 
+## Turn before call
+
+Use [S01](#start-with-one-file) and all eight [paired orientation files](#paired-orientation), including both April stress files.
+Keep the original [S19A](../SOURCES.md#s19a-retagged-deployment) table under `$D/S22` for compatibility with the earlier analysis.
+The [script](turn_before_call.py) checks all ten [hashes](inputs.sha256), using the `retagged/` entry for S19A.
+We used Python 3.12.11. Run from the repository root with an external data directory.
+
+```sh
+python3.12 -m venv "$D/turn-env"
+P="$D/turn-env/bin/python"
+"$P" -m pip install numpy==2.4.6 scipy==1.15.3
+mkdir -p "$D/S22"
+F=dswp-2014-2016-retagged-maor-2025.csv
+test -f "$D/S22/$F" || curl -fLsS "https://raw.githubusercontent.com/MaorAssayag/coda-sequences-relations-and-prediction/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/dataset/$F" -o "$D/S22/$F"
+"$P" -IB experiments/test_turn_before_call.py
+"$P" -IB experiments/turn_before_call.py "$D" --details
+```
+
+Expect seven synthetic tests and 104 decisions. The [plan](turn-before-call-plan.md) defines the groups, controls and excluded starts.
+Read `case` as S01 and S19A row pairs, decision time on the left tag, left credit, baseline probability, turn contrast, updated probability and saving.
+Row numbers include the header. Expect Brier scores of 0.23210 for movement and 0.23141 with the turn.
+Recent call share alone gave 0.17550. The [tie check](../theories/current/turn-before-call.md#the-18-ties) gives 15/18 now and one second earlier.
+No manual matching is necessary.
+
 ## Paired orientation
 
 For [T-90](../theories/failed/alignment.md), start with the [S01 CSV](#start-with-one-file)

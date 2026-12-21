@@ -4,6 +4,7 @@ import csv
 import hashlib
 from collections import Counter, defaultdict
 from decimal import Decimal
+from itertools import product
 from pathlib import Path
 from typing import NamedTuple
 
@@ -102,7 +103,7 @@ def history(table, motion, tag, t):
     z, old = (np.median(depth[j-4:j+1]) for j in (i, i-20))
     x = [sum(a <= 5 for a in ages), len(ages), min(ages, default=30), z, pitch[i],
          z-old, pitch[i]-pitch[i-20], turns[:-1].mean()]
-    return x, turns[[-1, 0]], clear, level
+    return x, turns[::-1], clear, level
 
 
 def events(root):
@@ -233,7 +234,9 @@ def share_check(label, share, y, groups, days, delta, old, weight):
                 mask = field == name
                 print("share breakdown", name, *np.average(errors[mask], weights=weight[mask], axis=0))
         for name, mask in (("tied", share == 0.5), ("switched", (share-0.5)*(update-0.5) < 0)):
-            print(name, mask.sum(), "right prediction count", ((update[mask]-0.5)*(y[mask]-0.5) > 0).sum())
+            print(name, mask.sum(), "correct", ((update[mask]-0.5)*(y[mask]-0.5) > 0).sum())
+        for name, mask in (("tied", share == 0.5), ("strict", share != 0.5)):
+            print("contribution", name, weight[mask] @ (errors[mask, 0]-errors[mask, 1]))
 
 
 def score(label, rows, details=False, by_date=False):
@@ -252,7 +255,7 @@ def score(label, rows, details=False, by_date=False):
     recent = recent_credit(counts, x[:, :, 2])
     turns = np.array([e.turns for e in rows])
     q = turns/(10+turns)
-    delta, old = (q[:, 1]-q[:, 0]).T
+    delta, old = (q[:, 1]-q[:, 0])[:, [0, -1]].T
     step = p*(1-p)*delta
     updated = p+0.5*step
     errors = (np.column_stack((np.full(len(rows), 0.5), share, recent, p, updated, p-0.5*step,
@@ -270,6 +273,8 @@ def score(label, rows, details=False, by_date=False):
         share_check(label, share, y, groups, days, delta, old, weight)
     if label != "primary":
         return
+    oracle = np.minimum((p-y)**2, (p+step-y)**2)
+    print("hindsight per call", weight @ oracle, "best percent", 100*(base-weight @ oracle)/base)
     for m in masks:
         times = [r.time for r in rows if r.day == days[m][0]]
         print("date", days[m][0], m.sum(), "left", int(y[m].sum()), "adjacent under 1 s", sum(np.diff(times) < NS),
@@ -288,6 +293,53 @@ def score(label, rows, details=False, by_date=False):
         error = (p+0.5*p*(1-p)*shifted-y)**2
         count += weight @ error <= base-weight @ gain+1e-14
     print("rotations at least as good", count, "of 999 fraction", (count+1)/1000)
+
+
+def check_ties(rows, clean_rows):
+    seen = set()
+    run = 0
+    ties, first = [], []
+    for i, e in enumerate(rows):
+        if not i or rows[i-1].day != e.day or e.time-rows[i-1].time > 60*NS:
+            run += 1
+        if e.inputs[0, 1] == e.inputs[1, 1]:
+            ties.append(e)
+            first.append(run not in seen)
+            seen.add(run)
+    if not ties:
+        return
+    x = np.array([e.inputs for e in ties])
+    turns = np.array([e.turns for e in ties])
+    actual = np.array([e.left for e in ties], int)
+    choices = (1+np.sign(turns[:, 1]-turns[:, 0]))/2
+    hits = 1-abs(choices-actual[:, None])
+    for i, e in enumerate(ties):
+        print("tie", e.day, *e.rows[:2], "L" if e.left else "R", int(x[i, 0, 1]), *turns[i, :, 0], hits[i, 0])
+    print("tie hits at lags 0 to 5", *hits.sum(axis=0))
+    average = (1+np.sign(x[:, 1, -1]-x[:, 0, -1]))/2
+    recent = recent_credit(x[:, :, 1], x[:, :, 2])
+    print("tie earlier mean, recent", *(sum(1-abs(a-actual)) for a in (average, recent)))
+    clean = {e.rows for e in clean_rows}
+    checks = {"empty": x[:, 0, 1] == 0, "positive": x[:, 0, 1] > 0, "first": first,
+              "clean": [e.rows in clean for e in ties]}
+    for attr in ("full", "clear", "level"):
+        checks[attr] = [getattr(e, attr) for e in ties]
+    for field in ("day", "group"):
+        names = np.array([getattr(e, field) for e in ties])
+        for name in np.unique(names):
+            checks[name] = names == name
+    for label, mask in checks.items():
+        print("tie check", label, hits[mask, 0].sum(), "of", sum(mask))
+    constant, rotations = 0, []
+    for day, *_ in PAIRS:
+        mask = np.array([e.day == day for e in ties])
+        if mask.any():
+            y = actual[mask]
+            constant += max(y.sum(), len(y)-y.sum())
+            rotations.append([sum(1-abs(np.roll(choices[mask, 0], k)-y)) for k in range(len(y))])
+    scores = [sum(parts) for parts in product(*rotations)]
+    print("tie constant by date", constant, "as good rotations", sum(s >= hits[:, 0].sum() for s in scores),
+          "of", len(scores))
 
 
 def main(root, details):
@@ -310,8 +362,10 @@ def main(root, details):
     for day, left, right, offset, _ in PAIRS:
         for tag, lag in ((left, 0), (right, offset)):
             history_disputes[day].extend(c.start-lag for c in table[tag] if c.wearer and disputed(c, table))
-    score("clean history", [e for e in rows if not any(e.time-30*NS <= t < e.time for t in history_disputes[e.day])])
+    clean = [e for e in rows if not any(e.time-30*NS <= t < e.time for t in history_disputes[e.day])]
+    score("clean history", clean)
     score("date holdout", rows, by_date=True)
+    check_ties(rows, clean)
 
 
 if __name__ == "__main__":

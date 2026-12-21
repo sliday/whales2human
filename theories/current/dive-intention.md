@@ -8,6 +8,9 @@
 
 The [five-second pitch check](../failed/recipient-pitch.md) used the same development archive. One second after the first arrival it predicted the signed change in body angle over the next five seconds. Its 0.239° gain over history was below the planned 0.25° minimum. Holding the current angle constant did better. None of the lower endpoints began at or above horizontal and finished below it. A sustained departure test on independent paired tags remains open.
 
+We also tested the [reverse sequence](turn-before-call.md).
+A companion's earlier turn gave little help in predicting the next caller credit on four dates.
+
 ## What two tags showed
 
 In the [paired descent check](paired-descent.md), all 28 windows with later
