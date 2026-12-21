@@ -97,3 +97,22 @@ Print the four S01 row pairs and their original errors. Compare the largest infl
 Keep dates separate. Count the improvements, losses and ties.
 Check the result after keeping one call per nonoverlapping six-second window, in decision order on the first tag.
 These are checks of influence, not reasons to select a new subset or change the forecast.
+
+## Did the influential case stand out after the opening?
+
+We found the largest change from removing [rows 1350 and 1501](../theories/failed/speed-correction.md).
+The saving changed from +0.05004 to −0.04437. At this opening we saw C of +2.151 and h of 0.409.
+We know the overall earlier control and the other analysts computed individual values.
+We selected this case after scoring. It cannot provide a new test of translation.
+
+Use the original earlier window from −8 to −3 seconds and the original outcome from +1 to +6 seconds.
+Verify that both first clicks follow the earlier window. Keep the two five-second sequences unchanged on B.
+Compare the aligned score, the unequal score and C before and after, shifting A by each integer sample from −5 to +5.
+Report the five signed scores on both tags at the nominal clock and the contribution of each matched second to C.
+Report the largest absolute pitch and wrapped heading step for each window, including the first five samples.
+We require positive C after the opening and an increase over the earlier window at all eleven settings to call this contrast stable.
+This clock check does not establish that the sounds caused a turn.
+
+For these two rows alone, separate the effect on training from the effect on scoring as above.
+Report the saving for each held date with and without this opening in training.
+Do not tune the forecast further. New evidence requires other encounters.

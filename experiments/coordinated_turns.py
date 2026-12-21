@@ -59,7 +59,7 @@ def observations(root):
             if i < 154 or i+70 >= len(finite) or not finite[i-150:i+71].all():
                 return None, set()
             delta = np.diff(head[i-150:i+71])
-            for step in np.flatnonzero(np.cos(delta) < 0):
+            for step in np.flatnonzero(abs((delta+np.pi) % (2*np.pi)-np.pi) > np.pi/2):
                 jumped.add((call.tag, i-150+step))
             j = i + anchor*10
             starts = sum(c.role == "W" and c.row != call.row and t+(anchor-10)*NS <= c.start < t+anchor*NS
@@ -95,6 +95,47 @@ def observations(root):
 def standardize(a, train):
     spread = a[train].std(axis=0)
     return (a-a[train].mean(axis=0)) / np.where(spread > 0, spread, 1)
+
+
+def influence(rows):
+    dates = np.array([r.case.date for r in rows])
+    x = np.array([r.inputs for r in rows])
+    both = np.column_stack((x, [r.case.h for r in rows]))
+    y = np.array([r.same-r.other for r in rows])
+    full = np.array([r.case.full for r in rows])
+    all_rows = np.ones(len(rows), dtype=bool)
+    folds = [dates == d for d in np.unique(dates)]
+
+    def errors(keep):
+        losses = np.empty((len(rows), 2))
+        for held in folds:
+            use = keep | held
+            for k, design in enumerate((x, both)):
+                prediction = paired["ridge"](design[use], y[use], held[use])
+                losses[held, k] = (prediction-y[held])**2
+        return losses
+
+    def saving(losses, keep):
+        base, cue = np.mean([losses[held & keep].mean(axis=0) for held in folds], axis=0)
+        return base-cue
+
+    original, restricted = errors(all_rows), errors(full)
+    a, b = saving(original, all_rows), saving(original, full)
+    c, d = saving(restricted, all_rows), saving(restricted, full)
+    print("saving all, exclude score, exclude fit, exclude both", a, b, c, d)
+    print("loss from score, fit", (a-b+c-d)/2, (a-c+b-d)/2)
+    gain = original[:, 0]-original[:, 1]
+    print("wins losses ties", (gain > 0).sum(), (gain < 0).sum(), (gain == 0).sum())
+    changes = []
+    for i, row in enumerate(rows):
+        keep = np.arange(len(rows)) != i
+        after = saving(errors(keep), keep)
+        changes.append(after-a)
+        if not full[i]:
+            print("partial", *row.case.rows[:2], "squared errors", *original[i], "saving without", after)
+    for flag in (False, True):
+        i = max(np.flatnonzero(full == flag), key=lambda j: abs(changes[j]))
+        print("largest absolute influence", "full" if flag else "partial", *rows[i].case.rows[:2], changes[i])
 
 
 def score(label, rows, details=False, rotations=0):
@@ -137,7 +178,8 @@ def score(label, rows, details=False, rotations=0):
         means.append([a[held].mean() for a in (same, other, y)])
         if rotations or label == "prior":
             times = sorted(r.time for r in rows if r.case.date == date)
-            print("date", label, date, held.sum(), "adjacent overlaps", sum(np.diff(times) < 5*NS),
+            overlaps = sum(t-s < 5*NS for i, t in enumerate(times) for s in times[:i])
+            print("date", label, date, held.sum(), "overlaps adjacent/all", sum(np.diff(times) < 5*NS), overlaps,
                   "means", *means[-1], "MSE", *errors[:4], "slope", slope[0])
 
     errors = np.mean(losses, axis=0)
@@ -169,6 +211,12 @@ def main(root, details):
     for shift in (-5, 5):
         score(f"shift {shift}", sample(shift=shift))
     score("prior", sample(anchor=-9))
+    influence(rows)
+    separated = []
+    for row in sorted(rows, key=lambda r: (r.case.date, r.time)):
+        if not separated or row.case.date != separated[-1].case.date or row.time-separated[-1].time >= 6*NS:
+            separated.append(row)
+    score("six seconds apart", separated)
 
 
 if __name__ == "__main__":
