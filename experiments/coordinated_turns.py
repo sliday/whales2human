@@ -29,10 +29,41 @@ def turns(head, pitch, start):
     return 100*(axis[:-1].conj()*axis[1:]).imag
 
 
-def compare(a, b):
+def matches(a, b):
     x, y = a[:, None], b[None, :]
-    matched = np.sign(x*y)*np.minimum(abs(x), abs(y))
+    return np.sign(x*y)*np.minimum(abs(x), abs(y))
+
+
+def compare(a, b):
+    matched = matches(a, b)
     return matched.trace()/5, (matched.sum()-matched.trace())/20
+
+
+EXAMPLE = (1350, 1501)
+
+
+def example(a, b, time, motion, heads):
+    for shift in range(-5, 6):
+        scores = []
+        for start in (-80, 10):
+            pair = []
+            for call, t in ((a, time+shift*STEP), (b, b.fifth)):
+                pitch, head = motion[call.tag][1], heads[call.tag]
+                i = (t-1)//STEP+start
+                if start < 0 and (i+50)*STEP >= call.start:
+                    raise ValueError("Earlier window includes the opening")
+                pair.append(turns(head, pitch, i))
+                if shift == 0:
+                    window = slice(i-4, i+51)
+                    step = (np.diff(head[window])+np.pi) % (2*np.pi)-np.pi
+                    print("sequence", start, call.tag, *pair[-1], "peak pitch and step (degrees)",
+                          np.degrees(abs(pitch[window]).max()), np.degrees(abs(step).max()))
+            if shift == 0:
+                table = matches(*pair)
+                print("contributions", start, *(table.diagonal()-table.mean(axis=1))/4)
+            same, other = compare(*pair)
+            scores.extend((same, other, same-other))
+        print("example shift", shift, "before and after", *scores)
 
 
 def observations(root):
@@ -49,6 +80,8 @@ def observations(root):
         x, y = (by_row[i] for i in case.rows[:2])
         a, b = (x, y) if x.tag == case.caller else (y, x)
         time = a.start+case.lead+shift*STEP
+        if case.rows[:2] == EXAMPLE and shift == anchor == 0:
+            example(a, b, time, motion, heads)
         past, future, inputs, depths = [], [], [], []
         steep = False
         jumped = set()
@@ -129,10 +162,18 @@ def influence(rows):
     changes = []
     for i, row in enumerate(rows):
         keep = np.arange(len(rows)) != i
-        after = saving(errors(keep), keep)
+        fitted = errors(keep)
+        after = saving(fitted, keep)
         changes.append(after-a)
         if not full[i]:
             print("partial", *row.case.rows[:2], "squared errors", *original[i], "saving without", after)
+        if row.case.rows[:2] == EXAMPLE:
+            scored = saving(original, keep)
+            trained = saving(fitted, all_rows)
+            print("example loss from score, fit", (a-scored+trained-after)/2, (a-trained+scored-after)/2)
+            for held in folds:
+                print("example train omission", dates[held][0], gain[held].mean(),
+                      (fitted[held, 0]-fitted[held, 1]).mean())
     for flag in (False, True):
         i = max(np.flatnonzero(full == flag), key=lambda j: abs(changes[j]))
         print("largest absolute influence", "full" if flag else "partial", *rows[i].case.rows[:2], changes[i])

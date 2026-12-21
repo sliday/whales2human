@@ -116,3 +116,16 @@ This clock check does not establish that the sounds caused a turn.
 For these two rows alone, separate the effect on training from the effect on scoring as above.
 Report the saving for each held date with and without this opening in training.
 Do not tune the forecast further. New evidence requires other encounters.
+
+## Did those turns start before the first click?
+
+We saw a stable contrast in this one selected case. Both tags gave negative scores in seconds +1 to +2 and +2 to +3.
+We have not located the start of that trend. The earlier comparison ended three seconds before the decision.
+Use these same signed one-second scores on each tag at 0.1 s intervals.
+From the endpoint at +2 s, walk back to the earliest endpoint in the uninterrupted negative stretch.
+Search down to −8 s and report censoring if necessary. Repeat for all eleven offsets.
+Compare the endpoint with that tag's own first click and the forecast time.
+Report the last signed score ending before each local first click, with the score ending before the decision.
+An earlier negative endpoint shows that a change in that direction preceded the cue on that record.
+A later endpoint cannot establish when the animal began to turn or why.
+Keep this chronology separate from the forecast decision.
