@@ -76,3 +76,24 @@ Count overlapping outcome windows on a common clock across both caller roles.
 
 Check the event times and key scores with a separate implementation. Preserve misses and earlier tests.
 No clock setting or coverage check creates an independent encounter. A new claim needs independent dates.
+
+## Can four partial matches explain the change of sign?
+
+We set the primary test in `1760df7d`. We saw all aggregate checks, slopes, and the largest benefit and cost.
+Adding h reduced error by 2.46% against movement but lost to zero. All four training coefficients were negative.
+We saw a 5.37% increase on full matches. The four partial matches and the prior depth results are known.
+We retain the failed primary decision. This exploratory check concerns the cause of the score difference.
+
+Use the same folds and each date's mean squared error. Compare these four combinations.
+
+1. Train and score on all eligible openings in their respective dates.
+2. Leave partial matches out of the score alone.
+3. Leave partial matches out of training alone.
+4. Leave them out of both.
+
+Average the effect of each exclusion over the two orders of exclusion. Report the two contributions to lost saving.
+Remove each partial match in turn from both fitting and scoring and repeat.
+Print the four S01 row pairs and their original errors. Compare the largest influence with all other single removals.
+Keep dates separate. Count the improvements, losses and ties.
+Check the result after keeping one call per nonoverlapping six-second window, in decision order on the first tag.
+These are checks of influence, not reasons to select a new subset or change the forecast.
