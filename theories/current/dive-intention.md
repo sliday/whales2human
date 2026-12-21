@@ -53,6 +53,10 @@ Reconstructing a sound or passing it through two models cannot supply that evide
 - Make the first prediction from the listener's prior speed, pitch, depth, time near the surface and recent activity. Include the sender's motion and shared context where observable. Make a second prediction adding just the sound. Keep all dates and simultaneous recordings of one encounter together.
 - Compare on unseen encounters using a specified score such as mean squared error of the predicted probabilities. Shift the cue within comparable behavior periods. Check for the same change *before* the cue and exclude movements already underway.
 
+On four pairs, click spacing raised the [depth gap error](../failed/vertical-gap.md).
+In one separate trio, we found no reliable [approach after a possible creak](../failed/gulf-range.md).
+To test a response, track both animals and measure the recipient's motion toward the caller's position at the cue.
+
 **What would change our minds?** If the acoustic model fails to improve on movement or the listener has started turning first, retain the simpler explanation. If it helps on independent encounters, show the unsuccessful cases and the strongest remaining common cause. A useful forecast would still leave intentional signaling open.
 
 [Inputs and credit](../../SOURCES.md) · [Log](../../LOG.md) · [Participation rules](../../AGENTS.md)

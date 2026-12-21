@@ -314,6 +314,45 @@ The [speed comparison](../theories/failed/speed-correction.md) gives errors in t
 Use `held` for predictions on other dates and `bound` for fits on the same observations.
 Use `bounded` for held-out predictions with a surface limit. Expect 4.748, 5.034, 5.311 and 5.086 m².
 
+## Vertical gap
+
+Use the [paired motion inputs](#paired-motion) and the same Python environment.
+Run the [vertical gap test](vertical-gap-plan.md) from the repository root.
+
+```sh
+python3 -I experiments/vertical_gap.py "$D" --details
+```
+
+Expect 137 shared openings on four dates and 910 of 999 rotations at least as good as the original.
+Read the first five errors as unchanged depth, speed, movement history, recipient update and caller update.
+The [mean squared errors](../theories/failed/vertical-gap.md) are 1.866, 2.941, 4.569, 5.364 and 4.330 m².
+
+## Gulf range
+
+Use Python 3.12.11 and an external directory for [SWSS](../SOURCES.md#s174g-gulf-trio) and [LATTE](../SOURCES.md#s344l-three-tag-distances).
+Run these commands from the repository root. The [analysis](gulf_range.py) checks both PDF hashes before extraction.
+
+```sh
+G=$(mktemp -d)
+python3 -m venv "$G/env"
+"$G/env/bin/python" -m pip install numpy==2.4.6 pillow==13.0.0 pypdf==7.4.2
+curl -fLsS 'https://espis.boem.gov/final%20reports/3041.pdf' -o "$G/swss.pdf"
+curl -fLsS 'https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/7720/A_description_of_LATTE_outputs_with_appendices_V2.pdf?isAllowed=y&sequence=3' -o "$G/latte.pdf"
+"$G/env/bin/python" -I experiments/gulf_range.py "$G"
+```
+
+We set the axes and symbol template by inspection. Replay needs no manual marks.
+Expect panel order B, C, A and an offset of 37,732 seconds.
+Each `case` gives the minute since midnight, the tag, seven errors in metres and the saving against movement.
+The first three errors compare unchanged distance, movement and the [planned approach](gulf-range-plan.md) on two distances.
+The next four compare movement, the marked tag, the alternative tags and all pairs on three distances.
+Expect 29 decisions with errors of 65.17, 57.42 and 59.05 m on the two distances.
+
+Each `clock` line gives the shift in seconds, sample, count, two movement comparisons and three errors across all pairs.
+The last four values give the best grid reduction, its error, the lower error bound and the maximum percentage gain.
+Expect an upper bound of 4.87% across the 21 settings.
+The [reversal check](../theories/failed/gulf-range.md) gives three cases in 73 later minutes and two in 40 earlier minutes.
+
 ## Paired voices
 
 Use the [departure environment](#departure-coverage), both annotation

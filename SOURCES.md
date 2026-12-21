@@ -40,6 +40,8 @@ This is the ledger for the work published here. The original researchers collect
 | 2026-12-20 | @sliday · [Combined branch](experiments/combined-findings.md) | [T02 early share](theories/current/early-share.md) | We reused [S19A](#s19a-retagged-deployment) roles, gaps and pulse estimates with [S06](#s06-depth-and-posture) depth and pitch. We used the [S12](#s12-autoresearch) method. |
 | 2026-12-20 | @sliday · [Combined branch](experiments/combined-findings.md) | [T01 movement](theories/failed/paired-motion.md) and [speed](theories/failed/speed-correction.md) | We matched four pairs in [S01](#s01-dominica-dialogues) and [S22](#s22-retagged-dominica-codas). We used eight [S06](#s06-depth-and-posture) files for motion, coverage and a surface limit. We used the [S12](#s12-autoresearch) method. |
 | 2026-12-20 | @vezmenov · [PR #5](https://github.com/DenisSergeevitch/whales2human/pull/5) | [T02 / #5](theories/failed/latest-gap.md) | Reuse [S01](#s01-dominica-dialogues) development dialogues and [S04](#s04-may-recordings) first worksheets from [W03](discoveries/paired-starts.md) sources. Score successive first gaps by local focal role, including alternate views and a disputed-sheet check. [Correction](theories/failed/latest-gap.md#checking-both-tags) checks complete gap vectors on both tags before choosing a view. May unchanged. No new external data. |
+| 2026-12-21 | @sliday · [Separation branch](https://github.com/sliday/whales2human/tree/research/pair-separation) | [T01 vertical gap](theories/failed/vertical-gap.md) | We reused [S01](#s01-dominica-dialogues), [S22](#s22-retagged-dominica-codas) and [S06](#s06-depth-and-posture) to compare both depths after 137 shared openings. We used [S12](#s12-autoresearch). |
+| 2026-12-21 | @sliday · [Separation branch](https://github.com/sliday/whales2human/tree/research/pair-separation) | [T01 Gulf range](theories/failed/gulf-range.md) | We matched depth and possible creaks in [S174G](#s174g-gulf-trio) to distances in [S344L](#s344l-three-tag-distances). We used [S12](#s12-autoresearch) to test approach and timing. |
 
 For a new entry use the date, owner, linked PR number, experiment ID, linked source IDs and exact use. Record new inputs, reuse and corrected credit explicitly. For a change that uses no research source, state what changed and write “No new data or external material.” A proposal distinguishes planned sources from those already used.
 
@@ -258,6 +260,32 @@ The [license file](https://github.com/MaorAssayag/coda-sequences-relations-and-p
 contains Apache 2.0. The authors mention MIT in the
 [README](https://github.com/MaorAssayag/coda-sequences-relations-and-prediction/blob/aab40e2bac7bf2dae2c3b9b2b752ba262b66fc93/README.md).
 Separate table terms remain unclear. We share our classifications and source locators only.
+
+## S174G Gulf trio
+
+Ann E. Jochens and Douglas C. Biggs, editors, 2003.
+[Sperm Whale Seismic Study in the Gulf of Mexico, Annual Report, Year 1](https://espis.boem.gov/final%20reports/3041.pdf#page=128).
+OCS Study MMS 2003-069. Credit the SWSS field teams and Peter Tyack, Mark Johnson and Patrick Miller at Woods Hole Oceanographic Institution (§5.7).
+We read the three depth curves and possible creak symbols in Figure 5.7.6, printed page 119, for 11 September 2002.
+We used the symbol method from [#174](https://github.com/DenisSergeevitch/whales2human/pull/174).
+We could not verify reuse rights for the figures or underlying records. We link the report and omit the plots and tracks.
+
+SHA-256 `d63abe59950191c69c88b3d9500b35614ffcc755d3626155e0e7b362204ed8e3`
+
+## S344L Three-tag distances
+
+Tiago A. Marques and Len Thomas, University of St Andrews, 2015.
+[A description of LATTE outputs](https://hdl.handle.net/10023/7720), [version with appendices V2](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/7720/A_description_of_LATTE_outputs_with_appendices_V2.pdf?isAllowed=y&sequence=3#page=377).
+Mark Johnson supplied the data for the appendix of 28 June 2011, pages 377–382.
+We read three depths and three pairwise distances at three-second intervals from Figure 1 on page 379.
+We used the plot order AB, BC, AC, which differs from the text. The authors report accuracy within 1 m for depth and 10 m for range on page 378. We omitted missing ranges.
+We cannot verify permission to redistribute figures or tracks. We link the archive and share our method and summary.
+
+We adapted @vezmenov's [#344](https://github.com/DenisSergeevitch/whales2human/pull/344) method to match S174G by depth.
+We checked clock offsets, tag order and triangle geometry for the [range test](experiments/README.md#gulf-range).
+We infer the encounter from the profiles. We count the two reports as one observation of a trio.
+
+SHA-256 `764f42ccabc5e98badad5d228d0218704b97c6f7f75de16ca23ab0a7522da963`
 
 ## Adding credit
 

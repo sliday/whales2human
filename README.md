@@ -35,6 +35,9 @@ See [the combined findings](experiments/combined-findings.md) for the controls, 
 
 ## Discoveries so far
 
+*On 2026-12-21, @sliday reviewed the four discoveries on the [separation branch](https://github.com/sliday/whales2human/tree/research/pair-separation).
+We found no change after the [depth gap](theories/failed/vertical-gap.md) and [Gulf distance](theories/failed/gulf-range.md) tests.*
+
 | What we heard | What the evidence supports |
 | --- | --- |
 | [A slowdown near the end](discoveries/closing.md) | In fast sequences, a long gap from click nine onward often leaves at most two more clicks. The forecast worked in **154 of 162** Caribbean cases and **268 of 285** in the main Pacific sample. Counting alone explains part of that success. |

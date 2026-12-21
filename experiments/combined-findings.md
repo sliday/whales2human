@@ -6,6 +6,12 @@ The strongest apparent gain came from a forecast that projected an ascent past t
 
 @sliday · 20 December 2026 · [Research log](../LOG.md) · [Data and credits](../SOURCES.md)
 
+## Follow-up on 21 December
+
+We found that 25 of 63 improvements in the [vertical gap](../theories/failed/vertical-gap.md) hid a worse forecast for the possible recipient.
+On [one Gulf trio](../theories/failed/gulf-range.md), a fixed approach after possible feeding creaks missed our 5% target at all 21 clock settings.
+Neither test establishes who moved toward whom.
+
 ## One call changed the depth result
 
 On 19 March 2015, a tag measured a depth of 1.01 m at click five and 0.93 m 20 seconds later.

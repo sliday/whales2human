@@ -271,6 +271,7 @@ def describe_reversal(z, r, minute, source, times):
 
 def reversals(z, r, marks, offset, window):
     counts = defaultdict(Counter)
+    eligible, observed = [], []
     for minute in window:
         tags = [k for k in "ABC" if marks[k][minute-2] >= 31]
         stats = counts[min(len(tags), 2)]
@@ -285,6 +286,7 @@ def reversals(z, r, marks, offset, window):
             stats["missing earlier history"] += 1
             continue
         stats["minutes"] += 1
+        eligible.append(minute)
         outward = r[:, times-40] - r[:, times-80]
         inward = r[:, times] - r[:, times+40]
         for source in "ABC":
@@ -293,12 +295,22 @@ def reversals(z, r, marks, offset, window):
             role = "marked" if source in tags else "other"
             stats[(role, bool(passed))] += 1
             if passed:
+                observed.append((len(eligible)-1, source))
                 print("survivor", minute, source, "flags", "".join(tags) or "none",
                       "minimum increases", *outward[sides].min(axis=1),
                       "minimum decreases", *inward[sides].min(axis=1))
                 describe_reversal(z, r, minute, source, times)
     for n, stats in sorted(counts.items()):
         print("reversal counts", n, dict(stats))
+    print("eligible", window.start, len(eligible), "reversals", len(observed))
+    if not observed:
+        return
+    hits = [sum(marks[k][eligible[(j+shift) % len(eligible)]-2] >= 31 for j, k in observed)
+            for shift in range(len(eligible))]
+    print("marked reversals", hits[0], "as many", sum(h >= hits[0] for h in hits), "of", len(hits))
+    for lag in (-2, -1, 0, 1, 2):
+        flags = [int(marks[k][eligible[j]-2+lag] >= 31) for j, k in observed]
+        print("mark offset", lag, "hits", sum(flags), "flags", *flags)
 
 
 def main(root):
@@ -322,6 +334,7 @@ def main(root):
     report("early", select(z, r, marks, offset, range(675, 796)))
     clock_check(z, r, marks, offset, window)
     reversals(z, r, marks, offset, window)
+    reversals(z, r, marks, offset, range(675, 790))
 
 
 if __name__ == "__main__":

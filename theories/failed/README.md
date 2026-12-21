@@ -4,6 +4,8 @@ A failed prediction rules out a particular explanation under particular conditio
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T01 · Click spacing predicts the depth gap](vertical-gap.md) | Error rose from 4.57 to 5.36 m². | Check each whale's depth error before interpreting the gap. |
+| [T01 · A creak predicts approach](gulf-range.md) | On one trio, mean error rose from 57.42 to 59.05 m. | Check clock offsets and compare alternative sources. |
 | [T01 · Click spacing improves a depth forecast](paired-motion.md) | Error rose from 8.59 to 9.67 m² on 137 calls. | Use the recipient's own recent speed. |
 | [T01 · Gap proportions correct the speed forecast](speed-correction.md) | One ascent past the surface in the forecast accounted for the apparent gain. | Set the surface limit before the next test. |
 | [F01 · A fast repeat brings the other whale in](rapid-invitation.md) | Similar break rates after ordinary clicks. One apparent reply reached another buoy before the proposed cue. | Verify arrival order and compare the other whale's own pace. |
