@@ -1,0 +1,78 @@
+# T01 · Do whales turn together after an opening with shorter late gaps?
+
+21 December 2026 · @sliday with Codex · exploratory
+
+We expect more simultaneous turns in the same direction when the last two gaps are short relative to the first two.
+The alternative is that both whales keep their prior pace or share a dive or a stroke cycle.
+We predict movement of the pair. Even a positive result cannot identify which whale led.
+
+We know the [depth results](../theories/failed/vertical-gap.md) on these four dates and the source and clock disputes.
+We checked field availability and decision times. We have not scored this turn measure.
+Other analysts tested [alignment](https://github.com/DenisSergeevitch/whales2human/pull/90),
+[turn direction](https://github.com/DenisSergeevitch/whales2human/pull/309)
+and [accelerating openings](https://github.com/DenisSergeevitch/whales2human/pull/341).
+We compare the same five turns at matched and mismatched seconds.
+The animals can turn together without facing the same way. These tags do not establish distance or travel direction.
+
+## One observation
+
+Reuse the [selection and clocks](paired-motion-plan.md#one-observation-per-shared-opening) for 137 shared openings.
+Use [S01](../SOURCES.md#s01-dominica-dialogues) with [S22](../SOURCES.md#s22-retagged-dominica-codas) to assign A as possible caller and B as possible recipient.
+At click five on B, transfer that instant to A with the fixed offset. Do not wait for A's fifth click.
+On each [S06](../SOURCES.md#s06-depth-and-posture) tag take the last sample strictly before that instant as index zero.
+Require finite pressure, pitch, roll, heading and acceleration from −15 to +7 seconds inclusive on both tags.
+Report missing windows. We use future coverage and full marks for eligibility alone.
+The 10 Hz records and partial annotations cannot establish direct arrival, hearing, silence or source identity.
+
+## One outcome
+
+Use the horizontal components of the forward axis, cos(pitch) times (cos(heading), sin(heading)).
+At each endpoint average the last five samples including the endpoint. Do not normalize.
+For each second compute 100 times the signed determinant of its two mean vectors, start then end.
+This unitless score discounts steep pitch and cancels any constant heading offset on either tag.
+Count one-sample heading changes above 90° after wrapping to ±180° over the full 22 seconds.
+Also count forecasts with absolute pitch at or above 60° on either tag during the outcome, including the first trailing window.
+Repeat on the remainder as a diagnostic. Future pitch cannot select a live forecast.
+
+Use endpoints +1 through +6 seconds. This gives five one-second turns per whale after the decision.
+For two turns x and y, count sign(xy) times the smaller absolute score.
+Average these values for coincident seconds, then subtract the average across all 20 unequal pairs.
+Call the difference C. A positive C means closer timing of turns in the same direction relative to these other pairings.
+Constant turns and a motionless partner give zero. Staggered turns can give negative C.
+Report each mean and C by date. This comparison preserves each whale's five movements.
+
+## Forecast at click five
+
+Compare zero, the previous C, and a ridge forecast from movement, shared conditions and opening duration.
+Use endpoints −5 through zero for the previous C. Include the following inputs.
+
+- For A then B use the five prior signed scores in order and their mean absolute value.
+  Add depth and pitch at zero, their changes since −5 seconds and the count of wearer starts in the ten seconds before zero.
+  Use the paired analysis's filtered depth and raw pitch. Count S01 starts in the half-open interval before the exact decision.
+  Omit the current opening on both tags.
+- Add previous C, absolute depth difference at zero and the natural log of B's first four gaps combined in seconds.
+
+Add one cue h, the first two gaps on B divided by the combined first four.
+Use the [paired ridge fit](paired_motion.py) with penalty five, training means and population deviations.
+Hold out each date in turn. Average squared errors within dates and give dates equal weight.
+Report error saved against movement, all date scores, the signs of the fitted cue coefficients and the largest benefit and cost.
+Count overlapping outcome windows on a common clock across both caller roles.
+
+## Challenges and decision
+
+1. Rotate h within date and caller in the original event order. Use 999 draws as in the paired analysis, seed zero.
+   Count savings at least as large as observed. Include the original in numerator and denominator.
+2. Repeat after omitting each date and refitting. Also use only full matches and only the first opening of each [run](paired-motion-plan.md).
+   Check all events with A's sample index shifted by −5 and +5 samples, including its inputs and activity clock.
+3. Use a placebo decision nine seconds earlier on both tags. Recompute all motion and activity inputs there.
+   Keep the same duration and h as future labels. Test the five seconds ending three seconds before the real decision.
+   Compare the date-balanced mean of C before and after the opening. The placebo is a retrospective association.
+4. Require 80 openings on at least three dates for the primary comparison. Require at least 15 runs for the run check.
+   Retire the forecast on this sample if h adds no saving against movement or fails to beat zero.
+   For a candidate require at least 5% lower error than movement and a win over both simple alternatives.
+   Require a positive coefficient on each fold, positive savings on three dates, all deletions, both subsets and both clock shifts.
+   Require a rotation fraction below .05 and higher percentage savings than on the placebo.
+   Require positive mean C after the call and a higher mean than before. Call other results inconclusive.
+
+Check the event times and key scores with a separate implementation. Preserve misses and earlier tests.
+No clock setting or coverage check creates an independent encounter. A new claim needs independent dates.
