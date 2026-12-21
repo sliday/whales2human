@@ -70,3 +70,16 @@ This measure reduces the weight of steep pitch. It cannot establish travel direc
 
 Separate implementations will check the pairs and scores. This is a within-wearer challenge to one explanation.
 It cannot replicate a paired caller forecast without independent source assignments and a second synchronized tag.
+
+## After the primary score
+
+The smaller turn won 52/121 pairs and 36.38% by date. We retire that rule.
+At three seconds earlier the score rose to 65.59% by date but only 60/121 across pairs.
+We saw all six scores, the names, the deletion ranges and the window overlap counts.
+
+As an exploratory check, link dates that share an S19A wearer name on scored tags.
+Reverse whole groups together. Keep the original date weights.
+In each permutation take the largest absolute departure from 50% across the six times.
+This allows either direction and a choice of time. Compare it to the observed maximum.
+Also report the pooled scores, the scores without 061b and the result after we omit both pairs in each overlap.
+Keep the original matches. These checks cannot rescue a failed prediction.
