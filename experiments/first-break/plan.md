@@ -67,3 +67,13 @@ Repeat with ±2 s and ±100 ppm for the clock, then with no prior depth constrai
 Run the same tests on 248. Even a strong directional result there cannot imply two callers.
 Shift B by ±600 and ±1200 s relative to nominal before matching and count accepted triggers as decoys.
 Verify temporal truncation and the decisive calculations independently. Run Python 3.12 and NumPy 2.4.6 via `python3 -IB experiments/first-break/forecast.py /path/to/clall.txt`.
+
+## Additional controls before the score
+
+For [#1633](https://github.com/DenisSergeevitch/whales2human/pull/1633)'s concern about copies, repeat both counts after removing likely shared marks.
+Within each earlier or future window, match all runs from step 1 with all ten marks inside that window. Apply no lockout to these runs.
+Omit every gap touching one of these marks on its own list. Leave issue times, completeness and clocks fixed. Keep zero counts.
+Report earlier versus later winners and the raw sign of d even for complete trials without clock decisions on either deployment.
+Repeat the main rule with a 90 s lockout, including calibration, to separate the earlier and later windows across successive triggers.
+For the doubled clock limits only, use [t+8,t+38) because 6 seconds need not cover that wider range. Keep the 60 s lockout.
+Use the same calendar bounds for triggers in all runs. Check all cutoffs by truncating the lists through t.
