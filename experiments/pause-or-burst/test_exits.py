@@ -4,6 +4,7 @@ import runpy
 import unittest
 from collections import Counter
 from itertools import accumulate
+from math import inf, nextafter
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -112,6 +113,61 @@ class Comparison(unittest.TestCase):
         totals["late", "gap"] += 1
         parts[0] = (0, 0)
         self.assertEqual(e.decision(totals, parts, .4, weak), "open")
+
+
+class Transfer(unittest.TestCase):
+    burst = [.125] * 10 + [1.75]
+
+    @staticmethod
+    def rank(gaps, buzz=()):
+        return e.rank(list(accumulate(gaps, initial=0.)), buzz)
+
+    def test_history_and_follow_up_match_development(self):
+        c, _ = self.rank([1] * 19 + [.5] + self.burst)
+        self.assertEqual((c["history"], c["n"]), (c["marks"], 0))
+        # Addition rounds this endpoint to 64, but less than three seconds remain.
+        c, _ = e.rank([*range(40, 61), nextafter(61., inf), 64.], [])
+        self.assertEqual((c["edge"], c["n"]), (1, 0))
+
+    def test_exact_ratio_cutoff_and_no_alarms(self):
+        c, errors = self.rank([1.25] * 20 + [.75] + self.burst, [25.75])
+        self.assertEqual((c["n"], c["runs"], c["k"], c["baseline"]), (1, 1, 0, 0))
+        self.assertEqual((c["near"], c["near_hit"], errors), (1, 0, [None, 1]))
+        self.assertIsNone(e.precision_gain(c))
+
+    def test_consecutive_alarms_count_and_prior_label_matches(self):
+        c, errors = self.rank([1] * 21 + [.5, .5] + self.burst, [21, 82])
+        self.assertEqual((c["n"], c["k"], c["hits"], c["both"]), (3, 2, 1, 1))
+        self.assertEqual((c["near"], c["near_hit"], c["minus"], c["plus"]), (1, 1, 1, 0))
+        self.assertEqual((c["false"], c["missed"], errors), (1, 0, [2, None]))
+
+    def test_equal_final_gaps_use_earlier_mark(self):
+        missed = [.5] * 21 + self.burst
+        false = [1] * 20 + [.5, 3]
+        c, errors = self.rank(missed + [3] + false)
+        self.assertEqual((c["k"], c["hits"], c["baseline"], errors), (1, 0, 1, [2, 1]))
+        self.assertEqual(e.precision_gain(c), -1)
+        c, errors = self.rank(false + missed)
+        self.assertEqual((c["baseline"], errors), (0, [1, 2]))
+
+    def test_fixed_cutoff_uses_repeats_and_retains_all_ties(self):
+        # 413,471 eligible seconds, 3,966 quarter seconds and one half second.
+        tail = list(accumulate([1] * 20 + [.25] * 3966 + [.5, 3], initial=0))
+        cutoff = e.calibration([(TAG, range(413495), []), ("sw16_130a", tail, [])])
+        self.assertEqual(cutoff, .5)
+        times = list(accumulate([.5] * 22 + self.burst, initial=0))
+        c, _ = e.rank(times, [], cutoff)
+        self.assertEqual((c["k"], c["fixed"], c["fixed_hits"]), (0, 2, 1))
+
+    def test_pool_exclusive_hits_with_a_tag_without_runs(self):
+        short = [.5] * 21 + self.burst
+        shorter_than_pace = [2] * 20 + [1] + self.burst
+        c, _ = self.rank(short + [3] + shorter_than_pace + [3] + [1] * 20 + [.375] + self.burst)
+        self.assertEqual((c["k"], c["hits"], c["baseline"], c["both"]), (2, 2, 2, 1))
+        empty, _ = self.rank([1] * 20 + [.5, 3])
+        self.assertEqual((empty["runs"], empty["k"], empty["false"]), (0, 1, 1))
+        gain, _ = self.rank([.5] * 21 + [3] + shorter_than_pace)
+        self.assertEqual(e.precision_gain(c + empty + gain), .25)
 
 
 if __name__ == "__main__":

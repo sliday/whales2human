@@ -2,6 +2,30 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+## Pause or burst
+
+[Evidence](../theories/current/pause-or-burst.md) · [First plan](pause-or-burst/plan.md) · [Transfer](pause-or-burst/transfer.md).
+Use Python 3.11 or later with the standard library. I used 3.12.11.
+Set INPUT to a directory outside the checkout. Save these original files there.
+
+- [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt as clall.txt
+- [S299R](../SOURCES.md#s299r-regular-search-trains) Supplement_data.csv as r.csv
+- [S101B](../SOURCES.md#s101b-buzz-tables) Data Sheet 1 as b.zip
+
+```sh
+python3 -IB experiments/pause-or-burst/test_exits.py
+python3 -IB experiments/pause-or-burst/exits.py "$INPUT/clall.txt" "$INPUT/r.csv"
+python3 -IB experiments/pause-or-burst/exits.py --transfer "$INPUT/clall.txt" "$INPUT/b.zip"
+```
+
+The program verifies each digest. It reads only the btab CSV from the ZIP.
+Expect 17 tests, an open first decision with 23 rapid runs, then 405 hits against 425 at equal alarm counts.
+The exploratory absolute cutoff gives 372 hits. No manual selection.
+
+Separate Codex agents recounted outcomes, annotation links and transfer scores from the plans and original files.
+Exact decimal arithmetic changed one ordinary continuation in the ten-back control and left the scores intact.
+I corrected the RC shift direction after an asymmetric test and a recount. The subtraction check for follow-up preserved the transfer counts.
+
 ## Dive floor
 
 [T-1659](../theories/current/dive-floor.md) · [Plan](dive-floor-plan.md).

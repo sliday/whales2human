@@ -310,7 +310,21 @@ EARLY = ("05_196a", "05_199a 05_199b 05_199c", "08_152a", "09_141a 09_142a",
 BUZZES = "2b11e1a81e552916a49a3a494ad588dddaa992a8d728b25bd2f1cdc9897b7be5"
 
 
-def rank(times, buzz):
+def calibration(records):
+    lengths = []
+    for _, times, _ in records:
+        run = 0
+        for x, y in pairwise(times):
+            d = y - x
+            run = run + 1 if .2 <= d <= 2.5 else 0
+            if run >= 21 and times[-1] - y >= 3:
+                lengths.append(d)
+    if len(lengths) != 417438:
+        raise ValueError("Check development opportunity count")
+    return sorted(lengths)[3966]
+
+
+def rank(times, buzz, cutoff=None):
     gaps = [0.] + [y - x for x, y in pairwise(times)]
     counts = Counter(marks=len(times))
     run = 0
@@ -320,7 +334,7 @@ def rank(times, buzz):
         run = run + 1 if .2 <= d <= 2.5 else 0
         if run < 21:
             counts["history"] += 1
-        elif times[i] + 3 > times[-1]:
+        elif times[-1] - times[i] < 3:
             counts["edge"] += 1
         else:
             eligible.append(i)
@@ -329,6 +343,9 @@ def rank(times, buzz):
             if outcome(gaps, i) == "rapid":
                 rapid.add(i)
     ranked = set(sorted(eligible, key=gaps.__getitem__)[:len(alarms)])
+    if cutoff is not None:
+        fixed = {i for i in eligible if gaps[i] <= cutoff}
+        counts.update(fixed=len(fixed), fixed_hits=len(fixed & rapid))
     common = len(alarms & rapid & ranked)
     hits = alarms & rapid
     missed, false = rapid - alarms, alarms - rapid
@@ -355,12 +372,21 @@ def transfer(clicks, archive):
             if row["ind"] in tags and float(row["duration"]) > 0:
                 starts[row["ind"]].add(float(row["sfromtot"]))
     blocks = [Counter() for _ in EARLY]
-    for tag, times, _ in recordings(clicks, tags):
-        counts, errors = rank(times, sorted(starts[tag]))
+    records = recordings(clicks, TAGS | tags)
+    cutoff = calibration(next(records) for _ in TAGS)
+    print("development cutoff", cutoff)
+    for tag, times, _ in records:
+        counts, errors = rank(times, sorted(starts[tag]), cutoff)
         print(tag, counts, "first false/missed", errors)
         blocks[tags[tag]].update(counts)
     total = sum(blocks, Counter())
     print("Transfer", total)
+    print("exclusive hits", total["hits"] - total["both"], total["baseline"] - total["both"])
+    if total["runs"] and total["n"]:
+        print("base rate", total["runs"] / total["n"])
+        for method, alarms in (("hits", "k"), ("baseline", "k"), ("fixed_hits", "fixed")):
+            precision = total[method] / total[alarms] if total[alarms] else None
+            print(method, "precision", precision, "recall", total[method] / total["runs"])
     deletions = []
     for name, block in zip(EARLY, blocks):
         deletions.append(precision_gain(total - block))
@@ -383,7 +409,8 @@ def transfer(clicks, archive):
     lo, hi = (draws[math.floor(p * (len(draws) - 1))] for p in (.025, .975))
     useful = total["hits"] >= .1 * total["k"] and total["hits"] >= .5 * total["runs"]
     better = lo > 0 and all(x is not None and x > 0 for x in deletions)
-    print("limits", lo, hi, "useful", useful, "advantage", better)
+    verdict = "ratio" if better and useful else "baseline or tie" if hi <= 0 else "unresolved"
+    print("limits", lo, hi, "useful", useful, "advantage", verdict)
 
 
 if __name__ == "__main__":
