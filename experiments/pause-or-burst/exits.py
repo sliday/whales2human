@@ -5,10 +5,12 @@ import math
 import sys
 from bisect import bisect_left, bisect_right
 from collections import Counter, defaultdict
+from io import TextIOWrapper
 from itertools import pairwise
 from pathlib import Path
 from random import Random
 from statistics import median
+from zipfile import ZipFile
 
 CLICKS = "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2"
 TRAINS = "6727f0d724cfdc52c54b620380b85d944ce3f41bfdc4be2b305550523005587d"
@@ -27,7 +29,6 @@ def verify(path, expected):
 
 
 def inputs(clicks, trains):
-    verify(clicks, CLICKS)
     verify(trains, TRAINS)
     starts = defaultdict(set)
     with trains.open(newline="") as f:
@@ -36,17 +37,23 @@ def inputs(clicks, trains):
                 starts[row["ind"], row["label"]].add(float(row["sfromtot"]))
     if {t for t, _ in starts} != set(TAGS):
         raise ValueError("Check S299R roster")
-    data = {f'"{tag}"'.encode(): {} for tag in TAGS}
+    for tag, times, depth in recordings(clicks, TAGS):
+        yield tag, times, depth, sorted(starts[tag, "RC"]), sorted(starts[tag, "BUZZ"])
+
+
+def recordings(clicks, tags):
+    verify(clicks, CLICKS)
+    data = {f'"{tag}"'.encode(): {} for tag in tags}
     with clicks.open("rb") as f:
         next(f)
         for line in f:
             _, time, tag, depth = line.split()
             if tag in data:
                 data[tag].setdefault(float(time), float(depth))
-    for tag in TAGS:
+    for tag in tags:
         marks = data.pop(f'"{tag}"'.encode())
         times = sorted(marks)
-        yield tag, times, [marks[t] for t in times], sorted(starts[tag, "RC"]), sorted(starts[tag, "BUZZ"])
+        yield tag, times, [marks[t] for t in times]
 
 
 def warning(gaps, i):
@@ -298,5 +305,89 @@ def main(clicks, trains):
     audit.show()
 
 
+EARLY = ("05_196a", "05_199a 05_199b 05_199c", "08_152a", "09_141a 09_142a",
+         "09_153a", "09_160a", "10_147a", "10_149a 10_150a")
+BUZZES = "2b11e1a81e552916a49a3a494ad588dddaa992a8d728b25bd2f1cdc9897b7be5"
+
+
+def rank(times, buzz):
+    gaps = [0.] + [y - x for x, y in pairwise(times)]
+    counts = Counter(marks=len(times))
+    run = 0
+    eligible = []
+    alarms, rapid = set(), set()
+    for i, d in enumerate(gaps):
+        run = run + 1 if .2 <= d <= 2.5 else 0
+        if run < 21:
+            counts["history"] += 1
+        elif times[i] + 3 > times[-1]:
+            counts["edge"] += 1
+        else:
+            eligible.append(i)
+            if d / median(gaps[i-5:i]) < .60:
+                alarms.add(i)
+            if outcome(gaps, i) == "rapid":
+                rapid.add(i)
+    ranked = set(sorted(eligible, key=gaps.__getitem__)[:len(alarms)])
+    common = len(alarms & rapid & ranked)
+    hits = alarms & rapid
+    missed, false = rapid - alarms, alarms - rapid
+    counts.update(n=len(eligible), runs=len(rapid), k=len(alarms), hits=len(hits),
+                  baseline=len(rapid & ranked), both=common, missed=len(missed), false=len(false))
+    for name, value in zip(("runs", "near", "minus", "plus"),
+                           matches([times[i] for i in rapid], buzz, 1)):
+        counts[name] = value
+    counts["near_hit"] = matches([times[i] for i in hits], buzz, 1)[1]
+    errors = [eligible.index(min(s)) + 1 if s else None for s in (false, missed)]
+    return counts, errors
+
+
+def precision_gain(c):
+    return (c["hits"] - c["baseline"]) / c["k"] if c["k"] else None
+
+
+def transfer(clicks, archive):
+    verify(archive, BUZZES)
+    starts = defaultdict(set)
+    tags = {"sw" + tag: i for i, block in enumerate(EARLY) for tag in block.split()}
+    with ZipFile(archive) as z, z.open("IsojunnoMiller_2018_btab.csv") as f:
+        for row in csv.DictReader(TextIOWrapper(f)):
+            if row["ind"] in tags and float(row["duration"]) > 0:
+                starts[row["ind"]].add(float(row["sfromtot"]))
+    blocks = [Counter() for _ in EARLY]
+    for tag, times, _ in recordings(clicks, tags):
+        counts, errors = rank(times, sorted(starts[tag]))
+        print(tag, counts, "first false/missed", errors)
+        blocks[tags[tag]].update(counts)
+    total = sum(blocks, Counter())
+    print("Transfer", total)
+    deletions = []
+    for name, block in zip(EARLY, blocks):
+        deletions.append(precision_gain(total - block))
+        print(name, "runs, k, hits, baseline", *(block[k] for k in ("runs", "k", "hits", "baseline")),
+              "omit", deletions[-1])
+    rng = Random(1767)
+    draws = []
+    for _ in range(10000):
+        sample = Counter()
+        for _ in blocks:
+            sample.update(blocks[rng.randrange(len(blocks))])
+        value = precision_gain(sample)
+        if value is not None:
+            draws.append(value)
+    draws.sort()
+    print("gain", precision_gain(total), "defined draws", len(draws))
+    if total["runs"] < 100 or sum(b["runs"] > 0 for b in blocks) < 5 or len(draws) < 9500:
+        print("insufficient support")
+        return
+    lo, hi = (draws[math.floor(p * (len(draws) - 1))] for p in (.025, .975))
+    useful = total["hits"] >= .1 * total["k"] and total["hits"] >= .5 * total["runs"]
+    better = lo > 0 and all(x is not None and x > 0 for x in deletions)
+    print("limits", lo, hi, "useful", useful, "advantage", better)
+
+
 if __name__ == "__main__":
-    main(Path(sys.argv[1]), Path(sys.argv[2]))
+    if sys.argv[1] == "--transfer":
+        transfer(Path(sys.argv[2]), Path(sys.argv[3]))
+    else:
+        main(Path(sys.argv[1]), Path(sys.argv[2]))

@@ -46,3 +46,15 @@ Also count true alarms with a nearby onset. A nearby label can precede a warning
 Do not infer a verified prey encounter, a sound source or a response.
 
 If this transfers, independent audio with known silent periods could test whether missed marks account for the errors.
+
+## Exploratory calibration after transfer
+
+I saw 405 hits against 425 at equal alarm counts. The comparison needs the whole test tag.
+For a usable alternative I will take a single cutoff from the first 15 tags alone.
+Take the 3,967th smallest current interval across all 417,438 development opportunities, with repeats.
+This matches the development alarm count before ties. Warn at or below it on the earlier 12 tags.
+Report alarm counts, hits, precision and recall beside the fixed ratio without changing the decision.
+The test counts prompted this diagnostic. It cannot provide fresh confirmation.
+
+For consistency I will subtract times for the three-second edge check as in development.
+The first transfer run added three seconds to the current time. I will compare the counts for floating-point changes.
