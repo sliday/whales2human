@@ -1,0 +1,17 @@
+A1 score: true clock against 2162 wrong clocks
+counts per direction at the true clock: events, caller bad times, missing history or follow-up, listener bad times, listener not in state, eligible
+  sw18_140a <- sw18_140b: 174, 8, 3, 0, 66, 97
+  sw19_241a <- sw19_241b: 277, 54, 0, 0, 98, 125
+  sw21_215a <- sw21_215b: 22, 1, 0, 0, 13, 8
+  sw18_140b <- sw18_140a: 203, 6, 41, 0, 60, 96
+  sw19_241b <- sw19_241a: 429, 69, 5, 0, 142, 213
+per date: events, share Y = 1, mean e, D_date, own p, qualifies
+  sw18_140: 193, 0.306, 0.274, +0.0322, p 0.1669, yes
+  sw19_241: 338, 0.278, 0.234, +0.0437, p 0.1294, yes
+  sw21_215: 8, 0.250, 0.108, +0.1422, p 0.0865, abstains
+T = +0.0379, p = 0.0638 (2 qualifying dates)
+  without sw18_140: p 0.1294
+  without sw19_241: p 0.1669
+near-minus-far contrast (far window (t+63, t+90]): C = +0.0017, p = 0.4521 (pass needs p < .05)
+far window alone: T_far = +0.0362
+RESULT A1 p=0.0638 lodo_max=0.1669 direction=2/2 units=531 abstain=no

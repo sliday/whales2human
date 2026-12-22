@@ -1,0 +1,124 @@
+heard codas: {'heard': 2353, 'outside_record': 34, 'missing_follow_up': 0, 'not_in_descent': 1799, 'wrong_depth_speed_or_pitch': 109, 'eligible': 411}
+events (descents) 32, scored 24, abstained 8
+  sw14_106b i 275907: G 131.8 m, comparisons median 144.9 m (n 3), U 1.000, U_pre 0.000
+  sw14_114b i 43349: G 151.1 m, comparisons median 173.4 m (n 5), U 1.000, U_pre 0.800
+  sw15_061b i 5371: G 146.5 m, comparisons median 150.8 m (n 4), U 0.500, U_pre 0.750
+  sw15_061b i 43360: G 133.4 m, comparisons median 160.6 m (n 3), U 1.000, U_pre 0.333
+  sw15_061b i 79809: G 197.6 m, comparisons median 159.0 m (n 5), U 0.000, U_pre 0.200
+  sw15_061b i 188284: G 111.4 m, comparisons median 156.7 m (n 6), U 1.000, U_pre 0.833
+  sw15_061b i 221963: G 163.5 m, comparisons median 136.9 m (n 4), U 0.000, U_pre 0.250
+  sw15_078c i 212337: G 136.5 m, comparisons median 158.3 m (n 8), U 0.875, U_pre 0.750
+  sw15_085a i 27197: G 142.0 m, comparisons median 169.8 m (n 6), U 0.833, U_pre 0.667
+  sw15_085a i 105102: G 161.6 m, comparisons median 180.5 m (n 5), U 0.600, U_pre 0.600
+  sw15_090a i 58707: G 143.8 m, comparisons median 160.6 m (n 3), U 1.000, U_pre 1.000
+  sw15_090a i 213441: G 147.9 m, comparisons median 161.3 m (n 4), U 0.750, U_pre 0.500
+  sw15_090a i 298788: G 162.1 m, comparisons median 160.6 m (n 5), U 0.200, U_pre 0.000
+  sw15_090a i 336187: G 166.7 m, comparisons median 145.4 m (n 6), U 0.167, U_pre 0.333
+  sw15_090b i 43888: G 136.4 m, comparisons median 168.0 m (n 2), U 1.000, U_pre 1.000
+  sw15_091a i 78781: G 127.3 m, comparisons median 154.6 m (n 2), U 1.000, U_pre 1.000
+  sw15_091a i 150637: G 133.9 m, comparisons median 169.1 m (n 7), U 0.857, U_pre 1.000
+  sw15_091b i 58650: G 127.2 m, comparisons median 149.6 m (n 4), U 1.000, U_pre 1.000
+  sw15_091b i 280854: G 130.0 m, comparisons median 169.5 m (n 6), U 0.833, U_pre 0.000
+  sw15_097a i 4864: G 123.4 m, comparisons median 167.2 m (n 6), U 1.000, U_pre 1.000
+  sw15_100b i 190622: G 122.4 m, comparisons median 168.0 m (n 4), U 1.000, U_pre 1.000
+  sw16_103a i 43528: G 141.9 m, comparisons median 152.0 m (n 5), U 1.000, U_pre 0.200
+  sw16_103a i 117536: G 142.5 m, comparisons median 150.5 m (n 4), U 0.750, U_pre 0.500
+  sw16_134a i 3300: G 124.3 m, comparisons median 152.1 m (n 3), U 1.000, U_pre 1.000
+C6 S: S 0.8648, p 0.0275 from 1201 wrong draws
+  sw14_106: S 1.0000, alone p 0.7222, without it p 0.0358
+  sw14_114: S 1.0000, alone p 0.7388, without it p 0.0291
+  sw15_061: S 0.5000, alone p 0.7687, without it p 0.0150
+  sw15_078: S 0.8750, alone p 1.0000, without it p 0.0275
+  sw15_085: S 0.7167, alone p 0.4500, without it p 0.0957
+  sw15_090: S 0.6233, alone p 0.4962, without it p 0.0058
+  sw15_091: S 0.9226, alone p 0.6143, without it p 0.0150
+  sw15_097: S 1.0000, alone p 1.0000, without it p 0.0333
+  sw15_100: S 1.0000, alone p 0.7825, without it p 0.0291
+  sw16_103: S 0.8750, alone p 0.6011, without it p 0.0275
+  sw16_134: S 1.0000, alone p 1.0000, without it p 0.0333
+  without wearer ATWOOD: S 0.9013, p 0.0150
+  without wearer FORK: S 0.8702, p 0.1057
+  without wearer FRUIT: S 0.8648, p 0.0275
+  without wearer JOCASTA: S 0.8513, p 0.0291
+  without wearer LADYO: S 0.8648, p 0.0275
+  without wearer LAIUS: S 0.8513, p 0.0333
+  without wearer NALGENE: S 0.8648, p 0.0275
+  without wearer PINCHY: S 0.8990, p 0.0025
+  without wearer SALLY: S 0.8648, p 0.0200
+  without wearer SAM: S 0.8653, p 0.0275
+  without wearer SOPH: S 0.8513, p 0.0291
+  without wearer SOURSOP: S 0.8513, p 0.0358
+  without wearer TBB: S 0.8507, p 0.0258
+  without wearer TWEAK: S 0.8638, p 0.0275
+  without wearer UNID: S 0.8638, p 0.0275
+S_pre: S 0.6658, p 0.3120 from 1201 wrong draws
+  sw14_106: S 0.0000, alone p 1.0000, without it p 0.0507
+  sw14_114: S 0.8000, alone p 0.9917, without it p 0.2987
+  sw15_061: S 0.4733, alone p 0.1980, without it p 0.6265
+  sw15_078: S 0.7500, alone p 0.2190, without it p 0.4484
+  sw15_085: S 0.6333, alone p 0.7805, without it p 0.2138
+  sw15_090: S 0.5667, alone p 0.4837, without it p 0.2754
+  sw15_091: S 0.7500, alone p 0.7324, without it p 0.2163
+  sw15_097: S 1.0000, alone p 1.0000, without it p 0.4792
+  sw15_100: S 1.0000, alone p 0.5717, without it p 0.4334
+  sw16_103: S 0.3500, alone p 0.6219, without it p 0.2662
+  sw16_134: S 1.0000, alone p 1.0000, without it p 0.4792
+S - S_pre 0.1990, null middle 90% [-0.0400, 0.3145] -> already under way
+no-vote checks:
+  60-s horizon (24 units): S 0.8818, p 0.0025 from 1201 wrong draws
+  sw14_106: S 1.0000, alone p 0.7222, without it p 0.0042
+  sw14_114: S 1.0000, alone p 0.7671, without it p 0.0042
+  sw15_061: S 0.5000, alone p 0.7978, without it p 0.0008
+  sw15_078: S 0.8750, alone p 1.0000, without it p 0.0025
+  sw15_085: S 0.9000, alone p 0.2389, without it p 0.0466
+  sw15_090: S 0.7067, alone p 0.2337, without it p 0.0125
+  sw15_091: S 0.8185, alone p 0.6878, without it p 0.0008
+  sw15_097: S 1.0000, alone p 1.0000, without it p 0.0042
+  sw15_100: S 1.0000, alone p 0.7825, without it p 0.0042
+  sw16_103: S 0.9000, alone p 0.2743, without it p 0.0058
+  sw16_134: S 1.0000, alone p 1.0000, without it p 0.0042
+  tolerance 0.3 m/s, 10 degrees (18 units): S 0.8054, p 0.1564 from 1201 wrong draws
+  sw14_106: S 1.0000, alone p 0.7086, without it p 0.2163
+  sw14_114: S 1.0000, alone p 0.7956, without it p 0.1855
+  sw15_061: S 0.3750, alone p 0.7902, without it p 0.0998
+  sw15_078: S 0.8571, alone p 1.0000, without it p 0.1547
+  sw15_085: S 0.8000, alone p 0.4249, without it p 0.2396
+  sw15_090: S 0.5083, alone p 0.6080, without it p 0.1439
+  sw15_091: S 0.8750, alone p 0.6187, without it p 0.1597
+  sw15_097: S 1.0000, alone p 1.0000, without it p 0.2280
+  sw16_103: S 0.8333, alone p 0.6585, without it p 0.1290
+  event depth 20-100 m (17 units): S 0.8589, p 0.1531 from 1201 wrong draws
+  sw14_106: S 1.0000, alone p 1.0000, without it p 0.1764
+  sw14_114: S 1.0000, alone p 1.0000, without it p 0.1664
+  sw15_061: S 0.5000, alone p 0.8037, without it p 0.1254
+  sw15_085: S 0.8333, alone p 0.4913, without it p 0.3702
+  sw15_090: S 0.4583, alone p 0.6989, without it p 0.1381
+  sw15_091: S 0.9226, alone p 0.6995, without it p 0.1331
+  sw15_097: S 1.0000, alone p 1.0000, without it p 0.1764
+  sw15_100: S 1.0000, alone p 0.6871, without it p 0.1764
+  sw16_103: S 0.8750, alone p 0.6788, without it p 0.1739
+  sw16_134: S 1.0000, alone p 1.0000, without it p 0.1764
+  no wearer coda in the 60 s before (14 units): S 0.8109, p 0.2130 from 1201 wrong draws
+  sw14_114: S 1.0000, alone p 1.0000, without it p 0.2587
+  sw15_061: S 0.6667, alone p 0.3557, without it p 0.2592
+  sw15_085: S 0.8333, alone p 0.4674, without it p 0.2546
+  sw15_090: S 0.5292, alone p 0.5215, without it p 0.1406
+  sw15_091: S 0.8968, alone p 0.6566, without it p 0.1805
+  sw16_103: S 0.7500, alone p 0.7527, without it p 0.2030
+  sw16_134: S 1.0000, alone p 1.0000, without it p 0.2587
+  comparisons inside marked excerpts (6 units): S 0.5000, p 0.8453 from 1195 wrong draws
+  sw15_061: S 0.5000, alone p 0.8566, without it p 0.5967
+  sw15_091: S 0.5000, alone p 1.0000, without it p 0.8453
+score: S 0.8648, p 0.0275 from 1201 wrong draws
+  sw14_106: S 1.0000, alone p 0.7222, without it p 0.0358
+  sw14_114: S 1.0000, alone p 0.7388, without it p 0.0291
+  sw15_061: S 0.5000, alone p 0.7687, without it p 0.0150
+  sw15_078: S 0.8750, alone p 1.0000, without it p 0.0275
+  sw15_085: S 0.7167, alone p 0.4500, without it p 0.0957
+  sw15_090: S 0.6233, alone p 0.4962, without it p 0.0058
+  sw15_091: S 0.9226, alone p 0.6143, without it p 0.0150
+  sw15_097: S 1.0000, alone p 1.0000, without it p 0.0333
+  sw15_100: S 1.0000, alone p 0.7825, without it p 0.0291
+  sw16_103: S 0.8750, alone p 0.6011, without it p 0.0275
+  sw16_134: S 1.0000, alone p 1.0000, without it p 0.0333
+RESULT C6 p=0.0275 lodo_max=0.0957 direction=10/11 units=24 abstain=no

@@ -1,0 +1,64 @@
+C2 tags 21 on 13 dates; double wearer credits 136; shared clicks 3860; hole dives sw14_106a 1, sw14_114b 1, sw14_119b 3, sw15_078c 1, sw16_103a 1, sw16_133a 1
+Heard codas (>= 3 clicks) on C2 tags, left after each rule in turn:
+  marked                                       2328
+  depth >= 20 m and v10 > 0.3 m/s              630
+  a click since dive start or in [s-60, s)     575
+  another coda in [s-5, s]                     85
+  S06 missing in [s-15, s+30]                  85
+  no follow-up (s+30 after last click)         85
+  shared click, skip or hole dive              81
+  < 30 s after the previous cue                53
+  < 2 moments from >= 2 other dives (abstained) 34
+  per date: cues / valid / matched moments in valid sets: 14_106 1/0/0, 14_114 1/1/8, 15_061 13/3/7, 15_085 1/1/6, 15_090 11/11/61, 15_091 9/7/47, 15_097 2/2/16, 15_100 4/3/19, 16_103 5/5/25, 16_115 4/0/0, 16_133 2/1/8
+  valid 34 on 9 dates
+  already-started SMD v10: -0.82  FLAG |SMD| > 0.5
+  already-started SMD dv: -0.45
+  already-started SMD pitch: +0.15
+  already-started SMD log RMS dA: +0.07
+  sw14_114b s=4335.0: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw15_061b s=4336.1: Y=0 latency (withheld), D=-0.50; matched Y 01, latencies (withheld)
+  sw15_061b s=7987.5: Y=0 latency (withheld), D=+0.00; matched Y 000, latencies (withheld)
+  sw15_061b s=18828.5: Y=0 latency (withheld), D=+0.00; matched Y 00, latencies (withheld)
+  sw15_085a s=2719.8: Y=0 latency (withheld), D=+0.00; matched Y 000000, latencies (withheld)
+  sw15_090a s=5870.7: Y=0 latency (withheld), D=+0.00; matched Y 0000, latencies (withheld)
+  sw15_090a s=21344.1: Y=0 latency (withheld), D=+0.00; matched Y 000000, latencies (withheld)
+  sw15_090a s=21382.5: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw15_090a s=29878.8: Y=0 latency (withheld), D=+0.00; matched Y 00000, latencies (withheld)
+  sw15_090a s=33618.8: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw15_090a s=33675.5: Y=0 latency (withheld), D=+0.00; matched Y 0000, latencies (withheld)
+  sw15_090b s=4388.9: Y=0 latency (withheld), D=+0.00; matched Y 00000, latencies (withheld)
+  sw15_090b s=4420.9: Y=0 latency (withheld), D=-0.33; matched Y 001, latencies (withheld)
+  sw15_090b s=28429.2: Y=0 latency (withheld), D=+0.00; matched Y 00000, latencies (withheld)
+  sw15_090b s=32169.1: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw15_090b s=32225.9: Y=0 latency (withheld), D=+0.00; matched Y 00000, latencies (withheld)
+  sw15_091a s=7986.9: Y=0 latency (withheld), D=-0.20; matched Y 00001, latencies (withheld)
+  sw15_091a s=15075.0: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw15_091a s=15118.2: Y=0 latency (withheld), D=+0.00; matched Y 000000, latencies (withheld)
+  sw15_091a s=15159.6: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw15_091b s=5865.0: Y=0 latency (withheld), D=+0.00; matched Y 000000, latencies (withheld)
+  sw15_091b s=28085.5: Y=0 latency (withheld), D=+0.00; matched Y 000000, latencies (withheld)
+  sw15_091b s=28151.8: Y=1 latency (withheld), D=+0.75; matched Y 11000000, latencies (withheld)
+  sw15_097a s=527.3: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw15_097a s=589.1: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw15_100a s=10283.3: Y=0 latency (withheld), D=+0.00; matched Y 0000, latencies (withheld)
+  sw15_100b s=96.7: Y=0 latency (withheld), D=+0.00; matched Y 0000000, latencies (withheld)
+  sw15_100b s=248.3: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+  sw16_103a s=4352.8: Y=0 latency (withheld), D=+0.00; matched Y 00000, latencies (withheld)
+  sw16_103a s=4466.0: Y=0 latency (withheld), D=+0.00; matched Y 00000, latencies (withheld)
+  sw16_103a s=8220.9: Y=0 latency (withheld), D=-0.33; matched Y 000011, latencies (withheld)
+  sw16_103a s=8281.3: Y=1 latency (withheld), D=+0.00; matched Y 1111, latencies (withheld)
+  sw16_103a s=11844.7: Y=1 latency (withheld), D=+1.00; matched Y 00000, latencies (withheld)
+  sw16_133a s=20327.9: Y=0 latency (withheld), D=+0.00; matched Y 00000000, latencies (withheld)
+No-vote rerun matching dv within 0.2 m/s: 30 cues, S2 = -0.0111, p = 0.5316
+Counts: heard codas 2328, cues 53, abstained (no valid set) 19, units 34
+S2 = +0.0037, one-sided p = 0.5917 (lower tail, 9999 draws)
+  14_114: +0.0000, p alone 1.0000; without it p 0.5723
+  15_061: -0.1667, p alone 0.6649; without it p 0.8895
+  15_085: +0.0000, p alone 1.0000; without it p 0.5723
+  15_090: -0.0333, p alone 0.7468; without it p 0.6209
+  15_091: +0.1000, p alone 0.9407; without it p 0.5733
+  15_097: +0.0000, p alone 1.0000; without it p 0.5723
+  15_100: +0.0000, p alone 1.0000; without it p 0.5723
+  16_103: +0.1333, p alone 0.9533; without it p 0.5627
+  16_133: +0.0000, p alone 1.0000; without it p 0.5723
+RESULT B2 p=0.5917 lodo_max=0.8895 direction=2/9 units=34 abstain=no

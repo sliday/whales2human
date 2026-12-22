@@ -1,0 +1,21 @@
+S06 checksums against S06.sha256: all 11 match (sw15_061c be609b63d2a8ba9a4d7e23b41a7eacd070009fd6d3e4eaf0a24536f62df9caa2)
+D5 calibration: the 2,162 wrong clocks only, nothing at the true clock.
+per tag: zigzag confirmations (h = 10 m) at 300 m or deeper over the valid record / of them usable as partner events (078c rule, 091a gap); hours at 300 m or deeper
+  119a 99/99 5.7 h, 119b 102/102 5.9 h, 061b 71/71 4.3 h, 061c 72/72 3.8 h, 078a 133/133 5.3 h, 078b 49/49 2.1 h, 078c 105/35 5.6 h, 090a 89/89 5.1 h, 090b 86/86 4.5 h, 091a 87/87 5.1 h, 091b 85/85 5.0 h
+mean events per wrong clock dropped by rule: [T-330, T] outside the listener's valid, clocked record: 189.9; missing follow-up: (T, T+30] not valid: 0.7; listener shallower than 300 m at T: 262.7; listener confirmation in [T-30, T]: 110.9; under 150 s at 300 m or deeper in [T-330, T-30): 44.2
+eligible events per direction, median over wrong clocks: 119b->119a 55, 119a->119b 57, 061c->061b 39, 061b->061c 35, 078b->078a 21, 078a->078b 27, 078c->078a 19, 078a->078c 32, 078c->078b 14, 078b->078c 17, 090b->090a 55, 090a->090b 50, 091b->091a 43, 091a->091b 47
+date      median  min  max  share >= 20 null m_d mean     sd
+sw14_119   111.0   81  136         1.00       +0.0336 0.0333
+sw15_061    75.0   44  103         1.00       +0.0267 0.0506
+sw15_078   136.0  118  166         1.00       +0.0483 0.0309
+sw15_090   104.0   66  134         1.00       +0.0358 0.0431
+sw15_091    91.0   73  122         1.00       +0.0329 0.0384
+wrong clocks with a verdict (>= 4 dates with >= 20 events, >= 150 events): 1.000; S defined at 2162 of 2162
+null S: mean +0.0355, sd 0.0170, 95th +0.0633, 99.83th +0.0787
+planted hits (hit = 1 with probability f per eligible event; f = 0 is the false-alarm share):
+  f = 0.00: p <= .05 at 5.0%, p <= .0017 at 2.0% of 200 pretend clocks
+  f = 0.05: p <= .05 at 70.5%, p <= .0017 at 41.5% of 200 pretend clocks
+  f = 0.10: p <= .05 at 99.5%, p <= .0017 at 96.0% of 200 pretend clocks
+  f = 0.20: p <= .05 at 100.0%, p <= .0017 at 100.0% of 200 pretend clocks
+  pretend clocks where the test would abstain (no pass): 0; power at .05 among the 200 with a verdict: f = 0.00 5.0%, f = 0.05 70.5%, f = 0.10 99.5%, f = 0.20 100.0%
+declared plant f = .10: power at .05 99.5% -> retirement possible (>= 80%): yes; informative (>= 50%): yes

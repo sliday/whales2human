@@ -1,0 +1,57 @@
+A6 calibration: the 2,162 wrong clocks only, nothing at the true clock.
+  sw14_119b -> sw14_119a: partner interruptions 173, pseudo-events 66 (before the depth filter)
+  sw14_119a -> sw14_119b: partner interruptions 304, pseudo-events 96 (before the depth filter)
+  sw15_061c -> sw15_061b: partner interruptions 171, pseudo-events 106 (before the depth filter)
+  sw15_061b -> sw15_061c: partner interruptions 209, pseudo-events 73 (before the depth filter)
+  sw15_078b -> sw15_078a: partner interruptions 86, pseudo-events 60 (before the depth filter)
+  sw15_078a -> sw15_078b: partner interruptions 296, pseudo-events 75 (before the depth filter)
+  sw15_078c -> sw15_078a: partner interruptions 96, pseudo-events 22 (before the depth filter)
+  sw15_078a -> sw15_078c: partner interruptions 296, pseudo-events 75 (before the depth filter)
+  sw15_078c -> sw15_078b: partner interruptions 96, pseudo-events 22 (before the depth filter)
+  sw15_078b -> sw15_078c: partner interruptions 86, pseudo-events 60 (before the depth filter)
+  sw15_078d -> sw15_078c: partner interruptions 958, pseudo-events 293 (before the depth filter)
+  sw15_078c -> sw15_078d: partner interruptions 174, pseudo-events 32 (before the depth filter)
+  sw15_090b -> sw15_090a: partner interruptions 235, pseudo-events 66 (before the depth filter)
+  sw15_090a -> sw15_090b: partner interruptions 282, pseudo-events 67 (before the depth filter)
+  sw15_091b -> sw15_091a: partner interruptions 275, pseudo-events 53 (before the depth filter)
+  sw15_091a -> sw15_091b: partner interruptions 260, pseudo-events 62 (before the depth filter)
+  sw18_140b -> sw18_140a: partner interruptions 292, pseudo-events 98 (before the depth filter)
+  sw18_140a -> sw18_140b: partner interruptions 376, pseudo-events 97 (before the depth filter)
+  sw19_241b -> sw19_241a: partner interruptions 1321, pseudo-events 148 (before the depth filter)
+  sw19_241a -> sw19_241b: partner interruptions 1279, pseudo-events 136 (before the depth filter)
+  sw21_215b -> sw21_215a: partner interruptions 205, pseudo-events 108 (before the depth filter)
+  sw21_215a -> sw21_215b: partner interruptions 369, pseudo-events 93 (before the depth filter)
+mean events per wrong clock dropped by rule: [t-h, t+h] outside joint coverage: 1654.8; listener under 5 U clicks in [t-10, t): 1992.5; listener bad time in [t-h-30, t+h+30]: 416.6; listener depth missing at t-h, t or t+h: 597.9; distance outside 50-300 m: 1116.3
+date       median  min  max  share of clocks with >= 30
+sw14_119    102.0   77  127  1.00
+sw15_061     98.0   42  145  1.00
+sw15_078    257.0  219  304  1.00
+sw15_090    164.0  103  213  1.00
+sw15_091    128.0   82  169  1.00
+sw18_140    208.0  174  235  1.00
+sw19_241    294.0  203  396  1.00
+sw21_215    115.0   82  145  1.00
+share of wrong clocks with a verdict (>= 5 dates, >= 0 events): 1.000; median qualifying dates 8, median events on them 1389
+null T over sw14_119, sw15_061, sw15_078, sw15_090, sw15_091, sw18_140, sw19_241, sw21_215: mean +7.7919, sd 1.1269, 95th +9.6712, 99.83th +10.6149
+pseudo-events:
+date       median  min  max  share of clocks with >= 30
+sw14_119     31.0   14   45  0.56
+sw15_061     37.0   10   66  0.80
+sw15_078     70.0   51   89  1.00
+sw15_090     29.0   12   48  0.47
+sw15_091     25.0   12   40  0.18
+sw18_140     59.0   41   76  1.00
+sw19_241     25.0   12   44  0.29
+sw21_215     42.0   28   57  0.99
+share of wrong clocks with a verdict (>= 5 dates, >= 0 events): 0.771; median qualifying dates 5, median events on them 256
+null T over sw14_119, sw15_061, sw15_078, sw18_140, sw21_215: mean +4.4280, sd 2.5537, 95th +8.5110, 99.83th +11.8188
+contrast T - T_pseudo at wrong clocks: mean +3.331, sd 2.603, 95th +7.637
+descriptive: contrast p < .05 when delta is added to the interruptions only: delta 3: 12%, delta 6: 72%, delta 12: 100%
+mean v0 per date at wrong clocks (m per min): sw14_119 +1.36, sw15_061 +2.22, sw15_078 +5.58, sw15_090 -2.11, sw15_091 -0.09, sw18_140 +0.73, sw19_241 +2.57, sw21_215 +3.16
+planted approach, delta m per min added to every eligible Y (power at .05 / .0017):
+  plant 0: p < .05 at 0% of 40 pretend clocks, p <= .0017 at 0%
+  plant 3: p < .05 at 82% of 40 pretend clocks, p <= .0017 at 48%
+  plant 6: p < .05 at 100% of 40 pretend clocks, p <= .0017 at 100%
+  plant 12: p < .05 at 100% of 40 pretend clocks, p <= .0017 at 100%
+  pretend clocks where the test would abstain (counted as no pass): 0
+required: power at delta = 6 >= 80% -> met

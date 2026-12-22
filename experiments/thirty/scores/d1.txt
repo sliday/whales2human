@@ -1,0 +1,40 @@
+  sw14_119a: foraging dives 9, partner departures kept 9, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw14_119b: foraging dives 8, partner departures kept 8, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw15_061b: foraging dives 9, partner departures kept 9, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw15_061c: foraging dives 7, partner departures kept 7, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw15_078a: foraging dives 8, partner departures kept 8, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw15_078b: foraging dives 3, partner departures kept 3, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw15_078c: foraging dives 9, partner departures kept 3, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 6}
+  sw15_090a: foraging dives 7, partner departures kept 7, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw15_090b: foraging dives 7, partner departures kept 7, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw15_091a: foraging dives 9, partner departures kept 9, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+  sw15_091b: foraging dives 7, partner departures kept 7, dropped {'no departure at 5 m in the 300 s before the dive': 0, '078c after 16,316 s or within 30 s of a skip': 0}
+D1 score. Partner departures x listeners at the true clock: 91; eligible 10; missing follow-up (at the surface, no observed departure) 0; dropped by rule: not at the surface (deeper than 10 m or outside the valid record): 54; not in a closed surface interval (no observed departure or arrival, or beside a skip): 12; surface age under 60 s: 2; nose down more than 30 degrees in [T-5, T): 4; leaves within 10 s: 4; 078c departure after 16,316 s: 3; baseline from under 3 other intervals: 2
+every eligible event at the true clock: date, partner -> listener, T, surface age, D_L - T, hit, e, x, |U_L - U_P| >= 120
+  sw14_119 sw14_119b->sw14_119a T  31055.2 a    353 D_L-T    146 hit 0 e 0.000 x +0.000 far True
+  sw14_119 sw14_119a->sw14_119b T   9465.8 a    311 D_L-T    173 hit 0 e 0.000 x +0.000 far True
+  sw15_061 sw15_061c->sw15_061b T   7510.8 a    184 D_L-T    456 hit 0 e 0.000 x +0.000 far True
+  sw15_061 sw15_061c->sw15_061b T  18762.8 a    730 D_L-T     15 hit 1 e 0.000 x +1.000 far False
+  sw15_061 sw15_061c->sw15_061b T  25526.8 a    436 D_L-T    114 hit 0 e 0.000 x +0.000 far True
+  sw15_078 sw15_078a->sw15_078c T  10166.2 a    314 D_L-T    326 hit 0 e 0.000 x +0.000 far True
+  sw15_078 sw15_078a->sw15_078c T  13567.2 a    123 D_L-T    477 hit 0 e 0.000 x +0.000 far True
+  sw15_090 sw15_090b->sw15_090a T  24744.7 a    224 D_L-T    614 hit 0 e 0.000 x +0.000 far True
+  sw15_091 sw15_091b->sw15_091a T  26478.2 a    246 D_L-T    400 hit 0 e 0.000 x +0.000 far True
+  sw15_091 sw15_091a->sw15_091b T  27801.8 a    343 D_L-T    235 hit 0 e 0.000 x +0.000 far True
+eligible events on dates with under 3 (abstained): 7
+date       events   mean x   own p p without
+sw14_119        2  +0.0000  0.7431        NA  (under 3 events: not in the score)
+sw15_061        3  +0.3333  0.0492        NA
+sw15_078        2  +0.0000  0.7577        NA  (under 3 events: not in the score)
+sw15_090        1  +0.0000  0.4780        NA  (under 3 events: not in the score)
+sw15_091        2  +0.0000  0.6413        NA  (under 3 events: not in the score)
+S(0) = +nan over 1 dates and 3 events; p = NA against 737 finite wrong clocks (null mean -0.0496, sd 0.0751)
+date-bootstrap 95% interval of S(0) (descriptive): +0.3333 to +0.3333
+linked units (no vote): S +nan, p NA
+required subset, arrivals >= 120 s apart (mean x > 0 required): +0.0000 over 9 events
+No vote:
+  window (10, 60]: S +nan, p NA
+  window (10, 180]: S +nan, p NA
+  without 19 Mar 2015: S +nan, p NA
+  departures and arrivals at 10 m: S +nan, p NA
+RESULT D1 p=NA lodo_max=NA direction=1/5 units=3 abstain=yes

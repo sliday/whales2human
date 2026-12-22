@@ -1,0 +1,38 @@
+partner onsets (fixed at every clock):
+  sw14_119a: foraging dives 9, onsets kept 7; dropped: click list starts after D_P 1; lambda under 110 s 1; kept lambda 138-310 s
+  sw14_119b: foraging dives 8, onsets kept 3; dropped: click list starts after D_P 1; no listed onset in the dive 3; deeper than 400 m at the onset 1; kept lambda 166-279 s
+  sw15_061b: foraging dives 9, onsets kept 2; dropped: click list starts after D_P 1; no listed onset in the dive 2; lambda under 110 s 1; deeper than 400 m at the onset 1; doubtful time within 60 s of the onset 2; kept lambda 157-204 s
+  sw15_061c: foraging dives 7, onsets kept 3; dropped: click list starts after D_P 1; no listed onset in the dive 1; lambda under 110 s 1; doubtful time within 60 s of the onset 1; kept lambda 141-174 s
+  sw15_078a: foraging dives 8, onsets kept 7; dropped: click list starts after D_P 1; kept lambda 136-222 s
+  sw15_078b: foraging dives 3, onsets kept 2; dropped: click list starts after D_P 1; kept lambda 142-195 s
+  sw15_078c: foraging dives 9, onsets kept 2; dropped: click list starts after D_P 1; no listed onset in the dive 1; lambda under 110 s 1; 078c after 16,316 s or 091a departure within 30 s of the skip 4; kept lambda 287-292 s
+  sw15_090a: foraging dives 7, onsets kept 3; dropped: click list starts after D_P 1; doubtful time within 60 s of the onset 3; kept lambda 226-318 s
+  sw15_090b: foraging dives 7, onsets kept 4; dropped: click list starts after D_P 1; doubtful time within 60 s of the onset 2; kept lambda 129-165 s
+  sw15_091a: foraging dives 9, onsets kept 5; dropped: click list starts after D_P 1; doubtful time within 60 s of the onset 3; kept lambda 131-280 s
+  sw15_091b: foraging dives 7, onsets kept 4; dropped: click list starts after D_P 1; doubtful time within 60 s of the onset 2; kept lambda 132-320 s
+D2 score. Partner onsets x listeners at the true clock: 53; eligible 8; missing follow-up (at the surface, no observed departure) 0; dropped by rule: not at the surface (deeper than 10 m or outside the valid record): 40; not in a closed surface interval (no observed departure or arrival, or beside a skip): 0; surface age under 60 s: 0; nose down more than 30 degrees in [T-5, T): 1; leaves within 10 s: 0; 078c departure after 16,316 s: 4; baseline from under 3 other intervals: 0
+every eligible event at the true clock: date, partner -> listener, T, surface age, D_L - T, hit, e, x, decoy x
+  sw14_119 sw14_119b->sw14_119a T, a, D_L-T (withheld) hit 0 e 0.000 x +0.000 decoy +0.000
+  sw14_119 sw14_119a->sw14_119b T, a, D_L-T (withheld) hit 0 e 0.000 x +0.000 decoy +0.000
+  sw15_078 sw15_078a->sw15_078c T, a, D_L-T (withheld) hit 0 e 0.500 x -0.500 decoy -0.500
+  sw15_078 sw15_078a->sw15_078c T, a, D_L-T (withheld) hit 0 e 0.000 x +0.000 decoy +0.000
+  sw15_090 sw15_090b->sw15_090a T, a, D_L-T (withheld) hit 0 e 0.000 x +0.000 decoy +0.000
+  sw15_091 sw15_091b->sw15_091a T, a, D_L-T (withheld) hit 0 e 0.000 x +0.000 decoy -0.014
+  sw15_091 sw15_091a->sw15_091b T, a, D_L-T (withheld) hit 0 e 0.000 x +0.000 decoy +0.000
+  sw15_091 sw15_091a->sw15_091b T, a, D_L-T (withheld) hit 0 e 0.000 x +0.000 decoy +0.333
+eligible events on dates with under 1 (abstained): 0
+date       events   mean x   own p p without
+sw14_119        2  +0.0000  0.7990    0.9428
+sw15_061        0     +nan      NA        NA  (under 1 events: not in the score)
+sw15_078        2  -0.2500  0.9265    0.6584
+sw15_090        1  +0.0000  0.7709    0.9061
+sw15_091        3  +0.0000  0.8439    0.8623
+S(0) = -0.0625 over 4 dates and 8 events; p = 0.8566 against 1742 finite wrong clocks (null mean +0.0643, sd 0.1661)
+date-bootstrap 95% interval of S(0) (descriptive): -0.1875 to +0.0000
+linked units (no vote): S -0.0625, p 0.8084
+decoy check (required > 0): mean x - decoy x -0.0399 over 8 events; p against wrong clocks 0.6676 (descriptive)
+No vote:
+  as planned (a date needs 3 events): S +nan over 1 dates, p NA
+  lambda >= 60 s, window (10, 50], onset by 10 clicks: S -0.0208, p 0.7407
+  lambda >= 110 s, window (10, 100], onset by 5 clicks: S -0.0625, p 0.8566
+RESULT D2 p=0.8566 lodo_max=0.9428 direction=0/4 units=8 abstain=yes

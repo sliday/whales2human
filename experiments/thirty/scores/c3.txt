@@ -1,0 +1,75 @@
+Loaded 21 tags in 4 s
+C3 score at the true clock. Counts per date:
+  sw14_106: events 2, scored 1, abstained 1
+  sw14_114: events 1, scored 1, abstained 0
+  sw14_119: events 0, scored 0, abstained 0
+  sw15_061: events 6, scored 3, abstained 3
+  sw15_078: events 1, scored 1, abstained 0
+  sw15_085: events 2, scored 2, abstained 0
+  sw15_090: events 6, scored 5, abstained 1
+  sw15_091: events 5, scored 3, abstained 2
+  sw15_097: events 1, scored 1, abstained 0
+  sw15_100: events 3, scored 1, abstained 2
+  sw16_103: events 2, scored 2, abstained 0
+  sw16_115: events 0, scored 0, abstained 0
+  sw16_133: events 1, scored 0, abstained 1
+  sw16_134: events 1, scored 1, abstained 0
+  all: events 31, scored 21 on 11 dates, abstained (< 2 comparisons) 10; codas near a clock skip 0; missing follow-up (bottom phase not finished) 1
+S 0.5549, one-sided p 0.3787 from 601 null draws (null median 0.514)
+  NOTE: only 601 of 1202 draws have scored units (shared rule asks for 999); p is conditional on those
+  sw14_106: mean U 1.000 (units 1), p 0.5706
+  sw14_114: mean U 0.200 (units 1), p 0.8738
+  sw15_061: mean U 0.583 (units 3), p 0.7449
+  sw15_078: mean U 0.250 (units 1), p 0.0047
+  sw15_085: mean U 0.500 (units 2), p 0.6941
+  sw15_090: mean U 0.600 (units 5), p 0.3697
+  sw15_091: mean U 0.429 (units 3), p 0.4420
+  sw15_097: mean U 0.500 (units 1), p 1.0000
+  sw15_100: mean U 1.000 (units 1), p 0.7822
+  sw16_103: mean U 0.375 (units 2), p 0.3624
+  sw16_134: mean U 0.667 (units 1), p 1.0000
+  without sw14_106: p 0.4850
+  without sw14_114: p 0.3455
+  without sw15_061: p 0.2774
+  without sw15_078: p 0.3272
+  without sw15_085: p 0.2375
+  without sw15_090: p 0.5515
+  without sw15_091: p 0.4468
+  without sw15_097: p 0.3638
+  without sw15_100: p 0.4635
+  without sw16_103: p 0.4435
+  without sw16_134: p 0.4037
+  without wearer FORK: p 0.3189
+  without wearer TBB: p 0.4219
+  without wearer JOCASTA: p 0.3272
+  without wearer LAIUS: p 0.4037
+  sw14_106b dive 6: coda at 42 m, Zb 445 m, comparisons' median 494 m (n 2), U 1.00
+  sw14_114b dive 1: coda at 43 m, Zb 727 m, comparisons' median 679 m (n 5), U 0.20
+  sw15_061b dive 0: coda at 81 m, Zb 821 m, comparisons' median 865 m (n 2), U 0.50
+  sw15_061b dive 2: coda at 21 m, Zb 835 m, comparisons' median 818 m (n 4), U 0.25
+  sw15_061b dive 4: coda at 68 m, Zb 725 m, comparisons' median 821 m (n 3), U 1.00
+  sw15_078c dive 4: coda at 160 m, Zb 781 m, comparisons' median 655 m (n 8), U 0.25
+  sw15_085a dive 0: coda at 41 m, Zb 805 m, comparisons' median 736 m (n 5), U 0.00
+  sw15_085a dive 1: coda at 104 m, Zb 564 m, comparisons' median 741 m (n 4), U 1.00
+  sw15_090a dive 1: coda at 149 m, Zb 816 m, comparisons' median 765 m (n 3), U 0.33
+  sw15_090a dive 3: coda at 46 m, Zb 714 m, comparisons' median 765 m (n 3), U 0.67
+  sw15_090a dive 5: coda at 149 m, Zb 629 m, comparisons' median 765 m (n 3), U 1.00
+  sw15_090a dive 6: coda at 37 m, Zb 416 m, comparisons' median 755 m (n 6), U 1.00
+  sw15_090b dive 1: coda at 116 m, Zb 791 m, comparisons' median 779 m (n 2), U 0.00
+  sw15_091a dive 3: coda at 42 m, Zb 778 m, comparisons' median 756 m (n 7), U 0.29
+  sw15_091b dive 0: coda at 65 m, Zb 854 m, comparisons' median 791 m (n 4), U 0.00
+  sw15_091b dive 6: coda at 67 m, Zb 541 m, comparisons' median 790 m (n 5), U 1.00
+  sw15_097a dive 0: coda at 66 m, Zb 731 m, comparisons' median 725 m (n 6), U 0.50
+  sw15_100b dive 3: coda at 66 m, Zb 594 m, comparisons' median 711 m (n 4), U 1.00
+  sw16_103a dive 1: coda at 47 m, Zb 798 m, comparisons' median 720 m (n 4), U 0.00
+  sw16_103a dive 3: coda at 23 m, Zb 735 m, comparisons' median 761 m (n 4), U 0.75
+  sw16_134a dive 0: coda at 38 m, Zb 507 m, comparisons' median 598 m (n 3), U 0.67
+Already under way: events' v(i) - v(i-300) minus comparisons' -0.157 m/s -> FLAG (limit -0.1)
+Sensitivity after the score (no vote):
+  maximum depth zc[m] instead of the median bottom depth: S 0.6342, p 0.2375 (1202 shifts), units 21
+  comparisons within +-3 h: S 0.5800, p 0.1937 (1202 shifts), units 14
+  depth band 20 to 100 m: S 0.5587, p 0.5615 (1202 shifts), units 16
+  no wearer coda in the previous 60 s: S 0.4767, p 0.8007 (1202 shifts), units 13
+  all 2,162 WRONG offsets: S 0.5549, p 0.4659 (2162 shifts), units 21
+Runtime 44 s
+RESULT C3 p=0.3787 lodo_max=0.5515 direction=5/11 units=21 abstain=no

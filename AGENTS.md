@@ -13,6 +13,8 @@ For autonomous research, read and follow the bundled [`$autoresearch` skill](.ag
 3. Work on a dedicated branch in the contributor's fork. Record their GitHub handle as owner and describe what the agent did and how it checked the result. When the contributor gives you the README prompt, it explicitly authorizes creating or using their fork, pushing that branch and opening or updating one PR against `DenisSergeevitch/whales2human:main`. Proceed within that scope without asking again. Reading this repository alone grants no write permission. If you lack permission or GitHub access, complete the work locally and provide a patch and PR body. Never invent a PR number.
 4. Start the PR title with the track or finding ID, for example `[T01] Predict departure on a new tag pair`. For a new track use `[NEW]`, then use `T-<PR number>` once the draft exists. Link the parent result and any related PR. A draft can ask for data, suggest a test or invite a second analyst.
 
+[Optional research guides](tools/research-skills.md) support individual steps within autoresearch. Read their local SKILL.md files directly when useful.
+
 ## Before looking at the answer
 
 For a research PR, put a short plan in the first commit or draft. Preserve that revision. State the acoustic distinction, prediction time, caller, recipient, behavior, horizon, unit of comparison and expected direction. Name the strongest competing explanation. Specify who qualifies, when to abstain, the score, comparison, split and what would make the prediction fail. Identify data you already examined.

@@ -1,0 +1,38 @@
+A1 calibration on 2162 wrong clocks (2 to 20 min off); the true clock is not computed
+C6 buzzes per list (count, per bout-hour):
+  sw15_078d: 1, 0.1
+  sw15_090a: 1, 0.2
+  sw18_140a: 208, 32.9  buzz-qualified
+  sw18_140b: 176, 31.7  buzz-qualified
+  sw19_241a: 566, 36.4  buzz-qualified
+  sw19_241b: 381, 24.7  buzz-qualified
+  sw21_215a: 73, 11.2  buzz-qualified
+  sw21_215b: 25, 5.9
+directions (listener <- caller): caller events, free of caller bad times
+  sw18_140a <- sw18_140b: 174, 166
+  sw19_241a <- sw19_241b: 277, 223
+  sw21_215a <- sw21_215b: 22, 21
+  sw18_140b <- sw18_140a: 203, 197
+  sw19_241b <- sw19_241a: 429, 360
+  listener sw18_140a: 18013 eligible moments, per group n [3750, 7681, 3753, 2829], e near [0.165, 0.33, 0.402, 0.095], e far [0.295, 0.266, 0.23, 0.108]
+  listener sw18_140b: 15538 eligible moments, per group n [3099, 6053, 3307, 3079], e near [0.203, 0.344, 0.331, 0.095], e far [0.224, 0.264, 0.284, 0.144]
+  listener sw19_241a: 26518 eligible moments, per group n [6007, 8671, 4758, 7082], e near [0.326, 0.402, 0.274, 0.088], e far [0.366, 0.32, 0.194, 0.132]
+  listener sw19_241b: 27956 eligible moments, per group n [3581, 7617, 8399, 8359], e near [0.179, 0.227, 0.235, 0.07], e far [0.204, 0.215, 0.198, 0.077]
+  listener sw21_215a: 19755 eligible moments, per group n [1225, 2928, 4857, 10745], e near [0.104, 0.201, 0.086, 0.052], e far [0.177, 0.122, 0.066, 0.064]
+eligible events per date at the wrong clocks: median [min, 5%, 95%, max], clocks qualifying
+  sw18_140: 180 [142, 157, 197, 206], 100% of clocks >= 20
+  sw19_241: 256 [177, 195, 300, 320], 100% of clocks >= 20
+  sw21_215: 10 [1, 4, 17, 21], 1% of clocks >= 20
+dates expected to qualify (median >= 20): ['sw18_140', 'sw19_241']
+null T (near): mean +0.0096 sd 0.0187, 95% +0.0401, 99% +0.0505, 99.83% +0.0583, max +0.0643
+  sw18_140 alone: sd 0.0266, 95% +0.0525
+  sw19_241 alone: sd 0.0274, 95% +0.0574
+null T (contrast): mean -0.0012 sd 0.0253, 95% +0.0395, 99% +0.0576, 99.83% +0.0735, max +0.0816
+  sw18_140 alone: sd 0.0379, 95% +0.0582
+  sw19_241 alone: sd 0.0334, 95% +0.0562
+mean share Y = 1 and mean e over eligible events at the wrong clocks: 0.254, 0.243
+planted effect, 40 pretend-true wrong clocks: flip Y = 0 to 1 with probability pi
+  pi 0.05: p < .05 in 57%, p <= 0.0017 in 30%, median p 0.0180; every leave-one-date-out p <= .05 in 12%
+  pi 0.10: p < .05 in 95%, p <= 0.0017 in 90%, median p 0.0005; every leave-one-date-out p <= .05 in 70%
+  pi 0.20: p < .05 in 100%, p <= 0.0017 in 100%, median p 0.0005; every leave-one-date-out p <= .05 in 100%
+power at pi .10: reaches the 80% the plan requires to call a non-pass a failure

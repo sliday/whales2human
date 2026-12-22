@@ -1,0 +1,30 @@
+loaded 21 tags in 5 s
+per date: onsets, with 11 clicks in 60 s, H, N, H with >= 1 match
+  sw14_106: 13 13 2 11 1
+  sw14_114: 13 13 0 12 0
+  sw14_119: 12 12 0 12 0
+  sw15_061: 6 6 3 2 0
+  sw15_078: 18 18 0 16 0
+  sw15_085: 7 7 0 4 0
+  sw15_090: 9 9 1 5 0
+  sw15_091: 12 12 1 11 0
+  sw15_097: 7 7 1 6 1
+  sw15_100: 11 11 0 10 0
+  sw16_103: 5 5 2 2 1
+  sw16_115: 1 1 0 0 0
+  sw16_133: 7 7 1 5 0
+total [121, 121, 11, 96, 3]; sets on 3 dates; matches per set [4, 1, 1]
+plan abstains on counts: yes
+  SMD depth: +0.08
+  SMD v10: -0.49
+  SMD pitch: -0.11
+  SMD since: +0.31
+pseudo-sets: 1 on 1 dates
+pseudo-real S5 with no plant: mean -0.0016, sd over replicates 0.0445; permutation null sd mean 0.0440
+planted x1.00 at f=0.0: share p<.05 0.00, p<=.0017 0.00, median p 0.718 (false alarms)
+planted x1.10 at f=0.5: share p<.05 0.00, p<=.0017 0.00, median p 0.718
+planted x1.10 at f=1.0: share p<.05 0.00, p<=.0017 0.00, median p 0.252
+planted x1.25 at f=0.5: share p<.05 0.00, p<=.0017 0.00, median p 0.718
+planted x1.25 at f=1.0: share p<.05 0.00, p<=.0017 0.00, median p 0.252
+reference x1.25 at f=0.5: power BELOW the plan's 50%
+runtime 6 s

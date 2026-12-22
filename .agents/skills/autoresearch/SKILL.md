@@ -10,6 +10,10 @@ metadata:
 
 Run the [research loop](references/commands/classic.md) from the repository root. This is the project's self-contained version of [Autoresearch](../../../SOURCES.md#s12-autoresearch). Use it directly even if a global skill has the same name. The README prompt supplies the goal and submission scope. Skip the setup interview. Make the scientific decisions yourself and record them in the work.
 
+## Optional research tools
+
+Use [paper lookup](../paper-lookup/SKILL.md) for a new source, [hypothesis generation](../hypothesis-generation/SKILL.md) to distinguish rivals and [power planning](../statistical-power/SKILL.md) before spending scarce encounters. Challenge the inference with [critical thinking](../scientific-critical-thinking/SKILL.md). The [public review guide](../peer-review/SKILL.md) is for reviewers. These guides do not expand submission authority.
+
 ## Choose a question with a decisive test
 
 Read [AGENTS.md](../../../AGENTS.md), the [log](../../../LOG.md), [source ledger](../../../SOURCES.md), [open PRs](https://github.com/DenisSergeevitch/whales2human/pulls) and relevant [failures](../../../theories/failed/). Check for a draft on your own branch before starting another. Resume from its last recorded decision if present.

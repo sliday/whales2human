@@ -1,0 +1,4 @@
+E6 score: 0 qualifying pairs from 2 file(s):
+counts: 0 pairs, 0 directions, 0 eligible on 0 dates
+PRIMARY: fewer than 2 dates with an eligible direction -> ABSTAINS
+RESULT E6 p=NA lodo_max=NA direction=0/0 units=0 abstain=yes

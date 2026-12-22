@@ -1,0 +1,44 @@
+D3 calibration: the 2,162 wrong clocks only (common.WRONG), nothing at the true clock.
+  sw14_119b->sw14_119a: partner foraging-bout ends kept 4 (with observed start 3), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 7
+  sw14_119a->sw14_119b: partner foraging-bout ends kept 8 (with observed start 7), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 3
+  sw15_061c->sw15_061b: partner foraging-bout ends kept 5 (with observed start 4), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 5
+  sw15_061b->sw15_061c: partner foraging-bout ends kept 6 (with observed start 5), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 4
+  sw15_078b->sw15_078a: partner foraging-bout ends kept 2 (with observed start 1), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 6
+  sw15_078a->sw15_078b: partner foraging-bout ends kept 7 (with observed start 6), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 1
+  sw15_078c->sw15_078a: partner foraging-bout ends kept 2 (with observed start 1), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 6
+  sw15_078a->sw15_078c: partner foraging-bout ends kept 7 (with observed start 6), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 1
+  sw15_078c->sw15_078b: partner foraging-bout ends kept 2 (with observed start 1), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 1
+  sw15_078b->sw15_078c: partner foraging-bout ends kept 2 (with observed start 1), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 1
+  sw15_078d->sw15_078c: partner foraging-bout ends kept 24 (with observed start 23), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 4
+  sw15_078c->sw15_078d: partner foraging-bout ends kept 4 (with observed start 4), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 23
+  sw15_090b->sw15_090a: partner foraging-bout ends kept 5 (with observed start 4), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 5
+  sw15_090a->sw15_090b: partner foraging-bout ends kept 5 (with observed start 4), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 5
+  sw15_091b->sw15_091a: partner foraging-bout ends kept 6 (with observed start 5), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 7
+  sw15_091a->sw15_091b: partner foraging-bout ends kept 7 (with observed start 7), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 5
+  sw18_140b->sw18_140a: partner foraging-bout ends kept 8 (with observed start 7), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 7
+  sw18_140a->sw18_140b: partner foraging-bout ends kept 7 (with observed start 6), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 7
+  sw21_215b->sw21_215a: partner foraging-bout ends kept 6 (with observed start 5), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 8
+  sw21_215a->sw21_215b: partner foraging-bout ends kept 7 (with observed start 6), dropped {'last click shallower than 100 m': 1, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 6
+mean events per wrong clock dropped by rule: not in a foraging bout with observed start and end (078c: on the pair's side of the skip): 80.9; bout under 300 s old: 5.2; bout ends within 10 s: 0.2; under 3 clicks in [T-20, T] or shallower than 200 m: 0.1; under 3 clicks in [T-80, T-60] or climbing more than 30 m: 8.9; doubtful time within 60 s of T or of the bout end: 1.2; baseline from under 3 other bouts: 4.7
+date       median  min  max  share of wrong clocks with >= 3 eligible events
+sw14_119      1.0    0    2  0.00
+sw15_061      1.5    0    7  0.50
+sw15_078      5.0    2    7  0.97
+sw15_090      2.0    0    8  0.46
+sw15_091      4.0    1    8  0.89
+sw18_140      4.0    2    8  0.86
+sw21_215      3.0    0    7  0.69
+wrong clocks with a verdict (>= 4 dates, >= 20 events): 0.510; median qualifying dates 4, median events on them 20
+null S(s) over 1703 finite wrong clocks: mean -0.0168, sd 0.0432, 5th -0.0847, 95th +0.0528, 99.83th +0.1403, max +0.1431
+null by shift (s > 0 places the partner event later on the listener's clock): finite S, verdicts, mean S
+  |s| 120-300: s +:  145,   34, +0.0302; s -:  180,  180, -0.0665
+  |s| 300-600: s +:  240,    0, -0.0029; s -:  300,  300, -0.0296
+  |s| 600-900: s +:   73,    0, +0.0929; s -:  300,  300, -0.0300
+  |s| 900-1200: s +:  164,    0, -0.0309; s -:  301,  288, -0.0137
+required subset (bouts began >= 180 s apart) at wrong clocks: mean x -0.0063, sd 0.0483, median events 17
+planted stop (miss -> hit with probability f; power at p <= .05 / .0017):
+  f = 0: p <= .05 at 0% of 200 pretend clocks, p <= .0017 at 0% (descriptive, of the 86 with a verdict: 0% and 0%)  (false alarms)
+  f = 0.25: p <= .05 at 42% of 200 pretend clocks, p <= .0017 at 34% (descriptive, of the 86 with a verdict: 97% and 80%)
+  f = 0.5: p <= .05 at 43% of 200 pretend clocks, p <= .0017 at 43% (descriptive, of the 86 with a verdict: 100% and 100%)
+  pretend clocks where the test would abstain (counted as no pass): 114
+declared plant f = 0.5: power at .05 = 0.43 -> uninformative if p > .05

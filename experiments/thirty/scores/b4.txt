@@ -1,0 +1,20 @@
+loaded 21 tags in 4 s
+onsets 121; dropped, heard coda over [o-1, o] 1 (of which inside a heard coda 0); no heard-coda end 1-30 s before 109; eligible 11; locked 5; missing follow-up 0
+L histogram, 1-s bins from 0: [0, 4, 0, 1, 0, 0, 0, 2, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+locked cases (tag, S19A row, depth m; L withheld): [('sw15_061b', 1208, 167.5), ('sw15_090b', 2576, 184.0), ('sw15_091b', 2813, 171.5), ('sw15_097a', 2868, 278.9), ('sw16_103a', 3166, 349.2)]
+B4: score 0.5476, null mean 0.5139 sd 0.3750, 563 null draws, one-sided p 0.4149
+  sw14_106: value 0.0000 (direction against 0.5614), p alone 1.0000; without it score 0.6389, p 0.3786
+  sw14_114: no eligible unit
+  sw14_119: no eligible unit
+  sw15_061: value 0.3333 (direction against 0.5358), p alone 0.6071; without it score 0.5833, p 0.3942
+  sw15_078: no eligible unit
+  sw15_085: no eligible unit
+  sw15_090: value 1.0000 (direction against 0.4549), p alone 0.4403; without it score 0.4722, p 0.6377
+  sw15_091: value 1.0000 (direction against 0.5769), p alone 0.5823; without it score 0.4722, p 0.6227
+  sw15_097: value 1.0000 (direction against 0.7429), p alone 0.7453; without it score 0.4722, p 0.6152
+  sw15_100: no eligible unit
+  sw16_103: value 0.5000 (direction against 0.4568), p alone 0.4908; without it score 0.5556, p 0.4189
+  sw16_115: no eligible unit
+  sw16_133: value 0.0000 (direction against 0.8611), p alone 1.0000; without it score 0.6389, p 0.3688
+RESULT B4 p=0.4149 lodo_max=0.6377 direction=4/7 units=11 abstain=yes
+runtime 4 s

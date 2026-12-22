@@ -1,0 +1,58 @@
+Loaded 21 tags in 5 s
+C2 score at the true clock. Counts per date:
+  sw14_106: events 0, scored 0, abstained 0
+  sw14_114: events 1, scored 1, abstained 0
+  sw14_119: events 0, scored 0, abstained 0
+  sw15_061: events 3, scored 3, abstained 0
+  sw15_078: events 0, scored 0, abstained 0
+  sw15_085: events 0, scored 0, abstained 0
+  sw15_090: events 4, scored 3, abstained 1
+  sw15_091: events 2, scored 2, abstained 0
+  sw15_097: events 0, scored 0, abstained 0
+  sw15_100: events 1, scored 1, abstained 0
+  sw16_103: events 3, scored 3, abstained 0
+  sw16_115: events 0, scored 0, abstained 0
+  sw16_133: events 0, scored 0, abstained 0
+  sw16_134: events 0, scored 0, abstained 0
+  all: events 14, scored 13 on 6 dates, abstained (< 2 comparisons) 1; codas near a clock skip 0
+S 0.2972, one-sided p 0.6840 from 809 null draws (null median 0.383)
+  NOTE: only 809 of 1202 draws have scored units (shared rule asks for 999); p is conditional on those
+  sw14_114: mean U 0.000 (units 1), p 1.0000
+  sw15_061: mean U 0.472 (units 3), p 0.7225
+  sw15_090: mean U 0.278 (units 3), p 0.8889
+  sw15_091: mean U 0.200 (units 2), p 0.7525
+  sw15_100: mean U 0.500 (units 1), p 0.1497
+  sw16_103: mean U 0.333 (units 3), p 0.3880
+  without sw14_114: p 0.6259
+  without sw15_061: p 0.7049
+  without sw15_090: p 0.6728
+  without sw15_091: p 0.6753
+  without sw15_100: p 0.8012
+  without sw16_103: p 0.7519
+  without wearer FORK: p 0.6420
+  without wearer TBB: p 0.6765
+  without wearer JOCASTA: p 0.6691
+  without wearer LAIUS: p 0.8593
+  sw14_114b dive 0: coda at 331 m, A 249 s, comparisons' median 226 s (n 5), U 0.00
+  sw15_061b dive 1: coda at 327 m, A 205 s, comparisons' median 215 s (n 4), U 0.75
+  sw15_061b dive 3: coda at 270 m, A 222 s, comparisons' median 176 s (n 4), U 0.00
+  sw15_061b dive 5: coda at 178 m, A 120 s, comparisons' median 122 s (n 3), U 0.67
+  sw15_090a dive 2: coda at 171 m, A 134 s, comparisons' median 122 s (n 6), U 0.00
+  sw15_090a dive 5: coda at 123 m, A 90 s, comparisons' median 93 s (n 4), U 0.50
+  sw15_090b dive 5: coda at 125 m, A 91 s, comparisons' median 83 s (n 3), U 0.33
+  sw15_091a dive 0: coda at 282 m, A 219 s, comparisons' median 181 s (n 7), U 0.00
+  sw15_091b dive 5: coda at 64 m, A 44 s, comparisons' median 44 s (n 5), U 0.40
+  sw15_100a dive 1: coda at 202 m, A 157 s, comparisons' median 167 s (n 2), U 0.50
+  sw16_103a dive 0: coda at 169 m, A 121 s, comparisons' median 121 s (n 2), U 0.50
+  sw16_103a dive 2: coda at 306 m, A 245 s, comparisons' median 184 s (n 3), U 0.00
+  sw16_103a dive 5: coda at 248 m, A 155 s, comparisons' median 153 s (n 4), U 0.50
+Already under way: events' v(i) - v(i-300) minus comparisons' +0.073 m/s -> no flag (limit -0.2)
+Sensitivity after the score (no vote):
+  speed tolerance 0.3 m/s: S 0.3011, p 0.7459 (1202 shifts), units 10
+  depth band 50 to 600 m: S 0.2972, p 0.6951 (1202 shifts), units 13
+  no wearer coda in the previous 60 s: S 0.2965, p 0.7006 (1202 shifts), units 10
+  comparisons inside marked excerpts only: S 0.0000, p 1.0000 (1202 shifts), units 1
+  all 2,162 WRONG offsets: S 0.2972, p 0.7296 (2162 shifts), units 13
+  without 2 March 2015 (sw15_061): S 0.2622, p 0.7049 (1202 shifts), units 10
+Runtime 101 s
+RESULT C2 p=0.6840 lodo_max=0.8012 direction=0/6 units=13 abstain=no

@@ -1,0 +1,93 @@
+heard codas: {'heard': 2353, 'outside_record': 34, 'missing_follow_up': 57, 'not_in_excursion': 632, 'wrong_depth_or_speed': 986, 'eligible': 644}
+events (excursions) 31, scored 28, abstained 3
+  sw14_119a i 29202: commit 0, comparisons 0.00 of 2, U 0.500
+  sw14_119a i 35851: commit 0, comparisons 0.00 of 2, U 0.500
+  sw14_119b i 10429: commit 0, comparisons 0.00 of 2, U 0.500
+  sw15_061b i 145765: commit 0, comparisons 0.00 of 2, U 0.500
+  sw15_061b i 146510: commit 0, comparisons 0.00 of 3, U 0.500
+  sw15_061b i 167497: commit 0, comparisons 0.00 of 3, U 0.500
+  sw15_061b i 173595: commit 0, comparisons 0.00 of 3, U 0.500
+  sw15_078a i 7384: commit 0, comparisons 0.00 of 6, U 0.500
+  sw15_078a i 86401: commit 0, comparisons 0.00 of 5, U 0.500
+  sw15_078b i 19397: commit 0, comparisons 0.00 of 4, U 0.500
+  sw15_078c i 6971: commit 0, comparisons 0.00 of 4, U 0.500
+  sw15_085a i 651: commit 0, comparisons 0.00 of 5, U 0.500
+  sw15_085a i 7993: commit 0, comparisons 0.00 of 11, U 0.500
+  sw15_085a i 18767: commit 0, comparisons 0.00 of 13, U 0.500
+  sw15_085a i 21268: commit 0, comparisons 0.00 of 5, U 0.500
+  sw15_085a i 94326: commit 0, comparisons 0.00 of 6, U 0.500
+  sw15_085a i 100156: commit 0, comparisons 0.00 of 6, U 0.500
+  sw15_085a i 206292: commit 0, comparisons 0.00 of 5, U 0.500
+  sw15_085a i 218355: commit 0, comparisons 0.00 of 4, U 0.500
+  sw15_090a i 10547: commit 0, comparisons 0.00 of 8, U 0.500
+  sw15_090a i 51340: commit 0, comparisons 0.00 of 7, U 0.500
+  sw15_090a i 51654: commit 0, comparisons 0.00 of 6, U 0.500
+  sw15_090a i 130713: commit 0, comparisons 0.00 of 8, U 0.500
+  sw15_090a i 291579: commit 0, comparisons 0.00 of 8, U 0.500
+  sw15_090b i 36791: commit 0, comparisons 0.00 of 3, U 0.500
+  sw15_090b i 115828: commit 0, comparisons 0.00 of 5, U 0.500
+  sw15_090b i 116293: commit 0, comparisons 0.00 of 5, U 0.500
+  sw15_090b i 276921: commit 0, comparisons 0.00 of 2, U 0.500
+C5 S: S 0.5000, p 1.0000 from 1202 wrong draws
+  sw14_119: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_061: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_078: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_085: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_090: S 0.5000, alone p 1.0000, without it p 1.0000
+  without wearer ATWOOD: S 0.5000, p 1.0000
+  without wearer FORK: S 0.5000, p 1.0000
+  without wearer FRUIT: S 0.5000, p 1.0000
+  without wearer JOCASTA: S 0.5000, p 1.0000
+  without wearer LADYO: S 0.5000, p 1.0000
+  without wearer LAIUS: S 0.5000, p 1.0000
+  without wearer NALGENE: S 0.5000, p 1.0000
+  without wearer PINCHY: S 0.5000, p 1.0000
+  without wearer SALLY: S 0.5000, p 1.0000
+  without wearer SAM: S 0.5000, p 1.0000
+  without wearer SOPH: S 0.5000, p 1.0000
+  without wearer SOURSOP: S 0.5000, p 1.0000
+  without wearer TBB: S 0.5000, p 1.0000
+  without wearer TWEAK: S 0.5000, p 1.0000
+  without wearer UNID: S 0.5000, p 1.0000
+already under way: events minus comparisons, v change +0.002 m/s, pitch change -8.3 degrees -> FLAG
+no-vote checks:
+  event depth 10-100 m (28 units): S 0.5000, p 1.0000 from 1202 wrong draws
+  sw14_119: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_061: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_078: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_085: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_090: S 0.5000, alone p 1.0000, without it p 1.0000
+  |v| <= 0.3 (27 units): S 0.5000, p 1.0000 from 1202 wrong draws
+  sw14_119: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_061: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_078: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_085: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_090: S 0.5000, alone p 1.0000, without it p 1.0000
+  no wearer coda in the 60 s before (16 units): S 0.5000, p 1.0000 from 1202 wrong draws
+  sw14_119: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_061: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_078: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_085: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_090: S 0.5000, alone p 1.0000, without it p 1.0000
+  10-min horizon (28 units): S 0.5000, p 1.0000 from 1202 wrong draws
+  sw14_119: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_061: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_078: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_085: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_090: S 0.5000, alone p 1.0000, without it p 1.0000
+  comparisons inside marked excerpts (18 units): S 0.5000, p 1.0000 from 924 wrong draws
+  sw15_061: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_085: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_090: S 0.5000, alone p 1.0000, without it p 1.0000
+  without the first 1,800 s (20 units): S 0.5000, p 1.0000 from 1202 wrong draws
+  sw15_061: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_078: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_085: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_090: S 0.5000, alone p 1.0000, without it p 1.0000
+score: S 0.5000, p 1.0000 from 1202 wrong draws
+  sw14_119: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_061: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_078: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_085: S 0.5000, alone p 1.0000, without it p 1.0000
+  sw15_090: S 0.5000, alone p 1.0000, without it p 1.0000
+RESULT C5 p=1.0000 lodo_max=1.0000 direction=0/5 units=28 abstain=no

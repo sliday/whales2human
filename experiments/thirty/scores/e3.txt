@@ -1,0 +1,27 @@
+E3 score: the true clock (L in [-5, 25]) against 2162 wrong clocks
+clicks: sw15_078c before 16,316.25 s 11699, sw15_078a 33511, sw15_078b 12204, sw15_078d 98329
+  run vectors (8 gaps, 4 ms): R1 10586, R2 30035, R3 11117, d 89744
+  run vectors (6 gaps, 3 ms (no vote)): R1 10382, R2 29350, R3 10853, d 89914
+  R1 (sw15_078c vs 078d, base 586.55 s): overlap at L = 13 s about 2.4 h (exact length withheld)
+  R2 (sw15_078a vs 078d, base 3053.39 s): overlap at L = 13 s about 7.2 h (exact length withheld)
+  R3 (sw15_078b vs 078d, base 1829.17 s): overlap at L = 13 s about 2.5 h (exact length withheld)
+8 gaps, 4 ms: matched runs with L in [-5, 25]: R1 0, R2 0, R3 0 (units 0)
+  C = 0 in [nan, nan] s, L_hat = nan s, p = 1.0000
+  R1: 0 runs in the window, L_r nan s (fewer than 3: no estimate), on 078d's clock -
+  R2: 0 runs in the window, L_r nan s (fewer than 3: no estimate), on 078d's clock -
+  R3: 0 runs in the window, L_r nan s (fewer than 3: no estimate), on 078d's clock -
+  all window runs within one stretch under 60 s: no
+  without R1: C 0, L_hat nan s, p 1.0000
+  without R2: C 0, L_hat nan s, p 1.0000
+  without R3: C 0, L_hat nan s, p 1.0000
+6 gaps, 3 ms (no vote): matched runs with L in [-5, 25]: R1 0, R2 0, R3 0 (units 0)
+  C = 0 in [nan, nan] s, L_hat = nan s, p = 1.0000
+  R1: 0 runs in the window, L_r nan s (fewer than 3: no estimate), on 078d's clock -
+  R2: 0 runs in the window, L_r nan s (fewer than 3: no estimate), on 078d's clock -
+  R3: 0 runs in the window, L_r nan s (fewer than 3: no estimate), on 078d's clock -
+  all window runs within one stretch under 60 s: no
+  without R1: C 0, L_hat nan s, p 1.0000
+  without R2: C 0, L_hat nan s, p 1.0000
+  without R3: C 0, L_hat nan s, p 1.0000
+PRIMARY (8 gaps, 4 ms): abstains: the skip stays unmeasured and 078d stays unjoined with 078a/b
+RESULT E3 p=1.0000 lodo_max=NA direction=0/1 units=0 abstain=yes

@@ -1,0 +1,24 @@
+E4 calibration: decoy pairs only; no Norway pair is matched, no published offset is tested
+pairs (date, run vectors, spans, overlap under the published offset):
+  sw05_199 199a/199b: runs 6057/18368, spans 7097/46031 s, overlap 1279 s
+  sw05_199 199a/199c: runs 6057/18136, spans 7097/34781 s, overlap 0 s
+  sw05_199 199b/199c: runs 18368/18136, spans 46031/34781 s, overlap 34781 s
+  sw17_182 182a/182b: runs 43283/32805, spans 74551/44683 s, overlap 44683 s
+  sw17_186 186a/186b: runs 49669/30009, spans 68908/47177 s, overlap 45456 s
+dates: 3, pairs: 5
+decoy null (E2's 999 draws, 282 distinct pairs): C1 median 2, 95% 7, 99% 9, max 12; a pair needs C1 >= 20 for p = .001
+  2005-2013 draws 114: C1 median 1, max 5
+  2017-2021 draws 105: C1 median 3, max 5
+planted shared stretches, 100 tries per length on decoy draws 0-99: declared clocks, offset error
+   30 s: declared 93%, C1 median 39; among declared |error| median 0.0001 s, within 0.1 s 100%
+   60 s: declared 96%, C1 median 85; among declared |error| median 0.0000 s, within 0.1 s 100%
+  120 s: declared 100%, C1 median 172; among declared |error| median 0.0000 s, within 0.1 s 100%
+  300 s: declared 96%, C1 median 428; among declared |error| median 0.0000 s, within 0.1 s 100%
+Delta_min plants: 100 tries on E4-family decoy draws, 60 s in six 10-s pieces, base delay U(-10, 10) s, drift U(-2, 2) s
+  clocks declared 84% (C1 median 34, min 5)
+  |Delta_min| - |nearest planted delay| among declared: median -0.001 s, 5% -0.001, 95% -0.000, within 0.1 s 96%, within 0.5 s 99%
+  Delta - median planted delay: median |error| 0.126 s
+  true CONSISTENT    31: classed CONSISTENT 31
+  true UNDECIDED     25: classed UNDECIDED 25
+  true CONTRADICTED  28: classed CONTRADICTED 28
+  classes agree in 100% of declared plants

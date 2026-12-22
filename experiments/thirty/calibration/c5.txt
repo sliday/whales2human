@@ -1,0 +1,38 @@
+heard codas by fate at the real alignment:
+  sw14_106a: {'heard': 55, 'outside_record': 34, 'missing_follow_up': 0, 'not_in_excursion': 0, 'wrong_depth_or_speed': 21, 'eligible': 0}
+  sw14_106b: {'heard': 33, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 28, 'wrong_depth_or_speed': 5, 'eligible': 0}
+  sw14_114b: {'heard': 22, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 0, 'wrong_depth_or_speed': 22, 'eligible': 0}
+  sw14_119a: {'heard': 36, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 12, 'wrong_depth_or_speed': 1, 'eligible': 23}
+  sw14_119b: {'heard': 40, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 12, 'wrong_depth_or_speed': 1, 'eligible': 27}
+  sw15_061b: {'heard': 863, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 259, 'wrong_depth_or_speed': 406, 'eligible': 198}
+  sw15_078a: {'heard': 112, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 70, 'wrong_depth_or_speed': 0, 'eligible': 42}
+  sw15_078b: {'heard': 5, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 0, 'wrong_depth_or_speed': 0, 'eligible': 5}
+  sw15_078c: {'heard': 36, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 26, 'wrong_depth_or_speed': 4, 'eligible': 6}
+  sw15_085a: {'heard': 228, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 47, 'wrong_depth_or_speed': 7, 'eligible': 174}
+  sw15_090a: {'heard': 191, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 52, 'wrong_depth_or_speed': 89, 'eligible': 50}
+  sw15_090b: {'heard': 255, 'outside_record': 0, 'missing_follow_up': 57, 'not_in_excursion': 76, 'wrong_depth_or_speed': 58, 'eligible': 64}
+  sw15_091a: {'heard': 63, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 13, 'wrong_depth_or_speed': 50, 'eligible': 0}
+  sw15_091b: {'heard': 74, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 1, 'wrong_depth_or_speed': 73, 'eligible': 0}
+  sw15_097a: {'heard': 29, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 0, 'wrong_depth_or_speed': 29, 'eligible': 0}
+  sw15_100a: {'heard': 22, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 3, 'wrong_depth_or_speed': 19, 'eligible': 0}
+  sw15_100b: {'heard': 118, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 22, 'wrong_depth_or_speed': 41, 'eligible': 55}
+  sw16_103a: {'heard': 87, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 3, 'wrong_depth_or_speed': 84, 'eligible': 0}
+  sw16_115b: {'heard': 38, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 0, 'wrong_depth_or_speed': 38, 'eligible': 0}
+  sw16_133a: {'heard': 21, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 1, 'wrong_depth_or_speed': 20, 'eligible': 0}
+  sw16_134a: {'heard': 25, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_excursion': 7, 'wrong_depth_or_speed': 18, 'eligible': 0}
+excursions with an eligible heard coda: 31; scored 28, abstain 3
+  sw14_119: scored 3, abstain 1
+  sw15_061: scored 4, abstain 1
+  sw15_078: scored 4, abstain 0
+  sw15_085: scored 8, abstain 0
+  sw15_090: scored 9, abstain 0
+  sw15_100: scored 0, abstain 1
+units per shift: median 14, 5-95% 10-19, fewer than 12: 15.6%; event commit share 0.000
+  null S: 1202 draws (dropped 0 without units), mean 0.5000, sd 0.0000, 5% 0.5000, 50% 0.5000, 95% 0.5000, 99.83% 0.5000, max 0.5000
+planted effect (event outcome 0 -> 1 with probability 0.3, seed 4295):
+  unplanted, false positives: 401 pseudo-real draws, mean S 0.5000, p <= .05 in 0.0%, p <= .0017 in 0.0%
+  planted: 401 pseudo-real draws, mean S 0.6431, p <= .05 in 99.3%, p <= .0017 in 99.3%
+planted power at p <= .05: 99.3% (plan requires >= 50% for a 'retired' verdict)
+real 83.08
+user 19.38
+sys 1.04

@@ -1,0 +1,33 @@
+D1 calibration: the 2,162 wrong clocks only (common.WRONG), nothing at the true clock.
+  sw14_119a: foraging dives 9, partner departures kept 9 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 8
+  sw14_119b: foraging dives 8, partner departures kept 8 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 7
+  sw15_061b: foraging dives 9, partner departures kept 9 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 8
+  sw15_061c: foraging dives 7, partner departures kept 7 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 6
+  sw15_078a: foraging dives 8, partner departures kept 8 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 7
+  sw15_078b: foraging dives 3, partner departures kept 3 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 2
+  sw15_078c: foraging dives 9, partner departures kept 3 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 6), closed intervals 8
+  sw15_090a: foraging dives 7, partner departures kept 7 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 6
+  sw15_090b: foraging dives 7, partner departures kept 7 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 6
+  sw15_091a: foraging dives 9, partner departures kept 9 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 8
+  sw15_091b: foraging dives 7, partner departures kept 7 (dropped: no departure at 5 m in the 300 s before the dive 0; 078c after 16,316 s or within 30 s of a skip 0), closed intervals 6
+mean events per wrong clock dropped by rule: not at the surface (deeper than 10 m or outside the valid record): 69.6; not in a closed surface interval (no observed departure or arrival, or beside a skip): 5.6; surface age under 60 s: 1.4; nose down more than 30 degrees in [T-5, T): 0.4; leaves within 10 s: 0.1; 078c departure after 16,316 s: 0.8; baseline from under 3 other intervals: 2.4
+date       median  min  max  share of wrong clocks with >= 3 eligible events
+sw14_119      2.0    0    5  0.40
+sw15_061      2.0    0    9  0.36
+sw15_078      1.0    0    2  0.00
+sw15_090      2.0    0    6  0.28
+sw15_091      2.0    0    7  0.37
+wrong clocks with a verdict (>= 3 dates, >= 15 events): 0.256; median qualifying dates 0, median events on them 0
+null S(s) over 737 finite wrong clocks: mean -0.0496, sd 0.0751, 5th -0.1889, 95th +0.0593, 99.83th +0.1571, max +0.1571
+null by shift (s > 0 places the partner event later on the listener's clock): finite S, verdicts, mean S
+  |s| 120-300: s +:    0,    0, NA; s -:  144,  130, -0.0857
+  |s| 300-600: s +:    0,    0, NA; s -:  263,  263, -0.0522
+  |s| 600-900: s +:    0,    0, NA; s -:  271,  151, -0.0336
+  |s| 900-1200: s +:    0,    0, NA; s -:   59,   10, -0.0230
+required subset (arrivals >= 120 s apart) at wrong clocks: mean x -0.0116, sd 0.1028, median events 7
+planted following (miss -> hit with probability f; power at p <= .05 / .0017):
+  f = 0: p <= .05 at 4% of 200 pretend clocks, p <= .0017 at 0% (descriptive, of the 34 with a verdict: 26% and 0%)  (false alarms)
+  f = 0.25: p <= .05 at 15% of 200 pretend clocks, p <= .0017 at 0% (descriptive, of the 34 with a verdict: 88% and 0%)
+  f = 0.5: p <= .05 at 17% of 200 pretend clocks, p <= .0017 at 0% (descriptive, of the 34 with a verdict: 100% and 0%)
+  pretend clocks where the test would abstain (counted as no pass): 166
+declared plant f = 0.5: power at .05 = 0.17 -> uninformative if p > .05

@@ -1,0 +1,17 @@
+{
+  "pr": 144,
+  "owner": "@ormeilu",
+  "date": "2026-12-20",
+  "track": "T-144",
+  "report": "tools/evidence-cards.md",
+  "question": "Can one example draft three public entries?",
+  "comparison": "The helper prints three drafts. All three public files still require edits.",
+  "forecast": "not applicable",
+  "support": "not applicable",
+  "replication": "not applicable",
+  "sources": [],
+  "use": "No new data or external material.",
+  "next": "Verify each committed entry against the evidence.",
+  "review_reason": "This change only assists with drafting records.",
+  "discovery_changed": false
+}

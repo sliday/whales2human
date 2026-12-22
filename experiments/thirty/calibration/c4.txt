@@ -1,0 +1,18 @@
+A wearer codas (n >= 3) by fate, summed over ordered pairs: {'double credit': 102, 'kept': 884, 'kept, but within 30 s of shared clicks': 29, '078c after 16,316 s': 28}
+A codas per ordered pair after exclusions: {'sw14_119a->sw14_119b': 22, 'sw14_119b->sw14_119a': 17, 'sw15_061b->sw15_061c': 407, 'sw15_078a->sw15_078b': 70, 'sw15_078b->sw15_078a': 9, 'sw15_078a->sw15_078c': 70, 'sw15_078c->sw15_078a': 8, 'sw15_078b->sw15_078c': 9, 'sw15_078c->sw15_078b': 8, 'sw15_090a->sw15_090b': 134, 'sw15_090b->sw15_090a': 32, 'sw15_091a->sw15_091b': 50, 'sw15_091b->sw15_091a': 48}
+eligible B episodes at the true clock: 31; scored 29, abstain 2
+  sw15_061: scored 10 {'descent': 5, 'SI': 3, 'bottom': 1, 'ascent': 1}, abstain 1
+  sw15_078: scored 2 {'bottom': 2}, abstain 1
+  sw15_090: scored 10 {'SI': 3, 'descent': 5, 'bottom': 1, 'ascent': 1}, abstain 0
+  sw15_091: scored 7 {'descent': 5, 'SI': 2}, abstain 0
+  no-vote variant without A codas within 30 s of shared clicks: scored 27, abstain 2
+units per wrong clock: median 30, 5-95% 24-33, with fewer than 12: 0.0%
+  null S_coda: 1202 draws (dropped 0 without units), mean 0.5304, sd 0.0360, 5% 0.4899, 50% 0.5242, 95% 0.6033, 99.83% 0.6369, max 0.6369
+  null S_move: 1202 draws (dropped 0 without units), mean 0.4946, sd 0.0355, 5% 0.4396, 50% 0.5018, 95% 0.5411, 99.83% 0.5500, max 0.5528
+  null S_coda - S_move: 1202 draws (dropped 0 without units), mean 0.0358, sd 0.0428, 5% -0.0450, 50% 0.0368, 95% 0.0916, 99.83% 0.1122, max 0.1148
+  per-date null mean S: {'sw14_119': np.float64(0.6673), 'sw15_061': np.float64(0.5), 'sw15_078': np.float64(0.4724), 'sw15_090': np.float64(0.5184), 'sw15_091': np.float64(0.5166)}
+planted effect (R_event x 0.75):
+  unplanted, false positives: 401 pseudo-real draws, mean S 0.5303, p <= .05 in 5.0%, p <= .0017 in 0.0%
+  planted: 401 pseudo-real draws, mean S 0.7137, p <= .05 in 100.0%, p <= .0017 in 98.5%
+planted power at p <= .05: 100.0% (plan requires >= 50% for a 'retired' verdict)
+OMP_NUM_THREADS=1 $PY -I c4.py $D --calibrate  13.10s user 0.73s system 27% cpu 49.665 total

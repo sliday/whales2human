@@ -1,0 +1,25 @@
+loaded 21 tags in 5 s
+double credits left out: 136
+per date: cues in silent descent (10-s thinning), covered
+  sw14_106: 1 0
+  sw14_114: 1 1
+  sw14_119: 0 0
+  sw15_061: 15 14
+  sw15_078: 0 0
+  sw15_085: 1 1
+  sw15_090: 12 11
+  sw15_091: 11 11
+  sw15_097: 2 2
+  sw15_100: 4 3
+  sw16_103: 8 7
+  sw16_115: 8 8
+  sw16_133: 3 3
+cues 66, covered 61 on 10 dates, in 39 RECs; own codas in those RECs [0, 216, 12, 15, 17, 0, 0, 4, 5, 0, 0, 0, 0, 7, 0, 1, 0, 0, 0, 2, 0, 5, 6, 1, 5, 7, 11, 0, 5, 5, 2, 0, 7, 10, 0, 0, 7, 12, 4]; REC spans s [24, 10517, 66, 91, 98, 37, 10, 28, 44, 29, 30, 21, 17, 62, 24, 45, 25, 20, 66, 27, 25, 30, 54, 50, 34, 56, 61, 55, 82, 22, 29, 29, 49, 125, 96, 97, 80, 58, 51]
+plan abstains on counts: no
+null at shifted own codas only (the score's 9,999 draws): S6 mean 0.3386 sd 0.0609, 95th 0.4315, 99th 0.4631, max 0.5290
+  per-date null mean Y: {'sw14_114': 0.0, 'sw15_061': 0.244, 'sw15_085': 0.792, 'sw15_090': 0.104, 'sw15_091': 0.391, 'sw15_097': 0.319, 'sw15_100': 0.448, 'sw16_103': 0.281, 'sw16_115': 0.218, 'sw16_133': 0.588}
+planted replies f=0: share p<.05 0.07, p<=.0017 0.00, median p 0.460 (false alarms)
+planted replies f=0.1: share p<.05 0.24, p<=.0017 0.01, median p 0.181
+planted replies f=0.25: share p<.05 0.72, p<=.0017 0.15, median p 0.012
+reference f=0.25: power meets the plan's 50%
+runtime 55 s

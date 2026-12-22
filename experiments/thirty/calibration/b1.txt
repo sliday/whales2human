@@ -1,0 +1,28 @@
+C2 tags 21 on 13 dates; double wearer credits 136; shared clicks 3860; hole dives sw14_106a 1, sw14_114b 1, sw14_119b 3, sw15_078c 1, sw16_103a 1, sw16_133a 1
+Heard codas (voice 'other', >= 3 clicks) on C2 tags, left after each rule in turn:
+  marked                                     2328
+  (a) steady clicking before                 40
+  (b) another coda in [s-3, s]               39
+  (c) S06 missing                            39
+  (d) no follow-up (s+8 after last click)    39
+  (e) shared click, skip or hole dive        27
+  (f) < 10 s after the previous cue          14
+  < 2 matched moments (abstained)            10
+Per date: cues meeting the rules / with >= 2 matched moments / matched moments in kept sets
+  14_106: 1 / 1 / 8
+  15_061: 3 / 1 / 5
+  15_090: 1 / 1 / 4
+  15_091: 5 / 4 / 13
+  15_097: 1 / 1 / 8
+  16_115: 2 / 1 / 4
+  16_133: 1 / 1 / 2
+Kept 10 cues on 7 dates; abstain = no (needs >= 8 on >= 5 dates)
+Already-started SMD r3: -0.45
+Already-started SMD prior count ratio n[s-6,s)/(6/m): -0.59  FLAG |SMD| > 0.5
+Pseudo-cue null and planted power (real cues dropped; 200 replicates x 999 permutations):
+  stop f=0.00: p<.05 0.05, p<=.0017 0.01, with post-coda p<.10 0.05; pseudo S1 mean -0.008 sd 0.076 [5%, 95%] [-0.142, +0.088]
+  stop f=0.25: p<.05 0.24, p<=.0017 0.01, with post-coda p<.10 0.23; pseudo S1 mean -0.125 sd 0.092 [5%, 95%] [-0.309, +0.008]
+  stop f=0.50: p<.05 0.94, p<=.0017 0.22, with post-coda p<.10 0.94; pseudo S1 mean -0.324 sd 0.098 [5%, 95%] [-0.480, -0.172]
+  stop f=1.00: p<.05 1.00, p<=.0017 0.97, with post-coda p<.10 1.00; pseudo S1 mean -0.626 sd 0.078 [5%, 95%] [-0.769, -0.524]
+  slow f=0.50: p<.05 0.91, p<=.0017 0.12, with post-coda p<.10 0.91; pseudo S1 mean -0.298 sd 0.083 [5%, 95%] [-0.440, -0.176]
+Reference plant: stop at f = 0.5. Inconclusive if its power at p < .05 is below 0.50.

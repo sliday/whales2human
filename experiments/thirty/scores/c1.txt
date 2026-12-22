@@ -1,0 +1,55 @@
+Loaded 21 tags in 5 s
+C1 score at the true clock. Counts per date:
+  sw14_106: events 0, scored 0, abstained 0
+  sw14_114: events 1, scored 1, abstained 0
+  sw14_119: events 0, scored 0, abstained 0
+  sw15_061: events 4, scored 4, abstained 0
+  sw15_078: events 0, scored 0, abstained 0
+  sw15_085: events 0, scored 0, abstained 0
+  sw15_090: events 4, scored 4, abstained 0
+  sw15_091: events 2, scored 2, abstained 0
+  sw15_097: events 0, scored 0, abstained 0
+  sw15_100: events 1, scored 0, abstained 1
+  sw16_103: events 2, scored 2, abstained 0
+  sw16_115: events 0, scored 0, abstained 0
+  sw16_133: events 0, scored 0, abstained 0
+  sw16_134: events 0, scored 0, abstained 0
+  all: events 14, scored 13 on 5 dates, abstained (< 2 comparisons) 1; codas near a clock skip 0; missing follow-up (no closed SI) 1
+S 0.5381, one-sided p 1.0000 from 1202 null draws (null median 0.755)
+  sw14_114: mean U 1.000 (units 1), p 0.5004
+  sw15_061: mean U 0.500 (units 4), p 1.0000
+  sw15_090: mean U 0.500 (units 4), p 0.8443
+  sw15_091: mean U 0.357 (units 2), p 1.0000
+  sw16_103: mean U 0.333 (units 2), p 1.0000
+  without sw14_114: p 1.0000
+  without sw15_061: p 0.9210
+  without sw15_090: p 1.0000
+  without sw15_091: p 0.8953
+  without sw16_103: p 0.8969
+  without wearer FORK: p 1.0000
+  without wearer TBB: p 1.0000
+  without wearer JOCASTA: p 1.0000
+  without wearer LAIUS: p 0.9975
+  sw14_114b dive 0: L 532 s, comparisons' median 450 s (n 5), U 1.00
+  sw15_061b dive 1: L 655 s, comparisons' median 764 s (n 2), U 0.50
+  sw15_061b dive 3: L 3600 s, comparisons' median 764 s (n 2), U 1.00
+  sw15_061b dive 4: L 614 s, comparisons' median 764 s (n 2), U 0.50
+  sw15_061b dive 5: L 566 s, comparisons' median 764 s (n 2), U 0.00
+  sw15_090a dive 2: L 3600 s, comparisons' median 955 s (n 4), U 1.00
+  sw15_090a dive 5: L 526 s, comparisons' median 955 s (n 4), U 0.00
+  sw15_090b dive 2: L 3600 s, comparisons' median 965 s (n 4), U 1.00
+  sw15_090b dive 5: L 523 s, comparisons' median 965 s (n 4), U 0.00
+  sw15_091a dive 0: L 823 s, comparisons' median 663 s (n 7), U 0.71
+  sw15_091b dive 5: L 595 s, comparisons' median 637 s (n 5), U 0.00
+  sw16_103a dive 0: L 713 s, comparisons' median 838 s (n 3), U 0.33
+  sw16_103a dive 2: L 795 s, comparisons' median 838 s (n 3), U 0.33
+Already under way: events' last-120-s ascent speed minus comparisons' +0.171 m/s -> no flag (limit 0.2)
+S_own 0.428 (p 1.0000); S_heard - S_own +0.110, 95th percentile under the shifts +0.148 -> not specific to hearing
+Sensitivity after the score (no vote):
+  cap 1,800 s: S 0.5381, p 0.9701 (1202 shifts), units 13
+  matching +-40%: S 0.5381, p 1.0000 (1202 shifts), units 13
+  ascent window only below 30 m: S 0.5492, p 0.9701 (1202 shifts), units 12
+  all 2,162 WRONG offsets: S 0.5381, p 1.0000 (2162 shifts), units 13
+  comparisons only with the ascent inside a marked excerpt: S nan, p nan (1202 shifts), units 0
+Runtime 79 s
+RESULT C1 p=1.0000 lodo_max=1.0000 direction=1/5 units=13 abstain=no

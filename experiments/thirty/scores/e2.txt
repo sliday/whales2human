@@ -1,0 +1,80 @@
+E2 score: 27 candidate pairs against 999 decoy C1 (max 12)
+controls (the test is void if any fails):
+  sw14_119a/119b: runs 30987/18674, matched 2918, C1 404, offset_hat 1870.17 s, C2 8, p 0.0010, clock yes, one-whale minutes 3% of 144; PAIRS 1870.17 -> found
+  sw15_061b/061c: runs 20633/21978, matched 680, C1 395, offset_hat 3833.84 s, C2 5, p 0.0010, clock yes, one-whale minutes 2% of 175; PAIRS 3833.84 -> found
+  sw15_078c/078d: runs 27187/89744, matched 509, C1 34, offset_hat 586.55 s, C2 4, p 0.0010, clock yes, one-whale minutes 0% of 236; PAIRS 586.55 -> found
+  sw15_090a/090b: runs 25640/22961, matched 517, C1 406, offset_hat 1449.80 s, C2 4, p 0.0010, clock yes, one-whale minutes 2% of 222; PAIRS 1449.72 -> found
+  sw15_091a/091b: runs 22872/22148, matched 515, C1 453, offset_hat 2011.47 s, C2 3, p 0.0010, clock yes, one-whale minutes 4% of 191; PAIRS 2011.47 -> found
+  sw18_140a/140b: runs 35205/32585, matched 657, C1 166, offset_hat 2093.46 s, C2 5, p 0.0010, clock yes, one-whale minutes 1% of 232; PAIRS 2093.46 -> found
+  sw19_241a/241b: runs 55158/54124, matched 1042, C1 893, offset_hat 4230.11 s, C2 5, p 0.0010, clock yes, one-whale minutes 1% of 631; PAIRS 4230.11 -> found
+  sw21_215a/215b: runs 35106/25662, matched 21, C1 20, offset_hat 13570.05 s, C2 1, p 0.0010, clock yes, one-whale minutes 1% of 130; PAIRS 13570.05 -> found
+  sw19_248a/248b: runs 25483/57807, matched 11695, C1 11535, offset_hat 6587.00 s, C2 3, p 0.0010, clock yes, one-whale minutes 48% of 368 -> NOT FOUND AS ONE WHALE
+candidate pairs:
+  pm10_222a/222b: runs 16420/26683, matched 9, C1 2, offset_hat -8025.97 s, C2 2, p 0.6050, clock no, one-whale minutes 0% of 157
+    listed depths within 0.05 m 0% of 10 shared clicks (mis-assigned clicks); 1 shared stretches, 4 s on pm10_222a's clock: (times withheld) (2 runs)
+  pm10_228a/228b: runs 45851/35479, matched 49, C1 2, offset_hat -48186.47 s, C2 2, p 0.6050, clock no, one-whale minutes 0% of 24
+    listed depths within 0.05 m 0% of 10 shared clicks (mis-assigned clicks); 1 shared stretches, 4 s on pm10_228a's clock: (times withheld) (2 runs)
+  pm13_061a/061b: runs 14034/13271, matched 0, C1 0, offset_hat nan s, C2 0, p 1.0000, clock no, one-whale minutes 0% of 0
+  sw02_238a/238b: runs 16112/8267, matched 8, C1 1, offset_hat -2264.35 s, C2 1, p 0.7530, clock no, one-whale minutes 0% of 21
+    listed depths within 0.05 m 0% of 9 shared clicks (mis-assigned clicks); 1 shared stretches, 3 s on sw02_238a's clock: (times withheld) (1 runs)
+  sw02_239a/239b: runs 50111/3791, matched 32, C1 3, offset_hat 25068.33 s, C2 2, p 0.4120, clock no, one-whale minutes 0% of 30
+    listed depths within 0.05 m 0% of 11 shared clicks (mis-assigned clicks); 1 shared stretches, 5 s on sw02_239a's clock: (times withheld) (3 runs)
+  sw02_240a/240c: runs 2902/19754, matched 0, C1 0, offset_hat nan s, C2 0, p 1.0000, clock no, one-whale minutes 0% of 0
+  sw02_254a/254b: runs 44940/32649, matched 674, C1 4, offset_hat -11253.34 s, C2 4, p 0.2830, clock no, one-whale minutes 0% of 106
+    listed depths within 0.05 m 0% of 12 shared clicks (mis-assigned clicks); 1 shared stretches, 4 s on sw02_254a's clock: (times withheld) (4 runs)
+  sw02_254a/254c: runs 44940/40727, matched 2776, C1 8, offset_hat -11322.40 s, C2 7, p 0.0370, clock no, one-whale minutes 0% of 139
+    listed depths within 0.05 m 0% of 40 shared clicks (mis-assigned clicks); 4 shared stretches, 17 s on sw02_254a's clock: (times withheld) (1 runs), (times withheld) (1 runs), (times withheld) (3 runs), (times withheld) (3 runs)
+  sw02_254b/254c: runs 32649/40727, matched 1021, C1 6, offset_hat 31.68 s, C2 5, p 0.0820, clock no, one-whale minutes 0% of 265
+    listed depths within 0.05 m 0% of 22 shared clicks (mis-assigned clicks); 1 shared stretches, 16 s on sw02_254b's clock: (times withheld) (6 runs)
+  sw03_165a/165b: runs 44919/72771, matched 8920, C1 12, offset_hat -16320.26 s, C2 12, p 0.0040, clock no, one-whale minutes 0% of 257
+    listed depths within 0.05 m 0% of 60 shared clicks (mis-assigned clicks); 6 shared stretches, 20 s on sw03_165a's clock: (times withheld) (2 runs), (times withheld) (1 runs), (times withheld) (1 runs), (times withheld) (3 runs), (times withheld) (4 runs), (times withheld) (1 runs)
+  sw03_197a/197b: runs 5151/3298, matched 0, C1 0, offset_hat nan s, C2 0, p 1.0000, clock no, one-whale minutes 0% of 0
+  sw03_206a/206c: runs 14142/8278, matched 1, C1 1, offset_hat 2423.38 s, C2 0, p 0.7530, clock no, one-whale minutes 0% of 97
+    listed depths within 0.05 m 0% of 9 shared clicks (mis-assigned clicks); 1 shared stretches, 3 s on sw03_206a's clock: (times withheld) (1 runs)
+  sw03_249a/249b: runs 5854/989, matched 0, C1 0, offset_hat nan s, C2 0, p 1.0000, clock no, one-whale minutes 0% of 0
+  sw03_249a/249c: runs 5854/26882, matched 0, C1 0, offset_hat nan s, C2 0, p 1.0000, clock no, one-whale minutes 0% of 0
+  sw03_249b/249c: runs 989/26882, matched 0, C1 0, offset_hat nan s, C2 0, p 1.0000, clock no, one-whale minutes 0% of 0
+  sw03_253a/253b: runs 21495/37927, matched 89, C1 4, offset_hat -7760.21 s, C2 3, p 0.2830, clock no, one-whale minutes 0% of 147
+    listed depths within 0.05 m 0% of 20 shared clicks (mis-assigned clicks); 1 shared stretches, 2 s on sw03_253a's clock: (times withheld) (4 runs)
+  sw03_253a/253c: runs 21495/18195, matched 88, C1 5, offset_hat 1351.32 s, C2 5, p 0.1780, clock no, one-whale minutes 0% of 156
+    listed depths within 0.05 m 0% of 13 shared clicks (mis-assigned clicks); 1 shared stretches, 3 s on sw03_253a's clock: (times withheld) (5 runs)
+  sw03_253b/253c: runs 37927/18195, matched 109, C1 6, offset_hat 3608.09 s, C2 4, p 0.0820, clock no, one-whale minutes 0% of 161
+    listed depths within 0.05 m 0% of 22 shared clicks (mis-assigned clicks); 1 shared stretches, 3 s on sw03_253b's clock: (times withheld) (6 runs)
+  sw14_106a/106b: runs 21030/24594, matched 288, C1 6, offset_hat 19805.87 s, C2 5, p 0.0820, clock no, one-whale minutes 0% of 52
+    listed depths within 0.05 m 0% of 24 shared clicks (mis-assigned clicks); offset_hat - TagOn difference 6907.87 s: neither; coda clock nan s from 0 coda pairs (fewer than 5: none); 2 shared stretches, 11 s on sw14_106a's clock: (times withheld) (1 runs), (times withheld) (5 runs)
+  sw14_114a/114b: runs 22654/27973, matched 486, C1 5, offset_hat -11789.82 s, C2 5, p 0.1780, clock no, one-whale minutes 0% of 60
+    listed depths within 0.05 m 0% of 21 shared clicks (mis-assigned clicks); offset_hat - TagOn difference -16075.82 s: neither; 1 shared stretches, 8 s on sw14_114a's clock: (times withheld) (5 runs)
+  sw15_100a/100b: runs 9787/24643, matched 487, C1 5, offset_hat -18837.21 s, C2 5, p 0.1780, clock no, one-whale minutes 0% of 91
+    listed depths within 0.05 m 0% of 21 shared clicks (mis-assigned clicks); offset_hat - TagOn difference -21588.21 s: neither; coda clock 10047.34 s from 1 coda pairs (fewer than 5: none); 1 shared stretches, 4 s on sw15_100a's clock: (times withheld) (5 runs)
+  sw16_134a/134b: runs 8894/36514, matched 1, C1 1, offset_hat -13510.77 s, C2 0, p 0.7530, clock no, one-whale minutes 0% of 128
+    listed depths within 0.05 m 0% of 9 shared clicks (mis-assigned clicks); 1 shared stretches, 6 s on sw16_134a's clock: (times withheld) (1 runs)
+  sw16_134a/134ad: runs 8894/14489, matched 0, C1 0, offset_hat nan s, C2 0, p 1.0000, clock no, one-whale minutes 0% of 0
+  sw16_134b/134ad: runs 36514/14489, matched 0, C1 0, offset_hat nan s, C2 0, p 1.0000, clock no, one-whale minutes 0% of 0
+  sw19_253b/253c: runs 24517/45944, matched 101, C1 4, offset_hat -29334.07 s, C2 3, p 0.2830, clock no, one-whale minutes 0% of 256
+    listed depths within 0.05 m 0% of 12 shared clicks (mis-assigned clicks); 1 shared stretches, 7 s on sw19_253b's clock: (times withheld) (4 runs)
+  sw19_255b/255c: runs 35686/19997, matched 18, C1 3, offset_hat 42569.88 s, C2 2, p 0.4120, clock no, one-whale minutes 0% of 152
+    listed depths within 0.05 m 0% of 11 shared clicks (mis-assigned clicks); 1 shared stretches, 6 s on sw19_255b's clock: (times withheld) (3 runs)
+  sw19_259a/259b: runs 15655/49750, matched 106, C1 4, offset_hat -11113.49 s, C2 4, p 0.2830, clock no, one-whale minutes 0% of 150
+    listed depths within 0.05 m 0% of 12 shared clicks (mis-assigned clicks); 1 shared stretches, 5 s on sw19_259a's clock: (times withheld) (4 runs)
+counts: 27 pairs, 0 abstain, 0 one whale, 0 two-whale pairs with a clock on 0 of 19 date codes:
+  pm10_222: 1 two-whale pairs, 0 with a clock, smallest p 0.6050; without it 0 with a clock, smallest p 0.0040
+  pm10_228: 1 two-whale pairs, 0 with a clock, smallest p 0.6050; without it 0 with a clock, smallest p 0.0040
+  pm13_061: 1 two-whale pairs, 0 with a clock, smallest p 1.0000; without it 0 with a clock, smallest p 0.0040
+  sw02_238: 1 two-whale pairs, 0 with a clock, smallest p 0.7530; without it 0 with a clock, smallest p 0.0040
+  sw02_239: 1 two-whale pairs, 0 with a clock, smallest p 0.4120; without it 0 with a clock, smallest p 0.0040
+  sw02_240: 1 two-whale pairs, 0 with a clock, smallest p 1.0000; without it 0 with a clock, smallest p 0.0040
+  sw02_254: 3 two-whale pairs, 0 with a clock, smallest p 0.0370; without it 0 with a clock, smallest p 0.0040
+  sw03_165: 1 two-whale pairs, 0 with a clock, smallest p 0.0040; without it 0 with a clock, smallest p 0.0370
+  sw03_197: 1 two-whale pairs, 0 with a clock, smallest p 1.0000; without it 0 with a clock, smallest p 0.0040
+  sw03_206: 1 two-whale pairs, 0 with a clock, smallest p 0.7530; without it 0 with a clock, smallest p 0.0040
+  sw03_249: 3 two-whale pairs, 0 with a clock, smallest p 1.0000; without it 0 with a clock, smallest p 0.0040
+  sw03_253: 3 two-whale pairs, 0 with a clock, smallest p 0.0820; without it 0 with a clock, smallest p 0.0040
+  sw14_106: 1 two-whale pairs, 0 with a clock, smallest p 0.0820; without it 0 with a clock, smallest p 0.0040
+  sw14_114: 1 two-whale pairs, 0 with a clock, smallest p 0.1780; without it 0 with a clock, smallest p 0.0040
+  sw15_100: 1 two-whale pairs, 0 with a clock, smallest p 0.1780; without it 0 with a clock, smallest p 0.0040
+  sw16_134: 3 two-whale pairs, 0 with a clock, smallest p 0.7530; without it 0 with a clock, smallest p 0.0040
+  sw19_253: 1 two-whale pairs, 0 with a clock, smallest p 0.2830; without it 0 with a clock, smallest p 0.0040
+  sw19_255: 1 two-whale pairs, 0 with a clock, smallest p 0.4120; without it 0 with a clock, smallest p 0.0040
+  sw19_259: 1 two-whale pairs, 0 with a clock, smallest p 0.2830; without it 0 with a clock, smallest p 0.0040
+PRIMARY: 0 two-whale pairs with a clock (VOID: a control failed)
+RESULT E2 p=0.0040 lodo_max=0.0370 direction=0/19 units=27 abstain=yes

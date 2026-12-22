@@ -1,0 +1,37 @@
+D6 score. Partner arrivals x listeners at the true clock: 81; eligible 16; dropped: T not inside a closed surface interval: 59.0; interval outside the valid, clocked record: 1.0; listener deeper than 10 m at T: 0.0; surface age under 60 s: 5.0; mean pitch over [T-5, T) under -30 degrees: 0.0; departure within 10 s of T: 0.0; baseline from under 3 other intervals: 0.0
+partner arrivals outside the valid, clocked record (dropped at every clock): 119a 0, 119b 0, 061b 0, 061c 0, 078a 0, 078b 0, 078c 7, 090a 0, 090b 0, 091a 0, 091b 0
+eligible events at the true clock (date, partner -> listener, T on the listener clock, age, D_L - T, hit, e):
+  sw14_119 119b->119a T  11025.17 a    372 wait    311 hit 0 e 0.286
+  sw14_119 119a->119b T   5312.83 a    108 wait   1381 hit 0 e 0.000
+  sw14_119 119a->119b T  28831.83 a    124 wait    353 hit 0 e 0.000
+  sw15_061 061b->061c T   3493.16 a    329 wait    184 hit 1 e 0.000
+  sw15_061 061b->061c T   6675.16 a    274 wait    568 hit 0 e 0.000
+  sw15_061 061b->061c T  21257.16 a    185 wait    436 hit 0 e 0.000
+  sw15_078 078c->078a T  12318.84 a    205 wait    314 hit 0 e 0.000
+  sw15_078 078c->078a T  15910.84 a    371 wait    123 hit 1 e 0.333
+  sw15_090 090a->090b T   3273.28 a    279 wait   1033 hit 0 e 0.000
+  sw15_090 090a->090b T   7698.28 a    538 wait     47 hit 1 e 0.250
+  sw15_090 090a->090b T  23071.28 a    361 wait    224 hit 0 e 0.200
+  sw15_090 090a->090b T  27163.28 a    273 wait   1161 hit 0 e 0.000
+  sw15_091 091b->091a T  10880.24 a    502 wait    612 hit 0 e 0.714
+  sw15_091 091b->091a T  14412.24 a    258 wait    610 hit 0 e 0.000
+  sw15_091 091b->091a T  29459.24 a    271 wait    343 hit 0 e 0.000
+  sw15_091 091a->091b T  24231.76 a    373 wait    246 hit 0 e 0.000
+date      events      m_d null median   own p p without
+sw14_119       3  -0.0952     +0.0667  0.6661    0.1527
+sw15_061       3  +0.3333     -0.0000  0.1872    0.6144
+sw15_078       2  +0.3333     +0.1111  0.0185    0.3744  does not qualify
+sw15_090       4  +0.1375     -0.0667  0.2126    0.5626
+sw15_091       4  -0.1786     +0.0000  0.9354    0.1553
+S = +0.0493 over 4 dates and 14 events; p = 0.3578 against 653 wrong clocks; null mean +0.0079
+WARNING: S is defined at fewer than 999 wrong clocks, below the shared minimum of 999 null draws
+dates with m_d > 0 (descriptive): 3/5
+events on dates that do not qualify (abstained): 2
+date-bootstrap 95% interval of S(0): [-0.1369, +0.2354]
+linked units {119+091}, {078+090}, {061}: +0.1113, p 0.1315
+No vote:
+  window (10, 100]: S +0.0379, p 0.2829, dates 4
+  window (10, 300]: S -0.0091, p 0.4878, dates 4
+  listener age >= 120 s: S +0.0974, p 0.2078, dates 3
+  partner arrival at 10 m: S +0.0493, p 0.3758, dates 4
+RESULT D6 p=0.3578 lodo_max=0.6144 direction=3/5 units=14 abstain=yes

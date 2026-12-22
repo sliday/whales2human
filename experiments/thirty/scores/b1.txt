@@ -1,0 +1,43 @@
+C2 tags 21 on 13 dates; double wearer credits 136; shared clicks 3860; hole dives sw14_106a 1, sw14_114b 1, sw14_119b 3, sw15_078c 1, sw16_103a 1, sw16_133a 1
+Heard codas (voice 'other', >= 3 clicks) on C2 tags, left after each rule in turn:
+  marked                                     2328
+  (a) steady clicking before                 40
+  (b) another coda in [s-3, s]               39
+  (c) S06 missing                            39
+  (d) no follow-up (s+8 after last click)    39
+  (e) shared click, skip or hole dive        27
+  (f) < 10 s after the previous cue          14
+  < 2 matched moments (abstained)            10
+Per date: cues meeting the rules / with >= 2 matched moments / matched moments in kept sets
+  14_106: 1 / 1 / 8
+  15_061: 3 / 1 / 5
+  15_090: 1 / 1 / 4
+  15_091: 5 / 4 / 13
+  15_097: 1 / 1 / 8
+  16_115: 2 / 1 / 4
+  16_133: 1 / 1 / 2
+Kept 10 cues on 7 dates; abstain = no (needs >= 8 on >= 5 dates)
+Already-started SMD r3: -0.45
+Already-started SMD prior count ratio n[s-6,s)/(6/m): -0.59  FLAG |SMD| > 0.5
+  sw14_106b s=27613.2 depth 70 m class +1: N=14 8/m=13.6 D=-0.040; matched N 14 15 17 17 15 11 16 15; more codas within 8 s: False
+  sw15_061b s=18974.6 depth 210 m class +1: N=8 8/m=8.0 D=-0.004; matched N 8 7 8 7 7; more codas within 8 s: False
+  sw15_090b s=32276.8 depth 193 m class +1: N=9 8/m=8.4 D=+0.031; matched N 10 11 8 7; more codas within 8 s: True
+  sw15_091b s=28188.1 depth 180 m class +1: N=8 8/m=7.7 D=+0.017; matched N 9 9; more codas within 8 s: False
+  sw15_091b s=28241.9 depth 246 m class +1: N=8 8/m=7.8 D=+0.787; matched N 10 0 9 9; more codas within 8 s: True
+  sw15_091b s=28256.1 depth 265 m class +1: N=8 8/m=9.7 D=-0.200; matched N 10 10 10; more codas within 8 s: True
+  sw15_091b s=28266.3 depth 278 m class +1: N=9 8/m=9.5 D=-0.099; matched N 9 12 10 9; more codas within 8 s: True
+  sw15_097a s=685.2 depth 285 m class +1: N=5 8/m=7.2 D=-0.346; matched N 7 7 5 6 7 9 10 10; more codas within 8 s: True
+  sw16_115b s=229.0 depth 216 m class +1: N=7 8/m=10.3 D=-0.382; matched N 9 8 9 9; more codas within 8 s: True
+  sw16_133a s=20369.0 depth 195 m class +1: N=7 8/m=6.2 D=-0.402; matched N 12 12; more codas within 8 s: True
+No-vote split: mean D with another coda in (s, s+8] -0.087 (n=7), without -0.009 (n=3)
+Required post-coda check (clicks in (e, s+8] only, 10 cues): S1 = -0.1371, p = 0.0875; passes: True
+Counts: heard codas 2328, cues 14, abstained (< 2 matched) 4, units 10
+S1 = -0.1452, one-sided p = 0.0619 (lower tail, 9999 draws)
+  14_106: -0.0397, p alone 0.4467; without it p 0.0623
+  15_061: -0.0039, p alone 0.5022; without it p 0.0626
+  15_090: +0.0306, p alone 0.8089; without it p 0.0550
+  15_091: +0.1262, p alone 0.3055; without it p 0.0068
+  15_097: -0.3465, p alone 0.2189; without it p 0.1259
+  16_115: -0.3816, p alone 0.1967; without it p 0.1397
+  16_133: -0.4017, p alone 0.3378; without it p 0.1437
+RESULT B1 p=0.0619 lodo_max=0.1437 direction=5/7 units=10 abstain=no

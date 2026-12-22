@@ -1,0 +1,65 @@
+  sw14_119b->sw14_119a: partner foraging-bout ends kept 4 (with observed start 3), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 7
+  sw14_119a->sw14_119b: partner foraging-bout ends kept 8 (with observed start 7), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 3
+  sw15_061c->sw15_061b: partner foraging-bout ends kept 5 (with observed start 4), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 5
+  sw15_061b->sw15_061c: partner foraging-bout ends kept 6 (with observed start 5), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 4
+  sw15_078b->sw15_078a: partner foraging-bout ends kept 2 (with observed start 1), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 6
+  sw15_078a->sw15_078b: partner foraging-bout ends kept 7 (with observed start 6), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 1
+  sw15_078c->sw15_078a: partner foraging-bout ends kept 2 (with observed start 1), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 6
+  sw15_078a->sw15_078c: partner foraging-bout ends kept 7 (with observed start 6), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 1
+  sw15_078c->sw15_078b: partner foraging-bout ends kept 2 (with observed start 1), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 1
+  sw15_078b->sw15_078c: partner foraging-bout ends kept 2 (with observed start 1), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 1
+  sw15_078d->sw15_078c: partner foraging-bout ends kept 24 (with observed start 23), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 4
+  sw15_078c->sw15_078d: partner foraging-bout ends kept 4 (with observed start 4), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 23
+  sw15_090b->sw15_090a: partner foraging-bout ends kept 5 (with observed start 4), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 5
+  sw15_090a->sw15_090b: partner foraging-bout ends kept 5 (with observed start 4), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 5
+  sw15_091b->sw15_091a: partner foraging-bout ends kept 6 (with observed start 5), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 7
+  sw15_091a->sw15_091b: partner foraging-bout ends kept 7 (with observed start 7), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 5
+  sw18_140b->sw18_140a: partner foraging-bout ends kept 8 (with observed start 7), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 0}; listener complete foraging bouts 7
+  sw18_140a->sw18_140b: partner foraging-bout ends kept 7 (with observed start 6), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 7
+  sw21_215b->sw21_215a: partner foraging-bout ends kept 6 (with observed start 5), dropped {'last click shallower than 100 m': 0, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 8
+  sw21_215a->sw21_215b: partner foraging-bout ends kept 7 (with observed start 6), dropped {'last click shallower than 100 m': 1, 'doubtful time within 60 s of the end': 1}; listener complete foraging bouts 6
+D3 score. Partner ends x listeners at the true clock: 124; eligible 23; missing follow-up (in a foraging bout whose end is not observed) 3; dropped by rule: not in a foraging bout with observed start and end (078c: on the pair's side of the skip): 79; bout under 300 s old: 6; bout ends within 10 s: 0; under 3 clicks in [T-20, T] or shallower than 200 m: 0; under 3 clicks in [T-80, T-60] or climbing more than 30 m: 7; doubtful time within 60 s of T or of the bout end: 1; baseline from under 3 other bouts: 8
+every eligible event at the true clock: date, partner -> listener, T, bout age, end - T, hit, e, x, bouts began >= 180 s apart
+  sw14_119 sw14_119b->sw14_119a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw14_119 sw14_119b->sw14_119a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw15_061 sw15_061c->sw15_061b T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw15_078 sw15_078b->sw15_078a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw15_078 sw15_078c->sw15_078d T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far False
+  sw15_078 sw15_078c->sw15_078d T, a, end-T (withheld) hit 0 e 0.583 x -0.583 far False
+  sw15_078 sw15_078c->sw15_078d T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw15_090 sw15_090b->sw15_090a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far False
+  sw15_091 sw15_091b->sw15_091a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw15_091 sw15_091a->sw15_091b T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far False
+  sw15_091 sw15_091a->sw15_091b T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw15_091 sw15_091a->sw15_091b T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw18_140 sw18_140b->sw18_140a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw18_140 sw18_140b->sw18_140a T, a, end-T (withheld) hit 0 e 0.600 x -0.600 far False
+  sw18_140 sw18_140a->sw18_140b T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw18_140 sw18_140a->sw18_140b T, a, end-T (withheld) hit 0 e 0.400 x -0.400 far False
+  sw18_140 sw18_140a->sw18_140b T, a, end-T (withheld) hit 1 e 0.400 x +0.600 far True
+  sw21_215 sw21_215b->sw21_215a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far False
+  sw21_215 sw21_215b->sw21_215a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw21_215 sw21_215b->sw21_215a T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw21_215 sw21_215a->sw21_215b T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw21_215 sw21_215a->sw21_215b T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+  sw21_215 sw21_215a->sw21_215b T, a, end-T (withheld) hit 0 e 0.000 x +0.000 far True
+eligible events on dates with under 3 (abstained): 4
+date       events   mean x   own p p without
+sw14_119        2  +0.0000  0.9008        NA  (under 3 events: not in the score)
+sw15_061        1  +0.0000  0.7400        NA  (under 3 events: not in the score)
+sw15_078        4  -0.1458  0.9787    0.5821
+sw15_090        1  +0.0000  0.4208        NA  (under 3 events: not in the score)
+sw15_091        4  +0.0000  0.6681    0.9180
+sw18_140        5  -0.0800  0.8308    0.7472
+sw21_215        6  +0.0000  0.8567    0.9130
+S(0) = -0.0565 over 4 dates and 19 events; p = 0.8245 against 1703 finite wrong clocks (null mean -0.0168, sd 0.0432)
+date-bootstrap 95% interval of S(0) (descriptive): -0.1129 to +0.0000
+linked units (no vote): S -0.0565, p 0.8533
+required subset, bouts began >= 180 s apart (mean x > 0 required): +0.0375 over 16 events
+No vote:
+  without 20 May 2018 and 3 Aug 2021: S +nan, p NA
+  window (10, 130], silence 300 s: S -0.0565, p 0.8245
+  window (10, 130], silence 900 s: S +nan, p NA
+  window (10, 70], silence 480 s: S +0.0044, p 0.1138
+  window (10, 250], silence 480 s: S -0.0348, p 0.6080
+RESULT D3 p=0.8245 lodo_max=0.9180 direction=0/7 units=19 abstain=yes

@@ -1,0 +1,12 @@
+E5 calibration: 248a only (stand-in second list); 248b is not matched and no fill of 248b is read
+stand-in clock: planted 1234.567 s + 20 ms/h; offset_hat 1234.6903 s (C1 25298, C2 2), 20 knots, slope 20.1 ms/h; mapped-time error median 1.01 ms, max 5.65 ms
+eligible counts (one date, sw19_248): 248a usual clicks 29349, pause candidates 337, eligible with the stand-in 336; stand-in eligible 336; 248a bouts 10, with an eligible pause 10
+stand-in at its clock, nothing planted: F 0.0000 (expected 0)
+wrong-clock null of the stand-in (2162 clocks): F median 0.905, 1% 0.871, min 0.861; a clock is valid if F is below the 1%
+planted fills, 100 tries per k (pass: |100 F - k| <= 2); bootstrap 999 dive resamples
+  k  2%: planted pauses median 14, F mean 2.04%, sd 0.00, within +-2 points 100%; counterexample (p <= .05) 0%; holds (upper <= 5%) 100%
+  k  5%: planted pauses median 36, F mean 5.08%, sd 0.00, within +-2 points 100%; counterexample (p <= .05) 0%; holds (upper <= 5%) 0%
+  k 10%: planted pauses median 74, F mean 9.92%, sd 0.01, within +-2 points 100%; counterexample (p <= .05) 100%; holds (upper <= 5%) 0%
+  k 20%: planted pauses median 168, F mean 20.00%, sd 0.02, within +-2 points 100%; counterexample (p <= .05) 100%; holds (upper <= 5%) 0%
+recovery within +-2 points in >= 95% of tries at every k: yes
+248b own list (no clock, no fills): usual clicks 70438, pause candidates 621

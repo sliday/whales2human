@@ -1,0 +1,58 @@
+E1 calibration: synthetic curves only (reference at the real pause edges plus the tag's own movement away from pauses); no real block lag or match is computed
+eligible pauses per tag: date, pauses (left out near a skip), per block, scored
+  sw14_106a sw14_106: 178 (0), [69, 73, 36], yes
+  sw14_106b sw14_106: 186 (0), [56, 64, 42, 24], yes
+  sw14_114a sw14_114: 163 (0), [55, 27, 54, 27], yes
+  sw14_114b sw14_114: 230 (0), [81, 64, 85], yes
+  sw14_119a sw14_119: 247 (0), [51, 61, 68, 67], yes
+  sw14_119b sw14_119: 145 (0), [44, 65, 36], yes
+  sw15_061a sw15_061: 126 (0), [65, 61], yes
+  sw15_061b sw15_061: 184 (0), [66, 49, 23, 46], yes
+  sw15_061c sw15_061: 158 (0), [56, 47, 55], yes
+  sw15_078a sw15_078: 257 (0), [66, 70, 66, 55], yes
+  sw15_078b sw15_078: 79 (0), [59, 20], yes
+  sw15_078c sw15_078: 240 (1), [89, 151], control
+  sw15_085a sw15_085: 176 (0), [33, 55, 67, 21], yes
+  sw15_090a sw15_090: 242 (0), [77, 35, 30, 51, 49], yes
+  sw15_090b sw15_090: 209 (0), [61, 39, 28, 55, 26], yes
+  sw15_090c sw15_090: 193 (0), [38, 42, 73, 40], yes
+  sw15_091a sw15_091: 216 (1), [26, 190], control
+  sw15_091b sw15_091: 252 (0), [75, 82, 95], yes
+  sw15_097a sw15_097: 204 (0), [59, 72, 73], yes
+  sw15_100a sw15_100: 94 (0), [51, 43], yes
+  sw15_100b sw15_100: 202 (0), [73, 23, 56, 50], yes
+  sw16_103a sw16_103: 221 (0), [86, 65, 70], yes
+  sw16_115b sw16_115: 38 (0), [38], NOT SCORED
+  sw16_133a sw16_133: 181 (0), [66, 60, 55], yes
+21 scored tags on 12 dates
+per tag, 20 tries without a step: false alarms, S 95% and max; planted steps of 6, 9 and 12 s (20/20/40 tries): flagged, median |location error| in s, flagged when under a quarter or over three quarters of the pauses precede the step / otherwise
+  sw14_106a: noise pool 285 s, false alarms 0%, null S 95% 39.5 max 40.0; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw14_106b: noise pool 363 s, false alarms 0%, null S 95% 19.1 max 25.3; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw14_114a: noise pool 420 s, false alarms 0%, null S 95% 20.3 max 20.3; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw14_114b: noise pool 550 s, false alarms 0%, null S 95% 15.9 max 19.7; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw14_119a: noise pool 984 s, false alarms 0%, null S 95% 18.4 max 20.1; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw14_119b: noise pool 7221 s, false alarms 0%, null S 95% 3.5 max 9.1; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_061a: noise pool 376 s, false alarms 0%, null S 95% 17.3 max 19.0; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 2% (0; 0%/6%)
+  sw15_061b: noise pool 842 s, false alarms 0%, null S 95% 20.3 max 26.8; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_061c: noise pool 503 s, false alarms 0%, null S 95% 31.0 max 32.3; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_078a: noise pool 590 s, false alarms 0%, null S 95% 20.7 max 27.7; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 2% (2234; 5%/0%)
+  sw15_078b: noise pool 235 s, false alarms 0%, null S 95% 26.8 max 29.1; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_085a: noise pool 499 s, false alarms 0%, null S 95% 0.8 max 0.8; 6 s 30% (1235; 46%/0%); 9 s 15% (2572; 25%/8%); 12 s 18% (1766; 39%/0%)
+  sw15_090a: noise pool 710 s, false alarms 0%, null S 95% 1.0 max 1.2; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_090b: noise pool 787 s, false alarms 0%, null S 95% 20.5 max 29.4; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_090c: noise pool 722 s, false alarms 0%, null S 95% 20.9 max 23.2; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_091b: noise pool 976 s, false alarms 0%, null S 95% 11.3 max 18.8; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_097a: noise pool 708 s, false alarms 0%, null S 95% 17.9 max 19.6; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_100a: noise pool 391 s, false alarms 0%, null S 95% 32.8 max 40.0; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw15_100b: noise pool 906 s, false alarms 0%, null S 95% 31.5 max 33.2; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw16_103a: noise pool 411 s, false alarms 0%, null S 95% 11.2 max 15.5; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  sw16_133a: noise pool 586 s, false alarms 0%, null S 95% 23.2 max 37.4; 6 s 0% (nan; 0%/0%); 9 s 0% (nan; 0%/0%); 12 s 0% (nan; 0%/0%)
+  control sw15_091a, no step, 40 tries: flagged 0%, flagged with a step within 4 s of -11.23 0%, |step| >= 6 s 60%
+  control sw15_091a, step -11.23 s at the skip, 40 tries: flagged 0%, flagged with a step within 4 s of -11.23 0%, |step| >= 6 s 88%
+  control sw15_078c, no step, 40 tries: flagged 0%, flagged with a step within 4 s of -11.23 0%, |step| >= 6 s 2%
+  control sw15_078c, step -11.23 s at the skip, 40 tries: flagged 0%, flagged with a step within 4 s of -11.23 0%, |step| >= 6 s 98%
+all scored tags, 6-s step: flagged 1% of 420 tries; near an end 3%, in the middle half 0%
+all scored tags, 9-s step: flagged 1% of 420 tries; near an end 1%, in the middle half 0%
+all scored tags, 12-s step: flagged 1% of 840 tries; near an end 2%, in the middle half 0%
+false alarms over all scored tags: 0.0% of 420 tries (plan: at most 1%)
+insensitive tags (12-s step flagged in under 80% of tries): 21 of 21 ['sw14_106a', 'sw14_106b', 'sw14_114a', 'sw14_114b', 'sw14_119a', 'sw14_119b', 'sw15_061a', 'sw15_061b', 'sw15_061c', 'sw15_078a', 'sw15_078b', 'sw15_085a', 'sw15_090a', 'sw15_090b', 'sw15_090c', 'sw15_091b', 'sw15_097a', 'sw15_100a', 'sw15_100b', 'sw16_103a', 'sw16_133a']

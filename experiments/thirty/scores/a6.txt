@@ -1,0 +1,21 @@
+A6 score. Eligible partner interruptions x listeners at the true clock: 1521; dropped: [t-h, t+h] outside joint coverage: 1623; listener under 5 U clicks in [t-10, t): 1732; listener bad time in [t-h-30, t+h+30]: 286; listener depth missing at t-h, t or t+h: 672; distance outside 50-300 m: 1303
+date       events   D_date   own p p without
+sw14_119       99  +4.5450  0.9857    0.1184
+sw15_061      112  +3.9099  0.4166    0.4364
+sw15_078      246  +3.0528  0.5455    0.3791
+sw15_090      192 +13.2125  0.1151    0.4979
+sw15_091      148 +15.5867  0.1845    0.5072
+sw18_140      215  +7.9771  0.5798    0.3601
+sw19_241      390  +6.3601  0.5580    0.3694
+sw21_215      119 +10.2051  0.0596    0.5918
+T = +8.1061 over 8 dates and 1521 events; p = 0.3847 against 2162 wrong clocks
+pseudo-event contrast (required p < .05): T - T_pseudo +4.626, p 0.3222; pseudo-events at the true clock 367
+mean v0 per date, true clock vs wrong clocks (descriptive): sw14_119 +7.88 (+1.36 +- 4.56), sw15_061 -0.56 (+2.22 +- 5.27), sw15_078 +7.14 (+5.58 +- 3.83), sw15_090 -7.01 (-2.11 +- 5.63), sw15_091 -5.19 (-0.09 +- 6.10), sw18_140 +5.99 (+0.73 +- 4.45), sw19_241 -2.54 (+2.57 +- 6.39), sw21_215 +1.47 (+3.16 +- 5.09)
+No vote:
+  horizon 30 s: T +3.776, p 0.8946, dates 8
+  horizon 120 s: T +9.986, p 0.5534, dates 8
+  distance 50-150 m: T +6.779, p 0.6352, dates 8
+  without sw19_241: T +8.356, p 0.3694
+  buzz dates 140, 241, 215: T +8.181, p 0.2825
+  2014-2015 dates: T +8.061, p 0.5876
+RESULT A6 p=0.3847 lodo_max=0.5918 direction=8/8 units=1521 abstain=no

@@ -1,0 +1,58 @@
+A5 calibration: the 1,202 wrong clocks only, nothing at the true clock.
+  sw14_119b -> sw14_119a: partner bout starts 4
+  sw14_119a -> sw14_119b: partner bout starts 8
+  sw15_061c -> sw15_061b: partner bout starts 4
+  sw15_061b -> sw15_061c: partner bout starts 5
+  sw15_078b -> sw15_078a: partner bout starts 2
+  sw15_078a -> sw15_078b: partner bout starts 7
+  sw15_078c -> sw15_078a: partner bout starts 2
+  sw15_078a -> sw15_078c: partner bout starts 7
+  sw15_078c -> sw15_078b: partner bout starts 2
+  sw15_078b -> sw15_078c: partner bout starts 2
+  sw15_078d -> sw15_078c: partner bout starts 23
+  sw15_078c -> sw15_078d: partner bout starts 4
+  sw15_090b -> sw15_090a: partner bout starts 4
+  sw15_090a -> sw15_090b: partner bout starts 3
+  sw15_091b -> sw15_091a: partner bout starts 5
+  sw15_091a -> sw15_091b: partner bout starts 6
+  sw18_140b -> sw18_140a: partner bout starts 7
+  sw18_140a -> sw18_140b: partner bout starts 7
+  sw19_241b -> sw19_241a: partner bout starts 24
+  sw19_241a -> sw19_241b: partner bout starts 21
+  sw21_215b -> sw21_215a: partner bout starts 7
+  sw21_215a -> sw21_215b: partner bout starts 9
+mean events per wrong clock dropped by rule: listener not silent for 120 s: 93.1; [l, t+h] outside joint coverage: 31.1; listener bad time in [l-30, t+h+30]: 5.0; baseline from under 3 gaps: 8.8
+date       median  min  max  share of clocks with >= 2
+sw14_119      3.0    1    4  0.76
+sw15_061      2.5    0    5  0.50
+sw15_078      5.0    1    7  0.82
+sw15_090      2.0    0    3  0.55
+sw15_091      3.5    2    5  1.00
+sw18_140      3.5    1    7  0.96
+sw19_241      5.0    2    8  1.00
+sw21_215      2.5    1    6  0.88
+share of wrong clocks with a verdict (>= 5 dates, >= 15 events): 0.770; median qualifying dates 6, median events on them 26
+null T over sw14_119, sw15_061, sw15_078, sw15_090, sw15_091, sw18_140, sw19_241, sw21_215: mean +0.0218, sd 0.0443, 95th +0.1085, 99.83th +0.1307
+S06 subset (listener at most 20 m deep at t):
+date       median  min  max  share of clocks with >= 2
+sw14_119      1.0    0    2  0.30
+sw15_061      1.0    0    5  0.50
+sw15_078      1.0    0    2  0.32
+sw15_090      0.0    0    2  0.23
+sw15_091      2.0    1    4  0.83
+sw18_140      0.0    0    0  0.00
+sw19_241      0.0    0    0  0.00
+sw21_215      0.0    0    0  0.00
+share of wrong clocks with a verdict (>= 1 dates, >= 1 events): 0.850; median qualifying dates 2, median events on them 5
+null T over sw15_091: mean -0.0399, sd 0.1137, 95th +0.1250, 99.83th +0.3125
+planted joint start, Y = 1 with probability f (power at .05 / .0017; f = 0 is the false-alarm share):
+  plant 0: p < .05 at 10% of 40 pretend clocks, p <= .0017 at 0%
+  plant 0.1: p < .05 at 50% of 40 pretend clocks, p <= .0017 at 25%
+  plant 0.25: p < .05 at 80% of 40 pretend clocks, p <= .0017 at 75%
+  plant 0.4: p < .05 at 82% of 40 pretend clocks, p <= .0017 at 82%
+  pretend clocks where the test would abstain (counted as no pass): 6
+  descriptive, abstention gate ignored: plant 0.1: p < .05 at 55% of 40 pretend clocks, p <= .0017 at 28%
+  descriptive, abstention gate ignored: plant 0.25: p < .05 at 85% of 40 pretend clocks, p <= .0017 at 80%
+  descriptive, abstention gate ignored: plant 0.4: p < .05 at 95% of 40 pretend clocks, p <= .0017 at 92%
+  descriptive, abstention gate ignored: pretend clocks where the test would abstain (counted as no pass): 0
+required: power at f = .25 >= 80% -> met

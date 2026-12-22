@@ -1,0 +1,92 @@
+loaded 21 tags in 3 s
+double credits left out: 136
+per date: cues in silent descent (10-s thinning), covered
+  sw14_106: 1 0
+  sw14_114: 1 1
+  sw14_119: 0 0
+  sw15_061: 15 14
+  sw15_078: 0 0
+  sw15_085: 1 1
+  sw15_090: 12 11
+  sw15_091: 11 11
+  sw15_097: 2 2
+  sw15_100: 4 3
+  sw16_103: 8 7
+  sw16_115: 8 8
+  sw16_133: 3 3
+cues 66, covered 61 on 10 dates, in 39 RECs; own codas in those RECs [0, 216, 12, 15, 17, 0, 0, 4, 5, 0, 0, 0, 0, 7, 0, 1, 0, 0, 0, 2, 0, 5, 6, 1, 5, 7, 11, 0, 5, 5, 2, 0, 7, 10, 0, 0, 7, 12, 4]; REC spans s [24, 10517, 66, 91, 98, 37, 10, 28, 44, 29, 30, 21, 17, 62, 24, 45, 25, 20, 66, 27, 25, 30, 54, 50, 34, 56, 61, 55, 82, 22, 29, 29, 49, 125, 96, 97, 80, 58, 51]
+  sw14_114b row 3435 e 4335.9: Y 0; since own last inf s, null mean nan s
+  sw15_061b row 509 e 15475.2: Y 1, reply after [4.38] s; since own last 8.3 s, null mean 266.8 s
+  sw15_061b row 624 e 15744.6: Y 0; since own last 41.6 s, null mean 329.2 s
+  sw15_061b row 680 e 15895.0: Y 0; since own last 192.1 s, null mean 363.2 s
+  sw15_061b row 1000 e 17504.9: Y 0; since own last 19.9 s, null mean 872.7 s
+  sw15_061b row 1177 e 18828.7: Y 0; since own last 765.5 s, null mean 944.7 s
+  sw15_061b row 1194 e 18882.7: Y 0; since own last 7.1 s, null mean 946.0 s
+  sw15_061b row 1205 e 18916.5: Y 0; since own last 40.9 s, null mean 944.4 s
+  sw15_061b row 1208 e 18933.1: Y 0; since own last 57.4 s, null mean 944.0 s
+  sw15_061b row 1223 e 22196.7: Y 1, reply after [3.77] s; since own last 16.1 s, null mean 952.6 s
+  sw15_061b row 134 e 4336.4: Y 1, reply after [1.06] s; since own last inf s, null mean 1.7 s
+  sw15_061b row 71 e 578.9: Y 1, reply after [4.23] s; since own last 0.8 s, null mean 3.9 s
+  sw15_061b row 230 e 11100.8: Y 1, reply after [5.21] s; since own last 6.3 s, null mean 2.7 s
+  sw15_061b row 223 e 7988.5: Y 0; since own last inf s, null mean nan s
+  sw15_061b row 227 e 8137.6: Y 0; since own last inf s, null mean nan s
+  sw15_085a row 1736 e 2720.1: Y 1, reply after [5.18] s; since own last inf s, null mean 2.9 s
+  sw15_090a row 2071 e 5871.2: Y 0; since own last inf s, null mean 1.1 s
+  sw15_090a row 2150 e 21344.5: Y 0; since own last inf s, null mean nan s
+  sw15_090a row 2156 e 21383.0: Y 0; since own last inf s, null mean nan s
+  sw15_090a row 2224 e 29879.3: Y 0; since own last inf s, null mean nan s
+  sw15_090a row 2260 e 33619.1: Y 0; since own last inf s, null mean nan s
+  sw15_090a row 2264 e 33676.0: Y 0; since own last inf s, null mean 1.5 s
+  sw15_090b row 2352 e 4389.3: Y 0; since own last inf s, null mean nan s
+  sw15_090b row 2356 e 4421.4: Y 0; since own last inf s, null mean 1.7 s
+  sw15_090b row 2511 e 28429.7: Y 0; since own last inf s, null mean nan s
+  sw15_090b row 2555 e 32169.5: Y 0; since own last inf s, null mean nan s
+  sw15_090b row 2559 e 32226.3: Y 0; since own last inf s, null mean nan s
+  sw15_091a row 2628 e 7987.3: Y 0; since own last inf s, null mean 1.5 s
+  sw15_091a row 2659 e 15075.3: Y 0; since own last inf s, null mean nan s
+  sw15_091a row 2665 e 15118.6: Y 1, reply after [5.23] s; since own last inf s, null mean 1.2 s
+  sw15_091a row 2677 e 15159.9: Y 0; since own last inf s, null mean 1.8 s
+  sw15_091b row 2700 e 5865.4: Y 0; since own last inf s, null mean 8.3 s
+  sw15_091b row 2736 e 13112.8: Y 1, reply after [5.24] s; since own last 5.9 s, null mean 4.2 s
+  sw15_091b row 2749 e 13154.2: Y 0; since own last inf s, null mean 4.1 s
+  sw15_091b row 2788 e 28085.8: Y 1, reply after [0.04, 4.95] s; since own last inf s, null mean 2.8 s
+  sw15_091b row 2808 e 28152.1: Y 0; since own last inf s, null mean nan s
+  sw15_091b row 2810 e 28164.0: Y 0; since own last inf s, null mean nan s
+  sw15_091b row 2813 e 28179.7: Y 0; since own last inf s, null mean nan s
+  sw15_097a row 2842 e 527.7: Y 1, reply after [0.53, 5.73] s; since own last inf s, null mean 1.8 s
+  sw15_097a row 2860 e 589.4: Y 0; since own last 40.9 s, null mean 24.0 s
+  sw15_100b row 3082 e 19096.2: Y 1, reply after [4.28] s; since own last 0.3 s, null mean 2.0 s
+  sw15_100b row 2968 e 248.6: Y 0; since own last 12.5 s, null mean 8.4 s
+  sw15_100b row 2919 e 97.1: Y 0; since own last inf s, null mean nan s
+  sw16_103a row 3121 e 4354.0: Y 1, reply after [3.56] s; since own last 0.8 s, null mean 3.9 s
+  sw16_103a row 3127 e 4372.3: Y 0; since own last 0.4 s, null mean 3.9 s
+  sw16_103a row 3205 e 11846.2: Y 1, reply after [3.28] s; since own last 31.7 s, null mean 16.1 s
+  sw16_103a row 3151 e 8222.5: Y 0; since own last inf s, null mean nan s
+  sw16_103a row 3153 e 8233.0: Y 0; since own last inf s, null mean nan s
+  sw16_103a row 3165 e 8281.8: Y 0; since own last inf s, null mean nan s
+  sw16_103a row 3166 e 8297.9: Y 0; since own last inf s, null mean nan s
+  sw16_115b row 3471 e 143.7: Y 0; since own last inf s, null mean nan s
+  sw16_115b row 3473 e 155.1: Y 0; since own last inf s, null mean nan s
+  sw16_115b row 3475 e 168.7: Y 0; since own last inf s, null mean nan s
+  sw16_115b row 3480 e 185.3: Y 0; since own last inf s, null mean nan s
+  sw16_115b row 3450 e 50.3: Y 0; since own last inf s, null mean 2.4 s
+  sw16_115b row 3452 e 64.9: Y 1, reply after [2.12] s; since own last inf s, null mean 5.7 s
+  sw16_115b row 3462 e 93.2: Y 1, reply after [3.56] s; since own last 7.1 s, null mean 14.8 s
+  sw16_115b row 3467 e 111.5: Y 0; since own last 10.9 s, null mean 14.7 s
+  sw16_133a row 3700 e 20244.4: Y 1, reply after [3.95] s; since own last 0.4 s, null mean 2.3 s
+  sw16_133a row 3727 e 20328.7: Y 0; since own last 16.1 s, null mean 8.7 s
+  sw16_133a row 3729 e 20343.7: Y 1, reply after [4.87] s; since own last 31.1 s, null mean 13.5 s
+covered cues 61, replied 17; own codas starting during a heard cue coda (not counted) 5; missing follow-up 0 (uncovered cues are not eligible, counted above)
+B6: score 0.3661, null mean 0.3386 sd 0.0609, 9999 null draws, one-sided p 0.3473
+  sw14_114: value 0.0000 (direction against 0.0000), p alone 1.0000; without it score 0.4067, p 0.3471
+  sw15_061: value 0.3571 (direction against 0.2443), p alone 0.1505; without it score 0.3671, p 0.4258
+  sw15_085: value 1.0000 (direction against 0.7922), p alone 0.7922; without it score 0.2956, p 0.4392
+  sw15_090: value 0.0000 (direction against 0.1040), p alone 1.0000; without it score 0.4067, p 0.2784
+  sw15_091: value 0.2679 (direction against 0.3907), p alone 0.9068; without it score 0.3770, p 0.2646
+  sw15_097: value 0.5000 (direction against 0.3188), p alone 0.5670; without it score 0.3512, p 0.4986
+  sw15_100: value 0.3333 (direction against 0.4481), p alone 1.0000; without it score 0.3697, p 0.2697
+  sw16_103: value 0.2857 (direction against 0.2814), p alone 0.7597; without it score 0.3750, p 0.3500
+  sw16_115: value 0.2500 (direction against 0.2181), p alone 0.6777; without it score 0.3790, p 0.3652
+  sw16_133: value 0.6667 (direction against 0.5884), p alone 0.6723; without it score 0.3327, p 0.3949
+RESULT B6 p=0.3473 lodo_max=0.4986 direction=6/10 units=61 abstain=no
+runtime 4 s

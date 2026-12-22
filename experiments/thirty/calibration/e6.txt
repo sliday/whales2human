@@ -1,0 +1,35 @@
+E6 calibration: wrong clocks only (anchors 600 s or more from any true clock, or cross-date stand-ins)
+listener-eligible clicks per candidate tag (whole record, before masks and joint span):
+  pm10_222: a 16369, b 25835
+  pm10_228: a 45729, b 29670
+  pm13_061: a 14172, b 12183
+  sw02_238: a 16774, b 8475
+  sw02_239: a 50354, b 3876
+  sw02_240: a 2842, c 19238
+  sw02_254: a 45459, b 33092, c 41843
+  sw03_165: a 44853, b 73935
+  sw03_197: a 5333, b 3385
+  sw03_206: a 14345, c 8320
+  sw03_249: a 5983, b 1001, c 26960
+  sw03_253: a 20991, b 37426, c 17886
+  sw05_199: a 6128, b 18969, c 18848
+  sw14_106: a 21432, b 25969
+  sw14_114: a 24357, b 27323
+  sw15_100: a 9988, b 26244
+  sw16_134: a 8719, ad 14523, b 37274
+  sw17_182: a 43720, b 33307
+  sw17_186: a 51165, b 30690
+  sw19_253: b 25718, c 48043
+  sw19_255: b 38030, c 20579
+  sw19_259: a 16347, b 51748
+no E2/E4 clocks given: 0 eligible dates; the planted check runs on cross-date stand-ins
+  sw14_106a <- sw14_114a (stand-in 1): listener-eligible 21432, after masks in the joint span 21170
+  sw19_253b <- sw19_255c (stand-in 2): listener-eligible 25718, after masks in the joint span 21323
+  sw14_114a <- sw14_106a (stand-in 1): listener-eligible 24357, after masks in the joint span 16482
+  sw19_255c <- sw19_253b (stand-in 2): listener-eligible 20579, after masks in the joint span 20579
+eligible: 4 directions on 2 dates
+planted check: 4 directions, 2 dates, 40 tries per q, null of 202 near-wrong clocks (1-s grid) around each anchor
+  q 0%: pooled z median +0.24; p <= .05 in 8%, p <= 1/203 in 0%
+  q 5%: pooled z median +0.83; p <= .05 in 68%, p <= 1/203 in 15%
+  q 10%: pooled z median +2.88; p <= .05 in 100%, p <= 1/203 in 100%
+  q 20%: pooled z median +10.46; p <= .05 in 100%, p <= 1/203 in 100%

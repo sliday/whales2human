@@ -1,0 +1,38 @@
+D5 score. Partner reversals x listeners at the true clock: 1125; eligible 573; dropped: [T-330, T] outside the listener's valid, clocked record: 187.0; missing follow-up: (T, T+30] not valid: 2.0; listener shallower than 300 m at T: 204.0; listener confirmation in [T-30, T]: 124.0; under 150 s at 300 m or deeper in [T-330, T-30): 35.0
+partner reversals at depth outside the valid, clocked record (dropped at every clock): 119a 0, 119b 0, 061b 0, 061c 0, 078a 0, 078b 0, 078c 70, 090a 0, 090b 0, 091a 0, 091b 0
+  sw14_119: share hit 0.202, mean e 0.131
+  sw15_061: share hit 0.157, mean e 0.158
+  sw15_078: share hit 0.179, mean e 0.151
+  sw15_090: share hit 0.174, mean e 0.139
+  sw15_091: share hit 0.216, mean e 0.143
+date      events      m_d null median   own p p without
+sw14_119     119  +0.0711     +0.0328  0.1128    0.5400
+sw15_061     102  -0.0009     +0.0244  0.6981    0.2048
+sw15_078     134  +0.0282     +0.0472  0.7420    0.3121
+sw15_090     121  +0.0345     +0.0340  0.4961    0.3495
+sw15_091      97  +0.0737     +0.0334  0.1493    0.5515
+S = +0.0413 over 5 dates and 573 events; p = 0.3712 against 2162 wrong clocks; null mean +0.0355
+dates with m_d > 0 (descriptive): 4/5
+events on dates that do not qualify (abstained): 0
+date-bootstrap 95% interval of S(0): [+0.0178, +0.0648]
+linked units {119+091}, {078+090}, {061}: +0.0343, p 0.4868
+lag profile of x by 10-s bin (true clock / mean of wrong clocks):
+  (-60, -50]: +0.0039 / +0.0063
+  (-50, -40]: -0.0008 / +0.0093
+  (-40, -30]: +0.0273 / +0.0120
+  (-30, -20]: -0.0554 / -0.0548
+  (-20, -10]: -0.0554 / -0.0548
+  (-10, +0]: -0.0554 / -0.0548
+  (+0, +10]: +0.0205 / +0.0121
+  (+10, +20]: +0.0031 / +0.0095
+  (+20, +30]: +0.0142 / +0.0065
+  (+30, +40]: +0.0239 / +0.0037
+  (+40, +50]: -0.0073 / +0.0018
+  (+50, +60]: +0.0031 / +0.0015
+No vote:
+  h = 20 m: S +0.0297, p 0.5483, dates 5
+  depth 200 m: S +0.0378, p 0.3833, dates 5
+  window (2, 15): S +0.0206, p 0.3421, dates 5
+  window (2, 60): S +0.0874, p 0.2635, dates 5
+  same-type reversals only: S +0.0127, p 0.5483, dates 5
+RESULT D5 p=0.3712 lodo_max=0.5515 direction=3/5 units=573 abstain=no

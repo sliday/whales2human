@@ -1,0 +1,79 @@
+A3 calibration on 2162 wrong clocks (2 to 20 min off); the true clock is not computed
+usual clicks per list: {'sw14_119a': 34646, 'sw14_119b': 23131, 'sw15_061b': 22806, 'sw15_061c': 24043, 'sw15_078a': 33506, 'sw15_078b': 12198, 'sw15_078c': 11688, 'sw15_078c+': 18107, 'sw15_078d': 98305, 'sw15_090a': 28036, 'sw15_090b': 25529, 'sw15_091a': 25784, 'sw15_091b': 24445, 'sw18_140a': 38844, 'sw18_140b': 35473, 'sw19_241a': 67219, 'sw19_241b': 65062, 'sw21_215a': 37987, 'sw21_215b': 27304}
+directions (listener <- caller): caller events, free of caller bad times
+  sw14_119a <- sw14_119b: 169, 161
+  sw15_061b <- sw15_061c: 164, 158
+  sw15_078a <- sw15_078b: 84, 83
+  sw15_078a <- sw15_078c: 94, 86
+  sw15_078b <- sw15_078c: 94, 86
+  sw15_078c+ <- sw15_078d: 934, 933
+  sw15_090a <- sw15_090b: 228, 226
+  sw15_091a <- sw15_091b: 269, 263
+  sw18_140a <- sw18_140b: 282, 277
+  sw19_241a <- sw19_241b: 1276, 1010
+  sw21_215a <- sw21_215b: 197, 195
+  sw14_119b <- sw14_119a: 296, 288
+  sw15_061c <- sw15_061b: 199, 192
+  sw15_078b <- sw15_078a: 287, 281
+  sw15_078c <- sw15_078a: 287, 281
+  sw15_078c <- sw15_078b: 84, 83
+  sw15_078d <- sw15_078c+: 168, 168
+  sw15_090b <- sw15_090a: 275, 273
+  sw15_091b <- sw15_091a: 251, 245
+  sw18_140b <- sw18_140a: 370, 366
+  sw19_241b <- sw19_241a: 1251, 995
+  sw21_215b <- sw21_215a: 356, 353
+  listener sw14_119a: 296 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.662 (n 296), 0.667 (n 33), 0.000 (n 8)
+  listener sw14_119b: 165 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.497 (n 165), 0.735 (n 34), 0.000 (n 4)
+  listener sw15_061b: 201 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.284 (n 201), 0.571 (n 84), 0.077 (n 13)
+  listener sw15_061c: 163 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.393 (n 163), 0.738 (n 42), 0.000 (n 5)
+  listener sw15_078a: 290 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.448 (n 290), 0.550 (n 60), 0.000 (n 13)
+  listener sw15_078b: 85 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.341 (n 85), 0.621 (n 29), 0.000 (n 3)
+  listener sw15_078c: 88 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.443 (n 88), 0.600 (n 15), 0.000 (n 2)
+  listener sw15_078c+: 172 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.453 (n 172), 0.583 (n 36), 0.200 (n 5)
+  listener sw15_078d: 956 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.535 (n 956), 0.658 (n 184), 0.100 (n 30)
+  listener sw15_090a: 276 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.351 (n 276), 0.810 (n 84), 0.000 (n 4)
+  listener sw15_090b: 230 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.361 (n 230), 0.710 (n 69), 0.000 (n 5)
+  listener sw15_091a: 251 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.347 (n 251), 0.742 (n 66), 0.000 (n 6)
+  listener sw15_091b: 268 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.246 (n 268), 0.700 (n 80), 0.000 (n 5)
+  listener sw18_140a: 371 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.496 (n 371), 0.673 (n 55), 0.000 (n 5)
+  listener sw18_140b: 286 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.479 (n 286), 0.680 (n 50), 0.000 (n 9)
+  listener sw19_241a: 1011 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.345 (n 1011), 0.537 (n 393), 0.171 (n 41)
+  listener sw19_241b: 1042 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.369 (n 1042), 0.528 (n 360), 0.094 (n 64)
+  listener sw21_215a: 365 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.660 (n 365), 0.308 (n 52), 0.062 (n 16)
+  listener sw21_215b: 201 own gaps >= 3 s after steady clicking; e(u) at u = 3, 10, 30: 0.632 (n 201), 0.432 (n 37), 0.000 (n 9)
+eligible events per date at the wrong clocks: median [min, 5%, 95%, max], clocks qualifying
+  sw14_119: 14 [2, 9, 20, 27], 93% of clocks >= 10
+  sw15_061: 18 [4, 10, 27, 36], 95% of clocks >= 10
+  sw15_078: 49 [32, 39, 60, 71], 100% of clocks >= 10
+  sw15_090: 32 [13, 21, 44, 53], 100% of clocks >= 10
+  sw15_091: 31 [12, 21, 42, 58], 100% of clocks >= 10
+  sw18_140: 29 [12, 21, 39, 49], 100% of clocks >= 10
+  sw19_241: 218 [170, 188, 246, 270], 100% of clocks >= 10
+  sw21_215: 16 [6, 10, 22, 31], 98% of clocks >= 10
+dates expected to qualify (median >= 10): ['sw14_119', 'sw15_061', 'sw15_078', 'sw15_090', 'sw15_091', 'sw18_140', 'sw19_241', 'sw21_215']
+null T (near): mean -0.0060 sd 0.0343, 95% +0.0520, 99% +0.0717, 99.83% +0.0953, max +0.1169
+  sw14_119 alone: sd 0.1205, 95% +0.1911
+  sw15_061 alone: sd 0.1200, 95% +0.1981
+  sw15_078 alone: sd 0.0625, 95% +0.0879
+  sw15_090 alone: sd 0.0879, 95% +0.1400
+  sw15_091 alone: sd 0.0819, 95% +0.1237
+  sw18_140 alone: sd 0.0816, 95% +0.1301
+  sw19_241 alone: sd 0.0401, 95% +0.0689
+  sw21_215 alone: sd 0.1137, 95% +0.1691
+null T (sub): mean -0.0088 sd 0.0481, 95% +0.0722, 99% +0.1043, 99.83% +0.1355, max +0.1578
+  sw14_119 alone: sd 0.1927, 95% +0.2862
+  sw15_061 alone: sd 0.1564, 95% +0.2547
+  sw15_078 alone: sd 0.0897, 95% +0.1260
+  sw15_090 alone: sd 0.1217, 95% +0.1898
+  sw15_091 alone: sd 0.1118, 95% +0.1834
+  sw18_140 alone: sd 0.1225, 95% +0.1929
+  sw19_241 alone: sd 0.0461, 95% +0.0812
+  sw21_215 alone: sd 0.1486, 95% +0.2225
+mean share Y = 1 and mean e over eligible events at the wrong clocks: 0.495, 0.496
+restart within 10 ms of a caller click, share of Y = 1 at the wrong clocks (chance level of the contamination check): 3.6%; per date sw14_119 4.2%, sw15_061 4.0%, sw15_078 3.7%, sw15_090 3.6%, sw15_091 3.5%, sw18_140 3.6%, sw19_241 3.5%, sw21_215 3.9%
+planted effect, 40 pretend-true wrong clocks: flip Y = 0 to 1 with probability pi
+  pi 0.05: p < .05 in 12%, p <= 0.0017 in 0%, median p 0.3562; every leave-one-date-out p <= .05 in 5%
+  pi 0.10: p < .05 in 28%, p <= 0.0017 in 5%, median p 0.1200; every leave-one-date-out p <= .05 in 15%
+  pi 0.20: p < .05 in 88%, p <= 0.0017 in 35%, median p 0.0065; every leave-one-date-out p <= .05 in 55%
+power at pi .10: below the 80% the plan requires to call a non-pass a failure

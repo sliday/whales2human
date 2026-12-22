@@ -1,0 +1,48 @@
+A4 calibration: the 1,202 wrong clocks only, nothing at the true clock.
+  sw14_119b -> sw14_119a: partner bout starts 4, listener foraging bouts with observed start and end 7
+  sw14_119a -> sw14_119b: partner bout starts 8, listener foraging bouts with observed start and end 3
+  sw15_061c -> sw15_061b: partner bout starts 4, listener foraging bouts with observed start and end 5
+  sw15_061b -> sw15_061c: partner bout starts 4, listener foraging bouts with observed start and end 4
+  sw15_078b -> sw15_078a: partner bout starts 2, listener foraging bouts with observed start and end 6
+  sw15_078a -> sw15_078b: partner bout starts 7, listener foraging bouts with observed start and end 1
+  sw15_078c -> sw15_078a: partner bout starts 2, listener foraging bouts with observed start and end 6
+  sw15_078a -> sw15_078c: partner bout starts 7, listener foraging bouts with observed start and end 1
+  sw15_078c -> sw15_078b: partner bout starts 2, listener foraging bouts with observed start and end 1
+  sw15_078b -> sw15_078c: partner bout starts 2, listener foraging bouts with observed start and end 1
+  sw15_078d -> sw15_078c: partner bout starts 23, listener foraging bouts with observed start and end 4
+  sw15_078c -> sw15_078d: partner bout starts 4, listener foraging bouts with observed start and end 23
+  sw15_090b -> sw15_090a: partner bout starts 4, listener foraging bouts with observed start and end 5
+  sw15_090a -> sw15_090b: partner bout starts 3, listener foraging bouts with observed start and end 5
+  sw15_091b -> sw15_091a: partner bout starts 4, listener foraging bouts with observed start and end 7
+  sw15_091a -> sw15_091b: partner bout starts 5, listener foraging bouts with observed start and end 5
+  sw18_140b -> sw18_140a: partner bout starts 7, listener foraging bouts with observed start and end 7
+  sw18_140a -> sw18_140b: partner bout starts 7, listener foraging bouts with observed start and end 7
+  sw19_241b -> sw19_241a: partner bout starts 15, listener foraging bouts with observed start and end 22
+  sw19_241a -> sw19_241b: partner bout starts 13, listener foraging bouts with observed start and end 18
+  sw21_215b -> sw21_215a: partner bout starts 7, listener foraging bouts with observed start and end 8
+  sw21_215a -> sw21_215b: partner bout starts 9, listener foraging bouts with observed start and end 6
+mean events per wrong clock dropped by rule: follow-up [T-80, T+h+30] outside joint coverage: 38.0; listener not in a foraging bout with observed start and end: 44.0; bout under 300 s old: 6.7; bout ends within 10 s: 0.3; listener bad time within 60 s of T or of the bout end: 10.0; under 3 clicks, shallower than 200 m or climbing: 11.4; baseline from under 3 other bouts: 5.5
+date       median  min  max  share of clocks with >= 3
+sw14_119      2.0    0    3  0.05
+sw15_061      1.0    0    6  0.37
+sw15_078      5.0    2    8  0.91
+sw15_090      2.0    0    3  0.10
+sw15_091      3.0    0    6  0.70
+sw18_140      4.0    1    8  0.94
+sw19_241      6.0    2   10  0.92
+sw21_215      3.0    2    6  0.78
+share of wrong clocks with a verdict (>= 5 dates, >= 25 events): 0.000; median qualifying dates 4, median events on them 18
+null T over sw15_078, sw15_091, sw18_140, sw21_215: mean +0.0032, sd 0.0564, 95th +0.0714, 99.83th +0.1250
+decoy check (true x - decoy x) at wrong clocks: mean -0.0036, sd 0.0507, median pairs 14
+planted relay, Y = 1 with probability f (power at .05 / .0017; f = 0 is the false-alarm share):
+  plant 0: p < .05 at 0% of 40 pretend clocks, p <= .0017 at 0%
+  plant 0.1: p < .05 at 0% of 40 pretend clocks, p <= .0017 at 0%
+  plant 0.25: p < .05 at 0% of 40 pretend clocks, p <= .0017 at 0%
+  plant 0.5: p < .05 at 0% of 40 pretend clocks, p <= .0017 at 0%
+  pretend clocks where the test would abstain (counted as no pass): 40
+  descriptive, abstention gate ignored: plant 0: p < .05 at 0% of 40 pretend clocks, p <= .0017 at 0%
+  descriptive, abstention gate ignored: plant 0.1: p < .05 at 50% of 40 pretend clocks, p <= .0017 at 30%
+  descriptive, abstention gate ignored: plant 0.25: p < .05 at 92% of 40 pretend clocks, p <= .0017 at 75%
+  descriptive, abstention gate ignored: plant 0.5: p < .05 at 100% of 40 pretend clocks, p <= .0017 at 95%
+  descriptive, abstention gate ignored: pretend clocks where the test would abstain (counted as no pass): 0
+required: power at f = .25 >= 80% -> NOT met

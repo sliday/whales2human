@@ -1,0 +1,23 @@
+loaded 21 tags in 7 s
+onset pool (unconditional): 121 on 13 dates {'sw14_106': 13, 'sw14_114': 13, 'sw14_119': 12, 'sw15_061': 6, 'sw15_078': 18, 'sw15_085': 7, 'sw15_090': 9, 'sw15_091': 12, 'sw15_097': 7, 'sw15_100': 11, 'sw16_103': 5, 'sw16_115': 1, 'sw16_133': 7}
+null at the 1,082 shifts only: 563 valid, S4 mean 0.5139 sd 0.3750, 95th 1.0000, 99th 1.0000, max 1.0000
+shifts with S4 = 1: 0.272; smallest attainable p 0.2730; plan abstains if fewer than 999 shifts are valid: yes
+eligible onsets at shifted codas: total mean 1.6, range 0-13; dates with any: mean 1.4, min 0
+  sw14_106: eligible per shift mean 0.11 max 1; null locked share mean 0.561 (114 shifts with eligible)
+  sw14_114: eligible per shift mean 0.04 max 1; null locked share mean 0.419 (43 shifts with eligible)
+  sw14_119: eligible per shift mean 0.00 max 0; null locked share mean nan (0 shifts with eligible)
+  sw15_061: eligible per shift mean 0.43 max 3; null locked share mean 0.536 (335 shifts with eligible)
+  sw15_078: eligible per shift mean 0.00 max 0; null locked share mean nan (0 shifts with eligible)
+  sw15_085: eligible per shift mean 0.18 max 2; null locked share mean 0.295 (173 shifts with eligible)
+  sw15_090: eligible per shift mean 0.15 max 2; null locked share mean 0.455 (133 shifts with eligible)
+  sw15_091: eligible per shift mean 0.07 max 1; null locked share mean 0.577 (78 shifts with eligible)
+  sw15_097: eligible per shift mean 0.10 max 1; null locked share mean 0.743 (105 shifts with eligible)
+  sw15_100: eligible per shift mean 0.25 max 1; null locked share mean 0.524 (269 shifts with eligible)
+  sw16_103: eligible per shift mean 0.16 max 2; null locked share mean 0.457 (162 shifts with eligible)
+  sw16_115: eligible per shift mean 0.07 max 1; null locked share mean 0.654 (78 shifts with eligible)
+  sw16_133: eligible per shift mean 0.03 max 1; null locked share mean 0.861 (36 shifts with eligible)
+planted lock f=0: 100 pseudo-real alignments, share p<.05 0.00, p<=.0017 0.00, median p 1.000 (false alarms)
+planted lock f=0.25: 100 pseudo-real alignments, share p<.05 0.00, p<=.0017 0.00, median p 1.000
+planted lock f=0.5: 100 pseudo-real alignments, share p<.05 0.00, p<=.0017 0.00, median p 1.000
+reference f=0.5: power BELOW the plan's 50%
+runtime 35 s

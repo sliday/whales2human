@@ -1,0 +1,23 @@
+Loaded 21 tags in 7 s
+C1 calibration on wrong clocks only. Eligible counts per date at the true clock (coda timing and dive shape only, no outcome read):
+  sw14_106: events 0, scored 0, abstained 0
+  sw14_114: events 1, scored 1, abstained 0
+  sw14_119: events 0, scored 0, abstained 0
+  sw15_061: events 4, scored 4, abstained 0
+  sw15_078: events 0, scored 0, abstained 0
+  sw15_085: events 0, scored 0, abstained 0
+  sw15_090: events 4, scored 4, abstained 0
+  sw15_091: events 2, scored 2, abstained 0
+  sw15_097: events 0, scored 0, abstained 0
+  sw15_100: events 1, scored 0, abstained 1
+  sw16_103: events 2, scored 2, abstained 0
+  sw16_115: events 0, scored 0, abstained 0
+  sw16_133: events 0, scored 0, abstained 0
+  sw16_134: events 0, scored 0, abstained 0
+  all: events 14, scored 13 on 5 dates, abstained (< 2 comparisons) 1; codas near a clock skip 0; missing follow-up (no closed SI) 1
+Null over 1202 shifts |k| >= 600 s: 1202 with scored units; S mean 0.729, sd 0.075, 5/50/95% [0.558, 0.755, 0.867], max 0.867; 21 distinct values, 0.058 of draws tied at the max
+  scored units per shift: median 15 (range 4-20); dates: median 8 (range 3-10); share meeting the minimum (10 units on 5 dates) 0.64
+Pseudo-real clocks SHIFT[::3]: 401, each against the other 1201; unplanted false-positive share p <= .05: 0.000
+Planted L <- min(3600, 1.5 L): power at p <= .05 0.910, at p <= .0017 0.910; at p <= .05 among the 255 meeting the minimum 0.859
+Planted L <- L + 300 s: power at p <= .05 0.845, at p <= .0017 0.845; at p <= .05 among the 255 meeting the minimum 0.757
+Runtime 14 s

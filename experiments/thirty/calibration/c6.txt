@@ -1,0 +1,46 @@
+heard codas by fate at the real alignment:
+  sw14_106a: {'heard': 55, 'outside_record': 34, 'missing_follow_up': 0, 'not_in_descent': 0, 'wrong_depth_speed_or_pitch': 0, 'eligible': 21}
+  sw14_106b: {'heard': 33, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 28, 'wrong_depth_speed_or_pitch': 0, 'eligible': 5}
+  sw14_114b: {'heard': 22, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 17, 'wrong_depth_speed_or_pitch': 0, 'eligible': 5}
+  sw14_119a: {'heard': 36, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 36, 'wrong_depth_speed_or_pitch': 0, 'eligible': 0}
+  sw14_119b: {'heard': 40, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 40, 'wrong_depth_speed_or_pitch': 0, 'eligible': 0}
+  sw15_061b: {'heard': 863, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 780, 'wrong_depth_speed_or_pitch': 10, 'eligible': 73}
+  sw15_078a: {'heard': 112, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 112, 'wrong_depth_speed_or_pitch': 0, 'eligible': 0}
+  sw15_078b: {'heard': 5, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 5, 'wrong_depth_speed_or_pitch': 0, 'eligible': 0}
+  sw15_078c: {'heard': 36, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 32, 'wrong_depth_speed_or_pitch': 1, 'eligible': 3}
+  sw15_085a: {'heard': 228, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 221, 'wrong_depth_speed_or_pitch': 0, 'eligible': 7}
+  sw15_090a: {'heard': 191, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 149, 'wrong_depth_speed_or_pitch': 1, 'eligible': 41}
+  sw15_090b: {'heard': 255, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 208, 'wrong_depth_speed_or_pitch': 8, 'eligible': 39}
+  sw15_091a: {'heard': 63, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 29, 'wrong_depth_speed_or_pitch': 3, 'eligible': 31}
+  sw15_091b: {'heard': 74, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 13, 'wrong_depth_speed_or_pitch': 16, 'eligible': 45}
+  sw15_097a: {'heard': 29, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 0, 'wrong_depth_speed_or_pitch': 4, 'eligible': 25}
+  sw15_100a: {'heard': 22, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 15, 'wrong_depth_speed_or_pitch': 0, 'eligible': 7}
+  sw15_100b: {'heard': 118, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 77, 'wrong_depth_speed_or_pitch': 6, 'eligible': 35}
+  sw16_103a: {'heard': 87, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 29, 'wrong_depth_speed_or_pitch': 22, 'eligible': 36}
+  sw16_115b: {'heard': 38, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 0, 'wrong_depth_speed_or_pitch': 38, 'eligible': 0}
+  sw16_133a: {'heard': 21, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 1, 'wrong_depth_speed_or_pitch': 0, 'eligible': 20}
+  sw16_134a: {'heard': 25, 'outside_record': 0, 'missing_follow_up': 0, 'not_in_descent': 7, 'wrong_depth_speed_or_pitch': 0, 'eligible': 18}
+descents with an eligible heard coda: 32; scored 24, abstain 8
+  sw14_106: scored 1, abstain 1
+  sw14_114: scored 1, abstain 0
+  sw15_061: scored 5, abstain 1
+  sw15_078: scored 1, abstain 0
+  sw15_085: scored 2, abstain 0
+  sw15_090: scored 5, abstain 2
+  sw15_091: scored 4, abstain 1
+  sw15_097: scored 1, abstain 0
+  sw15_100: scored 1, abstain 2
+  sw16_103: scored 2, abstain 0
+  sw16_133: scored 0, abstain 1
+  sw16_134: scored 1, abstain 0
+shifts with any unit 1201 of 2402 (positive k 1201); among them units median 8, 5-95% 5-17, fewer than 12: 66.2%
+  null S: 1201 draws (dropped 1201 without units), mean 0.7409, sd 0.0635, 5% 0.6267, 50% 0.7429, 95% 0.8365, 99.83% 0.8810, max 0.9000
+  null S_pre: 1201 draws (dropped 1201 without units), mean 0.6178, sd 0.0866, 5% 0.4500, 50% 0.6267, 95% 0.7353, 99.83% 0.8121, max 0.8167
+  null S - S_pre: 1201 draws (dropped 1201 without units), mean 0.1231, sd 0.1112, 5% -0.0400, 50% 0.1189, 95% 0.3145, 99.83% 0.4000, max 0.4457
+planted effect (G_event x 0.8):
+  unplanted, false positives: 401 pseudo-real draws, mean S 0.7407, p <= .05 in 4.2%, p <= .0017 in 0.2%
+  planted: 401 pseudo-real draws, mean S 0.9590, p <= .05 in 100.0%, p <= .0017 in 98.5%
+planted power at p <= .05: 100.0% (plan requires >= 50% for a 'retired' verdict)
+real 27.22
+user 7.72
+sys 0.61

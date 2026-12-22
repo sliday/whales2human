@@ -1,0 +1,46 @@
+C2 tags 21 on 13 dates; double wearer credits 136; shared clicks 3860; hole dives sw14_106a 1, sw14_114b 1, sw14_119b 3, sw15_078c 1, sw16_103a 1, sw16_133a 1
+Heard codas (>= 3 clicks) on C2 tags, left after each rule in turn:
+  marked                                       2328
+  depth >= 20 m and v10 > 0.3 m/s              630
+  a click since dive start or in [s-60, s)     575
+  another coda in [s-5, s]                     85
+  S06 missing in [s-15, s+30]                  85
+  no follow-up (s+30 after last click)         85
+  shared click, skip or hole dive              81
+  < 30 s after the previous cue                53
+  < 2 moments from >= 2 other dives (abstained) 34
+  per date: cues / valid / matched moments in valid sets: 14_106 1/0/0, 14_114 1/1/8, 15_061 13/3/7, 15_085 1/1/6, 15_090 11/11/61, 15_091 9/7/47, 15_097 2/2/16, 15_100 4/3/19, 16_103 5/5/25, 16_115 4/0/0, 16_133 2/1/8
+  valid 34 on 9 dates
+Own codas (>= 3 clicks, not double-credited) on C2 tags, left after each rule in turn:
+  marked                                       1270
+  depth >= 20 m and v10 > 0.3 m/s              426
+  a click since dive start or in [s-60, s)     405
+  another coda in [s-5, s]                     65
+  S06 missing in [s-15, s+30]                  65
+  no follow-up (s+30 after last click)         64
+  shared click, skip or hole dive              58
+  < 30 s after the previous cue                45
+  < 2 moments from >= 2 other dives (abstained) 33
+  per date: cues / valid / matched moments in valid sets: 14_106 3/2/12, 14_114 1/1/8, 15_061 9/2/5, 15_078 3/3/17, 15_085 6/6/44, 15_090 4/3/20, 15_091 6/3/11, 15_097 2/2/16, 15_100 5/5/32, 16_103 4/4/21, 16_133 2/2/16
+  valid 33 on 11 dates
+Dates with >= 1 valid cue of each voice: 9 (14_114, 15_061, 15_085, 15_090, 15_091, 15_097, 15_100, 16_103, 16_133); valid heard 34, own 28 on those dates
+B3 abstain = no (needs >= 5 such dates and >= 15 valid cues of each voice)
+Already-started SMDs (cue minus matched), heard / own / heard - own:
+  already-started SMD heard v10: -0.82  FLAG |SMD| > 0.5
+  already-started SMD heard dv: -0.45
+  already-started SMD heard pitch: +0.15
+  already-started SMD heard log RMS dA: +0.07
+  already-started SMD own v10: -0.88  FLAG |SMD| > 0.5
+  already-started SMD own dv: -0.32
+  already-started SMD own pitch: -0.29
+  already-started SMD own log RMS dA: +0.45
+  difference v10: +0.05
+  difference dv: -0.13
+  difference pitch: +0.43
+  difference log RMS dA: -0.38
+Pseudo-cue null and planted delay on pseudo-heard cues (200 replicates x 999 label permutations):
+  f=0.00: p<.05 0.01, p<=.0017 0.00; pseudo S3 mean +0.004 sd 0.047 [5%, 95%] [-0.070, +0.069]
+  f=0.25: p<.05 0.01, p<=.0017 0.00; pseudo S3 mean +0.011 sd 0.044 [5%, 95%] [-0.055, +0.081]
+  f=0.50: p<.05 0.02, p<=.0017 0.00; pseudo S3 mean +0.025 sd 0.039 [5%, 95%] [-0.040, +0.090]
+  f=1.00: p<.05 0.04, p<=.0017 0.00; pseudo S3 mean +0.057 sd 0.027 [5%, 95%] [+0.015, +0.104]
+Reference plant: f = 0.5. Inconclusive if its power at p < .05 is below 0.50.

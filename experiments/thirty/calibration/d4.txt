@@ -1,0 +1,22 @@
+S06 checksums against S06.sha256: all 11 match (sw15_061c be609b63d2a8ba9a4d7e23b41a7eacd070009fd6d3e4eaf0a24536f62df9caa2)
+D4 calibration: the 2,162 wrong clocks only, nothing at the true clock.
+per tag: fresh bursts at zc >= 300 m over the valid record / of them usable as partner events (078c rule, 091a gap)
+  119a 118/118, 119b 105/105, 061b 82/82, 061c 109/109, 078a 124/124, 078b 45/45, 078c 125/39, 090a 98/98, 090b 84/84, 091a 112/111, 091b 96/96
+mean events per wrong clock dropped by rule: [T-330, T] outside the listener's valid, clocked record: 215.8; missing follow-up: [T-330, T+90] not all valid: 2.0; listener shallower than 300 m at T: 303.4; listener burst in [T-10, T]: 39.6; under 150 s at 300 m or deeper in [T-330, T-30): 47.1
+eligible events per direction, median over wrong clocks: 119b->119a 62, 119a->119b 76, 061c->061b 66, 061b->061c 40, 078b->078a 24, 078a->078b 21, 078c->078a 28, 078a->078c 26, 078c->078b 19, 078b->078c 17, 090b->090a 59, 090a->090b 52, 091b->091a 56, 091a->091b 70
+date      median  min  max  share >= 20 null m_d mean     sd
+sw14_119   137.0  113  159         1.00       +0.0183 0.0272
+sw15_061   104.0   54  145         1.00       +0.0318 0.0442
+sw15_078   143.0  121  175         1.00       +0.0343 0.0287
+sw15_090   108.0   74  143         1.00       +0.0192 0.0364
+sw15_091   125.0   85  145         1.00       +0.0261 0.0291
+wrong clocks with a verdict (>= 4 dates with >= 20 events, >= 150 events): 1.000; S defined at 2162 of 2162
+null S: mean +0.0259, sd 0.0157, 95th +0.0546, 99.83th +0.0722
+null of the near-minus-far contrast: mean +0.0131, sd 0.0196, 95th +0.0445
+planted hits (hit = 1 with probability f per eligible event; f = 0 is the false-alarm share):
+  f = 0.00: p <= .05 at 8.0%, p <= .0017 at 1.0% of 200 pretend clocks; near-minus-far contrast p <= .05 at 5.5%
+  f = 0.05: p <= .05 at 76.5%, p <= .0017 at 34.0% of 200 pretend clocks; near-minus-far contrast p <= .05 at 71.0%
+  f = 0.10: p <= .05 at 99.0%, p <= .0017 at 94.5% of 200 pretend clocks; near-minus-far contrast p <= .05 at 99.0%
+  f = 0.20: p <= .05 at 100.0%, p <= .0017 at 100.0% of 200 pretend clocks; near-minus-far contrast p <= .05 at 100.0%
+  pretend clocks where the test would abstain (no pass): 0; power at .05 among the 200 with a verdict: f = 0.00 8.0%, f = 0.05 76.5%, f = 0.10 99.0%, f = 0.20 100.0%
+declared plant f = .10: power at .05 99.0% -> retirement possible (>= 80%): yes; informative (>= 50%): yes

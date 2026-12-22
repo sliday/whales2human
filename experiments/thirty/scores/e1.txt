@@ -1,0 +1,44 @@
+E1 score: 21 scored tags; not scored: ['sw16_115b']; eligible pauses 4421, left out near a skip 2
+  sw14_106a sw14_106: pauses [69, 73, 36], block lags [-0.8, -0.5, -0.2] s, S 0.3 s between blocks 0 and 1, p 0.7930, not flagged; whole record -0.5 s, resampled within 3 s of 0 1.00, 95% -0.9 to -0.1 s
+  sw14_106b sw14_106: pauses [56, 64, 42, 24], block lags [5.7, 0.7, 0.7, -0.1] s, S 5.0 s between blocks 0 and 1, p 0.5460, not flagged; whole record 0.9 s, resampled within 3 s of 0 0.96, 95% 0.2 to 4.0 s
+  sw14_114a sw14_114: pauses [55, 27, 54, 27], block lags [-0.5, 0.9, 10.4, -0.3] s, S 10.7 s between blocks 2 and 3, p 0.1940, not flagged; whole record 0.0 s, resampled within 3 s of 0 0.99, 95% -0.5 to 0.5 s
+  sw14_114b sw14_114: pauses [81, 64, 85], block lags [0.6, 0.3, 0.2] s, S 0.3 s between blocks 0 and 1, p 0.9200, not flagged; whole record 0.3 s, resampled within 3 s of 0 1.00, 95% -0.2 to 1.1 s
+  sw14_119a sw14_119: pauses [51, 61, 68, 67], block lags [0.5, 0.7, 0.6, 0.7] s, S 0.2 s between blocks 0 and 1, p 0.9980, not flagged; whole record 0.6 s, resampled within 3 s of 0 1.00, 95% 0.2 to 1.3 s
+  sw14_119b sw14_119: pauses [44, 65, 36], block lags [-12.7, -0.7, 0.1] s, S 12.0 s between blocks 0 and 1, p 0.3030, not flagged; whole record -0.5 s, resampled within 3 s of 0 0.68, 95% -12.5 to 0.3 s
+  sw15_061a sw15_061: pauses [65, 61], block lags [5.3, 7.5] s, S 2.2 s between blocks 0 and 1, p 0.3020, not flagged; whole record 7.1 s, resampled within 3 s of 0 0.08, 95% 0.7 to 8.0 s
+  sw15_061b sw15_061: pauses [66, 49, 23, 46], block lags [-0.9, -0.7, -1.3, -0.3] s, S 1.0 s between blocks 2 and 3, p 0.3210, not flagged; whole record -0.7 s, resampled within 3 s of 0 1.00, 95% -1.1 to -0.3 s
+  sw15_061c sw15_061: pauses [56, 47, 55], block lags [0.0, -0.8, 0.0] s, S 0.8 s between blocks 0 and 1, p 0.6750, not flagged; whole record -0.3 s, resampled within 3 s of 0 0.95, 95% -0.9 to 6.3 s
+  sw15_078a sw15_078: pauses [66, 70, 66, 55], block lags [0.3, 0.1, 0.6, 1.2] s, S 0.6 s between blocks 2 and 3, p 0.6560, not flagged; whole record 0.4 s, resampled within 3 s of 0 1.00, 95% 0.1 to 0.9 s
+  sw15_078b sw15_078: pauses [59, 20], block lags [-0.3, -0.7] s, S 0.4 s between blocks 0 and 1, p 0.6670, not flagged; whole record -0.5 s, resampled within 3 s of 0 0.99, 95% -1.2 to 0.1 s
+  sw15_085a sw15_085: pauses [33, 55, 67, 21], block lags [0.4, -0.2, -0.6, 1.2] s, S 1.8 s between blocks 2 and 3, p 0.1520, not flagged; whole record -0.1 s, resampled within 3 s of 0 1.00, 95% -0.5 to 0.3 s
+  sw15_090a sw15_090: pauses [77, 35, 30, 51, 49], block lags [-4.2, -0.4, -0.4, 0.7, 0.6] s, S 3.8 s between blocks 0 and 1, p 0.3530, not flagged; whole record 0.0 s, resampled within 3 s of 0 1.00, 95% -0.4 to 0.5 s
+  sw15_090b sw15_090: pauses [61, 39, 28, 55, 26], block lags [-0.3, -0.2, 0.7, 0.3, -0.2] s, S 0.9 s between blocks 1 and 2, p 0.7650, not flagged; whole record -0.1 s, resampled within 3 s of 0 1.00, 95% -0.4 to 0.4 s
+  sw15_090c sw15_090: pauses [38, 42, 73, 40], block lags [-0.1, 0.0, 0.6, 0.2] s, S 0.6 s between blocks 1 and 2, p 0.6790, not flagged; whole record 0.3 s, resampled within 3 s of 0 1.00, 95% -0.1 to 0.6 s
+  sw15_091b sw15_091: pauses [75, 82, 95], block lags [-0.8, -0.2, -0.4] s, S 0.6 s between blocks 0 and 1, p 0.3070, not flagged; whole record -0.4 s, resampled within 3 s of 0 1.00, 95% -0.8 to 0.0 s
+  sw15_097a sw15_097: pauses [59, 72, 73], block lags [0.1, -0.4, -13.6] s, S 13.2 s between blocks 1 and 2, p 0.1480, not flagged; whole record -0.4 s, resampled within 3 s of 0 0.89, 95% -12.5 to 0.1 s
+  sw15_100a sw15_100: pauses [51, 43], block lags [-0.2, -20.0] s, S 19.8 s between blocks 0 and 1, p 0.0330, not flagged; whole record -0.3 s, resampled within 3 s of 0 0.86, 95% -18.9 to 0.4 s
+  sw15_100b sw15_100: pauses [73, 23, 56, 50], block lags [2.1, -20.0, 0.8, 0.7] s, S 22.1 s between blocks 0 and 1, p 0.0230, not flagged; whole record 0.9 s, resampled within 3 s of 0 0.98, 95% 0.2 to 2.8 s
+  sw16_103a sw16_103: pauses [86, 65, 70], block lags [-12.9, -0.7, -0.9] s, S 12.2 s between blocks 0 and 1, p 0.4660, not flagged; whole record -0.8 s, resampled within 3 s of 0 0.79, 95% -13.7 to -0.2 s
+  sw16_133a sw16_133: pauses [66, 60, 55], block lags [2.7, 7.1, 0.7] s, S 6.4 s between blocks 1 and 2, p 0.5510, not flagged; whole record 2.4 s, resampled within 3 s of 0 0.54, 95% 0.4 to 10.1 s
+controls (two blocks, split at the skip):
+  sw15_091a sw15_091: pauses [26, 190], block lags [-0.5, -12.5] s, S 12.0 s between blocks 0 and 1, p 0.3530, not flagged; whole record -12.4 s, resampled within 3 s of 0 0.00, 95% -20.0 to 20.0 s
+  sw15_078c sw15_078: pauses [89, 151], block lags [0.0, -0.2] s, S 0.2 s between blocks 0 and 1, p 0.8170, not flagged; whole record -0.1 s, resampled within 3 s of 0 1.00, 95% -0.8 to 0.6 s
+  091a step -12.0 s: positive control NOT DETECTED (abstain); 078c step -0.2 s: no step of 6 s or more
+identity of the sw16_134a lists (no vote):
+  sw16_134a: median |z - S06| 308.8 m at lag 0, 300.1 m at +60 s, under 2 m 0%
+  sw16_134ad: median |z - S06| 8.4 m at lag 0, 8.0 m at +5 s, under 2 m 0%
+  sw14_106: 2 tags, 0 flagged, date p 1.0000, median p_tag 0.669; without it 0 flagged, p 0.4370
+  sw14_114: 2 tags, 0 flagged, date p 0.3880, median p_tag 0.557; without it 0 flagged, p 0.4370
+  sw14_119: 2 tags, 0 flagged, date p 0.6060, median p_tag 0.650; without it 0 flagged, p 0.4370
+  sw15_061: 3 tags, 0 flagged, date p 0.9060, median p_tag 0.321; without it 0 flagged, p 0.4140
+  sw15_078: 2 tags, 0 flagged, date p 1.0000, median p_tag 0.661; without it 0 flagged, p 0.4370
+  sw15_085: 1 tags, 0 flagged, date p 0.1520, median p_tag 0.152; without it 0 flagged, p 0.4600
+  sw15_090: 3 tags, 0 flagged, date p 1.0000, median p_tag 0.679; without it 0 flagged, p 0.4140
+  sw15_091: 1 tags, 0 flagged, date p 0.3070, median p_tag 0.307; without it 0 flagged, p 0.4600
+  sw15_097: 1 tags, 0 flagged, date p 0.1480, median p_tag 0.148; without it 0 flagged, p 0.4600
+  sw15_100: 2 tags, 0 flagged, date p 0.0460, median p_tag 0.028; without it 0 flagged, p 1.0000
+  sw16_103: 1 tags, 0 flagged, date p 0.4660, median p_tag 0.466; without it 0 flagged, p 0.4600
+  sw16_133: 1 tags, 0 flagged, date p 0.5510, median p_tag 0.551; without it 0 flagged, p 0.4600
+PRIMARY: 0 of 21 scored tags flagged []; per date: sw14_106 0/2, sw14_114 0/2, sw14_119 0/2, sw15_061 0/3, sw15_078 0/2, sw15_085 0/1, sw15_090 0/3, sw15_091 0/1, sw15_097 0/1, sw15_100 0/2, sw16_103 0/1, sw16_133 0/1
+verdict on 'one clock per tag apart from 091a': abstains: the positive control 091a is not detected
+RESULT E1 p=0.4830 lodo_max=1.0000 direction=6/12 units=21 abstain=yes

@@ -1,0 +1,11 @@
+# Could better spacing rescue the spectral comparison?
+
+[Original design](category-return-plan.md) · T02 · 2026-12-21 · @ZabelinK with OpenAI Codex
+
+The initial count shows 27 possible paired contrasts in the 116 calls when matching rhythm, 22 also matching B age, and just three after reserving the earliest clock with a 34 s clearance. Unspaced power for the different all-call test is bounded below the .8 goal at threefold odds within rhythm. Paired and all-call support can differ, since the sign comparison grants every pair one success. We have not associated any future start with a category. The following question was chosen after learning how much support the greedy schedule lost.
+
+**Retain the same marked calls and constraints. Allow any subset spaced by more than 34 seconds on each B clock.** The selection can use complete category labels, section membership and eligibility. It cannot depend on the response. First maximize the number of disjoint opposite-label pairs matched by tag direction and rhythm and age. Show how many are possible without age, or without rhythm and age. Is the number less than 23 under all schedules? Can even arbitrarily strong effects fail to reach 80% conditional power? For the second question the randomized one-sided test has limiting power min(1, .05 × 2^d) for d discordant pairs.
+
+Then ask a separate question, using all selected calls in each stratum under the common odds model. Combine every feasible count vector with the possible stratum totals and optimize power over both. Keep all earlier gates even though permitting retrospective scheduling may lift apparent power. Require agreement with a second implementation on small problems. The aim is to distinguish effects of the particular greedy reservation from effects of the constraints themselves. No extension into scoring observed responses.
+
+As a sensitivity repeat each count for separations strictly above 4 s (outcome windows), 10 s and 20 s. These can reuse history. Remove one direction, date, and any one stratum under the primary 34 s spacing for a concentration check. Separating decisions does not create independent exposures. Treat all capacities as arithmetic on the recorded clocks under stated designs.

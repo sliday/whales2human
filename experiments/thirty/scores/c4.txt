@@ -1,0 +1,78 @@
+A wearer codas (n >= 3) by fate: {'double credit': 102, 'kept': 884, 'kept, but within 30 s of shared clicks': 29, '078c after 16,316 s': 28}
+events (B episodes) 31, scored 29, abstained 2; missing follow-up: censored episodes are not episodes (B moments outside complete episodes dropped)
+  sw15_061c <- sw15_061b descent: R 498 s, comparisons median 491 s (n 5), U 0.400
+  sw15_061c <- sw15_061b SI: R 347 s, comparisons median 644 s (n 4), U 1.000
+  sw15_061c <- sw15_061b descent: R 739 s, comparisons median 528 s (n 5), U 0.200
+  sw15_061c <- sw15_061b SI: R 992 s, comparisons median 311 s (n 4), U 0.000
+  sw15_061c <- sw15_061b descent: R 484 s, comparisons median 491 s (n 5), U 0.600
+  sw15_061c <- sw15_061b bottom: R 1134 s, comparisons median 1200 s (n 5), U 0.800
+  sw15_061c <- sw15_061b ascent: R 685 s, comparisons median 365 s (n 5), U 0.200
+  sw15_061c <- sw15_061b SI: R 738 s, comparisons median 715 s (n 4), U 0.500
+  sw15_061c <- sw15_061b descent: R 248 s, comparisons median 489 s (n 5), U 1.000
+  sw15_061c <- sw15_061b descent: R 785 s, comparisons median 525 s (n 5), U 0.000
+  sw15_078a <- sw15_078b bottom: R 616 s, comparisons median 1200 s (n 6), U 0.833
+  sw15_078c <- sw15_078b bottom: R 458 s, comparisons median 872 s (n 8), U 0.875
+  sw15_090a <- sw15_090b SI: R 1020 s, comparisons median 826 s (n 5), U 0.400
+  sw15_090a <- sw15_090b descent: R 482 s, comparisons median 531 s (n 6), U 0.667
+  sw15_090a <- sw15_090b descent: R 797 s, comparisons median 560 s (n 6), U 0.167
+  sw15_090a <- sw15_090b descent: R 424 s, comparisons median 512 s (n 6), U 0.833
+  sw15_090b <- sw15_090a bottom: R 851 s, comparisons median 1200 s (n 5), U 1.000
+  sw15_090b <- sw15_090a descent: R 620 s, comparisons median 823 s (n 5), U 0.600
+  sw15_090b <- sw15_090a SI: R 1200 s, comparisons median 435 s (n 4), U 0.000
+  sw15_090b <- sw15_090a SI: R 686 s, comparisons median 882 s (n 2), U 0.500
+  sw15_090b <- sw15_090a descent: R 385 s, comparisons median 760 s (n 5), U 1.000
+  sw15_090b <- sw15_090a ascent: R 85 s, comparisons median 69 s (n 5), U 0.400
+  sw15_091a <- sw15_091b descent: R 636 s, comparisons median 472 s (n 8), U 0.000
+  sw15_091a <- sw15_091b descent: R 592 s, comparisons median 503 s (n 8), U 0.125
+  sw15_091a <- sw15_091b SI: R 392 s, comparisons median 425 s (n 7), U 0.857
+  sw15_091a <- sw15_091b descent: R 108 s, comparisons median 293 s (n 8), U 1.000
+  sw15_091b <- sw15_091a descent: R 1108 s, comparisons median 500 s (n 6), U 0.000
+  sw15_091b <- sw15_091a SI: R 470 s, comparisons median 471 s (n 5), U 0.600
+  sw15_091b <- sw15_091a descent: R 549 s, comparisons median 477 s (n 6), U 0.167
+C4 S_coda: S 0.5684, p 0.1488 from 1202 wrong draws
+  sw15_061: S 0.4700, alone p 0.7781, without it p 0.1131
+  sw15_078: S 0.8542, alone p 0.0008, without it p 0.9027
+  sw15_090: S 0.5567, alone p 0.3932, without it p 0.1604
+  sw15_091: S 0.3927, alone p 0.7481, without it p 0.0008
+S_move 0.5248 (134 units); S_coda - S_move 0.0436, 95th null 0.0916: synchrony, not coda
+already under way: mean signed v(i) - v(i-300), events minus comparisons +0.084 m/s -> no flag
+B changed phase before A's next change: 17/29
+no-vote checks:
+  all 2,162 WRONG: S 0.5684, p 0.1669 from 2162 wrong draws
+  sw15_061: S 0.4700, alone p 0.7138, without it p 0.1086
+  sw15_078: S 0.8542, alone p 0.0388, without it p 0.7601
+  sw15_090: S 0.5567, alone p 0.4087, without it p 0.1914
+  sw15_091: S 0.3927, alone p 0.6875, without it p 0.0495
+  without 19 March 2015 (078): S 0.4731, p 0.9027 from 1202 wrong draws
+  sw15_061: S 0.4700, alone p 0.7781, without it p 0.9426
+  sw15_090: S 0.5567, alone p 0.3932, without it p 1.0000
+  sw15_091: S 0.3927, alone p 0.7481, without it p 0.6841
+  only A codas also marked 'other' on B (12 units): S 0.2969, p 1.0000 from 1202 wrong draws
+  sw15_090: S 0.5208, alone p 0.2627, without it p 1.0000
+  sw15_091: S 0.0729, alone p 1.0000, without it p 0.5553
+  without A codas within 30 s of shared clicks (27 units): S 0.5459, p 0.4206 from 1202 wrong draws
+  sw15_061: S 0.4700, alone p 0.7631, without it p 0.2394
+  sw15_078: S 0.8542, alone p 0.0008, without it p 1.0000
+  sw15_090: S 0.4667, alone p 0.8329, without it p 0.1604
+  sw15_091: S 0.3927, alone p 0.7481, without it p 0.1039
+  SI only: S 0.5095, p 0.1904 from 1202 wrong draws
+  sw15_061: S 0.5000, alone p 0.1771, without it p 0.2502
+  sw15_090: S 0.3000, alone p 0.8840, without it p 0.1338
+  sw15_091: S 0.7286, alone p 0.0017, without it p 0.3150
+  descent only: S 0.4506, p 0.9127 from 1202 wrong draws
+  sw15_061: S 0.4400, alone p 1.0000, without it p 0.4717
+  sw15_090: S 0.6533, alone p 1.0000, without it p 1.0000
+  sw15_091: S 0.2583, alone p 0.3053, without it p 0.7957
+  bottom only: S 0.8847, p 0.0008 from 1202 wrong draws
+  sw15_061: S 0.8000, alone p 0.0008, without it p 0.0008
+  sw15_078: S 0.8542, alone p 0.6733, without it p 0.0008
+  sw15_090: S 1.0000, alone p 0.0008, without it p 0.0008
+  ascent only: S 0.3000, p 0.6293 from 1202 wrong draws
+  sw15_061: S 0.2000, alone p 0.8803, without it p 0.5932
+  sw15_090: S 0.4000, alone p 0.5772, without it p 0.9742
+score: S 0.5684, p 0.1488 from 1202 wrong draws
+  sw15_061: S 0.4700, alone p 0.7781, without it p 0.1131
+  sw15_078: S 0.8542, alone p 0.0008, without it p 0.9027
+  sw15_090: S 0.5567, alone p 0.3932, without it p 0.1604
+  sw15_091: S 0.3927, alone p 0.7481, without it p 0.0008
+RESULT C4 p=0.1488 lodo_max=0.9027 direction=2/4 units=29 abstain=no

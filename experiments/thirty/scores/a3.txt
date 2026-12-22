@@ -1,0 +1,45 @@
+A3 score: true clock against 2162 wrong clocks
+counts per direction at the true clock: events, caller bad times, missing history or follow-up, listener bad times, listener not in state, eligible
+  sw14_119a <- sw14_119b: 169, 8, 0, 0, 156, 5
+  sw15_061b <- sw15_061c: 164, 6, 0, 0, 146, 12
+  sw15_078a <- sw15_078b: 84, 1, 0, 1, 79, 3
+  sw15_078a <- sw15_078c: 94, 8, 1, 0, 82, 3
+  sw15_078b <- sw15_078c: 94, 8, 13, 0, 72, 1
+  sw15_078c+ <- sw15_078d: 934, 1, 723, 0, 191, 19
+  sw15_090a <- sw15_090b: 228, 2, 7, 0, 200, 19
+  sw15_091a <- sw15_091b: 269, 6, 0, 0, 240, 23
+  sw18_140a <- sw18_140b: 282, 5, 21, 0, 248, 8
+  sw19_241a <- sw19_241b: 1276, 266, 3, 43, 832, 132
+  sw21_215a <- sw21_215b: 197, 2, 0, 29, 160, 6
+  sw14_119b <- sw14_119a: 296, 8, 31, 0, 250, 7
+  sw15_061c <- sw15_061b: 199, 7, 48, 0, 132, 12
+  sw15_078b <- sw15_078a: 287, 6, 192, 2, 83, 4
+  sw15_078c <- sw15_078a: 287, 6, 182, 2, 90, 7
+  sw15_078c <- sw15_078b: 84, 1, 15, 2, 64, 2
+  sw15_078d <- sw15_078c+: 168, 0, 0, 0, 160, 8
+  sw15_090b <- sw15_090a: 275, 2, 30, 0, 220, 23
+  sw15_091b <- sw15_091a: 251, 6, 29, 0, 200, 16
+  sw18_140b <- sw18_140a: 370, 4, 76, 0, 267, 23
+  sw19_241b <- sw19_241a: 1251, 256, 25, 44, 789, 137
+  sw21_215b <- sw21_215a: 356, 3, 176, 0, 170, 7
+per date: events, share Y = 1, mean e, D_date, own p, qualifies
+  sw14_119: 12, 0.500, 0.543, -0.0428, p 0.6190, yes
+  sw15_061: 24, 0.500, 0.490, +0.0095, p 0.4808, yes
+  sw15_078: 47, 0.553, 0.541, +0.0122, p 0.3514, yes
+  sw15_090: 42, 0.619, 0.614, +0.0052, p 0.4498, yes
+  sw15_091: 39, 0.615, 0.554, +0.0617, p 0.1988, yes
+  sw18_140: 31, 0.548, 0.578, -0.0294, p 0.6038, yes
+  sw19_241: 269, 0.465, 0.445, +0.0196, p 0.3666, yes
+  sw21_215: 13, 0.385, 0.369, +0.0161, p 0.3911, yes
+T = +0.0065, p = 0.3611 (8 qualifying dates)
+  without sw14_119: p 0.2894
+  without sw15_061: p 0.3301
+  without sw15_078: p 0.3916
+  without sw15_090: p 0.3638
+  without sw15_091: p 0.4572
+  without sw18_140: p 0.3190
+  without sw19_241: p 0.3726
+  without sw21_215: p 0.3990
+onset-separated subset (|l - s_p| >= 3 s): events [7, 14, 30, 18, 22, 16, 148, 9], T = +0.0398, p = 0.1526 (pass needs p < .10)
+contamination: 6 of 241 restarts within 10 ms of a caller click (2.5%; more than 5% means no pass); at the wrong clocks 3.6%
+RESULT A3 p=0.3611 lodo_max=0.4572 direction=6/8 units=477 abstain=no

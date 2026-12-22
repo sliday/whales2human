@@ -1,0 +1,40 @@
+D4 score. Partner bursts x listeners at the true clock: 1219; eligible 694; dropped: [T-330, T] outside the listener's valid, clocked record: 214.0; missing follow-up: [T-330, T+90] not all valid: 4.0; listener shallower than 300 m at T: 207.0; listener burst in [T-10, T]: 47.0; under 150 s at 300 m or deeper in [T-330, T-30): 53.0
+partner bursts at depth outside the valid, clocked record (dropped at every clock): 119a 0, 119b 0, 061b 0, 061c 0, 078a 0, 078b 0, 078c 86, 090a 0, 090b 0, 091a 1, 091b 0
+  sw14_119: share hit 0.194, mean e 0.120
+  sw15_061: share hit 0.168, mean e 0.169
+  sw15_078: share hit 0.162, mean e 0.139
+  sw15_090: share hit 0.211, mean e 0.127
+  sw15_091: share hit 0.197, mean e 0.149
+date      events      m_d null median   own p p without
+sw14_119     144  +0.0741     +0.0170  0.0291    0.2686
+sw15_061     131  -0.0015     +0.0298  0.7804    0.0162
+sw15_078     154  +0.0233     +0.0336  0.6385    0.0855
+sw15_090     133  +0.0831     +0.0169  0.0472    0.2936
+sw15_091     132  +0.0479     +0.0252  0.2238    0.1378
+S = +0.0454 over 5 dates and 694 events; p = 0.1091 against 2162 wrong clocks; null mean +0.0259
+dates with m_d > 0 (descriptive): 4/5
+events on dates that do not qualify (abstained): 0
+near-minus-far contrast (required p < .05): +0.0125, p 0.5025
+date-bootstrap 95% interval of S(0): [+0.0183, +0.0725]
+linked units {119+091}, {078+090}, {061}: +0.0376, p 0.2557
+lag profile of x by 10-s bin (true clock / mean of wrong clocks):
+  (-60, -50]: -0.0011 / +0.0026
+  (-50, -40]: +0.0111 / +0.0032
+  (-40, -30]: -0.0020 / +0.0052
+  (-30, -20]: +0.0136 / +0.0063
+  (-20, -10]: +0.0113 / +0.0062
+  (-10, +0]: -0.0559 / -0.0575
+  (+0, +10]: +0.0095 / +0.0063
+  (+10, +20]: +0.0126 / +0.0062
+  (+20, +30]: +0.0136 / +0.0049
+  (+30, +40]: -0.0080 / +0.0027
+  (+40, +50]: +0.0110 / +0.0019
+  (+50, +60]: -0.0053 / +0.0009
+No vote:
+  99th percentile: S +0.0587, p 0.2071, dates 5
+  99.8th percentile: S +0.0404, p 0.0291, dates 5
+  depth 200 m: S +0.0484, p 0.0661, dates 5
+  window (3, 15): S +0.0122, p 0.3333, dates 5
+  window (3, 60): S +0.0790, p 0.2913, dates 5
+  without 19 March 2015: S +0.0509, p 0.0855, dates 4
+RESULT D4 p=0.1091 lodo_max=0.2936 direction=3/5 units=694 abstain=no

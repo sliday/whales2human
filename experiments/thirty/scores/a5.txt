@@ -1,0 +1,43 @@
+A5 score. Partner bout starts x listeners at the true clock: 163; eligible 24; dropped: listener not silent for 120 s: 87; [l, t+h] outside joint coverage: 33; listener bad time in [l-30, t+h+30]: 10; baseline from under 3 gaps: 9
+every event at the true clock (date, direction, u, Y, e):
+  sw14_119 sw14_119b->sw14_119a u   448.3 Y 0 e 0.000 S06 subset True
+  sw14_119 sw14_119a->sw14_119b u   982.0 Y 0 e 0.500 S06 subset False
+  sw15_061 sw15_061c->sw15_061b u   605.0 Y 0 e 0.000 S06 subset True
+  sw15_061 sw15_061c->sw15_061b u  1101.0 Y 1 e 0.600 S06 subset False
+  sw15_078 sw15_078c->sw15_078d u  1054.8 Y 1 e 1.000 S06 subset False
+  sw15_078 sw15_078c->sw15_078d u   735.4 Y 0 e 0.609 S06 subset False
+  sw15_090 sw15_090b->sw15_090a u   595.0 Y 0 e 0.000 S06 subset True
+  sw15_090 sw15_090b->sw15_090a u   778.8 Y 0 e 0.000 S06 subset True
+  sw15_091 sw15_091b->sw15_091a u   713.6 Y 0 e 0.000 S06 subset True
+  sw15_091 sw15_091a->sw15_091b u   547.0 Y 0 e 0.000 S06 subset True
+  sw15_091 sw15_091a->sw15_091b u   856.9 Y 1 e 0.333 S06 subset True
+  sw18_140 sw18_140b->sw18_140a u   766.8 Y 0 e 0.000 S06 subset False
+  sw18_140 sw18_140a->sw18_140b u   451.0 Y 0 e 0.000 S06 subset False
+  sw18_140 sw18_140a->sw18_140b u  1031.2 Y 1 e 0.833 S06 subset False
+  sw18_140 sw18_140a->sw18_140b u   807.5 Y 0 e 0.143 S06 subset False
+  sw19_241 sw19_241b->sw19_241a u   332.6 Y 0 e 0.393 S06 subset False
+  sw19_241 sw19_241b->sw19_241a u   225.3 Y 0 e 0.212 S06 subset False
+  sw19_241 sw19_241b->sw19_241a u   244.3 Y 0 e 0.188 S06 subset False
+  sw19_241 sw19_241b->sw19_241a u   202.5 Y 0 e 0.212 S06 subset False
+  sw19_241 sw19_241a->sw19_241b u   435.3 Y 1 e 0.846 S06 subset False
+  sw19_241 sw19_241a->sw19_241b u   587.2 Y 0 e 0.769 S06 subset False
+  sw19_241 sw19_241a->sw19_241b u  1092.1 Y 0 e 0.333 S06 subset False
+  sw21_215 sw21_215b->sw21_215a u   183.2 Y 0 e 0.000 S06 subset False
+  sw21_215 sw21_215a->sw21_215b u   142.1 Y 0 e 0.000 S06 subset False
+date       events   D_date   own p p without
+sw14_119        2  -0.2500  1.0000    0.8845
+sw15_061        2  +0.2000  0.0445    0.9933
+sw15_078        2  -0.3043  0.9443    0.8313
+sw15_090        2  +0.0000  0.9305    0.8703
+sw15_091        3  +0.2222  0.0025    0.9875
+sw18_140        4  +0.0060  0.2976    0.9767
+sw19_241        7  -0.2790  0.9958    0.7789
+sw21_215        2  +0.0000  0.5029    0.9792
+T = -0.0507 over 8 dates and 24 events; p = 0.9534 against 1202 wrong clocks
+S06 subset, listener not already diving (required p < .10): T +0.1111, p 0.1912, 5 events on 2 dates
+No vote:
+  without sw19_241: T -0.0180, p 0.7789
+  horizon 600 s, listener silent >= 120 s: T -0.0451, p 0.9169, dates 8
+  horizon 300 s, listener silent >= 300 s: T -0.0659, p 0.9875, dates 7
+  partner first click minus its S06 descent start (s): median 175, quartiles 136 to 261, n 50
+RESULT A5 p=0.9534 lodo_max=0.9933 direction=3/8 units=24 abstain=no

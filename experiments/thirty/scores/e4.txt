@@ -1,0 +1,30 @@
+E4 score: 5 pairs against 999 decoy C1 (max 12)
+  sw05_199a/199b: runs 6057/18368, matched 2, C1 1, offset_hat -43686.82 s, C2 1, p 0.7530, clock no, one-whale minutes 0% of 38
+    published 5848 s: Delta -49534.822 s, Delta_min -49534.822 s (no clock)
+    stretch (times withheld) (1 runs) offset -43686.822 spread 0.000 drift NA ms/min
+  sw05_199a/199c: runs 6057/18136, matched 2, C1 1, offset_hat -12038.53 s, C2 1, p 0.7530, clock no, one-whale minutes 0% of 50
+    published 13885 s: Delta -25923.534 s, Delta_min -25923.534 s (no clock)
+    stretch (times withheld) (1 runs) offset -12038.534 spread 0.000 drift NA ms/min
+  sw05_199b/199c: runs 18368/18136, matched 15, C1 2, offset_hat -9110.15 s, C2 1, p 0.6050, clock no, one-whale minutes 0% of 24
+    published 8037 s: Delta -17147.150 s, Delta_min -17147.150 s (no clock)
+    stretch (times withheld) (2 runs) offset -9110.150 spread 0.000 drift NA ms/min
+  sw17_182a/182b: runs 43283/32805, matched 1, C1 1, offset_hat 1115.17 s, C2 0, p 0.7530, clock no, one-whale minutes 0% of 276
+    published 1283 s: Delta -167.833 s, Delta_min -167.833 s (no clock)
+    stretch (times withheld) (1 runs) offset 1115.167 spread 0.000 drift NA ms/min
+  sw17_186a/186b: runs 49669/30009, matched 165, C1 3, offset_hat -14490.06 s, C2 3, p 0.4120, clock no, one-whale minutes 0% of 249
+    published 21907 s: Delta -36397.059 s, Delta_min -36397.056 s (no clock)
+    stretch (times withheld) (3 runs) offset -14490.059 spread 0.004 drift 64.9 ms/min
+  sw05_199: no pair has a clock -> ABSTAINS; date p 0.6050
+  sw17_182: no pair has a clock -> ABSTAINS; date p 0.7530
+  sw17_186: no pair has a clock -> ABSTAINS; date p 0.4120
+  2005 Delta per pair: 199a/199b -49534.822, 199a/199c -25923.534, 199b/199c -17147.150
+  2005 no-vote 199a/199b: 0 runs within 3 s of published, wrong clocks median 0 max 0, p 1.0000
+  2005 no-vote 199a/199c: 0 runs within 3 s of published, wrong clocks median 0 max 0, p 1.0000
+  2005 no-vote 199b/199c: 0 runs within 3 s of published, wrong clocks median 0 max 0, p 1.0000
+  2005 no-vote summed: 0 runs, wrong clocks max 0, p 1.0000
+counts: 5 pairs, 0 with a clock; 3 dates, 0 with a clock, 3 abstain; CONSISTENT 0, UNDECIDED 0, CONTRADICTED 0
+  without sw05_199: contradicted 0, smallest date p 0.4120
+  without sw17_182: contradicted 0, smallest date p 0.4120
+  without sw17_186: contradicted 0, smallest date p 0.6050
+PRIMARY: 0 contradicted dates of 3
+RESULT E4 p=0.4120 lodo_max=0.6050 direction=0/0 units=0 abstain=yes

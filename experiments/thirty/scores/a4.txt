@@ -1,0 +1,35 @@
+A4 score. Partner bout starts x listeners at the true clock: 143; eligible 28; dropped: follow-up [T-80, T+h+30] outside joint coverage: 39; listener not in a foraging bout with observed start and end: 47; bout under 300 s old: 6; bout ends within 10 s: 0; listener bad time within 60 s of T or of the bout end: 7; under 3 clicks, shallower than 200 m or climbing: 10; baseline from under 3 other bouts: 6
+  sw14_119: share Y = 1 0.000, mean e 0.000
+  sw15_061: share Y = 1 0.000, mean e 0.000
+  sw15_078: share Y = 1 0.143, mean e 0.103
+  sw15_090: share Y = 1 0.000, mean e 0.000
+  sw15_091: share Y = 1 0.333, mean e 0.111
+  sw18_140: share Y = 1 0.000, mean e 0.160
+  sw19_241: share Y = 1 0.000, mean e 0.080
+  sw21_215: share Y = 1 0.333, mean e 0.267
+date       events   D_date   own p p without
+sw14_119        2  +0.0000  0.8570        NA  not in the score
+sw15_061        1  +0.0000  0.6878        NA  not in the score
+sw15_078        7  +0.0397  0.1613    0.2710
+sw15_090        1  +0.0000  0.8520        NA  not in the score
+sw15_091        3  +0.2222  0.0324    0.7623
+sw18_140        5  -0.1600  0.9027    0.0158
+sw19_241        6  -0.0797  0.6999        NA  not in the score (reported alone)
+sw21_215        3  +0.0667  0.1679    0.2693
+T = +0.0421 over 4 dates and 18 events; p = 0.2211 against 1202 wrong clocks
+decoy check (required > 0): mean true x - decoy x +0.0133 over 15 events, p against wrong clocks 0.4663
+  decoy sw14_119: +nan over 0 events (no vote)
+  decoy sw15_061: +0.0000 over 1 events (no vote)
+  decoy sw15_078: +0.0000 over 4 events (no vote)
+  decoy sw15_090: +0.0000 over 1 events (no vote)
+  decoy sw15_091: +0.0000 over 3 events (no vote)
+  decoy sw18_140: +0.0400 over 5 events (no vote)
+  decoy sw19_241: +0.0185 over 6 events (no vote)
+  decoy sw21_215: +0.0000 over 1 events (no vote)
+No vote:
+  sw19_241 alone: 6 events, D -0.0797
+  linked units ['FORK', 'TBB', np.str_('sw18_140'), np.str_('sw21_215')]: T +0.0421, p 0.2211
+  horizon 120 s, silence 480 s: T -0.0426, p 0.6866, dates 4
+  horizon 600 s, silence 480 s: T +0.0710, p 0.1014, dates 4
+  horizon 300 s, silence 300 s: T +0.0421, p 0.2211, dates 4
+RESULT A4 p=0.2211 lodo_max=0.7623 direction=3/7 units=18 abstain=yes

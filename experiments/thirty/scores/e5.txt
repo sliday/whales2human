@@ -1,0 +1,10 @@
+E5 score. Clock: offset_hat 6587.0014 s, C1 11535, C2 3, 19 knots of >= 5 runs
+counts: pause candidates 248a 337, 248b 621; eligible 314 / 275 (excluded by the joint-span rules 23 / 346); filled 7 / 0; dives 10, with an eligible pause 9
+F 0.0119 (248a pauses 0.0223, 248b pauses 0.0000)
+wrong clocks (2162): F median 0.8457, 1% 0.6904, min 0.6760; clock valid
+dive bootstrap (9999): p(F <= 0.05) 1.0000, 95% upper bound 0.0203; leave one dive out F 0.0076 to 0.0134
+no vote: F_ex 0.0000 (173 pauses away from buzzes); completeness 248a 0.752, 248b 0.312
+  filling clicks also listed by the pausing tag within 5 ms: 0.000 of 44
+  clock drift 39.55 ms/h (dive bootstrap 95% 38.87 to 40.24); largest step between knots 28.0 ms, steps >= 20 ms 8
+PRIMARY: F 0.0119 -> ABSTAINS
+RESULT E5 p=1.0000 lodo_max=NA direction=0/1 units=589 abstain=yes

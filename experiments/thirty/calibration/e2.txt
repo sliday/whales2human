@@ -1,0 +1,44 @@
+E2 calibration: decoy pairs only; no candidate pair, control or true clock is matched
+run vectors per tag (a pair abstains below 500):
+  pm10_222a/222b: 16420/26683
+  pm10_228a/228b: 45851/35479
+  pm13_061a/061b: 14034/13271
+  sw02_238a/238b: 16112/8267
+  sw02_239a/239b: 50111/3791
+  sw02_240a/240c: 2902/19754
+  sw02_254a/254b: 44940/32649
+  sw02_254a/254c: 44940/40727
+  sw02_254b/254c: 32649/40727
+  sw03_165a/165b: 44919/72771
+  sw03_197a/197b: 5151/3298
+  sw03_206a/206c: 14142/8278
+  sw03_249a/249b: 5854/989
+  sw03_249a/249c: 5854/26882
+  sw03_249b/249c: 989/26882
+  sw03_253a/253b: 21495/37927
+  sw03_253a/253c: 21495/18195
+  sw03_253b/253c: 37927/18195
+  sw14_106a/106b: 21030/24594
+  sw14_114a/114b: 22654/27973
+  sw15_100a/100b: 9787/24643
+  sw16_134a/134b: 8894/36514
+  sw16_134a/134ad: 8894/14489
+  sw16_134b/134ad: 36514/14489
+  sw19_253b/253c: 24517/45944
+  sw19_255b/255c: 35686/19997
+  sw19_259a/259b: 15655/49750
+  sw19_248a/248b: 25483/57807
+  controls with their own runs: sw14_119a/119b 1870.17, sw15_061b/061c 3833.84, sw15_078c/078d 586.55, sw15_090a/090b 1449.72, sw15_091a/091b 2011.47, sw18_140a/140b 2093.46, sw19_241a/241b 4230.11, sw21_215a/215b 13570.05
+decoy null: 999 draws, 282 distinct pairs, by family {'2001-2003': 556, '2005-2013': 114, '2014-2016': 224, '2017-2021': 105}
+  matched runs per decoy: median 9, max 4924
+  C1: median 2, 95% 7, 99% 9, max 12 -> a pair needs C1 >= 20 for p = .001
+  C2: median 2, max 10; decoys with C1 >= 20 0.0%, also C1 >= 3 x C2 0.0%
+  2001-2003: C1 median 2, max 12
+  2005-2013: C1 median 1, max 5
+  2014-2016: C1 median 3, max 9
+  2017-2021: C1 median 3, max 5
+planted shared stretches, 100 tries per length on decoy draws 0-99: declared clocks, offset error
+   30 s: declared 93%, C1 median 39; among declared |error| median 0.0001 s, within 0.1 s 100%
+   60 s: declared 96%, C1 median 85; among declared |error| median 0.0000 s, within 0.1 s 100%
+  120 s: declared 100%, C1 median 172; among declared |error| median 0.0000 s, within 0.1 s 100%
+  300 s: declared 96%, C1 median 428; among declared |error| median 0.0000 s, within 0.1 s 100%
