@@ -81,6 +81,12 @@ After minus before has p = .071, and that rule still says "unclear". Scored with
 - The cue needs a stretch of 12 clicks and a clean edge. When both lists pause together, or both go on, it says nothing.
 - It names the maker of a shared stretch. It does not recover when the other whale really began its dive.
 
+## A clock check on separate clicks
+
+In [a follow-up](short-clock.md), @sliday used 55 shorter matches on this pair to constrain clocks without the rhythm labels.
+The rhythm label agreed with arrival order for 40 of 45 stretches across the original continuous clock limits. Five remained uncertain.
+With twice the offset and drift limits, only 16 orders stayed clear. The check assumes a direct path from one of the wearers.
+
 ## What would settle it
 
 Sound from one close pair, 090 or 091 of April 2015. On the maker's own tag its clicks should be far louder and arrive from a fixed direction. Score the named stretches blind to the cue.

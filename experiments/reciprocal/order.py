@@ -151,6 +151,7 @@ def main(path):
         evaluate(x[use], y, labels, f"minimum-{n}")
     for wide, drop in [(1, False), (1, True), (2, False)]:
         envelope.witnesses(x, y, labels, blocks(y[:, 0]), fit, signed, wide, drop)
+    envelope.audit(x, y, labels, blocks(y[:, 0]))
     for shift in (-2400, -1800, -1200, -600, 600, 1200, 1800, 2400):
         lg, sm, drop = chains(a, b+shift)
         print("decoy", shift, len(lg), len(sm), drop)

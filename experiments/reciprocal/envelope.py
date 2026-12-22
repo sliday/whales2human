@@ -120,7 +120,32 @@ def witnesses(x, y, labels, groups, fit, signed, wide=1, drop=False):
                     worst[i] = row.min()
                     if worst[i] <= .02:
                         examples[i] = (k+1, *clocks[row.argmin()].tolist())
-    print("witness", wide, drop, "safe at centers", sum((worst > .02) & (labels != 0)),
+    print("witness", wide, drop, "without an adverse witness", sum((worst > .02) & (labels != 0)),
           "reverse", sum(worst < -.02), "common", common)
     for i in np.flatnonzero(worst <= .02):
         print("adverse", i+1, *examples[i], "signed ms", round(1000*worst[i], 4))
+
+
+def audit(x, y, labels, groups):
+    for index, offset, drift in [(41, -0.3363, -26.70), (43, -0.3672, -7.79)]:
+        def ranges(data, offset=offset, drift=drift):
+            return 1500*(data[:, 1]-offset-data[:, 0]*drift*1e-6)
+        dist = abs(ranges(x))
+        gap = abs(x[:, None, 0]-x[:, 0])
+        slack = dist+30+10*gap-np.maximum(x[:, 2], dist-30)[:, None]
+        if slack.min() < 0:
+            raise ValueError("infeasible witness")
+        print("example", index, "label", labels[index-1], "min slack m", slack.min(),
+              "signed m", ranges(y)[index-1])
+
+    # Union of outer bounds: drop any one retained short stretch, then refit.
+    result = []
+    for ix in groups:
+        rows = x[(x[:, 0] < y[ix[0], 0]-600) | (x[:, 0] > y[ix[-1], 0]+600)]
+        bounds = [cover(np.delete(rows, i, 0), y[ix], speed=10) for i in range(len(rows))]
+        lower = np.min([b[0] for b in bounds], axis=0)
+        upper = np.max([b[1] for b in bounds], axis=0)
+        votes = np.where(lower > .02, 1, np.where(upper < -.02, -1, 0))
+        result.extend("-" if not lab else "?" if not v else "+" if lab == v else "x"
+                      for lab, v in zip(labels[ix], votes))
+    print("joint with one removal", "".join(result), result.count("+"), result.count("x"))

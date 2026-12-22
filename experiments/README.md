@@ -37401,6 +37401,32 @@ Expect 1,766 measured outcomes, joint 37.112835 m, bias-only oracle 36.948730, 5
 
 Post-review scorer also prints 200 count-preserving cue-column shuffle controls (seed 1337001), positive median gain 2.572% at 5% cap (none reaches the 5% floor), median min cap 7.857%, and 1,751/1,766 cue minutes reused in history inputs. Original oracle calculations remain unchanged; this is not consistent record relabeling.
 
+## Short matches and clock error
+
+[Plan](reciprocal/plan.md) · [Scorer](reciprocal/order.py) · [Continuous bounds](reciprocal/envelope.py) · [Report](../theories/current/short-clock.md)
+
+Get `clall.txt` from “Related Files” in the [S429C supplement](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).
+Keep the file outside the repository. Use its original bytes. The scorer checks the input and the [#1338 source](click-maker/click_maker.py) against the plan.
+Run from the root with Python 3.12. We used 3.12.11.
+
+```sh
+D="$HOME/whales2human-inputs"
+python3.12 -m venv "$D/clock-env"
+P="$D/clock-env/bin/python"
+"$P" -m pip install numpy==2.4.6
+"$P" -IB experiments/reciprocal/test_order.py
+"$P" -IB experiments/reciprocal/order.py "$D/clall.txt" > "$D/clock-check.txt"
+grep -E '^(marks [0-9]|joint buffered|continuous|example|joint with|decoy)' "$D/clock-check.txt"
+```
+
+Expect 11 synthetic tests and 55 eligible short stretches. We had 42 agreements on the grid and 40 over continuous clocks.
+Read each string in chronological order across 50 long stretches. We use `+` for agreement, `x` for disagreement, `?` for ambiguity and `-` for no rhythm label.
+On `test` rows read the first long index, training count, number of clocks and codes for the block.
+Parentheses give the smallest and largest simultaneous sign counts without the margin.
+On `continuous` rows read speed limit (None for depth alone), allowed bad matches and clock multiplier, then codes, agreements and errors.
+On `adverse` rows read the long index, omitted short index (0 for none), offset in seconds, drift in seconds per second and margin in ms.
+The margin favors the rhythm label when positive. We give clock parameters and derived margins only. Keep the original clicks private.
+
 ## Click maker
 
 [Result](../theories/current/click-maker.md) · [Plan](click-maker/plan.md) · [Expected output](click-maker/output.txt).
