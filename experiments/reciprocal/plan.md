@@ -68,3 +68,23 @@ If no clock fits, show the smallest set of short stretches to remove at any cloc
 Use an exact cover of violated pairs, including each single failure as mandatory. Report any one optimal witness and keep the original verdict.
 Check the joint screen again using every matched click and its own depth in each eligible short stretch.
 Keep the same split by stretch medians, pivot and long scoring summaries. This tests whether separate medians distort range.
+
+## After the grid result, 22 December
+
+We saw 42 agreements and three abstentions with buffers, six agreements with speed alone and 36 with the looser limits.
+The nine shifts including zero gave 55 short matches at zero and at most two elsewhere.
+We used original matched indices, equivalent to nearest B at this precision. We now check the continuous clock rectangle and bad matches.
+
+1. For each buffered fit keep all offsets in [−1,1] and cover [−50,50] ppm with strips centered every 0.1 ppm, half-width h = 0.05 ppm.
+   At drift center p use a_i = delay_i − p t_i, with drift in seconds per second.
+   Each depth forbids the open interval centered at a_i of radius (depth_i − e)/c − h|t_i| − 1 ns if positive.
+   Keep the smallest and largest offsets covered by at most k forbidden intervals. Check k = 0, 1, 2 and 3.
+   This permits any k short stretches to be wrong. Ignore speed here for a conservative bound.
+2. With zero bad matches also enforce necessary speed constraints. Set w = (v|t_i−t_j| + 2e)/c + 1 ns.
+   Where |a_i−a_j| exceeds w + h|t_i−t_j|, require |a_i+a_j−2o| ≤ w + h|t_i+t_j|.
+   This follows from taking the smaller of the absolute sum and absolute difference as the difference of absolute magnitudes.
+   Repeat with a wider prior, offsets ±2 s and drift ±100 ppm, on the same matched sample.
+3. Enclose test delays with both offset extremes and ±(h|t| + 1 ns) per drift strip.
+   Count only signs beyond e on this outer set. Require an actual feasible grid witness for each fit.
+   Also repeat the original buffered grid with all 55 short matches available except those in the buffer or touching an outside edge click of any long stretch.
+   These are exploratory checks. Retain the grid result regardless.
