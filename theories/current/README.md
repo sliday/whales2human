@@ -6,6 +6,7 @@ For T01, check the [blinded inventory proposal](paired-data.md) before requestin
 
 | Track | What a new contributor could bring |
 | --- | --- |
+| [Two tags, one gap?](two-pauses.md) | On one whale both lists had a gap after 46/2,361 late clicks versus 12/7,075 on time. Check both waveforms for common omissions on a new date. |
 | [T-1512 · When silence in a tag table means silence](covered-calls.md) | In exchanges annotated on both tags, calls of a close whale that overlap the wearer's own are listed (30 of 30, 15 overlaps in four runs, starts within 0.4 s). Away from listed calls an empty table says nothing, at any depth: annotation is often missing. |
 | [T-1621 · Rest in step](asleep.md) | On two dates two whales began upright rests within 12 s of each other, 18 of 20 in step. The clock of the second date is not verified. A third pair did not, and the planned third whale did not rest. Listen to the seconds before the common starts. |
 | [T-1685 · Contrast or style between the calls of one clan](contrast.md) | Calls of one Pacific clan resemble each other more than chance (0.88 of the chance distance, p .0002). They are not spread out to be told apart. Repeat in another ocean. |

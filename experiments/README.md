@@ -2,6 +2,27 @@
 
 Run from the root of a clone with **Python 3.11 or newer**. We used Python 3.12.4. Keep source material outside the checkout. The commands below use the original researchers' files or small summaries of our own decisions. The [source ledger](../SOURCES.md) identifies which is which.
 
+## Two pauses
+
+[Evidence](../theories/current/two-pauses.md) · [Plan](two-pauses/plan.md).
+Save the original [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) file outside this checkout.
+Set INPUT to its directory. Use Python 3.11 or later with the standard library.
+
+```sh
+python3 -IB experiments/two-pauses/test_gaps.py
+python3 -IB experiments/two-pauses/gaps.py "$INPUT/clall.txt"
+```
+
+I used Python 3.12.11. The script checks the file digest.
+Expect nine tests, 6,056 unique matches and 46 versus 12 joint gaps.
+Expect the primary difference to span +1.7222 to +3.2188 points.
+The final block reports the exploratory checks.
+I checked the field assignment and the two release times by hand in [S164F](../SOURCES.md#s164f-double-deployments).
+
+Separate Codex agents recounted the primary and follow-up results from the source and plans.
+Integer arithmetic put late event 919 in the next pace bin at exactly 0.600 s.
+The reported bounds stayed the same. The script uses Python floats.
+
 ## Dive floor
 
 [T-1659](../theories/current/dive-floor.md) · [Plan](dive-floor-plan.md).
