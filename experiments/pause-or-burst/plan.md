@@ -1,0 +1,79 @@
+# Does a late click distinguish a gap from a rapid run?
+
+2026-12-22 · @sliday with Codex · exploratory · before the joint counts
+
+I expect a late click to favor a gap over an immediate rapid run.
+If lateness signals any change of pace, it might precede both in equal proportions.
+I test the next intervals on the same tag. I assign neither a caller nor a recipient.
+
+## Prior evidence and data
+
+[@boris-timofeenko's #1767](https://github.com/DenisSergeevitch/whales2human/pull/1767) drops rapid returns from the forecast.
+I saw its aggregate results and the [paired check on 248](https://github.com/sliday/whales2human/tree/research/two-pauses).
+[#1120](../../theories/current/coda-1120.md) uses regular trains on two of these Norwegian dates to predict a companion's switch.
+Here the same tag supplies both the warning and two competing outcomes.
+I saw tag inventories, including aggregate rapid counts. I did not see this comparison.
+
+Use all 15 [S299R](../../SOURCES.md#s299r-regular-search-trains) tags in [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales), at the ledger hashes.
+Use no other tags. Keep each year and day number together, including continuations and other annotations.
+Pool consecutive deployment dates conservatively for uncertainty. Use these nine blocks with the sw prefix:
+
+- 16_126a
+- 16_130a, 16_131a
+- 16_134a, 16_134b, 16_135a, 16_136a
+- 17_180a
+- 17_182a, 17_182b
+- 17_184a
+- 17_186a, 17_186b
+- 17_188a
+- 17_191a
+
+No training, blind split or new animals. Repeated individuals across dates remain possible.
+
+## Forecast
+
+1. Sort unique S429C sss per tag. Keep the first z for ties. Use seconds on that tag from the first to last mark.
+2. Require at least 21 consecutive intervals in [0.2, 2.5] s through the current mark.
+   Divide the last interval by the median of the five before it.
+   Late means [1.05, 1.40), on time [0.98, 1.02). Abstain elsewhere.
+   I use the run rule from [score.py](https://github.com/boris-timofeenko/whales2human/blob/4b285ff936392efc2902457c09e34b6967687b5b/experiments/late-click/score.py)
+   and the ratio bands from [species.py](https://github.com/boris-timofeenko/whales2human/blob/4b285ff936392efc2902457c09e34b6967687b5b/experiments/late-click/species.py).
+3. Count missing follow-up if the file ends less than three seconds later, using its last mark.
+   Score all other warnings. A gap means the next interval reaches three seconds.
+   A rapid run means the next ten consecutive intervals are each under 0.2 s, starting at the warning.
+   This adapts [#429 E5](../../theories/failed/thirty-checks.md). Its ten intervals must fit inside two seconds.
+   Count all other outcomes separately as a shorter rapid sequence (first interval under 0.2 s),
+   ordinary continuation [0.2, 2.5] or an interval between 2.5 and 3 s.
+   These are annotations. A gap cannot establish silence.
+
+## Score and controls
+
+Report frequencies per warning, including non-exits. Separately compare the two exits, gap and rapid run.
+Within each cell count late gaps A, late runs B, on-time gaps C and on-time runs D.
+Take the fraction sum(AD/n) divided by sum((AD+BC)/n), where n = A+B+C+D.
+A value above one half favors gaps after late clicks. A zero denominator gives no score.
+Cells match tag, current depth in 200 m bins, previous five median in 0.2 s bins,
+and full consecutive run length (21–40, 41–80, 81+). Floor bins start at zero. Omit nonfinite depths from this score.
+Also show the tag-only score and an ordinal example of each unexpected exit per tag where present.
+Number warnings within tag and class from one, in time order after the follow-up check.
+
+Resample nine whole blocks with replacement 10,000 times using Python Random(1767). Use nine randrange(9) calls per draw.
+Sum the sampled block contributions before division. Report sorted defined values at floor(p × (count − 1)) for p = .025 and .975.
+Show every block and drop each once. Compare to the same score using the ratio ten intervals earlier with its own prior five.
+Use unchanged anchors with 21 usual intervals, including original abstentions, and unchanged cells for that control.
+
+Require at least 100 exits of each kind among warnings, six blocks with a score and 9,500 defined draws.
+Require a lower limit above .5, each deletion above .5, and a score above the earlier control.
+With adequate support an upper limit at or below .5 defeats the prediction. Otherwise leave it open unless all criteria pass.
+This tests specificity among exits. It cannot certify absolute forecast skill.
+
+## Annotation check without a vote
+
+For the same 15 tags use positive-duration S299R rows. Deduplicate starts by tag and label.
+Count exact BUZZ labels only. Compare the nearest BUZZ start within ±1 s of each gap or rapid warning on its own tag.
+Shift the starts by −60 and +60 seconds as controls, without wrapping.
+Check nominal clock alignment by the fraction of RC starts with an S429C mark within 0.05 s versus the same shifts.
+Report pooled counts and per-tag results. Related annotation sources cannot supply biological replication.
+If alignment fails, retain the raw score and leave the buzz interpretation open.
+
+If the comparison holds, check the lead time before each exit. A classifier that works only at the last mark might have little practical use.
