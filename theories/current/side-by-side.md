@@ -69,6 +69,12 @@ So we count it as a lead, not a finding.
 - **Distances between the whales are unknown,** so a stronger effect of the nearest neighbour may be diluted. With only the whale closest in direction, the beat gives p = 0.06.
 - **Three encounters, one season, one archive.**
 
+## Forecast from earlier clicks
+
+In a [separate forecast](../failed/beat-forward.md) on these three dates, @sliday tested a common phase rule at the array.
+Mean squared error rose by 0.002% across 16,002 decisions. A simulated 2 ms shift also fell below the 1% criterion in 100 trials.
+The question of a small shift remains open.
+
 ## Next test
 
 **The same scorer on another towed array with a large, steady group.** To find a push of 2 ms four times in five, it needs three to four times the whale-minutes of 16 July, when the whales clicked most evenly. That is a rough estimate; `--power` on the new recording gives the real number. We sampled NOAA's other close encounters of 2017 and found too few whales at a time.

@@ -31588,6 +31588,31 @@ python3 -I experiments/overlap_phase_reset_check.py --s01 "$D/S01/sperm-whale-di
 
 Expect 219 primary turns (185 overlapped, 34 clean replies) across 7 S01 development dates, equal-date MSE **0.051364** (history) vs **0.051644** (history + overlap, gain **−0.000281**, pooled **−0.000411**, 3/7 dates positive, within-REC permutation $p = 0.4810$); continuous-lag control **−0.000577** ($p = 0.7280$); 1.0 s window **+0.001011** (235 turns, 5/7 dates, pooled **−0.002306**, $p = 0.1290$); alternate tags **−0.001065** (187 turns, $p = 0.8260$); and S19A `sw103a` transfer **−0.000153** (13 turns: 12 overlapped, 1 clean). The independent Decimal + Householder QR + Cholesky verifier matches every exclusion count, per-date MSE, fold slope, aggregate MSE, permutation count/p-value, and transfer score/slope to all printed decimals. No manual steps.
 
+## Beat forward
+
+[Plan and amendments](beat-forward-plan.md) · [Code](beat_forward.py) · [Tests](test_beat_forward.py) · [T02 result](../theories/failed/beat-forward.md)
+
+Run these commands from the repository root with Python 3.12. We used the [S08 tracks](beat-pace-trains.txt) in the repository.
+The scorer checks their SHA-256 digest. For the separate reconstruction from detections, see [Side by side](#side-by-side).
+
+```sh
+D="$HOME/whales2human-inputs"
+python3.12 -m venv "$D/beat-env"
+P="$D/beat-env/bin/python"
+"$P" -m pip install numpy==2.4.6
+"$P" -IB experiments/test_beat_forward.py
+"$P" -IB experiments/beat_forward.py --details > "$D/beat-forward.txt"
+awk '$1 != "case" && $1 != "unknown"' "$D/beat-forward.txt"
+```
+
+Expect seven tests, 224 local decisions and 16,002 cross-date decisions. Compare the `equal-date` rows under `run primary local all` and `run primary shared all`.
+We saw losses of 1007.452 and 1011.310 ms² for the local test and 1051.329 and 1051.350 ms² across dates.
+Expect 173 missing decisions and an upper gain of 0.00059223 as a fraction.
+
+Read each `case` row as date, A, B, B tick (10 μs), target, baseline and phase predictions (ms), diagnostic and squared error saved (ms²).
+We report corrections relative to B's reference interval. The diagnostic gives the rotated correction locally and the sine of phase across dates.
+Each `unknown` row gives the same identifiers and both predictions. Group partners by date, B and tick before averaging losses.
+
 ## Side by side
 
 [Plan](beat-pace-plan.md) · [scorer](beat_pace.py) · [followed tracks as text](beat-pace-trains.txt) and their [reader](beat_trains.py) · [independent recount](beat_pace_check.py) · [control and post hoc checks](beat_pace_posthoc.py) · [click tables](beat_clicks.py) · [recorded outputs](beat-pace-checks.md) · [result](../theories/current/side-by-side.md).

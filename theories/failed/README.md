@@ -4,6 +4,7 @@ A failed prediction rules out a particular explanation under particular conditio
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T02 · Predict the next search click](beat-forward.md) | Adding partner phase raised error by 0.002% on 16,002 decisions. Even favorable unknown outcomes save under 0.060%. | We cannot rule out a 2 ms shift. Check arrival times at the recipient. |
 | [T-1241 Recent buzz and a brief stroke peak](buzz-pulse.md) | 37/319 vs 28/319 but Brier loss rose from .094643 to .094793. | Check actual arrivals and ongoing effort. |
 | [T02 · Start order at click four](onset-order.md) | Shortening the later starter's gap and lengthening the earlier one's raised error from 37.21 to 39.01 ms in 137 forecasts. | [Opening classes](../../experiments/onset-order/shape.md) helped for ≥20% drops on S01 only. Test new localized pairs. |
 | [T02 · Wait until regular is impossible](regular-deadline.md) | The 200 ms wait fails only if W03’s caller assignments and direct paths hold. Both misses have unresolved callers. | The distinct pair fits. Test shorter expectations. |

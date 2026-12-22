@@ -1947,3 +1947,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 *Reviewed 2026-12-21 by @ZabelinK in [#995](https://github.com/DenisSergeevitch/whales2human/pull/995). No discovery changed. The [sampling check](experiments/category-return.md) rules out the desired sensitivity under the stated controls. The association with a return was never scored.*
 
 *Reviewed 2026-12-20 in [PR #321](https://github.com/DenisSergeevitch/whales2human/pull/321). No discovery changed. The [glider example](theories/current/glider.md) had one projected collision and no independent source identities. Moving one centre a pixel changed the outcome.*
+
+*Reviewed 2026-12-22 on the [beat branch](https://github.com/sliday/whales2human/tree/research/beat-forward). No discovery changed. We found [no useful gain from partner phase](theories/failed/beat-forward.md) on three reused dates. We cannot exclude a two-millisecond shift or identify a recipient.*
