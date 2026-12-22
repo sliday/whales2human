@@ -92,3 +92,31 @@ The extraction uses the integer seconds of the filenames. The rows have no subse
 Repeat the main score with October minutes 40–43, 220–223 and 226–228 removed (zero-based).
 These cover the three irregular steps and neighboring minutes.
 Do not infer continuous audio or an online detector. Filtering and detection can use later samples.
+
+## A different prediction after the support check
+
+The local model had just 84, 97 and 43 distinct test decisions.
+We saw the published results, the first scores from the independent calculation and the selection counts.
+We must abstain on the pair-specific prediction. We will not tune its thresholds.
+
+Instead ask whether a **common function of phase at the array** can improve timing on a different date.
+Different path delays could cancel a real effect, so this question is narrower than whether whales affect each other.
+Use all eligible decisions throughout each date, including the first halves, without requiring a pair-specific fit.
+Use the earlier track certificate on both tracks and all other original phase screens.
+Keep the same capped target and give each B decision one vote split over qualifying A tracks.
+List unknown targets separately. The date split groups all tracks and microphones.
+
+- Train a weighted least squares model on two dates and predict the third. Weight the two training dates equally.
+  Include a constant, B's and A's five-gap median intervals in seconds and B's latest three intervals minus B's median, each capped at ±50 ms.
+  This captures the previous click's prediction advantage and shared pace. Add cosine and sine of the current extrapolated phase and refit.
+  Repeat for all three choices of held date. Predict the same bounded residual y as before.
+- Score the reduction in mean squared loss relative to this fitted history model.
+  Keep the original 1%, 1,000 distinct decisions per date, all-date improvement and both displaced comparison requirements.
+  Repeat with the strict timing and direction screen and after excluding the October clock breaks, including from training.
+  Report losses, individual errors, date omissions and the largest minute's contribution.
+- For an optimistic check allow a separate intercept, amplitude and phase offset on each held date.
+  Fit to the history model's held errors on that date. Bound how much adding those three terms could improve that forecast on those decisions.
+  Also report the phase-only ceiling without the intercept. Label both as in-sample diagnostics.
+- Repeat synthetic checks with one common angle across all tracks and dates per draw for 2 and 5 ms, 100 angles with seed 20261222.
+  Refit both models on their training dates. These are observability checks conditional on the extracted phase, not simulations of the audio or propagation.
+  Check results with a second implementation. All results remain exploratory on the three previously studied encounters.
