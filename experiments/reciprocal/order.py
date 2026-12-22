@@ -145,6 +145,12 @@ def main(path):
     print("edge exclusions", len(clean)-sum(clean))
     evaluate(x[clean], y, labels, "edges")
     envelope.checks(x, y, labels, blocks(y[:, 0]))
+    for n in (6, 7):
+        use = [len(g) >= n for g in short]
+        print("minimum", n, "retained", sum(use))
+        evaluate(x[use], y, labels, f"minimum-{n}")
+    for wide, drop in [(1, False), (1, True), (2, False)]:
+        envelope.witnesses(x, y, labels, blocks(y[:, 0]), fit, signed, wide, drop)
     for shift in (-2400, -1800, -1200, -600, 600, 1200, 1800, 2400):
         lg, sm, drop = chains(a, b+shift)
         print("decoy", shift, len(lg), len(sm), drop)

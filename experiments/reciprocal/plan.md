@@ -102,3 +102,10 @@ Repeat with one short stretch removed at a time and with both prior limits doubl
 Count adverse signs below −20 ms separately from ambiguous margins at or below +20 ms.
 The most adverse clock and removal may differ between targets. Also look for one common adverse clock on the unbuffered sample.
 Repeat the buffered grid without five-click matches, then without five- or six-click matches, because all shifted matches had at most six clicks.
+
+## Final audit of witness clocks
+
+We found admissible alternatives for five long orders and eight if one short match could be wrong.
+Apply the continuous joint bound separately after removing each possible short stretch from each buffered fit. Take the union before scoring.
+For an independent check use the two interior clocks found by a separate vertex calculation, (o, p in ppm) = (−0.3363, −26.70) and (−0.3672, −7.79).
+Check every ordered constraint on all 55 short stretches and print the signed range equivalents for long numbers 41 and 43 respectively.

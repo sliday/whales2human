@@ -59,3 +59,68 @@ def checks(x, y, labels, groups):
             result.extend("-" if not lab else "?" if not v else "+" if lab == v else "x"
                           for lab, v in zip(labels[ix], votes))
         print("continuous", speed, k, wide, "".join(result), result.count("+"), result.count("x"))
+
+
+def at_centers(x, drifts, wide):
+    """Solve at fixed drifts. Propagate depth floors to every observation before excluding offsets."""
+    t, d, z = x.T
+    dt = np.abs(t[:, None]-t)
+    a = d-drifts[:, None]*t
+    lo = np.full(len(drifts), -float(wide))
+    hi = -lo
+    i, j = np.triu_indices(len(t), 1)
+    w = (10*dt[i, j]+60)/1500
+    relevant = np.abs(d[i]-d[j])+wide*50e-6*dt[i, j] > w
+    for u, v, limit in zip(i[relevant], j[relevant], w[relevant]):
+        force = abs(a[:, u]-a[:, v]) > limit
+        total = a[force, u]+a[force, v]
+        lo[force] = np.maximum(lo[force], (total-limit)/2)
+        hi[force] = np.minimum(hi[force], (total+limit)/2)
+    radius = ((z-10*dt).max(1)-30)/1500
+    use = radius > 0
+    s, e = a[:, use]-radius[use], a[:, use]+radius[use]
+    low = leftmost(s, e, lo, 0)
+    high = -leftmost(-e, -s, -hi, 0)
+    ok = low <= high
+    low, high, p = low[ok], high[ok], drifts[ok]
+    delta = np.minimum(1e-9, (high-low)/2)
+    offsets = np.r_[low+delta, high-delta]
+    return np.column_stack((offsets, np.tile(p, 2)))
+
+
+def witnesses(x, y, labels, groups, fit, signed, wide=1, drop=False):
+    """One clock can defeat a sign guarantee. Its lag need not explain other label disagreements."""
+    p = np.arange(-500*wide, 500*wide+1)*1e-7
+    worst = np.full(len(y), np.inf)
+    seen, examples = {}, {}
+    common = (0, None)
+    for k in range(-1, len(x)) if drop else [-1]:
+        retain = np.arange(len(x)) != k
+        for ix in [np.arange(len(y)), *groups]:
+            full = len(ix) == len(y)
+            keep = retain if full else retain & ((x[:, 0] < y[ix[0], 0]-600) | (x[:, 0] > y[ix[-1], 0]+600))
+            if k >= 0 and not full and y[ix[0], 0]-600 <= x[k, 0] <= y[ix[-1], 0]+600:
+                continue
+            key = keep.tobytes()
+            if key not in seen:
+                candidates = at_centers(x[keep], p, wide)
+                valid = fit(x[keep], 30, 10, candidates)
+                if not len(valid):
+                    raise ValueError("no witnesses")
+                seen[key] = valid
+            clocks = seen[key]
+            margin = signed(y[ix], clocks)*labels[ix, None]/1500
+            if full:
+                n = (margin < -.02).sum(0)
+                if n.max() > common[0]:
+                    common = (int(n.max()), (k+1, *clocks[n.argmax()].tolist()))
+                continue
+            for i, row in zip(ix, margin):
+                if labels[i] and row.min() < worst[i]:
+                    worst[i] = row.min()
+                    if worst[i] <= .02:
+                        examples[i] = (k+1, *clocks[row.argmin()].tolist())
+    print("witness", wide, drop, "safe at centers", sum((worst > .02) & (labels != 0)),
+          "reverse", sum(worst < -.02), "common", common)
+    for i in np.flatnonzero(worst <= .02):
+        print("adverse", i+1, *examples[i], "signed ms", round(1000*worst[i], 4))
