@@ -90,3 +90,30 @@ I will report three checks without changing the decision.
   Keep the original warning set. Report the retained runs and the score.
 
 Use Python floating-point seconds, with differences on the original clock. Treat timestamps as given without rounding.
+
+## Exploratory follow-up on 2026-12-22 after the first result
+
+The initial result stays open. I saw 23 direct rapid runs after the two warning classes.
+The ten-back control retained 479. That discrepancy suggested selection by the final interval.
+I will account for all exits in the original history and follow-up window.
+The trigger, raw outcomes and matching cells stay fixed. These checks use the same observations.
+
+1. Tabulate the latest ratio for every eligible click, including abstentions.
+   Use [0, .6), [.6, .95), [.95, .98), [.98, 1.02), [1.02, 1.05), [1.05, 1.40), [1.40, infinity).
+   Report the number of rapid runs and gaps, and the number of each near BUZZ by the existing rule.
+   Count how many of the 479 earlier-control runs survive the last warning screen.
+2. As a diagnostic, predict a rapid run for a final interval shorter than the previous five median.
+   Otherwise predict a gap. This forced choice assumes one of the two exits.
+   Give both class recalls, their mean and actual exit rates over all eligible marks on either side.
+   Apply the same rule one and ten intervals earlier, on the same opportunities.
+   Repeat with the strict rapid definition and separately with only rapid runs near BUZZ and gaps away from BUZZ.
+   Repeat with ten-back ratios in place of current for those checks too.
+3. For each block give the same forced choice and compare the latest and ten-back means.
+   Use the same block draws as before on pooled counts to bound the difference of the means.
+   If a class is absent, skip that draw. Also report each single-block deletion.
+   A lower bound at or below zero leaves the direction unresolved.
+   A positive result can describe exit timing only. Rapid clicks can mark a transition in progress.
+
+The first run shifted the S429C marks for the RC clock check.
+This reversed its two decoy columns (1,292 then 1,317). I will shift the S299R starts for both labels.
+No warning score uses either column.
