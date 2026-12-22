@@ -77,3 +77,16 @@ Report pooled counts and per-tag results. Related annotation sources cannot supp
 If alignment fails, retain the raw score and leave the buzz interpretation open.
 
 If the comparison holds, check the lead time before each exit. A classifier that works only at the last mark might have little practical use.
+
+## Additional diagnostics on 2026-12-22 before I saw the scores
+
+I will report three checks without changing the decision.
+
+- Repeat the ten-back control at one interval back. Keep the same endpoint and cells.
+  This looks back from eligible clicks. It cannot establish an advance forecast.
+- Add a depth trend to the primary cells. Use current z minus z ten intervals earlier, divided by elapsed seconds.
+  Split below −0.5 m/s, above +0.5 m/s and the inclusive middle. Omit nonfinite values.
+- Repeat the primary score with all ten rapid intervals below 0.1 s, as in [#1387](../../theories/failed/good-hunt.md).
+  Keep the original warning set. Report the retained runs and the score.
+
+Use Python floating-point seconds, with differences on the original clock. Treat timestamps as given without rounding.
