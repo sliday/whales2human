@@ -85,6 +85,8 @@ def histories(tracks, cutoffs):
         ix = i[good]
         rows.append(History(t[ix], np.full(len(ix), tr.name), median[ok][good], past[ix-12],
                             way[good], np.append(t, -1)[ix+1]))
+    if not rows:
+        raise ValueError('No track has 18 earlier clicks')
     full = [np.concatenate(v) for v in zip(*rows)]
     order = np.argsort(full[0], kind="stable")
     return History(*(v[order] for v in full)), cuts
@@ -143,11 +145,13 @@ def prepare(tracks, move=0, strict=False, certified=False):
             j, phase, med = phase_rows(a, b, move, strict, cutoffs[a.name], cuts)
             if len(j):
                 pairs.append(np.column_stack((j, np.full(len(j), a.name), phase, med)))
-    return Data(b, raw, cuts, np.concatenate(pairs))
+    return Data(b, raw, cuts, np.concatenate(pairs) if pairs else np.empty((0, 4)))
 
 
 def local(data):
     b, raw, cuts, pairs = data
+    if not len(pairs):
+        return np.empty((0, 9))
     ix = pairs[:, 0].astype(int)
     keys = np.column_stack((pairs[:, 1], b.track[ix], b.t[ix]//MINUTE))
     order = np.lexsort(keys.T[::-1])
@@ -168,7 +172,7 @@ def local(data):
             y = np.clip(raw[k[train]], -50, 50)
             pred, quad, z = correct(pairs[indices[train], 2], y, pairs[rows, 2])
             output.append(np.column_stack((ix[rows], pairs[rows, 1], np.full(len(rows), group), pred, quad, z)))
-    return np.concatenate(output)
+    return np.concatenate(output) if output else np.empty((0, 9))
 
 
 class Sample(NamedTuple):
@@ -216,12 +220,13 @@ def fit(x, y, weight):
     return np.linalg.lstsq(x*scale[:, None], y*scale[:, None], rcond=None)[0]
 
 
-def held_predictions(samples, day):
+def held_predictions(samples, day, z=None):
     train = [s for d, s in samples.items() if d != day]
     x = np.concatenate([s.x[:, 2:] for s in train])
     y = np.concatenate([np.column_stack((s.target, s.x[:, -2:])) for s in train])
     weight = np.concatenate([s.weights for s in train])
-    z = samples[day].x[:, 2:]
+    if z is None:
+        z = samples[day].x[:, 2:]
     return z[:, :-2] @ fit(x[:, :-2], y, weight), z @ fit(x, y, weight)
 
 
@@ -283,12 +288,79 @@ def score(samples, shared=False, details=False, plant=False):
         print("without", day, 1-other[1]/other[0])
     gram, cross, separate = map(sum, zip(*calibration))
     print("ceiling common, separate", cross @ np.linalg.pinv(gram) @ cross/total[0], separate/total[0])
-    for v, day, minute in (min(contributions), max(contributions)):
-        print("minute contribution", day, minute, v/total[0])
+    if contributions:
+        for v, day, minute in (min(contributions), max(contributions)):
+            print("minute contribution", day, minute, v/total[0])
     for amplitude, trials in injected.items():
         b, m = np.sum(trials, axis=0)
         gain = 1-m/b
         print("planted", amplitude, np.median(gain), "passing", sum(gain >= .01), "of", len(gain))
+
+
+def envelope(constant, linear, square):
+    """Extreme fractional gains. Each missing decision has one target across all A choices."""
+    def root(best):
+        # Known baseline loss alone lower-bounds the denominator.
+        worst = constant[1]+sum(2500*linear[:, 2]+50*abs(linear[:, 1])+square[:, 1])
+        lo, hi = -worst/constant[0], 1.
+        for _ in range(60):
+            g = (lo+hi)/2
+            fixed = constant[1] - (1-g)*constant[0]
+            slope = linear[:, 1] - (1-g)*linear[:, 0]
+            intercept = square[:, 1] - (1-g)*square[:, 0]
+            # Columns are weighted coefficients of (y - prediction)^2.
+            curve = g*linear[:, 2]
+            lower = 2500*curve - 50*abs(slope)
+            upper = 2500*curve + 50*abs(slope)
+            values = lower if best else upper
+            if (best and g > 0) or (not best and g < 0):
+                interior = abs(slope) < 100*abs(curve)
+                values[interior] = -slope[interior]**2 / (4*curve[interior])
+            if fixed + (intercept+values).sum() <= 0:
+                lo = g
+            else:
+                hi = g
+        return (lo+hi)/2
+    return root(False), root(True)
+
+
+def diagnostics(inputs, samples, details):
+    constant = np.zeros(2)
+    linear, square = [], []
+    upper = np.zeros(2)
+    reference = 0.
+    for day, s in samples.items():
+        data = inputs[day]
+        b, pairs = data.history, data.pairs
+        i = pairs[:, 0].astype(int)
+        ix, order, count = np.unique(i, return_inverse=True, return_counts=True)
+        weights = 1/(len(ix)*count[order])
+        missing = b.target[i] < 0
+        base, full = held_predictions(samples, day, shared_features(data)[:, 2:])
+        pred = np.column_stack((base[:, 0], full[:, 0]))
+        y = np.clip(data.raw[i[~missing]], -50, 50)
+        constant += np.sum(weights[~missing, None]*(y[:, None]-pred[~missing])**2, axis=0)
+        for k in np.unique(order[missing]):
+            at = order == k
+            linear.append([*(-2*weights[at] @ pred[at]), float(weights[at].sum())])
+            square.append(weights[at] @ (pred[at]**2))
+            if details:
+                for j in np.flatnonzero(at):
+                    print("unknown", day, int(pairs[j, 1]), b.track[i[j]], b.t[i[j]], *pred[j])
+        residual = y - pred[~missing, 0]
+        reference += s.weights @ residual**2
+        # Recover exact elapsed ticks to avoid rounding across a phase boundary.
+        med = pairs[~missing, 3].astype(int)
+        age = np.rint(pairs[~missing, 2]*med/(2*np.pi)).astype(int)
+        for j, bins in enumerate((8, 16)):
+            cells = (age % med)*bins//med
+            sums = np.bincount(cells, weights=s.weights*residual)
+            mass = np.bincount(cells, weights=s.weights)
+            fitted = sums[cells]/mass[cells]
+            upper[j] += s.weights @ fitted**2
+            print("bin ceiling", day, bins, (s.weights @ fitted**2)/(s.weights @ residual**2))
+    print("binned by date", *(upper/reference))
+    print("missing", len(linear), "gain range", *envelope(constant, np.array(linear), np.array(square)))
 
 
 def main(details):
@@ -310,8 +382,13 @@ def main(details):
                     sets = {d: sample(d, t, decisions[d], clock) for d, t in inputs.items()}
                     for d, t in inputs.items():
                         print("coverage", d, dict(t.cuts))
+                    if any(not len(t.target) for t in sets.values()):
+                        print("no comparison on at least one date")
+                        continue
                     full = initial and not clock and method != "certified"
                     score(sets, shared, details and full, full)
+                    if full and shared:
+                        diagnostics(inputs, sets, details)
 
 
 if __name__ == "__main__":
