@@ -1,0 +1,70 @@
+# T02 · Can the beat predict the next search click?
+
+22 December 2026 · @sliday with Codex · exploratory
+
+We know the full results of [#1171](../theories/current/side-by-side.md) by @lemonleks.
+The estimated shift was about two milliseconds. One September minute supplied over a third of the excess.
+We have not yet scored the forward comparison. The earlier team measured phase between two clicks of A.
+We ask whether we can use past clicks of A to improve the next interval on B beyond B's recent pace.
+Shared activity, misassignment, echoes and a short run of drifting pace could produce apparent alignment.
+
+## Data and clock audit
+
+Use only the [derived tracks](beat-pace-trains.txt) at `8f13f38fc`, SHA-256 `50112dd9cdfe65a34aca2519bd30174d4cd60285252052bb7b546ee0b44fc398`.
+Use the frozen [S08 inventory](beat-clicks.md5) and [track description](beat-pace-plan.md). Do not combine other views.
+Each row below covers all retained directions on the same NOAA array, including any earlier uses by F01, #55, #74, #433 and #1090.
+
+| UTC start | Detection | Minutes | Split within each minute |
+| --- | --- | ---: | --- |
+| 2017-07-16 03:30 | 53 | 117 | fit first 30 s, score next 30 s |
+| 2017-09-18 19:06 | 287 and 291 | 270 | same |
+| 2017-10-28 17:38 | 264 and 266 | 277 | same |
+| 2017-07-31 23:08 | 121 and 123 | 235 | development in #1171, absent here |
+
+No untouched encounter. Keep each date intact for uncertainty. Tracks are local directions on a 50 kHz array, not tags or known individuals.
+The tracker used intersensor delay and dropped short tracks. It can miss clicks, split or merge sources.
+Use integer 10 μs ticks and the last completed ten-second bin for direction, never the current bin.
+We cannot check direct paths, masking, filter delay, receiver distance or the time at B from these summaries.
+Array arrival order cannot establish arrival at a whale. Claim only a forecast on anonymous tracks, conditional on extraction.
+
+## Decisions and exclusions
+
+- Use fixed 60 s periods from each file origin. At a retained B click, predict the next retained B interval.
+  At that instant require 18 or more clicks so far on both tracks and all five latest completed intervals on each track within 25% of their own median.
+  Require each median in [0.3, 2] s. Use inclusive bounds throughout unless stated otherwise.
+- On A use the most recent click at or before B. Require its age from 15 ms to 1.25 times A's median.
+  Require separate track IDs. Both directions must exist in the preceding completed bin and differ by at least 0.5 ms.
+  Exclude possible copies if at least ten of the last twelve corresponding intervals differ by at most 1.5 ms, aligned at the two latest clicks.
+  Record missing next B clicks as unknown. Do not select by the future phase, direction, length or later activity.
+- Predict B's interval by the average of its most recent interval and its five-interval median.
+  Let y be the observed interval minus this forecast in ms, capped to [−50, 50] for loss and calibration.
+  Thus we test short timing corrections. Count capped errors and report uncapped absolute error separately.
+- Phase is 2π times A's age divided by its median. Put cosine and sine in X.
+  Fit one model per ordered pair per minute. Require 12 qualifying first-half decisions with targets strictly before the midpoint.
+  Center both columns on the fit means. Fit w = (X′X + 20 I)⁻¹ X′y.
+  In the second half use the same centers and predict correction Xw. Keep all qualifying decisions, even if a target lies outside the minute.
+  Do not fit on the test half. Check that withholding later clicks leaves earlier predictions unchanged.
+
+## Comparison
+
+For each B decision average squared losses across qualifying A forecasts, then average decisions within dates and give dates equal weight.
+Compare with zero correction. Gain = 1 minus the ratio of these two mean losses.
+Report partner counts, shared targets, ties, misses, date deletion and the largest single minute's contribution.
+Call the timing forecast useful here only with at least 1% gain, improvement on all three dates and a win over both displaced comparisons.
+Require at least 1,000 distinct scored B decisions on each date. Otherwise abstain for support.
+Retire this forecast if it loses overall or even the best global scale and phase rotation cannot reach 1%. Other results are inconclusive.
+
+Challenge the rule without changing the primary score.
+
+1. Compute an optimistic ceiling. Allow a common rescaling and rotation chosen on the test outcomes.
+   Project y on the correction and its quadrature (rotate w by 90 degrees), with the same weights and no intercept.
+   Also allow separate coefficients per date. These are diagnostic upper bounds for this family only.
+2. Repeat with all A times moved by +120 s and −120 s, including their direction bins, within the same recording.
+   Rebuild both halves and retain the ID exclusion. These controls can change coverage and do not estimate a causal effect.
+3. Repeat with a minimum 100 ms A age and 1 ms direction difference together. Also check the last B interval and the median alone as references.
+4. Plant a coherent 2 ms and 5 ms cosine in the capped residual on both halves of each qualifying pair.
+   Add after capping without changing tracks. Use 100 independent uniform phase draws per pair-minute with NumPy seed 20261222.
+   Report the median gain and fraction above 1%. These artificial targets are local to each pair. They measure sensitivity only.
+
+Use Python 3.12 and NumPy. Run `python3 -IB experiments/beat_forward.py --details` to print the decisions, errors and summary.
+Rebuild the primary selection and scores independently. Record differences and preserve failures.
