@@ -59,3 +59,12 @@ Otherwise retire this calibration as insufficient if it fails these requirements
 Report how many training blocks (same 600 s rule on short medians) matter by dropping each from the unbuffered fit.
 Do not declare a caller, a listener reaction or an independent replication. This tests clock information, not a live forecast.
 Reconstruct matches and scores independently. Run Python 3.12 with NumPy 2.4.6 via `python3 -IB experiments/reciprocal/order.py /path/to/clall.txt`.
+
+## Pre-score challenges, 22 December
+
+For the unbuffered fit decompose the screen into single and two-stretch constraints to localize any contradiction.
+Number short stretches by median time, breaking ties in creation order, from one. Do likewise for long stretches.
+If no clock fits, show the smallest set of short stretches to remove at any clock.
+Use an exact cover of violated pairs, including each single failure as mandatory. Report any one optimal witness and keep the original verdict.
+Check the joint screen again using every matched click and its own depth in each eligible short stretch.
+Keep the same split by stretch medians, pivot and long scoring summaries. This tests whether separate medians distort range.
