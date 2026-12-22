@@ -1,0 +1,61 @@
+# T02 · Can discarded clicks recover arrival order?
+
+22 December 2026 · @sliday with Codex · exploratory · Norway, one reused pair
+
+We share sw19_241a/b on 29 August 2019 with [#1338](../../theories/current/click-maker.md) and [the clock audit](https://github.com/abarsegov/whales2human/blob/6c39fee63e892bba776b8ea2b920fa7096e38db5/experiments/maker-range.md).
+They used the long matches themselves. If the short matches alone constrain clocks that agree on the longer ones, fitting to the same arrivals cannot explain that agreement.
+We know the published 45/45 best fit, 41–45 with joint constraints and 18–45 under looser constraints.
+We know [#507](../../theories/failed/shared-span.md) and [#1349](../../theories/failed/range-and-step.md). We have not scored this split.
+
+## Input and matches
+
+Use [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) clall.txt, SHA-256 266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2.
+Keep all rows of these two tags from file start. Sort unique sss per tag and keep the first z at ties.
+Use tag A seconds. Add 4230 seconds to tag B from #505. Keep all views together as one spent encounter including S160W. No reserved data.
+Follow [the published code](../click-maker/click_maker.py) at 87a5b4d13. Its SHA-256 is 1ff333b88ec549818d28f7851844977b204e38efd28d469a57858a02b2a2760c.
+
+- Match every five consecutive clicks on A to every consecutive five on B whose first time lies in [A−3, A+3) seconds.
+  Require each A gap above 0.2 s and every corresponding gap difference strictly below 0.002 s in magnitude.
+  Keep all five (A time, B minus A) pairs per match. Sort unique pairs lexicographically.
+- Attach each pair to the most recently created compatible stretch, or start a new one.
+  Compare to its last pair. Require elapsed A time at most 60 s and absolute delay change strictly below 0.020 s.
+- Test on stretches with at least 12 pairs. Calibrate only on stretches with 5–11 pairs.
+  Drop any short stretch sharing any matched click on either tag with any long stretch. Recover the nearest B index from time plus delay.
+  For each stretch use the separate medians of A times and delays. Use the median absolute depth difference at the matched marks, ignoring NaNs.
+  Abort on a missing summary. Do not treat unlisted clicks as silence.
+- Rebuild everything with B shifted an extra ±600, ±1200, ±1800 and ±2400 s. Compare the count of eligible short stretches to each decoy.
+  These shifts preserve within-train pace. They cannot exclude a third whale.
+
+## Clock and speaker
+
+Take the midpoint of the earliest and latest long median times, including unnamed stretches. Keep it fixed.
+At time t seconds relative to that midpoint, let r = median delay − o − p t / 1,000,000.
+Try offsets o = −1 to +1 s every 0.010 s and drifts p = −50 to +50 ppm by 1, inclusive.
+Use the full product as reference. No outcome enters the clock screens.
+
+Take sound speed c = 1500 m/s. Assume a direct path from one wearer and a range within e = 30 m of c|r|.
+This is the 20 ms scenario of #1349. Assume range changes by at most v = 10 m/s as in the clock audit.
+These are conditional assumptions, not measured limits. At each short stretch i require range in [L_i, U_i],
+where L_i = max(depth difference, c|r_i| − e) and U_i = c|r_i| + e.
+Require L_i ≤ U_j + v|t_i−t_j| for every ordered pair, including i = j. Allow 1e-7 m for rounding.
+This is sufficient for a scalar range path. Take the maximum of all lower limits extended down at rate v.
+Compare depth alone (i = j), speed alone (zero depths), and the loose joint screen at e = 100 m and v = 20 m/s.
+
+On long stretches recover the #1338 cue. On each tag compare the gap just before the first matched click to the median of the next three gaps.
+At the last click compare the following gap to the previous three. Use absolute natural log ratios.
+An edge votes for the tag below 0.1 if the other exceeds 0.2. Skip incomplete edges.
+Keep a label only with at least one vote and no conflict. A positive r predicts A first. A negative r predicts B first.
+For each named stretch require the same sign on every surviving clock with c|r| strictly above e, else abstain.
+Count correct, wrong and unresolved. Also report the minimum and maximum simultaneous sign agreements over individual clocks without this margin. Count ties as misses.
+
+## Decision and challenges
+
+Group all long stretches in time order, starting a new block after a gap strictly over 600 s.
+For each block remove short medians within the closed interval from 600 s before its first median to 600 s after its last.
+Refit from scratch and predict that block only. This is the primary score. Also report the unbuffered fit and the full reference grid.
+Require at least 23 of the 45 labels resolved correctly, no errors and more resolutions than the full grid.
+Require more short stretches than in any shifted comparison. An empty fit defeats the assumed model. Count its predictions as unknown.
+Otherwise retire this calibration as insufficient if it fails these requirements. Report each block. Check stability with the loose assumptions.
+Report how many training blocks (same 600 s rule on short medians) matter by dropping each from the unbuffered fit.
+Do not declare a caller, a listener reaction or an independent replication. This tests clock information, not a live forecast.
+Reconstruct matches and scores independently. Run Python 3.12 with NumPy 2.4.6 via `python3 -IB experiments/reciprocal/order.py /path/to/clall.txt`.
