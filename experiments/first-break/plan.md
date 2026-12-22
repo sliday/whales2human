@@ -77,3 +77,35 @@ Report earlier versus later winners and the raw sign of d even for complete tria
 Repeat the main rule with a 90 s lockout, including calibration, to separate the earlier and later windows across successive triggers.
 For the doubled clock limits only, use [t+8,t+38) because 6 seconds need not cover that wider range. Keep the 60 s lockout.
 Use the same calendar bounds for triggers in all runs. Check all cutoffs by truncating the lists through t.
+
+## After the forecast, 22 December
+
+We saw 45 of 52 correct versus 44.5 for history, or 87.08% versus 87.20% with equal block weights.
+We saw 94 decisive targets, with history worth 76 points across these trials, and all primary and sensitivity results.
+A synthetic case exactly at 1.02 s exposed binary rounding when subtracting the clock allowance before testing against 0.02.
+Compare absolute lag directly to allowance plus 0.02 s. Report changes. Replay the prefix check in each control as well.
+
+### Could a better clock rescue the rule?
+
+This is a post hoc ceiling, not a new forecast. Like [#1573](https://github.com/DenisSergeevitch/whales2human/pull/1573), give the analyst hindsight.
+Here the target is which list retains the rhythm, not depth. Use every decisive complete case including all abstentions.
+Keep target and block definitions fixed. Compare to the same history rule on all these cases with equal block weights.
+Run on the original outcome and the copy mask separately. Show 248 separately for context.
+Treat the stored binary64 fifth times t and nominal lags d as exact rationals. Never refit the matches.
+Ignore depths, prior offset limits and the 20 ms margin. Require a prediction everywhere.
+An offset f(t) predicts A for d > f(t), B for d < f(t). An exact tie earns half.
+For any finite sample, perturbing a common offset slightly up and down averages to the tied score. We can maximize over strict signs.
+
+1. Allow one arbitrary affine clock f(t)=o+pt without limits on o or p.
+   Sweep drift between every crossing of two values d−pt, including both unbounded outer intervals.
+   Within each ordering try every cutoff between distinct levels, including both constant predictions.
+   A strict sign pattern persists in an open neighborhood. Thus a crossing itself cannot improve the maximum.
+2. Allow any offset trajectory with at most 50 ppm absolute drift, then 100 ppm. Ignore prior intercept limits.
+   For an A win i and B win j, both can be right only if d_j−d_i < rate × |t_i−t_j|.
+   Put an edge between incompatible wins. Find the smallest lost weight covering every edge.
+   A feasible set of wins always has a clock. Take the maximum of the required lower bounds at B wins minus their drift cones.
+   Raise this curve by less than the smallest positive cross-side slack. Use a constant if only one side remains.
+   Check the optimum by independent code. Report the first incompatible pair and the minimum total loss.
+3. For each family, a maximum below history plus ten percentage points rules out rescue by that family on this coverage.
+   A higher maximum leaves the question open. Refit after omitting each scored block on 241.
+   This does not bound selective abstention, new detections, different outcome windows, or another encounter.
