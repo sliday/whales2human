@@ -1,10 +1,14 @@
 """Forecast which detection list retains a shared pace. See plan.md."""
 import argparse
 import hashlib
+import sys
 from pathlib import Path
 from typing import NamedTuple
 
 import numpy as np
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import clock_ceiling
 
 SOURCE = "266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2"
 
@@ -87,8 +91,8 @@ def clock(seed, history, wide=1):
     """Signs: +1 for A first, -1 for B first, 0 for no robust ordering."""
     past = [s for s in history if s.time <= seed.start-600 and s.depth > 30]
     if not past:
-        margin = abs(seed.lag)-wide*(1+50e-6*abs(seed.time-42000))
-        return int(np.sign(seed.lag)) if margin > .02 else 0
+        limit = wide*(1+50e-6*abs(seed.time-42000))+.02
+        return int(np.sign(seed.lag)) if abs(seed.lag) > limit else 0
     drift = np.arange(-500*wide, 500*wide+1)*1e-7
     t, _, lag, z, _ = np.array(past).T
     h = t-42000
@@ -188,7 +192,12 @@ def main(path, details):
         report(day, "main", rows, details)
         report(day, "prior", rows, False)
         for mode, kw in [("wide", {"wide": 2}), ("separate", {"lock": 90}), ("mask", {"mask": True})]:
-            report(day, mode, list(trials(a, b, **kw)), details)
+            extra = list(trials(a, b, truncate=True, **kw))
+            report(day, mode, extra, details)
+            if mode == "mask":
+                seeds = triggers(a, b)
+                clock_ceiling.analyze(day, "main", rows, seeds)
+                clock_ceiling.analyze(day, "mask", extra, seeds)
         for move in (-1200, -600, 600, 1200):
             print("decoy", day, move, len(triggers(a, b+[move, 0])))
 

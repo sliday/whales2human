@@ -109,3 +109,28 @@ For any finite sample, perturbing a common offset slightly up and down averages 
 3. For each family, a maximum below history plus ten percentage points rules out rescue by that family on this coverage.
    A higher maximum leaves the question open. Refit after omitting each scored block on 241.
    This does not bound selective abstention, new detections, different outcome windows, or another encounter.
+
+### After the unrestricted ceilings
+
+We saw 81.47% for history, 87.82% for the best straight clock, 94.87% at 50 ppm with changing drift and 95.30% at 100 ppm on 241.
+Changing drift reached 100% in hindsight even on 248. We will check if the gain requires ignoring geometry or using tiny margins.
+
+Use all accepted triggers including ties and missing outcomes as physical constraints, except when explicitly deleting a block.
+Assign each trigger a sign, including unscored triggers. A requires f(t) ≤ d − R. B requires f(t) ≥ d + R.
+Use the same exact binary values of t, d and absolute depth difference z. Compute R in exact rational seconds.
+Require |f(42000)| ≤ 1 s. Use a drift limit of 50 ppm, then 100 ppm. These clocks may change rate at every trigger.
+For each rate use three radii on the same fixed windows.
+
+- Depth alone: R = max(0, (z−30)/1500). Count an exact zero tie in the analyst's favor.
+- Margin alone: R = 0.020 seconds for every trigger.
+- Joint: the larger of those two radii. Include equality, favoring a forecast over abstention.
+  A failure to fit all signs means incompatible conditions, not a bad accuracy score.
+
+Find the maximum accuracy with equal block weights on all complete decisive outcomes.
+Use a directed graph. Choosing A at i requires A at j if (d_j + R_j) − (d_i − R_i) exceeds the allowed drift between them.
+Apply the analogous limits from the anchor. Minimize the weight of incorrect outcomes subject to these implications.
+Check a witness path against all time, margin, depth and anchor constraints of its scenario.
+Repeat for masked outcomes. Repeat the joint test on 241 after dropping each scored block, including its physical constraints.
+For 248 additionally test whether every assignment can fit without an anchor or either radius.
+Compare the largest absolute slope between adjacent nominal lags with each drift limit. Strict slack permits arbitrary small perturbations.
+The ten-point threshold stays fixed. All these fits use future information. Their value is to exclude explanations, not to predict behavior.
