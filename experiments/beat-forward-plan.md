@@ -139,3 +139,11 @@ We add two diagnostic questions. Keep the primary results and 1% criterion.
    Start at zero, wrap at one cycle, use left-closed bins and fit separately on each scored date.
    Minimize loss in each cell by its weighted mean history error. Report that optimistic gain, and repeat with 16 equal bins.
    These fits use the answers. They bound the specified bins, not arbitrary responses or other phase origins.
+
+## Final sensitivity after the completion bounds
+
+The upper limit with unknown targets was 0.05923%. The original date omissions dropped evaluation dates without refitting.
+Following the [review guide](../.agents/skills/scientific-critical-thinking/SKILL.md), repeat all three omissions with refitting.
+Train on one remaining date and evaluate the other in both directions. Keep all original weights and feature screens.
+Report unknown targets by phase quadrant, counted per partner forecast since partners can represent different phases on the same B decision.
+These are post hoc checks on the same observations.
