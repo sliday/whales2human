@@ -88,3 +88,17 @@ We used original matched indices, equivalent to nearest B at this precision. We 
    Count only signs beyond e on this outer set. Require an actual feasible grid witness for each fit.
    Also repeat the original buffered grid with all 55 short matches available except those in the buffer or touching an outside edge click of any long stretch.
    These are exploratory checks. Retain the grid result regardless.
+
+## Witness checks after the continuous bounds
+
+We certified 40 with the original limits and 16 with a wider clock range. With one bad short match the depth-only guarantee fell to ten.
+We do not know if the other signs actually change. Look for witness clocks under the joint assumptions.
+
+Sweep the same 0.1 ppm drift centers. At each center solve for continuous offsets exactly under each training subset.
+Intersect all speed strips. Exclude an open interval per short stretch with depth floor propagated from every other observation.
+Move feasible offset extremes 1 ns inward where possible and check them against the original constraints.
+For each named test find the smallest signed margin in the direction of the edge label. Report any conflicting witnesses as clock parameters.
+Repeat with one short stretch removed at a time and with both prior limits doubled. Union the alternatives over removals per test.
+Count adverse signs below −20 ms separately from ambiguous margins at or below +20 ms.
+The most adverse clock and removal may differ between targets. Also look for one common adverse clock on the unbuffered sample.
+Repeat the buffered grid without five-click matches, then without five- or six-click matches, because all shifted matches had at most six clicks.

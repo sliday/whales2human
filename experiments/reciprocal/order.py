@@ -12,6 +12,9 @@ if hashlib.sha256((PARENT / "click_maker.py").read_bytes()).hexdigest() != (
 sys.path.insert(0, str(PARENT))
 import click_maker as m
 
+sys.path.insert(0, str(PARENT.parent / "reciprocal"))
+import envelope
+
 C = 1500
 GRID = np.array([(k/100, d*1e-6) for k in range(-100, 101) for d in range(-50, 51)])
 
@@ -132,8 +135,16 @@ def main(path):
     evaluate(x, y, labels, "depth", speed=None)
     evaluate(x*[1, 1, 0], y, labels, "speed")
     evaluate(x, y, labels, "loose", 100, 20)
-    evaluate(x, y, labels, "joint", drops=True)
+    full = evaluate(x, y, labels, "joint", drops=True)
+    if not len(full):
+        raise ValueError("need a grid witness for continuous checks")
     evaluate(x, y, labels, "marks", rows=rows)
+    outside = {(tag, g[end][tag]+step) for g in long for tag in (0, 1)
+               for end, step in [(0, -1), (-1, 1)]}
+    clean = [not any((tag, j) in outside for pair in g for tag, j in enumerate(pair)) for g in short]
+    print("edge exclusions", len(clean)-sum(clean))
+    evaluate(x[clean], y, labels, "edges")
+    envelope.checks(x, y, labels, blocks(y[:, 0]))
     for shift in (-2400, -1800, -1200, -600, 600, 1200, 1800, 2400):
         lg, sm, drop = chains(a, b+shift)
         print("decoy", shift, len(lg), len(sm), drop)
