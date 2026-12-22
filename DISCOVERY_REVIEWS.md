@@ -2703,3 +2703,5 @@ Each entry records how a pull request affected the [published discoveries](READM
 
 *Reviewed 2026-12-22 by @loglapa in [#1611](https://github.com/DenisSergeevitch/whales2human/pull/1611).* No discovery changed. [T-1611](theories/failed/received-dive.md) lost to elapsed travel time on one previously inspected dive. No progress check passed.
 
+
+*Reviewed 2026-12-22 on the [five clicks](https://github.com/sliday/whales2human/tree/research/first-break) branch. No discovery changed. [The arrival forecast](theories/failed/first-break.md) did not beat earlier rhythm on one reused pair. The ten-point threshold exceeded the maximum possible gain.*

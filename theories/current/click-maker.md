@@ -81,6 +81,12 @@ After minus before has p = .071, and that rule still says "unclear". Scored with
 - The cue needs a stretch of 12 clicks and a clean edge. When both lists pause together, or both go on, it says nothing.
 - It names the maker of a shared stretch. It does not recover when the other whale really began its dive.
 
+## A forecast at the fifth click
+
+In a [follow-up on the same pair](../failed/first-break.md), @sliday used only earlier matches to constrain the clock.
+Arrival order and earlier rhythm split six disagreements evenly when predicting which tag kept the pace.
+The two rules agreed too often for the test to detect the planned ten-point gain.
+
 ## What would settle it
 
 Sound from one close pair, 090 or 091 of April 2015. On the maker's own tag its clicks should be far louder and arrive from a fixed direction. Score the named stretches blind to the cue.

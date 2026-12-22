@@ -6,6 +6,7 @@ Looking for a question to test? The [map of the failed theories](../failure-map.
 
 | Claim we set aside | What defeated it | What to preserve |
 | --- | --- | --- |
+| [T02 · Which tag keeps the rhythm?](first-break.md) | Arrival order scored 87.08% versus 87.20% for earlier rhythm. The fixed votes allow at most 7.38 points of gain. | Count disagreements before using new encounters. Check clock drift independently. |
 | [T-1605 · Common calls wear down like common words](worn-words.md) | One type is not shorter in the clan that uses it more: +6.1% in the Pacific (p .90), −4.3% off Dominica (p .16). | Compare one type with itself between groups, with the group as the unit. |
 | [T-1607 · The last call of an exchange announces the end](last-word.md) | The last call is as long as other late calls of the same whale and type (+0.1%, −3.1 to +3.4). No switch of type (p .97) and no last word for the opener (p .24). | Ask for a listed call after the end, or the end may belong to the annotator. |
 | [T-1609 · Calls change when wind makes the sea loud](wind.md) | From 3 to 10 m/s Pacific calls had +2.2% clicks (p .67), +3.1% length (p .49) and −2.1 points of repeats (p .41). | Take the wind at the place of each day. A small influence stays open. |

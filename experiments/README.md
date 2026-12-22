@@ -37662,6 +37662,33 @@ Expect 1,766 measured outcomes, joint 37.112835 m, bias-only oracle 36.948730, 5
 
 Post-review scorer also prints 200 count-preserving cue-column shuffle controls (seed 1337001), positive median gain 2.572% at 5% cap (none reaches the 5% floor), median min cap 7.857%, and 1,751/1,766 cue minutes reused in history inputs. Original oracle calculations remain unchanged; this is not consistent record relabeling.
 
+## Five shared clicks
+
+[Plan](first-break/plan.md) · [Forecast](first-break/forecast.py) · [Clock limits](first-break/clock_ceiling.py) · [Tests](first-break/test_forecast.py) · [Result](../theories/failed/first-break.md)
+
+Download `clall.txt` from “Related Files” in the [S429C supplement](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).
+Keep the original file outside the repository. The scorer checks its SHA-256 digest.
+Run from the root with Python 3.12. We used 3.12.11.
+
+```sh
+D="$HOME/whales2human-inputs"
+python3.12 -m venv "$D/first-break-env"
+P="$D/first-break-env/bin/python"
+"$P" -m pip install numpy==2.4.6
+"$P" -IB experiments/first-break/test_forecast.py
+"$P" -IB experiments/first-break/forecast.py "$D/clall.txt" --details > "$D/first-break.txt"
+grep -v '^trial ' "$D/first-break.txt"
+```
+
+Expect 13 tests, 109 primary decisions on 241 and 343 on 248.
+We scored 52 on 241 in 20 blocks. Arrival order scored 87.08% versus 87.20% for earlier rhythm.
+The fixed votes allow at most 31/420 advantage. The best straight clock on all 94 decisive cases scores 137/156.
+
+Each `trial` row gives deployment, run, trial and block indices, earlier counts A and B, later counts A and B, and completeness.
+The final three fields give nominal sign, calibrated sign and sign without depth. Read +1 as A, −1 as B and zero as undecided.
+Ignore window counts for incomplete trials. The prior comparison reuses the main rows.
+The `physical` rows give the best achievable scores with hindsight. The horizon and eligible observations stay fixed.
+
 ## Click maker
 
 [Result](../theories/current/click-maker.md) · [Plan](click-maker/plan.md) · [Expected output](click-maker/output.txt).
