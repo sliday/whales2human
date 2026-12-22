@@ -72,3 +72,20 @@ At A time t seek exactly one B mark within 0.010 s of t − 6586.8326 − 0.0398
 Ignore past B intervals. Repeat at 0.005 s to check the second pulse near 7 ms.
 Apply the same raw outcome and bounds. Compare unique counts with the same shifts, without a vote.
 This published clock uses the same date and has no guarantee of local accuracy.
+
+## 2026-12-22 · Exploratory follow-up after the primary result
+
+I saw 46 versus 12 joint gaps and six disagreements on the 10 ms clock.
+I will check whether the position of a late interval matters within the same short sequence.
+The original decision stays fixed.
+
+- Use the A triggers of the primary test. Compare late now with on time one interval earlier against the reverse order.
+  Classify each interval against its own previous five by the original ratios.
+  Repeat with ten intervals earlier, following the [placebo in #1767](https://github.com/DenisSergeevitch/whales2human/pull/1767).
+  Omit pairs outside these two orders. Use both the 2 ms prefix and the 10 ms clock.
+  Report the same bounds and hour deletions. A nonpositive lower bound leaves the position effect unresolved for that comparison.
+- [S164F](../../SOURCES.md#s164f-double-deployments) Table 3.8 gives 10.25 hours for A despite a longer span between clock times.
+  Repeat the primary comparison with A trigger time plus six seconds at most 36,900 seconds.
+- Count the other marks in the open three seconds after the matched B mark for the six clock disagreements.
+  Check how many have a following B interval below 0.2 s, and how many lie within 10 ms of the 3 s boundary.
+  Do not remove any.
