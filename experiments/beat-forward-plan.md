@@ -84,3 +84,11 @@ We knew the input fields, track counts and screening code. We had not computed t
 Use half-open windows and provide separate missing-target counts.
 For each artificial experiment use cosine of the observed phase plus a random angle constant in that ordered pair-minute.
 Keep the original calibration and test case sets. Refit the correction to the augmented calibration responses.
+
+## Array clock check
+
+Before the forward results we found irregular integer start times in the October file list.
+The extraction uses the integer seconds of the filenames. The rows have no subsecond clock corrections.
+Repeat the main score with October minutes 40–43, 220–223 and 226–228 removed (zero-based).
+These cover the three irregular steps and neighboring minutes.
+Do not infer continuous audio or an online detector. Filtering and detection can use later samples.
