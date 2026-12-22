@@ -350,8 +350,12 @@ def diagnostics(inputs, samples, details):
         residual = y - pred[~missing, 0]
         reference += s.weights @ residual**2
         # Recover exact elapsed ticks to avoid rounding across a phase boundary.
-        med = pairs[~missing, 3].astype(int)
-        age = np.rint(pairs[~missing, 2]*med/(2*np.pi)).astype(int)
+        med = pairs[:, 3].astype(int)
+        age = np.rint(pairs[:, 2]*med/(2*np.pi)).astype(int)
+        quadrant = (age % med)*4//med
+        print("quadrant pairs", day, *np.bincount(quadrant, minlength=4),
+              "unknown", *np.bincount(quadrant[missing], minlength=4))
+        med, age = med[~missing], age[~missing]
         for j, bins in enumerate((8, 16)):
             cells = (age % med)*bins//med
             sums = np.bincount(cells, weights=s.weights*residual)
@@ -359,6 +363,14 @@ def diagnostics(inputs, samples, details):
             fitted = sums[cells]/mass[cells]
             upper[j] += s.weights @ fitted**2
             print("bin ceiling", day, bins, (s.weights @ fitted**2)/(s.weights @ residual**2))
+    for omit in samples:
+        retained = {d: s for d, s in samples.items() if d != omit}
+        losses = np.zeros(2)
+        for day, s in retained.items():
+            first, second = held_predictions(retained, day)
+            predictions = np.column_stack((first[:, 0], second[:, 0]))
+            losses += s.weights @ (s.target[:, None] - predictions)**2
+        print("refit without", omit, 1-losses[1]/losses[0])
     print("binned by date", *(upper/reference))
     print("missing", len(linear), "gain range", *envelope(constant, np.array(linear), np.array(square)))
 
