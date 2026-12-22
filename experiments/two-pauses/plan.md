@@ -63,3 +63,12 @@ Report hours and deletion ranges as within-date sensitivity. No population inter
 
 Repeat without a vote with roles reversed and separately with 0.010 s tolerance on A triggers to probe pulse ambiguity.
 Next check the waveforms around disagreements if available. A shared gap still needs an independent check for missed sounds.
+
+## 2026-12-22 · Additional check before the paired count
+
+A shared prefix could select for agreement. For a separate check, keep the same A triggers.
+Use the [published clock](../two-tags-one-whale/same_whale.py) from [#1514](https://github.com/DenisSergeevitch/whales2human/pull/1514).
+At A time t seek exactly one B mark within 0.010 s of t − 6586.8326 − 0.0398 × (t / 3600 − 1.96).
+Ignore past B intervals. Repeat at 0.005 s to check the second pulse near 7 ms.
+Apply the same raw outcome and bounds. Compare unique counts with the same shifts, without a vote.
+This published clock uses the same date and has no guarantee of local accuracy.
