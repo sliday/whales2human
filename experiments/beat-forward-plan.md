@@ -68,3 +68,19 @@ Challenge the rule without changing the primary score.
 
 Use Python 3.12 and NumPy. Run `python3 -IB experiments/beat_forward.py --details` to print the decisions, errors and summary.
 Rebuild the primary selection and scores independently. Record differences and preserve failures.
+
+## Track selection check before scoring
+
+We found an additional full-track screen in [the upstream loader](beat_pace.py).
+It keeps only tracks with a beat window or a pace bin. Eighteen past clicks alone do not ensure that a track appears.
+Keep the planned comparison conditional on that published list.
+Repeat with a sufficient past-only certificate on both A and B at each decision, including calibration.
+Require five regular intervals starting in a single ten-second bin on that track.
+For each such interval require the five subsequent intervals that enter its centered median to have finished by decision time.
+Use the upstream strict 0.3–2 s and 25% tests on integer ticks. Truncate the centered window at track start.
+Stop using that track until this condition first holds. It then qualifies regardless of future marks.
+We knew the input fields, track counts and screening code. We had not computed the new forecasts.
+
+Use half-open windows and provide separate missing-target counts.
+For each artificial experiment use cosine of the observed phase plus a random angle constant in that ordered pair-minute.
+Keep the original calibration and test case sets. Refit the correction to the augmented calibration responses.
