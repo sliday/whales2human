@@ -120,3 +120,22 @@ List unknown targets separately. The date split groups all tracks and microphone
 - Repeat synthetic checks with one common angle across all tracks and dates per draw for 2 and 5 ms, 100 angles with seed 20261222.
   Refit both models on their training dates. These are observability checks conditional on the extracted phase, not simulations of the audio or propagation.
   Check results with a second implementation. All results remain exploratory on the three previously studied encounters.
+
+## Missing endings and a more flexible phase rule after scoring
+
+On 16,002 distinct B decisions the shared model increased mean squared loss by 0.002%.
+We saw the individual errors and shifts, and the per-date intercept plus sinusoid could save at most 0.218% overall.
+On another 173 eligible decisions the track ended. We cannot infer a missed click or silence.
+We add two diagnostic questions. Keep the primary results and 1% criterion.
+
+1. Could unknown targets reverse the decision? Freeze both history and phase coefficients from the original training dates.
+   Include every eligible B decision, regardless of a later mark, and recompute date and partner weights.
+   For each unknown B let its bounded residual range independently over [−50, 50] ms, shared across all of its partners.
+   Bound the reduction in mean squared loss for these fixed forecasts over all such completions.
+   At a proposed fractional gain g minimize and maximize full loss minus (1−g) times history loss.
+   For one B this is a quadratic. Check endpoints and any interior stationary point. Find the limiting gains by bisection.
+   The bound does not cover missing earlier clicks, retraining or unobserved tracks.
+2. On the observed decisions allow any additive correction by phase octant instead of one sinusoid.
+   Start at zero, wrap at one cycle, use left-closed bins and fit separately on each scored date.
+   Minimize loss in each cell by its weighted mean history error. Report that optimistic gain, and repeat with 16 equal bins.
+   These fits use the answers. They bound the specified bins, not arbitrary responses or other phase origins.

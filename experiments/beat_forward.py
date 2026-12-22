@@ -111,7 +111,7 @@ def phase_rows(a, b, move, strict, cutoff, cuts):
     cuts["bearing reject"] += int((~apart).sum())
     cuts["copy"] += int((apart & copies).sum())
     keep = apart & ~copies
-    return j[keep], 2*np.pi*age[keep]/med[keep]
+    return j[keep], 2*np.pi*age[keep]/med[keep], med[keep]
 
 
 def correct(train, residual, held):
@@ -125,46 +125,196 @@ def correct(train, residual, held):
     return zc @ w, zc @ np.array([-w[1, 0], w[0, 0]]), z
 
 
-def forecast(tracks, move=0, strict=False, certified=False):
+class Data(NamedTuple):
+    history: History
+    raw: np.ndarray
+    cuts: Counter
+    # Fields per pair available at decision time: B index, A id, phase, A median.
+    pairs: np.ndarray
+
+
+def prepare(tracks, move=0, strict=False, certified=False):
     cutoffs = {a.name: max(17, certificate(a.t)) if certified else 17 for a in tracks}
     b, cuts = histories(tracks, cutoffs)
-    baseline = (b.median+b.past[:, -1])/2
-    raw = (b.target-b.t-baseline)/100
-    y = np.clip(raw, -50, 50)
-    output = []
-    group = 0
+    raw = (b.target-b.t-(b.median+b.past[:, -1])/2)/100
+    pairs = []
     for a in tracks:
-        if len(a.t) <= cutoffs[a.name]:
+        if len(a.t) > cutoffs[a.name]:
+            j, phase, med = phase_rows(a, b, move, strict, cutoffs[a.name], cuts)
+            if len(j):
+                pairs.append(np.column_stack((j, np.full(len(j), a.name), phase, med)))
+    return Data(b, raw, cuts, np.concatenate(pairs))
+
+
+def local(data):
+    b, raw, cuts, pairs = data
+    ix = pairs[:, 0].astype(int)
+    keys = np.column_stack((pairs[:, 1], b.track[ix], b.t[ix]//MINUTE))
+    order = np.lexsort(keys.T[::-1])
+    starts = np.flatnonzero(np.any(np.diff(keys[order], axis=0), axis=1))+1
+    output = []
+    for group, indices in enumerate(np.split(order, starts)):
+        k = ix[indices]
+        mid = b.t[k[0]]//MINUTE*MINUTE + MINUTE//2
+        train = (b.t[k] < mid) & (b.target[k] >= 0) & (b.target[k] < mid)
+        test = b.t[k] >= mid
+        cuts["calibration"] += int(train.sum())
+        cuts["incomplete at split"] += int((~train & ~test).sum())
+        if train.sum() < 12:
+            cuts["too few prior"] += int(test.sum())
             continue
-        j, phase = phase_rows(a, b, move, strict, cutoffs[a.name], cuts)
-        if not len(j):
-            continue
-        keys = np.column_stack((b.track[j], b.t[j]//MINUTE))
-        order = np.lexsort((keys[:, 1], keys[:, 0]))
-        starts = np.flatnonzero(np.any(np.diff(keys[order], axis=0), axis=1))+1
-        for indices in np.split(order, starts):
-            k = j[indices]
-            mid = b.t[k[0]]//MINUTE*MINUTE + MINUTE//2
-            train = (b.t[k] < mid) & (b.target[k] >= 0) & (b.target[k] < mid)
-            test = b.t[k] >= mid
-            cuts["calibration"] += int(train.sum())
-            cuts["incomplete at split"] += int((~train & ~test).sum())
-            if train.sum() < 12:
-                cuts["too few prior"] += int(test.sum())
-                continue
-            if not test.any():
-                continue
-            pred, quad, z = correct(phase[indices[train]], y[k[train]], phase[indices[test]])
-            # Compute every eligible prediction before looking for a subsequent B mark.
-            ix = k[test]
-            output.append(np.column_stack((ix, np.full(len(ix), a.name), np.full(len(ix), group),
-                                           pred, quad, z)))
-            group += 1
-    if not output:
-        raise ValueError("No test decisions")
-    matrix = np.concatenate(output)
-    i = matrix[:, 0].astype(int)
-    known = b.target[i] >= 0
+        if test.any():
+            rows = indices[test]
+            y = np.clip(raw[k[train]], -50, 50)
+            pred, quad, z = correct(pairs[indices[train], 2], y, pairs[rows, 2])
+            output.append(np.column_stack((ix[rows], pairs[rows, 1], np.full(len(rows), group), pred, quad, z)))
+    return np.concatenate(output)
+
+
+class Sample(NamedTuple):
+    day: str
+    keys: np.ndarray
+    weights: np.ndarray
+    raw: np.ndarray
+    target: np.ndarray
+    x: np.ndarray
+    z: np.ndarray
+    order: np.ndarray
+    counts: np.ndarray
+
+
+def sample(day, data, decisions, clock=False):
+    b, raw, cuts, _ = data
+    ii = decisions[:, 0].astype(int)
+    known = b.target[ii] >= 0
     cuts["unknown pairs"] = int((~known).sum())
-    cuts["unknown B"] = len(np.unique(i[~known]))
-    return b, baseline, raw, y, matrix, cuts
+    cuts["unknown B"] = len(np.unique(ii[~known]))
+    if clock and day == "2017-10-28":
+        known &= ~np.isin(b.t[ii]//MINUTE, [40, 41, 42, 43, 220, 221, 222, 223, 226, 227, 228])
+    i, rows = ii[known], decisions[known]
+    keys = np.column_stack((rows[:, 1], b.track[i], b.t[i])).astype(int)
+    _, order, counts = np.unique(i, return_inverse=True, return_counts=True)
+    wt = 1/(counts[order]*len(counts))
+    y = np.clip(raw[i], -50, 50)
+    # Save the two single-track references relative to the midpoint predictor.
+    delta = (b.past[i, -1]-b.median[i])/200
+    refs = np.column_stack((np.clip(raw[i]-delta, -50, 50), np.clip(raw[i]+delta, -50, 50)))
+    return Sample(day, keys, wt, raw[i], y, rows, refs, order, counts)
+
+
+def shared_features(data):
+    b = data.history
+    pairs = data.pairs
+    i, phase = pairs[:, 0].astype(int), pairs[:, 2]
+    drift = np.clip((b.past[i, -3:]-b.median[i, None])/100, -50, 50)
+    return np.column_stack((pairs[:, :2], np.ones(len(i)), b.median[i]/SEC, pairs[:, 3]/SEC,
+                            drift, np.cos(phase), np.sin(phase)))
+
+
+def fit(x, y, weight):
+    scale = np.sqrt(weight)
+    return np.linalg.lstsq(x*scale[:, None], y*scale[:, None], rcond=None)[0]
+
+
+def held_predictions(samples, day):
+    train = [s for d, s in samples.items() if d != day]
+    x = np.concatenate([s.x[:, 2:] for s in train])
+    y = np.concatenate([np.column_stack((s.target, s.x[:, -2:])) for s in train])
+    weight = np.concatenate([s.weights for s in train])
+    z = samples[day].x[:, 2:]
+    return z[:, :-2] @ fit(x[:, :-2], y, weight), z @ fit(x, y, weight)
+
+
+def score(samples, shared=False, details=False, plant=False):
+    rng = np.random.default_rng(SEED)
+    common = rng.uniform(0, 2*np.pi, 100)
+    losses, calibration, contributions = [], [], []
+    injected = defaultdict(list)
+    for day, s in samples.items():
+        w, y = s.weights, s.target
+        if shared:
+            base, model = held_predictions(samples, day)
+            phase = s.x[:, -2:]
+            design = np.column_stack((phase, np.ones(len(y))))
+        else:
+            model, phase = s.x[:, 3:6], s.x[:, 7:9]
+            base = np.zeros_like(model)
+            design = s.x[:, [3, 6]]
+        before, after = y-base[:, 0], y-model[:, 0]
+        loss = np.array([w @ (before**2), w @ (after**2)])
+        losses.append(loss)
+        saved = before**2-after**2
+        changes = np.bincount(s.order, saved)/s.counts
+        delta = np.bincount(s.keys[:, 2]//MINUTE, saved*w)
+        contributions.extend((float(v), day, j) for j, v in enumerate(delta) if v)
+        gram, cross = design.T @ (design*w[:, None]), (design*w[:, None]).T @ before
+        potential = cross @ np.linalg.pinv(gram) @ cross
+        calibration.append((gram, cross, potential))
+        print(day, "pairs", len(y), "B", len(changes), "shared", sum(s.counts > 1),
+              "capped", sum(abs(s.raw[np.unique(s.order, return_index=True)[1]]) > 50),
+              "better same worse", sum(changes > 0), sum(changes == 0), sum(changes < 0))
+        print("losses", *loss, "gain", 1-loss[1]/loss[0], "ceiling", potential/loss[0],
+              "last median", *np.sum(w[:, None]*s.z**2, axis=0),
+              "MAE", w @ abs(s.raw-base[:, 0]), w @ abs(s.raw-model[:, 0]))
+        if shared:
+            a = cross[:2]
+            print("phase only ceiling", a @ np.linalg.pinv(gram[:2, :2]) @ a / loss[0])
+        if details:
+            for j, key in enumerate(s.keys):
+                print("case", day, *key, y[j], base[j, 0], model[j, 0], design[j, 1], saved[j])
+        if plant:
+            # Linearity of both fits permits exact refitting by superposition.
+            if shared:
+                angle = common
+            else:
+                _, group = np.unique(s.x[:, 2], return_inverse=True)
+                angle = rng.uniform(0, 2*np.pi, (max(group)+1, 100))[group]
+            def signal(x, angle=angle):
+                return x[:, :1]*np.cos(angle)-x[:, 1:]*np.sin(angle)
+            start, end = signal(phase-base[:, 1:]), signal(phase-model[:, 1:])
+            for amplitude in (2, 5):
+                injected[amplitude].append([w @ (before[:, None]+amplitude*start)**2,
+                                            w @ (after[:, None]+amplitude*end)**2])
+
+    total = np.sum(losses, axis=0)
+    print("equal-date", *(total/len(samples)), "gain", 1-total[1]/total[0])
+    for day, loss in zip(samples, losses):
+        other = total-loss
+        print("without", day, 1-other[1]/other[0])
+    gram, cross, separate = map(sum, zip(*calibration))
+    print("ceiling common, separate", cross @ np.linalg.pinv(gram) @ cross/total[0], separate/total[0])
+    for v, day, minute in (min(contributions), max(contributions)):
+        print("minute contribution", day, minute, v/total[0])
+    for amplitude, trials in injected.items():
+        b, m = np.sum(trials, axis=0)
+        gain = 1-m/b
+        print("planted", amplitude, np.median(gain), "passing", sum(gain >= .01), "of", len(gain))
+
+
+def main(details):
+    days = read(Path(__file__).with_name("beat-pace-trains.txt"))
+    for name, move, strict in (("primary", 0, False), ("plus", 120, False),
+                               ("minus", -120, False), ("strict", 0, True)):
+        initial = name == "primary"
+        for certified in (False, True):
+            inputs = {day: prepare(tracks, move, strict, certified) for day, tracks in days.items()}
+            original = inputs
+            for shared in (False, True):
+                if (not certified and shared) or (certified and not shared and not initial):
+                    continue
+                method = "shared" if shared else ("certified" if certified else "local")
+                inputs = {d: t._replace(cuts=t.cuts.copy()) for d, t in original.items()}
+                decisions = {d: (shared_features(t) if shared else local(t)) for d, t in inputs.items()}
+                for clock in ([False, True] if initial and method != "certified" else [False]):
+                    print("run", name, method, "clock" if clock else "all")
+                    sets = {d: sample(d, t, decisions[d], clock) for d, t in inputs.items()}
+                    for d, t in inputs.items():
+                        print("coverage", d, dict(t.cuts))
+                    full = initial and not clock and method != "certified"
+                    score(sets, shared, details and full, full)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--details", action="store_true")
+    main(parser.parse_args().details)
