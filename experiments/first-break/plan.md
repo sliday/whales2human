@@ -134,3 +134,15 @@ Repeat for masked outcomes. Repeat the joint test on 241 after dropping each sco
 For 248 additionally test whether every assignment can fit without an anchor or either radius.
 Compare the largest absolute slope between adjacent nominal lags with each drift limit. Strict slack permits arbitrary small perturbations.
 The ten-point threshold stays fixed. All these fits use future information. Their value is to exclude explanations, not to predict behavior.
+
+### Final audit after scoring
+
+On 241 the 50 ppm joint maximum gained 9.55 points, the 100 ppm maximum 11.48.
+We found two scoring issues to disclose. We leave all thresholds fixed.
+
+- The earlier implementation used the exact prior when no depths constrained the clock. The written strip algorithm adds half a strip and 1 ns at either end.
+  Use the written padding on the empty case too. This affects control 248, lockout 90 s, trial 233. Preserve both counts.
+- We saw only six opposed votes and one prior tie on 241. We then calculated the most any outcomes could favor order on the selected cases.
+  Hold decisions, scored cases, block weights and votes fixed. Give one point for opposite votes, half for a prior tie and zero for agreement.
+  We saw 31/420 as the limit. Add this diagnostic to all runs. An unreachable threshold is an inadequate test of an advantage.
+  Keep this limit separate from what changing the clock and forcing a prediction on all decisive cases could buy.

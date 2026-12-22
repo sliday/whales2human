@@ -1,7 +1,14 @@
 """Exact in-sample ceilings for forced choices on a fixed set of recorded windows."""
 from collections import Counter, defaultdict, deque
 from fractions import Fraction
+from itertools import pairwise
 from math import lcm
+
+
+def fixed_votes(blocks, votes, history):
+    sizes = Counter(blocks)
+    return sum(Fraction(abs(int(v)-int(p)), 2*sizes[b]*len(sizes))
+               for b, v, p in zip(blocks, votes, history))
 
 
 def affine(t, d, weights):
@@ -22,8 +29,8 @@ def affine(t, d, weights):
     return best-sum(w for w in weights if w < 0)
 
 
-def cover(weights, edges):
-    """Minimum lost weight by a capacitated bipartite cut, checked against its flow."""
+def cut(weights, edges):
+    """Minimum loss with directed implications, checked against its flow."""
     n = len(weights)
     source, sink = n, n+1
     graph = [defaultdict(int) for _ in range(n+2)]
@@ -34,7 +41,7 @@ def cover(weights, edges):
         else:
             graph[i][sink] = -w
     for i, j in edges:
-        graph[i][j] = limit
+        graph[i][j] += limit
     flow = 0
     while True:
         parent = {source: None}
@@ -60,16 +67,18 @@ def cover(weights, edges):
             graph[u][v] -= amount
             graph[v][u] += amount
             v = u
+    if flow >= limit:
+        return flow, None
     lost = {i for i, w in enumerate(weights) if (w > 0) != (i in parent)}
-    if sum(abs(weights[i]) for i in lost) != flow or any(i not in lost and j not in lost for i, j in edges):
+    if sum(abs(weights[i]) for i in lost) != flow or any(i in parent and j not in parent for i, j in edges):
         raise ValueError("cut and flow disagree")
-    return flow
+    return flow, set(parent)
 
 
 def bounded(t, d, weights, ppm):
     edges = [(i, j) for i, a in enumerate(weights) if a > 0 for j, b in enumerate(weights)
              if b < 0 and (d[j]-d[i])*1_000_000 >= ppm*abs(t[i]-t[j])]
-    return sum(map(abs, weights))-cover(weights, edges), edges[:1]
+    return sum(map(abs, weights))-cut(weights, edges)[0], edges[:1]
 
 
 def scaled(values):
@@ -103,6 +112,7 @@ def analyze(day, name, rows, seeds):
     if not cases:
         print(day, name, "no decisive targets")
         return
+    constrained(day, name, rows, seeds)
     results = compare(cases, True)
     print(day, name, "ceiling", len(cases), len(blocks), "history affine 50 100", *results)
     print("percent", *(round(float(r)*100, 5) for r in results))
@@ -113,3 +123,71 @@ def analyze(day, name, rows, seeds):
             gains.append([float(r-hist)*100 for r in best])
         for kind, values in zip(("affine", "50", "100"), zip(*gains)):
             print("drop gain points", kind, min(values), max(values))
+
+
+def physical(t, d, z, w, ppm, mode, unit):
+    """Minimum cut. Source side means A. Check a full rate-limited trajectory in integer units."""
+    n = len(t)
+    speed = ppm*unit//1_000_000
+    radius = [max(0 if mode == "depth" else unit//50,
+                  0 if mode == "margin" else (v-30*unit)//1500) for v in z]
+    low = [v+r for v, r in zip(d, radius)]  # B needs f >= low
+    high = [v-r for v, r in zip(d, radius)]  # A needs f <= high
+    anchor = 42000*unit
+    bound = [unit+speed*abs(v-anchor)//unit for v in t]
+    edges = [(i, n+1) for i in range(n) if high[i] < -bound[i]]
+    edges.extend((n, i) for i in range(n) if low[i] > bound[i])
+    edges.extend((i, j) for i in range(n) for j in range(n)
+                 if i != j and (low[j]-high[i])*unit > speed*abs(t[i]-t[j]))
+    loss, side = cut(w, edges)
+    if side is None:
+        return None
+    floors = [(anchor, -unit)]+[(t[j], low[j]) for j in range(n) if j not in side]
+    path = sorted((s, max(v-speed*abs(s-u)//unit for u, v in floors)) for s in [*t, anchor])
+    f = dict(path)
+    if abs(f[anchor]) > unit or any(abs(v-u)*unit > speed*(b-a) for (a, u), (b, v) in pairwise(path)):
+        raise ValueError("invalid clock trajectory")
+    if any(f[s] > high[i] if i in side else f[s] < low[i] for i, s in enumerate(t)):
+        raise ValueError("clock violates assigned sign")
+    return 1-Fraction(loss, sum(map(abs, w)))
+
+
+def constrained(day, name, rows, seeds):
+    def frac(x):
+        return Fraction(float(x))
+
+    # Multiples of 1500 and one million after scaling every input.
+    unit = 3_000_000*lcm(*(frac(v).denominator for s in seeds for v in (s.time, s.lag, s.depth)))
+    if day == 248 and name == "main":
+        slopes = [abs((frac(a.lag)-frac(b.lag))/(frac(a.time)-frac(b.time)))
+                  for a, b in pairwise(seeds)]
+        if slopes:
+            print("248 max adjacent lag slope ppm", float(max(slopes)*1_000_000))
+    answers = [(b, (int(c > d)-int(c < d))*ok) for _, b, _, _, c, d, ok, *_ in rows]
+    sizes = Counter(b for b, ans in answers if ans)
+    if not sizes:
+        return
+    scale = lcm(*sizes.values())
+    weights = [ans*(scale//sizes[b]) if ans else 0 for b, ans in answers]
+    before = [int(a > b)-int(a < b) for _, _, a, b, *_ in rows]
+    raw = [[int(frac(v)*unit) for v in (s.time, s.lag, s.depth)]+[w, pre]
+           for s, w, pre in zip(seeds, weights, before)]
+
+    def solve(keep, ppm, mode):
+        t, d, z, w, pre = zip(*(raw[i] for i in keep))
+        best = physical(t, d, z, w, ppm, mode, unit)
+        prior = (1+Fraction(sum(a*b for a, b in zip(w, pre)), sum(map(abs, w))))/2
+        return best, prior
+
+    for ppm in (50, 100):
+        for mode in ("depth", "margin", "joint"):
+            best, prior = solve(range(len(rows)), ppm, mode)
+            print("physical", day, name, ppm, mode, "maximum", best, "gain points",
+                  None if best is None else float((best-prior)*100))
+        if day == 241 and len(sizes) > 1:
+            gains = []
+            for block in sizes:
+                fit, ref = solve([i for i, (b, _) in enumerate(answers) if b != block], ppm, "joint")
+                if fit is not None:
+                    gains.append(float((fit-ref)*100))
+            print("joint deletions", ppm, len(gains), (min(gains), max(gains)) if gains else None)

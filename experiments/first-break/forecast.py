@@ -91,7 +91,7 @@ def clock(seed, history, wide=1):
     """Signs: +1 for A first, -1 for B first, 0 for no robust ordering."""
     past = [s for s in history if s.time <= seed.start-600 and s.depth > 30]
     if not past:
-        limit = wide*(1+50e-6*abs(seed.time-42000))+.02
+        limit = wide*(1+50e-6*abs(seed.time-42000))+.02+.05e-6*abs(seed.time-42000)+1e-9
         return int(np.sign(seed.lag)) if abs(seed.lag) > limit else 0
     drift = np.arange(-500*wide, 500*wide+1)*1e-7
     t, _, lag, z, _ = np.array(past).T
@@ -176,6 +176,9 @@ def report(day, mode, rows, details):
     print("correct order/history/raw/A/B", *scores[use].sum(0), "opposed order wins/total",
           sum(opposed & (vote == post)), sum(opposed), "miss IDs", *table[use & (vote != post), 0])
     print("blocks", len(ids), "accuracy", *means.mean(0))
+    # Opposite votes can gain at most one point. A prior tie can gain half.
+    possible = clock_ceiling.fixed_votes(block[use], vote[use], pre[use])
+    print("fixed vote cap", possible, "percentage points", float(possible*100))
     if len(ids) > 1:
         gain = means[:, 0]-means[:, 1]
         drop = (gain.sum()-gain)/(len(gain)-1)
