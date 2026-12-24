@@ -1,0 +1,30 @@
+1. counts: other codas 2353 double 154 near 348 | twins flagged 457
+   on 2 March 2015: 863 45 139
+   place of the doubled click: {('o', 'first'): 30, ('o', 'inside'): 125, ('o', 'last'): 33, ('w', 'first'): 32, ('w', 'inside'): 129, ('w', 'last'): 27} sum 376
+2. main comparison, own near-miss draws, every left-out group refitted
+   as listed 2.5381 (2.06 to 3.13), starts 959, joint (262, 135.90308219013554)
+   repaired  2.4071 (2.01 to 2.89), starts 961, joint (255, 136.69197705161497)
+   dropped   1.9879 (1.61 to 2.45), joint (211, 126.23478880085682)
+   near misses dropped 2.054 (90% 1.99 to 2.13), quotient 0.968 | stands, size between
+3. without 2 March 2015
+   as listed 2.5249 (1.44 to 4.44), starts 581, joint (127, 67.31046006666352)
+   repaired  2.3945 (1.48 to 3.89), starts 583, joint (124, 67.84767686453964)
+   dropped   1.9459 (1.12 to 3.37), joint (100, 62.33282258769907)
+   near misses dropped 1.973 (90% 1.88 to 2.09), quotient 0.986 | undecided, size alike
+4. do near misses run together with the wearer as much as doubled codas do?
+   doubled  : 154 codas, overlap in 99%, median 0.64 s, begun in the second before a counted start 53 = 34%
+   near miss: 348 codas, overlap in 97%, median 0.59 s, begun in the second before a counted start 126 = 36%
+   other    : 1851 codas, overlap in 10%, median 0.00 s, begun in the second before a counted start 93 = 5%
+5. is the pulse interval at the doubled click the same number in both rows?
+   {'same': 190, 'differs': 2} of 192
+6. no link, 154 false codas: how bad can it get? (60 worlds a row, medians)
+   placed on any wearer coda (the study's 'worst case'): as listed 1.70 (95% of worlds 1.49 to 2.00), repaired 1.52, dropped 1.02; joint starts that go when doubles are dropped 87; {'falls': 47, 'undecided': 13}
+   placed only on different starts that are counted: as listed 1.91 (95% of worlds 1.67 to 2.24), repaired 1.70, dropped 1.03; joint starts that go when doubles are dropped 115; {'falls': 46, 'undecided': 13, 'stands': 1}
+   the same in the real table: 51
+7. twins looked for again in the repaired table
+   flagged 429, starts 980, repaired ratio 2.393
+8. other codas with a click near one of the wearer's, wearer clicks moved by 60 to 400 ms, 36 moves
+   1 ms: real 154, moved 25, spread (SD) 6, lowest 15, highest 35; by size of move (60-120, 140-260, 280-400): 26, 25, 25
+   10 ms: real 231, moved 201, spread (SD) 14, lowest 173, highest 232; by size of move (60-120, 140-260, 280-400): 211, 206, 189
+   20 ms: real 337, moved 331, spread (SD) 16, lowest 296, highest 357; by size of move (60-120, 140-260, 280-400): 345, 338, 316
+   40 ms: real 502, moved 491, spread (SD) 16, lowest 456, highest 513; by size of move (60-120, 140-260, 280-400): 506, 499, 474

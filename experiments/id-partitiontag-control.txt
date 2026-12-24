@@ -1,0 +1,35 @@
+inputs verified: 220 files
+shift 0 n 27 clip 0
+separated None n 27
+quieter channels 2
+sorted_original {'both': 26, 'different_wrong': 1} 0.958333
+spectrum127 {'both': 25, 'same_wrong': 1, 'second': 1} 0.947222
+level127 {'both': 23, 'first': 1, 'same_wrong': 2, 'different_wrong': 1} 0.861111
+spectrum35 {'both': 26, 'same_wrong': 1} 0.975
+level35 {'both': 26, 'different_wrong': 1} 0.958333
+separated 0 n 1
+quieter channels 0
+sorted_original {'different_wrong': 1} 0.0
+spectrum127 {'both': 1} 1.0
+level127 {'different_wrong': 1} 0.0
+spectrum35 {'both': 1} 1.0
+level35 {'different_wrong': 1} 0.0
+separated 1 n 26
+quieter channels 2
+sorted_original {'both': 26} 1.0
+spectrum127 {'both': 24, 'same_wrong': 1, 'second': 1} 0.947222
+level127 {'both': 23, 'first': 1, 'same_wrong': 2} 0.894444
+spectrum35 {'both': 25, 'same_wrong': 1} 0.975
+level35 {'both': 26} 1.0
+shift -1 n 27 clip 0
+separated None n 27
+spectrum127 {'both': 23, 'same_wrong': 3, 'second': 1} 0.894444
+level127 {'both': 24, 'same_wrong': 2, 'different_wrong': 1} 0.888889
+spectrum35 {'both': 26, 'same_wrong': 1} 0.975
+level35 {'both': 26, 'different_wrong': 1} 0.958333
+shift 1 n 27 clip 0
+separated None n 27
+spectrum127 {'both': 25, 'first': 1, 'same_wrong': 1} 0.95
+level127 {'both': 23, 'same_wrong': 3, 'different_wrong': 1} 0.861111
+spectrum35 {'both': 26, 'same_wrong': 1} 0.975
+level35 {'both': 26, 'different_wrong': 1} 0.958333

@@ -1,0 +1,15 @@
+2023: 1966 recordings with two whales or more and a start or stop
+  a start and another whale's start      -0.3 in 100  95% [-1.9, +1.3]  757 pairs within a minute, 767 by chance, 3502 starts, 38 weeks
+    -> INDEPENDENT, fewer than 3 in 100
+  a stop and another whale's stop        -0.1 in 100  95% [-1.4, +1.2]  792 pairs within a minute, 794 by chance, 3666 stops, 38 weeks
+    -> INDEPENDENT, fewer than 3 in 100
+  a stop, then another whale's start     +0.2 in 100  95% [-1.0, +1.8]  808 pairs within a minute, 799 by chance, 3666 stops, 38 weeks
+    -> INDEPENDENT, fewer than 3 in 100
+Without a vote
+  within 15 s       start-start -0.6 (-1.3 to +0.1)  stop-stop +0.3 (-0.4 to +1.0)  stop-start +0.1 (-0.7 to +0.8)
+  within 30 s       start-start -0.7 (-1.9 to +0.4)  stop-stop +0.0 (-0.8 to +0.8)  stop-start +0.1 (-1.2 to +1.2)
+  within 2 minutes  start-start -0.2 (-1.5 to +1.7)  stop-stop -0.5 (-1.7 to +0.8)  stop-start -0.1 (-1.2 to +1.0)
+  2% of the starts are followed by another whale's within a minute: +0.9 in 100, interval above 0 in 0%, called independent in 97%
+  4% of the starts are followed by another whale's within a minute: +1.9 in 100, interval above 0 in 72%, called independent in 2%
+  6% of the starts are followed by another whale's within a minute: +3.0 in 100, interval above 0 in 100%, called independent in 0%
+  10% of the starts are followed by another whale's within a minute: +5.1 in 100, interval above 0 in 100%, called independent in 0%

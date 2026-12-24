@@ -1,0 +1,14 @@
+Odds of slow clicks for each other whale more than 90 degrees from the caller, 2022 to 2025
+  all                                                  x0.99 (0.87 to 1.12), 704 recordings, 79 weeks
+  loud half of the callers                             x0.98 (0.81 to 1.19), 365 recordings, 68 weeks
+  faint half                                           x0.99 (0.84 to 1.18), 339 recordings, 69 weeks
+  caller also hunts, usual clicks for 25 s or more     x0.91 (0.74 to 1.13), 302 recordings, 66 weeks
+  caller does not hunt in that recording               x1.03 (0.91 to 1.17), 402 recordings, 71 weeks
+  first recording with slow clicks in six hours        x0.85 (0.70 to 1.02), 243 recordings, 79 weeks
+  without the week with 37 recordings                  x0.99 (0.86 to 1.14), 668 recordings, 78 weeks
+  without the week with 35 recordings                  x0.96 (0.84 to 1.09), 678 recordings, 78 weeks
+  without the week with 34 recordings                  x1.00 (0.87 to 1.15), 676 recordings, 78 weeks
+Others 1 to 3 hours after less before, share of their mean, by the choice of the hour
+  every hour with slow clicks                          -1%
+  only the first in six hours                          +24%
+  only the last in six hours                           -29%

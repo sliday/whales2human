@@ -1,0 +1,18 @@
+Every line knows the motion before and after the buzz.
+
+median of the first five gaps: last buzzes 0.156 s, others 0.125 s
+build-up as listed                                         last buzzes 225  B  150  expected  124.7  excess +11.2 points  lowest without one +10.0  positive 13/20  p 0.002628
+   the first gaps known too                                last buzzes 225  B  150  expected  146.4  excess  +1.6 points  lowest without one  +0.6  positive 9/20  p 0.315865
+build-up from the first three gaps faster than 10 Hz       last buzzes 225  B  126  expected  115.7  excess  +4.6 points  lowest without one  +3.1  positive 13/20  p 0.146391
+   the clicks before that point                            last buzzes 225  B  153  expected  133.6  excess  +8.6 points  lowest without one  +7.6  positive 14/20  p 0.006011
+build-up from the first three gaps faster than 15 Hz       last buzzes 225  B  122  expected  113.4  excess  +3.8 points  lowest without one  +2.7  positive 12/20  p 0.184073
+   the clicks before that point                            last buzzes 225  B  151  expected  132.3  excess  +8.3 points  lowest without one  +7.1  positive 11/20  p 0.009144
+build-up from the first three gaps faster than 20 Hz       last buzzes 225  B  121  expected  114.2  excess  +3.0 points  lowest without one  +1.9  positive 13/20  p 0.286934
+   the clicks before that point                            last buzzes 225  B  153  expected  127.5  excess +11.3 points  lowest without one  +9.8  positive 15/20  p 0.002035
+whole length of the buzz                                   last buzzes 225  B  143  expected  122.8  excess  +9.0 points  lowest without one  +7.8  positive 14/20  p 0.031927
+its fast middle part                                       last buzzes 225  B  127  expected  108.4  excess  +8.3 points  lowest without one  +7.2  positive 14/20  p 0.030282
+
+without the buzzes after which no click was heard before surfacing
+type, state before                                         last buzzes 140  B   83  expected   69.4  excess  +9.7 points  lowest without one  +8.6  positive 15/20  p 0.006233
+type, state before and after                               last buzzes 140  B   83  expected   77.4  excess  +4.0 points  lowest without one  +2.9  positive 9/20  p 0.088378
+build-up as listed                                         last buzzes 189  B  117  expected  102.1  excess  +7.9 points  lowest without one  +6.3  positive 13/20  p 0.010546

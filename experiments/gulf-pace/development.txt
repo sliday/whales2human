@@ -1,0 +1,14 @@
+A  the pace of two whales heard at once: +0.40 (+0.12 to +0.62), 693 pairs, 283 whales, 17 days
+   without the heaviest day: +0.50 (+0.18 to +0.66), 547 pairs, 222 whales, 16 days   HELD
+B  their changes from five minutes to the next: +0.04 (-0.03 to +0.13), 181 steps, 94 whales, 11 days, has to stay below +0.20   HELD
+C  the others beside the whale's own past, 15 minutes ahead: +0.20 (+0.04 to +0.28), 243 moments, 70 whales, 11 days, 7.2% of the squared error   HELD
+without a vote
+  0.02 to 0.5 h apart: +0.28 (+0.06 to +0.43), 951 pairs, 297 whales, 16 days
+  0.5 to 1.5 h apart: +0.19 (-0.04 to +0.44), 1427 pairs, 301 whales, 15 days
+  1.5 to 3.5 h apart: +0.10 (-0.04 to +0.42), 1731 pairs, 270 whales, 14 days
+  3.5 to 12 h apart: -0.05 (-0.22 to +0.27), 731 pairs, 146 whales, 7 days
+  20 to 28 h apart: -0.00 (-0.15 to +0.19), 1002 pairs, 181 whales, 9 days
+  three days apart or more: -0.01 (-0.03 to +0.01), 52075 pairs, 355 whales, 34 days
+  the others, 5 minutes ahead: +0.17 (-0.17 to +0.31), 444 moments, 125 whales, 14 days, 1.2% of the squared error
+  the others, 10 minutes ahead: +0.24 (-0.04 to +0.39), 339 moments, 92 whales, 12 days, 0.9% of the squared error
+  the others, 20 minutes ahead: +0.36 (+0.06 to +0.46), 177 moments, 57 whales, 9 days, 14.2% of the squared error

@@ -2,6 +2,8 @@
 
 **Not supported.** People often end a talk with a set phrase. We looked for one in sperm whales. A tagged whale fell silent for a minute after 28 of 460 codas it heard from others, and the kind of coda it had heard did not tell when (p = .80). Adding the kind made held-out forecasts slightly worse. A set phrase that silences one listener in five would very likely have been found. One in ten could have been missed.
 
+*Qualified on 24 December 2026.* [Run on people who say goodbye](../current/goodbye-control.md), this test notices it in 60 of 100 samples with as many decisions, and in 33 with as many silences too. A goodbye hidden in a broad kind is then noticed in 36, or 39 without the listener's own last kind in the model. Separately, other whales called on in 24 of the 28 silences below. So the result is about one listener dropping out and says little about how a whole exchange ends.
+
 @kateryna-che · [#1661](https://github.com/DenisSergeevitch/whales2human/pull/1661) · 22 December 2026 · exploratory, on spent dates. Question, plan, scoring and recount by Claude through Claude Code
 · [plan, public before the score](../../experiments/closing-word/plan.md) · [output](../../experiments/closing-word/output.txt) · [planned checks](../../experiments/closing-word/checks-output.txt) · [replay](../../experiments/README.md#closing-word)
 

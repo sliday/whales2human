@@ -1,0 +1,172 @@
+$ measure.py DATA OUT
+S04 recordings 27 codas 758 reliable IPI 619 median SNR 57.1 clipped>0 0.249
+  odd/even clicks of one coda, correlation of spectra: median 0.987
+Remote recordings 33 codas 1106 reliable IPI 819 median SNR 27.6 clipped>0 0.0
+  odd/even clicks of one coda, correlation of spectra: median 0.963
+
+$ score.py OUT --dev
+
+2018: 77 triples, 45 pairs B1-B2, 11 recordings, top [('sw140b_Coda_36', 33), ('sw140b_Coda_27', 16), ('sw140b_Coda_25', 13), ('sw140b_Coda_7', 3)]
+  distance B2 to own B1 21.8 dB, A to B2 39.0 dB, own nearer in 0.75
+  spectrum  +0.014 [-0.045, +0.114] reversal p 0.353   A SHIFT OF .2 EXCLUDED
+  tilt      +0.048 [-0.076, +0.198] reversal p 0.329
+  noise     -0.132 [-0.258, +0.086] reversal p 0.850
+
+$ score.py OUT
+
+2022-23: 194 triples, 110 pairs B1-B2, 11 recordings, top [('CETI23-222', 64), ('CETI23-223', 40), ('CETI23-203', 31), ('CETI23-224', 14)]
+  distance B2 to own B1 33.7 dB, A to B2 35.4 dB, own nearer in 0.59
+  spectrum  +0.112 [+0.059, +0.206] reversal p 0.010   MOVES TOWARD THE OTHER WHALE
+  tilt      +0.209 [+0.152, +0.365] reversal p 0.015
+  noise     -0.017 [-0.128, +0.037] reversal p 0.552
+
+$ attacks.py OUT
+score                              n 194  +0.112 [+0.059, +0.206]
+no waiting-time term               n 194  +0.112 [+0.059, +0.200]
+without 222 and 223                n  90  +0.122 [+0.034, +0.266]
+213, 222-225 as one day            n 194  +0.112 [+0.059, +0.200]
+waits up to 5 s                    n  70  +0.098 [+0.033, +0.182]
+waits up to 30 s                   n 373  +0.087 [+0.006, +0.156]
+without CETI22-027                 n 184  +0.117 [+0.053, +0.233]
+without CETI23-037                 n 181  +0.110 [+0.054, +0.200]
+without CETI23-104                 n 192  +0.106 [+0.051, +0.186]
+without CETI23-109                 n 185  +0.115 [+0.059, +0.208]
+without CETI23-190                 n 192  +0.105 [+0.050, +0.186]
+without CETI23-203                 n 163  +0.129 [+0.073, +0.233]
+without CETI23-213                 n 193  +0.116 [+0.062, +0.209]
+without CETI23-222                 n 130  +0.129 [+0.052, +0.238]
+without CETI23-223                 n 154  +0.104 [+0.046, +0.223]
+without CETI23-224                 n 180  +0.090 [+0.045, +0.157]
+without CETI23-225                 n 186  +0.121 [+0.069, +0.228]
+2018 and 2022-23 together          n 271  +0.076 [+0.023, +0.139]
+recount 194 triples, k +0.112459 score +0.112459
+
+$ after.py OUT
+score                                                n 194 +0.112 [+0.060, +0.208] p 0.010
+echo of A inside B2
+  B2 at least 0.5 s after A                          n 180 +0.122 [+0.071, +0.225] p 0.007
+  B2 at least 1 s after A                            n 168 +0.152 [+0.082, +0.254] p 0.004
+  B2 at least 2 s after A                            n 150 +0.170 [+0.063, +0.302] p 0.009
+  B2 at least 3 s after A                            n 126 +0.240 [+0.126, +0.456] p 0.003
+  both waits at least 2 s                            n 123 +0.191 [+0.083, +0.332] p 0.011
+choice of sequences: whole recordings played backwards
+  backwards                                          n 201 -0.099 [-0.182, -0.044] p 0.988
+loudness and pulse interval
+  loudness itself                                    n 194 -0.009 [-0.137, +0.247] p 0.537
+  spectrum, loudness regressed out                   n 194 +0.107 [+0.052, +0.195] p 0.020
+  spectrum, interval regressed out                   n 194 +0.102 [+0.051, +0.205] p 0.024
+callers and rhythm
+  B within 0.03 ms, A at least 0.1 ms away           n 117 +0.108 [+0.010, +0.211] p 0.021
+  B within 0.02 ms, A at least 0.1 ms away           n  96 +0.155 [+0.081, +0.236] p 0.002
+  B within 0.05 ms, A at least 0.2 ms away           n 119 +0.114 [+0.042, +0.246] p 0.012
+  B within 0.05 ms, A at least 0.4 ms away           n  94 +0.072 [-0.003, +0.193] p 0.083
+  B1 and B2 with equal click counts                  n 115 +0.066 [-0.005, +0.166] p 0.064
+  no marked overlap on any of the three              n  52 +0.163 [-0.074, +0.230] p 0.075
+this coda of A, or that voice in general
+  the coda heard                                     n 160 +0.092 [+0.055, +0.134] p 0.021
+  mean of that voice more than 30 s away             n 160 +0.026 [-0.025, +0.088] p 0.328
+strong cases
+  moved toward A in 0.557 of cases
+  without the 1 strongest +0.092
+  without the 3 strongest +0.063
+  without the 5 strongest +0.046
+  without the 10 strongest +0.016
+  without the 5 strongest either way +0.082
+nothing heard in between: B1, B2 with no other voice between them, A = nearest other voice outside
+  A before B1  n 147 -0.067 [-0.119, -0.010]
+  A after B2   n 142 +0.018 [-0.026, +0.065]
+
+$ check.py DATA
+second measurement: 131 sequences, 10 recordings, shift +0.011 [-0.092, +0.219]
+
+$ doubt.py OUT DATA
+1. the spectrum
+my measure rebuilt                             n 194 +0.113 [+0.060,+0.204] p 0.016
+window centred, 4 ms Blackman                  n 194 +0.112 [+0.047,+0.198] p 0.026
+centred 3 ms Hann                              n 194 +0.110 [+0.042,+0.194] p 0.028
+2 ms (-.5..+1.5)                               n 194 +0.120 [+0.069,+0.202] p 0.016
+5 ms (-1..+4)                                  n 194 +0.083 [+0.053,+0.149] p 0.034
+10 ms (-1..+9)                                 n 194 +0.039 [-0.013,+0.109] p 0.138
+rectangular                                    n 194 +0.061 [+0.019,+0.142] p 0.098
+12 bands                                       n 194 +0.127 [+0.068,+0.232] p 0.014
+6 bands                                        n 194 +0.155 [+0.093,+0.262] p 0.014
+48 bands                                       n 194 +0.103 [+0.052,+0.186] p 0.024
+no noise subtraction                           n 194 +0.102 [+0.044,+0.197] p 0.022
+floor .02                                      n 194 +0.119 [+0.032,+0.230] p 0.022
+power median first                             n 194 +0.115 [+0.062,+0.211] p 0.018
+2-12 kHz                                       n 194 +0.100 [+0.052,+0.170] p 0.030
+1.5-20 kHz                                     n 194 +0.114 [+0.057,+0.212] p 0.020
+3-20 kHz                                       n 194 +0.055 [-0.007,+0.145] p 0.118
+2-8 kHz                                        n 194 +0.093 [+0.053,+0.155] p 0.036
+all of check.py's choices                      n 194 +0.133 [+0.065,+0.220] p 0.020
+
+2. the callers
+codas 1058 reliable: first 790 second 628 both 543
+the two pulse intervals agree within .05 ms in 0.718, differ by more than .1 ms in 0.107; median difference -0.0071 ms
+first caller rule                                        n 194 +0.112 [+0.060,+0.208] p 0.010
+second caller rule, first spectrum                       n 128 +0.011 [-0.061,+0.138] p 0.423
+  in both                                                n  22 +0.068 [-0.039,+0.230] p 0.117
+  only first                                             n 172 +0.124 [+0.060,+0.219] p 0.017
+  only second                                            n 106 -0.028 [-0.111,+0.106] p 0.709
+only codas on which the two intervals agree              n  42 +0.054 [+0.005,+0.540] p 0.162
+first rule, all three codas agreed                       n  25 +0.070 [-0.025,+0.785] p 0.155
+first rule, some coda disputed                           n 169 +0.123 [+0.050,+0.219] p 0.016
+
+$ hawaii.py AUDIO --align
+near click times shifted 0 s: codas 99 median SNR 9.5 dB, peak over background 24.9 dB
+near click times shifted -0.05 s: codas 99 median SNR 0.9 dB, peak over background 14.1 dB
+near click times shifted 0.05 s: codas 99 median SNR 0.7 dB, peak over background 13.8 dB
+near click times shifted -0.2 s: codas 99 median SNR 1.1 dB, peak over background 14.3 dB
+  odd/even clicks correlate 0.83
+  SNR >= 3 35 triples, 29 pairs B1-B2, 4 recordings, top [('2017-09-18', 19), ('2017-07-16', 9), ('2017-10-28', 5), ('2017-07-31', 2)]
+  SNR >= 6 22 triples, 19 pairs B1-B2, 4 recordings, top [('2017-09-18', 10), ('2017-07-16', 7), ('2017-10-28', 4), ('2017-07-31', 1)]
+  SNR >= 10 9 triples, 7 pairs B1-B2, 3 recordings, top [('2017-07-16', 4), ('2017-10-28', 3), ('2017-09-18', 2)]
+  same 0.3 wait 30 30 triples, 23 pairs B1-B2, 4 recordings, top [('2017-09-18', 12), ('2017-07-16', 11), ('2017-10-28', 4), ('2017-07-31', 3)]
+  same 0.5 wait 15 25 triples, 22 pairs B1-B2, 4 recordings, top [('2017-09-18', 12), ('2017-07-16', 7), ('2017-10-28', 5), ('2017-07-31', 1)]
+  same 0.5 wait 30 34 triples, 27 pairs B1-B2, 4 recordings, top [('2017-09-18', 14), ('2017-07-16', 11), ('2017-10-28', 5), ('2017-07-31', 4)]
+far click times shifted 0 s: codas 5 median SNR 12.8 dB, peak over background 23.6 dB
+far click times shifted -0.05 s: codas 5 median SNR 0.8 dB, peak over background 14.3 dB
+far click times shifted 0.05 s: codas 5 median SNR 1.4 dB, peak over background 14.0 dB
+far click times shifted -0.2 s: codas 5 median SNR 0.8 dB, peak over background 14.0 dB
+  odd/even clicks correlate 0.917
+  SNR >= 3 2 triples, 2 pairs B1-B2, 1 recordings, top [('2017-07-19', 2)]
+  SNR >= 6 2 triples, 2 pairs B1-B2, 1 recordings, top [('2017-07-19', 2)]
+  SNR >= 10 2 triples, 2 pairs B1-B2, 1 recordings, top [('2017-07-19', 2)]
+  same 0.3 wait 30 3 triples, 3 pairs B1-B2, 1 recordings, top [('2017-07-19', 3)]
+  same 0.5 wait 15 2 triples, 2 pairs B1-B2, 1 recordings, top [('2017-07-19', 2)]
+  same 0.5 wait 30 3 triples, 3 pairs B1-B2, 1 recordings, top [('2017-07-19', 3)]
+
+$ hawaii.py AUDIO --power
+near 22 planted 0 estimate -0.001 sd 0.067 95th percentile at 0 0.134
+near 22 planted 0.1 estimate 0.093 sd 0.068  found 0.27
+near 22 planted 0.2 estimate 0.198 sd 0.084  found 0.7975
+near 22 planted 0.3 estimate 0.297 sd 0.093  found 0.9525
+near 22 planted 0.5 estimate 0.534 sd 0.112  found 1.0
+near, .5 ms, 30 s 34 planted 0 estimate -0.001 sd 0.056 95th percentile at 0 0.112
+near, .5 ms, 30 s 34 planted 0.1 estimate 0.091 sd 0.064  found 0.3975
+near, .5 ms, 30 s 34 planted 0.2 estimate 0.187 sd 0.069  found 0.8525
+near, .5 ms, 30 s 34 planted 0.3 estimate 0.291 sd 0.076  found 0.9925
+near, .5 ms, 30 s 34 planted 0.5 estimate 0.521 sd 0.098  found 1.0
+
+$ hawaii.py AUDIO
+NEAR (the score): 22 triples, 19 pairs B1-B2, 4 recordings, top [('2017-09-18', 10), ('2017-07-16', 7), ('2017-10-28', 4), ('2017-07-31', 1)]
+  spectrum  +0.019 [-0.108, +0.145] p 0.378  without each day 2017-07-16 +0.023 2017-07-31 +0.010 2017-09-18 +0.056 2017-10-28 +0.011  A SHIFT OF .2 EXCLUDED
+  tilt      -0.050 [-0.303, +0.202] p 0.639
+  noise     +0.195 [-0.015, +0.405] p 0.029
+near, .5 ms and 30 s: 34 triples, 27 pairs B1-B2, 4 recordings, top [('2017-09-18', 14), ('2017-07-16', 11), ('2017-10-28', 5), ('2017-07-31', 4)]
+  spectrum  -0.014 [-0.124, +0.096] p 0.580  without each day 2017-07-16 +0.019 2017-07-31 -0.018 2017-09-18 -0.046 2017-10-28 -0.031  A SHIFT OF .2 EXCLUDED
+  tilt      -0.055 [-0.243, +0.133] p 0.699
+  noise     +0.048 [-0.145, +0.241] p 0.331
+near, signal 3 dB: 35 triples, 29 pairs B1-B2, 4 recordings, top [('2017-09-18', 19), ('2017-07-16', 9), ('2017-10-28', 5), ('2017-07-31', 2)]
+  spectrum  +0.029 [-0.070, +0.129] p 0.283  without each day 2017-07-16 +0.013 2017-07-31 +0.020 2017-09-18 +0.123 2017-10-28 +0.031  A SHIFT OF .2 EXCLUDED
+  tilt      -0.069 [-0.263, +0.125] p 0.757
+  noise     +0.131 [-0.021, +0.282] p 0.048
+near, signal 10 dB: 9 triples, 7 pairs B1-B2, 3 recordings, top [('2017-07-16', 4), ('2017-10-28', 3), ('2017-09-18', 2)]
+  spectrum  +0.106 [-0.078, +0.291] p 0.138  without each day 2017-07-16 +0.003 2017-09-18 +0.093 2017-10-28 +0.325  INCONCLUSIVE
+  tilt      -0.011 [-0.462, +0.439] p 0.518
+  noise     +0.244 [-0.211, +0.699] p 0.142
+FAR, 19 July, groups kilometres apart: 3 triples, 3 pairs B1-B2, 1 recordings, top [('2017-07-19', 3)]
+  too few
+
+$ check_hawaii.py AUDIO
+Hawaii again: 27 sequences, 21 pairs, share -0.073, spread 0.089, p 0.716

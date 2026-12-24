@@ -1,0 +1,116 @@
+PART A: THE PLAN, RECOUNTED
+females 478 trials, 20 days, 301 successes, 120 whistled; one press 82 near 54 far 41
+   deviance 11.890, plain odds ratio 2.21
+males 543 trials, 23 days, 393 successes, 429 whistled; one press 37 near 101 far 12
+   deviance 19.789, plain odds ratio 2.70
+missing trial numbers {'females': 12, 'males': 4} blocks 132
+Q1 both | 3.14 | 1.87 to 5.29 | 580 trials, 51 blocks, 32 days
+Q2 both | 1.92 | 1.09 to 3.38 | 875 trials, 33 days | this 2.54 before 1.28 after 1.38
+Q3 both | 2.02 | 1.23 to 3.34 | 373 trials, 34 blocks, 23 days
+Q1 females | 3.60 | 1.56 to 8.32 | 364 trials, 26 blocks, 17 days
+Q2 females | 2.97 | 1.11 to 7.96 | 412 trials, 17 days | this 3.28 before 0.90 after 1.35
+Q3 females | 2.12 | 0.68 to 6.56 | 192 trials, 14 blocks, 10 days
+Q1 males | 2.82 | 1.37 to 5.82 | 216 trials, 25 blocks, 15 days
+Q2 males | 1.29 | 0.71 to 2.35 | 463 trials, 16 days | this 2.06 before 1.83 after 1.40
+Q3 males | 1.98 | 1.07 to 3.66 | 181 trials, 20 blocks, 13 days
+Q1 exact delay and dolphin sent second | 3.16 | 1.70 to 5.90 | 361 trials, 48 blocks, 27 days
+Q3 exact delay and dolphin sent second | 2.72 | 1.41 to 5.27 | 226 trials, 30 blocks, 18 days
+in-block success both: 75.3% with, 54.4% without; 641 trials, of which 61 in blocks with one outcome only
+in-block success females: 78.9% with, 59.9% without; 401 trials, of which 37 in blocks with one outcome only
+in-block success males: 70.5% with, 47.0% without; 240 trials, of which 24 in blocks with one outcome only
+training mix females: 19% of the extra whistled successes
+training mix males: 41% of the extra whistled successes
+
+PART B: ATTACKS CHOSEN BY THE REVIEWER, AFTER THE SCORE
+B1. Day resampling, 4,000 draws, 95% range of the odds ratio
+  Q1 both: 1.92 to 5.12
+  Q3 both: 1.29 to 3.25
+  Q1 females: 1.74 to 7.89
+  Q3 females: 0.82 to 5.38
+  Q1 males: 1.47 to 5.36
+  Q3 males: 1.19 to 3.48
+B2. Shorter runs, each pair alone
+  runs of 8: Q1 both | 2.57 | 1.50 to 4.42 | 374 trials, 61 blocks, 31 days
+  runs of 8: Q3 both | 1.68 | 1.02 to 2.77 | 229 trials, 40 blocks, 22 days
+  runs of 8: Q1 females | 3.13 | 1.26 to 7.75 | 230 trials, 34 blocks, 17 days
+  runs of 8: Q3 females | 1.85 | 0.56 to 6.19 | 108 trials, 17 blocks, 10 days
+  runs of 8: Q1 males | 2.13 | 1.12 to 4.07 | 144 trials, 27 blocks, 14 days
+  runs of 8: Q3 males | 1.61 | 0.88 to 2.92 | 121 trials, 23 blocks, 12 days
+  runs of 5: Q1 both | 2.19 | 1.24 to 3.87 | 275 trials, 63 blocks, 29 days
+  runs of 5: Q3 both | 1.52 | 0.79 to 2.89 | 171 trials, 41 blocks, 19 days
+  runs of 5: Q1 females | 2.94 | 1.29 to 6.74 | 166 trials, 36 blocks, 17 days
+  runs of 5: Q3 females | 1.80 | 0.45 to 7.23 | 77 trials, 17 blocks, 9 days
+  runs of 5: Q1 males | 1.58 | 0.72 to 3.44 | 109 trials, 27 blocks, 12 days
+  runs of 5: Q3 males | 1.38 | 0.59 to 3.23 | 94 trials, 24 blocks, 10 days
+  runs of 4: Q1 both | 2.69 | 1.48 to 4.88 | 214 trials, 59 blocks, 29 days
+  runs of 4: Q3 both | 1.55 | 0.80 to 3.03 | 120 trials, 34 blocks, 17 days
+  runs of 4: Q1 females | 3.44 | 1.46 to 8.12 | 125 trials, 33 blocks, 17 days
+  runs of 4: Q3 females | 2.01 | 0.49 to 8.24 | 51 trials, 14 blocks, 9 days
+  runs of 4: Q1 males | 2.04 | 0.91 to 4.58 | 89 trials, 26 blocks, 12 days
+  runs of 4: Q3 males | 1.34 | 0.54 to 3.34 | 69 trials, 20 blocks, 8 days
+B3. Whistle rows turned round inside each session (keeps bursts of whistling), 5,000 turns
+  Q1 both: extra whistled successes 24.1, turned 0.1 on average, p = 0.0002
+  Q1 females: extra whistled successes 12.5, turned 0.0 on average, p = 0.0004
+  Q1 males: extra whistled successes 11.6, turned -0.1 on average, p = 0.0006
+  Q3 both: extra whistled successes 9.3, turned 0.1 on average, p = 0.0080
+  Q3 females: extra whistled successes 3.3, turned 0.0 on average, p = 0.0612
+  Q3 males: extra whistled successes 6.0, turned -0.0 on average, p = 0.0220
+B4. Whistle of a trial n places away in the same session
+  both -3: 0.96 (0.53-1.74); -2: 0.71 (0.41-1.22); -1: 1.18 (0.76-1.82); +0: 3.14 (1.87-5.29); +1: 1.37 (0.81-2.33); +2: 1.21 (0.70-2.10); +3: 0.80 (0.48-1.35)
+  females -3: 0.79 (0.33-1.89); -2: 0.64 (0.29-1.41); -1: 0.83 (0.44-1.57); +0: 3.60 (1.56-8.32); +1: 1.44 (0.72-2.89); +2: 0.58 (0.30-1.13); +3: 0.77 (0.35-1.67)
+  males -3: 1.20 (0.50-2.89); -2: 0.79 (0.36-1.76); -1: 1.69 (0.90-3.17); +0: 2.82 (1.37-5.82); +1: 1.31 (0.55-3.11); +2: 2.64 (1.02-6.86); +3: 0.84 (0.38-1.86)
+B5. Without phases 5 and 6, where the start place changed between trials and is not in the table
+  Q1 both | 2.87 | 1.67 to 4.95 | 493 trials, 38 blocks, 24 days
+  Q3 both | 1.82 | 1.09 to 3.04 | 330 trials, 27 blocks, 17 days
+  Q1 females | 4.14 | 1.67 to 10.27 | 328 trials, 23 blocks, 15 days
+  Q3 females | 1.61 | 0.62 to 4.16 | 180 trials, 13 blocks, 9 days
+  Q1 males | 2.03 | 0.99 to 4.14 | 165 trials, 15 blocks, 9 days
+  Q3 males | 1.93 | 0.95 to 3.93 | 150 trials, 14 blocks, 8 days
+B6. Log gap, whistled minus silent, inside blocks (t uses days as the unit)
+  two presses, both: -0.25 (-0.48 to -0.01)
+  two presses, females: -0.14 (-0.51 to 0.23)
+  two presses, males: -0.37 (-0.64 to -0.11)
+  successes only, both: +0.05 (-0.18 to 0.28)
+  successes only, females: +0.16 (-0.15 to 0.47)
+  successes only, males: -0.16 (-0.47 to 0.15)
+B7. Steady whistling rate: whistling time of a near miss as a share of a success, blocks kept
+  (a free rate for every small block overstates the difference; C1 is the better guide)
+  females, near misses: 51% (so 49% shorter)
+  females, all failures: 28% (so 72% shorter)
+  males, near misses: 58% (so 42% shorter)
+  males, all failures: 45% (so 55% shorter)
+B7b. In-block success when both dolphins pressed (success against near miss)
+  both: 82.1% with, 71.8% without, 478 trials
+  females: 92.3% with, 85.5% without, 268 trials
+  males: 70.3% with, 55.9% without, 210 trials
+B8. Leaving out one day: smallest lower limit
+  Q1 both: lower limit 1.70 with odds ratio 3.02, without 06/08/2018; below 1 for 0 of 32 days
+  Q3 both: lower limit 1.07 with odds ratio 1.76, without 06/08/2018; below 1 for 0 of 23 days
+  Q1 females: lower limit 1.28 with odds ratio 3.12, without 02/06/2018; below 1 for 0 of 17 days
+  Q3 females: lower limit 0.55 with odds ratio 2.18, without 1/24/18; below 1 for 10 of 10 days
+  Q1 males: lower limit 1.08 with odds ratio 2.55, without 06/08/2018; below 1 for 0 of 15 days
+  Q3 males: lower limit 0.88 with odds ratio 1.56, without 06/08/2018; below 1 for 4 of 13 days
+
+PART C: MADE-UP WHISTLES, OWN CODE
+C1. A near miss has only a share of the whistling time of a success; real outcomes, whistles do nothing. Q3 odds ratio, mean of 300
+  females, share 0.75: 1.48
+  females, share 0.67: 1.72
+  females, share 0.56: 2.13
+  females, share 0.50: 2.43
+  males, share 0.75: 1.61
+  males, share 0.67: 1.95
+  males, share 0.56: 2.63
+  males, share 0.50: 3.19
+C2. Whistles wander on their own, real outcomes kept, 400 sets: how often Q1 and Q3 say yes (should be about 2.5%)
+  strength 1.0, memory 0.95: Q1 3.8%, Q3 2.8%
+  strength 1.0, memory 0.80: Q1 4.2%, Q3 4.0%
+  strength 1.0, memory 0.50: Q1 4.0%, Q3 2.2%
+  strength 2.5, memory 0.95: Q1 3.8%, Q3 4.5%
+  strength 2.5, memory 0.80: Q1 3.2%, Q3 3.5%
+  strength 2.5, memory 0.50: Q1 2.2%, Q3 3.5%
+C3. One slow mood drives both, 400 sets: is memory 0.95 strong enough to give 3.14?
+  memory 0.95, strength 2.5: Q1 mean 2.70, Q2 yes 13.0%, lead as large as 1.92 9.5%
+  memory 0.95, strength 3.5: Q1 mean 4.64, Q2 yes 24.2%, lead as large as 1.92 24.5%
+  memory 0.95, strength 5.0: Q1 mean 9.31, Q2 yes 46.0%, lead as large as 1.92 52.8%
+  memory 0.90, strength 2.0: Q1 mean 2.86, Q2 yes 17.5%, lead as large as 1.92 11.5%
+  memory 0.90, strength 2.5: Q1 mean 4.07, Q2 yes 29.2%, lead as large as 1.92 22.2%

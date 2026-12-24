@@ -1,0 +1,158 @@
+Promised numbers that a program prints and no document of the project states. Rerun on 24 December 2026, lines copied from the output, except the two lists of cases at the end, which keep only row numbers, classes and distances.
+
+== T-477, python3 -I experiments/ship_noise.py, "mean start-to-start interval by condition"
+coverage quiet: non-focal share 0.560, labels per bout 2.86, codas per bout 25.0, mean duration 0.991 s, mean own start-to-start interval 5.93 s
+coverage noise: non-focal share 0.560, labels per bout 2.23, codas per bout 15.6, mean duration 0.750 s, mean own start-to-start interval 5.12 s
+
+== T-564, python3 -I experiments/join_order.py, "gains ... for each ingredient by date" (nats per return, positive is better)
+grid date returns contrast flat pace history recent old immediate | pace gain activity gain recent gain old gain immediate gain
+grid 2014-04-16 71 23 1.2807938 1.3280291 1.4156347 1.4063609 1.4185946 1.3674022 -0.0472353 -0.0876056 0.0092738 -0.0029599 0.0482325
+grid 2014-04-24 19 9 1.1007661 1.0926680 1.1357027 1.1611556 1.1357027 1.1585674 0.0080981 -0.0430347 -0.0254529 0.0000000 -0.0228647
+grid 2014-04-29 6 0 0.3465736 0.5493061 0.7195814 0.7195814 0.7195814 0.7195814 -0.2027326 -0.1702752 0.0000000 0.0000000 0.0000000
+grid 2015-03-02 791 413 2.1722310 2.1596273 2.2404045 2.2505102 2.2696703 2.2382122 0.0126037 -0.0807772 -0.0101056 -0.0292657 0.0021924
+grid 2015-03-19 73 15 1.3139030 1.3775854 1.3624951 1.3813860 1.3741342 1.3902292 -0.0636824 0.0150903 -0.0188909 -0.0116391 -0.0277341
+grid 2015-03-26 201 66 1.5585198 1.5654888 1.6676287 1.6714994 1.6952725 1.6231425 -0.0069691 -0.1021399 -0.0038706 -0.0276438 0.0444862
+grid 2015-03-31 138 11 1.2213666 1.2591485 1.3617707 1.3633112 1.3687308 1.3735048 -0.0377819 -0.1026221 -0.0015405 -0.0069601 -0.0117341
+grid 2015-04-01 40 4 1.0131436 1.0847385 1.0229253 1.0472651 1.0194912 1.0268322 -0.0715949 0.0618133 -0.0243398 0.0034340 -0.0039069
+grid 2015-04-07 25 5 1.0997523 1.0025114 1.1632897 1.1796511 1.1508307 1.1601795 0.0972409 -0.1607783 -0.0163614 0.0124590 0.0031102
+grid 2015-04-10 111 22 1.4080889 1.4392252 1.4217269 1.4115950 1.4412860 1.3888055 -0.0311363 0.0174983 0.0101318 -0.0195592 0.0329214
+grid 2016-04-12 72 11 1.3989802 1.4701280 1.4479535 1.4438516 1.4639391 1.4220511 -0.0711478 0.0221745 0.0041019 -0.0159856 0.0259024
+grid 2016-04-24 34 1 1.4439038 1.4000451 1.5468905 1.5504964 1.5406500 1.5390336 0.0438587 -0.1468454 -0.0036060 0.0062404 0.0078568
+grid 2016-05-12 17 2 1.2534688 1.2111814 1.1445125 1.1690356 1.1445125 1.1432858 0.0422874 0.0666690 -0.0245232 0.0000000 0.0012267
+grid 2016-05-13 19 0 0.9044134 1.0187325 0.9418387 0.9418387 0.9301298 0.9175502 -0.1143191 0.0768938 0.0000000 0.0117088 0.0242885
+
+== T-865, python3 -I experiments/lead_placebo.py, "Per date: O and E_own for both cues"
+[run] per date: date events | lag O/E_own | lead O/E_own | favours
+[run]   16-04-2014   73 |  14/  5.87 = 2.39 |  25/ 11.85 = 2.11 | lag
+[run]   24-04-2014   23 |   0/  1.24 = 0.00 |   5/  2.05 = 2.43 | lead
+[run]   29-04-2014    2 |   0/  0.00 = nan |   0/  0.00 = nan |
+[run]   02-03-2015  378 | 135/ 68.59 = 1.97 | 110/ 91.96 = 1.20 | lag
+[run]   19-03-2015   60 |  11/  7.79 = 1.41 |   6/  5.32 = 1.13 | lag
+[run]   26-03-2015  184 |  36/ 19.43 = 1.85 |  64/ 36.98 = 1.73 | lag
+[run]   31-03-2015   59 |   9/  6.84 = 1.32 |   9/  5.13 = 1.75 | lead
+[run]   01-04-2015   21 |  11/  5.28 = 2.08 |   3/  5.18 = 0.58 | lag
+[run]   07-04-2015   13 |   7/  3.38 = 2.07 |   4/  3.89 = 1.03 | lag
+[run]   10-04-2015   67 |  16/  6.57 = 2.44 |  21/ 16.93 = 1.24 | lag
+[run]   12-04-2016   40 |  10/  4.18 = 2.39 |  13/  7.61 = 1.71 | lag
+[run]   24-04-2016    6 |   1/  0.64 = 1.56 |   2/  1.88 = 1.07 |
+[run]   12-05-2016   18 |   5/  2.50 = 2.00 |   7/  6.85 = 1.02 | lag
+[run]   13-05-2016   15 |   7/  3.60 = 1.94 |   3/  5.48 = 0.55 | lag
+
+== T-565, python3 -I experiments/click_vowel.py --rotations 0, "change rates by (z, a) and by date" and "per-tag change rates"
+Audit change rates by date: date, z=0 a=0 | z=1 a=0 | z=0 a=1 | z=1 a=1
+  2014-04-16 36/250 (0.1440) | 11/52 (0.2115) | 2/13 (0.1538) | 4/17 (0.2353)
+  2014-04-24 3/92 (0.0326) | 0/19 (0.0000) | 1/1 (1.0000) | 0/0
+  2014-04-29 4/16 (0.2500) | 0/0 | 0/0 | 0/0
+  2015-03-02 35/883 (0.0396) | 23/382 (0.0602) | 3/39 (0.0769) | 1/28 (0.0357)
+  2015-03-19 17/234 (0.0726) | 4/45 (0.0889) | 0/7 (0.0000) | 1/6 (0.1667)
+  2015-03-26 37/551 (0.0672) | 22/174 (0.1264) | 3/26 (0.1154) | 6/35 (0.1714)
+  2015-03-31 8/209 (0.0383) | 3/38 (0.0789) | 2/8 (0.2500) | 1/3 (0.3333)
+  2015-04-01 0/23 (0.0000) | 1/13 (0.0769) | 0/2 (0.0000) | 0/2 (0.0000)
+  2015-04-07 0/44 (0.0000) | 0/7 (0.0000) | 0/1 (0.0000) | 0/1 (0.0000)
+  2015-04-10 27/141 (0.1915) | 3/27 (0.1111) | 0/10 (0.0000) | 1/4 (0.2500)
+  2016-04-12 27/125 (0.2160) | 15/76 (0.1974) | 0/5 (0.0000) | 0/1 (0.0000)
+  2016-04-24 0/9 (0.0000) | 0/4 (0.0000) | 0/1 (0.0000) | 0/0
+  2016-05-12 3/69 (0.0435) | 1/8 (0.1250) | 2/11 (0.1818) | 0/0
+  2016-05-13 7/58 (0.1207) | 0/12 (0.0000) | 0/0 | 1/2 (0.5000)
+Per tag: tag, transitions, cue, change rate cue | no cue
+  sw061b 1332 410 24/410 (0.0585) | 38/922 (0.0412)
+  sw078a 202 43 4/43 (0.0930) | 4/159 (0.0252)
+  sw078b 27 0 0/0 | 6/27 (0.2222)
+  sw078c 63 8 1/8 (0.1250) | 7/55 (0.1273)
+  sw085a 786 209 28/209 (0.1340) | 40/577 (0.0693)
+  sw090a 206 20 2/20 (0.1000) | 9/186 (0.0484)
+  sw090b 52 21 2/21 (0.0952) | 1/31 (0.0323)
+  sw091a 20 10 0/10 (0.0000) | 0/10 (0.0000)
+  sw091b 20 5 1/5 (0.2000) | 0/15 (0.0000)
+  sw097a 53 8 0/8 (0.0000) | 0/45 (0.0000)
+  sw100a 92 15 0/15 (0.0000) | 13/77 (0.1688)
+  sw100b 90 16 4/16 (0.2500) | 14/74 (0.1892)
+  sw103a 207 77 15/77 (0.1948) | 27/130 (0.2077)
+  sw106a 210 31 5/31 (0.1613) | 28/179 (0.1564)
+  sw106b 122 38 10/38 (0.2632) | 10/84 (0.1190)
+  sw114a 3 0 0/0 | 1/3 (0.3333)
+  sw114b 109 19 0/19 (0.0000) | 3/90 (0.0333)
+  sw115b 14 4 0/4 (0.0000) | 0/10 (0.0000)
+  sw119a 16 0 0/0 | 4/16 (0.2500)
+  sw133a 88 8 1/8 (0.1250) | 5/80 (0.0625)
+  sw134a 72 14 1/14 (0.0714) | 7/58 (0.1207)
+
+
+Added on 24 December 2026: promised numbers that were missing from pages by the author of this check.
+
+== T-1530, python3 -I experiments/call_memory.py --turns 20, the four predictions by date
+by date: targets, bits with T, gains P1 P2 P3 P4
+  sw061 1226 1.710 +0.273 +0.119 +0.019 +0.017
+  sw078  204 1.750 +0.079 -0.027 +0.008 -0.002
+  sw085  385 0.970 +0.185 +0.090 -0.006 +0.017
+  sw090  387 1.003 +0.144 +0.089 -0.005 +0.013
+  sw091  150 1.420 +0.144 +0.162 -0.003 +0.022
+  sw097   38 1.570 +0.047 +0.176 +0.023 +0.007
+  sw100  196 1.145 +0.003 +0.186 +0.000 +0.007
+  sw106  148 2.455 +0.084 +0.050 +0.000 +0.004
+  sw114   42 0.649 -0.009 +0.140 +0.001 +0.005
+  sw115   40 2.119 +0.278 +0.328 -0.001 -0.013
+  sw119   95 0.900 +0.126 +0.067 +0.005 +0.037
+  sw133  170 1.341 +0.055 +0.045 +0.008 +0.005
+  sw134   34 1.709 +0.201 -0.165 +0.021 -0.000
+
+== T-1319, python3 -I experiments/w04_tail_transfer.py, "Report every call": the ten of the birth, S05 row and distance to the nearest library call
+  row 360 nearest 0.041
+  row 947 nearest 0.044
+  row 1535 nearest 0.867
+  row 1853 nearest 0.442
+  row 2240 nearest 0.052
+  row 2694 nearest 0.056
+  row 3570 nearest 0.365
+  row 3649 nearest 0.751
+  row 5182 nearest 0.057
+  row 5639 nearest 0.035
+
+== T-1323, python3 -I experiments/w04_tail_opening.py, "Report every case": 18 Pacific (S02) and 29 Caribbean calls (S28V, and S01 where marked older), number in the catalogue, my class and distance
+  S02 875 mild nearest 0.265
+  S02 3057 sharp nearest 0.344
+  S02 3517 sharp nearest 0.935
+  S02 3518 mild nearest 0.999
+  S02 3519 sharp nearest 0.456
+  S02 4978 mild nearest 0.319
+  S02 6870 sharp nearest 0.447
+  S02 8299 sharp nearest 0.709
+  S02 8430 mild nearest 0.077
+  S02 8593 sharp nearest 0.515
+  S02 9158 mild nearest 0.394
+  S02 15499 mild nearest 0.239
+  S02 21980 sharp nearest 0.492
+  S02 21983 sharp nearest 0.602
+  S02 21984 mild nearest 0.595
+  S02 21987 sharp nearest 0.560
+  S02 21988 mild nearest 0.484
+  S02 23257 mild nearest 0.132
+  S28V 19810255 mild nearest 0.214
+  S28V 19810302 mild nearest 0.057
+  S28V 19810307 mild nearest 0.055
+  S28V 19810347 sharp nearest 0.156
+  S28V 19810349 mild nearest 0.117
+  S28V 19900339 sharp nearest 0.082
+  S28V 19900379 mild nearest 0.063
+  S28V 19900103 mild nearest 0.091
+  S28V 19900105 mild nearest 0.048
+  S28V 19900158 mild nearest 0.051
+  S28V 19900668 sharp nearest 0.075
+  S28V 19900686 sharp nearest 0.078
+  S28V 20180873 sharp nearest 0.106
+  S28V 20180921 sharp nearest 0.062
+  S28V 20181060 sharp nearest 0.045
+  S28V 20181071 sharp nearest 0.153
+  S28V 20180523 mild nearest 0.169
+  S28V 20190864 mild nearest 0.082
+  S28V 20191814 mild nearest 0.084
+  older S01 30 mild nearest 0.088
+  older S01 1242 mild nearest 0.068
+  older S01 1314 sharp nearest 0.170
+  older S01 1391 mild nearest 0.278
+  older S01 1607 mild nearest 0.318
+  older S01 1609 sharp nearest 0.057
+  older S01 1610 sharp nearest 0.036
+  older S01 2891 mild nearest 0.106
+  older S01 2895 mild nearest 0.097
+  older S01 3841 sharp nearest 0.215

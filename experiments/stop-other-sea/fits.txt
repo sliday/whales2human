@@ -1,0 +1,13 @@
+dives dealt to a start where they outlast the next one, T-1642: mean over tags 0%, up to 1%
+T-1642 a companion starts, the hunt lasts longer (min)
+  planned                                   any  +1.24  p 0.0058   fits  +1.24  p 0.0048   rests  +0.66  p 0.0722
+  from ten minutes before the start         any  +0.67  p 0.0432   fits  +0.69  p 0.0410   rests  +0.71  p 0.0186
+T-1642 other sea (hunts ended, seen less expected)
+  fewer after the start                     any  +4.96  p 0.7044   fits  +3.68  p 0.6540   rests  -2.12  p 0.3792
+  step from before to after                 any  -7.19  p 0.3088   fits  -9.72  p 0.2472   rests  -8.36  p 0.2256
+T-1229 a companion stops, the hunt ends sooner (min)
+  all, measured clocks                      any  -0.82  p 0.1096   fits  -0.84  p 0.1006   rests  -0.48  p 0.2052
+  begun 3 to 15 min apart, measured clocks  any  -3.55  p 0.0146   fits  -3.61  p 0.0162   rests  -3.07  p 0.0208
+T-1434 dives begun together end together (min apart)
+  within 1 min, planned                     any  -1.13  p 0.2200   fits  -1.10  p 0.2276   rests  -0.79  p 0.2212
+  within 5 min, side check                  any  -2.89  p 0.0276   fits  -1.84  p 0.0968   rests  -0.97  p 0.1712

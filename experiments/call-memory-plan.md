@@ -61,3 +61,15 @@ So a miss on P3 speaks against strong wear and not against weak wear. A miss on 
 - Leave out the best date. Report the seven development and the six later dates apart.
 
 Limits known in advance: caller labels are retrospective, the table is a partial annotation, and a call in the table was not necessarily heard. No claim about meaning or intent.
+
+## Added 24 December, after the result
+
+This plan left out the settings that the program tries. @YevgeniyMovsesov had to guess them for a recount ([#2605](https://github.com/DenisSergeevitch/whales2human/pull/2605)). No result changes, these are the lines of [the program](call_memory.py) as it ran:
+
+- **Chance of a kind** = (β · mix + weight of earlier calls of that kind) / (β + weight of all earlier calls). *Mix* is the share of the kind on each other date, with ½ added to every count, averaged over those dates. β is one of .05, .1, .2, .4, .8, 1.6, 3.2.
+- **Fading** is exponential. The weight falls to 1/e after 5, 10, 20, 40, 80, 160 or 320 s, or never.
+- **TM:** the weight also falls to 1/e after 1, 2, 4, 8, 16 or 32 calls of other voices since, or never.
+- **TC:** a call of another voice counts 0, .03, .1, .3 or 1 times as much as an own call.
+- **The part that never fades** is 0, .03, .1 or .3 of the weight.
+- A date is scored if it has 20 such calls or more.
+- The model over own calls since (K), reported beside these, falls to 1/e after .5, 1, 2, 4, 8 or 16 calls, or never.

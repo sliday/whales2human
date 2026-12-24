@@ -1,0 +1,7 @@
+per single judged axis: template from post of other rests, applied to pre and post, trigger one axis; cc (null mean); sign flip would show as negative
+trigger x pre cc x,y,z mean [0.89 0.48 0.54] null [0.9  0.23 0.31] by whale [[0.89, 0.44, 0.57], [0.92, 0.43, 0.48], [0.85, 0.55, 0.57]]
+trigger x post cc x,y,z mean [0.98 0.91 0.92] null [0.94 0.39 0.59] by whale [[0.98, 0.91, 0.94], [0.98, 0.88, 0.81], [0.99, 0.92, 0.99]]
+trigger y pre cc x,y,z mean [0.51 0.86 0.54] null [0.34 0.87 0.26] by whale [[0.61, 0.83, 0.79], [0.41, 0.85, 0.49], [0.53, 0.89, 0.43]]
+trigger y post cc x,y,z mean [0.91 0.95 0.9 ] null [0.54 0.89 0.59] by whale [[0.95, 0.97, 0.99], [0.83, 0.9, 0.78], [0.95, 0.98, 0.96]]
+trigger z pre cc x,y,z mean [0.55 0.42 0.92] null [0.35 0.18 0.92] by whale [[0.56, 0.55, 0.95], [0.52, 0.28, 0.88], [0.57, 0.44, 0.94]]
+trigger z post cc x,y,z mean [0.87 0.92 0.97] null [0.59 0.55 0.93] by whale [[0.95, 0.95, 0.98], [0.67, 0.87, 0.95], [0.98, 0.93, 0.99]]

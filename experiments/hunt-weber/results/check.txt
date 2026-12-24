@@ -1,0 +1,1 @@
+132 tags: beta 1.01 (95% 0.91 to 1.11), median 0.98, error of one gap 3.0%

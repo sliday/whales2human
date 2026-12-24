@@ -1,0 +1,18 @@
+as listed 2.54 (2.05 to 3.14) starts 959 O, E (262, 135.90308219013554)
+repaired, every double mark deleted from both codas 2.41 (2.00 to 2.89) starts 961 O, E (255, 136.69197705161497) rows lost 1
+double-marked rows dropped as cue 1.99 (1.61 to 2.46) O, E (211, 126.23478880085682)
+as many near misses dropped: median 2.06, 90% of 500 draws 1.99 to 2.13; doubles over near misses 0.965; share of draws at or below the doubles 0.066
+VERDICT: stands | size: between
+-- also planned
+as listed: begun in the second before 2.99, in the second after 1.91, ratio 1.57
+repaired: begun in the second before 2.81, in the second after 1.87, ratio 1.51
+dropped: begun in the second before 2.18, in the second after 1.58, ratio 1.38
+without 2 March 2015: as listed 2.52 (1.42 to 4.49) | repaired 2.39 (1.46 to 3.92) | dropped 1.95 (1.10 to 3.43) | near misses dropped 1.99 (1.87 to 2.10) | undecided | size: alike
+does the click belong? share that fits better without it (testable)
+   other first | double 3/23 = 13% | true click 18/115 = 16% | planted extra 74/144 = 51% | not testable 6
+   other inside | double 10/112 = 9% | true click 28/578 = 5% | planted extra 350/607 = 58% | not testable 11
+   other last | double 3/28 = 11% | true click 7/140 = 5% | planted extra 18/149 = 12% | not testable 2
+   wearer first | double 1/30 = 3% | true click 22/152 = 14% | planted extra 97/157 = 62% | not testable 2
+   wearer inside | double 3/116 = 3% | true click 42/573 = 7% | planted extra 331/634 = 52% | not testable 13
+   wearer last | double 0/25 = 0% | true click 5/128 = 4% | planted extra 7/135 = 5% | not testable 2
+repaired only where the click does not belong 2.52 (2.05 to 3.11) clicks deleted 20 rows lost 0

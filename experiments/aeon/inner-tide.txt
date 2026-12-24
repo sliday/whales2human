@@ -1,0 +1,7 @@
+found: one recording +0.27, three days apart or more, same phase less opposite phase -0.017
+planted, steady tide, 1.0 errors of a drift: one recording +0.05, days apart +0.092 (+0.048 to +0.148)
+planted, steady tide, 1.5 errors of a drift: one recording +0.11, days apart +0.176 (+0.117 to +0.239)
+planted, steady tide, 2.0 errors of a drift: one recording +0.14, days apart +0.319 (+0.254 to +0.408)
+planted, neap half as strong as spring, 1.0 errors of a drift: one recording +0.04, days apart +0.049 (+0.008 to +0.081)
+planted, neap half as strong as spring, 1.5 errors of a drift: one recording +0.07, days apart +0.098 (+0.021 to +0.179)
+planted, neap half as strong as spring, 2.0 errors of a drift: one recording +0.11, days apart +0.172 (+0.122 to +0.251)

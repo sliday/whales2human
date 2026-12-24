@@ -1,0 +1,21 @@
+Test 1
+  companion joined: other next 98/262, clocks expect 138.5
+  nobody joined: other next 323/544, clocks expect 346.3
+  raw -0.894, beta -0.520
+Test 2
+  companion joined the wearer: other next 86/246, clocks expect 126.0
+  wearer joined the companion: other next 150/237, clocks expect 160.4
+  raw -1.166, rho -0.548
+T36's own sample
+  development, cue 1: other next 39/116, clocks expect 62.8
+  development, cue 0: other next 175/294, clocks expect 189.4
+  later, cue 1: other next 9/26, clocks expect 12.7
+  later, cue 0: other next 33/57, clocks expect 36.2
+Own next start within 4 s of one's own last start (joint starts, all pairs)
+  wearer opener: 66/254 = 0.260
+  wearer joiner: 91/244 = 0.373
+  wearer after a coda alone: 88/523 = 0.168
+  non-wearer opener: 74/244 = 0.303
+  non-wearer joiner: 59/254 = 0.232
+  non-wearer after a coda alone: 260/940 = 0.277
+Same 1289 cases, cues and outcomes as score.py. Largest difference in p 0.000151

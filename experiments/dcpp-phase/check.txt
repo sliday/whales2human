@@ -1,0 +1,5 @@
+counts 184 113 D -0.0012474 rank 11
+relative skill, percent
+original -8.577 outside -9.479 refit -15.505
+delayed outside 73 17.755
+single omissions reversing sign (day, bin) [((12, 134), -6.349)]

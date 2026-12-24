@@ -1,0 +1,4 @@
+callers louder by 6 dB or more: 4 of 227 runs begin as answers, by chance 2.9 (0 to 7) of 303 moved starts that pass the rule, two-sided p 0.5381
+  as a share: 1.8% against 1.0%
+  if only the 227 runs themselves are moved: 1.7 by chance, 186 of them pass the rule after the move, 0.9%
+  by group: mn23_201 0 of 10 against 0.0 of 19, mn23_204 0 of 17 against 0.4 of 37, mn24_202 0 of 22 against 0.4 of 32, mn25_174 3 of 109 against 1.6 of 126, mn25_176 1 of 69 against 0.5 of 89

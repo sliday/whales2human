@@ -1,0 +1,7 @@
+# How many paired shape decisions survive bounded click displacement?
+
+Known contextpairs outcomes (a697c1e91). [#975](../theories/current/round-order.md) and [#962](../theories/current/click-rounding.md) concern rounding and interval order. Pairaxis removes coordinates and pairblind changes assignment. Here bound the correct-versus-swapped margin under shared click displacements, with uncertain training templates. The S24G paper and supplement specify acquisition and processing, without a validated per-onset error limit.
+
+* Freeze U 5R1 and all 1+1+3 contextpairs cells, with separate F and J checks and deletion of the 5562/6058 pair. Keep catalogue membership and types fixed. Inventory stored interval grids by year and compare with documentation.
+* Independently bound every click displacement by 0, 0.05, 0.1, 0.5, 1 or 2 ms. The two half-grid examples are sensitivity scales only. Apply to both early and late calls, with late-only as diagnostic. A click has one displacement for both adjacent intervals. One realization per source row across all uses.
+* Enclose each normalized share at the 32 vertices of the five-click displacement box. Propagate outward-rounded coordinate intervals through template means and twice the dot product of early and late differences. Fixed ±1e−12 tie tolerance. Count certified correct, wrong and ties, unresolved and conservative accuracy bounds by date and cell. Compare original equal-late-date weights and reused counts, without probabilities. A missing certificate does not establish a reversal.

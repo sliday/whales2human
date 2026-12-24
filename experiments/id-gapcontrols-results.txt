@@ -1,0 +1,23 @@
+no eighth 0
+zero medians 0
+panel subset method pairs original_holds control_holds retained unmarked exact incomplete other inexact share
+Remote all raw 388 154 226 396 162 84 144 6 150 0.358974
+Remote all uniform 388 154 226 198 81 42 72 3 75 0.358974
+Remote all day_ratio 388 154 226 198 22 127/2 215/2 5 225/2 0.360795
+Remote all day_confidence 388 154 226 198 139/2 56 141/2 2 145/2 0.435798
+Remote all day_product 388 154 226 198 59 65 69 5 74 0.467626
+Remote all day_simple 388 154 226 198 63 65 65 5 70 0.481481
+Remote all file_ratio 388 154 226 198 22 127/2 215/2 5 225/2 0.360795
+Remote all file_confidence 388 154 226 198 141/2 111/2 70 2 72 0.435294
+Remote all file_product 388 154 226 198 59 66 68 5 73 0.47482
+Remote all file_simple 388 154 226 198 125/2 66 129/2 5 139/2 0.487085
+S04 all raw 146 89 124 79 22 21 36 0 36 0.368421
+S04 all uniform 146 89 124 79/2 11 21/2 18 0 18 0.368421
+S04 all day_ratio 146 89 124 79/2 1 15 47/2 0 47/2 0.38961
+S04 all day_confidence 146 89 124 79/2 11 17 23/2 0 23/2 0.596491
+S04 all day_product 146 89 124 79/2 2 20 35/2 0 35/2 0.533333
+S04 all day_simple 146 89 124 79/2 4 20 31/2 0 31/2 0.56338
+S04 all file_ratio 146 89 124 79/2 4 31/2 20 0 20 0.43662
+S04 all file_confidence 146 89 124 79/2 11 35/2 11 0 11 0.614035
+S04 all file_product 146 89 124 79/2 4 39/2 16 0 16 0.549296
+S04 all file_simple 146 89 124 79/2 15/2 37/2 27/2 0 27/2 0.578125

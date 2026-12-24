@@ -1,0 +1,38 @@
+DT: 146 files, 3620826 clicks to 16 May 2017, 28727 slots
+GC: 240 files, 25087816 clicks to 16 May 2017, 106528 slots
+MC: 309 files, 50834929 clicks to 16 May 2017, 209292 slots
+
+1. Learnt from hand labels away from midnight, without GC from July 2016. Called small/middle/large:
+   DT, learnt without it: by hand small 12517: 84%/15%/0%; by hand middle 2067: 8%/85%/7%; by hand large 461: 1%/45%/54%
+   GC, learnt without it: by hand small 47809: 91%/9%/0%; by hand middle 3744: 9%/88%/2%; by hand large 820: 5%/76%/19%
+   MC, learnt without it: by hand small 138154: 94%/6%/0%; by hand middle 4593: 19%/73%/8%; by hand large 773: 28%/38%/34%
+   GC from July 2016: by hand small 10789: 91%/9%/0%; by hand middle 445: 5%/91%/4%; by hand large 154: 14%/35%/51%
+   groups at GC with 50% of their clicks: called large 0.1%, middle 7.0% (86% have enough pairs)
+   groups at GC with 15% of their clicks: called large 0.3%, middle 2.8% (41% have enough pairs)
+   groups at MC with 50% of their clicks: called large 0.2%, middle 5.9% (88% have enough pairs)
+   groups at MC with 15% of their clicks: called large 0.0%, middle 2.1% (35% have enough pairs)
+
+2. The test of the plan with these labels
+   818 large episodes, 40 begin in the first hour of a UTC day, even would be 34
+   24 h before and after: before 5.82 h a day, after 6.08; after/before 1.04 (0.95 to 1.15), p 0.368; 461 episodes, 291 weeks
+   without GC from July 2016: before 6.37 h a day, after 6.62; after/before 1.04 (0.94 to 1.15), p 0.442; 382 episodes, 257 weeks
+
+3. The first hours. A slow whale is one called middle or large
+   as labelled: 1011 episodes, only after 195, only before 119, p 0.0001
+      without GC from July 2016: 890 episodes, only after 162, only before 108, p 0.0011
+      from August 2015: 312 episodes, only after 66, only before 39, p 0.0201
+   visits of groups, 2073: called slow in 16.0% of the first three slots and 10.4% of the last three
+      after a pause of 10 to 55 min inside a visit less before it: -0.001 +- 0.002 (25059)
+      after a pause of 60 to 120 min inside a visit less before it: -0.003 +- 0.009 (1629)
+      after a pause of 125 to 240 min inside a visit less before it: +0.036 +- 0.013 (931)
+   slow labels at both ends of group visits taken away: 955 episodes, only after 125, only before 71, p 0.0002
+      without GC from July 2016: 839 episodes, only after 100, only before 62, p 0.0049
+      from August 2015: 297 episodes, only after 43, only before 26, p 0.0900
+
+4. Whose slow clicks are they? The same episodes, parted
+   slow clicks inside a visit of a group: 686 episodes, only after 75, only before 41, p 0.0021
+   slow clicks that touch no visit: 269 episodes, only after 50, only before 30, p 0.0452
+      from August 2015: 109 episodes, only after 17, only before 13, p 0.6404
+   a group is six small slots or more within the 4 h: 955 episodes, only after 149, only before 126, p 0.1760
+      without GC from July 2016: 839 episodes, only after 128, only before 112, p 0.3237
+      from August 2015: 297 episodes, only after 49, only before 41, p 0.4669

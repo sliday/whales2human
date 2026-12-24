@@ -1,0 +1,47 @@
+mornings 30 departures with a comparison 24 pairs 63 pairs without sound 4
+PRIMARY same clock: log odds of leaving next per 10 dB/h 0.55 (-0.24 to 1.33) p=0.0751
+  without Bissoe     0.55
+  without Bosvathick 1.02
+  without CR A       0.61
+  without CR2019     0.58
+  without Gweek      0.13
+  without Trevales   0.46
+VERDICT UNDECIDED
+S1 own window, same pairs: 1.04 (-0.15 to 2.23) p=0.0212
+S2 rise and first departure less roost, cloud, rain: authors' slope r=-0.50, my hour slope r=-0.62, low-pitch noise r=-0.19
+S6 what the window alone gives (calling of the other mornings at the same minutes): r=-0.60; my hour slope less that: r=-0.37
+S3 same clock without weather: 0.07 (-0.36 to 0.50) p=0.3600
+S4 leaver rose more: same clock 0.524, own window 0.476 of pairs
+S5 window 20 lead 5 event fd: departures 24 pairs 66 lost 1 effect 0.06 (-0.62 to 0.73) p=0.4437 own window 0.38
+S5 window 20 lead 10 event fd: departures 24 pairs 65 lost 2 effect 0.25 (-0.42 to 0.91) p=0.2326 own window 0.31
+S5 window 30 lead 0 event fd: departures 24 pairs 65 lost 2 effect 0.75 (-0.25 to 1.74) p=0.0585 own window 1.11
+S5 window 30 lead 10 event fd: departures 23 pairs 60 lost 7 effect 0.68 (-0.16 to 1.53) p=0.0508 own window 0.82
+S5 window 40 lead 0 event fd: departures 24 pairs 61 lost 6 effect 1.07 (-0.09 to 2.22) p=0.0212 own window 1.52
+S5 window 30 lead 5 event d : departures 24 pairs 64 lost 4 effect 0.67 (-0.11 to 1.44) p=0.0327 own window 0.73
+S5 window 30 lead 0 event d : departures 24 pairs 66 lost 2 effect 0.61 (-0.34 to 1.56) p=0.0942 own window 0.90
+every departure: roost, date, rise of the leaver | rises of those still there, dB/h
+  Bissoe 15.11.19 -3 | 17.11.19:3 22.11.19:-11 25.11.19:-7
+  Bissoe 17.11.19 -1 | 21.11.19:-14
+  Bissoe 22.11.19 -12 | 17.11.19:2 25.11.19:-6
+  Bissoe 25.11.19 -6 | 17.11.19:3 21.11.19:-13
+  Bissoe 29.11.19 -3 | 15.11.19:7 17.11.19:6 22.11.19:-3 25.11.19:-5 01.12.19:-14
+  Bissoe 01.12.19 -15 | 15.11.19:-3 17.11.19:6 22.11.19:-8 25.11.19:-8
+  Bosvathick 17.01.19 -9 | 18.01.19:15
+  Bosvathick 19.01.19 -3 | 17.01.19:9 18.01.19:13
+  CR A 30.11.18 8 | 06.12.18:12 08.12.18:26 10.12.18:24 11.12.18:16 12.12.18:4
+  CR A 08.12.18 23 | 06.12.18:14
+  CR A 10.12.18 17 | 06.12.18:3 08.12.18:46 11.12.18:4
+  CR A 11.12.18 1 | 06.12.18:14
+  CR A 12.12.18 12 | 06.12.18:5 08.12.18:47 10.12.18:19 11.12.18:8
+  CR2019 20.01.19 15 | 21.01.19:13
+  Gweek 02.03.19 5 | 05.03.19:-17 06.03.19:9 07.03.19:-7 09.03.19:-6 21.03.19:31
+  Gweek 05.03.19 -13 | 06.03.19:6 07.03.19:-7 09.03.19:-5
+  Gweek 07.03.19 -6 | 06.03.19:-5
+  Gweek 09.03.19 -6 | 06.03.19:-5
+  Gweek 21.03.19 28 | 06.03.19:6 07.03.19:-7 09.03.19:-5
+  Gweek 25.03.19 35 | 02.03.19:-6 05.03.19:-12 06.03.19:21 07.03.19:-7 09.03.19:2 21.03.19:32
+  Trevales 11.02.19 -20 | 18.02.19:-26
+  Trevales 12.02.19 -24 | 11.02.19:-24 16.02.19:-19 18.02.19:-35 19.02.19:-27
+  Trevales 16.02.19 -15 | 11.02.19:-27 18.02.19:-35
+  Trevales 19.02.19 -24 | 11.02.19:-27 18.02.19:-35
+mornings that start no comparison: ['21.11.19', '18.01.19', '06.12.18', '21.01.19', '06.03.19', '18.02.19']

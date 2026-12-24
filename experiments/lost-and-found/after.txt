@@ -1,0 +1,34 @@
+1. Each season against its own chance. Clock moved by at least 12 days: losses, meetings, watched days, all shifts summed
+   2002  true clock (41, 7, 282)  moved (35, 0, 173)  per 100 watched days 2.5 against 0.0
+   2003  true clock (50, 23, 262)  moved (330, 80, 1750)  per 100 watched days 8.8 against 4.6
+   2005  true clock (12, 1, 60)  moved (43, 5, 117)  per 100 watched days 1.7 against 4.3
+   2011  true clock (14, 7, 115)  moved (45, 9, 302)  per 100 watched days 6.1 against 3.0
+
+2. The score with chance taken season by season
+   all losses                                     meetings  38  by accident 18.7 (6.3 to 69.0)  p more 0.070
+   lasting losses                                 meetings  13  by accident  5.8 (0.0 to 14.2)  p more 0.043
+   without 2805719 (in 14 meetings), all          meetings  24  by accident 11.9 (1.8 to 56.9)  p more 0.118
+   without 2805719, lasting                       meetings   5  by accident  2.3 (0.0 to 8.6)  p more 0.125
+   without 2800843 (in 9 meetings), all           meetings  29  by accident 13.2 (2.5 to 60.8)  p more 0.088
+   without 2800843, lasting                       meetings  10  by accident  3.7 (0.0 to 11.7)  p more 0.040
+   without 2800829 (in 5 meetings), all           meetings  33  by accident 16.7 (4.8 to 61.6)  p more 0.088
+   without 2800829, lasting                       meetings  10  by accident  4.9 (0.0 to 14.1)  p more 0.104
+
+3. Could the test have seen a doubling? Share of draws that pass the 97.5% line when their meetings are doubled
+   times 2: as planned 61%, season by season 9%
+   times 3: as planned 89%, season by season 30%
+
+4. Same distance, 2003 only: chance to be within 16 km on the next joint day, by distance on the last one
+    40 to   80 km   true clock  31 of  180 = 17.2%   moved 140 of  1916 = 7.3%
+    80 to  160 km   true clock  15 of  232 = 6.5%   moved 107 of  2370 = 4.5%
+   160 to 9999 km   true clock   7 of  744 = 0.9%   moved  39 of  6475 = 0.6%
+
+5. Travelled together before the first loss (3 joint days within 16 km or more), or only seen near once or twice
+   travelled together   true clock losses   35  meetings  13  watched  197  per 100 days 6.6
+   travelled together   moved      losses   17  meetings   3  watched  106  per 100 days 2.8
+   near once or twice   true clock losses   82  meetings  25  watched  522  per 100 days 4.8
+   near once or twice   moved      losses  448  meetings  95  watched 2315  per 100 days 4.1
+
+6. The pair of 2003 that met most often: day after the first joint position, km apart
+   2800843 2805719 0:8 4:16 7:10 16:11 19:30 21:17 24:116 28:106 31:83 33:50 34:31 39:99 40:102 43:44 49:47 51:42 55:27 58:62 60:6 67:16 73:53 81:310 88:398 106:140 111:181 114:187 115:167 120:13 123:7 130:28 132:15 138:125 141:70 145:53 148:188 153:16 154:65 156:209 160:235 162:224 165:93 169:11 175:31 178:26 181:45 183:42 186:48 187:21 193:40 199:20 208:152 210:176 216:9 222:176 229:54 238:18 241:71 244:37 259:22 261:54 268:43 274:5 279:12 297:170 298:137 312:3 318:171 330:61
+   true clock (7, 6, 41)  moved, all shifts (30, 17, 200)

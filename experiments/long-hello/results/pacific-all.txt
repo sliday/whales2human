@@ -1,0 +1,3 @@
+plain numbers only, as in score.py: 189 days of groups, 21096 calls, first call -0.24 (-0.57 to +0.16), one-sided p 0.94
+all rows, by the last digits: 235 days of groups, 24184 calls, first call -0.24 (-0.53 to +0.08), one-sided p 0.96
+all rows, in the order of the file: 235 days of groups, 24184 calls, first call -0.20 (-0.49 to +0.12), one-sided p 0.93

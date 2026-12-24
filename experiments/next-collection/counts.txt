@@ -1,0 +1,23 @@
+season  whales  near steps  pairs  meetings  days of meetings  counts as a collection
+Azores 2018    4        0        0        0        0       no
+Azores 2023    3        4        3        2        4       no
+Azores 2024    6       31        5        7       21       yes
+Bahamas 2009    3       12        1        1        9       yes
+Bahamas 2010    2        0        0        0        0       no
+Bahamas 2011    3        2        1        1        2       no
+Bahamas 2012    5       38        6        1        7       yes
+Bahamas 2013   12       90       19        3       22       yes
+Bahamas 2014    1        0        0        0        0       no
+Gulf of California 2007   13       88       24        2       17       yes
+Gulf of California 2008   13       69       23        2       16       yes
+Gulf of Mexico 2002   18      105       30       16       45       yes
+Gulf of Mexico 2003   15       44       24       26       28       yes
+Gulf of Mexico 2004    6        1        1        1        1       no
+Gulf of Mexico 2005   12        4        4        4        4       no
+Gulf of Mexico 2011   11      340       20        2       41       yes
+Gulf of Mexico 2013    6       83        4        2       32       yes
+steps of all pairs that report together: 3469, of them within 20 km: 911, dropped for speed: 1
+same place on another day, Azores: 10472 pairs of steps, 235 days
+same place on another day, Bahamas: 778 pairs of steps, 55 days
+same place on another day, Gulf of California: 4433 pairs of steps, 78 days
+same place on another day, Gulf of Mexico: 12590 pairs of steps, 390 days

@@ -1,0 +1,319 @@
+page,in_scope,cue,recordings
+theories/current/adeon-company-speed.md,yes,hunting clicks,other
+theories/current/adult-coda-approach.md,yes,coda,other
+theories/current/before-answer.md,yes,coda,Dominica 2014-2016
+theories/current/buzz-ends.md,yes,buzz,Norway
+theories/current/buzz-five.md,yes,buzz,Norway
+theories/current/buzz-gap.md,yes,buzz,Norway
+theories/current/buzz-placement.md,yes,buzz,Norway
+theories/current/buzz-start-or-carry.md,yes,buzz,Norway
+theories/current/buzz-within.md,yes,buzz,Norway
+theories/current/click-avoidance.md,no,,Dominica 2014-2016
+theories/current/companion-stop.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/current/deep-rise.md,yes,coda,Dominica 2014-2016
+theories/current/dive-depth.md,yes,coda,Dominica 2014-2016
+theories/current/dive-intention.md,partly,coda,Dominica 2014-2016
+theories/current/dive-memory-again.md,no,,other
+theories/current/dive-memory.md,no,,other
+theories/current/dive-phase.md,yes,"start, stop or silence",Norway
+theories/current/first-click-cue.md,yes,"start, stop or silence",both
+theories/current/halving.md,yes,buzz,Norway
+theories/current/heard-call.md,yes,coda,Dominica 2014-2016
+theories/current/hunt-weber.md,no,,other
+theories/current/layer-stay.md,yes,buzz,Norway
+theories/current/left-before-click.md,yes,coda,Dominica 2014-2016
+theories/current/level-switch.md,yes,hunting clicks,other
+theories/current/listener-map.md,yes,coda,Dominica 2014-2016
+theories/current/meerkat-control.md,partly,other,other
+theories/current/newcomer.md,yes,"start, stop or silence",other
+theories/current/next-move.md,yes,coda,Dominica 2014-2016
+theories/current/nod-control.md,partly,coda,other
+theories/current/paired-descent.md,yes,coda,Dominica 2014-2016
+theories/current/paired-turn-cue.md,yes,coda,Dominica 2014-2016
+theories/current/partner-fluke.md,yes,coda,Dominica 2014-2016
+theories/current/pause-or-rise.md,yes,"start, stop or silence",both
+theories/current/recipient-sex.md,yes,coda,Dominica 2014-2016
+theories/current/restart-dose.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/current/s09-buzz-approach.md,yes,buzz,other
+theories/current/scan-neighbour.md,yes,hunting clicks,Dominica 2014-2016
+theories/current/shared-search.md,yes,hunting clicks,Dominica 2014-2016
+theories/current/signed-bearing-overlap.md,yes,coda,Dominica 2014-2016
+theories/current/signed-buzz-pace.md,yes,buzz,Norway
+theories/current/silence-course.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/current/silence-or-schedule.md,yes,"start, stop or silence",both
+theories/current/stillness.md,yes,coda,Dominica 2014-2016
+theories/current/stretch.md,yes,coda,Dominica 2014-2016
+theories/current/stroke-pause.md,yes,coda,Dominica 2014-2016
+theories/current/surface-chorus.md,yes,coda,Dominica 2014-2016
+theories/current/turn-path.md,yes,coda,Dominica 2014-2016
+theories/current/two-kinds.md,no,,Dominica 2014-2016
+theories/current/unseen-turns.md,yes,hunting clicks,other
+theories/current/woken.md,yes,coda,Dominica 2014-2016
+theories/failed/acceleration.md,yes,coda,Dominica 2014-2016
+theories/failed/activity-switch.md,yes,buzz,Norway
+theories/failed/adeon-3d-listener.md,yes,hunting clicks,other
+theories/failed/adeon-company-straightness.md,yes,hunting clicks,other
+theories/failed/age-distance.md,yes,coda,other
+theories/failed/alignment.md,yes,coda,Dominica 2014-2016
+theories/failed/april-training.md,yes,coda,Dominica 2014-2016
+theories/failed/ascent-start.md,yes,"start, stop or silence",Norway
+theories/failed/axis-order.md,yes,coda,Dominica 2014-2016
+theories/failed/azores-angles.md,yes,coda,other
+theories/failed/azores-buzz-order.md,no,,other
+theories/failed/azores-strokes.md,yes,buzz,other
+theories/failed/backtrack.md,yes,buzz,Norway
+theories/failed/before-buzz.md,yes,buzz,both
+theories/failed/bend-minute.md,yes,buzz,Norway
+theories/failed/buzz-after-gap.md,yes,buzz,Norway
+theories/failed/buzz-agreement.md,yes,buzz,Norway
+theories/failed/buzz-arrival.md,yes,buzz,Norway
+theories/failed/buzz-band-exit.md,yes,buzz,Norway
+theories/failed/buzz-bend.md,yes,buzz,Norway
+theories/failed/buzz-blocks.md,yes,buzz,Dominica 2014-2016
+theories/failed/buzz-braking.md,yes,buzz,Dominica 2014-2016
+theories/failed/buzz-choice.md,yes,buzz,Dominica 2014-2016
+theories/failed/buzz-clustering.md,yes,buzz,Norway
+theories/failed/buzz-combinations.md,yes,buzz,Norway
+theories/failed/buzz-concentration.md,yes,buzz,Norway
+theories/failed/buzz-copy.md,yes,buzz,Norway
+theories/failed/buzz-depth-pull.md,yes,buzz,Norway
+theories/failed/buzz-depth-target.md,yes,buzz,Norway
+theories/failed/buzz-depth.md,yes,buzz,Norway
+theories/failed/buzz-direction.md,yes,buzz,Norway
+theories/failed/buzz-effort-rank.md,yes,buzz,Norway
+theories/failed/buzz-feedback.md,yes,buzz,Norway
+theories/failed/buzz-ffi.md,yes,buzz,Norway
+theories/failed/buzz-grid.md,yes,buzz,Dominica 2014-2016
+theories/failed/buzz-history.md,yes,buzz,Norway
+theories/failed/buzz-interval.md,yes,buzz,Norway
+theories/failed/buzz-layer-depth.md,yes,buzz,Norway
+theories/failed/buzz-layer.md,yes,buzz,Norway
+theories/failed/buzz-level.md,yes,buzz,both
+theories/failed/buzz-locality.md,yes,buzz,Norway
+theories/failed/buzz-maneuver.md,yes,buzz,Norway
+theories/failed/buzz-mean.md,yes,buzz,Norway
+theories/failed/buzz-opening.md,yes,buzz,Norway
+theories/failed/buzz-order.md,yes,buzz,Norway
+theories/failed/buzz-origins.md,yes,buzz,Dominica 2014-2016
+theories/failed/buzz-pause.md,partly,buzz,Norway
+theories/failed/buzz-peaks.md,yes,buzz,Norway
+theories/failed/buzz-pulse.md,yes,buzz,Norway
+theories/failed/buzz-rebound.md,yes,buzz,Norway
+theories/failed/buzz-recency.md,yes,buzz,Norway
+theories/failed/buzz-recipient-gate.md,yes,buzz,Norway
+theories/failed/buzz-retrace.md,yes,buzz,Norway
+theories/failed/buzz-second.md,yes,buzz,Norway
+theories/failed/buzz-seconds.md,yes,buzz,Norway
+theories/failed/buzz-side.md,yes,buzz,Norway
+theories/failed/buzz-slowdown.md,yes,buzz,Norway
+theories/failed/buzz-speed-change.md,yes,buzz,Norway
+theories/failed/buzz-step.md,yes,buzz,Norway
+theories/failed/buzz-stroke-coincidence.md,yes,buzz,Norway
+theories/failed/buzz-strokes.md,yes,buzz,Norway
+theories/failed/buzz-surprise.md,yes,buzz,Norway
+theories/failed/buzz-switch.md,yes,buzz,Norway
+theories/failed/buzz-time-direction.md,yes,buzz,Norway
+theories/failed/buzz-timing.md,yes,buzz,Norway
+theories/failed/buzz-travel-order.md,yes,buzz,Norway
+theories/failed/buzz-turnback.md,yes,buzz,Norway
+theories/failed/buzz-velocity.md,yes,buzz,Norway
+theories/failed/buzz-weights.md,yes,buzz,Norway
+theories/failed/calf-contact.md,partly,hunting clicks,Dominica 2014-2016
+theories/failed/calf-sonar.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/calling-listener.md,yes,coda,Dominica 2014-2016
+theories/failed/calling-together.md,yes,coda,Dominica 2014-2016
+theories/failed/clan-depth.md,yes,coda,Dominica 2014-2016
+theories/failed/clan-pause.md,yes,coda,Dominica 2014-2016
+theories/failed/click-brake.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/closing-range.md,yes,other,other
+theories/failed/coda-1110.md,yes,buzz,Norway
+theories/failed/coda-1134.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/failed/coda-1146.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/failed/coda-1147.md,yes,"start, stop or silence",both
+theories/failed/coda-1189.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/coda-1191.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/coda-1202.md,yes,"start, stop or silence",both
+theories/failed/coda-1219.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/coda-1235.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/failed/coda-hush.md,yes,coda,other
+theories/failed/companion-depth.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/company-below.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/failed/count-direction.md,no,,Dominica 2014-2016
+theories/failed/cumulative-turn.md,yes,coda,Dominica 2014-2016
+theories/failed/deep-cadence.md,yes,coda,Dominica 2014-2016
+theories/failed/delayed-buzz.md,yes,buzz,Norway
+theories/failed/delayed-motion.md,yes,coda,Dominica 2014-2016
+theories/failed/depth-direction.md,yes,hunting clicks,both
+theories/failed/depth-order.md,yes,coda,Dominica 2014-2016
+theories/failed/depth-retrace.md,yes,coda,Dominica 2014-2016
+theories/failed/depth-side.md,yes,buzz,other
+theories/failed/depth-spread.md,yes,buzz,Norway
+theories/failed/depth-surprise.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/depth-trail.md,yes,coda,Dominica 2014-2016
+theories/failed/depthband.md,yes,coda,Dominica 2014-2016
+theories/failed/depthcurve.md,yes,coda,Dominica 2014-2016
+theories/failed/depthflow.md,yes,coda,Dominica 2014-2016
+theories/failed/depthreach.md,yes,coda,Dominica 2014-2016
+theories/failed/depthsign.md,yes,coda,Dominica 2014-2016
+theories/failed/descent-command.md,yes,coda,Dominica 2014-2016
+theories/failed/dialect-turn.md,yes,coda,Dominica 2014-2016
+theories/failed/dive-layer.md,yes,buzz,Norway
+theories/failed/donor-switch.md,yes,buzz,Norway
+theories/failed/double-buzz.md,yes,buzz,Norway
+theories/failed/duration.md,yes,buzz,Norway
+theories/failed/early-bend.md,no,,Dominica 2014-2016
+theories/failed/early-count.md,yes,hunting clicks,Norway
+theories/failed/early-travel.md,yes,coda,Dominica 2014-2016
+theories/failed/effort-shift.md,yes,buzz,Norway
+theories/failed/effort-transfer.md,yes,buzz,Norway
+theories/failed/end-decoys.md,yes,buzz,Norway
+theories/failed/far-edge.md,yes,buzz,Norway
+theories/failed/fast-listener.md,yes,coda,Dominica 2014-2016
+theories/failed/fifth-rank.md,yes,coda,Dominica 2014-2016
+theories/failed/final-buzz.md,yes,buzz,Norway
+theories/failed/first-down.md,yes,buzz,both
+theories/failed/first-gap.md,yes,hunting clicks,Norway
+theories/failed/forage-start.md,yes,buzz,Norway
+theories/failed/gap-activity.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/failed/gap-shrink.md,yes,buzz,Norway
+theories/failed/gudbk.md,partly,other,other
+theories/failed/gulf-ascent.md,yes,buzz,Norway
+theories/failed/gulf-bend.md,yes,hunting clicks,other
+theories/failed/gulf-click-clock.md,yes,"start, stop or silence",other
+theories/failed/gulf-turn.md,yes,"start, stop or silence",other
+theories/failed/head-start.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/failed/heard-coda-surfacing.md,yes,coda,Dominica 2014-2016
+theories/failed/hydroaxis.md,yes,coda,Dominica 2014-2016
+theories/failed/hydrocue.md,yes,coda,Dominica 2014-2016
+theories/failed/id-spacingtransfer.md,no,,other
+theories/failed/incoming-rotation.md,yes,coda,Dominica 2014-2016
+theories/failed/intervening.md,yes,coda,Dominica 2014-2016
+theories/failed/irish-pass.md,partly,hunting clicks,other
+theories/failed/last-minute.md,partly,coda,Dominica 2014-2016
+theories/failed/late-dive-marks.md,yes,buzz,Norway
+theories/failed/later-motion.md,yes,coda,Dominica 2014-2016
+theories/failed/layer-landing.md,yes,buzz,Norway
+theories/failed/layer-pass.md,yes,buzz,Norway
+theories/failed/level-pitch.md,yes,coda,Dominica 2014-2016
+theories/failed/listener-cycle.md,no,,Dominica 2014-2016
+theories/failed/listener-follow.md,partly,coda,Dominica 2014-2016
+theories/failed/local-motion.md,yes,coda,Dominica 2014-2016
+theories/failed/long-return.md,yes,coda,Dominica 2014-2016
+theories/failed/lull-timing.md,yes,coda,Dominica 2014-2016
+theories/failed/matched-turn.md,yes,coda,Dominica 2014-2016
+theories/failed/measured-companion.md,yes,buzz,other
+theories/failed/mid-buzz.md,yes,buzz,Norway
+theories/failed/missed-search-beat.md,partly,hunting clicks,both
+theories/failed/motion-links.md,yes,coda,Dominica 2014-2016
+theories/failed/nearby-search-runs.md,no,,Dominica 2014-2016
+theories/failed/newborn-contact.md,partly,coda,other
+theories/failed/next-click.md,yes,hunting clicks,both
+theories/failed/next-dives.md,yes,buzz,Norway
+theories/failed/offbeat.md,yes,coda,Dominica 2014-2016
+theories/failed/one-sonar.md,yes,"start, stop or silence",both
+theories/failed/opening-vertical-speed.md,no,,Dominica 2014-2016
+theories/failed/overlap-turn.md,yes,coda,Dominica 2014-2016
+theories/failed/own-return-clock.md,partly,other,both
+theories/failed/pace-adjustment.md,yes,coda,Dominica 2014-2016
+theories/failed/pace-transfer.md,yes,hunting clicks,both
+theories/failed/pair241-timing.md,yes,buzz,Norway
+theories/failed/paired-descent-pace.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/paired-posture.md,yes,coda,Dominica 2014-2016
+theories/failed/paired-stay.md,yes,coda,Dominica 2014-2016
+theories/failed/paired-swing.md,yes,coda,Dominica 2014-2016
+theories/failed/partner-bearing.md,no,,other
+theories/failed/partner-strokes.md,yes,coda,Dominica 2014-2016
+theories/failed/path-buzz.md,yes,buzz,Norway
+theories/failed/path-rivals.md,yes,coda,Dominica 2014-2016
+theories/failed/peak-arrow.md,yes,buzz,Norway
+theories/failed/peak-carry.md,no,,Dominica 2014-2016
+theories/failed/peak-order.md,yes,buzz,Norway
+theories/failed/peak-placement.md,yes,buzz,Norway
+theories/failed/pitch-continuity.md,yes,coda,Dominica 2014-2016
+theories/failed/pitch-cycles.md,yes,coda,Dominica 2014-2016
+theories/failed/pitch-delay.md,yes,coda,Dominica 2014-2016
+theories/failed/pitch-labels.md,yes,coda,Dominica 2014-2016
+theories/failed/pitch-phase.md,yes,coda,Dominica 2014-2016
+theories/failed/pulse-turn-5s.md,yes,coda,Dominica 2014-2016
+theories/failed/pursuit-rate.md,yes,buzz,Norway
+theories/failed/rank-spacing.md,yes,hunting clicks,other
+theories/failed/rare-turn.md,yes,coda,Dominica 2014-2016
+theories/failed/rate-direction.md,yes,buzz,Norway
+theories/failed/received-run.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/recipient-depth-trend.md,partly,coda,Dominica 2014-2016
+theories/failed/recipient-pitch.md,yes,coda,Dominica 2014-2016
+theories/failed/recipient-roll.md,yes,coda,Dominica 2014-2016
+theories/failed/recipient-side.md,yes,coda,Dominica 2014-2016
+theories/failed/recipient-turn.md,yes,coda,Dominica 2014-2016
+theories/failed/reciprocal-clocks.md,yes,buzz,Norway
+theories/failed/regular-time.md,yes,hunting clicks,Norway
+theories/failed/repeated-buzz.md,yes,buzz,Norway
+theories/failed/restart-repeat.md,yes,buzz,Norway
+theories/failed/resurfacing.md,yes,coda,Dominica 2014-2016
+theories/failed/rhythm-disruption.md,yes,coda,Dominica 2014-2016
+theories/failed/righting.md,yes,coda,Dominica 2014-2016
+theories/failed/roll-return.md,yes,coda,Dominica 2014-2016
+theories/failed/same-buzz.md,yes,buzz,Norway
+theories/failed/same-call.md,yes,coda,Dominica 2014-2016
+theories/failed/search-effort.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/search-gap.md,yes,hunting clicks,Norway
+theories/failed/search-level.md,yes,hunting clicks,Norway
+theories/failed/search-return.md,yes,"start, stop or silence",Dominica 2014-2016
+theories/failed/search-reversal.md,yes,hunting clicks,Dominica 2014-2016
+theories/failed/search-stroke-change.md,yes,hunting clicks,Norway
+theories/failed/search-time.md,yes,buzz,Norway
+theories/failed/second-sensor.md,yes,coda,Dominica 2014-2016
+theories/failed/shared-foraging.md,yes,buzz,Norway
+theories/failed/shorter-rest.md,partly,other,Dominica 2014-2016
+theories/failed/silence-before-leaving.md,yes,coda,Dominica 2014-2016
+theories/failed/slow-ascent.md,yes,slow clicks,Norway
+theories/failed/sound-travel.md,yes,"start, stop or silence",Norway
+theories/failed/spanish-bearing.md,partly,hunting clicks,other
+theories/failed/sparring-pull.md,yes,hunting clicks,other
+theories/failed/spectral-glide.md,yes,coda,Dominica 2014-2016
+theories/failed/spectral-order-turn.md,yes,coda,Dominica 2014-2016
+theories/failed/speed-swing.md,yes,buzz,Norway
+theories/failed/stage-lull.md,yes,coda,Dominica 2014-2016
+theories/failed/start-stop.md,yes,"start, stop or silence",other
+theories/failed/steady-strokes.md,yes,buzz,Norway
+theories/failed/steady-target.md,yes,buzz,Norway
+theories/failed/steering.md,yes,coda,Dominica 2014-2016
+theories/failed/stop-or-turn-back.md,yes,coda,Dominica 2014-2016
+theories/failed/stroke-break.md,yes,buzz,Norway
+theories/failed/stroke-depth-order.md,yes,buzz,Norway
+theories/failed/stroke-dip.md,yes,buzz,Norway
+theories/failed/stroke-effort.md,yes,buzz,Norway
+theories/failed/stroke-matching.md,yes,buzz,Norway
+theories/failed/stroke-range.md,yes,buzz,Norway
+theories/failed/stroke-reversal.md,yes,buzz,Norway
+theories/failed/stroke-share.md,yes,buzz,Norway
+theories/failed/stroke-spread.md,yes,buzz,Norway
+theories/failed/stroke-stop.md,yes,"start, stop or silence",Norway
+theories/failed/stroke-transfer.md,yes,buzz,Norway
+theories/failed/sudden-move.md,yes,coda,Dominica 2014-2016
+theories/failed/surface-budget.md,yes,buzz,Norway
+theories/failed/surface-buzz.md,yes,buzz,Norway
+theories/failed/sustained-strokes.md,yes,buzz,Norway
+theories/failed/sweep-lag.md,yes,coda,Dominica 2014-2016
+theories/failed/tempo-return.md,yes,buzz,Norway
+theories/failed/third-depth.md,yes,buzz,Norway
+theories/failed/thirty-checks.md,yes,buzz,Dominica 2014-2016
+theories/failed/three-click-pitch.md,yes,coda,Dominica 2014-2016
+theories/failed/tilt-mismatch.md,yes,coda,Dominica 2014-2016
+theories/failed/tilt-side.md,yes,coda,Dominica 2014-2016
+theories/failed/towards-buzz.md,yes,buzz,both
+theories/failed/triad-buzz-choice.md,yes,buzz,Norway
+theories/failed/triad-rank.md,yes,buzz,Norway
+theories/failed/trio-choice.md,yes,buzz,Norway
+theories/failed/trio-effort.md,yes,buzz,Norway
+theories/failed/turn-reversal.md,yes,coda,Dominica 2014-2016
+theories/failed/turn-sign.md,yes,coda,Dominica 2014-2016
+theories/failed/turn-timing.md,yes,coda,Dominica 2014-2016
+theories/failed/turn-window.md,yes,coda,Dominica 2014-2016
+theories/failed/type-change-turn.md,no,,Dominica 2014-2016
+theories/failed/upper-smooth.md,yes,buzz,other
+theories/failed/vertical-pace.md,yes,coda,Dominica 2014-2016
+theories/failed/voice-quorum.md,yes,coda,Dominica 2014-2016
+theories/failed/vowel-move.md,yes,coda,Dominica 2014-2016
+theories/failed/within-pursuit.md,yes,buzz,Norway
+theories/failed/young-depth.md,yes,coda,Dominica 2014-2016

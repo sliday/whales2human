@@ -1,0 +1,7 @@
+groups: Bestend (3 dates), Casper (3 dates), Chromo (6 dates), Keri (5 dates), Kythira (3 dates), Palaio (2 dates), Pylos (4 dates), Zak (2 dates), Zakpylos (2 dates)
+   speed  r -0.01 (band -0.14 to +0.12, renamed +0.00)  one-sided p 0.5373  | same length r +0.04
+          with the 8 units off Dominica +0.09 (band -0.05 to +0.23)  one-sided p 0.1172
+   last   r +0.04 (band -0.07 to +0.16, renamed +0.00)  one-sided p 0.2517  | same length r +0.52
+          with the 8 units off Dominica +0.07 (band -0.03 to +0.18)  one-sided p 0.0986
+   first  r +0.10 (band -0.09 to +0.29, renamed -0.00)  one-sided p 0.1612  | same length r +0.18
+          with the 8 units off Dominica +0.10 (band -0.04 to +0.23)  one-sided p 0.0790

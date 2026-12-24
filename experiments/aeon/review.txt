@@ -1,0 +1,15 @@
+2023: 250 whales. Squared error less than with the own pace alone at the frozen weight 0.60
+  frozen weights 0.50 own and 0.23 neighbours -11.1%, own weight 0.50 and no neighbours -10.5%
+  fitted to these whales: own alone 0.76, own 0.75 and neighbours +0.03. The neighbours take off +0.2%
+2022: 268 whales. Squared error less than with the own pace alone at the frozen weight 0.60
+  frozen weights 0.50 own and 0.23 neighbours -4.2%, own weight 0.50 and no neighbours -13.9%
+  fitted to these whales: own alone 0.83, own 0.80 and neighbours +0.08. The neighbours take off +1.5%
+2024: 141 whales. Squared error less than with the own pace alone at the frozen weight 0.60
+  frozen weights 0.50 own and 0.23 neighbours -10.9%, own weight 0.50 and no neighbours -7.5%
+  fitted to these whales: own alone 0.72, own 0.72 and neighbours +0.00. The neighbours take off +0.0%
+  other recording, 1.5 h, under 12 degrees       +0.50  95% [+0.40, +0.61]  782 pairs, 98 station-days, 47 weeks
+  other recording, 1.5 h, 12 degrees or more     +0.37  95% [+0.25, +0.48]  1856 pairs, 98 station-days, 47 weeks
+  other recording, 1.5 to 6 h, 12 or more        +0.18  95% [+0.07, +0.29]  2213 pairs, 71 station-days, 37 weeks
+  other recording, over 6 h, 12 or more          +0.00  95% [-0.11, +0.12]  2273 pairs, 67 station-days, 31 weeks
+  one recording minus 1.5 h, 12 or more          -0.02  95% [-0.08, +0.06]  850 and 1856 pairs, 67 and 47 weeks
+  one recording minus same day, 12 or more       +0.10  95% [+0.02, +0.19]  850 and 6342 pairs, 67 and 53 weeks

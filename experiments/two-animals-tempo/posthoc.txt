@@ -1,0 +1,75 @@
+1. The step by how often the two voices overlap in their exchange. OVERLAP is at least once.
+
+   near = 0 to 15 s before, far = over 15 s away
+   arm       days codas near pairs   step    95% interval        p      rotated  days>0  one day out         codas equal  all days
+   OVERLAP    14   2175     6652   +0.0525  [+0.0206, +0.0930]  0.0005  +0.0001  11/14   [+0.0375, +0.0586]  +0.0368     +0.0525 (14)
+   OVERLAP>=2  13   1990     6064   +0.0790  [+0.0273, +0.1444]  0.0005  +0.0001  11/13   [+0.0524, +0.0870]  +0.0416     +0.0790 (13)
+   OVERLAP>=3  12   1822     5513   +0.0586  [+0.0149, +0.1247]  0.0005  -0.0001   9/12   [+0.0277, +0.0652]  +0.0386     +0.0552 (13)
+   OVERLAP>=5   9   1311     3852   +0.0272  [+0.0046, +0.0454]  0.0005  +0.0002   8/9    [+0.0222, +0.0367]  +0.0375     +0.0272 (9)
+   OVERLAP>=10   3    609     1803   +0.0275  [-0.0000, +0.0422]  0.0015  +0.0007   2/3    [+0.0202, +0.0413]  +0.0357     +0.0275 (3)
+   NEVER       6    283      665   -0.0138  [-0.1156, +0.0724]  0.6465  +0.0011   3/6    [-0.0450, +0.0307]  -0.0419     -0.0492 (11)
+
+2. The codas that have a SIZE step: their step in each arm, codas counted equally.
+   day    codas  ALL      OVERLAP  SIZE     SIZE - ALL  sd of that under rotation
+   sw061   127  +0.0176  +0.0294  +0.0005  -0.0171     0.0189
+   sw078    20  +0.1305  +0.1305  +0.1356  +0.0051     0.0350
+   sw085    33  -0.0390  -0.0390  -0.0730  -0.0340     0.0199
+   sw100     6  +0.0223  +0.0064  -0.0024  -0.0247     0.0190
+   sw103     2  +0.1377  +0.0448  +0.0355  -0.1022     0.3639
+   sw106     4  +0.2326  +0.0623  +0.1089  -0.1237     0.1187
+   sw114    28  +0.0449  +0.0449  +0.0356  -0.0093     0.0043
+   sw119    10  +0.2934  +0.2934  +0.2956  +0.0022     0.0069
+   sw133    18  -0.0010  -0.0010  -0.0002  +0.0009     0.0032
+   all     248  +0.0366  +0.0387  +0.0194  -0.0172     0.0112
+
+3. Codas with pulse intervals that pass the quality limit: wearer 1212 of 1294, other voices 1424 of 2233
+
+4. The step when tempo is centred within another grouping of codas.
+
+   long gaps by the median, mean of the two middle gaps (the plan): 120 groups
+
+   near = 0 to 15 s before, far = over 15 s away
+   arm       days codas near pairs   step    95% interval        p      rotated  days>0  one day out         codas equal  all days
+   ALL        14   2347     7346   +0.0398  [+0.0094, +0.0717]  0.0010  +0.0001   9/14   [+0.0307, +0.0483]  +0.0293     +0.0398 (14)
+   OVERLAP    14   2175     6652   +0.0525  [+0.0207, +0.0920]  0.0005  +0.0001  11/14   [+0.0375, +0.0586]  +0.0368     +0.0525 (14)
+   SIZE        6    236      506   +0.0657  [-0.0203, +0.1703]  0.0275  -0.0002   4/6    [+0.0197, +0.0934]  +0.0194     +0.0596 (9)
+
+   long gaps by the lower middle gap: 125 groups
+
+   near = 0 to 15 s before, far = over 15 s away
+   arm       days codas near pairs   step    95% interval        p      rotated  days>0  one day out         codas equal  all days
+   ALL        14   2347     7346   +0.0138  [-0.0070, +0.0386]  0.0690  +0.0002  10/14   [+0.0040, +0.0188]  +0.0080     +0.0138 (14)
+   OVERLAP    14   2175     6652   +0.0196  [-0.0048, +0.0571]  0.0505  +0.0003  10/14   [+0.0047, +0.0247]  +0.0091     +0.0196 (14)
+   SIZE        6    236      506   +0.0606  [-0.0091, +0.1624]  0.0135  +0.0011   4/6    [+0.0115, +0.0828]  -0.0025     +0.0726 (9)
+
+   long gaps by the upper middle gap: 118 groups
+
+   near = 0 to 15 s before, far = over 15 s away
+   arm       days codas near pairs   step    95% interval        p      rotated  days>0  one day out         codas equal  all days
+   ALL        14   2347     7346   +0.0425  [+0.0099, +0.0799]  0.0010  +0.0003   9/14   [+0.0313, +0.0511]  +0.0359     +0.0425 (14)
+   OVERLAP    14   2175     6652   +0.0570  [+0.0197, +0.1052]  0.0005  +0.0003  10/14   [+0.0385, +0.0634]  +0.0438     +0.0570 (14)
+   SIZE        6    236      506   +0.0843  [-0.0066, +0.1989]  0.0035  -0.0003   4/6    [+0.0310, +0.1104]  +0.0429     +0.0694 (9)
+
+   coda type given in the table, guy_coda_type: 23 groups
+
+   near = 0 to 15 s before, far = over 15 s away
+   arm       days codas near pairs   step    95% interval        p      rotated  days>0  one day out         codas equal  all days
+   ALL        14   2347     7346   +0.0231  [+0.0087, +0.0423]  0.0005  +0.0002  13/14   [+0.0153, +0.0258]  +0.0150     +0.0231 (14)
+   OVERLAP    14   2175     6652   +0.0226  [+0.0065, +0.0430]  0.0005  +0.0003  12/14   [+0.0148, +0.0262]  +0.0161     +0.0226 (14)
+   SIZE        6    236      506   +0.0283  [+0.0066, +0.0605]  0.0265  -0.0001   5/6    [+0.0131, +0.0353]  +0.0210     +0.0078 (9)
+
+   number of clicks: 25 groups
+
+   near = 0 to 15 s before, far = over 15 s away
+   arm       days codas near pairs   step    95% interval        p      rotated  days>0  one day out         codas equal  all days
+   ALL        14   2347     7346   +0.0410  [+0.0157, +0.0717]  0.0005  -0.0001  12/14   [+0.0284, +0.0461]  +0.0393     +0.0410 (14)
+   OVERLAP    14   2175     6652   +0.0510  [+0.0180, +0.0995]  0.0005  -0.0002  12/14   [+0.0320, +0.0582]  +0.0462     +0.0510 (14)
+   SIZE        6    236      506   +0.0858  [-0.0048, +0.1973]  0.0030  -0.0012   5/6    [+0.0327, +0.1122]  +0.0434     +0.0916 (9)
+
+   none, raw tempo: 1 groups
+
+   near = 0 to 15 s before, far = over 15 s away
+   arm       days codas near pairs   step    95% interval        p      rotated  days>0  one day out         codas equal  all days
+   ALL        14   2347     7346   +0.0372  [-0.0013, +0.0801]  0.0050  -0.0003  11/14   [+0.0220, +0.0468]  +0.0300     +0.0372 (14)
+   OVERLAP    14   2175     6652   +0.0485  [+0.0013, +0.1073]  0.0035  -0.0004  11/14   [+0.0258, +0.0593]  +0.0365     +0.0485 (14)
+   SIZE        6    236      506   +0.1024  [+0.0029, +0.2255]  0.0030  -0.0004   5/6    [+0.0406, +0.1321]  +0.0713     +0.0989 (9)

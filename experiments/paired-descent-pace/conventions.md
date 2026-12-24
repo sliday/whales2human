@@ -1,0 +1,8 @@
+# Implementation notes before the T-2126 score
+
+[ee1bb440](https://github.com/Waland2/whales2human/commit/ee1bb44035cdc716706ab44e349b06b221ca45ea) · 2026-12-23 · [Frozen plan](plan.md) · [#2126](https://github.com/DenisSergeevitch/whales2human/pull/2126)
+
+- Round valid times before collapsing repeats. Use A's most recent eligible Y even when it comes from the selected A opening itself. No interpolation or additional cuts. Only the four named opening prefixes enter the copy veto. Keep a first episode even if the record might begin mid-dive, as in T-1827.
+- "Wrong hunt matches or beats" means its equal-date absolute error on common cases is no larger. A lead would also have to beat it on at least five individual dates. Future and pre-cue checks use the scored subset. At the next A opening use its change from its own immediate predecessor. Call gains within 1e−9 m ties in win counts.
+- For a fixed linear correction, absolute error is piecewise linear. A minimum occurs at zero or a residual divided by its cue. For an increasing correction allowing ties, sort by cue and require equal corrections at equal cues. A best constant value on each flat stretch can be chosen from the observed residuals or zero. The program minimizes over those values, keeping the least cost to the left at each step. A separate linear program allows all real values under the same constraints.
+- The synthetic checks used no source data. A local test initially passed a list instead of a track to the copy check and expected no eligible A when an earlier A still qualified. Corrected the test harness. The boundary cases and 100 random comparisons of the optimization methods then agreed.

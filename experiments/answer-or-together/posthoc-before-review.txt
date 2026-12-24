@@ -1,0 +1,30 @@
+excess within 1 s: near 67.1, before 42.3, after 53.2; near share 41%
+dates redrawn, near: 2.04 to 3.34
+dates redrawn, share: 0.31 to 0.60
+dates redrawn, near over the rest: 1.50 to 2.52
+R near without any one date: 2.26 to 2.71
+profile, other start minus wearer start, 50 ms bins: observed / expected
+  -500: 6/8, -450: 14/8, -400: 13/8, -350: 9/8, -300: 16/8, -250: 11/8, -200: 12/8, -150: 21/8, -100: 20/8, -50: 20/8, +0: 10/8, +50: 24/8, +100: 21/8, +150: 17/8, +200: 14/8, +250: 21/8, +300: 16/8, +350: 16/8, +400: 11/8, +450: 17/8
+near pairs, by what came before the earlier start:
+  a third voice, 1.5 s: of 116, 7 after a start, 6 after an end
+  a third voice, 3.0 s: of 116, 13 after a start, 11 after an end
+  any voice, 1.5 s: of 116, 7 after a start, 7 after an end
+  any voice, 3.0 s: of 116, 19 after a start, 49 after an end
+wearer starts with no other voice's coda ending in the 1.5 s before: near 112 / 41.6 = 2.69, before 1.35, after 1.53
+wearer starts with no other voice's coda ending in the 3.0 s before: near 82 / 29.0 = 2.83, before 1.72, after 1.43
+answering only, with more first clicks lost (T-1099 names this and did not test it):
+  tuned   20% lost: g 1.265 p_w 0.056 p_o 0.074 | codas 2570 of 2559, before 1.29, after 1.40 (targets 1.31, 1.38)
+  20% lost: R near 2.37; planted median 1.24, 95% 0.92 to 1.54; p 0.0025
+  tuned   40% lost: g 1.273 p_w 0.060 p_o 0.076 | codas 2565 of 2559, before 1.28, after 1.38 (targets 1.31, 1.38)
+  40% lost: R near 2.37; planted median 1.39, 95% 1.08 to 1.73; p 0.0025
+  tuned   60% lost: g 1.283 p_w 0.064 p_o 0.082 | codas 2560 of 2559, before 1.30, after 1.40 (targets 1.31, 1.38)
+  60% lost: R near 2.37; planted median 1.50, 95% 1.22 to 1.85; p 0.0025
+  tuned   80% lost: g 1.285 p_w 0.065 p_o 0.076 | codas 2547 of 2559, before 1.29, after 1.36 (targets 1.31, 1.38)
+  80% lost: R near 2.37; planted median 1.53, 95% 1.23 to 1.83; p 0.0025
+answers timed from the END of the coda heard, by share of codas answered:
+  10%: codas 2560 of 2559, near 1.00 (0.75 to 1.29), before 1.03, after 1.04
+  30%: codas 2553 of 2559, near 1.32 (1.05 to 1.58), before 1.17, after 1.13
+  50%: codas 2557 of 2559, near 1.66 (1.39 to 1.93), before 1.25, after 1.19
+  70%: codas 2691 of 2559, near 1.33 (1.18 to 1.49), before 0.99, after 0.95
+  90%: codas 3802 of 2559, near 1.13 (1.03 to 1.23), before 0.97, after 0.93
+  observed: near 2.37, before 1.31, after 1.38

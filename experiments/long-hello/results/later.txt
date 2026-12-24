@@ -1,0 +1,4 @@
+32 exchanges, 17 encounters, 1179 calls, 5.08 clicks a call; 32 exchanges have less than 60 s of record before them, so their opening may be cut off
+THE VOTE, first call: +0.78 clicks against the others (95% over encounters +0.37 to +1.21), above zero on 13 of 17 encounters; one-sided p 0.0002 with calls dealt anew, 0.0013 by sign flips over encounters; over exchanges +0.56
+first three calls: +0.29 clicks against the others (95% over encounters +0.05 to +0.55), above zero on 14 of 17 encounters; one-sided p 0.0090 with calls dealt anew, 0.0176 by sign flips over encounters; over exchanges +0.21
+last call: -0.11, one-sided p 0.7153

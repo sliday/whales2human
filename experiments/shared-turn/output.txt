@@ -1,0 +1,114 @@
+$ shared_turn.py gps.csv --extra
+187 pair-hours within 5 km, 14 pairs, 45 blocks, by encounter {'27 Mar 2007': 83, '2 Apr 2007': 43, '7 Apr 2007': 18, '20 Apr 2008': 34, '29 Apr 2008': 0, '28 Jun 2008': 9}
+own past foretells the next hour with weights [ 0.94 -0.25] ; pair-hours by ring {'0-1': 69, '1-2': 47, '2-5': 71, '5-10': 87, '10-20': 27, '20-80': 115, '80-300': 66}
+  within 5 km: agreement +0.699, p 0.0001 -> they change together
+by distance
+  0 to 1 km                            +0.87 (+0.69 to +0.94), chance to +0.44, p 0.0005; 69 pair-hours, 20 blocks, 4 encounters
+  1 to 2 km                            +0.68 (+0.41 to +0.85), chance to +0.44, p 0.0005; 47 pair-hours, 23 blocks, 5 encounters
+  2 to 5 km                            +0.49 (+0.37 to +0.60), chance to +0.21, p 0.0005; 71 pair-hours, 32 blocks, 5 encounters
+  5 to 10 km                           +0.33 (+0.20 to +0.44), chance to +0.16, p 0.0005; 87 pair-hours, 23 blocks, 4 encounters
+  10 to 20 km                          -0.06 (-0.25 to +0.29), chance to +0.24, p 0.6620; 27 pair-hours, 10 blocks, 3 encounters
+  20 to 80 km                          -0.05 (-0.23 to +0.24), chance to +0.17, p 0.6900; 115 pair-hours, 12 blocks, 3 encounters
+  80 to 300 km                         -0.10 (-0.21 to -0.01), chance to +0.11, p 0.9175; 66 pair-hours, 9 blocks, 1 encounters
+checks, within 5 km
+  without 27 Mar 2007                  +0.53 (+0.37 to +0.64), chance to +0.19, p 0.0005; 104 pair-hours, 35 blocks, 4 encounters
+  without 2 Apr 2007                   +0.76 (+0.67 to +0.83), chance to +0.33, p 0.0005; 144 pair-hours, 30 blocks, 4 encounters
+  without 7 Apr 2007                   +0.70 (+0.55 to +0.78), chance to +0.31, p 0.0005; 169 pair-hours, 42 blocks, 4 encounters
+  without 20 Apr 2008                  +0.71 (+0.54 to +0.80), chance to +0.35, p 0.0005; 153 pair-hours, 31 blocks, 4 encounters
+  without 29 Apr 2008                  +0.70 (+0.56 to +0.78), chance to +0.29, p 0.0005; 187 pair-hours, 45 blocks, 5 encounters
+  without 28 Jun 2008                  +0.70 (+0.55 to +0.78), chance to +0.30, p 0.0005; 178 pair-hours, 43 blocks, 4 encounters
+  only 27 Mar 2007                     +0.82 (+0.72 to +0.90), chance to +0.49, p 0.0005; 83 pair-hours, 10 blocks, 1 encounters
+  only 2 Apr 2007                      +0.34 (-0.06 to +0.60), chance to +0.32, p 0.0350; 43 pair-hours, 16 blocks, 1 encounters
+  only 7 Apr 2007                      too few (18)
+  only 20 Apr 2008                     +0.65 (+0.50 to +0.77), chance to +0.31, p 0.0005; 34 pair-hours, 14 blocks, 1 encounters
+  only 29 Apr 2008                     too few (0)
+  only 28 Jun 2008                     too few (9)
+  without pair 4405883-4405910         +0.75 (+0.64 to +0.83), chance to +0.35, p 0.0005; 141 pair-hours, 29 blocks, 4 encounters
+one whale's news against the other's some hours later, within 5 km (both orders)
+  1 h apart                            +0.05 (-0.08 to +0.21), chance to +0.10, p 0.2565; 373 pair-hours, 47 blocks, 5 encounters
+  2 h apart                            -0.13 (-0.22 to -0.00), chance to +0.09, p 0.9870; 357 pair-hours, 47 blocks, 5 encounters
+  3 h apart                            +0.03 (-0.09 to +0.11), chance to +0.07, p 0.2775; 343 pair-hours, 48 blocks, 5 encounters
+  6 h apart                            -0.05 (-0.14 to +0.04), chance to +0.08, p 0.8565; 320 pair-hours, 48 blocks, 5 encounters
+  six satellites                       +0.65 (+0.49 to +0.76), chance to +0.26, p 0.0005; 105 pair-hours, 38 blocks, 5 encounters
+  four satellites                      +0.70 (+0.58 to +0.78), chance to +0.27, p 0.0005; 273 pair-hours, 48 blocks, 5 encounters
+  gaps up to 1 h                       +0.71 (+0.51 to +0.78), chance to +0.39, p 0.0005; 104 pair-hours, 30 blocks, 5 encounters
+  gaps up to 45 min                    +0.64 (+0.25 to +0.74), chance to +0.48, p 0.0025; 28 pair-hours, 12 blocks, 4 encounters
+  steps of 2 h                         +0.77 (+0.63 to +0.86), chance to +0.27, p 0.0005; 60 pair-hours, 28 blocks, 5 encounters
+control: a whale against its companion 24 to 72 hours later
+  24 h apart                           -0.10 (-0.23 to +0.06), chance to +0.13, p 0.9080; 144 pair-hours, 39 blocks, 5 encounters
+  48 h apart                           +0.05 (-0.10 to +0.19), chance to +0.11, p 0.2010; 114 pair-hours, 35 blocks, 5 encounters
+  72 h apart                           +0.03 (-0.14 to +0.21), chance to +0.13, p 0.3650; 97 pair-hours, 28 blocks, 4 encounters
+
+$ recount_turn.py gps.csv
+187 pair-hours, agreement +0.699; with the companion's news of other hours +0.069 (to +0.146), p 0.0005
+
+$ place.py gps.csv
+3140 pairs of visits at least a day apart, 2522 by two different whales, 618 by one whale; 782 different hours, 235 blocks, 15 whales
+  same place and course, another day         +0.057, chance -0.02 to +0.03, p 0.0002; 3140 pairs of visits
+  two different whales                       +0.061, chance -0.03 to +0.03, p 0.0005; 2522 pairs of visits
+  one whale coming back                      +0.038, chance -0.06 to +0.06, p 0.0990; 618 pairs of visits
+  within 1.5 km                              +0.077, chance -0.05 to +0.05, p 0.0040; 832 pairs of visits
+  within 5 km                                +0.055, chance -0.02 to +0.02, p 0.0010; 8019 pairs of visits
+  course within 30 degrees                   +0.071, chance -0.03 to +0.04, p 0.0010; 1872 pairs of visits
+  any course                                 +0.038, chance -0.01 to +0.02, p 0.0010; 7957 pairs of visits
+  at least 6 hours apart                     +0.058, chance -0.03 to +0.03, p 0.0010; 3453 pairs of visits
+  at least 3 days apart                      +0.065, chance -0.03 to +0.03, p 0.0010; 2757 pairs of visits
+
+$ attack_turn.py gps.csv   (after the score)
+size of the news, km/h: median 1.85, 90% 3.82
+hours after the first fix of the encounter
+  0 to 12 h                            +0.70 (+0.39 to +0.78), chance to +0.56, p 0.0005; 44 pair-hours, 10 blocks, 5 encounters
+  12 to 24 h                           +0.79 (+0.66 to +0.83), chance to +0.49, p 0.0005; 56 pair-hours, 10 blocks, 5 encounters
+  24 to 48 h                           +0.91 (+0.61 to +0.96), chance to +0.74, p 0.0005; 31 pair-hours, 7 blocks, 3 encounters
+  48 to 1000 h                         +0.44 (+0.20 to +0.61), chance to +0.23, p 0.0005; 55 pair-hours, 23 blocks, 3 encounters
+turning and speeding apart: the part of the news across and along the whale's own last hour
+  across (turning left or right)       +0.57, signs of blocks at random: p 0.0001
+  along (faster or slower)             +0.52, signs of blocks at random: p 0.0001
+one pair-hour per hour and encounter (nearest pair), so that three whales do not count thrice
+  nearest pair only                    +0.65 (+0.51 to +0.77), chance to +0.22, p 0.0005; 143 pair-hours, 45 blocks, 5 encounters
+each pair with 8 hours or more
+  4400829-4405910  +0.37  8 h, median 0.6 km
+  4400837-4405841  +0.74  14 h, median 1.1 km
+  4400837-4405963  +0.75  38 h, median 0.9 km
+  4405841-4405963  +0.94  19 h, median 0.4 km
+  4405883-4405910  +0.42  46 h, median 3.9 km
+  4700828-4700837  +0.65  34 h, median 1.3 km
+  4800837-4810843  +0.66  9 h, median 1.5 km
+the same pairs by distance
+  4405883-4405910, 2 to 5 km           +0.42 (+0.16 to +0.59), chance to +0.25, p 0.0010; 46 pair-hours, 17 blocks, 2 encounters
+  4405883-4405910, 5 to 10 km          +0.27 (+0.12 to +0.43), chance to +0.15, p 0.0005; 58 pair-hours, 19 blocks, 2 encounters
+  4405883-4405910, 10 km and more      -0.10 (-0.44 to +0.22), chance to +0.25, p 0.7420; 28 pair-hours, 10 blocks, 2 encounters
+  largest tenth of the news left out   +0.63 (+0.51 to +0.71), chance to +0.20, p 0.0005; 159 pair-hours, 45 blocks, 5 encounters
+directions only, sizes ignored: +0.62, p 0.0005
+
+$ review.py   (after an internal review)
+sets of whales that share no whale and no near hour with each other
+  from 2007-03-27, 4 whales: +0.82, p 0.0005, 83 pair-hours, 6 pairs
+     without it: +0.53, p 0.0005, 104 pair-hours, 8 pairs
+  from 2007-04-02, 4 whales: +0.45, p 0.0010, 61 pair-hours, 6 pairs
+     without it: +0.78, p 0.0005, 126 pair-hours, 8 pairs
+  from 2008-04-20, 2 whales: +0.65, p 0.0005, 34 pair-hours, 1 pairs
+     without it: +0.71, p 0.0005, 153 pair-hours, 13 pairs
+  from 2008-06-28, 2 whales: +0.66, p 0.0290, 9 pair-hours, 1 pairs
+     without it: +0.70, p 0.0005, 178 pair-hours, 13 pairs
+5 to 10 km
+  4405883-4405910 alone: +0.27, p 0.0010, 58 pair-hours, 1 pairs
+  the others: +0.44, p 0.0130, 29 pair-hours, 9 pairs
+  48 h after the first fix of its own set: +0.49, p 0.0005, 73 pair-hours, 5 pairs
+
+$ current.py gps.csv   (after the score)
+within 5 km: agreement +0.70; the news is 1.84 km/h on each axis (0.51 m/s), its common part 1.53 km/h (0.43 m/s)
+agreement that a common current alone would make, if its unforeseen change from hour to hour were, on each axis:
+  0.05 m/s: +0.01, 0.10 m/s: +0.04, 0.15 m/s: +0.09, 0.20 m/s: +0.15, 0.30 m/s: +0.35
+speed over an hour, all whales: tenth 0.35, quarter 0.60, middle 0.92 m/s; under 0.2 m/s in 3% of 1639 hours
+size of the change, both whales together (mean of the two): agreement as the angle between the two, which a small current cannot turn
+  the smaller of the two changes 0.0 to 0.2 m/s: mean cosine +0.47, within 45 degrees 44% (by luck 25%), 36 pair-hours, 22 blocks, p 0.0010
+  the smaller of the two changes 0.2 to 0.4 m/s: mean cosine +0.43, within 45 degrees 57% (by luck 25%), 65 pair-hours, 33 blocks, p 0.0005
+  the smaller of the two changes 0.4 to 0.8 m/s: mean cosine +0.77, within 45 degrees 82% (by luck 25%), 60 pair-hours, 27 blocks, p 0.0005
+  the smaller of the two changes 0.8 to 9.0 m/s: mean cosine +0.91, within 45 degrees 88% (by luck 25%), 26 pair-hours, 10 blocks, p 0.0005
+  tide fitted to the news of 27 Mar 2007: 0.13 m/s on each axis, by chance 0.15 (to 0.19), p 0.804, 172 whale-hours
+  tide fitted to the news of 2 Apr 2007: 0.09 m/s on each axis, by chance 0.08 (to 0.10), p 0.363, 301 whale-hours
+  tide fitted to the news of 7 Apr 2007: 0.13 m/s on each axis, by chance 0.12 (to 0.15), p 0.318, 193 whale-hours
+  tide fitted to the news of 20 Apr 2008: 0.06 m/s on each axis, by chance 0.08 (to 0.10), p 0.838, 207 whale-hours
+  tide fitted to the news of 28 Jun 2008: 0.13 m/s on each axis, by chance 0.07 (to 0.09), p 0.001, 232 whale-hours
+  agreement within 5 km after taking the fitted tide away: +0.69, p 0.0005

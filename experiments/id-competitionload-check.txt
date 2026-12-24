@@ -1,0 +1,5 @@
+1589 deletions [('prior_matches', 173), ('repeated_trials', 47), ('surviving', 1325)]
+False base refit holds to errors 16 same winner 11 clips 16
+False purged refit holds to errors 18 same winner 10 clips 18
+True base refit holds to errors 73 same winner 63 clips 54
+True purged refit holds to errors 74 same winner 64 clips 56

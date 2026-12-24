@@ -1,0 +1,14 @@
+remarks  window from   people: step 1, steps 1 and 2   strangers: step 1, steps 1 and 2   (of 40)
+   2071  last word               1            1            1            1
+   4000  last word               7            6            0            0
+   8000  last word              14           14            0            0
+  16000  last word              33           33            0            0
+  24000  last word              40           40            0            0
+   2071  first word              2            2            0            0
+   4000  first word             16           15            1            1
+   8000  first word             37           35            0            0
+  16000  first word             40           40            1            1
+  24000  first word             40           40            2            2
+6 listeners, one from a group, all their hearings (4171): 5 and 5 of 40
+11 listeners, one from a group, all their hearings (7895): 13 and 13 of 40
+15 listeners, one from a group, all their hearings (10926): 21 and 20 of 40

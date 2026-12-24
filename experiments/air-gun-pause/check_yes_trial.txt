@@ -1,0 +1,38 @@
+$ python3 check_yes_trial.py TABLES
+hidden, 87 recordings, delay: whales over zero +0.027 ± 0.054, +0.5 errors
+hidden, 87 recordings, pause: whales over zero +0.744 ± 0.177, +4.2 errors
+  delay: the test said no yes. In the same recordings whales that heard shots +0.0164 ± 0.0516, deaf whales -0.0150 ± 0.0744, difference +0.0314 ± 0.0833, +0.38 errors
+  pause: the test said yes. In the same recordings whales that heard shots +0.7245 ± 0.1802, deaf whales +0.5584 ± 0.1897, difference +0.1660 ± 0.2499, +0.66 errors
+    the yes does not count
+  the verdict is no longer yes: undecided
+pauses, 89 recordings, delay: whales over zero +0.009 ± 0.047, +0.2 errors
+pauses, 89 recordings, pause: whales over zero +0.137 ± 0.053, +2.6 errors
+  delay: the test said no yes. In the same recordings whales that heard shots +0.0107 ± 0.0461, deaf whales -0.0426 ± 0.0559, difference +0.0532 ± 0.0704, +0.76 errors
+  pause: the test said yes. In the same recordings whales that heard shots +0.1299 ± 0.0548, deaf whales -0.0250 ± 0.0352, difference +0.1549 ± 0.0679, +2.28 errors
+    the yes stays
+  the verdict stays yes
+pulses, 88 recordings, delay: whales over zero +2.229 ± 0.350, +6.4 errors
+pulses, 88 recordings, pause: whales over zero +2.188 ± 0.385, +5.7 errors
+  delay: the test said yes. In the same recordings whales that heard shots -0.0036 ± 0.0442, deaf whales +0.0047 ± 0.0580, difference -0.0083 ± 0.0732, -0.11 errors
+    the yes does not count
+  pause: the test said yes. In the same recordings whales that heard shots +0.2349 ± 0.0898, deaf whales +0.4539 ± 0.1268, difference -0.2190 ± 0.1707, -1.28 errors
+    the yes does not count
+  the verdict is no longer yes: undecided
+late, 89 recordings, delay: whales over zero +0.218 ± 0.065, +3.3 errors
+late, 89 recordings, pause: whales over zero +0.032 ± 0.042, +0.8 errors
+  delay: the test said yes. In the same recordings whales that heard shots +0.2147 ± 0.0659, deaf whales -0.0599 ± 0.0557, difference +0.2746 ± 0.1031, +2.66 errors
+    the yes stays
+  pause: the test said no yes. In the same recordings whales that heard shots +0.0311 ± 0.0418, deaf whales -0.0274 ± 0.0440, difference +0.0585 ± 0.0642, +0.91 errors
+  the verdict stays yes
+nothing, 89 recordings, delay: whales over zero +0.022 ± 0.054, +0.4 errors
+nothing, 89 recordings, pause: whales over zero +0.027 ± 0.053, +0.5 errors
+  delay: the test said no yes. In the same recordings whales that heard shots +0.0230 ± 0.0531, deaf whales -0.0474 ± 0.0667, difference +0.0705 ± 0.0868, +0.81 errors
+  pause: the test said no yes. In the same recordings whales that heard shots +0.0303 ± 0.0522, deaf whales -0.0312 ± 0.0451, difference +0.0615 ± 0.0625, +0.98 errors
+  there was no yes to check
+pulses, without step 1, 88 recordings, delay: whales over zero +2.229 ± 0.350, +6.4 errors
+pulses, without step 1, 88 recordings, pause: whales over zero +2.188 ± 0.385, +5.7 errors
+  delay: the test said yes. In the same recordings whales that heard shots +2.2292 ± 0.3496, deaf whales +0.1124 ± 0.0714, difference +2.1169 ± 0.3369, +6.28 errors
+    the yes stays
+  pause: the test said yes. In the same recordings whales that heard shots +2.1880 ± 0.3854, deaf whales +0.2282 ± 0.1224, difference +1.9598 ± 0.3394, +5.77 errors
+    the yes stays
+  the verdict stays yes

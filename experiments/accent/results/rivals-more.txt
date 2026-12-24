@@ -1,0 +1,12 @@
+without FP   | shared types speed +0.70 (p 0.003), last +0.45 (p 0.015), 6 clans | eras speed +0.73 (p 0.008), last +0.44 (p 0.175), 5 clans
+without PALI | shared types speed +0.66 (p 0.003), last +0.30 (p 0.010), 6 clans | eras speed +0.74 (p 0.025), last +0.53 (p 0.117), 5 clans
+without PO   | shared types speed +0.61 (p 0.006), last +0.46 (p 0.011), 6 clans | eras speed +0.72 (p 0.004), last +0.50 (p 0.078), 6 clans
+without REG  | shared types speed +0.64 (p 0.003), last +0.40 (p 0.024), 6 clans | eras speed +0.76 (p 0.017), last +0.39 (p 0.150), 5 clans
+without RI   | shared types speed +0.59 (p 0.006), last +0.36 (p 0.032), 6 clans | eras speed +0.55 (p 0.025), last +0.58 (p 0.075), 5 clans
+without SH   | shared types speed +0.63 (p 0.003), last +0.45 (p 0.015), 6 clans | eras speed +0.72 (p 0.025), last +0.60 (p 0.092), 5 clans
+without SI   | shared types speed +0.51 (p 0.006), last +0.43 (p 0.033), 6 clans | eras speed +0.79 (p 0.008), last +0.45 (p 0.133), 5 clans
+eras, early Galápagos, late elsewhere | speed +0.79 (p 0.033), last +0.40 (p 0.200), 5 clans
+eras, both Galápagos                  | speed +0.24 (p 0.333), last +0.21 (p 0.292), 4 clans
+eras, up to 1995 and from 2005        | speed +0.65 (p 0.006), last +0.35 (p 0.199), 6 clans
+early dates by clan {'FP': 10, 'PALI': 1, 'PO': 15, 'REG': 41, 'RI': 5, 'SH': 17, 'SI': 5}
+late dates by clan {'FP': 16, 'PALI': 14, 'REG': 9, 'RI': 14, 'SH': 34, 'SI': 10}

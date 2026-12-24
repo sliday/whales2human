@@ -1,0 +1,17 @@
+year: point in Figure 3, farthest robbed station in the table (km), ratio, stations robbed for the first time
+  1998:   160   190  0.84  4
+  1999:  1305   528  2.47  11
+  2000:   733   590  1.24  2
+  2001:  1164   458  2.54  5
+  2002:   968   340  2.85  1
+  2003:  1141   613  1.86  1
+  2004:  1466   799  1.84  1
+  2005:   875   693  1.26  3
+  2006:  1310   496  2.64  0
+  2007:  1305   693  1.88  0
+  2008:  1415   799  1.77  2
+  2009:  1818  1028  1.77  2
+  2010:  1603   799  2.01  0
+points of Figure 3: slope 81.3 km a year, r2 0.56, 1.96 standard errors 42.7, 95% by t 47.9
+farthest robbed station of each year: slope 44.4 km a year, r2 0.61, 1.96 standard errors 20.9, 95% by t 23.5
+farthest of all 73 stations from the 1998 place: 1717 km

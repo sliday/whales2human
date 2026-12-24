@@ -1,0 +1,3 @@
+kinds 100
+all pairs of kinds: two clans deviate the same way in 48.0% of 98 comparisons, shuffled 48.8%, z -0.2, reached by 41 of 60
+two or more clicks apart: two clans deviate the same way in 62.5% of 24 comparisons, shuffled 51.2%, z 1.0, reached by 10 of 60

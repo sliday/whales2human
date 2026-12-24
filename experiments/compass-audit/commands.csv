@@ -1,0 +1,565 @@
+id,program,arguments,result,note,page
+0005,experiments/age_spectrum.py,$D,not tested,no compass of the three tags read,
+0006,experiments/alignment.py,$D --details,differs,,theories/failed/alignment.md
+0007,experiments/alignment.py,$D --details --stress,not tested,no compass of the three tags read,theories/failed/alignment.md
+0008,experiments/alignment.py,$D --details --audit,differs,,theories/failed/alignment.md
+0016,experiments/axis_order.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0032,experiments/behaviour-labels/build.py,$D/S06 $O/bouts.csv,differs,"the program already turns 114b, see README",experiments/behaviour-labels/README.md
+0033,experiments/behaviour-labels/labels.py,$D/S06 --seconds $O/seconds,not tested,error or input missing,experiments/behaviour-labels/README.md
+0034,experiments/behaviour-labels/labels.py,$D/S06 --at sw15_091a 9000,not tested,no compass of the three tags read,experiments/behaviour-labels/README.md
+0035,experiments/behaviour-labels/lookahead.py,$D/S06,differs,"the program already turns 114b, see README",experiments/behaviour-labels/README.md
+0036,experiments/behaviour-labels/lookahead.py,--sum $O/cuts.txt,not tested,no array of the three tags changes,experiments/behaviour-labels/README.md
+0037,experiments/bend.py,$D --transfer --events,differs,,theories/current/fourth-turn.md
+0038,experiments/bend.py,$D,differs,,theories/current/fourth-turn.md
+0060,experiments/caller_own_turn.py,--retag $D/S01/retag.csv --tags $D/S06 --dev,differs,,theories/current/caller-own-turn.md
+0061,experiments/caller_own_turn.py,--retag $D/S01/retag.csv --tags $D/S06 --held,differs,,theories/current/caller-own-turn.md
+0062,experiments/caller_own_turn_check.py,$D/S01/retag.csv $D/S06,differs,,theories/current/caller-own-turn.md
+0063,experiments/caller_own_turn_posthoc.py,--retag $D/S01/retag.csv --tags $D/S06,differs,,theories/current/caller-own-turn.md
+0064,experiments/caller_own_turn_review.py,--retag $D/S01/retag.csv --tags $D/S06,differs,,theories/current/caller-own-turn.md
+0088,experiments/clan_depth_check.py,$D $O/dates.txt $O/transfer.txt,not tested,error or input missing,experiments/README.md
+0102,experiments/coda_1134.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,,theories/failed/coda-1134.md
+0103,experiments/coda_1134_check.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,,theories/failed/coda-1134.md
+0104,experiments/coda_1145.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,,theories/current/coda-1145.md
+0105,experiments/coda_1145_check.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,,theories/current/coda-1145.md
+0106,experiments/coda_1146.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,,theories/failed/coda-1146.md
+0107,experiments/coda_1146_check.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,,theories/failed/coda-1146.md
+0108,experiments/coda_1189.py,$D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1189.md
+0109,experiments/coda_1189.py,--summary,not tested,no compass of the three tags read,theories/failed/coda-1189.md
+0110,experiments/coda_1219.py,$D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1219.md
+0111,experiments/coda_1219.py,--summary,not tested,no compass of the three tags read,theories/failed/coda-1219.md
+0114,experiments/coda_807.py,$D/retag.csv $D/S06,same,,experiments/README.md
+0115,experiments/coda_807_check.py,$D/retag.csv $D/S06,same,,experiments/README.md
+0116,experiments/coda_809.py,$D/retag.csv $D/S06,same,,experiments/README.md
+0117,experiments/coda_809_check.py,$D/retag.csv $D/S06,same,,experiments/README.md
+0118,experiments/coda_814.py,$D/retag.csv $D/S06,same,,experiments/README.md
+0119,experiments/coda_814_check.py,$D/retag.csv $D/S06,same,,experiments/README.md
+0131,experiments/compass-repair/repair.py,check $D/S06,not tested,repairs the files itself,discoveries/compass-repair.md
+0132,experiments/compass-repair/repair.py,turns $D/S06,not tested,repairs the files itself,experiments/README.md
+0133,experiments/compass-repair/repair.py,placement $D/S06,not tested,repairs the files itself,experiments/README.md
+0140,experiments/corkscrew/check.py,S06 S06_NEW,not tested,no compass of the three tags read,experiments/corkscrew/README.md
+0141,experiments/corkscrew/score.py,S06 S06_NEW --real,not tested,no array of the three tags changes,experiments/corkscrew/README.md
+0142,experiments/corkscrew/share.py,S06 S06_NEW,not tested,no compass of the three tags read,experiments/corkscrew/README.md
+0155,experiments/crest.py,$D,not tested,no compass of the three tags read,theories/failed/crest.md
+0156,experiments/cumulative_turn.py,$D --events --transfer,differs,,theories/failed/cumulative-turn.md
+0160,experiments/deferral/check.py,$D $O,not tested,no array of the three tags changes,experiments/deferral/README.md
+0163,experiments/depth-context/compare.py,$D $O/depth,same,same printed text; its files differ between two equal runs too,experiments/depth-context/README.md
+0186,experiments/depth_trail.py,$D,not tested,no compass of the three tags read,theories/failed/depth-trail.md
+0187,experiments/depth_trail.py,$D --spent,not tested,no compass of the three tags read,experiments/README.md
+0197,experiments/dialect_turn.py,$D --regional-only,not tested,no array of the three tags changes,theories/failed/dialect-turn.md
+0198,experiments/dialect_turn.py,$D --later --details,differs,,theories/failed/dialect-turn.md
+0199,experiments/dialect_turn.py,$D --details,differs,,theories/failed/dialect-turn.md
+0200,experiments/dip-lag/check.py,$D,not tested,repairs the files itself,experiments/README.md
+0201,experiments/dip-lag/run.py,$D,not tested,repairs the files itself,experiments/README.md
+0223,experiments/early_travel.py,$D $O/cases.csv,not tested,no compass of the three tags read,theories/failed/early-travel.md
+0236,experiments/even_pitch.py,$D $O/pitch.csv,same,,experiments/README.md
+0237,experiments/expected_turn.py,$D --details --check-roles,differs,,theories/current/expected-turn.md
+0238,experiments/expected_turn.py,$D --later --details --check-roles,differs,,theories/current/expected-turn.md
+0239,experiments/expected_turn.py,$D --details,differs,,theories/current/expected-turn.md
+0240,experiments/expected_turn.py,$D --later --details,differs,,theories/current/expected-turn.md
+0241,experiments/expected_turn_check.py,$D $O/dev.csv $O/later.csv,differs,,theories/current/expected-turn.md
+0244,experiments/fair-chance-replay/reach.py,$D --out $O/reach.csv,not tested,error or input missing,experiments/README.md
+0245,experiments/fifth_rank.py,$D --details,same,,experiments/README.md
+0246,experiments/fifth_rank.py,$D --details,same,,experiments/README.md
+0250,experiments/follow_gap_controls.py,$D $O/predictions.json --other --sensors --coverage,not tested,error or input missing,experiments/README.md
+0253,experiments/gap-sweep/score.py,$D,differs,,theories/failed/gap-sweep.md
+0268,experiments/head_hold.py,$D,same,,theories/current/head-hold.md
+0269,experiments/heading_audit.py,$D/S19A/roles.csv $D --details --later,differs,,theories/failed/heading-audit.md
+0270,experiments/heard_call.py,$D --calibrate,differs,,theories/current/heard-call.md
+0271,experiments/heard_call.py,$D --details,differs,,theories/current/heard-call.md
+0272,experiments/heard_call.py,$D --followup,differs,,theories/current/heard-call.md
+0273,experiments/heard_call.py,$D --review,differs,,theories/current/heard-call.md
+0274,experiments/heard_call.py,$D --orientation,differs,,theories/current/heard-call.md
+0279,experiments/heart-turn/swing.py,S06,not tested,no array of the three tags changes,experiments/heart-turn/README.md
+0288,experiments/hydroaxis.py,$D/S19A/roles.csv $D --details,differs,,theories/failed/hydroaxis.md
+0289,experiments/hydrocue.py,$D/S19A/roles.csv $D --details,differs,,theories/failed/hydrocue.md
+0305,experiments/incoming/check.py,$D --rows $O/development.csv,differs,,theories/failed/incoming-rotation.md
+0306,experiments/incoming/check.py,$D --later --rows $O/later.csv,differs,,theories/failed/incoming-rotation.md
+0307,experiments/incoming/score.py,$D --rows $O/development.csv,differs,,theories/failed/incoming-rotation.md
+0308,experiments/incoming/score.py,$D --later --rows $O/later.csv,differs,,theories/failed/incoming-rotation.md
+0309,experiments/incoming/score.py,$D,differs,,theories/failed/incoming-rotation.md
+0310,experiments/incoming/score.py,$D --later,differs,,theories/failed/incoming-rotation.md
+0311,experiments/injected_response.py,$D,not tested,longer than 10 minutes,experiments/README.md
+0312,experiments/injected_response_check.py,$D --reps 200,not tested,its built-in check stops on repaired files,experiments/README.md
+0313,experiments/intervening.py,$D --panel early --details,differs,,theories/failed/intervening.md
+0314,experiments/intervening.py,$D --panel later --details,differs,,theories/failed/intervening.md
+0315,experiments/intervening_check.py,$D $O/early.out $O/later.out,same,,experiments/README.md
+0325,experiments/label-motion.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0350,experiments/level_pitch.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0351,experiments/level_pitch.py,$D --spent,not tested,no compass of the three tags read,experiments/README.md
+0353,experiments/listener-days/check.py,$D/retagged/codas.csv $D/S06,differs,,experiments/listener-days/README.md
+0354,experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06,differs,,experiments/listener-days/README.md
+0355,experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet,differs,,experiments/listener-days/README.md
+0356,experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet --pick 5,differs,,experiments/listener-days/README.md
+0357,experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet --pick 10,same,,experiments/listener-days/README.md
+0358,experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --first 40,differs,,experiments/listener-days/README.md
+0359,experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --drop 2015-03-02,differs,,experiments/listener-days/README.md
+0376,experiments/lull-timing/check.py,$D $O/dev.txt $O/later.txt --origins $O/origins.csv,differs,,theories/failed/lull-timing.md
+0377,experiments/lull-timing/origins.py,$D --table $O/origins.csv,same,,experiments/lull-timing/plan.md
+0378,experiments/lull-timing/score.py,$D dev --rows,same,,experiments/lull-timing/plan.md
+0379,experiments/lull-timing/score.py,$D later --rows,same,,experiments/lull-timing/plan.md
+0381,experiments/matched_phase.py,$D,same,,
+0383,experiments/matched_turn.py,$D --development,differs,,theories/failed/matched-turn.md
+0384,experiments/matched_turn.py,$D --details,differs,,theories/failed/matched-turn.md
+0402,experiments/motion_context.py,$D,differs,,theories/current/motion-context.md
+0403,experiments/motion_context_check.py,$D,differs,,theories/current/motion-context.md
+0404,experiments/motion_links.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0405,experiments/motion_links.py,$D --omit-maximum,not tested,no compass of the three tags read,experiments/README.md
+0406,experiments/motion_links_check.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0407,experiments/motion_links_check.py,$D --omit-maximum,not tested,no compass of the three tags read,experiments/README.md
+0408,experiments/motion_transfer_test.py,$D $D/S01/sperm-whale-dialogues.csv,differs,,theories/current/motion-transfer-test.md
+0409,experiments/motion_transfer_test_check.py,$D $D/S01/sperm-whale-dialogues.csv,differs,,theories/current/motion-transfer-test.md
+0418,experiments/northeast-dip/extra.py,,not tested,no compass of the three tags read,experiments/README.md
+0419,experiments/northeast-dip/run.py,oo${tag}prh50.mat $O/oo${tag}prh50.mat,not tested,error or input missing,experiments/README.md
+0420,experiments/northeast-dip/run.py,$D/S06/sw16_134aprh13.mat $D/S06/sw16_134aprh13.mat,not tested,error or input missing,experiments/README.md
+0428,experiments/onset_race.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0435,experiments/own_start.py,$D --other --audit $O/decisions.jsonl,same,,experiments/README.md
+0436,experiments/own_start_checks.py,$D --other,same,,experiments/README.md
+0437,experiments/own_start_verify.py,$D $O/decisions.jsonl,same,,experiments/README.md
+0450,experiments/pair_motion.py,$D --other --audit $O/events.jsonl,same,reads only roll or acceleration,experiments/README.md
+0451,experiments/pair_motion_check.py,$D $O/events.jsonl,same,,experiments/README.md
+0460,experiments/paired-turn-cue/check.py,$D/S01/sperm-whale-dialogues.csv $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,not tested,its built-in check stops on repaired files,experiments/README.md
+0461,experiments/paired-turn-cue/turn.py,$D/S01/sperm-whale-dialogues.csv $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06 --details,differs,,theories/current/paired-turn-cue.md
+0462,experiments/paired_clock.py,$D --details,not tested,no compass of the three tags read,experiments/README.md
+0466,experiments/paired_pitch_rhythm.py,$D,same,,experiments/README.md
+0467,experiments/paired_pitch_rhythm.py,$D --details,same,,experiments/README.md
+0470,experiments/paired_swing.py,$D,differs,,theories/failed/paired-swing.md
+0471,experiments/paired_swing.py,$D --later,differs,,theories/failed/paired-swing.md
+0472,experiments/paired_swing_check.py,$D $O/all.log,differs,,theories/failed/paired-swing.md
+0473,experiments/partner_ending_controls.py,$D $O/events.json --other --sensors --coverage,not tested,error or input missing,experiments/README.md
+0475,experiments/path_rivals.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0476,experiments/path_rivals_check.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0489,experiments/prefix-overlap/coverage_check.py,$D,same,,theories/failed/prefix-overlap.md
+0490,experiments/prefix-overlap/coverage_check.py,$D $O/sides.csv,same,,experiments/README.md
+0496,experiments/previous_cue_check.py,$D,differs,,theories/current/previous-cue.md
+0497,experiments/previous_cue_check.py,$D --mode scouting,differs,,theories/current/previous-cue.md
+0502,experiments/pulse_turn_5s.py,$D --audit --details,differs,,theories/failed/pulse-turn-5s.md
+0503,experiments/pulse_turn_5s.py,$D --transfer --details,differs,,theories/failed/pulse-turn-5s.md
+0504,experiments/pulse_turn_5s.py,$D --paired $O/views.txt,differs,,theories/failed/pulse-turn-5s.md
+0511,experiments/rare_turn.py,$D --details,differs,,theories/failed/rare-turn.md
+0512,experiments/rare_turn.py,$D --grid,differs,,theories/failed/rare-turn.md
+0513,experiments/rare_turn.py,$D --tags original,differs,,theories/failed/rare-turn.md
+0514,experiments/rare_turn.py,$D --tags original --rarity as-scored,differs,,theories/failed/rare-turn.md
+0515,experiments/rare_turn.py,$D --collision mark,differs,,theories/failed/rare-turn.md
+0516,experiments/rare_turn.py,$D --s19a-dates,differs,,theories/failed/rare-turn.md
+0517,experiments/rare_turn.py,$D --by-end,differs,,theories/failed/rare-turn.md
+0518,experiments/rare_turn.py,$D --log-depth,differs,,theories/failed/rare-turn.md
+0519,experiments/rare_turn.py,--selftest,not tested,no compass of the three tags read,theories/failed/rare-turn.md
+0520,experiments/rare_turn_check.py,--selftest,not tested,no compass of the three tags read,theories/failed/rare-turn.md
+0521,experiments/rare_turn_check.py,$D,differs,,theories/failed/rare-turn.md
+0522,experiments/rare_turn_check.py,$D --grid,differs,,theories/failed/rare-turn.md
+0523,experiments/received_run.py,$D/clall.txt $D $O/run.csv,same,reads only roll or acceleration,experiments/README.md
+0536,experiments/recipient_sex.py,$D --details,not tested,no compass of the three tags read,theories/current/recipient-sex.md
+0537,experiments/recipient_sex.py,$D --spent --details,not tested,no compass of the three tags read,experiments/README.md
+0541,experiments/recipient_turn.py,$D --details,differs,,theories/failed/recipient-turn.md
+0542,experiments/recipient_turn.py,$D --followup --details,differs,,theories/failed/recipient-turn.md
+0543,experiments/recipient_turn.py,experiments/three_click_pitch.py $D,not tested,error or input missing,theories/failed/recipient-turn.md
+0549,experiments/response/audit.py,$D $O/may.txt,not tested,no array of the three tags changes,experiments/README.md
+0555,experiments/reversal.py,$D --later --rows,differs,,theories/failed/reversal.md
+0556,experiments/reversal_check.py,$D $O/turn-both.txt --later,differs,,theories/failed/reversal.md
+0567,experiments/rhythm_specificity.py,$D,not tested,no array of the three tags changes,
+0568,experiments/right-handed/attack.py,S06 S06_NEW,differs,,theories/current/left-roll.md
+0571,experiments/right-handed/circle.py,S06 S06_NEW,differs,,theories/current/left-roll.md
+0572,experiments/right-handed/mirrored.py,S06 S06_NEW,not tested,repairs the files itself,experiments/right-handed/README.md
+0575,experiments/right-handed/side.py,S06,differs,,theories/current/left-roll.md
+0579,experiments/same-call/check.py,$D,differs,,theories/failed/same-call.md
+0580,experiments/same-call/same_call.py,--self-check,not tested,no compass of the three tags read,theories/failed/same-call.md
+0581,experiments/same-call/same_call.py,$D --score,differs,,theories/failed/same-call.md
+0582,experiments/same-call/same_call.py,$D --follow-up,differs,,theories/failed/same-call.md
+0587,experiments/scan-step/attack.py,$D/clall.txt S06 S06_NEW,not tested,no compass of the three tags read,experiments/scan-step/README.md
+0588,experiments/scan-step/check.py,$D/clall.txt S06 S06_NEW,not tested,no array of the three tags changes,experiments/scan-step/README.md
+0589,experiments/scan-step/score.py,$D/clall.txt S06 S06_NEW --real,not tested,no array of the three tags changes,experiments/scan-step/README.md
+0590,experiments/scan-step/sideways.py,$D/clall.txt S06 S06_NEW,not tested,no array of the three tags changes,theories/current/scan-step.md
+0591,experiments/scan-step/sideways.py,$D/clall.txt S06 S06_NEW --held,not tested,repairs the files itself,theories/current/scan-step.md
+0594,experiments/search-return/check.py,$D $O/dev.csv $O/april.csv,differs,,theories/failed/search-return.md
+0595,experiments/search-return/score.py,$D --out $O/dev.csv,differs,,theories/failed/search-return.md
+0596,experiments/search-return/score.py,$D --later --out $O/april.csv,differs,,theories/failed/search-return.md
+0601,experiments/second_sensor.py,$D,same,,experiments/README.md
+0602,experiments/second_sensor.py,$D --later,same,,experiments/README.md
+0605,experiments/shallow-search/influence.py,$D $O/april.csv,differs,only if the accelerometer is wrong,theories/current/shallow-search.md
+0612,experiments/shared-search/check.py,$D $O/development.csv,differs,,theories/current/shared-search.md
+0613,experiments/shared-search/check.py,$D $O/april.csv --april,not tested,no array of the three tags changes,theories/current/shared-search.md
+0614,experiments/shared-search/score.py,$D --rows $O/development.csv,differs,,theories/current/shared-search.md
+0615,experiments/shared-search/score.py,$D --april --rows $O/april.csv,not tested,no compass of the three tags read,theories/current/shared-search.md
+0617,experiments/side_roll.py,$D,same,,experiments/README.md
+0631,experiments/spectral_glide.py,$D --rows,differs,,theories/failed/spectral-glide.md
+0632,experiments/spectral_glide.py,$D --clock 091a,differs,,theories/failed/spectral-glide.md
+0633,experiments/spectral_glide.py,$D --clock 091b,differs,,theories/failed/spectral-glide.md
+0635,experiments/spectral_order_turn.py,$D --rows,not tested,repairs the files itself,experiments/README.md
+0636,experiments/spectrum_depth.py,$D --details,same,,
+0637,experiments/spectrum_phase.py,$D --details,same,,
+0638,experiments/spectrum_posture.py,$D --details,same,,
+0643,experiments/start-before-turn/check.py,$D $O/race.csv,differs,,theories/failed/start-before-turn.md
+0646,experiments/steering/score.py,$D,differs,,theories/failed/steering.md
+0647,experiments/step_radius.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0648,experiments/step_radius_check.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0649,experiments/stereo_swing.py,$D $O/cases.csv,not tested,error or input missing,experiments/README.md
+0650,experiments/stereo_swing_check.py,$D $O/cases.csv $D/clall.txt,not tested,error or input missing,experiments/README.md
+0651,experiments/still_time.py,$D,not tested,no compass of the three tags read,experiments/README.md
+0652,experiments/stillness.py,$D --calibrate,differs,,theories/current/stillness.md
+0653,experiments/stillness.py,$D,differs,,theories/current/stillness.md
+0654,experiments/stillness.py,$D --followup,differs,,theories/current/stillness.md
+0655,experiments/stillness.py,$D --slide 1 24,differs,,theories/current/stillness.md
+0656,experiments/stillness_check.py,$D,differs,,theories/current/stillness.md
+0658,experiments/stretch.py,$D --details,differs,,theories/current/stretch.md
+0659,experiments/stretch.py,$D --details,differs,,theories/current/stretch.md
+0672,experiments/sweep_lag.py,$D $O/forecasts.tsv,not tested,no compass of the three tags read,theories/failed/sweep-lag.md
+0681,experiments/tagged-course/course.py,clocks $D,not tested,no compass of the three tags read,theories/current/tagged-course.md
+0682,experiments/tagged-course/course.py,blind $D,differs,,theories/current/tagged-course.md
+0683,experiments/tagged-course/course.py,score $D,differs,,theories/current/tagged-course.md
+0684,experiments/tagged-course/one_repair.py,$D $D-mag $D-acc,not tested,input missing after reading,experiments/README.md
+0686,experiments/test_heard_call.py,,not tested,no compass of the three tags read,experiments/README.md
+0688,experiments/test_paired_pitch_rhythm.py,,not tested,no compass of the three tags read,experiments/README.md
+0689,experiments/test_stillness.py,,not tested,no compass of the three tags read,experiments/README.md
+0690,experiments/thirty/c4_bottom.py,$D,not tested,input missing after reading,experiments/README.md
+0691,experiments/thirty/e6.py,$D --selftest,not tested,no compass of the three tags read,experiments/README.md
+0692,experiments/thirty/e6.py,$D --calibrate OUT/e2.txt OUT/e4.txt,not tested,error or input missing,experiments/README.md
+0693,experiments/thirty/e6.py,$D --score OUT/e2.txt OUT/e4.txt,not tested,error or input missing,experiments/README.md
+0694,experiments/thirty/test_common.py,,not tested,no compass of the three tags read,experiments/README.md
+0695,experiments/three_click_pitch.py,$D --events,differs,,theories/failed/three-click-pitch.md
+0696,experiments/three_click_pitch.py,$D --transfer --events,differs,,theories/failed/three-click-pitch.md
+0697,experiments/tilt-mismatch/check.py,$D $O/tilt-dev.csv $O/tilt-later.csv,differs,only if the accelerometer is wrong,theories/failed/tilt-mismatch.md
+0698,experiments/tilt_side.py,$D,differs,,theories/failed/tilt-side.md
+0699,experiments/tilt_side_check.py,$D,differs,,theories/failed/tilt-side.md
+0701,experiments/turn-excess/check.py,$D $O/early.csv $O/later.csv,differs,,theories/failed/turn-excess.md
+0703,experiments/turn_path.py,$D --cases $O/first.tsv,not tested,no compass of the three tags read,experiments/README.md
+0704,experiments/turn_path.py,$D --reverse-pitch --diagnostics --cases $O/corrected.tsv,not tested,no compass of the three tags read,experiments/README.md
+0705,experiments/turn_path_check.py,$D --cases $O/check.tsv,not tested,no compass of the three tags read,experiments/README.md
+0706,experiments/turn_path_check.py,$D --reverse-pitch --cases $O/repeat.tsv,not tested,no compass of the three tags read,experiments/README.md
+0707,experiments/turn_reversal.py,$D/retag.csv $D/S06 --details --transfer,differs,,theories/failed/turn-reversal.md
+0708,experiments/turn_screen.py,$D --cases $O/screen.tsv,same,,experiments/README.md
+0709,experiments/turn_screen_check.py,$D --cases $O/rescreen.tsv,same,,experiments/README.md
+0710,experiments/turn_sign.py,$D --details --check,differs,,theories/failed/turn-sign.md
+0711,experiments/turn_timing.py,$D --details,differs,,theories/failed/turn-timing.md
+0712,experiments/turn_timing.py,$D --tag-join --details,differs,,theories/failed/turn-timing.md
+0713,experiments/turn_timing_check.py,$D $O/timing.txt,same,,experiments/README.md
+0714,experiments/turn_timing_check.py,$D $O/timing-tag.txt,same,,experiments/README.md
+0715,experiments/turn_window.py,$D,differs,,theories/failed/turn-window.md
+0716,experiments/turn_window.py,$D --april,differs,,theories/failed/turn-window.md
+0717,experiments/turn_window_check.py,$D $O/earlier.log,differs,,theories/failed/turn-window.md
+0718,experiments/turn_window_check.py,$D $O/all.log --april,differs,,theories/failed/turn-window.md
+0719,experiments/turn_window_check.py,$D $O/all.log --april --clocks,not tested,error or input missing,theories/failed/turn-window.md
+0731,experiments/two_kinds.py,$D counts,not tested,no compass of the three tags read,experiments/README.md
+0732,experiments/two_kinds.py,$D ends,not tested,no array of the three tags changes,experiments/README.md
+0733,experiments/two_kinds.py,$D control slide,not tested,no array of the three tags changes,experiments/README.md
+0734,experiments/two_kinds.py,$D blend,not tested,no array of the three tags changes,experiments/README.md
+0735,experiments/two_kinds.py,$D score,not tested,no array of the three tags changes,experiments/README.md
+0736,experiments/two_kinds_checks.py,$D,not tested,no array of the three tags changes,experiments/README.md
+0737,experiments/two_kinds_follow.py,$D control,not tested,no compass of the three tags read,theories/current/two-kinds.md
+0738,experiments/two_kinds_follow.py,$D score,not tested,no array of the three tags changes,experiments/README.md
+0739,experiments/two_kinds_follow_all.py,$D,not tested,no array of the three tags changes,experiments/README.md
+0740,experiments/two_kinds_follow_checks.py,$D,not tested,no array of the three tags changes,experiments/README.md
+0748,experiments/unanswered_turn.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,differs,,theories/failed/unanswered-turn.md
+0749,experiments/unanswered_turn_check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,differs,,theories/failed/unanswered-turn.md
+0750,experiments/unanswered_turn_latency.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,differs,,theories/failed/unanswered-turn.md
+0787,experiments/wearer_transfer.py,$D $D/S01/sperm-whale-dialogues.csv,differs,,theories/failed/wearer-transfer.md
+0788,experiments/wearer_transfer_check.py,$D $D/S01/sperm-whale-dialogues.csv,same,,experiments/README.md
+0790,experiments/which-ear/under.py,$D/retagged/codas.csv $D/S06,differs,,theories/failed/which-ear.md
+0791,experiments/who-bends-first/after.py,$D/S06,same,,experiments/README.md
+0792,experiments/who-bends-first/checks.py,$D/S06,differs,,theories/current/who-bends-first.md
+0793,experiments/who-bends-first/corrected.py,$D/S06 --plan,same,,theories/current/who-bends-first.md
+0794,experiments/who-bends-first/corrected.py,$D/S06,differs,,theories/current/who-bends-first.md
+0796,experiments/who-bends-first/review.py,$D/S06,same,,theories/current/who-bends-first.md
+0797,experiments/who-bends-first/table_061.py,--check experiments/who-bends-first/departures-061.csv,not tested,no compass of the three tags read,experiments/README.md
+0798,experiments/who-bends-first/who_bends_first.py,$D/S06 --plan,same,,theories/current/who-bends-first.md
+0799,experiments/who-bends-first/who_bends_first.py,$D/S06,differs,,theories/current/who-bends-first.md
+0809,experiments/without_091.py,$D,differs,,theories/current/heard-call.md
+b001,experiments/acceleration.py,$D --events,same,reads only roll or acceleration,experiments/README.md
+b002,experiments/arrival_bank.py,$D,not tested,error or input missing,experiments/README.md
+b003,experiments/arrival_bank_check.py,$D $O/results,not tested,error or input missing,experiments/README.md
+b004,experiments/ascent_grid.py,$D,same,reads only roll or acceleration,experiments/README.md
+b005,experiments/ascent_steps.py,$D --details,same,reads only roll or acceleration,experiments/README.md
+b006,experiments/ascent_transfer.py,$D --extra,same,reads only roll or acceleration,experiments/README.md
+b007,experiments/atwood-cadence/check.py,$D $O/out,not tested,no array of the three tags changes,theories/failed/atwood-cadence.md
+b008,experiments/atwood-cadence/run.py,$D,not tested,no array of the three tags changes,theories/failed/atwood-cadence.md
+b009,experiments/axial_audit.py,$D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1578.md
+b010,experiments/azores-beat/check.py,$D $O/S-AZORES-ECHO,not tested,input missing after reading,experiments/README.md
+b011,experiments/azores-beat/extra.py,$D,not tested,error or input missing,experiments/README.md
+b012,experiments/azores-beat/run.py,$D $O/S-AZORES-ECHO,not tested,input missing after reading,experiments/README.md
+b013,experiments/before-joining/check.py,$D $O/state.txt,same,reads only roll or acceleration,experiments/README.md
+b014,experiments/before-joining/score.py,$D --detail,same,reads only roll or acceleration,experiments/README.md
+b015,experiments/before-speaking/check.py,$D/retagged/codas.csv $D/S06,same,reads only roll or acceleration,experiments/before-speaking/README.md
+b016,experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --planted,differs,only if the accelerometer is wrong,theories/current/woken.md
+b017,experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --real,same,reads only roll or acceleration,theories/current/woken.md
+b018,experiments/before_final.py,$D --audit $O/decisions.jsonl,not tested,error or input missing,experiments/README.md
+b019,experiments/before_final_audio.py,$D $O/decisions.jsonl,not tested,error or input missing,experiments/README.md
+b020,experiments/before_final_check.py,$D $O/decisions.jsonl,not tested,error or input missing,experiments/README.md
+b021,experiments/buzz_tempo_transfer_check.py,$D,not tested,error or input missing,experiments/README.md
+b022,experiments/calf_ascent.py,$O/calf.pdf --tags $D,not tested,error or input missing,experiments/README.md
+b023,experiments/calf_bank.py,$D,not tested,error or input missing,experiments/README.md
+b024,experiments/calf_bank_check.py,$D,not tested,error or input missing,experiments/README.md
+b025,experiments/calf_check.py,$O/ages.pdf $O/all.csv --later,not tested,error or input missing,experiments/README.md
+b026,experiments/calf_check.py,$O/ages.pdf $O/all.csv --later --sensors $D,not tested,error or input missing,experiments/README.md
+b027,experiments/calf_check.py,$O/ages.pdf $O/r.csv,not tested,error or input missing,experiments/README.md
+b028,experiments/calf_contact.py,$O/T18.pdf --cases,not tested,error or input missing,experiments/README.md
+b029,experiments/calf_contact.py,$O/T18.pdf --pressure $D/S06,not tested,error or input missing,experiments/README.md
+b030,experiments/calf_contact.py,$O/T18.pdf --reference,not tested,error or input missing,experiments/README.md
+b031,experiments/calf_sonar.py,$O/ages.pdf --csv $O/r.csv,not tested,error or input missing,experiments/README.md
+b032,experiments/calf_sonar.py,$O/ages.pdf --later --audit --csv $O/all.csv,not tested,error or input missing,experiments/README.md
+b033,experiments/chorus_views.py,$D/retag.csv $D/S06,not tested,no array of the three tags changes,experiments/README.md
+b034,experiments/chorus_views.py,$D/retag.csv $D/S06 --details --witness --review --wear $D/deployments.csv,not tested,no array of the three tags changes,experiments/README.md
+b035,experiments/clan_change.py,$D --all --details,same,reads only roll or acceleration,experiments/README.md
+b036,experiments/clan_coverage.py,$D,not tested,no array of the three tags changes,experiments/README.md
+b037,experiments/clan_depth.py,$D --details,not tested,error or input missing,experiments/README.md
+b038,experiments/clan_depth.py,$D --transfer --details,not tested,error or input missing,experiments/README.md
+b039,experiments/clan_pause.py,$D --all --details,same,reads only roll or acceleration,experiments/README.md
+b040,experiments/clan_pause_check.py,$D $O/cases.txt --all,same,reads only roll or acceleration,experiments/README.md
+b041,experiments/clan_pause_check.py,$D $O/pairs.txt --all --changes,same,reads only roll or acceleration,experiments/README.md
+b042,experiments/click-edge/check.py,$D $O/edge.txt,same,reads only roll or acceleration,experiments/README.md
+b043,experiments/click-edge/score.py,$D --detail,same,reads only roll or acceleration,experiments/click-edge/plan.md
+b044,experiments/click-stroke/aim.py,SW17 $D/clall.txt $D/S06 $D/S06_NEW,not tested,error or input missing,experiments/click-stroke/README.md
+b045,experiments/click-stroke/attack.py,$D/clall.txt $D/S06 bands,not tested,no array of the three tags changes,experiments/click-stroke/README.md
+b046,experiments/click-stroke/check.py,$D/clall.txt $D/S06,not tested,no array of the three tags changes,experiments/click-stroke/README.md
+b047,experiments/click-stroke/new.py,SW17 $D/clall.txt $D/S06 $D/S06_NEW --real,not tested,error or input missing,experiments/click-stroke/README.md
+b048,experiments/click-stroke/review.py,SW17 $D/clall.txt $D/S06 $D/S06_NEW,not tested,error or input missing,experiments/click-stroke/README.md
+b049,experiments/click-stroke/score.py,$D/clall.txt $D/S06 --real,not tested,no array of the three tags changes,experiments/click-stroke/README.md
+b050,experiments/click_clock.py,$D --missing,not tested,no array of the three tags changes,experiments/README.md
+b051,experiments/click_clock.py,$D --score,same,reads only roll or acceleration,experiments/README.md
+b052,experiments/coarticulation_depth_audit.py,--inputs-root $D --boot-reps 1000 --seed 20261221 --json-out $O/t597.json,same,,experiments/README.md
+b053,experiments/coarticulation_depth_audit.py,--selftest,not tested,no array of the three tags changes,experiments/README.md
+b054,experiments/coda-midpoint/pair.py,$D,not tested,no array of the three tags changes,experiments/README.md
+b055,experiments/coda-midpoint/pair.py,$D $D/S81A/Shane_Annotations.xlsx,not tested,no array of the three tags changes,experiments/README.md
+b056,experiments/coda-roll/recount.py,$D $O/rows.csv --audit,differs,,theories/failed/coda-roll.md
+b057,experiments/coda-roll/score.py,$D --rows $O/rows.csv,differs,,theories/failed/coda-roll.md
+b058,experiments/coda_1189_check.py,experiments/coda_1189.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1189.md
+b059,experiments/coda_1189_check.py,experiments/coda_1189.py $D/clall.txt $D/retag.csv $D/S06 --cut,not tested,its built-in check stops on repaired files,theories/failed/coda-1189.md
+b060,experiments/coda_1219_check.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1219.md
+b061,experiments/coda_1219_check.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06 --cut,same,,theories/failed/coda-1219.md
+b062,experiments/coda_1235.py,--summary,not tested,no array of the three tags changes,theories/failed/coda-1235.md
+b063,experiments/coda_1235.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1235.md
+b064,experiments/coda_1235.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06 --before,differs,,theories/failed/coda-1235.md
+b065,experiments/coda_1235_check.py,experiments/coda_1235.py experiments $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1235.md
+b066,experiments/coda_1235_check.py,experiments/coda_1235.py experiments $D/clall.txt $D/retag.csv $D/S06 --before,differs,,theories/failed/coda-1235.md
+b067,experiments/coda_1235_check.py,experiments/coda_1235.py experiments $D/clall.txt $D/retag.csv $D/S06 --cut,same,,theories/failed/coda-1235.md
+b068,experiments/coda_1380.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/current/coda-1380.md
+b069,experiments/coda_1380_check.py,experiments/coda_1380.py experiments $D/clall.txt $D/retag.csv $D/S06,differs,,theories/current/coda-1380.md
+b070,experiments/coda_1431.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1431.md
+b071,experiments/coda_1431_check.py,experiments/coda_1431.py experiments $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1431.md
+b072,experiments/coda_1482.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1482.md
+b073,experiments/coda_1482_check.py,experiments/coda_1482.py experiments $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1482.md
+b074,experiments/coda_1516.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1516.md
+b075,experiments/coda_1516_check.py,experiments/coda_1516.py experiments $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1516.md
+b076,experiments/coda_1536.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1536.md
+b077,experiments/coda_1536_check.py,experiments/coda_1536.py experiments $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1536.md
+b078,experiments/coda_1547.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1547.md
+b079,experiments/coda_1547_check.py,experiments/coda_1547.py experiments $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1547.md
+b080,experiments/coda_1578.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1578.md
+b081,experiments/coda_1578_check.py,experiments/coda_1578.py experiments $D/clall.txt $D/retag.csv $D/S06,differs,,theories/failed/coda-1578.md
+b082,experiments/cold-head/check.py,$D/S19A.csv $D/S06,not tested,no array of the three tags changes,experiments/cold-head/README.md
+b083,experiments/cold-head/flutter.py,$D/S19A.csv $D/S06,same,reads only roll or acceleration,experiments/cold-head/README.md
+b084,experiments/cold-head/score.py,$D/S19A.csv $D/S06 --planted,not tested,no array of the three tags changes,experiments/cold-head/README.md
+b085,experiments/cold-head/score.py,$D/S19A.csv $D/S06 --real,not tested,no array of the three tags changes,experiments/cold-head/README.md
+b086,experiments/cold-head/spread.py,$D/S19A.csv $D/S06,not tested,no array of the three tags changes,experiments/cold-head/README.md
+b087,experiments/context.py,$D --details --transfer,not tested,error or input missing,experiments/README.md
+b088,experiments/delayed_motion.py,$D --all --details,same,reads only roll or acceleration,experiments/README.md
+b089,experiments/delayed_motion_check.py,$D $O/trials.txt,same,reads only roll or acceleration,experiments/README.md
+b090,experiments/dive-in-step/recount.py,$D/S06,same,,experiments/README.md
+b091,experiments/dive_anchored.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,same,reads only roll or acceleration,experiments/README.md
+b092,experiments/double-jolt/check.py,$D,same,reads only roll or acceleration,experiments/README.md
+b093,experiments/double-jolt/extra.py,$D,same,reads only roll or acceleration,experiments/README.md
+b094,experiments/double-jolt/run.py,$D,same,reads only roll or acceleration,experiments/README.md
+b095,experiments/dreams/attack.py,$D/S06,not tested,no array of the three tags changes,experiments/dreams/README.md
+b096,experiments/dreams/check.py,$D/S06,not tested,no array of the three tags changes,experiments/dreams/README.md
+b097,experiments/dreams/flip.py,$D/S06,not tested,no array of the three tags changes,experiments/dreams/README.md
+b098,experiments/dreams/score.py,$D/S06 --real,not tested,no array of the three tags changes,experiments/dreams/README.md
+b099,experiments/ending-change/check.py,$D/retagged/codas.csv,not tested,no array of the three tags changes,experiments/ending-change/README.md
+b100,experiments/ending-change/interval.py,$D/retagged/codas.csv $D/S06,not tested,no array of the three tags changes,experiments/ending-change/README.md
+b101,experiments/ending-change/move.py,$D/retagged/codas.csv $D/S06,not tested,no array of the three tags changes,experiments/ending-change/README.md
+b102,experiments/ending-change/move_check.py,$D/retagged/codas.csv $D/S06,same,,experiments/ending-change/README.md
+b103,experiments/ending-change/same_distance.py,$D/retagged/codas.csv,not tested,no array of the three tags changes,experiments/ending-change/README.md
+b104,experiments/ending-change/score.py,$D/retagged/codas.csv $D/S06 --planted,not tested,no array of the three tags changes,experiments/ending-change/README.md
+b105,experiments/ending-change/score.py,$D/retagged/codas.csv $D/S06 --real,not tested,no array of the three tags changes,experiments/ending-change/README.md
+b106,experiments/entry.py,$D --details,not tested,no array of the three tags changes,experiments/README.md
+b107,experiments/entry.py,$D --details --transfer --sensors --may,not tested,error or input missing,experiments/README.md
+b108,experiments/entry_deferral.py,$D,not tested,no array of the three tags changes,
+b109,experiments/entry_motion.py,$D --details,same,reads only roll or acceleration,experiments/README.md
+b110,experiments/extra-click/check.py,$D $O/forecast.txt,not tested,input missing after reading,experiments/extra-click/README.md
+b111,experiments/extra-click/score.py,$D --rows,same,reads only roll or acceleration,experiments/extra-click/README.md
+b112,experiments/first_down_dominica.py,$D --details dominica.tsv,not tested,no array of the three tags changes,experiments/README.md
+b113,experiments/follow_gap.py,$D --other --log $O/predictions.json,not tested,error or input missing,experiments/README.md
+b114,experiments/follow_gap_check.py,$D $O/predictions.json,not tested,error or input missing,experiments/README.md
+b115,experiments/forecast-limits/controls.py,$D --large,same,reads only roll or acceleration,experiments/forecast-limits/README.md
+b116,experiments/forecast-limits/test_limits.py,,not tested,no array of the three tags changes,experiments/forecast-limits/README.md
+b117,experiments/frame-qc/audit.py,$D/S06 $O/early early,differs,,theories/current/frame-qc.md
+b118,experiments/frame-qc/audit.py,$D/S06 $O/later later,not tested,no array of the three tags changes,theories/current/frame-qc.md
+b119,experiments/gap-sweep/check.py,$D $O/cases.csv,differs,,theories/failed/gap-sweep.md
+b120,experiments/gap_activity.py,$D/clall.txt $D --rows,same,reads only roll or acceleration,experiments/README.md
+b121,experiments/gap_clock.py,$D/clall.txt $D --rows,same,reads only roll or acceleration,experiments/README.md
+b122,experiments/gate_brier.py,$D,not tested,no array of the three tags changes,experiments/README.md
+b123,experiments/hawaii_coda_effect_encounters.py,$D,not tested,error or input missing,experiments/README.md
+b124,experiments/hawaii_coda_effect_encounters.py,$D --check,not tested,no array of the three tags changes,experiments/README.md
+b125,experiments/hawaii_coda_effect_encounters.py,$D --controls,not tested,error or input missing,experiments/README.md
+b126,experiments/hawaii_coda_effect_encounters.py,--workbook $O/DetectionData.xlsx,not tested,error or input missing,experiments/README.md
+b127,experiments/hawaii_codas_quality.py,$D plant --procs 6 --out $D,not tested,error or input missing,experiments/hawaii-codas-card.md
+b128,experiments/hawaii_codas_score.py,,not tested,no array of the three tags changes,experiments/README.md
+b129,experiments/hawaii_codas_second.py,,not tested,no array of the three tags changes,experiments/hawaii-codas-second-plan.md
+b130,experiments/hawaii_codas_second.py,causes --s02 $D/pacific_coda_data.csv,not tested,no array of the three tags changes,experiments/hawaii-codas-second-plan.md
+b131,experiments/hawaii_codas_second.py,plant $D --s02 $D/pacific_coda_data.csv --procs 6 --out $D,not tested,error or input missing,experiments/hawaii-codas-second-plan.md
+b132,experiments/hawaii_codas_second.py,trains $D --procs 6 --out $D,not tested,error or input missing,experiments/hawaii-codas-second-plan.md
+b133,experiments/heard_call_check.py,$D,differs,,theories/current/heard-call.md
+b134,experiments/heart-turn/check.py,$D/S06,not tested,no array of the three tags changes,experiments/heart-turn/README.md
+b135,experiments/heart-turn/course.py,$D/S06,not tested,no array of the three tags changes,experiments/heart-turn/README.md
+b136,experiments/heart-turn/score.py,$D/S06 --real,not tested,no array of the three tags changes,experiments/heart-turn/README.md
+b137,experiments/heart-wake/check.py,$D/S06,not tested,no array of the three tags changes,experiments/heart-wake/README.md
+b138,experiments/heart-wake/score.py,$D/S06 --real,not tested,no array of the three tags changes,experiments/heart-wake/README.md
+b139,experiments/heart-wake/wake.py,$D/S06,not tested,no array of the three tags changes,experiments/heart-wake/README.md
+b140,experiments/hydrotime.py,$D/S19A/roles.csv $D --details,differs,only if the accelerometer is wrong,theories/failed/hydrotime.md
+b141,experiments/individual-check/balance.py,$D $O/exchange.csv $O/check,differs,only if the accelerometer is wrong,theories/failed/individual-sound.md
+b142,experiments/individual-check/check.py,$D $O/check,differs,only if the accelerometer is wrong,theories/failed/individual-sound.md
+b143,experiments/individual_followup.py,$D $O,differs,only if the accelerometer is wrong,theories/failed/individual-sound.md
+b144,experiments/individual_sound.py,$D $O,differs,only if the accelerometer is wrong,theories/failed/individual-sound.md
+b145,experiments/join_advance.py,$D --cases,not tested,no array of the three tags changes,experiments/README.md
+b146,experiments/join_advance.py,$D --later --cases,not tested,no array of the three tags changes,experiments/README.md
+b147,experiments/join_advance.py,$D --may --cases,not tested,error or input missing,experiments/README.md
+b148,experiments/join_advance.py,$D --stereo --cases,not tested,error or input missing,experiments/README.md
+b149,experiments/label-motion_check.py,$D $O/label-motion.txt,not tested,no array of the three tags changes,experiments/README.md
+b150,experiments/last_ascent.py,$D,same,reads only roll or acceleration,experiments/README.md
+b151,experiments/late-click/bottom.py,$D/clall.txt $O/ListOfTagsUsed.txt $D/S06 --real,not tested,error or input missing,experiments/late-click/README.md
+b152,experiments/late-click/bottom_check.py,$D/clall.txt $D/S06,same,reads only roll or acceleration,experiments/late-click/README.md
+b153,experiments/late-click/move.py,$D/clall.txt $D/S06 --real,differs,,theories/current/late-click.md
+b154,experiments/late-click/move_check.py,$D/clall.txt $D/S06,same,reads only roll or acceleration,experiments/late-click/README.md
+b155,experiments/later_motion.py,$D --development,same,reads only roll or acceleration,experiments/README.md
+b156,experiments/later_motion.py,$D --rows,same,reads only roll or acceleration,experiments/README.md
+b157,experiments/later_motion.py,$D --rows --roles $D/roles.csv,same,reads only roll or acceleration,experiments/README.md
+b158,experiments/left-before-click/checks.py,$D/clall.txt $D/S06,not tested,no array of the three tags changes,experiments/README.md
+b159,experiments/left-before-click/left_before_click.py,$D/clall.txt $D/S06,not tested,no array of the three tags changes,experiments/README.md
+b160,experiments/left-before-click/left_before_click.py,$D/clall.txt $D/S06 --plan,not tested,no array of the three tags changes,experiments/README.md
+b161,experiments/left-before-click/recount.py,$D/clall.txt $D/S06,same,,experiments/README.md
+b162,experiments/left-before-click/together.py,$D/clall.txt $D/S06,not tested,no array of the three tags changes,experiments/README.md
+b163,experiments/lull-timing/audit.py,$D $O/dev.txt $O/later.txt,not tested,no array of the three tags changes,experiments/README.md
+b164,experiments/matched_rate.py,$O/spermwhale_sonar_state_series.csv $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,not tested,error or input missing,experiments/README.md
+b165,experiments/motion-axis/check.py,$D,same,reads only roll or acceleration,experiments/README.md
+b166,experiments/motion-axis/run.py,$D,same,reads only roll or acceleration,experiments/README.md
+b167,experiments/moved-first/check.py,$D/retag.csv $D/S06,differs,,theories/current/deaf-surface.md
+b168,experiments/moved-first/phase.py,$D/retag.csv $D/S06,same,,experiments/moved-first/README.md
+b169,experiments/moved-first/score.py,$D/retag.csv $D/S06 --planted,differs,,theories/current/deaf-surface.md
+b170,experiments/moved-first/score.py,$D/retag.csv $D/S06 --real,differs,,theories/current/deaf-surface.md
+b171,experiments/moved-first/surface.py,$D/retag.csv $D/S06,differs,,theories/current/deaf-surface.md
+b172,experiments/ntp_rangefinder_controls.py,--shane $D/S04/Shane_Annotations.xlsx --s01 $D/S01/sperm-whale-dialogues.csv --s06 $D/S06 --null-reps 500,not tested,no array of the three tags changes,experiments/README.md
+b173,experiments/one_sided_range.py,$D --details --challenge --bounds,not tested,no array of the three tags changes,experiments/README.md
+b174,experiments/orca-side/lean.py,oo09_234aprh50.mat DIR/oo09_234a.lean.json,not tested,error or input missing,experiments/orca-side/README.md
+b175,experiments/orca-side/reduce.py,oo09_234aprh50.mat DIR/oo09_234aprh50.npz,not tested,error or input missing,experiments/orca-side/README.md
+b176,experiments/orca-side/score.py,DIR --real,not tested,error or input missing,experiments/orca-side/README.md
+b177,experiments/ordered-motion/check.py,$D,same,reads only roll or acceleration,experiments/README.md
+b178,experiments/ordered-motion/run.py,$D,same,reads only roll or acceleration,experiments/README.md
+b179,experiments/other_voice_strokes.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,same,reads only roll or acceleration,experiments/README.md
+b180,experiments/overlap_turn.py,$D,not tested,no array of the three tags changes,experiments/README.md
+b181,experiments/overlap_turn.py,$D --details,not tested,no array of the three tags changes,experiments/overlap-turn-plan.md
+b182,experiments/overlap_turn.py,--selftest,not tested,no array of the three tags changes,experiments/README.md
+b183,experiments/overlap_turn_check.py,$D,not tested,no array of the three tags changes,experiments/README.md
+b184,experiments/own_tag_reply.py,$D --dev,not tested,no array of the three tags changes,experiments/README.md
+b185,experiments/own_tag_reply.py,$D --diagnostics,not tested,no array of the three tags changes,experiments/README.md
+b186,experiments/own_tag_reply.py,$D --f04,not tested,no array of the three tags changes,experiments/README.md
+b187,experiments/own_tag_reply.py,$D --f04 --review,not tested,no array of the three tags changes,experiments/README.md
+b188,experiments/own_tag_reply.py,$D --step1,not tested,no array of the three tags changes,experiments/README.md
+b189,experiments/own_tag_reply.py,$D --step1 --hour,not tested,no array of the three tags changes,experiments/README.md
+b190,experiments/own_tag_reply.py,--test,not tested,no array of the three tags changes,experiments/README.md
+b191,experiments/own_tag_reply_check.py,$D --f04,not tested,no array of the three tags changes,experiments/README.md
+b192,experiments/own_tag_reply_check.py,$D --f04 --review,not tested,no array of the three tags changes,experiments/README.md
+b193,experiments/own_tag_reply_check.py,$D --step1,not tested,no array of the three tags changes,experiments/README.md
+b194,experiments/own_tag_reply_check.py,--test,not tested,no array of the three tags changes,experiments/README.md
+b195,experiments/paired_ending.py,$D --rows,not tested,no array of the three tags changes,experiments/README.md
+b196,experiments/paired_turns.py,$D $O/paired-results,not tested,its built-in check stops on repaired files,theories/current/paired-turns.md
+b197,experiments/partner_ending.py,$D --other --log $O/events.json,not tested,error or input missing,experiments/README.md
+b198,experiments/partner_ending_check.py,$D $O/events.json,not tested,error or input missing,experiments/README.md
+b199,experiments/partner_fluke.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06 --onsets,same,reads only roll or acceleration,experiments/README.md
+b200,experiments/pitch-phase/phase.py,$D --details,not tested,no array of the three tags changes,experiments/pitch-phase/README.md
+b201,experiments/pitch-phase/phase.py,$D --replay --details,not tested,no array of the three tags changes,experiments/pitch-phase/README.md
+b202,experiments/pressure-tempo/check.py,$D/retagged/codas.csv $D/S06,same,,experiments/pressure-tempo/README.md
+b203,experiments/pressure-tempo/score.py,$D/retagged/codas.csv $D/S06,not tested,no array of the three tags changes,experiments/pressure-tempo/README.md
+b204,experiments/pulse_views.py,$D --forecasts $O/development.txt,not tested,no array of the three tags changes,experiments/README.md
+b205,experiments/quiet_offsets.py,$D/retagged.csv $D/S06,not tested,no array of the three tags changes,experiments/README.md
+b206,experiments/quorum_descent.py,--s19a $D/S19A.csv --stream-s06 --tmp-dir $O/tmp-s06 --out-tsv experiments/quorum-descent-rows.tsv --out-sha experiments/quorum-descent-archives.sha256,not tested,error or input missing,experiments/README.md
+b207,experiments/quorum_descent_check.py,--s19a $D/S19A.csv --stream-s06 --tmp-dir $O/tmp-check --tsv experiments/quorum-descent-rows.tsv,not tested,error or input missing,experiments/README.md
+b208,experiments/received_run_check.py,$D/clall.txt $D $O/run.csv,same,reads only roll or acceleration,experiments/README.md
+b209,experiments/recipient/related.py,$D $O/run $O/172.csv $D/S06/sw14_114aprh10.mat,not tested,error or input missing,experiments/recipient/README.md
+b210,experiments/recount_quiet.py,$D/retagged.csv $D/S06,not tested,no array of the three tags changes,experiments/README.md
+b211,experiments/regularity.py,$D --details,not tested,no array of the three tags changes,experiments/regularity-plan.md
+b212,experiments/regularity.py,$D --details --roles $D/Assayag/roles.csv,not tested,no array of the three tags changes,experiments/README.md
+b213,experiments/response/may.py,$D,not tested,error or input missing,theories/failed/even-opening.md
+b214,experiments/reversal.py,$D --rows,differs,,theories/failed/reversal.md
+b215,experiments/reversal_check.py,$D $O/turn-early.txt,differs,,theories/failed/reversal.md
+b216,experiments/rhythm-bursts/score.py,$D --rows $O/bursts.csv --check-prefixes,same,reads only roll or acceleration,experiments/README.md
+b217,experiments/rhythm_audio.py,$D --unpack --examples --details,not tested,error or input missing,experiments/README.md
+b218,experiments/rhythm_disruption_check.py,$D,same,reads only roll or acceleration,experiments/README.md
+b219,experiments/rhythm_disruption_check.py,$D --half 25,same,reads only roll or acceleration,experiments/README.md
+b220,experiments/right-handed/catch.py,$D/S06 $D/S06_NEW $D/clall.txt --real,differs,only if the accelerometer is wrong,theories/current/left-roll.md
+b221,experiments/right-handed/catch_why.py,$D/S06 $D/S06_NEW $D/clall.txt,differs,only if the accelerometer is wrong,theories/current/left-roll.md
+b222,experiments/right-handed/check.py,$D/S06 $D/S06_NEW,differs,only if the accelerometer is wrong,theories/current/left-roll.md
+b223,experiments/right-handed/more.py,$D/S06 $D/S06_NEW,differs,only if the accelerometer is wrong,theories/current/left-roll.md
+b224,experiments/right-handed/place.py,$D/S06 $D/S06_NEW,differs,only if the accelerometer is wrong,theories/current/left-roll.md
+b225,experiments/right-handed/score.py,$D/S06 $D/S06_NEW --real,differs,only if the accelerometer is wrong,theories/current/left-roll.md
+b226,experiments/right-handed/unwind.py,$D/S06 $D/S06_NEW --real,same,reads only roll or acceleration,experiments/right-handed/README.md
+b227,experiments/righting.py,$D --details,same,reads only roll or acceleration,experiments/README.md
+b228,experiments/roll.py,$D --details,differs,only if the accelerometer is wrong,theories/failed/recipient-roll.md
+b229,experiments/roll_return.py,$D --details $O/rows.tsv --s01 $D/S01/sperm-whale-dialogues.csv,differs,only if the accelerometer is wrong,theories/failed/roll-return.md
+b230,experiments/search-effort/replay.py,$D,not tested,error or input missing,experiments/search-effort/README.md
+b231,experiments/search-reversal/check.py,$D,differs,,theories/failed/search-reversal.md
+b232,experiments/search-reversal/score.py,$D,differs,,theories/failed/search-reversal.md
+b233,experiments/second_call.py,$D,same,reads only roll or acceleration,experiments/README.md
+b234,experiments/second_sensor_check.py,$D $O/all.log,same,,experiments/README.md
+b235,experiments/shallow-search/check.py,$D $O/dev.csv $O/april.csv,not tested,no array of the three tags changes,experiments/shallow-search/README.md
+b236,experiments/shallow-search/score.py,$D $O/april.csv --april,not tested,no array of the three tags changes,experiments/shallow-search/README.md
+b237,experiments/shallow-search/score.py,$D $O/dev.csv,not tested,no array of the three tags changes,experiments/shallow-search/README.md
+b238,experiments/sleepers-face/check.py,$D/S06,not tested,no array of the three tags changes,experiments/sleepers-face/README.md
+b239,experiments/sleepers-face/check.py,$D/S06 --awake,not tested,no array of the three tags changes,experiments/sleepers-face/README.md
+b240,experiments/sleepers-face/posture.py,$D/S06,not tested,no array of the three tags changes,experiments/sleepers-face/README.md
+b241,experiments/sleepers-face/score.py,$D/S06 --real,not tested,no array of the three tags changes,experiments/sleepers-face/README.md
+b242,experiments/sleeping-heart/after.py,$D/S06 $D/S19A.csv,not tested,no array of the three tags changes,experiments/sleeping-heart/README.md
+b243,experiments/sleeping-heart/check.py,$D/S06,not tested,no array of the three tags changes,experiments/sleeping-heart/README.md
+b244,experiments/sleeping-heart/offwhale_check.py,$D/S06,same,reads only roll or acceleration,experiments/sleeping-heart/README.md
+b245,experiments/sleeping-heart/score.py,$D/S06 --developed,not tested,no array of the three tags changes,experiments/sleeping-heart/README.md
+b246,experiments/sleeping-heart/score.py,$D/S06 --real,not tested,no array of the three tags changes,experiments/sleeping-heart/README.md
+b247,experiments/stage_check.py,$D $O/calf.txt --calf,same,reads only roll or acceleration,experiments/README.md
+b248,experiments/stage_check.py,$D $O/dev.txt,same,reads only roll or acceleration,experiments/README.md
+b249,experiments/stage_lull.py,$D --cases,same,reads only roll or acceleration,experiments/README.md
+b250,experiments/stage_lull.py,$D --cases --calf,same,reads only roll or acceleration,experiments/README.md
+b251,experiments/start-before-turn/forecast.py,$D --rows $O/race.csv,differs,,theories/failed/start-before-turn.md
+b252,experiments/steering/check.py,$D $O/results,differs,,theories/failed/steering.md
+b253,experiments/stroke_pause.py,$D --details,not tested,no array of the three tags changes,experiments/README.md
+b254,experiments/stroke_pause.py,$D --diagnostics --perms 0,same,reads only roll or acceleration,experiments/README.md
+b255,experiments/stroke_pause.py,$D --test,not tested,no array of the three tags changes,experiments/README.md
+b256,experiments/stroke_pause.py,$D --zero-ici-unknown,not tested,no array of the three tags changes,experiments/README.md
+b257,experiments/stroke_pause_check.py,$D --cases checker.tsv,not tested,no array of the three tags changes,experiments/README.md
+b258,experiments/stroke_pause_check.py,$D --diagnostics,same,reads only roll or acceleration,experiments/README.md
+b259,experiments/stroke_pause_check.py,$D --zero-ici-unknown,not tested,no array of the three tags changes,experiments/README.md
+b260,experiments/stroke_pause_check.py,--test,not tested,no array of the three tags changes,experiments/README.md
+b261,experiments/sudden_move.py,$D --details,same,reads only roll or acceleration,experiments/README.md
+b262,experiments/sudden_move_check.py,$D,same,reads only roll or acceleration,experiments/README.md
+b263,experiments/swim-rhythm/bouts.py,$D/retagged/codas.csv $D/S06,not tested,no array of the three tags changes,experiments/swim-rhythm/README.md
+b264,experiments/swim-rhythm/check.py,$D/retagged/codas.csv $D/S06,same,,experiments/swim-rhythm/README.md
+b265,experiments/swim-rhythm/score.py,$D/retagged/codas.csv $D/S06 --planted,not tested,no array of the three tags changes,experiments/swim-rhythm/README.md
+b266,experiments/swim-rhythm/score.py,$D/retagged/codas.csv $D/S06 --real,not tested,no array of the three tags changes,experiments/swim-rhythm/README.md
+b267,experiments/switch_flag.py,$D --details,not tested,no array of the three tags changes,experiments/README.md
+b268,experiments/switch_review.py,$D --grid $O/grid.tsv,not tested,no array of the three tags changes,experiments/README.md
+b269,experiments/test_click_clock.py,,not tested,no array of the three tags changes,experiments/README.md
+b270,experiments/test_join_advance.py,,not tested,no array of the three tags changes,experiments/README.md
+b271,experiments/tilt-mismatch/score.py,$D --later --rows $O/tilt-later.csv,differs,only if the accelerometer is wrong,theories/failed/tilt-mismatch.md
+b272,experiments/tilt-mismatch/score.py,$D --rows $O/tilt-dev.csv,differs,only if the accelerometer is wrong,theories/failed/tilt-mismatch.md
+b273,experiments/turn-allocation/check.py,$D $O/allocation-early.csv $O/allocation-later.csv,differs,,theories/failed/turn-allocation.md
+b274,experiments/turn-allocation/score.py,$D --later --rows $O/allocation-later.csv,differs,,theories/failed/turn-allocation.md
+b275,experiments/turn-allocation/score.py,$D --rows $O/allocation-early.csv,differs,,theories/failed/turn-allocation.md
+b276,experiments/turn-excess/score.py,$D --later --rows $O/later.csv,differs,,theories/failed/turn-excess.md
+b277,experiments/turn-excess/score.py,$D --rows $O/early.csv,differs,,theories/failed/turn-excess.md
+b278,experiments/two-before/surface.py,$D,not tested,error or input missing,experiments/README.md
+b279,experiments/two_tag_pause.py,$D,not tested,no array of the three tags changes,experiments/README.md
+b280,experiments/two_tag_pause_check.py,$D $O/main.log,same,,experiments/README.md
+b281,experiments/two_view_pulses.py,$D --details,not tested,no array of the three tags changes,experiments/README.md
+b282,experiments/voice_quorum.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,same,reads only roll or acceleration,experiments/README.md
+b283,experiments/vowel-shake/check.py,$D,same,reads only roll or acceleration,experiments/README.md
+b284,experiments/vowel-shake/run.py,$D,same,reads only roll or acceleration,experiments/README.md
+b285,experiments/vowel_move_check.py,$D,same,,experiments/README.md
+b286,experiments/vowel_move_check.py,$D --rounded,same,,experiments/README.md
+b287,experiments/w02_overlap.py,$D --audio,not tested,error or input missing,experiments/README.md
+b288,experiments/wearer_transfer.py,$D $D,not tested,error or input missing,theories/failed/wearer-transfer.md
+b289,experiments/wearer_transfer_check.py,$D $D,not tested,error or input missing,experiments/README.md
+b290,experiments/which-ear/check.py,$D/retagged/codas.csv $D/S06,differs,,theories/failed/which-ear.md
+b291,experiments/which-ear/moment.py,$D/retagged/codas.csv $D/S06,differs,,theories/failed/which-ear.md
+b292,experiments/which-ear/score.py,$D/retagged/codas.csv $D/S06 --planted,differs,,theories/failed/which-ear.md
+b293,experiments/which-ear/score.py,$D/retagged/codas.csv $D/S06 --real,differs,,theories/failed/which-ear.md
+b294,experiments/within_rhythm.py,$D --details,not tested,no array of the three tags changes,experiments/README.md
+b295,experiments/within_rhythm.py,$D --details --checks,not tested,no array of the three tags changes,experiments/README.md
+b296,experiments/within_rhythm.py,$D --transfer --details,not tested,error or input missing,experiments/README.md
+b297,experiments/within_rhythm.py,$D --transfer --details --checks,not tested,error or input missing,experiments/README.md
+b298,experiments/woken/check.py,$D/retagged/codas.csv $D/S06,same,reads only roll or acceleration,experiments/woken/README.md
+b299,experiments/woken/score.py,$D/retagged/codas.csv $D/S06 --planted,same,reads only roll or acceleration,experiments/woken/README.md
+b300,experiments/woken/score.py,$D/retagged/codas.csv $D/S06 --real,same,reads only roll or acceleration,experiments/woken/README.md

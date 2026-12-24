@@ -1,6 +1,6 @@
 # T-1479 · Do whales greet and say goodbye with calls of their own?
 
-**Not shown for the first calls, open for the last ones.** The first three calls of a day were neither more typical of the clan nor rarer than the calls between. The last three were of rarer types in both seas, and this passes our planned limits if calls without a catalogue type count as one more type. If those calls are left out, it misses the limit. In the Pacific **the last six calls of a day also repeat the same type more often.** That did not repeat in the Mediterranean.
+**Not shown.** The first and the last three calls of a day were neither more typical of the clan nor rarer than the calls between, beyond the limits we had set. The last calls look rarer or not depending on how finely calls of more than 10 clicks are divided into types, and not by ranks under either division. In the Pacific **the last six calls of a day repeat the same type more often.** That did not repeat in the Mediterranean and stays a lead.
 
 2026-12-22 · exploratory · @boris-timofeenko · [#1479](https://github.com/DenisSergeevitch/whales2human/pull/1479) · [Plan](../../experiments/greeting/plan.md) frozen in [842e3a7](https://github.com/boris-timofeenko/whales2human/commit/842e3a78c63ddf5ee10425cd0e87da0c20b97b06) before any type was compared with its place · [Output](../../experiments/greeting/results/)
 
@@ -15,7 +15,21 @@ People and dolphins use signals of their own when they meet. We compared the end
 | G3. Repeats among the first 6 | +1 point, p = .49 | +2 points, p = .21 | +4 points, p = .30 |
 | G4. Repeats among the last 6 | **+6.6 points (+2.8 to +10.2), p = .0004** | +7.3 points, p = .0006 | +2.4 points (−4.4 to +9.2), one-sided p = .25 |
 
-The plan asked for a pass in the Pacific and the same sign with one-sided p < .05 in the Mediterranean. G2 passes both by the letter. We call it **open**, because it hangs on 808 Pacific calls without a type, which the plan did not mention. A second program with ranks and the first and last five calls finds no difference in typicality (Pacific p from .23 to .59, Mediterranean .35 and .07). Untyped calls are not crowded at the end: they are 2.9% of the last three calls and 4.7% of the calls between.
+The plan asked for a pass in the Pacific and the same sign with one-sided p < .05 in the Mediterranean. G2 passed both by the letter when all calls without a type counted as one type. That hung on 808 Pacific calls, which the plan did not mention, so we first called it open. A second program with ranks and the first and last five calls finds no difference in typicality (Pacific p from .23 to .59, Mediterranean .35 and .07). Untyped calls are not crowded at the end: they are 2.9% of the last three calls and 4.7% of the calls between.
+
+## The last calls settled
+
+Added after the merge in [#1664](https://github.com/DenisSergeevitch/whales2human/pull/1664). A [second plan](../../experiments/greeting/plan-2.md), frozen in [1338e99](https://github.com/boris-timofeenko/whales2human/commit/1338e99e4f9da5e20828595527998fda8e10ee17), looks at what the calls without a type are. All 808 have 2 clicks or more than 10. The catalogue names calls of 3 to 10 clicks only. Each now has its number of clicks as its type.
+
+| G2 in the Pacific, 196 days | Last three calls | p, limit .0125 |
+| --- | --- | ---: |
+| All calls without a type as one type, first treatment | −.17 (−.30 to −.03) | .011 |
+| **Number of clicks as type, second plan** | **−.13 (−.26 to +.01)** | **.069** |
+| The same, by ranks inside the day | −.01 (−.04 to +.02) | .38 |
+
+Both had to pass and neither did.
+
+**What makes the difference.** We first wrote that the earlier figure came from counting a call of 2 clicks and one of 20 as the same type. That is wrong, as @DenisSergeevitch [found](https://github.com/DenisSergeevitch/whales2human/pull/1664). With two types, 2 clicks and more than 10, the last three calls still give −.17 (−.30 to −.04), p = .011. The figure weakens only when the 672 long calls are split into many rare types. So the result with logarithms depends on how finely long calls are divided, and nothing in the data says how fine is right. The test by ranks fails either way: p = .16 with two types and .38 with one for each number of clicks ([two types](../../experiments/greeting/results/real-two.txt), [by ranks](../../experiments/greeting/results/real-two-ranks.txt)). **Rarer last calls are not shown,** and these data have nothing more to say on it.
 
 ## A correction made after scoring
 
@@ -36,11 +50,19 @@ The first version had 164 Pacific days and p = .036 for G2, and said "not shown"
 
 The effect gathers at the end, as a real one would. The plain reasons are also at the end. When a group leaves, fewer whales may be left calling, and one whale repeats its own type. Recordists may stop during a run of one type. In older catalogues late calls may have been typed or numbered in another way. We cannot tell these apart without callers and sound.
 
+## Do omitted types explain the G4 lead?
+
+In [#2050](https://github.com/DenisSergeevitch/whales2human/pull/2050), an adversarial completion of the missing S02 type labels kept each possible new type within one click count. Across the same 196 dates, canonical G4 was +0.07099 with every untyped call unique. Its exact lower and upper bounds were **+0.06243 to +0.07915**. Even the assignment that most reduced G4 left a positive contrast. All-missing-as-one gives +0.06595, close to the original sampled-turn +0.066; that cross-count bucket is a reproduction check, not an admissible completion. An independent recount matched the date count, contrasts and eligible edges; exhaustive tiny partition checks agreed. This rules out these count-preserving missing labels as a full explanation of the catalogue contrast. It does not settle who repeats, why calls cluster near the archive's end, or whether whales greet or say goodbye.
+
+The result page and replay are in [the G4 missing-type bound](../../experiments/greeting/g4-label-bound/README.md). The next decisive test remains a continuous encounter recorded from the arrival of a second group through its departure, with known callers.
+
+**Order-screen sensitivity added 2026-12-23.** The frozen primary excludes dates whose observed descending-step count is less than half the seeded 100-permutation estimate. Replacing only that estimate with the exact random-permutation expectation retains 197 dates: `NRU2001-02-09` has 6 observed versus 12 expected descending steps, exactly at the half threshold, and equality is kept by the strict `<` exclusion rule. The unique-new-type G4 is +0.07251, with exact count-preserving bounds **+0.06400 to +0.08063**. The lower bound stays positive. This is a sensitivity only; the frozen 196-date primary remains the reported main analysis.
+
 ## What this excludes
 
 If a quarter of the first three calls were the clan's commonest type in place of an ordinary one, G1 would find it in every Pacific set and in 66% of Mediterranean ones. A replacement by one in ten is found in 50% of Pacific sets. Greetings made of *any* types drawn as usual cannot be seen by typicality at all.
 
-**Next decisive test.** For G2, type the 808 untyped calls blind to their place in the day, then score again. For true greetings: encounters recorded from the arrival of a second group to its departure, with callers known. Then the first call is the first call made and not the first one taped.
+**Next decisive test.** Encounters recorded from the arrival of a second group to its departure, with callers known. Then the first call is the first call made and not the first one taped.
 
 ## Limits
 

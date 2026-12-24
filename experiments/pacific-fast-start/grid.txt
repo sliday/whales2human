@@ -1,0 +1,12 @@
+224 calls in company pass the checks, 224 with saved sound, 9 not found again
+bins begin  encounters  fast starts  slower starts  verdict
+  0.0 ms     53          1 of 16      5 of 42       DOES NOT CARRY OVER, p 0.87
+  0.2 ms     53          1 of 17      5 of 41       DOES NOT CARRY OVER, p 0.89
+  0.4 ms     54          2 of 16      4 of 42       DOES NOT CARRY OVER, p 0.53
+  0.6 ms     53          2 of 16      5 of 43       DOES NOT CARRY OVER, p 0.62
+  0.8 ms     54          1 of 16      5 of 43       DOES NOT CARRY OVER, p 0.86
+  1.0 ms     51          1 of 15      5 of 41       DOES NOT CARRY OVER, p 0.86
+  1.2 ms     50          1 of 16      6 of 39       DOES NOT CARRY OVER, p 0.92
+  1.4 ms     54          1 of 16      5 of 43       DOES NOT CARRY OVER, p 0.86
+  1.6 ms     53          2 of 17      5 of 42       DOES NOT CARRY OVER, p 0.66
+  1.8 ms     56          2 of 20      5 of 42       DOES NOT CARRY OVER, p 0.73

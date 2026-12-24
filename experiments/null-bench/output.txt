@@ -52,12 +52,27 @@ Shuffling coda lengths inside an exchange in blocks: alarms at .05
   8 codas  10.7
 
 $ python3 experiments/null-bench/recount.py
+S01/sperm-whale-dialogues.csv verified, SHA-256 1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2
+equal counts of codas: by label as text
 75 exchanges, 13 dates; 600 studies, 199 chance sets; alarms at .05, per cent
-  calls, turned, 30 s left out                 14.8
+  calls, turned, 30 s left out                 18.0
+  calls, turned, all shifts and the true one    5.0
+  coda length, turned                          27.0
+  coda length, shuffled                        33.0
+  coda length, signs of exchanges flipped       4.8
+equal counts of codas: the voice that began later, as in measure.py
+75 exchanges, 13 dates; 600 studies, 199 chance sets; alarms at .05, per cent
+  calls, turned, 30 s left out                 14.2
   calls, turned, all shifts and the true one    4.5
-  coda length, turned                          27.7
-  coda length, shuffled                        34.3
-  coda length, signs of exchanges flipped       4.5
+  coda length, turned                          25.3
+  coda length, shuffled                        30.5
+  coda length, signs of exchanges flipped       5.0
+
+$ for h in 0 1 2 random; do PYTHONHASHSEED=$h python3 experiments/null-bench/recount.py --table; done   # the last line, four times
+exchanges built: name 8c5d963691e58aa8 later b8ad226bb15532ef
+exchanges built: name 8c5d963691e58aa8 later b8ad226bb15532ef
+exchanges built: name 8c5d963691e58aa8 later b8ad226bb15532ef
+exchanges built: name 8c5d963691e58aa8 later b8ad226bb15532ef
 
 $ python3 experiments/null-bench/sweep.py
 All shares are per cent of studies with p <= .05

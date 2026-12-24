@@ -1,0 +1,8 @@
+gap before the beat: 8.0 s (112 beats from 10 dives) against 12.6 s (112 from 10), 10 dives in all
+   whole curve: stretch 0.996 (95% over dives 0.992 to 1.005)
+   first half: stretch 0.988 (95% over dives 0.988 to 0.996)
+   second half: stretch 0.964 (95% over dives 0.952 to 0.976)
+mean gap over two minutes: 8.6 s (103 beats from 9 dives) against 12.0 s (103 from 10), 10 dives in all
+   whole curve: stretch 1.004 (95% over dives 1.000 to 1.008)
+   first half: stretch 0.996 (95% over dives 0.988 to 1.004)
+   second half: stretch 0.988 (95% over dives 0.980 to 1.008)

@@ -1,0 +1,8 @@
+no link: 100 runs, {'no reaction of a tenth': 100}; near ratio mean 1.002, sd 0.012, mean interval 0.974 to 1.030, 1 outside it 0.040; not-yet-heard ratio 1.003
+shared noisy minutes: 100 runs, {'no reaction of a tenth': 99, 'undecided': 1}; near ratio mean 1.029, sd 0.016, mean interval 0.997 to 1.062, 1 outside it 0.450; not-yet-heard ratio 1.032
+calls masked at the recorders: 100 runs, {'no reaction of a tenth': 87, 'undecided': 13}; near ratio mean 1.048, sd 0.016, mean interval 1.011 to 1.081, 1 outside it 0.760; not-yet-heard ratio 0.737
+20 whales split in two tracks: 100 runs, {'no reaction of a tenth': 59, 'undecided': 40, 'hold': 1}; near ratio mean 0.957, sd 0.022, mean interval 0.906 to 0.999, 1 outside it 0.480; not-yet-heard ratio 0.959
+answer +15%: 40 runs, {'answer': 37, 'undecided': 3}; near ratio mean 1.117, sd 0.012, mean interval 1.091 to 1.146, 1 outside it 1.000; not-yet-heard ratio 0.971
+answer +20%: 40 runs, {'answer': 40}; near ratio mean 1.147, sd 0.014, mean interval 1.120 to 1.178, 1 outside it 1.000; not-yet-heard ratio 0.966
+hold -15%: 40 runs, {'hold': 40}; near ratio mean 0.870, sd 0.011, mean interval 0.842 to 0.898, 1 outside it 1.000; not-yet-heard ratio 1.036
+hold -20%: 40 runs, {'hold': 40}; near ratio mean 0.836, sd 0.015, mean interval 0.809 to 0.862, 1 outside it 1.000; not-yet-heard ratio 1.039

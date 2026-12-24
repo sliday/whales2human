@@ -1,0 +1,10 @@
+2009 to 2014
+   way down: on a side 33% of the time; of that on the right 60%, over half on 11 of 16, two-sided p 0.1656
+   bottom, below 85% of the greatest depth: on a side 40% of the time; of that on the right 82%, over half on 15 of 16, two-sided p 0.0001
+   way up: on a side 15% of the time; of that on the right 63%, over half on 8 of 13, two-sided p 0.0674
+   single dives with 20 s or more on a side: 155, right above 80% in 55%, between 20 and 80% in 40%, below 20% in 5%
+2020
+   way down: on a side 22% of the time; of that on the right 59%, over half on 4 of 6, two-sided p 0.5312
+   bottom, below 85% of the greatest depth: on a side 35% of the time; of that on the right 92%, over half on 6 of 6, two-sided p 0.0312
+   way up: on a side 11% of the time; of that on the right 57%, over half on 3 of 4, two-sided p 0.7500
+   single dives with 20 s or more on a side: 42, right above 80% in 64%, between 20 and 80% in 33%, below 20% in 2%

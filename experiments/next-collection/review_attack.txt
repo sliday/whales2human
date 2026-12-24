@@ -1,0 +1,21 @@
+1. Same program, only the pair order turned round (the second whale of each pair sets the clock)
+   Azores 2023: counted, -0.18, 5 days
+                                               UNDECIDED: outside the Gulf of Mexico average +0.85 (+0.51 to +0.96), spread 0.69 on the z scale, a new season -0.58 to +1.00
+2. Same program, only the 15 km limit read as "each axis"
+   Azores 2023: counted, -0.34, 5 days
+                                               UNDECIDED: outside the Gulf of Mexico average +0.86 (+0.47 to +0.97), spread 0.78 on the z scale, a new season -0.71 to +1.00
+3. Scatter between the six new seasons against its expectation
+   as published 32.5 against 5
+   three-day blocks 19.4 against 5
+   the other five seasons given position errors as large as the Azores: 10.0 (5.9 to 15.0) against 5; above the 5% limit 11.07 in 31% of 200 tries
+4. Without the first two days of a tag, which new seasons are left?
+   Azores 2024 +0.52, 18 days, surely above 0: True
+   Bahamas 2009 +0.98, 7 days, surely above 0: True
+   Bahamas 2012 NOT COUNTED, 4 days
+   Bahamas 2013 +0.93, 12 days, surely above 0: True
+   Gulf of California 2007 +0.92, 13 days, surely above 0: True
+   Gulf of California 2008 +0.45, 8 days, surely above 0: True
+5. Median speed of single whales, km a day
+   A2024 36, B2009 40, B2012 63, B2013 41, C2007 38, C2008 32
+6. Age and sex classes of the sperm whales in TAGS.csv
+   {('F', 'A'): 12, ('U', 'U'): 4, ('M', 'SA'): 18}

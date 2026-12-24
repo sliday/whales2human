@@ -1,0 +1,272 @@
+{
+ "counts": {
+  "calibration_clips": 78,
+  "known_clips": 137,
+  "outsider_5130_clips": 16,
+  "later_clips_per_channel": 13,
+  "known_by_name": {
+   "5560": 62,
+   "5561": 33,
+   "5703": 28,
+   "5727": 14
+  },
+  "singletons_right": 35,
+  "singletons_wrong": 9,
+  "pairs_right": 39,
+  "pairs_wrong": 0,
+  "withheld": 54,
+  "review_edges_known": 122,
+  "masked_issues": 1,
+  "masked_by_name": {
+   "5560": "0/62",
+   "5561": "0/33",
+   "5703": "0/28",
+   "5727": "1/14"
+  },
+  "exact_by_name": {
+   "5560": "0/62",
+   "5561": "0/33",
+   "5703": "28/28",
+   "5727": "7/14"
+  },
+  "group_by_name": {
+   "5560": "22/62",
+   "5561": "17/33",
+   "5703": "28/28",
+   "5727": "7/14"
+  },
+  "outsider_issues_5130": 0,
+  "later_issues_channel_1": 5,
+  "later_issues_channel_2": 5,
+  "baseline_right": 72,
+  "baseline_wrong": 11,
+  "baseline_withheld": 54,
+  "baseline_masked": 66
+ },
+ "scores": {
+  "singleton_precision": 0.795455,
+  "exact_singleton_hits_per_all_known": 0.255474,
+  "pair_precision": 1.0,
+  "masked_pooled_rate": 0.007299,
+  "exact_coverage_equal_names": 0.375,
+  "group_coverage_equal_names": 0.592498,
+  "masked_rate_equal_names": 0.017857,
+  "outsider_5130_rate": 0.0,
+  "later_rate_channel_1": 0.384615,
+  "later_rate_channel_2": 0.384615,
+  "paired_target_masked_rate": 0.0,
+  "two_partner_control_rate": 0.371945,
+  "control_rate_5560": 0.274194,
+  "control_rate_5561": 0.469697,
+  "each_date_dropped": {
+   "2005-01-26": {
+    "paired": 0.0,
+    "control": 0.371945,
+    "lower": true
+   },
+   "2005-02-01": {
+    "paired": 0.0,
+    "control": 0.379293,
+    "lower": true
+   },
+   "2005-02-02": {
+    "paired": 0.0,
+    "control": 0.367866,
+    "lower": true
+   },
+   "2005-02-03": {
+    "paired": 0.0,
+    "control": 0.435897,
+    "lower": true
+   },
+   "2005-02-07": {
+    "paired": 0.0,
+    "control": 0.35749,
+    "lower": true
+   },
+   "2005-02-17": {
+    "paired": 0.0,
+    "control": 0.342759,
+    "lower": true
+   },
+   "2005-02-18": {
+    "paired": 0.0,
+    "control": 0.371945,
+    "lower": true
+   },
+   "2005-03-02": {
+    "paired": 0.0,
+    "control": 0.370094,
+    "lower": true
+   }
+  },
+  "all_six_pairs_and_baseline": {
+   "none": {
+    "single_right": 72,
+    "single_wrong": 11,
+    "pair_right": 0,
+    "pair_wrong": 0,
+    "withheld": 54,
+    "review_edges": 83,
+    "masked": 66,
+    "single_precision": 0.86747,
+    "pair_precision": null,
+    "exact_per_all_known": 0.525547,
+    "exact_equal_names": 0.584433,
+    "group_equal_names": 0.584433,
+    "masked_equal_names": 0.389802
+   },
+   "5560/5561": {
+    "single_right": 35,
+    "single_wrong": 9,
+    "pair_right": 39,
+    "pair_wrong": 0,
+    "withheld": 54,
+    "review_edges": 122,
+    "masked": 1,
+    "single_precision": 0.795455,
+    "pair_precision": 1.0,
+    "exact_per_all_known": 0.255474,
+    "exact_equal_names": 0.375,
+    "group_equal_names": 0.592498,
+    "masked_equal_names": 0.017857,
+    "paired_target_masked": 0.0,
+    "two_partner_control": 0.371945,
+    "failed": [
+     "singleton_precision_90",
+     "late_1_13_ch1",
+     "late_1_13_ch2"
+    ]
+   },
+   "5560/5703": {
+    "single_right": 24,
+    "single_wrong": 2,
+    "pair_right": 56,
+    "pair_wrong": 1,
+    "withheld": 54,
+    "review_edges": 140,
+    "masked": 32,
+    "single_precision": 0.923077,
+    "pair_precision": 0.982456,
+    "exact_per_all_known": 0.175182,
+    "exact_equal_names": 0.253788,
+    "group_equal_names": 0.616691,
+    "masked_equal_names": 0.252706,
+    "paired_target_masked": 0.0,
+    "two_partner_control": 0.137097,
+    "failed": [
+     "exact_25",
+     "masked_10",
+     "late_1_13_ch1",
+     "late_1_13_ch2"
+    ]
+   },
+   "5560/5727": {
+    "single_right": 45,
+    "single_wrong": 11,
+    "pair_right": 27,
+    "pair_wrong": 0,
+    "withheld": 54,
+    "review_edges": 110,
+    "masked": 68,
+    "single_precision": 0.803571,
+    "pair_precision": 1.0,
+    "exact_per_all_known": 0.328467,
+    "exact_equal_names": 0.378788,
+    "group_equal_names": 0.584433,
+    "masked_equal_names": 0.425517,
+    "paired_target_masked": 0.381336,
+    "two_partner_control": 0.017857,
+    "failed": [
+     "singleton_precision_90",
+     "masked_10",
+     "late_1_13_ch1",
+     "late_1_13_ch2",
+     "below_control",
+     "below_control_each_date_dropped"
+    ]
+   },
+   "5561/5703": {
+    "single_right": 27,
+    "single_wrong": 0,
+    "pair_right": 46,
+    "pair_wrong": 10,
+    "withheld": 54,
+    "review_edges": 139,
+    "masked": 35,
+    "single_precision": 1.0,
+    "pair_precision": 0.821429,
+    "exact_per_all_known": 0.19708,
+    "exact_equal_names": 0.205645,
+    "group_equal_names": 0.592009,
+    "masked_equal_names": 0.154954,
+    "paired_target_masked": 0.0,
+    "two_partner_control": 0.234848,
+    "failed": [
+     "exact_25",
+     "pair_precision_90",
+     "masked_10",
+     "late_1_13_ch1",
+     "late_1_13_ch2"
+    ]
+   },
+   "5561/5727": {
+    "single_right": 48,
+    "single_wrong": 9,
+    "pair_right": 24,
+    "pair_wrong": 2,
+    "withheld": 54,
+    "review_edges": 109,
+    "masked": 66,
+    "single_precision": 0.842105,
+    "pair_precision": 0.923077,
+    "exact_per_all_known": 0.350365,
+    "exact_equal_names": 0.330645,
+    "group_equal_names": 0.584433,
+    "masked_equal_names": 0.389802,
+    "paired_target_masked": 0.505411,
+    "two_partner_control": 0.053571,
+    "failed": [
+     "singleton_precision_90",
+     "masked_10",
+     "late_1_13_ch1",
+     "late_1_13_ch2",
+     "below_control",
+     "below_control_each_date_dropped"
+    ]
+   },
+   "5703/5727": {
+    "single_right": 37,
+    "single_wrong": 2,
+    "pair_right": 35,
+    "pair_wrong": 9,
+    "withheld": 54,
+    "review_edges": 127,
+    "masked": 65,
+    "single_precision": 0.948718,
+    "pair_precision": 0.795455,
+    "exact_per_all_known": 0.270073,
+    "exact_equal_names": 0.209433,
+    "group_equal_names": 0.584433,
+    "masked_equal_names": 0.371945,
+    "paired_target_masked": 0.0,
+    "two_partner_control": 0.071429,
+    "failed": [
+     "pair_precision_90",
+     "masked_10",
+     "late_1_13_ch1",
+     "late_1_13_ch2"
+    ]
+   }
+  }
+ },
+ "verdict": "requirements not met",
+ "verdict_reason": "The plan has no word for the verdict, only requirements. For 5560/5561 singleton precision is 35/44 = 79.5% (needs 90%) and 5 of 13 later clips on each 2007 channel get a name (allowed 1). Met: exact hits 35/137 = 25.5%, pair precision 39/39, masked issues 1/137, 5130 0/16, paired targets masked 0% against 37.2% for the two-partner control, also with each date left out. None of the six pairs meets all requirements.",
+ "linked_used": [
+  "experiments__id-tailgate.md: which table is the profile cost on the all panel, and the unadjusted full-roster counts used as a check",
+  "experiments__id-tailgate-gallery-plan.md: the rule for calibration rows and the divided limit, same as in the plan",
+  "experiments__id-tailgate-member-plan.md: what the stored member rank means"
+ ],
+ "blocked": null,
+ "saw_published_result": false
+}

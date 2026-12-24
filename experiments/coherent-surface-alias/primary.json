@@ -1,0 +1,215 @@
+{
+  "eligibility": {
+    "1": {
+      "surface": {
+        "eligible": 162,
+        "shape": 0,
+        "arrival": 0,
+        "index": 2,
+        "travel": 0,
+        "pressure": 0
+      },
+      "prey": {
+        "eligible": 643,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      },
+      "bottom": {
+        "eligible": 308,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      }
+    },
+    "2": {
+      "surface": {
+        "eligible": 86,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      },
+      "prey": {
+        "eligible": 469,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      },
+      "bottom": {
+        "eligible": 142,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      }
+    },
+    "19": {
+      "surface": {
+        "eligible": 149,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      },
+      "prey": {
+        "eligible": 283,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      },
+      "bottom": {
+        "eligible": 119,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      }
+    },
+    "20": {
+      "surface": {
+        "eligible": 97,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      },
+      "prey": {
+        "eligible": 341,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      },
+      "bottom": {
+        "eligible": 111,
+        "shape": 0,
+        "arrival": 0,
+        "index": 0,
+        "travel": 0,
+        "pressure": 0
+      }
+    }
+  },
+  "primary": {
+    "1": {
+      "surface": {
+        "n": 162,
+        "credited": 153,
+        "independent": 1,
+        "ordered": 0,
+        "coherent": 0
+      },
+      "prey": {
+        "n": 643,
+        "credited": 0,
+        "independent": 69,
+        "ordered": 3,
+        "coherent": 3
+      },
+      "bottom": {
+        "n": 308,
+        "credited": 0,
+        "independent": 22,
+        "ordered": 2,
+        "coherent": 1
+      }
+    },
+    "2": {
+      "surface": {
+        "n": 86,
+        "credited": 83,
+        "independent": 0,
+        "ordered": 0,
+        "coherent": 0
+      },
+      "prey": {
+        "n": 469,
+        "credited": 0,
+        "independent": 111,
+        "ordered": 14,
+        "coherent": 14
+      },
+      "bottom": {
+        "n": 142,
+        "credited": 0,
+        "independent": 16,
+        "ordered": 2,
+        "coherent": 1
+      }
+    },
+    "19": {
+      "surface": {
+        "n": 149,
+        "credited": 144,
+        "independent": 1,
+        "ordered": 0,
+        "coherent": 0
+      },
+      "prey": {
+        "n": 283,
+        "credited": 0,
+        "independent": 41,
+        "ordered": 3,
+        "coherent": 2
+      },
+      "bottom": {
+        "n": 119,
+        "credited": 0,
+        "independent": 3,
+        "ordered": 0,
+        "coherent": 0
+      }
+    },
+    "20": {
+      "surface": {
+        "n": 97,
+        "credited": 90,
+        "independent": 0,
+        "ordered": 0,
+        "coherent": 0
+      },
+      "prey": {
+        "n": 341,
+        "credited": 0,
+        "independent": 59,
+        "ordered": 10,
+        "coherent": 10
+      },
+      "bottom": {
+        "n": 111,
+        "credited": 0,
+        "independent": 10,
+        "ordered": 0,
+        "coherent": 0
+      }
+    }
+  },
+  "scored_dives": [
+    1,
+    2,
+    19,
+    20
+  ],
+  "equal_dive_reduction": 0.147742771645,
+  "drop_one_reduction": {
+    "1": 0.16277574322,
+    "2": 0.128049352954,
+    "19": 0.151053966434,
+    "20": 0.149092023973
+  }
+}

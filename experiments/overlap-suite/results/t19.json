@@ -1,0 +1,33 @@
+{
+  "task_id": "T19",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 121,
+  "n_cue0": 306,
+  "mixed_dates": 5,
+  "dev_base": 0.158794,
+  "dev_cue": 0.162003,
+  "dev_gain": -0.003209,
+  "dev_rel_pct": -2.021,
+  "full_beta": -0.109435,
+  "sign_folds": "7/7",
+  "jk_min": -0.006781,
+  "jk_max": 0.010336,
+  "p_rot": 0.7702,
+  "placebo_gain": 0.001401,
+  "placebo_beta": -0.089387,
+  "later_n": 93,
+  "later_c1": 28,
+  "later_mixed": 6,
+  "later_gain": 0.003365,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": true
+  },
+  "task_name": "odba_burst_ratio"
+}

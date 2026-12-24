@@ -1,0 +1,16 @@
+COURSE
+  closer than 1.5 km   +0.31 (+0.06 to +0.65) 97.5%  169 pairs, 20 station-days
+  3 km apart or more   +0.42 (+0.06 to +1.05) 97.5%  71 pairs, 14 station-days
+  near less far        -0.12 (-0.86 to +0.36) 97.5% 
+  -> REACHES 3 km · no difference shown
+     same recording      0-1.5 km +0.31 (+0.09 to +0.59) 169/20  1.5-3 km +0.47 (+0.18 to +0.86) 145/21  3-5 km +0.46 (+0.11 to +0.97) 70/14  5- km few
+     0.2 to 1.5 hours    0-1.5 km +0.28 (+0.15 to +0.43) 965/38  1.5-3 km +0.37 (+0.21 to +0.56) 1814/36  3-5 km +0.29 (+0.14 to +0.48) 1037/25  5- km -0.02 (-0.25 to +0.38) 49/8
+     three days or more  0-1.5 km +0.01 (-0.02 to +0.04) 19673/77  1.5-3 km -0.02 (-0.06 to +0.01) 64117/81  3-5 km -0.01 (-0.04 to +0.02) 78522/79  5- km +0.01 (-0.03 to +0.05) 17343/71
+PACE
+  closer than 1.5 km   +0.19 (+0.06 to +0.34) 97.5%  258 pairs, 29 station-days
+  3 km apart or more   +0.20 (+0.07 to +0.35) 97.5%  430 pairs, 27 station-days
+  near less far        -0.02 (-0.20 to +0.18) 97.5% 
+  -> REACHES 3 km · no difference shown
+     same recording      0-1.5 km +0.19 (+0.07 to +0.32) 258/29  1.5-3 km +0.17 (+0.04 to +0.32) 316/27  3-5 km +0.20 (+0.11 to +0.32) 255/24  5- km +0.26 (+0.05 to +0.48) 175/21
+     0.2 to 1.5 hours    0-1.5 km +0.23 (+0.09 to +0.43) 1725/52  1.5-3 km +0.26 (+0.16 to +0.40) 4385/56  3-5 km +0.21 (+0.10 to +0.34) 3913/44  5- km +0.14 (+0.01 to +0.28) 2635/33
+     three days or more  0-1.5 km -0.01 (-0.04 to +0.03) 37959/92  1.5-3 km +0.00 (-0.02 to +0.03) 149546/102  3-5 km +0.02 (-0.01 to +0.05) 241741/103  5- km +0.02 (-0.01 to +0.06) 481440/105

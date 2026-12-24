@@ -1,0 +1,214 @@
+program,arguments,repair,names_the_skip,result,read
+azores-beat/check.py,D $O/S-AZORES-ECHO,time,yes,file missing,
+azores-beat/extra.py,D,time,yes,file missing,
+azores-beat/run.py,D $O/S-AZORES-ECHO,time,yes,file missing,
+breath-ahead/check.py,clall.txt S06 S06_NEW,time,,does not run here,
+buzz-after-buzz/after.py,D,depth,,same,
+buzz-after-buzz/more_dates.py,D --checks,depth,,same,
+buzz-after-buzz/more_dates.py,D --score,depth,,same,
+buzz-after-buzz/recount.py,D,depth,,row not used,
+buzz-after-buzz/surface.py,D,depth,,same,
+buzz_arrival.py,D,time,,library missing,
+buzz_retreat_gap.py,D,depth,,library missing,
+buzz_retreat_gap_check.py,D,depth,,library missing,
+check_search_braking.py,D $O/dev.txt $O/later.txt,time,,file missing,
+click_clock.py,D --missing,time,yes,row not used,
+click_clock.py,D --score,time,yes,differs,"about the clock itself: match at zero from -.51 to +.28, best lag stays near -12 s"
+click-maker/apply.py,D experiments/silence-or-schedule,depth,,file missing,
+click-maker/checks.py,clall.txt,depth,,same,
+click-maker/click_maker.py,clall.txt,depth,,same,
+click-maker/click_maker.py,clall.txt --develop,depth,,same,
+click-maker/forward.py,clall.txt,depth,,same,
+click-maker/missed.py,clall.txt 0,depth,,same,
+click-maker/missed.py,clall.txt 0.005,depth,,same,
+click-maker/missed.py,clall.txt 0.01,depth,,same,
+click-maker/missed.py,clall.txt real,depth,,same,
+click-maker/recount.py,clall.txt,depth,,same,
+click_pressure.py,D --details,time,,differs,"compares listed depth with the record, which the repair rewrites"
+click-stroke/review.py,SW17 clall.txt S06 S06_NEW,time,,file missing,
+coda_1141_check.py,clall.txt --cases,depth,,same,
+coda_1141.py,clall.txt --cases,depth,,same,
+coda_1147_check.py,clall.txt --cases,depth,,same,
+coda_1147.py,clall.txt --cases,depth,,same,
+coda_1202_check.py,clall.txt --cases,depth,,same,
+coda_1202.py,clall.txt --cases,depth,,same,
+coda_clock.py,D --details,time,,differs,about the clock itself
+come-closer/checks_2.py,D clall.txt,depth,,library missing,
+come-closer/checks_3.py,D clall.txt,depth,,library missing,
+come-closer/checks.py,D,depth,,library missing,
+come-closer/come_closer.py,D,depth,,library missing,
+come-closer/feed_near.py,D clall.txt,depth,,library missing,
+come-closer/later.py,D clall.txt,depth,,library missing,
+come-closer/recount_2.py,D clall.txt,depth,,library missing,
+come-closer/recount_3.py,D clall.txt,depth,,library missing,
+come-closer/recount.py,D,depth,,library missing,
+companion-depth/checks.py,clall.txt cases,depth,,differs,third digit
+companion-depth/checks.py,clall.txt neighbours,depth,,differs,third digit
+companion-depth/checks.py,clall.txt planted,depth,,differs,third digit
+companion-depth/checks.py,clall.txt rest,depth,,differs,third digit
+companion-depth/checks.py,clall.txt trend,depth,,differs,third digit
+companion-depth/companion_depth.py,clall.txt,depth,,differs,planned p .0021 before and after
+companion-depth/recount.py,clall.txt,depth,,differs,third digit
+companion-stop/checks.py,clall.txt,depth,,differs,p .101 to .103 and alike
+companion-stop/companion_stop.py,clall.txt,depth,,differs,deciding p .0376 to .0369
+companion-stop/recount.py,clall.txt,depth,,row not used,
+companion-wait/after_score.py,D/S429C/clall.txt D/S06,time,,differs,p .582 to .584 and alike
+companion-wait/companion_wait.py,clall.txt,depth,,differs,p .079 to .078 and alike
+companion-wait/recount.py,clall.txt --score,depth,,differs,third digit
+companion-wait/surface_time.py,D/S429C/clall.txt D/S06,time,,same,
+companion-wait/surface_time.py,D/S429C/clall.txt D/S06 --score,time,,same,
+company-below/after_score.py,clall.txt clocks,depth,,same,
+company-below/after_score.py,clall.txt ends,depth,,same,
+company-below/after_score.py,clall.txt lead,depth,,same,
+company-below/after_score.py,clall.txt windows,depth,,same,
+company-below/company_below.py,clall.txt,depth,,same,
+company-below/departure.py,clall.txt D/S06,time,,differs,p .041 to .044
+company-below/recount.py,clall.txt,depth,,same,
+depth_peer.py,clall.txt --rows,depth,,same,
+depth_surprise.py,clall.txt D --rows,time,,differs,fixed offset; same order of models
+dive-in-step/checks.py,D/S06 D/S429C/clall.txt D/s19a.csv,time,,differs,"fixed offset in one line; p .0030, .0225, .0580"
+dive-memory/checks.py,clall.txt,depth,,same,
+dive-memory/dive_memory.py,clall.txt,depth,,same,
+dive-memory/recount.py,clall.txt,depth,,same,
+dive-memory/strangers.py,clall.txt,depth,,same,
+double-jolt/check.py,D,time,yes,differs,as run.py
+double-jolt/extra.py,D,time,yes,differs,as run.py
+double-jolt/run.py,D,time,yes,differs,mean .457 to .463
+early_count.py,D,depth,,file missing,
+early_count_repeats.py,D,depth,,file missing,
+feed-and-stay/checks.py,D,depth,,file missing,
+feed-and-stay/feed_and_stay.py,D,depth,,file missing,
+feed-and-stay/recount.py,D,depth,,file missing,
+first-click-cue/checks.py,clall.txt,depth,,differs,third digit
+first-click-cue/checks.py,clall.txt 300 strangers,depth,,same,
+first-click-cue/checks.py,clall.txt 600,depth,,differs,third digit
+first-click-cue/first_click_cue.py,clall.txt,depth,,same,
+first-click-cue/recount.py,clall.txt,depth,,same,
+first-click-cue/review.py,clall.txt,depth,,same,
+gap_activity.py,clall.txt D --rows,time,,differs,"fixed offset, 16 shared clicks no longer matched; fails before and after"
+gap_clock.py,clall.txt D --rows,time,,differs,fixed offset; fails before and after
+gap-sweep/score.py,D,time,,same,
+good-hunt/checks.py,clall.txt,depth,,same,
+good-hunt/good_hunt.py,clall.txt,depth,,same,
+good-hunt/limits.py,clall.txt .05 10,depth,,same,
+good-hunt/limits.py,clall.txt .1 30,depth,,same,
+good-hunt/limits.py,clall.txt .2 10,depth,,same,
+good-hunt/opposite.py,clall.txt,depth,,same,
+good-hunt/recount.py,clall.txt,depth,,same,
+good-hunt/review.py,clall.txt,depth,,same,
+hunt-together/checks.py,clall.txt,depth,,same,
+hunt-together/hunt_together.py,clall.txt,depth,,same,
+hunt-together/pairs.py,clall.txt,depth,,same,
+hunt-together/recount.py,clall.txt,depth,,same,
+hunt-together/review.py,clall.txt,depth,,same,
+hush-then-call/after.py,clall.txt D/retag.csv,time,yes,same,
+hush-then-call/checks.py,clall.txt D/retag.csv,time,yes,same,
+hush-then-call/hush.py,clall.txt D/retag.csv,time,yes,same,
+hush-then-call/hush.py,clall.txt D/retag.csv --old D/S06,time,yes,same,
+hush-then-call/review.py,clall.txt D/retag.csv,time,yes,same,
+known-stop/audit.py,D,time,yes,stops,its own replay check against T-1328 stops it
+known-stop/recount.py,D,depth,,same,
+left-before-click/checks.py,clall.txt D/S06,time,,differs,"one case moves, p .57 to .85 and .31 to .18"
+left-before-click/codas.py,D/S06 D/s19a.csv,time,,row not used,
+left-before-click/left_before_click.py,clall.txt D/S06,time,,differs,"p .002 to .001, .043 to .044"
+left-before-click/recount.py,clall.txt D/S06,time,,same,
+left-before-click/tag_errors.py,clall.txt D/S06 D/s19a.csv,time,,same,
+left-before-click/together.py,clall.txt D/S06,time,,row not used,
+level_switch_check.py,clall.txt,depth,,same,
+level_switch.py,clall.txt,depth,,same,
+listener-choice/replay.py,D,depth,,same,
+listener-map/checks.py,D/S06 clall.txt D/retag.csv,time,yes,differs,third digit
+listener-map/listener_map.py,D/S06 clall.txt D/retag.csv,time,yes,differs,"frozen version, its fits run away as gap.py says; corrected version .0360 to .0370"
+listener-map/own_forecasts.py,D/S06 clall.txt D/retag.csv,time,yes,differs,"frozen version, one fit runs away as gap.py says"
+listener-map/recount.py,D/S06 clall.txt D/retag.csv,time,yes,differs,p .384 to .234
+listener-map/trimmed.py,D/S06 clall.txt D/retag.csv,time,yes,too slow,
+marked_break.py,clall.txt --details,depth,,differs,"475 shifts as good, before and after"
+missed_search_beat.py,clall.txt --development,depth,,differs,fourth digit
+nearby_search_runs.py,D,time,,differs,"fixed offset between 091a and 091b, not comparable"
+nearby_search_skip.py,D,time,yes,differs,"about the skip itself, which is gone"
+next_click_after.py,clall.txt clocks,depth,yes,same,
+next_click_after.py,clall.txt drift 3 known sw18_140,depth,yes,same,
+next_click_after.py,clall.txt level,depth,yes,differs,r .06 to .05 in one line
+next_click_after.py,clall.txt shapes,depth,yes,same,
+next_click_after.py,clall.txt shared,depth,yes,same,
+next_click.py,clall.txt --score,depth,,same,
+next_click.py,clall.txt --score exact,depth,,same,
+next_click.py,clall.txt --score known,depth,,same,
+overdue_clock.py,D,depth,,file missing,
+overdue_minutes.py,D,depth,,file missing,
+overdue_profile.py,D,depth,,file missing,
+overdue_travel.py,D --details,depth,,file missing,
+pace-before-tilt/audit.py,D,depth,yes,differs,compares listed depth with the record; median gap .09 to .13 m
+pace-before-tilt/recount.py,D,depth,yes,same,
+pace_transfer.py,clall.txt --rows,depth,,differs,fails before and after
+pace_transfer_clock.py,clall.txt --rows,depth,,differs,fails before and after
+paired-beat/score.py,clall.txt,depth,,same,
+paired-beat/score.py,clall.txt --field,depth,,same,
+pressure-decimals/check.py,D,time,,differs,as run.py
+pressure-decimals/extra.py,D,time,,differs,as run.py
+pressure-decimals/run.py,D,time,,differs,"about the decimals of listed depths, which the repair rewrites"
+range-and-step/checks.py,D,depth,,same,
+range-and-step/no_names.py,D,depth,,same,
+range-and-step/range_and_step.py,D,depth,,same,
+range-and-step/recount.py,D,depth,,same,
+received_run.py,clall.txt D $O/run.csv,time,yes,file missing,
+restart-dose/audit.py,D --trials,time,,differs,"300 s estimate -2.2 to -3.1 m, p .26 to .12"
+restart-dose/check.py,D $O/restart-trials.txt,time,,file missing,
+right-handed/catch.py,S06 S06_NEW clall.txt --real,time,,does not run here,
+scan-step/attack.py,clall.txt S06 S06_NEW,time,,row not used,
+scan-step/check.py,clall.txt S06 S06_NEW,time,,file missing,
+scan-step/score.py,clall.txt S06 S06_NEW --real,time,,does not run here,
+scan-step/sideways.py,clall.txt S06 S06_NEW,time,,does not run here,
+scan-step/sideways.py,clall.txt S06 S06_NEW --held,time,,does not run here,
+search_braking.py,D --audit --rows,time,,same,
+search_braking.py,D --later --audit --rows,time,,differs,"fixed offset; no gain before and after (-0.07%, -0.15%)"
+search-effort/replay.py,D,time,yes,does not run here,
+search-jitter/check.py,$O/data,time,,file missing,
+search-return/check.py,D $O/dev.csv $O/april.csv,time,,file missing,
+search-return/score.py,D --later --out $O/april.csv,time,,file missing,
+search-return/score.py,D --out $O/dev.csv,time,,file missing,
+shallow-search/influence.py,D $O/april.csv,time,,file missing,
+shallow-search/score.py,D $O/april.csv --april,time,,does not run here,
+shallow-search/score.py,D $O/dev.csv,time,,does not run here,
+shallow-search/test.py,,time,,row not used,
+shared_band.py,clall.txt,depth,,same,
+shared-layer/checks.py,clall.txt,depth,,differs,fourth digit
+shared-layer/near.py,clall.txt,depth,,same,
+shared-layer/no_sonar.py,clall.txt,depth,,differs,"p .0153 to .0154, .0459 to .0450"
+shared-layer/recount.py,clall.txt,depth,,differs,fourth digit
+shared-layer/shared_layer.py,clall.txt,depth,,differs,p .0153 to .0154
+shared-search/check.py,D $O/april.csv --april,time,,file missing,
+shared-search/check.py,D $O/development.csv,time,,file missing,
+shared-search/score.py,D --april --rows $O/april.csv,time,,file missing,
+shared-search/score.py,D --rows $O/development.csv,time,,file missing,
+shared_span.py,clall.txt,depth,,same,
+shorter-rest/old_dates.py,clall.txt,depth,,differs,"p .0195 to .0194, .0420 to .0432"
+silence-or-schedule/checks.py,D,depth,,file missing,
+silence-or-schedule/recount.py,D,depth,,file missing,
+silence-or-schedule/silence_or_schedule.py,D,depth,,file missing,
+sonar-on/check.py,D/S429C/clall.txt $O/rows.txt D/S06,time,,file missing,
+sonar-on/check.py,D/S429C/clall.txt $O/rows.txt D/S06 --rows,time,,file missing,
+sonar-on/clock.py,clall.txt,depth,,same,
+sonar-on/sonar_on.py,clall.txt --rows,depth,,differs,0.1 m
+sonar-on/twice.py,clall.txt,depth,,differs,1 m
+stay-for-food/checks.py,D,depth,,file missing,
+stay-for-food/pauses.py,D,depth,,same,
+stay-for-food/recount.py,D,depth,,same,
+stay-for-food/stay_for_food.py,D,depth,,file missing,
+stay-in-step/checks.py,clall.txt,depth,,same,
+stay-in-step/recount.py,clall.txt,depth,,same,
+stay-in-step/review.py,clall.txt,depth,,same,
+stay-in-step/stay_in_step.py,clall.txt,depth,,same,
+strangers/recount.py,clall.txt,depth,,same,
+strangers/replay_1351.py,clall.txt,depth,,same,
+test_click_clock.py,,time,yes,row not used,
+thirty/c4_bottom.py,D,time,yes,row not used,
+thirty/e6.py,D --score OUT/e2.txt OUT/e4.txt,time,yes,file missing,
+thirty/e6.py,D --selftest,time,yes,file missing,
+thirty/test_common.py,,time,yes,row not used,
+two-tags-one-whale/after.py,D,time,yes,same,
+two-tags-one-whale/power.py,D,time,yes,row not used,
+two-tags-one-whale/review.py,D,time,yes,same,
+two-tags-one-whale/same_whale.py,D,time,yes,same,
+two-tags-one-whale/same_whale.py,D --dev,time,yes,same,
+without_091.py,D,time,,row not used,

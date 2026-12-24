@@ -1,0 +1,31 @@
+linked
+   old               median 0.100   0.100
+   epoch 51          median 0.295   0.295
+   epoch 101         median 0.115   0.115
+   training mean     median 0.847   0.847
+   CI                median 0.306   0.306
+   CI - constant     median 0.099   0.099
+   line on CI        median 0.101   0.101
+   line on all gaps  median 0.101   0.101
+   no source         median 0.026   0.026
+   shown             median 0.023   0.023
+   wrong             median 1.360   1.360
+   mean              median 0.637   0.637
+   blind             median 0.139   0.139
+   [True, True, True, True]
+not linked
+   old               median 0.869   0.869
+   epoch 51          median 0.844   0.844
+   epoch 101         median 0.852   0.852
+   training mean     median 0.837   0.837
+   CI                median 1.630   1.630
+   CI - constant     median 1.450   1.450
+   line on CI        median 0.853   0.853
+   line on all gaps  median 0.853   0.853
+   shown             median 0.019   0.019
+   wrong             median 1.592   1.592
+   mean              median 0.847   0.847
+   no source         median 0.019   0.019
+   blind             median 0.869   0.869
+   [True, True, True, True, True]
+gate 3 passed

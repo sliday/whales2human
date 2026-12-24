@@ -1,0 +1,8 @@
+rolls over, share by the positive side: 19 sound tags of 14 whales, mean 63.5, spread 7.4, over half 17
+   14_106a 70 (66), 14_114a 65 (66), 14_119a 64 (89), 15_061b 62 (64), 15_061c 65 (72), 15_078a 57 (115), 15_078b 67 (42), 15_078c 50 (104), 15_085a 60 (88), 15_090a 63 (90), 15_090b 70 (66), 15_091a 65 (63), 15_091b 74 (82), 15_097a 50 (60), 15_100a 60 (25), 15_100b 80 (71), 16_103a 59 (66), 16_133a 67 (106), 16_134a 58 (52)
+   one tag alone: right 78.9%, wrong 0.0%, undecided 21.1% of 19; right side of even 89%
+   three together: right 100.0%, wrong 0.0%, undecided 0.0% of 869; right side of even 100.0%
+full turns, share the positive way: 19 sound tags of 14 whales, mean 66.6, spread 8.0, over half 18
+   14_106a 70 (57), 14_114a 67 (52), 14_119a 68 (60), 15_061b 67 (63), 15_061c 59 (64), 15_078a 56 (96), 15_078b 69 (39), 15_078c 53 (87), 15_085a 64 (76), 15_090a 64 (73), 15_090b 73 (49), 15_091a 60 (43), 15_091b 78 (59), 15_097a 50 (44), 15_100a 75 (20), 15_100b 79 (68), 16_103a 72 (60), 16_133a 72 (94), 16_134a 67 (42)
+   one tag alone: right 84.2%, wrong 0.0%, undecided 15.8% of 19; right side of even 95%
+   three together: right 100.0%, wrong 0.0%, undecided 0.0% of 869; right side of even 100.0%

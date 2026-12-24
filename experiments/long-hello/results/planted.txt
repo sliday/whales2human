@@ -1,0 +1,9 @@
+Mediterranean: 230 units with 6 calls or more, 83 dates, 4928 calls, clicks a call 4.50
+   the first call 0 clicks longer in the mean: found in 2%
+   the first call 0.25 clicks longer in the mean: found in 82%
+   the first call 0.5 clicks longer in the mean: found in 100%
+   the first call 1 clicks longer in the mean: found in 100%
+Pacific: 189 units with 6 calls or more, 189 dates, 21096 calls, clicks a call 5.60
+   the first call 0 clicks longer in the mean: found in 2%
+   the first call 0.25 clicks longer in the mean: found in 36%
+   the first call 0.5 clicks longer in the mean: found in 78%

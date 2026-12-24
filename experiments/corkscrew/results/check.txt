@@ -1,0 +1,2 @@
+way down: 137 ways, 17 whales, net spin +0.24 turns to the left, left in 13, two-sided p 0.0764
+way up: 125 ways, 17 whales, net spin +0.00 turns to the left, left in 10, two-sided p 0.9305

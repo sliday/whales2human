@@ -1,0 +1,6 @@
+44 tags on 35 dates, 382 hunts; length 7.9 to 15.6 m; Azores 15, Norway 9, GoM 5, Mediterranean 5, Dominica 5, Kaikoura 3, Delaware 2
+gap grows with length to the power 1, time 1: same number 73%, same time 0%, neither 27%; width of the intervals gap 0.66, time 0.64, number 1.28
+gap grows with length to the power 1, time 0: same number 1%, same time 79%, neither 20%; width of the intervals gap 0.67, time 0.66, number 1.26
+gap grows with length to the power 1, time 0.5: same number 25%, same time 6%, neither 69%; width of the intervals gap 0.66, time 0.65, number 1.24
+gap grows with length to the power 0.5, time 0.5: same number 50%, same time 1%, neither 49%; width of the intervals gap 0.65, time 0.65, number 1.28
+gap grows with length to the power 0.5, time 0: same number 4%, same time 23%, neither 73%; width of the intervals gap 0.66, time 0.66, number 1.27

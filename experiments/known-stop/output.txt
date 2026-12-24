@@ -1,0 +1,121 @@
+sw02_254 usual 128271 runs 31 whole 26 retained 10
+  lag 180 900 links 5 with donors 5 strict False
+  lag 180 900 links 2 with donors 2 strict True
+  lag 0 180 links 2 with donors 2 strict False
+sw14_119 usual 57777 runs 14 whole 12 retained 12
+  lag 180 900 links 1 with donors 1 strict False
+  lag 180 900 links 1 with donors 1 strict True
+  lag 0 180 links 1 with donors 1 strict False
+sw15_061 usual 46849 runs 13 whole 11 retained 11
+  lag 180 900 links 2 with donors 2 strict False
+  lag 180 900 links 2 with donors 2 strict True
+  lag 0 180 links 2 with donors 2 strict False
+sw15_078 usual 173916 runs 44 whole 40 retained 40
+  lag 180 900 links 3 with donors 3 strict False
+  lag 180 900 links 3 with donors 3 strict True
+  lag 0 180 links 2 with donors 2 strict False
+sw15_090 usual 53565 runs 14 whole 11 retained 9
+  lag 180 900 links 1 with donors 1 strict False
+  lag 180 900 links 1 with donors 1 strict True
+  lag 0 180 links 3 with donors 3 strict False
+sw15_091 usual 50229 runs 16 whole 14 retained 14
+  lag 180 900 links 2 with donors 2 strict False
+  lag 180 900 links 2 with donors 2 strict True
+  lag 0 180 links 3 with donors 3 strict False
+sw18_140 usual 74317 runs 18 whole 15 retained 14
+  lag 180 900 links 1 with donors 1 strict False
+  lag 180 900 links 1 with donors 1 strict True
+  lag 0 180 links 2 with donors 2 strict False
+sw21_215 usual 65291 runs 18 whole 16 retained 14
+  lag 180 900 links 2 with donors 2 strict False
+  lag 180 900 links 2 with donors 2 strict True
+  lag 0 180 links 0 with donors 0 strict False
+sw19_241 usual 132281 runs 53 whole 41 retained 21
+  lag 180 900 links 7 with donors 7 strict False
+  lag 180 900 links 2 with donors 2 strict True
+  lag 0 180 links 1 with donors 1 strict False
+links 24 unique B 23
+A B (s/e = doubtful start/end), period, both deep, A surface, B rise/shallow at stop/decision
+sw02_254 b1e a1 out 1 NA NA
+sw02_254 b1e c1 early 1 NA NA
+sw02_254 c1 a1 early 1 NA NA
+sw02_254 c3 a4 pre 1 NA NA
+sw02_254 c3 b2 early 1 NA NA
+sw14_119 a2 b2 early 1 surface --/R-
+sw15_061 c2 b3 early 1 surface --/RS
+sw15_061 c3 b4 early 1 surface R-/RS
+sw15_078 a1 c1 early 1 surface --/RS
+sw15_078 a2 c2 early 1 surface --/R-
+sw15_078 c6 d6 out 1 surface NA
+sw15_090 b3 a4 early 1 surface R-/R-
+sw15_091 a5 b4 out 1 surface --/--
+sw15_091 b6 a8 pre 1 surface RS/-S
+sw18_140 a5 b6 early 1 NA NA
+sw21_215 a6 b4 pre 1 NA NA
+sw21_215 b5 a7 out 1 NA NA
+sw19_241 a3s b2 out 0 NA NA
+sw19_241 a10 b10 out 0 NA NA
+sw19_241 b3 a4s early 0 NA NA
+sw19_241 b5s a5 early 0 NA NA
+sw19_241 b6 a6s late 0 NA NA
+sw19_241 b7 a7s out 0 NA NA
+sw19_241 b8 a9 out 0 NA NA
+observed/comparison: pre, early, late, deep late vs other A
+sw02_254              1/ 0.783  3/ 1.533  0/ 0.000  0/ 0.000
+without sw02_254      2/ 1.669  9/ 6.442  1/ 0.845  0/ 1.536
+strict sw02_254       1/ 0.783  1/ 0.200  0/ 0.000  0/ 0.000
+sw14_119              0/ 0.000  1/ 0.250  0/ 0.000  0/ 0.286
+without sw14_119      3/ 2.453 11/ 7.725  1/ 0.845  0/ 1.250
+strict sw14_119       0/ 0.000  1/ 0.333  0/ 0.000  0/ 0.333
+sw15_061              0/ 0.167  2/ 0.367  0/ 0.000  0/ 0.250
+without sw15_061      3/ 2.286 10/ 7.609  1/ 0.845  0/ 1.286
+strict sw15_061       0/ 0.250  2/ 0.583  0/ 0.000  0/ 0.333
+sw15_078              0/ 0.143  2/ 1.593  0/ 0.085  0/ 1.000
+without sw15_078      3/ 2.310 10/ 6.383  1/ 0.760  0/ 0.536
+strict sw15_078       0/ 0.167  2/ 2.450  0/ 0.089  0/ 0.900
+sw15_090              0/ 0.200  1/ 0.583  0/ 0.000  0/ 0.000
+without sw15_090      3/ 2.253 11/ 7.392  1/ 0.845  0/ 1.536
+strict sw15_090       0/ 0.500  1/ 1.000  0/ 0.000  0/ 0.000
+sw15_091              1/ 0.435  0/ 0.000  0/ 0.000  0/ 0.000
+without sw15_091      2/ 2.018 12/ 7.975  1/ 0.845  0/ 1.536
+strict sw15_091       1/ 0.783  0/ 0.000  0/ 0.000  0/ 0.000
+sw18_140              0/ 0.268  1/ 0.367  0/ 0.000  0/ 0.000
+without sw18_140      3/ 2.185 11/ 7.609  1/ 0.845  0/ 1.536
+strict sw18_140       0/ 0.310  1/ 0.450  0/ 0.000  0/ 0.000
+sw21_215              1/ 0.367  0/ 0.000  0/ 0.000  0/ 0.000
+without sw21_215      2/ 2.086 12/ 7.975  1/ 0.845  0/ 1.536
+strict sw21_215       1/ 0.367  0/ 0.000  0/ 0.000  0/ 0.000
+sw19_241              0/ 0.091  2/ 3.283  1/ 0.760  0/ 0.000
+without sw19_241      3/ 2.362 10/ 4.693  0/ 0.085  0/ 1.536
+strict sw19_241       0/ 0.000  0/ 0.125  0/ 0.000  0/ 0.000
+all                   3/ 2.453 12/ 7.975  1/ 0.845  0/ 1.536
+strict                3/ 3.160  8/ 5.142  0/ 0.089  0/ 1.567
+lag under 180         6/ 9.277  7/ 8.036  2/ 2.333  2/ 2.238
+positive 0 nonzero 3 best sign p 0.125
+late at 480 1
+shift 1 sw02_254c 3 b2 early -> pre
+Post hoc: B still going at decision, true and donor clocks
+sw02_254b 1 a1 eligible donors 0
+sw15_078c 6 d6 eligible donors 6
+sw15_091a 5 b4 eligible donors 7
+sw21_215b 5 a7 eligible donors 5
+sw19_241a 3 b2 eligible donors 10
+sw19_241a 10 b10 eligible donors 9
+sw19_241b 6 a6s eligible donors 2
+A/B deep False False
+sw19_241b stop rise True shallow True
+sw19_241b decision rise False shallow True
+sw19_241a stop rise True shallow False
+sw19_241a decision rise True shallow False
+active 7 matched 6 deep late 0 vs 0.5
+date links early expected late expected deep-late schedule
+sw02_254 5 3 23/15 0 0 0 0
+sw14_119 1 1 1/4 0 0 0 2/7
+sw15_061 2 2 11/30 0 0 0 1/4
+sw15_078 3 2 223/140 0 47/552 0 1
+sw15_090 1 1 7/12 0 0 0 0
+sw15_091 2 0 0 0 0 0 0
+sw18_140 1 1 11/30 0 0 0 0
+sw19_241 7 2 45497/13860 1 319/420 0 0
+sw21_215 2 0 0 0 0 0 0
+all 24 12 5527/693 1 16319/19320 0 43/28

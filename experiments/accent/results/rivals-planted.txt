@@ -1,0 +1,12 @@
+1. inside 46 shared types, 11109 calls: FP, PALI, PO, REG, RI, SH, SI
+   speed: moved toward the namesake by 0 found 0.00, 0.5 found 0.10, 1 found 0.25
+   last: moved toward the namesake by 0 found 0.04, 0.5 found 0.10, 1 found 0.45
+   first: moved toward the namesake by 0 found 0.00, 0.5 found 0.26, 1 found 0.95
+2. up to 1995 against 1999 on, all calls: FP, PALI, REG, RI, SH, SI
+   speed: moved toward the namesake by 0 found 0.00, 0.5 found 0.04, 1 found 0.09
+   last: moved toward the namesake by 0 found 0.00, 0.5 found 0.03, 1 found 0.15
+   first: moved toward the namesake by 0 found 0.00, 0.5 found 0.12, 1 found 0.42
+   the same inside shared types: FP, PALI, REG, RI, SH, SI
+   speed: moved toward the namesake by 0 found 0.00, 0.5 found 0.03, 1 found 0.23
+   last: moved toward the namesake by 0 found 0.05, 0.5 found 0.05, 1 found 0.12
+   first: moved toward the namesake by 0 found 0.00, 0.5 found 0.09, 1 found 0.21

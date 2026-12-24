@@ -1,0 +1,68 @@
+== other_night.py
+BUZZES of the last five minutes
+   leaves the surface           776 minutes  110 moves  odds x1.08 (95% 0.90 to 1.28), p 0.420
+   ends the way down            640 minutes   98 moves  odds x1.13 (95% 0.97 to 1.29), p 0.092
+   ends the search at depth    1386 minutes  110 moves  odds x0.94 (95% 0.83 to 1.08), p 0.415
+   ends the way up              656 minutes   92 moves  odds x1.05 (95% 0.89 to 1.21), p 0.545
+   not yet heard (minutes 2 to 6 ahead): all four p 0.0810, leaves the surface sooner p 0.3472
+   heard beyond not yet heard: all four p 0.6958, leaves the surface p 0.3226
+USUAL CLICKS of the last five minutes
+   leaves the surface           776 minutes  110 moves  odds x1.17 (95% 0.92 to 1.47), p 0.185
+   ends the way down            640 minutes   98 moves  odds x1.22 (95% 1.01 to 1.51), p 0.053
+   ends the search at depth    1386 minutes  110 moves  odds x0.98 (95% 0.78 to 1.19), p 0.856
+   ends the way up              656 minutes   92 moves  odds x0.94 (95% 0.74 to 1.18), p 0.574
+   not yet heard (minutes 2 to 6 ahead): all four p 0.9368, leaves the surface sooner p 0.3730
+   heard beyond not yet heard: all four p 0.2106, leaves the surface p 0.1808
+THE THREE TESTS, Holm
+   BUZZES, all four moves: p 0.1336, corrected 0.4008
+   BUZZES, leaves the surface sooner: p 0.2164, corrected 0.4328
+   USUAL CLICKS, all four moves: p 0.4694, corrected 0.4694
+
+== other_night.py --checks
+BUZZES
+   last 2 minutes                                 all four p 0.416, leaves the surface x1.22, sooner p 0.160
+   last 10 minutes                                all four p 0.346, leaves the surface x1.03, sooner p 0.327
+   without the sender's dive phase                all four p 0.085, leaves the surface x1.06, sooner p 0.276
+   2 h after the unknown sonar left out           all four p 0.460, leaves the surface x1.15, sooner p 0.128
+   without sw05_199a                              all four p 0.268, leaves the surface x1.15, sooner p 0.190
+   without sw05_199b                              all four p 0.044, leaves the surface x1.21, sooner p 0.117
+   without sw05_199c                              all four p 0.689, leaves the surface x0.77, sooner p 0.923
+   1 Jul 2017, 5 to 23 km                         all four p 0.418, leaves the surface x1.50, sooner p 0.186
+   5 Jul 2017, 40 to 54 km                        all four p 0.176, leaves the surface x2.58, sooner p 0.033
+USUAL CLICKS
+   last 2 minutes                                 all four p 0.301, leaves the surface x1.09, sooner p 0.384
+   last 10 minutes                                all four p 0.475, leaves the surface x1.11, sooner p 0.053
+   without the sender's dive phase                all four p 0.991, leaves the surface x1.02, sooner p 0.343
+   2 h after the unknown sonar left out           all four p 0.235, leaves the surface x1.24, sooner p 0.063
+   without sw05_199a                              all four p 0.273, leaves the surface x1.18, sooner p 0.198
+   without sw05_199b                              all four p 0.667, leaves the surface x1.31, sooner p 0.112
+   without sw05_199c                              all four p 0.578, leaves the surface x1.02, sooner p 0.458
+   1 Jul 2017, 5 to 23 km                         all four p 0.287, leaves the surface x0.82, sooner p 0.648
+   5 Jul 2017, 40 to 54 km                        all four p 0.259, leaves the surface x3.48, sooner p 0.021
+
+== other_night_recount.py
+659 shared minutes, {'Surface': (776, 110), 'Descent': (640, 98), 'LRS': (1386, 110), 'Ascent': (656, 92)}
+buzz raw slopes [ 0.0962  0.1817 -0.0715  0.0625] all four p 0.153 leaves the surface sooner p 0.247
+click raw slopes [ 0.1292  0.174  -0.0175 -0.074 ] all four p 0.478 leaves the surface sooner p 0.091
+
+== clock_fix.py
+minutes read earlier
+   241a heard by 241b: ran 35 s into the next minute, now one minute earlier
+   244a heard by 245a: ran 6 s into the next minute, now one minute earlier
+   255b heard by 255c: ran 43 s into the next minute, now one minute earlier
+   255b heard by 255d: ran 43 s into the next minute, now one minute earlier
+   259b heard by 259a: ran 24 s into the next minute, now one minute earlier
+as scored on 22 December
+   one step, all dates                  all four p 0.213, leaves the surface x1.19, p 0.053
+   full fit, all dates                  all four p 0.223, leaves the surface x1.17, p 0.083
+   full fit, without 12 September       all four p 0.054, leaves the surface x1.46, p 0.006
+   full fit, 241a/b                     all four p 0.097, leaves the surface x1.59, p 0.011
+   full fit, 241a listens               all four p 0.233, leaves the surface x1.31, p 0.218
+   full fit, 241b listens               all four p 0.087, leaves the surface x2.11, p 0.017
+with the clock rule
+   one step, all dates                  all four p 0.281, leaves the surface x1.19, p 0.047
+   full fit, all dates                  all four p 0.296, leaves the surface x1.17, p 0.077
+   full fit, without 12 September       all four p 0.086, leaves the surface x1.46, p 0.009
+   full fit, 241a/b                     all four p 0.183, leaves the surface x1.50, p 0.015
+   full fit, 241a listens               all four p 0.233, leaves the surface x1.31, p 0.218
+   full fit, 241b listens               all four p 0.235, leaves the surface x1.92, p 0.029

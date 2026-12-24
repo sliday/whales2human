@@ -1,0 +1,11 @@
+natural old filtered [73 92 32 31] [76 73 33 30]
+cell possible, distinct, distinct by past 16717675811315498880537940623360 199 [199, 199, 199, 199, 199, 199, 199]
+cell first 73 76 75.89 64 68.0 76.0 83.0 90 110
+cell rerank 92 73 81.24 68 73.9 81.0 89.0 93 10
+cell base 32 33 32.24 28 29.0 32.0 37.0 41 146
+cell gate 31 30 30.71 27 28.0 30.0 35.0 38 105
+component possible, distinct, distinct by past 3564661616814443445780480000 199 [199, 199, 199, 199, 199, 199, 199]
+component first 73 76 75.87 64 68.0 76.0 84.0 90 114
+component rerank 92 73 81.14 69 72.9 81.0 89.0 95 11
+component base 32 33 32.05 27 29.0 31.0 38.0 47 149
+component gate 31 30 30.52 27 28.0 30.0 35.0 38 113

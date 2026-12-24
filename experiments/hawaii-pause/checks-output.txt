@@ -1,0 +1,10 @@
+T-465's follow-up rule off Hawaii: raw HR 0.88, no-effect worlds 0.83, 134 of 200 as low
+T-465's follow-up rule on the tags: raw HR 0.73, no-effect worlds 1.00, 0 of 200 as low
+as scored, 200 moved worlds           1092 starts,  70 in the cue window vs  76.4 | HR 0.97 (0.72-1.30), one-sided lower limit 0.76, p 0.408 | uncorrected 0.89, no-effect worlds 0.92
+   standard errors: 10-minute blocks 0.117, sandwich 0.103, 5-minute blocks 0.120, encounters 0.150
+Hawaii over tags: 1.31 (0.81-2.11)
+another caller from 0.5 ms            1053 starts,  78 in the cue window vs  82.4 | HR 1.01 (0.77-1.33), one-sided lower limit 0.81, p 0.577 | uncorrected 0.96, no-effect worlds 0.95
+another caller from 1.5 ms            1109 starts,  55 in the cue window vs  51.8 | HR 1.03 (0.75-1.41), one-sided lower limit 0.79, p 0.567 | uncorrected 0.98, no-effect worlds 0.95
+another caller from 2.5 ms            1120 starts,  43 in the cue window vs  38.1 | HR 1.14 (0.78-1.66), one-sided lower limit 0.83, p 0.781 | uncorrected 1.07, no-effect worlds 0.94
+1+ near codas in the minute before     438 starts,  64 in the cue window vs  68.8 | HR 0.99 (0.73-1.36), one-sided lower limit 0.76, p 0.488 | uncorrected 0.92, no-effect worlds 0.93
+3+ near codas in the minute before     285 starts,  54 in the cue window vs  57.1 | HR 1.04 (0.72-1.50), one-sided lower limit 0.77, p 0.617 | uncorrected 0.96, no-effect worlds 0.93

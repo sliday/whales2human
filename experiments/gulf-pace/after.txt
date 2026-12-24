@@ -1,0 +1,24 @@
+A, the pace of two whales heard at once
+  all: +0.52 (+0.30 to +0.69), 1598 pairs, 662 whales, 30 days
+  rest2018 alone: +0.44 (+0.17 to +0.68), 1539 pairs, 615 whales, 25 days
+  canyon2019 alone: +0.79 (+0.51 to +0.96), 42 pairs, 36 whales, 4 days
+  slope2019 alone: +0.34 (+0.34 to +0.34), 17 pairs, 11 whales, 1 days
+  angles 0.08 apart or more: +0.56 (+0.29 to +0.75), 1014 pairs, 531 whales, 26 days
+  angles 0.12 apart or more: +0.61 (+0.29 to +0.82), 640 pairs, 385 whales, 23 days
+  angles 0.2 apart or more: +0.66 (+0.08 to +0.84), 253 pairs, 190 whales, 15 days
+  at most 0.21 of the clicks repeat the other: +0.52 (+0.30 to +0.70), 1372 pairs, 615 whales, 29 days
+  at most 0.18 of the clicks repeat the other: +0.48 (+0.25 to +0.69), 1129 pairs, 587 whales, 28 days
+  without the three heaviest days: +0.61 (+0.37 to +0.77), 885 pairs, 434 whales, 27 days
+  any one day left out: +0.43 to +0.56
+  21 of 23 days with three pairs or more are above 0
+  middle interval of a whale 0.47 s (90% from 0.42 to 0.65). Two at once differ by 17 ms in the middle, any two by 34 ms
+whales of the two arrays, 47 km from each other
+  6 to 24 h apart: +0.36 (-0.00 to +0.69), 61 pairs, 58 whales, 9 days
+  the same array, 0 to 1.5 h apart: +0.61 (+0.43 to +0.75), 8323 pairs, 925 whales, 53 days
+B, changes from five minutes to the next
+  all: +0.09 (-0.02 to +0.19), 393 pairs, 211 whales, 15 days
+  when the second whale changes most: +0.23 (+0.08 to +0.54), 94 pairs, 101 whales, 9 days
+  a usual change is 4% of the interval
+C, the others beside the own past, 15 minutes ahead
+  only others 0.08 apart or more: +0.32 (-0.01 to +0.54), 375 moments, 106 whales, 15 days, 9.0%
+  without the heaviest day: +0.30 (+0.02 to +0.46), 451 moments, 133 whales, 18 days, 6.3%

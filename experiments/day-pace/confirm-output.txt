@@ -1,0 +1,10 @@
+pairs 6, days 4, hunts 42: pm10_222a/b 5, pm10_228a/b 13, sw03_253a/b 7, sw03_253a/c 5, sw03_253b/c 5, sw14_114a/b 7
+THE VOTE, hunts that share five minutes, pace of the whole hunt: r +0.37, one-sided p 0.0298, strangers +0.02 with 95% below +0.33; 6 pairs, 4 days, 42 hunts
+    pair by pair: pm10_222a/b +0.65 (5), pm10_228a/b +0.35 (13), sw03_253a/b +0.85 (7), sw03_253a/c -0.38 (5), sw03_253b/c -0.04 (5), sw14_114a/b +0.55 (7)
+Beside it, no decision
+    without pm10_222: r +0.34, one-sided p 0.0512, strangers +0.02 with 95% below +0.34; 5 pairs, 3 days, 37 hunts
+    without pm10_228: r +0.39, one-sided p 0.0782, strangers +0.08 with 95% below +0.44; 5 pairs, 3 days, 29 hunts
+    without sw03_253: r +0.46, one-sided p 0.0368, strangers -0.00 with 95% below +0.42; 3 pairs, 3 days, 25 hunts
+    without sw14_114: r +0.34, one-sided p 0.0600, strangers +0.01 with 95% below +0.36; 5 pairs, 3 days, 35 hunts
+    ten minutes shared, pace of the shared part, as in same_hunt.py: r +0.37, one-sided p 0.0484, strangers +0.02 with 95% below +0.36; 4 pairs, 2 days, 26 hunts
+    one hunt apart: r +0.16

@@ -1,0 +1,38 @@
+first later bin on early side 285
+line 1092 AMAR370.20240621T230124Z six lags in 16 kHz samples, channel order 12 13 14 23 24 34
+window half-width (samples) 32
+early  171.6661 -3.969 -0.188 -3.531 +3.781 +0.406 -3.375 az offset +5.04 rms 0.009 norm 0.987 rival 0.893
+early  172.6081 -3.969 -0.125 -3.562 +3.875 +0.406 -3.438 az offset +5.00 rms 0.009 norm 0.999 rival 0.852
+early  173.8311 -4.000 -0.281 -3.625 +3.688 +0.375 -3.344 az offset +4.66 rms 0.009 norm 0.988 rival 0.870
+early  174.7737 -4.000 -0.219 -3.531 +3.812 +0.469 -3.344 az offset +5.47 rms 0.009 norm 0.989 rival 0.916
+early n=4 offset +4.66..+5.47 median +5.02 max rms 0.009 norm 0.987..0.999 max rival 0.916
+  median lags -3.984 -0.203 -3.547 +3.797 +0.406 -3.359
+onset  255.7272 -3.250 -0.031 -4.094 +3.219 -0.812 -4.031 az offset -4.80 rms 0.009 norm 1.000 rival 0.757
+onset  255.7405 -3.125 +0.000 -4.156 +3.156 -0.875 -4.062 az offset -5.63 rms 0.038 norm 0.996 rival 0.789
+onset  257.7174 -3.219 +0.000 -4.094 +3.219 -0.844 -4.062 az offset -5.04 rms 0.009 norm 1.001 rival 0.941
+onset  257.7306 -3.344 -0.031 -4.250 +3.219 -0.719 -3.938 az offset -4.31 rms 0.072 norm 1.009 rival 0.747
+onset  259.4254 -3.219 +0.094 -4.062 +3.250 -0.750 -4.031 az offset -4.50 rms 0.035 norm 0.997 rival 0.771
+onset  259.4468 -3.375 -0.031 -4.156 +3.250 -0.844 -4.062 az offset -4.69 rms 0.027 norm 1.017 rival 0.875
+onset n=6 offset -5.63..-4.31 median -4.74 max rms 0.072 norm 0.996..1.017 max rival 0.941
+  median lags -3.234 -0.016 -4.125 +3.219 -0.828 -4.047
+later  288.2664 -4.062 -0.125 -3.562 +3.938 +0.469 -3.469 az offset +5.45 rms 0.009 norm 1.012 rival 0.561
+later  288.6196 -4.000 -0.062 -3.531 +3.906 +0.469 -3.438 az offset +5.43 rms 0.009 norm 1.001 rival 0.531
+later  288.9783 -4.062 -0.125 -3.531 +3.906 +0.500 -3.406 az offset +5.73 rms 0.009 norm 1.003 rival 0.620
+later  289.3337 -4.000 -0.094 -3.531 +3.906 +0.438 -3.438 az offset +5.31 rms 0.009 norm 1.001 rival 0.518
+later  289.6917 -4.031 -0.125 -3.562 +3.906 +0.469 -3.438 az offset +5.41 rms 0.000 norm 1.005 rival 0.653
+later n=5 offset +5.31..+5.73 median +5.43 max rms 0.009 norm 1.001..1.012 max rival 0.653
+  median lags -4.031 -0.125 -3.531 +3.906 +0.469 -3.438
+window half-width (samples) 24
+early n=4 offset +4.73..+5.54 median +4.96 max rms 0.009 norm 0.986..0.997 max rival 0.900
+  median lags -3.984 -0.203 -3.562 +3.797 +0.406 -3.344
+onset n=6 offset -5.81..-4.28 median -4.75 max rms 0.093 norm 0.998..1.015 max rival 0.978
+  median lags -3.250 -0.016 -4.125 +3.219 -0.828 -4.047
+later n=5 offset +5.25..+5.71 median +5.41 max rms 0.009 norm 0.999..1.014 max rival 0.660
+  median lags -4.031 -0.125 -3.531 +3.906 +0.469 -3.438
+window half-width (samples) 48
+early n=4 offset +4.72..+5.35 median +4.99 max rms 0.016 norm 0.987..1.001 max rival 0.912
+  median lags -3.984 -0.188 -3.547 +3.797 +0.406 -3.359
+onset n=6 offset -5.27..-4.36 median -4.62 max rms 0.052 norm 0.995..1.012 max rival 0.900
+  median lags -3.266 +0.000 -4.125 +3.219 -0.812 -4.031
+later n=5 offset +5.32..+5.73 median +5.45 max rms 0.013 norm 0.997..1.012 max rival 0.661
+  median lags -4.062 -0.094 -3.531 +3.906 +0.469 -3.438

@@ -1,0 +1,10 @@
+panel,day,slots,pairs,zero,one,available,ready_pairs,ready_clips,comparisons,distinct_days,query_unavailable,query_available,outsider_unavailable,outsider_available
+duration,all,3627,212,1841,1562,224,40,12,233,2,1630,141,1773,83
+duration,2005-02-01,948,89,948,0,0,0,0,0,0,272,0,676,0
+duration,2005-02-02,926,136,754,172,0,0,0,0,0,517,0,409,0
+duration,2005-02-03,1683,150,139,1390,154,24,10,198,1,841,106,688,48
+duration,2005-02-07,70,35,0,0,70,35,2,35,1,0,35,0,35
+unmixed,all,69,15,43,26,0,0,0,0,0,34,0,35,0
+unmixed,2005-02-01,14,7,14,0,0,0,0,0,0,7,0,7,0
+unmixed,2005-02-02,9,2,9,0,0,0,0,0,0,4,0,5,0
+unmixed,2005-02-03,46,15,20,26,0,0,0,0,0,23,0,23,0

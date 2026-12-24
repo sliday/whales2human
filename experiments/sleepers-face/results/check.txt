@@ -1,0 +1,2 @@
+companion: likeness 0.46, other matchings 0.62, p 0.9417
+compass over tags: one way 0.67, one axis 0.06, p 0.0421

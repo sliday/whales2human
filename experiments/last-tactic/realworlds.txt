@@ -1,0 +1,4 @@
+real buzzes, invented types, 2000 worlds each; the clean-dive condition is not applied
+types drawn from the covariates, log-odds push 0     excess  +0.0 points  p<=.05 0.0520  p<=.01 0.0105  MORE 0.0025  RESTATES 0.9050  INCONCLUSIVE 0.0925
+types drawn from the covariates, log-odds push 0.5   excess  +9.1 points  p<=.05 0.7395  p<=.01 0.4400  MORE 0.3305  RESTATES 0.1350  INCONCLUSIVE 0.5345
+types drawn from the covariates, log-odds push 0.75  excess +13.5 points  p<=.05 0.9620  p<=.01 0.8005  MORE 0.7500  RESTATES 0.0090  INCONCLUSIVE 0.2410

@@ -1,6 +1,7 @@
 """Is the shared depth only a matter of range? Asked for in review, written after the scores.
 
     python3 same_range.py                                     same-minute depths, from vertical-minutes.csv and heading-pairs.csv
+    python3 same_range.py season                              the same for 2017-2018, from season-minutes.csv and season-pairs.csv
     python3 same_range.py first                               the same for the exploratory season 2018-2019, from first-minutes.csv and first-pairs.csv
     python3 same_range.py write-first tracks.pkl [...]        makes those two tables
     python3 same_range.py tracks.pkl [tracks.pkl ...]         the same from tracks, and the strict forecast with both ranges in it
@@ -83,8 +84,8 @@ if __name__ == "__main__":
     np.seterr(all="ignore")
     if sys.argv[1:2] == ["write-first"]:
         write_first(vertical.load(sys.argv[2:]))
-    elif sys.argv[1:] == ["first"]:
-        vertical_tables.MINUTES, vertical_tables.PAIRS = (vertical_tables.HERE / f"first-{x}.csv" for x in ("minutes", "pairs"))
+    elif sys.argv[1:] in (["season"], ["first"]):
+        vertical_tables.MINUTES, vertical_tables.PAIRS = (vertical_tables.HERE / f"{sys.argv[1]}-{x}.csv" for x in ("minutes", "pairs"))
         report(vertical_tables.load())
     elif sys.argv[1:]:
         tracks = vertical.load(sys.argv[1:])

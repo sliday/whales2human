@@ -1,0 +1,67 @@
+1. ONE RULE CHANGED AT A TIME
+  as scored                                            UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.08 to +1.00, lower end on z -0.0841
+  error: one meeting left out at a time, not one day   GENERAL    average +0.91 (+0.73 to +0.97)  a new season +0.00 to +1.00, lower end on z +0.0011
+  weight: each step counts one, not each day           GENERAL    average +0.90 (+0.71 to +0.97)  a new season +0.01 to +0.99, lower end on z +0.0109
+  both                                                 GENERAL    average +0.91 (+0.74 to +0.97)  a new season +0.08 to +0.99, lower end on z +0.0829
+2. THE COMPARISON: under which of its two days a pair of steps is filed
+  first met (as scored)                                UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.08 to +1.00, lower end on z -0.0841   Gulf of Mexico +0.071 on 390 days
+  second met                                           UNDECIDED  average +0.90 (+0.69 to +0.97)  a new season -0.18 to +1.00, lower end on z -0.1863   Gulf of Mexico +0.049 on 357 days
+  earlier step                                         UNDECIDED  average +0.91 (+0.70 to +0.97)  a new season -0.22 to +1.00, lower end on z -0.2270   Gulf of Mexico +0.044 on 338 days
+  later step                                           UNDECIDED  average +0.91 (+0.72 to +0.97)  a new season -0.12 to +1.00, lower end on z -0.1181   Gulf of Mexico +0.045 on 394 days
+  whales sorted by tag number, first met               UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.09 to +1.00, lower end on z -0.0899   Gulf of Mexico +0.071 on 390 days
+  steps sorted by time, first met                      UNDECIDED  average +0.91 (+0.70 to +0.97)  a new season -0.22 to +1.00, lower end on z -0.2270   Gulf of Mexico +0.044 on 338 days
+3. THE 15 KM LIMIT on the error of an Azores position, both axes together
+  8 km                                                 UNDECIDED  average +0.90 (+0.67 to +0.97)  a new season -0.26 to +1.00, lower end on z -0.2643   Azores 2023 -0.44 on 4 days
+  10 km                                                GENERAL    average +0.91 (+0.74 to +0.97)  a new season +0.07 to +0.99, lower end on z +0.0749   Azores 2023 -0.34 on 4 days
+  12 km                                                UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.06 to +1.00, lower end on z -0.0631   Azores 2023 +0.07 on 4 days
+  13 km                                                UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.09 to +1.00, lower end on z -0.0912   Azores 2023 +0.23 on 3 days
+  14 km                                                UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.09 to +1.00, lower end on z -0.0940   Azores 2023 +0.05 on 4 days
+  15 km                                                UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.08 to +1.00, lower end on z -0.0841   Azores 2023 +0.16 on 4 days
+  16 km                                                UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.08 to +1.00, lower end on z -0.0801   Azores 2023 +0.16 on 4 days
+  17 km                                                UNDECIDED  average +0.90 (+0.70 to +0.97)  a new season -0.11 to +1.00, lower end on z -0.1114   Azores 2023 -0.11 on 4 days
+  18 km                                                UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.09 to +1.00, lower end on z -0.0892   Azores 2023 -0.11 on 4 days
+  20 km                                                UNDECIDED  average +0.85 (+0.46 to +0.97)  a new season -0.72 to +1.00, lower end on z -0.9132   Azores 2023 -0.34 on 5 days
+  25 km                                                UNDECIDED  average +0.90 (+0.66 to +0.97)  a new season -0.30 to +1.00, lower end on z -0.3051   Azores 2023 +0.16 on 4 days
+  none                                                 UNDECIDED  average +0.86 (+0.54 to +0.96)  a new season -0.55 to +1.00, lower end on z -0.6225   Azores 2023 +0.30 on 8 days
+4. ALL OF THEM TOGETHER: 2 clocks x 2 readings of 15 km x 4 filings x 2 weights x 2 units for the error = 64 readings
+  GENERAL 20, UNDECIDED 44, without the Azores GENERAL 64
+  average +0.84 to +0.92, lower end for a new season on z -0.982 to +0.248
+    15 km: each axis                 GENERAL 16  UNDECIDED 16
+    15 km: together                  GENERAL  4  UNDECIDED 28
+    Azores 2023 counts               GENERAL  3  UNDECIDED 29
+    Azores 2023 does not count       GENERAL 17  UNDECIDED 15
+    clock: higher tag number         GENERAL 13  UNDECIDED 19
+    clock: lower tag number          GENERAL  7  UNDECIDED 25
+    error by day                     GENERAL  7  UNDECIDED 25
+    error by meeting                 GENERAL 13  UNDECIDED 19
+    filing: earlier step             GENERAL  2  UNDECIDED 14
+    filing: first met                GENERAL  8  UNDECIDED  8
+    filing: later step               GENERAL  6  UNDECIDED 10
+    filing: second met               GENERAL  4  UNDECIDED 12
+    weight: day                      GENERAL  6  UNDECIDED 26
+    weight: step                     GENERAL 14  UNDECIDED 18
+5. HOW LONG A STEP IS: median (middle half)
+  Azores 2024              12.0 h  (12.0 to 12.0 h)
+  Bahamas 2009             15.4 h  (14.0 to 23.3 h)
+  Bahamas 2012             16.9 h  (13.6 to 20.2 h)
+  Bahamas 2013             14.3 h  (12.4 to 20.1 h)
+  Gulf of California 2007  10.4 h  (9.9 to 12.2 h)
+  Gulf of California 2008  11.0 h  (10.1 to 12.6 h)
+  Gulf of Mexico 2002      23.6 h  (12.9 to 24.8 h)
+  Gulf of Mexico 2003      12.9 h  (12.3 to 20.6 h)
+  Gulf of Mexico 2011      12.7 h  (11.1 to 15.8 h)
+  Gulf of Mexico 2013      10.4 h  (9.9 to 11.1 h)
+  the six new seasons together  12.1 h
+6. HOW MUCH OF THE AZORES GAP CAN BE ROUGH POSITIONS
+  the model's own error is 27% and 41% of the squared movement of the two whales
+  agreement +0.54; if all that error were independent and is taken out +0.83 (an upper bound)
+7. DO TWO BAHAMAS WHALES SHARE THE ERROR OF ONE SATELLITE PASS?
+  both ends within 5 minutes +0.981 (20 steps), the rest +0.934 (122 steps)
+  by the worst Argos class of the four positions: 0 +0.94 (128), 1 +0.97 (14)
+8. CLOCKS: the times of the archive read in another zone
+  Bahamas times are local (+5 h)                       UNDECIDED  average +0.90 (+0.70 to +0.97)  a new season -0.10 to +1.00, lower end on z -0.1023
+      Gulf of Mexico: average +0.849, comparison +0.071 on 390 days
+  Bahamas times are local (+4 h)                       UNDECIDED  average +0.90 (+0.70 to +0.97)  a new season -0.09 to +1.00, lower end on z -0.0896
+      Gulf of Mexico: average +0.849, comparison +0.071 on 390 days
+  SWSS times are local (+6 h)                          UNDECIDED  average +0.90 (+0.71 to +0.97)  a new season -0.08 to +1.00, lower end on z -0.0841
+      Gulf of Mexico: average +0.849, comparison +0.073 on 396 days

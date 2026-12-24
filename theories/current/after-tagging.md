@@ -21,14 +21,14 @@ Pressure of 13 tags on six dates (S06, Jacobs et al.). A departure is the start 
 | From 5 on | – | 4 | 0.46 | .008 |
 | From 6 on | – | 2 | 0.29 | .04 |
 
-The share of joint departures falls from 6 of 21 to 6 of 37. Shuffled within pairs, that difference is no larger than luck (p = .71).
+The share of joint departures falls from 6 of 21 to 6 of 37. Shuffled within pairs, that difference is no larger than luck (p = .72; .71 until 24 December, when [#2508](https://github.com/DenisSergeevitch/whales2human/pull/2508) made the shuffle repeatable).
 
 ## Attempts to turn it round
 
 - Together within 10 seconds: 5 against 0.1. Within 120 seconds: 6 against 1.6 (p = .012).
 - Surface at 5 or 25 m, slides of 20 or 60 minutes: p ≤ .003.
 - Without any one date p ≤ .031. The weakest is without 31 March 2015, which holds three of the six.
-- Minutes both are up beyond their two shares: +3.5 per joint hour in the first three hours, +3.4 after (p = .005). Here the excess does not fade as it did in T-1540.
+- Minutes both are up beyond their two shares: +3.5 per joint hour in the first three hours, +3.4 after (p = .002). Here the excess does not fade as it did in T-1540.
 - A second program sharing no code gives the same 6 and 6.
 
 ## Limits

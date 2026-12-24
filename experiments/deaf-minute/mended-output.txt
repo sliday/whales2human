@@ -1,0 +1,99 @@
+
+=== deaf_minute.py
+any whale: 18 rests
+   every second equal, last minute: 0 rests with a coda, by chance 3.21 (1 to 7), p 0.0237
+   every second equal, one to five minutes before: 2 rests with a coda, by chance 6.73 (3 to 11), p 0.0105
+   every second equal -> silence starts long before leaving
+   by listing, last minute: 0 rests with a coda, by chance 4.81 (2 to 8), p 0.0020
+   by listing, one to five minutes before: 2 rests with a coda, by chance 7.40 (4 to 11), p 0.0025
+   by listing -> silence starts long before leaving
+   no decision: median silence before leaving 7.5 min, by chance 5.3; median silence after coming up 7.3 min, by chance 5.3; longer before leaving in 10 of 18 rests
+   without sw061 (2 rests): 0 against 3.70, p 0.008, 1 against 5.93, p 0.004
+   without sw085 (2 rests): 0 against 4.51, p 0.002, 1 against 6.94, p 0.001
+   without sw090 (7 rests): 0 against 3.01, p 0.013, 2 against 4.77, p 0.049
+   without sw091 (2 rests): 0 against 4.31, p 0.003, 2 against 6.57, p 0.007
+   without sw100 (2 rests): 0 against 4.62, p 0.002, 2 against 6.90, p 0.005
+   without sw103 (1 rests): 0 against 4.81, p 0.001, 2 against 6.96, p 0.003
+   without sw106 (1 rests): 0 against 4.34, p 0.002, 2 against 6.55, p 0.010
+   without sw133 (1 rests): 0 against 4.72, p 0.002, 2 against 7.09, p 0.003
+another whale: 18 rests
+   every second equal, last minute: 0 rests with a coda, by chance 2.98 (0 to 6), p 0.0315
+   every second equal, one to five minutes before: 2 rests with a coda, by chance 6.52 (3 to 10), p 0.0115
+   every second equal -> silence starts long before leaving
+   by listing, last minute: 0 rests with a coda, by chance 4.43 (1 to 8), p 0.0022
+   by listing, one to five minutes before: 2 rests with a coda, by chance 6.97 (3 to 10), p 0.0062
+   by listing -> silence starts long before leaving   <- DECIDES
+   no decision: median silence before leaving 7.7 min, by chance 5.6; median silence after coming up 7.3 min, by chance 5.6; longer before leaving in 10 of 18 rests
+   without sw061 (2 rests): 0 against 3.35, p 0.017, 1 against 5.66, p 0.005
+   without sw085 (2 rests): 0 against 4.15, p 0.003, 1 against 6.58, p 0.001
+   without sw090 (7 rests): 0 against 2.69, p 0.026, 2 against 4.46, p 0.082
+   without sw091 (2 rests): 0 against 3.94, p 0.006, 2 against 6.18, p 0.014
+   without sw100 (2 rests): 0 against 4.25, p 0.003, 2 against 6.45, p 0.012
+   without sw103 (1 rests): 0 against 4.33, p 0.003, 2 against 6.56, p 0.010
+   without sw106 (1 rests): 0 against 3.93, p 0.005, 2 against 6.36, p 0.011
+   without sw133 (1 rests): 0 against 4.34, p 0.004, 2 against 6.66, p 0.008
+mended, tag, second and false depth: 14_114b 0 s 315 m, 14_119b 0 s 169 m, 15_078b 3525 s 67 m, 15_078b 3526 s 239 m, 15_090b 0 s 102 m, 16_103a 0 s 697 m, 16_133a 0 s 403 m, 16_134a 0 s 392 m, 16_134a 26122 s 2141 m, 16_134a 26123 s 54 m, 16_134a 26139 s 2145 m, 16_134a 26140 s 54 m
+rests with or without codas: 116, 35.0 h
+
+=== checks.py
+1. another whale's codas, listing clock, last minute | one to five minutes
+   before leaving:    0 against 4.37, p 0.0030 | 2 against 7.02, p 0.0065
+   after coming up:   3 against 4.38, p 0.3064 | 3 against 7.22, p 0.0142
+2. other shares listed above 0.5 m, 0.5-1 m, 1-2 m, deeper
+   [0.02, 0.5, 0.85, 0.96]: 0 against 4.40, p 0.0022 | 2 against 6.19, p 0.0162 -> silence starts long before leaving
+   [0.05, 0.5, 0.85, 0.96]: 0 against 4.51, p 0.0032 | 2 against 6.88, p 0.0052 -> silence starts long before leaving
+   [0.2, 0.5, 0.85, 0.96]: 0 against 4.12, p 0.0030 | 2 against 7.05, p 0.0040 -> silence starts long before leaving
+   [0.4, 0.6, 0.85, 0.96]: 0 against 3.68, p 0.0087 | 2 against 6.99, p 0.0060 -> silence starts long before leaving
+   [1, 1, 1, 1]: 0 against 3.01, p 0.0292 | 2 against 6.47, p 0.0145 -> silence starts long before leaving
+   090b listing 86% at the surface, as T-1487 counts: 0 against 4.15, p 0.0050 | 2 against 7.08, p 0.0037 -> silence starts long before leaving
+3. rest ends at the 10 m crossing
+   1 against 6.16, p 0.0037 | 2 against 8.24, p 0.0012 -> silence starts long before leaving
+4. one tag for each date (the one with most rests)
+   14 rests: 0 against 3.55, p 0.0087 | 2 against 5.54, p 0.0262 -> silence starts long before leaving
+5. windows before leaving, seconds
+   30 to 0: 0 against 3.75, p 0.0127
+   120 to 0: 0 against 5.55, p 0.0010
+   300 to 0: 2 against 8.02, p 0.0012
+   120 to 60: 0 against 4.23, p 0.0040
+   180 to 60: 0 against 5.32, p 0.0007
+   600 to 60: 14 against 12.82, p 0.9290
+   600 to 300: 14 against 10.49, p 0.9975
+6. does the last minute add anything while the exchange is alive? chance to leave by time since another whale's coda
+   up to 1 min :  0 departures in  107.4 min of rest, 0.00 for each 10 min
+   1 to 5 min  :  2 departures in  108.6 min of rest, 0.18 for each 10 min
+   5 to 10 min : 12 departures in   79.8 min of rest, 1.50 for each 10 min
+   over 10 min :  4 departures in  367.7 min of rest, 0.11 for each 10 min
+   within 5 min of a coda: 0 of 2 departures came in the first minute, which holds 50% of that time; p 0.253
+7. the wearer's own codas, and what a second tag lists
+   own codas, 13 rests: 0 against 2.80, p 0.0390 | 2 against 4.39, p 0.1060 -> only the last minute is short of codas
+8. tags: sw061b 2, sw085a 2, sw090a 3, sw090b 4, sw091a 2, sw100a 1, sw100b 1, sw103a 1, sw106b 1, sw133a 1
+9. is the pile of departures 5 to 10 min after the last coda a clock? the same count at the other end of the rest
+   rests with a coda last 18.2 min (median; 12.2 to 70.3)
+   last coda 5 to 10 min before leaving: 12 of 18 on 6 dates, by chance 5.46, one-sided p 0.0002
+   first coda 5 to 10 min after coming up: 8 of 18 on 3 dates, by chance 5.27, one-sided p 0.1047
+10. rests of the same tags without any listed coda: is the silence before leaving just an ordinary pause between dives?
+   41 rests, median 9.9 min (9.1 to 12.9); 51% last 5 to 10 min
+
+=== recount.py
+18 rests on 8 dates
+last minute: 0, by chance 4.43, exact p 0.0029
+one to five minutes before: 2, by chance 7.00, exact p 0.0050
+
+=== after_review.py
+1. rests of two tags of one date on one clock: start, end, last coda before leaving, min
+   sw090a 78.8 to 96.0, 7.4 | sw090b 74.1 to 95.9, 7.3
+   sw090a 208.9 to 355.1, 110.5 | sw090b 208.9 to 355.0, 110.5
+   sw090a 476.9 to 496.2, 7.1 | sw090b 472.4 to 496.2, 6.8
+2. rests in which a window is filled by every turn, or by none
+3. last minute | one to five minutes before
+   as scored, 18 rests: 0 against 4.43, p 0.0028 | 2 against 6.98, p 0.0053 -> silence starts long before leaving
+   one of each shared rest, first tag dropped, 15 rests: 0 against 3.69, p 0.0081 | 2 against 5.98, p 0.0156 -> silence starts long before leaving
+   one of each shared rest, second tag dropped, 15 rests: 0 against 3.66, p 0.0072 | 2 against 5.99, p 0.0144 -> silence starts long before leaving
+   without 134a, 18 rests: 0 against 4.42, p 0.0035 | 2 against 7.00, p 0.0051 -> silence starts long before leaving
+   without 134a, first tag dropped, 15 rests: 0 against 3.70, p 0.0073 | 2 against 6.00, p 0.0159 -> silence starts long before leaving
+   without 134a, second tag dropped, 15 rests: 0 against 3.64, p 0.0084 | 2 against 6.00, p 0.0153 -> silence starts long before leaving
+
+=== quiet_edges.py
+12 of 19 rests ended 5 to 10 min after the last coda: 12 of 18
+by listing: block slides freely 8.20 expected, p 0.0331; quiet first and last five minutes kept as they are 12.25, p 0.77 (9 rests certain, 2 impossible)
+every second equal: block slides freely 5.53 expected, p 0.0010; quiet first and last five minutes kept as they are 11.45, p 0.49 (7 rests certain, 2 impossible)

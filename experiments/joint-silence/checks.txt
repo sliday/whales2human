@@ -1,0 +1,6 @@
+1. without 0 pairs of the same intervals: +8.0 in 100 (-0.7 to +16.9), p 0.002, near ends 87 of 254 pairs, 66.7 expected, 26 days
+   132 pairs can be compared. Paces within 1%, 3%, 5%: 0 pairs, 0 with near ends, 3 pairs, 0 with near ends, 22 pairs, 3 with near ends
+2. both loud, from 18.7 dB: +6.6 in 100 (-4.0 to +17.0), p 0.047, near ends 33 of 113 pairs, 25.6 expected, 19 days
+2. both faint, to 18.7 dB: +8.2 in 100 (-8.2 to +25.3), p 0.118, near ends 17 of 41 pairs, 13.6 expected, 15 days
+3. ends 0 to 5 minutes apart to ends 5 to 10 minutes apart: 87 to 46, ratio 1.89, dealt 1.30, p 0.027
+4. one day left out: +5.5 without 20180707 to +10.0 without 20180917, largest p 0.039, lower end above 0 in 3 of 26

@@ -41,6 +41,14 @@ def verified(folder, table=None):
     return [path for name, path in paths.items() if name.endswith(".mat")]
 
 
+def worn(p, fs, least=1.0):
+    """First and last second of the dives: stretches deeper than 20 m that last `least` seconds or more, so that a sensor fault is no dive.
+    p: depth at its full rate fs. A fault lasts a few samples. least=0 takes any sample below 20 m."""
+    edge = np.flatnonzero(np.diff(np.r_[False, p > 20, False].astype(int))).reshape(-1, 2)
+    edge = edge[edge[:, 1] - edge[:, 0] >= least * fs]
+    return edge[0, 0] / fs, (edge[-1, 1] - 1) / fs
+
+
 def share(depth, unit="exchanges", column=0):
     """Share listed at each depth. column: 0 middle, 1 low, 2 high. Missing depth gives NaN."""
     depth = np.asarray(depth, float)

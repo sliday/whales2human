@@ -1,0 +1,2 @@
+255 pair-minutes, 90 pairs, 43 recordings, 13 station-days
+index +0.075978 (-0.12 to +0.50), p 0.3704

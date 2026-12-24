@@ -1,0 +1,17 @@
+S07 13 4 normalized env spectrum_exact equal [0.95 0.6  1.  ] counts [12.  5. 13.]
+min gain first vs rest omitting group [ 0.2     -0.06667]
+S07 reversal no support
+S07 donor no support
+S07 same_sign no support
+S04 20 1 normalized env spectrum_exact equal [1.  0.6 0.9] counts [20. 12. 18.]
+S04 reversal 4 1 normalized env spectrum_exact equal [1.   0.75 1.  ] counts [4. 3. 4.]
+S04 donor 19 1 spectrum_exact donor equal [0.89474 0.5    ] counts [17.   9.5]
+S04 same_sign 12 1 spectrum_exact same_sign equal [0.91667 0.36111] counts [11.       4.33333]
+Remote 93 12 normalized env spectrum_exact order_s04 equal [0.93393 0.33438 0.92635 0.26713] counts [89. 35. 85. 35.]
+min gain first vs rest omitting group [0.56315 0.      0.63651]
+Remote reversal 30 8 normalized env spectrum_exact order_s04 equal [0.8125  0.53947 0.85526 0.08882] counts [27. 12. 25.  5.]
+min gain first vs rest omitting group [ 0.16917 -0.07143  0.68421]
+Remote donor 85 8 spectrum_exact donor equal [0.90801 0.46048] counts [78.  36.6]
+min gain first vs rest omitting group [0.36862]
+Remote same_sign 78 7 spectrum_exact same_sign equal [0.8629  0.52029] counts [71.     36.6746]
+min gain first vs rest omitting group [0.23305]

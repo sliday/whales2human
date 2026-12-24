@@ -1,0 +1,24 @@
+
+F only, the frozen rule: 28 cases on the bad days (6 with a calf), 9 days
+  all days                                               -0.182  (-0.292 to -0.072)  p 0.0012  77 against 406, 220 days
+     by the limit of the plan: YES | two adults: calf 29 of 57 = 51%, no calf 239 of 347 = 69%
+  without the bad days                                   -0.154  (-0.268 to -0.039)  p 0.0086  71 against 384, 211 days
+     by the limit of the plan: YES | two adults: calf 27 of 52 = 52%, no calf 223 of 328 = 68%
+  without Feb 2010, Mar 2009 and 2015                    -0.255  (-0.420 to -0.090)  p 0.0025  37 against 283, 165 days
+     by the limit of the plan: YES | two adults: calf 9 of 24 = 38%, no calf 166 of 242 = 69%
+
+F, NNF, ESCF: 36 cases on the bad days (14 with a calf), 9 days
+  all days                                               -0.094  (-0.176 to -0.013)  p 0.0234  290 against 406, 267 days
+     by the limit of the plan: YES | two adults: calf 139 of 230 = 60%, no calf 239 of 347 = 69%
+  without the bad days                                   -0.080  (-0.165 to +0.006)  p 0.0679  276 against 384, 258 days
+     by the limit of the plan: NO | two adults: calf 133 of 219 = 61%, no calf 223 of 328 = 68%
+  without Feb 2010, Mar 2009 and 2015                    -0.104  (-0.206 to -0.003)  p 0.0441  215 against 283, 206 days
+     by the limit of the plan: YES | two adults: calf 104 of 172 = 60%, no calf 166 of 242 = 69%
+
+nine codes: 37 cases on the bad days (15 with a calf), 9 days
+  all days                                               -0.050  (-0.129 to +0.028)  p 0.2100  295 against 417, 268 days
+     by the limit of the plan: NO | two adults: calf 153 of 235 = 65%, no calf 244 of 353 = 69%
+  without the bad days                                   -0.033  (-0.115 to +0.049)  p 0.4264  280 against 395, 259 days
+     by the limit of the plan: NO | two adults: calf 146 of 223 = 65%, no calf 228 of 334 = 68%
+  without Feb 2010, Mar 2009 and 2015                    -0.044  (-0.141 to +0.054)  p 0.3803  219 against 294, 207 days
+     by the limit of the plan: NO | two adults: calf 117 of 176 = 66%, no calf 172 of 248 = 69%

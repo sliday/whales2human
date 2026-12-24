@@ -1,0 +1,112 @@
+1. IS THE NUMBER RULED BY A FEW LOUD DAYS? other ways to weigh, lengths two clicks apart or more
+   weight in the planned number (days): PALI 51% (13), CARIBBEAN 16% (42), FP 12% (5), SH 7% (21), REG 5% (40), GREECE 4% (19), PO 3% (11), RI 2% (8), SI 1% (8)
+   as planned                                                 +0.030  p 0.5626  days 167
+   as planned, values capped at 2                             +0.080  p 0.0869  days 167
+   as planned, values capped at 1                             +0.108  p 0.0091  days 167
+   values in units of each clan's own spread                  +0.125  p 0.0016  days 167
+      the Pacific                                             +0.112  p 0.0070  days 106
+      Caribbean and Greece                                    +0.171  p 0.0615  days 61
+      without the Regular clan                                +0.078  p 0.0936  days 127
+   values in units of each block's own spread                 +0.086  p 0.0192  days 167
+      without the Regular clan                                +0.090  p 0.0439  days 127
+   95% range over blocks, clan's own spread: +0.010 to +0.250
+3. THE REGULAR CLAN, the one clan with a link
+   two clicks apart or more                                   +0.226  p 0.0018  days 40
+   seven clans were looked at: p times 7 = 0.013
+   without GAL 1989-04-27 (68% of the link)                   +0.089  p 0.2032  days 39
+   without CHL_N 2000-04-09 (19% of the link)                 +0.210  p 0.0075  days 39
+   without CHL_N 2000-04-10 (19% of the link)                 +0.202  p 0.0081  days 39
+   without these three                                        -0.024  p 0.7293  days 37
+   Galapagos                                                  +0.180  p 0.0106  days 36
+   elsewhere                                                  +0.383  p 0.0441  days 4
+   inner clicks only                                          +0.154  p 0.0368  days 40
+   halves of a day                                            +0.257  p 0.0074  days 40
+   lengths one click apart                                    +0.500  p 0.0001  days 38
+   usual change of the mean last gap between days, ms (days with 10 calls): 4: 32 5: 23 6: 29 7: 18 8: 11 9: 8
+2. HOW OFTEN WOULD THE PLANNED RULE SAY YES, UNDECIDED, NO if a link is as strong in proportion in every block
+   true link 0: mean -0.000, 5% to 95% -0.079 to +0.085; YES 0%, UNDECIDED 4%, NO 96% ; clan's own spread, p <= .05: 3%
+   true link 0.3: mean +0.157, 5% to 95% +0.029 to +0.281; YES 19%, UNDECIDED 63%, NO 18% ; clan's own spread, p <= .05: 83%
+   true link 0.4: mean +0.201, 5% to 95% +0.087 to +0.338; YES 42%, UNDECIDED 53%, NO 5% ; clan's own spread, p <= .05: 97%
+   true link 0.5: mean +0.270, 5% to 95% +0.136 to +0.421; YES 64%, UNDECIDED 35%, NO 1% ; clan's own spread, p <= .05: 100%
+   true link 0.7: mean +0.369, 5% to 95% +0.241 to +0.510; YES 95%, UNDECIDED 5%, NO 0% ; clan's own spread, p <= .05: 100%
+4. LENGTHS ONE CLICK APART: how much do wrong counts make?
+   as marked                                                  +0.358  p 0.0001  days 174
+     PACIFIC                                                  +0.354  p 0.0004  days 106
+     CARIBBEAN                                                +0.284  p 0.0067  days 48
+     GREECE                                                   +0.581  p 0.0048  days 20
+     clan's own spread                                        +0.385  p 0.0001  days 174
+   no link, any          in 2.7% of calls: mean +0.039, highest of 60 +0.212
+   no link, any          in 4.8% of calls: mean +0.088, highest of 60 +0.221
+   no link, any          in 10.0% of calls: mean +0.139, highest of 60 +0.312
+   no link, any          in 20.0% of calls: mean +0.152, highest of 60 +0.267
+   no link, before       in 2.7% of calls: mean +0.054, highest of 60 +0.231
+   no link, before       in 4.8% of calls: mean +0.100, highest of 60 +0.257
+   no link, before       in 10.0% of calls: mean +0.176, highest of 60 +0.319
+   no link, before       in 20.0% of calls: mean +0.258, highest of 60 +0.370
+   no link, after        in 2.7% of calls: mean +0.006, highest of 60 +0.159
+   no link, after        in 4.8% of calls: mean +0.005, highest of 60 +0.168
+   no link, after        in 10.0% of calls: mean -0.018, highest of 60 +0.126
+   no link, after        in 20.0% of calls: mean -0.046, highest of 60 +0.054
+   no link, echo         in 2.7% of calls: mean +0.067, highest of 60 +0.203
+   no link, echo         in 4.8% of calls: mean +0.105, highest of 60 +0.244
+   no link, echo         in 10.0% of calls: mean +0.165, highest of 60 +0.316
+   no link, echo         in 20.0% of calls: mean +0.216, highest of 60 +0.326
+   no link, first missed in 2.7% of calls: mean +0.056, highest of 60 +0.267
+   no link, first missed in 4.8% of calls: mean +0.093, highest of 60 +0.270
+   no link, first missed in 10.0% of calls: mean +0.140, highest of 60 +0.337
+   no link, first missed in 20.0% of calls: mean +0.221, highest of 60 +0.408
+   no link, last missed  in 2.7% of calls: mean +0.029, highest of 60 +0.190
+   no link, last missed  in 4.8% of calls: mean +0.078, highest of 60 +0.293
+   no link, last missed  in 10.0% of calls: mean +0.131, highest of 60 +0.303
+   no link, last missed  in 20.0% of calls: mean +0.130, highest of 60 +0.270
+   no link, inner missed in 2.7% of calls: mean +0.040, highest of 60 +0.229
+   no link, inner missed in 4.8% of calls: mean +0.085, highest of 60 +0.268
+   no link, inner missed in 10.0% of calls: mean +0.144, highest of 60 +0.320
+   no link, inner missed in 20.0% of calls: mean +0.197, highest of 60 +0.345
+5. LENGTHS ONE CLICK APART WITHOUT CALLS THAT COULD BE MISCOUNTS
+   left out: a call that, with one inner click taken away or its first or last click taken away, equals a call of that day
+   with one click less, each gap within 10%. Then the same number of calls of each day and length left out at random.
+   14823 of 39188 calls are such
+   one click apart                                            +0.285  p 0.0010  days 129
+   two clicks apart or more                                   +0.059  p 0.3331  days 136
+   as many left out at random, 20 times: mean +0.363, +0.315 to +0.404
+6. SPEED, the comparison that did find a day
+   two clicks apart or more                                   +0.136  p 0.0008  days 167
+     PACIFIC                                                  +0.107  p 0.0159  days 106
+     CARIBBEAN                                                +0.252  p 0.0110  days 42
+     GREECE                                                   +0.257  p 0.1803  days 19
+     without Pacific REG GAL 14 1989-04-27 (39%)              +0.089  p 0.0243  days 166
+     clan's own spread                                        +0.173  p 0.0001  days 167
+     clan's own spread, without the Regular clan              +0.101  p 0.0236  days 127
+     one click apart                                          +0.318  p 0.0001  days 174
+7. HOW FAR APART IN CLICKS?
+   1 apart, as planned                                        +0.358  p 0.0005  days 174
+      clan's own spread                                       +0.385  p 0.0005  days 174
+      clan's own spread, without the Regular clan             +0.331  p 0.0005  days 136
+   2 apart, as planned                                        +0.140  p 0.1160  days 151
+      clan's own spread                                       +0.204  p 0.0025  days 151
+      clan's own spread, without the Regular clan             +0.149  p 0.0520  days 111
+   3 apart, as planned                                        -0.009  p 0.9260  days 135
+      clan's own spread                                       +0.053  p 0.4605  days 135
+      clan's own spread, without the Regular clan             +0.030  p 0.7540  days 100
+   4 or more apart, as planned                                -0.051  p 0.5495  days 107
+      clan's own spread                                       +0.095  p 0.1340  days 107
+      clan's own spread, without the Regular clan             +0.032  p 0.6965  days 76
+   no link, before in 4.8% of calls, all heaped on one day in five: one apart, mean +0.063, highest of 60 +0.261
+   no link, echo in 4.8% of calls, all heaped on one day in five: one apart, mean +0.051, highest of 60 +0.214
+   no link, first missed in 4.8% of calls, all heaped on one day in five: one apart, mean +0.052, highest of 60 +0.228
+   no link, inner missed in 4.8% of calls, all heaped on one day in five: one apart, mean +0.042, highest of 60 +0.215
+8. THE LATER WAY OF WEIGHING (clan's own spread) UNDER THE OTHER PLANNED RULES
+   without Pacific REG GAL 14 1989-04-27 (43%)                +0.076  p 0.0512  days 166
+   without block Pacific REG GAL 14 (48%)                     +0.073  p 0.0645  days 161
+   without the three days that add most                       +0.037  p 0.3848  days 164
+   inner clicks only, all                                     +0.123  p 0.0155  days 134
+   inner clicks only, without the Regular clan                +0.103  p 0.1336  days 94
+   true link 0: mean -0.002, 5% to 95% -0.062 to +0.065
+   true link 0.1: mean +0.035, 5% to 95% -0.026 to +0.105
+   true link 0.2: mean +0.077, 5% to 95% +0.000 to +0.159
+   true link 0.3: mean +0.118, 5% to 95% +0.030 to +0.201
+   true link 0.4: mean +0.176, 5% to 95% +0.098 to +0.270
+   no link, extra click before, 4.8% heaped: p <= .05 in 4.5%
+   no link, extra click echo, 4.8% heaped: p <= .05 in 13.5%
+   no link, extra click after, 4.8% heaped: p <= .05 in 16.5%

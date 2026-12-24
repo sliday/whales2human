@@ -15,7 +15,6 @@ Usage (inputs outside the checkout, stdlib only):
 """
 import argparse
 import csv
-import hashlib
 import os
 import random
 import sys
@@ -24,14 +23,13 @@ from pathlib import Path
 from statistics import mean, median
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import closing  # published opening rule + hash (unchanged)
+import closing  # published opening rule and input check
 
 QUALIFY = {"PALI", "SH", "RI"}  # >=15 matched on >=4 dates in #46
 
 
 def pacific_clan_calls(path):
-    if hashlib.sha256(path.read_bytes()).hexdigest() != closing.HASHES["pacific"]:
-        raise ValueError("Pacific SHA-256 mismatch")
+    closing.verify(closing.CSV_FILES["pacific"], path)
     out = []
     with path.open(encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):

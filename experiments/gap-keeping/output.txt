@@ -1,0 +1,26 @@
+3162 events, 949 ordered pairs, 446 listener tracks, 155 recordings, 35 station-days
+approach per km of gap, given own and neighbour's movement now: -0.0243 m/s per km (-0.0643 to +0.0261); place keeping within 1.5 h needs 0.1852
+decoy neighbours from other recordings, 200 rotations: -0.0046, sd 0.0563, 131 as high, p 0.6567
+each station-day left out: -0.0354 to -0.0045, 0 of 35 above 0; without ble20200626, ble20180910: -0.0061 (-0.0755 to +0.0432)
+station-days with 20 events or more, alone: 8 of 15 above 0
+forecast of each station-day from the others: squared error 2572.587 without the gap, 2575.432 with it, gain -0.111%
+2019-2020: -0.0236 (-0.0843 to +0.0307), 2056 events on 22 station-days
+2017-2018: +0.0156 (-0.0517 to +0.0991), 1106 events on 13 station-days
+ble: -0.0259 (-0.0671 to +0.0251), 3140 events on 31 station-days
+chb: too few, 12 events on 1 station-days
+sav: too few, 7 events on 2 station-days
+wil: too few, 3 events on 1 station-days
+gap above the median (1.718 km): towards 818, away 763; at or below: towards 861, away 720
+mean approach, m/s: narrowest third +0.0756, widest third +0.0199 (1054 events each)
+no_baseline: -0.0241 (-0.0649 to +0.0347), 3162 events on 35 station-days
+bearing_only: -0.0628 (-0.1455 to -0.0004), 3162 events on 35 station-days
+ahead_30s: -0.0169 (-0.0629 to +0.0382), 4144 events on 36 station-days
+ahead_30_to_90s: -0.0389 (-0.0875 to +0.0324), 2587 events on 30 station-days
+opposite_sides: -0.0026 (-0.0476 to +0.0569), 1059 events on 20 station-days
+before_the_cue: -0.0103 (-0.0508 to +0.0590), 3232 events on 35 station-days
+after_same_events_as_before: -0.0559 (-0.1161 to +0.0297), 1914 events on 24 station-days
+verdict: REFUTED
+both_seasons_60s: -0.0118 (-0.0534 to +0.0396), 3577 events on 35 station-days
+season_2017_2018_60s: +0.0367 (-0.0024 to +0.1561), 1521 events on 13 station-days
+2019-2020: bearing change and speed agree in sign in 2889 of 3607 window pairs, change is 0.885 times speed / range x 30 s
+2017-2018: bearing change and speed agree in sign in 1684 of 2046 window pairs, change is 1.715 times speed / range x 30 s

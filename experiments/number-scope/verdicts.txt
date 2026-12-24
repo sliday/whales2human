@@ -1,0 +1,53 @@
+ 1 pair_voice_check.py: one direction only / two voices / two voices / inconclusive, no contrast / one direction only | callers: same | conversation: same
+ 2 change_following.py: FAIL | callers: same | conversation: same
+ 3 recipient_latency.py: prints no verdict. Main figure: file 0.046205 and p 0.4388 | callers 0.047171 and p 0.8191 | conversation 0.047171 and p 0.8006
+ 4 recipient_latency.py: prints no verdict. Main figure: file 0.039539 and p 0.4418 | callers 0.035246 and p 0.8191 | conversation 0.035246 and p 0.8006
+ 5 count_direction.py: FAIL | callers: same | conversation: same
+ 6 floor_windows.py: no output on a changed table
+ 7 cross_transition.py: FAIL | callers: same | conversation: same
+ 8 count_order.py: failed | callers: same | conversation: same
+ 9 ending_following.py: INCONCLUSIVE | callers: same | conversation: same
+10 reciprocity.py: {'concordance': 'inconclusive', 'direct': 'failed', 'mirror' | callers: same | conversation: same
+11 listener_identity.py: IDENTITY ADDS NOTHING (fail) / other: report as stated by the frozen rule | callers: same | conversation: same
+12 fast_invites.py: FAIL | callers: same | conversation: same
+13 floor_holding.py: INCONCLUSIVE | callers: same | conversation: same
+14 heard_coda.py: H1 supported. Dates with at least five targets: 5. | callers: same | conversation: same
+15 heard_coda.py: H1 supported. Dates with at least five targets: 5. | callers: same | conversation: same
+16 interrupted_yields.py: FAIL | callers: same | conversation: same
+17 matched_repeats.py: FAIL | callers: same | conversation: same
+18 opener_invites.py: FAIL | callers: same | conversation: same
+19 opening_pause_invites.py: FAIL | callers: same | conversation: same
+20 quick_answer_quick_return.py: FAIL | callers: same | conversation: same
+21 rare_answers_rare.py: INCONCLUSIVE | callers: same | conversation: same
+22 rare_invites.py: FAIL | callers: same | conversation: same
+23 regular_invites.py: FAIL | callers: same | conversation: same
+24 regularity_following.py: FAIL | callers: same | conversation: same
+25 reply_gap_anchor.py: inconclusive / inconclusive / inconclusive | callers: same | conversation: same
+26 reply_gap_anchor.py: inconclusive / inconclusive / inconclusive | callers: same | conversation: same
+27 reply_peak.py: P1 supported, P2 fails | callers: same | conversation: same
+28 reply_peak.py: P1 supported, P2 fails | callers: same | conversation: same
+29 phase_response.py: not a candidate | callers: same | conversation: same
+30 phase_response.py: failed | callers: same | conversation: same
+31 phase_response.py: prints no verdict. Main figure: file -0.0200 [-0.0515, -0.0027] | callers -0.0131 [-0.0515, +0.0057] | conversation -0.0072 [-0.0515, +0.0139]
+32 phase_response.py: failed | callers: same | conversation: same
+33 speedup_invites.py: FAIL | callers: same | conversation: same
+34 trio_replies.py: prints no verdict. Main figure: file -0.105921 | callers -0.072509 | conversation -0.079985
+35 sync_buildup.py: decay | callers: same | conversation: same
+36 stereotyped_run.py: FAIL | callers: same | conversation: INCONCLUSIVE
+37 switch_contagion.py: FAIL | callers: same | conversation: same
+38 tempo_following.py: INCONCLUSIVE | callers: same | conversation: same
+39 long_coda_long_pause.py: FAIL | callers: same | conversation: same
+40 final_slowdown.py: FAIL | callers: same | conversation: same
+41 three_click_acceleration.py: prints no verdict. Main figure: file 0.0007501360050302108 | callers -0.0015041373360487609 | conversation -0.0016325897912036202
+42 personal_pause.py: failed the prespecified comparison | callers: same | conversation: same
+43 w01_listener_start.py: failed | callers: same | conversation: same
+commands with a verdict: 37, without: 5
+p values that change their side of .05:
+18 opener_invites.py | conversation: 0.6094 -> 0.0270 | sensitivity, baseline knows when the recording's marks began: 1429 cases, gain -0.00016 on 0/7 dates, coeffici
+35 sync_buildup.py | callers: 0.0688 -> 0.0401 | leaving out 2014-04-29: 37 exchanges, mean D -0.165, 15 positive / 22 not, sign-flip p 0.0688
+35 sync_buildup.py | callers: 0.0702 -> 0.0398 | leaving out 2015-03-19: 36 exchanges, mean D -0.160, 14 positive / 22 not, sign-flip p 0.0702
+35 sync_buildup.py | conversation: 0.0688 -> 0.0246 | leaving out 2014-04-29: 37 exchanges, mean D -0.165, 15 positive / 22 not, sign-flip p 0.0688
+35 sync_buildup.py | conversation: 0.0702 -> 0.0257 | leaving out 2015-03-19: 36 exchanges, mean D -0.160, 14 positive / 22 not, sign-flip p 0.0702
+36 stereotyped_run.py | conversation: 0.9700 -> 0.0400 | cue rotated within recording and caller: median gain -0.00038, 95th pct +0.00036; p = 0.9700
+38 tempo_following.py | callers: 0.0310 -> 0.4765 | cue rotated within recording and caller: median gain +0.00831, 95th pct +0.01230; p = 0.0310
+38 tempo_following.py | conversation: 0.0310 -> 0.5774 | cue rotated within recording and caller: median gain +0.00831, 95th pct +0.01230; p = 0.0310

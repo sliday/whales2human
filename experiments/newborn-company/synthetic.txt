@@ -1,0 +1,8 @@
+  no link: LESS 4.5% MORE 4.2% NOT AS IN F 43.8% UNDECIDED 47.5%   (sd of a stand-in 0.285)
+  no link, whales change more from year to year: LESS 4.8% MORE 5.2% NOT AS IN F 35.8% UNDECIDED 54.2%   (sd of a stand-in 0.342)
+  no link, days differ more: LESS 4.5% MORE 5.1% NOT AS IN F 53.8% UNDECIDED 36.6%   (sd of a stand-in 0.238)
+  company cut by 30%: LESS 30.0% MORE 0.1% NOT AS IN F 14.4% UNDECIDED 55.5%
+  company cut by 50%: LESS 61.1% NOT AS IN F 1.9% UNDECIDED 37.0%
+  company cut by 75%: LESS 90.0% NOT AS IN F 0.1% UNDECIDED 9.9%
+  ARTEFACT: no link, a lone mother counted twice as often: LESS 12.4% MORE 1.3% NOT AS IN F 30.2% UNDECIDED 56.1%
+  ARTEFACT: the same, half as strong: LESS 8.6% MORE 2.3% NOT AS IN F 38.9% UNDECIDED 50.2%

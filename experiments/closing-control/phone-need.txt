@@ -1,0 +1,36 @@
+
+F
+people, x2                         p <= .05 in  39/40, notices  39, full rule  34; on top [ 0  0 39  0]; median points [-1.9 -1.7  6.8 -2.1]; median silences 23 of 920; median gain +0.0071
+people, 2300 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [ 0  0 40  0]; median points [-1.9 -1.3  6.4 -2. ]; median silences 50 of 2302; median gain +0.0092
+people, 4600 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [ 0  0 40  0]; median points [-1.9 -1.2  6.3 -2.1]; median silences 107 of 4602; median gain +0.0094
+people, 9200 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [ 0  0 40  0]; median points [-1.8 -1.4  6.3 -2.1]; median silences 208 of 9201; median gain +0.0098
+people, 35636 from all speakers    p <= .05 in   1/1, notices   1, full rule   1; on top [0 0 1 0]; median points [-1.7 -1.1  5.7 -1.8]; median silences 775 of 35636; median gain +0.0087
+strangers, x2                      p <= .05 in   1/40, notices   1, full rule   0; on top [0 0 1 0]; median points [ 0.  -0.2  0.5 -0.4]; median silences 8 of 920; median gain -0.0024
+strangers, 2300 from all speakers  p <= .05 in   2/40, notices   2, full rule   1; on top [0 0 2 0]; median points [-0.2  0.   0.3 -0.3]; median silences 22 of 2305; median gain -0.0009
+strangers, 4600 from all speakers  p <= .05 in   4/40, notices   2, full rule   2; on top [2 0 2 0]; median points [ 0.1  0.1  0.1 -0.2]; median silences 42 of 4597; median gain -0.0005
+strangers, 9200 from all speakers  p <= .05 in   7/40, notices   7, full rule   2; on top [0 0 7 0]; median points [ 0.1 -0.   0.3 -0.3]; median silences 84 of 9198; median gain -0.0003
+strangers, 18845 from all speakers p <= .05 in   0/1, notices   0, full rule   0; on top [0 0 0 0]; median points [-0.   0.   0.2 -0.1]; median silences 178 of 18845; median gain -0.0002
+
+S
+people, x2                         p <= .05 in  35/40, notices  35, full rule  30; on top [17  7  0 11]; median points [ 3.6  1.9 -1.  -3.6]; median silences 23 of 920; median gain +0.0056
+people, 2300 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [13  4  0 23]; median points [ 3.6  2.2 -1.1 -3.1]; median silences 52 of 2302; median gain +0.0070
+people, 4600 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [13  1  0 26]; median points [ 3.3  2.5 -1.1 -3.1]; median silences 105 of 4602; median gain +0.0072
+people, 9200 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [10  0  0 30]; median points [ 3.3  2.4 -1.2 -3.1]; median silences 211 of 9201; median gain +0.0081
+people, 35636 from all speakers    p <= .05 in   1/1, notices   1, full rule   1; on top [0 0 0 1]; median points [ 3.   2.2 -0.9 -2.8]; median silences 775 of 35636; median gain +0.0068
+strangers, x2                      p <= .05 in   0/40, notices   0, full rule   0; on top [0 0 0 0]; median points [ 0.1 -0.1 -0.2 -0.3]; median silences 8 of 920; median gain -0.0024
+strangers, 2300 from all speakers  p <= .05 in   2/40, notices   2, full rule   1; on top [0 2 0 0]; median points [ 0.   0.4 -0.1 -0.1]; median silences 23 of 2305; median gain -0.0010
+strangers, 4600 from all speakers  p <= .05 in   2/40, notices   2, full rule   1; on top [1 1 0 0]; median points [ 0.1  0.1 -0.  -0.1]; median silences 44 of 4597; median gain -0.0006
+strangers, 9200 from all speakers  p <= .05 in   0/40, notices   0, full rule   0; on top [0 0 0 0]; median points [-0.   0.3 -0.1 -0.1]; median silences 86 of 9198; median gain -0.0002
+strangers, 18845 from all speakers p <= .05 in   0/1, notices   0, full rule   0; on top [0 0 0 0]; median points [-0.1  0.2  0.  -0.1]; median silences 178 of 18845; median gain -0.0001
+
+G
+people, x2                         p <= .05 in  35/40, notices  34, full rule  26; on top [34  1  0  0]; median points [13.6 -0.8 -0.5 -1.8]; median silences 23 of 920; median gain +0.0035
+people, 2300 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [40  0  0  0]; median points [12.7 -0.5 -0.5 -1.3]; median silences 52 of 2302; median gain +0.0050
+people, 4600 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [40  0  0  0]; median points [12.6 -0.3 -0.5 -1.3]; median silences 105 of 4602; median gain +0.0042
+people, 9200 from all speakers     p <= .05 in  40/40, notices  40, full rule  40; on top [40  0  0  0]; median points [12.7 -0.  -0.5 -1.3]; median silences 212 of 9201; median gain +0.0048
+people, 35636 from all speakers    p <= .05 in   1/1, notices   1, full rule   1; on top [1 0 0 0]; median points [13.3  0.  -0.5 -1.3]; median silences 775 of 35636; median gain +0.0049
+strangers, x2                      p <= .05 in   0/40, notices   0, full rule   0; on top [0 0 0 0]; median points [-0.3 -0.3  0.5 -0.3]; median silences 8 of 920; median gain -0.0011
+strangers, 2300 from all speakers  p <= .05 in   0/40, notices   0, full rule   0; on top [0 0 0 0]; median points [-0.3 -0.8  0.3 -0.1]; median silences 22 of 2305; median gain -0.0004
+strangers, 4600 from all speakers  p <= .05 in   1/40, notices   0, full rule   0; on top [0 0 1 0]; median points [-0.5 -0.4  0.2 -0.1]; median silences 44 of 4597; median gain -0.0004
+strangers, 9200 from all speakers  p <= .05 in   2/40, notices   0, full rule   0; on top [0 0 2 0]; median points [-0.5 -0.   0.2 -0.2]; median silences 85 of 9198; median gain -0.0001
+strangers, 18845 from all speakers p <= .05 in   0/1, notices   0, full rule   0; on top [0 0 0 0]; median points [-0.3 -0.2  0.1 -0. ]; median silences 178 of 18845; median gain -0.0002

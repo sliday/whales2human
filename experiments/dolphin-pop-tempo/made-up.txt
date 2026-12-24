@@ -1,0 +1,15 @@
+made-up tables: 1000 of each kind, 21 trains, 96 pairs of intervals
+kind | FOLLOW | NOT SHOWN | UNDECIDED | median r as published | median following
+strangers, one for one | 0.0% | 86.2% | 13.8% | +0.85 | +0.21
+strangers, same count only | 0.0% | 92.3% | 7.7% | +0.70 | +0.12
+strangers with a livelier style than when alone | 0.0% | 88.6% | 11.4% | +0.76 | +0.20
+male 2 takes 30% of the changes | 8.2% | 50.1% | 41.7% | +0.97 | +0.44
+male 2 takes 50% of the changes | 46.8% | 13.1% | 40.1% | +0.98 | +0.62
+male 2 takes 60% of the changes | 65.9% | 6.9% | 27.2% | +0.98 | +0.69
+male 2 takes 70% of the changes | 82.9% | 2.6% | 14.5% | +0.99 | +0.77
+male 2 takes 85% of the changes | 95.6% | 0.3% | 4.1% | +0.99 | +0.89
+one fast male counted as two | 90.0% | 0.1% | 9.9% | +0.98 | +0.89
+bearings, one animal, still: 5.4% of trains pass, at least 70% of trains pass in 0.0% of tables
+bearings, one animal, moving 1 degree a pop: 0.1% of trains pass, at least 70% of trains pass in 0.0% of tables
+bearings, two animals 4.4 degrees apart: 91.2% of trains pass, at least 70% of trains pass in 100.0% of tables
+bearings, two animals 2.5 degrees apart: 58.1% of trains pass, at least 70% of trains pass in 19.2% of tables

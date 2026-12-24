@@ -1,0 +1,10 @@
+days 14, callers 56, calls 3080, next calls within 10 s: 2558
+front broken  :  17 pairs on  6 days, one click missing 17 | short first 8 of 17 (47%), p 1.0000
+front ornament:  56 pairs on 11 days, one click missing 45 | short first 32 of 56 (57%), p 0.2443
+front unclear :  18 pairs on  6 days, one click missing 16 | short first 8 of 18 (44%), p 0.8764
+back  broken  :  10 pairs on  4 days, one click missing 7 | short first 6 of 10 (60%), p 0.5027
+back  ornament:  14 pairs on  8 days, one click missing 10 | short first 5 of 14 (36%), p 0.5057
+back  unclear :  14 pairs on  5 days, one click missing 13 | short first 9 of 14 (64%), p 1.0000
+both  broken  :   6 pairs on  3 days, one click missing 6 | short first 3 of 6 (50%), p 1.0000
+both  ornament:   8 pairs on  5 days, one click missing 6 | short first 3 of 8 (38%), p 0.9358
+both  unclear :  18 pairs on  5 days, one click missing 18 | short first 8 of 18 (44%), p 0.6255

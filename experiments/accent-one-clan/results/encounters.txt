@@ -1,0 +1,19 @@
+1. Days of one encounter as one date
+   dates: 15 2, 16 3, 4 3, 5 2, K 5, P 2, X 2
+   as planned, 21 dates                                    r +0.51  p 0.0286  (7 groups, 5040 orders)
+   two pairs of days joined, 19 dates                      r +0.59  p 0.0250  (7 groups, 5040 orders)
+2. Other deals of the dates into halves, random starts 1 to 20
+   p 0.0286 to 0.0286. Place of the true order among the 144 that keep the sets: 144 to 144, by start: 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144 144
+   without 15  p 0.064 to 0.067, below .05 in 0 of 20
+   without 16  p 0.064 to 0.067, below .05 in 0 of 20
+   without 4   p 0.049 to 0.050, below .05 in 1 of 20
+   without 5   p 0.062 to 0.067, below .05 in 0 of 20
+   without K   p 0.050 to 0.050, below .05 in 0 of 20
+   without P   p 0.050 to 0.050, below .05 in 0 of 20
+   without X   p 0.047 to 0.050, below .05 in 2 of 20
+3. T-1709 with EC1 as one group, with and without family A
+   EC1 of ten families                                     r +0.75  p 0.0024  (9 groups, 5000 random orders)
+   EC1 without A                                           r +0.79  p 0.0024  (9 groups, 5000 random orders)
+4. How often two or more of six dates lie between, if each does so alone at this rate
+   two tempos, rate of the known days, 2 of 21: 0.105
+   one even spread from -1.5 to +2: 0.548

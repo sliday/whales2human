@@ -105,6 +105,8 @@ Deep (`>= 100 m`) excluding `sw091a` is `96.2%` vs `97.0%` (`p = 0.76`). In fine
 - **Duration by exact `codatype` and depth:** Unadjusted duration across `1,398` focal codas differs strongly (`p = 1.075e-13`), largely from shallow `1+1+3` vs deep `5R1` mix. Within `1+1+3` overall (`n = 813`), `1.1412 s` vs `1.1399 s` (`p = 0.199`; shallow `< 25 m`: `1.1417 s` vs `1.1509 s`, `p = 0.980`), while deep `1+1+3` (`>= 25 m`) shows `1.1360 s` vs `1.0908 s` (`p = 0.0275`). Deep `5R1` shows `0.3284 s` vs `0.3245 s` (`-3.9 ms`, `p = 0.00323`; all `5R1` `p = 0.0045`), and `5R3` shows `p = 0.340` (`deep p = 0.519`).
 - **Next recorded non-focal coda within `5 s`:** Across `1,398` focal calls, `807` have a subsequent non-focal coda within `5 s` (`335` begin before the focal coda ends, including overlaps). Neither onset-based nor strictly post-offset incidence differs by `URN` within depth strata (post-offset shallow `p = 0.852`, deep `p = 0.493`).
 
+*Later (24 December 2026):* [T-2495](ship-noise-classifier.md) checked the published classifier of these marks. It does a little better than with marks moved along the recording, and no longer once they are moved only between bouts of like depth and vertical speed.
+
 ## 3. Simultaneous two-tag `URN` audit across 3 dates: `BOTH_1` vs distinct calls
 
 Aligning simultaneous Dominica paired tags (`sw119a/b`, `sw078a/c`, `sw090a/b`, `sw091a/b`, co-present at closely matched `S06` depths, e.g. `1-3 m` vertical gap during `sw091a/b` bout 13) via acoustic shared-coda offsets (`#295`) yields `101` nearest-neighbor focal pairs across `3` dates (`sw119`, `sw090`, `sw091`) within `<= 15 s` (mapping to `85` unique Tag-B rows). Exact `<= 2 ms` ICI matching separates two distinct groups:

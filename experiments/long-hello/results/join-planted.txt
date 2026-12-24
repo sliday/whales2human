@@ -1,0 +1,5 @@
+126 exchanges after a silence of 60 s, 40 begin with 7 clicks or more; another whale calls within 60 s in 71%, after 11 s in the median; 8 dates have both kinds in one place
+another whale joins in 1 of the time after a long first call: found in 4%
+another whale joins in 0.7 of the time after a long first call: found in 15%
+another whale joins in 0.5 of the time after a long first call: found in 37%
+another whale joins in 0.35 of the time after a long first call: found in 69%

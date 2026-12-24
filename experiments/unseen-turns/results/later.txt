@@ -1,0 +1,26 @@
+A what the published test keeps of turns that all whales make together, by how long a turn lasts
+    30 s: keeps -0.030, turning as fitted 0.199 gives -0.0060, upper limit 0.677 gives -0.0204
+    60 s: keeps 0.029, turning as fitted 0.093 gives +0.0027, upper limit 0.293 gives +0.0085
+   120 s: keeps 0.068, turning as fitted 0.070 gives +0.0048, upper limit 0.230 gives +0.0157
+   300 s: keeps 0.062, turning as fitted 0.083 gives +0.0051, upper limit 0.275 gives +0.0171
+   600 s: keeps 0.041, turning as fitted 0.123 gives +0.0051, upper limit 0.312 gives +0.0128
+  published upper limit +0.0133
+B shared part of the lasting course, other cuts
+  neighbour on the same side, cosine above 0.5 neighbour +0.258 (+0.148 to +0.383)  itself +0.331 (+0.245 to +0.437)  ratio +0.78 (+0.52 to +1.02)  14401 rows, 27 units
+  neighbour on the other side, cosine below -0.5 neighbour +0.469 (+0.307 to +0.922)  itself +0.495 (+0.352 to +0.753)  ratio +0.95 (+0.85 to +1.30)  2824 rows, 9 units
+  two minutes later or less                  neighbour +0.275 (+0.163 to +0.395)  itself +0.431 (+0.269 to +0.574)  ratio +0.64 (+0.42 to +0.90)  11912 rows, 29 units
+  more than two minutes later                neighbour +0.341 (+0.231 to +0.478)  itself +0.393 (+0.255 to +0.511)  ratio +0.87 (+0.64 to +1.18)  10282 rows, 26 units
+  all rows weigh the same                    neighbour +0.263 (+0.176 to +0.410)  itself +0.313 (+0.232 to +0.519)  ratio +0.84 (+0.59 to +1.08)  22194 rows, 30 units
+  weights from the listed errors (T-1254)    neighbour +0.266 (+0.174 to +0.420)  itself +0.318 (+0.231 to +0.517)  ratio +0.83 (+0.56 to +1.09)  22194 rows, 30 units
+  heaviest encounters: ble20200606 neighbour +0.19, itself +0.46, weight 31%; ble20200703 neighbour +0.30, itself +0.29, weight 23%; ble20180908 neighbour +0.53, itself +0.63, weight 18%; ble20200625 neighbour +0.32, itself +0.29, weight 9%; ble20181004 neighbour +0.60, itself +0.80, weight 5%; ble20200503 neighbour -0.03, itself +0.12, weight 4%; sav20200817 neighbour +0.12, itself +0.10, weight 3%; ble20200414 neighbour +0.19, itself +0.12, weight 3%
+  of 30 encounters the neighbour's part is above 0 in 20
+C the scatter in a two-minute mean, and the best correlation a perfect forecast of the lasting course could reach
+  2017-2018: variance of the mean 0.89, lasting 0.40, so at most r = 0.67
+  2019-2020: variance of the mean 0.48, lasting 0.21, so at most r = 0.66
+D the sharper test with less scatter, 80% and 50% of turns copied, turns as fitted, 100 runs
+  scatter variance x 1.00, 80% copied: +0.0094, sd 0.0084, seen 28%; for 80% at this scatter about 6 times these recordings
+  scatter variance x 1.00, 50% copied: +0.0095, sd 0.0085, seen 30%; for 80% at this scatter about 6 times these recordings
+  scatter variance x 0.25, 80% copied: +0.0104, sd 0.0036, seen 88%; for 80% at this scatter about 1 times these recordings
+  scatter variance x 0.25, 50% copied: +0.0087, sd 0.0030, seen 73%; for 80% at this scatter about 1 times these recordings
+  scatter variance x 0.10, 80% copied: +0.0109, sd 0.0029, seen 100%; for 80% at this scatter about 1 times these recordings
+  scatter variance x 0.10, 50% copied: +0.0096, sd 0.0026, seen 97%; for 80% at this scatter about 1 times these recordings

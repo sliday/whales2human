@@ -1,0 +1,22 @@
+richer state, with the buzz before                         last buzzes 172  B  112  expected   83.6  excess +16.5 points  lowest without one +15.4  positive 16/20  p 0.000552
+only buzzes with the whale already rising                  last buzzes 122  B   90  expected   73.5  excess +13.6 points  lowest without one +11.7  positive 16/20  p 0.001501
+
+the same score for earlier buzzes, later ones removed
+the last                                                   last buzzes 172  B  112  expected   87.4  excess +14.3 points  lowest without one +13.3  positive 14/20  p 0.001108
+1 buzzes before the last                                   last buzzes 162  B   71  expected   70.5  excess  +0.3 points  lowest without one  -1.3  positive 9/20  p 0.461578
+2 buzzes before the last                                   last buzzes 158  B   70  expected   63.1  excess  +4.3 points  lowest without one  +3.4  positive 13/20  p 0.072467
+3 buzzes before the last                                   last buzzes 167  B   59  expected   67.7  excess  -5.2 points  lowest without one  -6.9  positive 8/20  p 0.830596
+4 buzzes before the last                                   last buzzes 157  B   70  expected   67.5  excess  +1.6 points  lowest without one  +0.0  positive 11/20  p 0.380501
+
+ramp-up and speed apart, every complete buzz
+ramp-up, the other one known too                           last buzzes 225  B  150  expected  122.1  excess +12.4 points  lowest without one +10.9  positive 16/20  p 0.000689
+ramp-up, state after the buzz known too                    last buzzes 225  B  150  expected  124.7  excess +11.2 points  lowest without one +10.0  positive 13/20  p 0.002628
+speed, the other one known too                             last buzzes 225  B  135  expected  122.9  excess  +5.4 points  lowest without one  +3.8  positive 14/20  p 0.036232
+speed, state after the buzz known too                      last buzzes 225  B  135  expected  136.6  excess  -0.7 points  lowest without one  -2.2  positive 10/20  p 0.569636
+
+last typed buzz against the typed buzz just before it, same dive
+pairs 125: A then B 42, B then A 16, same 67
+
+Project CETI 2024 tags, ramp-up only, known before the buzz: tag and order in the dive
+buzzes 336, dives 24, last buzzes with a ramp-up 24, median ramp-up 2.40 s (2014-18: 1.95 s)
+ramp-up above the 2024 median                              last buzzes  24  B   15  expected   12.0  excess +12.7 points  lowest without one  +7.7  positive 9/13  p 0.084473

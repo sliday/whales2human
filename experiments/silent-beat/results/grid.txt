@@ -1,0 +1,33 @@
+from the last click: 3553 pauses, mean cosine +0.001 (error 0.012), one-sided p 0.484
+   any fixed place on the beat: length of the mean 0.009, whales turned at random 0.015, p 0.783
+from the click before it: 3004 pauses, mean cosine +0.037 (error 0.015), one-sided p 0.009
+   any fixed place on the beat: length of the mean 0.041, whales turned at random 0.018, p 0.018
+   3.5 to 4.5 gaps: 131 pauses, on the beat (within a quarter) 47%
+   4.5 to 5.5 gaps: 281 pauses, on the beat (within a quarter) 50%
+   5.5 to 6.5 gaps: 509 pauses, on the beat (within a quarter) 52%
+   6.5 to 7.5 gaps: 617 pauses, on the beat (within a quarter) 50%
+   7.5 to 8.5 gaps: 616 pauses, on the beat (within a quarter) 49%
+   8.5 to 9.5 gaps: 652 pauses, on the beat (within a quarter) 50%
+   9.5 to 10.5 gaps: 747 pauses, on the beat (within a quarter) 48%
+the beat of the click before the last one, apart:
+   last click late by 5 to 15%: 1694 pauses, +0.036 (error 0.020), p 0.037
+   late by 15 to 30%: 917 pauses, +0.034 (error 0.025), p 0.082
+   late by more than 30%: 393 pauses, +0.048 (error 0.036), p 0.093
+   on time, within 5%: 2043 pauses, +0.056 (error 0.024), p 0.005
+   early by more than 5%: 637 pauses, +0.015 (error 0.028), p 0.306
+   late, pauses of 3.5 to 7: 872 pauses, +0.077 (error 0.028), p 0.003
+   late, pauses of 7 to 10.5: 2132 pauses, +0.015 (error 0.015), p 0.174
+   late, every other tag: 1529 pauses, +0.061 (error 0.021), p 0.001
+   late, the other tags: 1475 pauses, +0.012 (error 0.022), p 0.292
+   late, ?: 745 pauses, +0.023 (error 0.028), p 0.217
+   late, Azores: 1054 pauses, +0.010 (error 0.026), p 0.363
+   late, Dominica: 679 pauses, +0.074 (error 0.038), p 0.021
+   late, GoM: 232 pauses, +0.042 (error 0.043), p 0.178
+   late, Norway: 143 pauses, -0.007 (error 0.042), p 0.553
+   against the same lengths blurred by up to a fifth: +0.031, blurred -0.000 (97.5% +0.028)
+both beats on the same pauses, after a late click:
+   pauses of 2.5 to 3.5 gaps, 301: from the last click -0.022 (p 0.697), from the one before +0.199 (p 0.000)
+   pauses of 3.5 to 5.5 gaps, 412: from the last click -0.026 (p 0.771), from the one before -0.095 (p 0.992)
+   pauses of 5.5 to 7.5 gaps, 1126: from the last click +0.020 (p 0.129), from the one before +0.004 (p 0.418)
+   pauses of 7.5 to 10.5 gaps, 2015: from the last click -0.012 (p 0.757), from the one before -0.011 (p 0.728)
+   pauses of 3.5 to 10.5 gaps, 3553: from the last click -0.004 (p 0.618), from the one before -0.015 (p 0.884)

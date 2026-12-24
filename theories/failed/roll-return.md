@@ -17,6 +17,8 @@ extra predictor can cost this much on these reused dates.
 · [Shuffle plan](../../experiments/roll-return-review.md).
 The test before the sounds is unusual and remains unexplained.
 
+A [follow-up comparing Euler and body-axis returning roll](../../experiments/precall-roll-frame/README.md) found that the earlier Euler association missed its recurrence gate. The axial contrast changed sign under group omission.
+
 ## What did we try to predict?
 
 A tagged whale can roll one way and partway back, leaving a small

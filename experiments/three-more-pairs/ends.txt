@@ -1,0 +1,19 @@
+1 pairs of hunts begun 3 to 15 min apart. Age of the listener's hunt when the companion stops, for the companion's shortest and longest hunt
+   listener 106a hunt 2: 22.1 to 27.8 min, its own hunts last 41.7 to 50.7 -> always a case
+   listener 106a hunt 3: 34.2 to 39.9 min, its own hunts last 41.7 to 50.7 -> always a case
+   listener 106b hunt 1: 49.5 to 58.5 min, its own hunts last 29.9 to 35.5 -> never a case
+   listener 106b hunt 2: 37.4 to 46.4 min, its own hunts last 29.9 to 35.5 -> never a case
+   listener 114a hunt 2: 49.3 to 62.6 min, its own hunts last 34.2 to 39.8 -> never a case
+   listener 114b hunt 2: 23.3 to 28.9 min, its own hunts last 38.4 to 51.7 -> always a case
+   listener 100a hunt 2: 13.3 to 23.8 min, its own hunts last 31.5 to 36.9 -> always a case
+   listener 100a hunt 3: 13.9 to 24.3 min, its own hunts last 31.5 to 36.9 -> always a case
+   listener 100b hunt 2: 43.6 to 49.0 min, its own hunts last 25.5 to 36.0 -> never a case
+   listener 100b hunt 3: 43.1 to 48.5 min, its own hunts last 25.5 to 36.0 -> never a case
+2 all orders of the companion's hunts, the listener's as they were
+   106b: 5040 of 5040 orders leave the cases and the score as they are
+   114a: 720 of 720 orders leave the cases and the score as they are
+   100b: 5040 of 5040 orders leave the cases and the score as they are
+3 all orders of the listeners' hunts, with and without their first hunts
+   all hunts                      -2.57 min, 16128 of 432000 orders as low, 0.0373
+   without the first of 100a      -1.68 min, 13824 of 144000 orders as low, 0.0960
+   without the three first hunts  -1.47 min, 768 of 5760 orders as low, 0.1333

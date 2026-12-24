@@ -1,8 +1,8 @@
 == neighbours
-one hunt earlier           cases 122  latest alone +0.270  this one alone +0.100  latest minus this +0.169 (+0.02 to +0.39)  together: latest +0.289, this -0.035
-next hunt, not yet begun   cases  90  latest alone -0.009  this one alone +0.471  latest minus this -0.480 (-0.80 to -0.08)  together: latest -0.194, this +0.528
-  left 0-15 min later      cases  47  latest alone -0.168  this one alone +0.437  latest minus this -0.606 (-1.14 to -0.12)  together: latest -0.442, this +0.584
-  left over 15 min later   cases  50  latest alone +0.193  this one alone +0.357  latest minus this -0.164 (-0.68 to +0.24)  together: latest +0.074, this +0.337
+one hunt earlier           cases 122  latest alone +0.270  this one alone +0.100  latest minus this +0.169 (+0.01 to +0.43)  together: latest +0.289, this -0.035
+next hunt, not yet begun   cases  90  latest alone -0.009  this one alone +0.471  latest minus this -0.480 (-0.84 to -0.03)  together: latest -0.194, this +0.528
+  left 0-15 min later      cases  47  latest alone -0.168  this one alone +0.437  latest minus this -0.606 (-1.16 to -0.09)  together: latest -0.442, this +0.584
+  left over 15 min later   cases  50  latest alone +0.193  this one alone +0.357  latest minus this -0.164 (-0.69 to +0.29)  together: latest +0.074, this +0.337
 the 90 cases with a next hunt: rotated mean -0.008, latest p1 0.4926, next p1 0.0002 (against the same rotations)
   without 2002-09-11: latest -0.108, next +0.496
   without 2010-08-10: latest -0.118, next +0.468

@@ -1,0 +1,99 @@
+{
+  "task_id": "T48",
+  "task_name": "mde_odba_5s",
+  "verdict": "POWER_BOUND",
+  "n_dev": 427,
+  "mde_80_g": 0.0295,
+  "power_curve": [
+    {
+      "delta_g": 0.005,
+      "n_trials": 40,
+      "n_pass": 2,
+      "power": 0.05,
+      "mean_gain": -0.001232,
+      "mean_rel_pct": -0.878,
+      "g1_pass": 7,
+      "g2_pass": 28,
+      "g123_pass": 2
+    },
+    {
+      "delta_g": 0.01,
+      "n_trials": 40,
+      "n_pass": 3,
+      "power": 0.075,
+      "mean_gain": 0.000363,
+      "mean_rel_pct": 0.184,
+      "g1_pass": 11,
+      "g2_pass": 39,
+      "g123_pass": 6
+    },
+    {
+      "delta_g": 0.02,
+      "n_trials": 40,
+      "n_pass": 13,
+      "power": 0.325,
+      "mean_gain": 0.006651,
+      "mean_rel_pct": 4.428,
+      "g1_pass": 27,
+      "g2_pass": 40,
+      "g123_pass": 15
+    },
+    {
+      "delta_g": 0.03,
+      "n_trials": 40,
+      "n_pass": 33,
+      "power": 0.825,
+      "mean_gain": 0.016108,
+      "mean_rel_pct": 10.464,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g123_pass": 34
+    },
+    {
+      "delta_g": 0.04,
+      "n_trials": 40,
+      "n_pass": 39,
+      "power": 0.975,
+      "mean_gain": 0.027907,
+      "mean_rel_pct": 17.227,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g123_pass": 39
+    },
+    {
+      "delta_g": 0.05,
+      "n_trials": 40,
+      "n_pass": 40,
+      "power": 1.0,
+      "mean_gain": 0.041467,
+      "mean_rel_pct": 23.995,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g123_pass": 40
+    },
+    {
+      "delta_g": 0.075,
+      "n_trials": 40,
+      "n_pass": 40,
+      "power": 1.0,
+      "mean_gain": 0.080558,
+      "mean_rel_pct": 38.812,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g123_pass": 40
+    },
+    {
+      "delta_g": 0.1,
+      "n_trials": 40,
+      "n_pass": 40,
+      "power": 1.0,
+      "mean_gain": 0.124081,
+      "mean_rel_pct": 49.894,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g123_pass": 40
+    }
+  ],
+  "p_rot": null,
+  "dev_gain": null
+}

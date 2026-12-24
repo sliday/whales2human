@@ -1,0 +1,8 @@
+tilt within 10 degrees, depth within 50 m, place within 1: belly up against back up -1.4% (-3.8 to +1.0), 21 tags, 939 windows, longer on 8, two-sided p 0.272
+tilt within 10 degrees, depth within 50 m, place within 1: on a side against back up -2.0% (-2.9 to -1.0), 22 tags, 1398 windows, longer on 4, two-sided p 0.000
+tilt within 10 degrees, depth within 50 m, place within 0.15: belly up against back up -3.0% (-6.1 to -0.2), 18 tags, 591 windows, longer on 7, two-sided p 0.070
+tilt within 10 degrees, depth within 50 m, place within 0.15: on a side against back up -2.6% (-3.8 to -1.4), 22 tags, 1205 windows, longer on 4, two-sided p 0.000
+tilt within 5 degrees, depth within 30 m, place within 1: belly up against back up -0.7% (-4.0 to +2.4), 16 tags, 501 windows, longer on 7, two-sided p 0.674
+tilt within 5 degrees, depth within 30 m, place within 1: on a side against back up -2.2% (-3.2 to -1.2), 22 tags, 1086 windows, longer on 4, two-sided p 0.001
+tilt within 15 degrees, depth within 100 m, place within 0.1: belly up against back up -1.1% (-3.1 to +0.9), 21 tags, 817 windows, longer on 9, two-sided p 0.335
+tilt within 15 degrees, depth within 100 m, place within 0.1: on a side against back up -2.1% (-3.0 to -1.1), 22 tags, 1364 windows, longer on 5, two-sided p 0.001

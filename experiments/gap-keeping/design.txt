@@ -1,0 +1,14 @@
+primary, 60 s ahead: 3162 events, 949 ordered pairs, 446 listener tracks, 155 recordings, 35 station-days
+  2019-2020: 2056 events on 22 station-days; ble 2037 on 19, chb 12 on 1, sav 7 on 2
+  2017-2018: 1106 events on 13 station-days; ble 1103 on 12, wil 3 on 1
+  heaviest station-days: [676, 651, 595, 276, 272], two heaviest hold 42.0%, days with 20 events or more: 15
+30 s ahead: 4144 events, 1226 ordered pairs, 562 listener tracks, 165 recordings, 36 station-days
+  2019-2020: 2623 events on 23 station-days; ble 2595 on 19, chb 17 on 1, sav 10 on 2, wil 1 on 1
+  2017-2018: 1521 events on 13 station-days; ble 1514 on 12, wil 7 on 1
+  heaviest station-days: [863, 817, 749, 380, 336], two heaviest hold 40.5%, days with 20 events or more: 16
+gap, km: 5% 0.558, 25% 1.096, median 1.718, 75% 2.551, 95% 3.839
+outcome classes, whatever the gap: towards the neighbour 1679, away 1483
+cue classes: gap above the median 1581, at or below 1581
+neighbour on a random side, 100 runs: slope +0.0018, sd 0.0206 (m/s per km); half-width of the 95% interval, median 0.0437, largest 0.0742
+  no effect: interval ends below 0.1852 in 100 of 100
+  planted 0.1852 (1.5 h): interval above 0 in 100 of 100; planted 0.0926 (3 h): 100 of 100

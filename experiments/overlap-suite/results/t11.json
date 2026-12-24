@@ -1,0 +1,33 @@
+{
+  "task_id": "T11",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 121,
+  "n_cue0": 306,
+  "mixed_dates": 5,
+  "dev_base": 0.759253,
+  "dev_cue": 0.765123,
+  "dev_gain": -0.00587,
+  "dev_rel_pct": -0.773,
+  "full_beta": 0.079164,
+  "sign_folds": "6/7",
+  "jk_min": -0.031597,
+  "jk_max": 0.006374,
+  "p_rot": 0.4675,
+  "placebo_gain": -0.009235,
+  "placebo_beta": 0.040569,
+  "later_n": 93,
+  "later_c1": 28,
+  "later_mixed": 6,
+  "later_gain": -0.000251,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": true,
+    "g5b": false
+  },
+  "task_name": "jerk_2s_peak"
+}

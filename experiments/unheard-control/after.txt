@@ -1,0 +1,5 @@
+real depths: pull +0.348, root +1.08, p 0.240 (120 worlds without listening)
+drift and noise of the real depths, 5% line of the root at 2.02
+  pull 0.0: mean estimate +0.05, sd 0.15, says yes 5%
+  pull 0.2: mean estimate +0.24, sd 0.12, says yes 39%
+  pull 0.4: mean estimate +0.45, sd 0.14, says yes 92%

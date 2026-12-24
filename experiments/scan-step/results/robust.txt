@@ -1,0 +1,10 @@
+as scored: sideways -0.99 (-1.18 to -0.79), below zero on 19 of 20; up and down -0.03 (-0.41 to +0.33), below zero on 10 of 20
+   median turn sideways from click to click, degrees: 14_106a 0.36, 14_114a 0.45, 14_119a 0.49, 15_061b 0.40, 15_078a 0.40, 15_078b 0.44, 15_078c 0.45, 15_085a 0.40, 15_090a 0.44, 15_090b 0.47, 15_090c 0.46, 15_091a 0.42, 15_091b 0.40, 15_097a 0.36, 15_100b 0.42, 16_103a 0.35, 16_133a 0.46, 16_134a 0.36, 15_061a 0.44, 15_061c 0.46
+   between tags: turning on the gap r -0.65
+   third with the shortest gaps 0.90 degrees a second, third with the longest 0.73
+windows of 10 s: sideways -0.98 (-1.20 to -0.77), below zero on 22 of 22; up and down +0.10 (-0.17 to +0.36), below zero on 9 of 22
+windows of 40 s: sideways -1.37 (-2.29 to -0.63), below zero on 5 of 5; up and down +0.17 (-0.57 to +0.76), below zero on 2 of 5
+nose smoothed below 0.04 Hz: sideways -0.95 (-1.21 to -0.71), below zero on 19 of 20; up and down +0.02 (-0.41 to +0.49), below zero on 11 of 20
+nose smoothed below 0.15 Hz: sideways -1.16 (-1.35 to -0.96), below zero on 20 of 20; up and down -0.42 (-0.69 to -0.15), below zero on 14 of 20
+first half of the bottom part: sideways -1.19 (-1.60 to -0.77), below zero on 18 of 20; up and down -0.14 (-0.52 to +0.22), below zero on 8 of 20
+second half: sideways -0.85 (-1.22 to -0.47), below zero on 17 of 20; up and down -0.08 (-0.69 to +0.51), below zero on 9 of 20

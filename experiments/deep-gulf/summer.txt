@@ -1,0 +1,26 @@
+Summer 2018 at S1, S3 and S7. By the plan without a vote: the weeks are those of the development recorder
+1987 clean trains, 622 with a clear spacing, 0 left out because the arrays had whales near that day
+different whales 0.5 to 3.1 h apart: 437 pairs, 346 trains, 28 weeks; 1 to 3 days apart: 2205 pairs
+heaviest week 17% of the pairs; by recorder {'dep01_s1': 116, 'dep01_s3': 308, 'dep01_s7': 13}
+A  different whales, 0.5 to 3.1 h apart                          +0.35 (+0.12 to +0.53), 437 pairs, 346 trains, 28 weeks
+B  that less different whales 1 to 3 days apart                  +0.24 (+0.05 to +0.43), 437 pairs, 346 trains, 28 weeks
+C  A with size, crowd, noise, loudness and purity taken out      +0.09 (-0.01 to +0.18), 437 pairs, 346 trains, 28 weeks
+A HELD | B HELD | C NOT CONFIRMED
+D  places 30 km apart or more in the same hour, any size         +0.14 (+0.01 to +0.28), 537 pairs, 453 trains, 28 weeks
+D NOT CONFIRMED
+   for comparison one place, 0.5 to 3.1 h apart, any size        +0.22 (+0.12 to +0.34), 6867 pairs, 1718 trains, 46 weeks
+Without a vote
+  whales of like size (0.04 ms), 0.5 to 3.1 h apart              +0.42 (+0.30 to +0.52), 296 pairs, 294 trains, 26 weeks
+  whales that differ by 0.25 ms                                  +0.40 (+0.18 to +0.57), 282 pairs, 257 trains, 27 weeks
+  loud trains only                                               +0.39 (+0.20 to +0.56), 222 pairs, 190 trains, 20 weeks
+  spacing 2.6 to 3.6 ms only                                     +0.25 (-0.01 to +0.51), 215 pairs, 196 trains, 16 weeks
+  different whales 0.5 to 1.6 h apart                            +0.38 (+0.12 to +0.58), 176 pairs, 223 trains, 25 weeks
+  different whales 1.6 to 3.1 h apart                            +0.32 (+0.05 to +0.57), 261 pairs, 260 trains, 24 weeks
+  different whales 3.1 to 6.1 h apart                            +0.15 (-0.03 to +0.32), 254 pairs, 225 trains, 20 weeks
+  different whales 6.1 to 12 h apart                             +0.15 (-0.07 to +0.37), 468 pairs, 312 trains, 22 weeks
+  different whales 12 to 24 h apart                              +0.20 (+0.01 to +0.38), 585 pairs, 370 trains, 22 weeks
+  different whales 24 to 72 h apart                              +0.12 (-0.03 to +0.26), 2205 pairs, 482 trains, 24 weeks
+  different whales 72 to 240 h apart                             +0.02 (-0.13 to +0.17), 5909 pairs, 606 trains, 35 weeks
+  dep01_s1                                                       +0.58 (+0.22 to +0.80), 116 pairs, 100 trains, 9 weeks
+  dep01_s3                                                       +0.24 (-0.04 to +0.44), 308 pairs, 235 trains, 16 weeks
+  intervals of whales with spacing 4.4 ms or more: 0.648 s (68 trains), 2.6 to 3.4 ms: 0.505 s (353)

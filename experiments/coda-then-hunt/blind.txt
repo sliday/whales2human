@@ -1,0 +1,7 @@
+93 descents, 17 with a coda below the surface
+codas by depth, 22 50 100 150 200 300 m and deeper: [12 37 34  6  9  2]
+starts of hunting, 10 25 50 75 90%: [ 77 108 177 362 391] without a start: 0
+no tie: seen 8.0, expected 7.8, held in 2.8% of 500
+tie in 1 of 2 descents with codas: seen 12.6, expected 8.1, held in 43.6% of 500
+tie in 2 of 3: seen 14.1, expected 8.2, held in 69.4% of 500
+tie in 4 of 5: seen 15.2, expected 8.3, held in 88.8% of 500

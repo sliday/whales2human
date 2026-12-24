@@ -1,0 +1,14 @@
+Historical regression fixture for #2098 at 33b8d39 only. Already included in 4f01308.
+
+--- a/tools/cutoff_check.py
++++ b/tools/cutoff_check.py
+@@ -57,3 +57,3 @@
+     out.extend(("an event one tick earlier is not seen", k, base[k], early.get(k))
+-               for k in history if early.get(k) == base[k])
++               for k in history if k not in early or early[k] == base[k])
+     for k, cue in cues.items():
+@@ -61,3 +61,3 @@
+         seen = dict(build(list(table), query))
+-        if seen.get(k) == base[k]:
++        if k not in seen or seen[k] == base[k]:
+             out.append(("an allowed cue at the forecast time is not seen", k, base[k], seen.get(k)))

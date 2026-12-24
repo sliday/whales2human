@@ -1,0 +1,11 @@
+W 60 turn step/ref [0.108 0.111 0.194 0.115 0.085 0.123 0.212 0.1   0.079 0.055 0.052 0.168] mean 0.117 sem 0.015 n>0 12
+  placebo pre n 89 mean 0.05 sd 0.098 late pre 0.047 post 118 0.0 0.056 no-turn 264 -0.009 0.108
+  random-time test all placebo: p 0.0 max 0.109
+  pre-only placebo rests 10 obs 0.107 p 0.06215
+  per whale [0.138 0.133 0.091]
+W 90 turn step/ref [ 0.081 -0.018  0.066  0.05   0.132  0.134  0.2    0.073  0.083  0.128
+  0.038  0.14 ] mean 0.092 sem 0.017 n>0 11
+  placebo pre n 61 mean 0.057 sd 0.073 late pre 0.07 post 94 -0.0 0.041 no-turn 244 -0.009 0.079
+  random-time test all placebo: p 0.0 max 0.069
+  pre-only placebo rests 9 obs 0.071 p 0.5729
+  per whale [0.043 0.129 0.092]

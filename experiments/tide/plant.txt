@@ -1,0 +1,6 @@
+planted 0.5 errors of a drift, 0 h late: M2 explains 4.5%, found late by -0.09 h (-0.3 to +0.2), width of interval 0.7 h, second rule held in 100%
+planted 0.5 errors of a drift, 2 h late: M2 explains 4.3%, found late by +1.94 h (+1.7 to +2.1), width of interval 0.6 h, second rule held in 83%
+planted 0.75 errors of a drift, 0 h late: M2 explains 8.9%, found late by -0.09 h (-0.2 to +0.0), width of interval 0.5 h, second rule held in 100%
+planted 0.75 errors of a drift, 2 h late: M2 explains 9.2%, found late by +2.00 h (+1.9 to +2.3), width of interval 0.4 h, second rule held in 100%
+planted 1.0 errors of a drift, 0 h late: M2 explains 15.1%, found late by -0.07 h (-0.3 to +0.1), width of interval 0.4 h, second rule held in 100%
+planted 1.0 errors of a drift, 2 h late: M2 explains 15.3%, found late by +2.02 h (+1.9 to +2.2), width of interval 0.4 h, second rule held in 100%

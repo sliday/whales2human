@@ -1,0 +1,29 @@
+sw14_119: scored 24,964, minutes 277, within 15 ms 1,547
+sw15_061: scored 26,670, minutes 324, within 15 ms 1,485
+sw15_078: scored 57,940, minutes 712, within 15 ms 3,373
+sw15_090: scored 33,203, minutes 424, within 15 ms 1,700
+sw15_091: scored 26,447, minutes 360, within 15 ms 1,459
+sw18_140: scored 37,949, minutes 471, within 15 ms 2,201
+sw19_241: scored 58,291, minutes 1,098, within 15 ms 2,778
+sw21_215: scored 18,387, minutes 275, within 15 ms 991
+all: scored 283,851, within 15 ms 15,534 (5.5%)
+step: -0.178, p 0.8018, p at clocks wrong by 10 to 110 s 0.535; those clocks average -0.15 | 14_119 +0.46, 15_061 -1.57, 15_078 +0.23, 15_090 -0.63, 15_091 -0.06, 18_140 +0.85, 19_241 -0.78, 21_215 +0.08
+skip: +0.443, p 0.0369, p at clocks wrong by 10 to 110 s 0.093; those clocks average +0.13 | 14_119 +1.30, 15_061 +0.47, 15_078 +0.36, 15_090 -0.78, 15_091 +0.57, 18_140 +0.48, 19_241 +1.30, 21_215 -0.17
+before: -0.047, p 0.5207, p at clocks wrong by 10 to 110 s 0.419; those clocks average -0.13 | 14_119 +1.33, 15_061 -0.23, 15_078 +0.42, 15_090 -1.12, 15_091 -0.47, 18_140 -0.29, 19_241 +0.32, 21_215 -0.34
+sides (not in the plan): -0.339, p 0.9217, p at clocks wrong by 10 to 110 s 0.860; those clocks average -0.03 | 14_119 -0.06, 15_061 -1.10, 15_078 -0.16, 15_090 -0.49, 15_091 -0.59, 18_140 +1.23, 19_241 -0.36, 21_215 -1.18
+step, 0 ms later, clocks wrong by 130 to 1100 s as in the study: as low as the real -0.18 in 25 of 100, above the 97.5% limit in 1, mean -0.01, sd 0.23
+step, 0 ms later, clocks wrong by 10 to 110 s, pace and dive still match: as low as the real -0.18 in 48 of 100, above the 97.5% limit in 0, mean -0.15, sd 0.19
+step, 15 ms later, clocks wrong by 130 to 1100 s as in the study: as low as the real -0.18 in 0 of 100, above the 97.5% limit in 46, mean +0.41, sd 0.21
+step, 15 ms later, clocks wrong by 10 to 110 s, pace and dive still match: as low as the real -0.18 in 1 of 100, above the 97.5% limit in 32, mean +0.35, sd 0.21
+step, 20 ms later, clocks wrong by 130 to 1100 s as in the study: as low as the real -0.18 in 0 of 100, above the 97.5% limit in 92, mean +0.81, sd 0.25
+step, 20 ms later, clocks wrong by 10 to 110 s, pace and dive still match: as low as the real -0.18 in 0 of 100, above the 97.5% limit in 86, mean +0.72, sd 0.24
+step, 30 ms later, clocks wrong by 130 to 1100 s as in the study: as low as the real -0.18 in 0 of 100, above the 97.5% limit in 100, mean +1.83, sd 0.25
+step, 30 ms later, clocks wrong by 10 to 110 s, pace and dive still match: as low as the real -0.18 in 0 of 100, above the 97.5% limit in 100, mean +1.75, sd 0.25
+step, 30 ms later, T-429's clock off by 1 s: as low as the real -0.18 in 0 of 100, above the 97.5% limit in 100, mean +1.69, sd 0.24
+step, 30 ms later, T-429's clock off by 2 s: as low as the real -0.18 in 0 of 100, above the 97.5% limit in 95, mean +0.80, sd 0.24
+step, 30 ms later, T-429's clock off by 3 s: as low as the real -0.18 in 38 of 100, above the 97.5% limit in 2, mean -0.10, sd 0.23
+step, 30 ms later, neighbour heard half of the time: as low as the real -0.18 in 0 of 100, above the 97.5% limit in 95, mean +0.94, sd 0.27
+step, 30 ms later, neighbour heard a quarter of the time: as low as the real -0.18 in 2 of 100, above the 97.5% limit in 48, mean +0.42, sd 0.28
+step, 30 ms later, neighbour heard a tenth of the time: as low as the real -0.18 in 5 of 100, above the 97.5% limit in 7, mean +0.16, sd 0.21
+sides, 30 ms away from the arrival: as low as the real -0.34 in 0 of 100, above the 97.5% limit in 69, mean +0.58, sd 0.28
+sides, 20 ms away from the arrival: as low as the real -0.34 in 1 of 100, above the 97.5% limit in 17, mean +0.22, sd 0.28

@@ -1,0 +1,11 @@
+v1: title_mentions_video=False folders=0 files=1 audio=1 video=0 license=CC BY 4.0
+  MMSCI-5575_SuppMatA_2011underwateraudio.wav bytes=1488769460
+v2: title_mentions_video=False folders=0 files=1 audio=1 video=0 license=CC BY 4.0
+  MMSCI-5575_SuppMatA_2011underwateraudio.wav bytes=1488769460
+v3: title_mentions_video=True folders=0 files=1 audio=1 video=0 license=CC BY 4.0
+  MMSCI-5575_SuppMatA_2011underwateraudio.wav bytes=1488769460
+v4: title_mentions_video=False folders=0 files=1 audio=1 video=0 license=CC BY 4.0
+  MMSCI-5575_SuppMatA_2011underwateraudio.wav bytes=1488769460
+distinct file names=1 distinct advertised media hashes=1
+advertised SHA-256 f05fe09a0aaa4d04685f986d94d3483f4cf9e1aa6ed902e1d59ae6ff5fa7f8c4
+Same advertised file as S382B; no new media or paired movement records listed.

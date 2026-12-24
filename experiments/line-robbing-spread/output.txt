@@ -1,0 +1,72 @@
+1. THE 2014 TEST AGAIN (paper: slope 81.3 km a year, r2 0.55, p 0.003)
+  supplement, stations not hit before: slope 56.0, r2 0.66, years 10, passes True; km [190, 528, 590, 400, 267, 613, 799, 693, 747, 1028]
+  supplement, farthest hit of each year: slope 44.4, r2 0.61, years 13, passes True; km [190, 528, 590, 458, 340, 613, 799, 693, 496, 693, 799, 1028, 799]
+  NOAA archive, stations not hit before: slope 56.3, r2 0.54, years 10, passes True; km [190, 528, 590, 400, 267, 970, 799, 693, 747, 1028]
+  NOAA archive, farthest hit of each year: slope 42.4, r2 0.47, years 13, passes True; km [190, 528, 590, 458, 340, 970, 799, 693, 496, 693, 799, 1028, 799]
+  backwards from 2010: [-57.96, 0.24, 0]
+  shuffled years: 0.036 pass the 2014 test; slope as large in 0.0509
+  all hits, 1999-2010: mean distance slope 12.5 km a year, shuffled years p = 0.0201
+2. MAIN TEST
+  1998:  4 stations, mean distance 141 km
+  1999: 13 stations, mean distance 265 km
+  2000:  7 stations, mean distance 262 km
+  2001:  7 stations, mean distance 315 km
+  2002:  9 stations, mean distance 210 km
+  2003:  5 stations, mean distance 468 km
+  2004: 13 stations, mean distance 332 km
+  2005: 10 stations, mean distance 438 km
+  2006:  8 stations, mean distance 237 km
+  2007: 12 stations, mean distance 344 km
+  2008: 21 stations, mean distance 357 km
+  2009: 10 stations, mean distance 400 km
+  2010: 10 stations, mean distance 479 km
+  2011: 14 stations, mean distance 417 km
+  2012: 10 stations, mean distance 395 km
+  2013: 10 stations, mean distance 423 km
+  2014: 14 stations, mean distance 286 km
+  2015: 15 stations, mean distance 335 km
+  2016: 14 stations, mean distance 368 km
+  2017: 17 stations, mean distance 466 km
+  2018: 20 stations, mean distance 358 km
+  2019: 18 stations, mean distance 303 km
+  2020: 15 stations, mean distance 395 km
+  2021:  8 stations, mean distance 461 km
+  2022:  9 stations, mean distance 504 km
+  2023: 12 stations, mean distance 433 km
+  mean of years: 1999-2004 309, 2005-2010 376, 2011-2023 396 km
+  the first 13 years pass the 2014 test: True
+  main: later minus early 87 km; shuffled median 18, 95th 72; p = 0.0145 (1999 orders of 48152)
+  2011-2023 minus 1999-2010: 53.5, p = 0.0415
+  slope over 1999-2023, km a year: 5.5, p = 0.0030
+  mirror, centre of 2023, earlier minus later years: -38 km, p = 0.9100
+3. HOW MUCH SPREAD WOULD GIVE
+  given a pass in 2014: 10th percentile 115, median 151 km; below the real value: 0.033
+VERDICT: THE OUTWARD SHIFT LASTS
+4. PLANNED CHECKS
+  supplement for 1998-2010: later minus early 99 km; shuffled median 17, 95th 66; p = 0.0030 (1999 orders of 49112)
+  damage flag alone: later minus early 87 km; shuffled median 17, 95th 70; p = 0.0130 (1999 orders of 49735)
+  2017 from the report: later minus early 87 km; shuffled median 17, 95th 68; p = 0.0140 (1999 orders of 49090)
+  2011-2016 only: 62 km, p = 0.1000
+  2011: line of 2014 says 1039 km; farthest new station 0 km (0 new)
+  2012: line of 2014 says 1095 km; farthest new station 1320 km (1 new)
+  2013: line of 2014 says 1151 km; farthest new station 730 km (1 new)
+  2014: line of 2014 says 1207 km; farthest new station 0 km (0 new)
+  2015: line of 2014 says 1263 km; farthest new station 375 km (2 new)
+  2016: line of 2014 says 1320 km; farthest new station 493 km (1 new)
+  2017: line of 2014 says 1376 km; farthest new station 1072 km (2 new)
+  2018: line of 2014 says 1432 km; farthest new station 638 km (2 new)
+  2019: line of 2014 says 1488 km; farthest new station 304 km (1 new)
+  2020: line of 2014 says 1544 km; farthest new station 0 km (0 new)
+  2021: line of 2014 says 1600 km; farthest new station 0 km (0 new)
+  2022: line of 2014 says 1656 km; farthest new station 643 km (1 new)
+  2023: line of 2014 says 1712 km; farthest new station 0 km (0 new)
+  outside the Gulf (stations 1-61): {2012: 1, 2014: 1, 2016: 3, 2017: 2, 2018: 1, 2020: 2}
+  2025, 49 stations only: 6 hits, mean distance 463
+5. WHALES PRESENT, WITH OR WITHOUT DAMAGE
+  1998: present at 11 stations; km from the 2014 centre [39, 63, 95, 103, 174, 190, 262, 493, 613, 693, 747]
+  same centre: 1999-2004 344, 2005-2010 469, 2011-2023 423 km; later minus early 79, p = 0.0198
+  stations with whales that had damage, near or far of 400 km
+   1999-2004: near 41 of 49, far 13 of 22
+   2005-2010: near 38 of 59, far 33 of 68
+   2011-2023: near 98 of 119, far 78 of 108
+  rise far minus rise near, late against early: +0.14, shuffled years p = 0.1660

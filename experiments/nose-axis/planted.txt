@@ -1,0 +1,8 @@
+real slide, the turn follows it
+  nose, to the side: 98 cases, 16 tags, slope 0.68 (95% 0.64 to 0.73), without any one tag 0.67 to 0.70; says 10 degrees or more: 31, nearer to a still tag 5
+  nose, up or down: 98 cases, 16 tags, slope 0.80 (95% 0.72 to 0.89), without any one tag 0.78 to 0.82; says 10 degrees or more: 35, nearer to a still tag 5
+  tail beats, to the side: 79 cases, 14 tags, slope 1.03 (95% 0.84 to 1.28), without any one tag 0.99 to 1.10; says 10 degrees or more: 27, nearer to a still tag 5
+no slide, only the turn moves
+  nose, to the side: 98 cases, 16 tags, slope 0.01 (95% -0.03 to 0.05), without any one tag -0.00 to 0.02; says 10 degrees or more: 34, nearer to a still tag 34
+  nose, up or down: 98 cases, 16 tags, slope -0.04 (95% -0.12 to 0.02), without any one tag -0.06 to -0.02; says 10 degrees or more: 28, nearer to a still tag 27
+  tail beats, to the side: 79 cases, 14 tags, slope 0.03 (95% -0.18 to 0.25), without any one tag -0.04 to 0.07; says 10 degrees or more: 29, nearer to a still tag 24

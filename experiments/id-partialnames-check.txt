@@ -1,0 +1,7 @@
+masked 1
+abstain 54
+('single', True) 35
+('pair', True) 39
+('single', False) 9
+('absent', '1', 'single') 5
+('absent', '2', 'single') 5

@@ -1,0 +1,6 @@
+1. another whale called in the first 60 s: 82 dives in 12 strata, 19 after a call
+   sonar starts -8 s later, by chance -39 to +49, one-sided p 0.6089 -> not shown
+   delays that fit, 5% cut on each side: -50 to +26 s
+2. the same, against dives in which the wearer itself called as often: 51 dives in 10 strata, 13 after a call
+   sonar starts +3 s later, by chance -43 to +40, one-sided p 0.4413 -> not shown
+   delays that fit, 5% cut on each side: -30 to +40 s

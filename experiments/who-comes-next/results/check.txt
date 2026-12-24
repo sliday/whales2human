@@ -1,0 +1,4 @@
+block {'LAST': '109/377', 'ZERO': '100/377', 'LAST_k': '180/377', 'MARKOV_k': '187/377'} p0 0.4960 q1 0.0012 q10 0.0117
+   both days with whales, not the same: 158 {'LAST': 0, 'ZERO': 0, 'LAST_k': 16, 'MARKOV_k': 17}
+all {'LAST': '198/669', 'ZERO': '181/669', 'LAST_k': '323/669', 'MARKOV_k': '339/669'} p0 0.5067 q1 0.0021 q10 0.0210
+   both days with whales, not the same: 275 {'LAST': 0, 'ZERO': 0, 'LAST_k': 26, 'MARKOV_k': 31}

@@ -1,0 +1,2 @@
+after a late click: 3349 pauses, on the beat 50.2%, beats swapped 50.1% (97.5% 51.8), p 0.4555
+no late click: 3485 pauses, on the beat 49.7%, beats swapped 49.3% (97.5% 50.9), p 0.3367

@@ -1,0 +1,7 @@
+FP: difference of ln duration between calls of different click count, 1 on 0.522 against 0.517 (z +0.7), 2 on 0.519 against 0.517 (z +0.3), 4 on 0.526 against 0.516 (z +1.5)
+PALI: difference of ln duration between calls of different click count, 1 on 0.285 against 0.292 (z -1.8), 2 on 0.282 against 0.292 (z -2.4), 4 on 0.294 against 0.294 (z +0.0)
+PO: difference of ln duration between calls of different click count, 1 on 0.377 against 0.376 (z +0.2), 2 on 0.372 against 0.376 (z -0.7), 4 on 0.359 against 0.375 (z -3.1)
+REG: difference of ln duration between calls of different click count, 1 on 0.425 against 0.447 (z -6.0), 2 on 0.434 against 0.448 (z -3.8), 4 on 0.456 against 0.451 (z +1.3)
+RI: difference of ln duration between calls of different click count, 1 on 0.466 against 0.462 (z +0.5), 2 on 0.461 against 0.467 (z -0.7), 4 on 0.459 against 0.473 (z -1.8)
+SH: difference of ln duration between calls of different click count, 1 on 0.549 against 0.565 (z -2.8), 2 on 0.559 against 0.565 (z -1.1), 4 on 0.563 against 0.569 (z -1.2)
+SI: difference of ln duration between calls of different click count, 1 on 0.487 against 0.555 (z -7.3), 2 on 0.537 against 0.559 (z -2.3), 4 on 0.573 against 0.566 (z +0.7)

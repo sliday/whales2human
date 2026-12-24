@@ -1,0 +1,11 @@
+as filed: 25 tags, 1769 rolls, by the left side 62.3%, 16 of 18 whales, exact p 0.000031; test 2, spread 9.5 points against 6.8, p 0.0007
+   two tags of one whale (9 pairs) differ by 12.1 points, any two by 10.5, p 0.73
+side of the three turned round: 25 tags, 1769 rolls, by the left side 63.2%, 17 of 18 whales, exact p 0.000015; test 2, spread 7.6 points against 6.5, p 0.0817
+   two tags of one whale (9 pairs) differ by 9.0 points, any two by 8.5, p 0.60
+without the three: 22 tags, 1532 rolls, by the left side 64.2%, 16 of 17 whales, exact p 0.000031; test 2, spread 7.4 points against 6.4, p 0.1185
+   two tags of one whale (6 pairs) differ by 9.8 points, any two by 8.2, p 0.75
+dip of the field and spread of its middle half, degrees: 14_106b filed -24, 58; 14_106b repaired -38, 2; 14_114b filed -25, 54; 14_114b repaired -38, 1; 14_119b filed -11, 66; 14_119b repaired -38, 1
+turning upright, as filed: -0.9 degrees a minute (95% -3.5 to +1.9), to the right in 8 of 18 whales, exact p 0.55
+turning upright, the three with the compass repaired: -0.3 degrees a minute (95% -3.2 to +2.5), to the right in 8 of 18 whales, exact p 0.84
+turning upright, the three repaired and mirrored, if the acceleration is at fault: -1.3 degrees a minute (95% -4.1 to +1.5), to the right in 7 of 18 whales, exact p 0.39
+turning upright, without the three: -1.0 degrees a minute (95% -4.0 to +1.9), to the right in 7 of 17 whales, exact p 0.50

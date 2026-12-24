@@ -1,0 +1,36 @@
+cases: 237
+cases, every newcomer heard before: 69
+leavers: 223
+leavers, still heard: 84
+leavers after an arrival: 25
+leavers after an arrival, still heard: 10
+arrival minutes 130 in 90 recordings, 227 of 237 cases from Blake Escarpment
+depth change of one resident after an arrival, either way: mean 24 m, median 17 m
+
+As planned: 1711 resident-minutes in 245 recordings on 54 station-days, 237 with an arrival on 24 station-days, 13.0% leave in the next minute
+  odds of leaving, newcomer farther than the resident  0.88 (0.45-1.56), 148 cases
+  odds of leaving, newcomer nearer                     0.50 (0.19-1.00), 89 cases
+  odds of leaving, any newcomer                        0.73 (0.44-1.18), 237 cases
+  nearer over farther 0.57 (0.18-1.37), above 1 in 9.6% of draws
+  move in depth in the next minute, any newcomer +1.7 m (-3.3 to +4.2), 212 cases
+  dealt out again, p low / high: farther 0.528 / 0.472, nearer 0.030 / 0.970, any 0.160 / 0.841, depth 0.623 / 0.378
+  by the plan's words: UNDETERMINED | NO SHIFT OF 10 M A MINUTE 
+
+Without those cases and leavers: 1562 resident-minutes in 231 recordings on 51 station-days, 162 with an arrival on 22 station-days, 8.7% leave in the next minute
+  odds of leaving, newcomer farther than the resident  0.92 (0.39-1.76), 97 cases
+  odds of leaving, newcomer nearer                     0.84 (0.25-1.71), 65 cases
+  odds of leaving, any newcomer                        0.89 (0.53-1.45), 162 cases
+  nearer over farther 0.91 (0.19-2.91), above 1 in 39.6% of draws
+  move in depth in the next minute, any newcomer +3.1 m (-2.0 to +5.2), 150 cases
+  dealt out again, p low / high: farther 0.568 / 0.433, nearer 0.297 / 0.704, any 0.420 / 0.580, depth 0.722 / 0.279
+  by the plan's words: UNDETERMINED | NO SHIFT OF 10 M A MINUTE 
+
+Heard in either table: 1707 resident-minutes in 245 recordings on 54 station-days, 251 with an arrival on 23 station-days, 8.0% leave in the next minute
+  odds of leaving, newcomer farther than the resident  1.09 (0.63-2.07), 162 cases
+  odds of leaving, newcomer nearer                     0.77 (0.28-1.36), 89 cases
+  odds of leaving, any newcomer                        0.98 (0.67-1.60), 251 cases
+  nearer over farther 0.71 (0.19-1.67), above 1 in 20.7% of draws
+  move in depth in the next minute, any newcomer +1.8 m (-3.2 to +4.5), 222 cases
+  dealt out again, p low / high: farther 0.781 / 0.219, nearer 0.327 / 0.673, any 0.644 / 0.356, depth 0.707 / 0.294
+  by the plan's words: UNDETERMINED | NO SHIFT OF 10 M A MINUTE 
+

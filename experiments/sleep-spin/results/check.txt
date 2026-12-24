@@ -1,0 +1,4 @@
+second program: -1.0 degrees a minute, plus on 3 of 8, p 0.711; 14_114a -11.0, 15_078a +3.3, 15_078b +9.7, 15_085a -5.0, 15_090a -7.5, 15_090b -1.4, 15_100a -5.7, 15_100b +9.2
+   by rest, first program: 14_114a -11; 15_078a -6 +14 -1; 15_078b +25 +6 -12; 15_085a -2 -19 +2 +8; 15_090a -18 -14 +16 -4 -19; 15_090b -4 +5 -11 -9 +30; 15_100a +3 +3 +7 +0 -41 -6; 15_100b +27 -0 +6 -2
+   rests of one tag alike? one-sided p 0.703
+   lean of the tag, plus to the right flank: 14_114a -24, 15_078a +43, 15_078b -17, 15_085a -21, 15_090a +31, 15_090b -94, 15_100a -21, 15_100b -59; against the turn r -0.29, p 0.49

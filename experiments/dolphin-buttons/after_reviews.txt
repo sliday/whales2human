@@ -1,0 +1,27 @@
+1. SUCCESS WITH AND WITHOUT A WHISTLE: weighted inside blocks (Mantel-Haenszel), and plain, on the same trials
+  all trials, both: weighted 75.3% against 54.4% | plain 73.0% (197 of 270) against 55.8% (207 of 371) | 641 trials, 61 of them in blocks with one outcome
+  all trials, females: weighted 78.9% against 59.9% | plain 75.0% (87 of 116) against 58.2% (166 of 285) | 401 trials, 37 of them in blocks with one outcome
+  all trials, males: weighted 70.5% against 47.0% | plain 71.4% (110 of 154) against 47.7% (41 of 86) | 240 trials, 24 of them in blocks with one outcome
+  both pressed within 3 s, both: weighted 82.1% against 71.8% | plain 81.0% (179 of 221) against 73.9% (190 of 257) | 478 trials, 105 of them in blocks with one outcome
+  both pressed within 3 s, females: weighted 92.3% against 85.5% | plain 92.9% (79 of 85) against 81.4% (149 of 183) | 268 trials, 76 of them in blocks with one outcome
+  both pressed within 3 s, males: weighted 70.3% against 55.9% | plain 73.5% (100 of 136) against 55.4% (41 of 74) | 210 trials, 29 of them in blocks with one outcome
+
+2. HOW MUCH RESTS ON PHASE 3 OF THE FEMALES (mostly delays of 8 to 20 s)
+  delays in that phase: {0: 11, 5: 20, 8: 109, 9: 1, 11: 14, 14: 25, 17: 10, 20: 9} | trials 199
+  Q1, females, phase 3 alone | 8.27 | 2.09 to 32.74 | yes | 161 trials, 12 blocks, 7 days
+  Q1, females, without phase 3 | 1.52 | 0.58 to 3.99 | undecided | 203 trials, 14 blocks, 10 days
+  Q1, both pairs, without phase 3 of the females | 2.37 | 1.36 to 4.14 | yes | 419 trials, 39 blocks, 25 days
+  Q3, females, without phase 3 | 1.89 | 0.58 to 6.18 | undecided | 163 trials, 12 blocks, 9 days
+  Q3, both pairs, without phase 3 of the females | 1.95 | 1.17 to 3.26 | yes | 344 trials, 32 blocks, 22 days
+
+3. QUESTION 2, HOW MANY TRIALS COUNT
+  trials with both neighbours 875; of these in blocks with both kinds of trial and both outcomes 472, in 45 blocks
+  the trial before lies in another block in 202 cases, the trial after in 195
+  only neighbours of the same block: 2.27 | 1.16 to 4.43 | yes | 597 trials
+  without 6 February 2018 of the females: 1.77, lower limit 0.99999 with t = 2.040 as in score.py, 1.00012 with t = 2.03951
+
+4. DOES SUCCESS ON THE TRIAL BEFORE GO WITH A WHISTLE NOW? (same block)
+  whistle now, success against failure before | 1.50 | 0.86 to 2.63 | undecided | 506 trials, 44 blocks, 30 days
+
+5. COLUMNS OF THE TABLE
+  pair; id; phase; phase2; date; sess; delayed dolphin; target dolphin; delay_interval; outcome; firstButton to be pressed; time between button press; whistle presence (binary); numberof whistles

@@ -1,0 +1,13 @@
+panel,support,method,scope,clip,date,earlier,pair,slots,searchable,issues,components,confirmed,outcome
+duration,all,height,added,209,2005-02-03,2005-02-02,5130 5561,6,6,0,0,,hold_outsider
+duration,all,height,added,209,2005-02-03,2005-01-23,5560 5727,4,4,0,0,,hold_member
+duration,all,height,added,218,2005-02-03,2005-01-23,5560 5561,3,3,0,0,,hold_member
+duration,all,guard,added,209,2005-02-03,2005-02-02,5130 5561,6,6,0,0,,hold_outsider
+duration,all,guard,added,209,2005-02-03,2005-01-23,5560 5727,4,0,0,0,,hold_member
+duration,all,guard,added,218,2005-02-03,2005-01-23,5560 5561,3,0,0,0,,hold_member
+duration,all,agreement,added,209,2005-02-03,2005-02-02,5130 5561,6,,0,0,,hold_outsider
+duration,all,agreement,added,209,2005-02-03,2005-01-23,5560 5727,4,,0,0,,hold_member
+duration,all,agreement,added,218,2005-02-03,2005-01-23,5560 5561,3,,0,0,,hold_member
+duration,common,height,added,209,2005-02-03,2005-02-02,5130 5561,6,6,0,0,,hold_outsider
+duration,common,guard,added,209,2005-02-03,2005-02-02,5130 5561,6,6,0,0,,hold_outsider
+duration,common,agreement,added,209,2005-02-03,2005-02-02,5130 5561,6,,0,0,,hold_outsider

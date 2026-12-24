@@ -1,0 +1,20 @@
+begun 3 to 15 min apart: -1.42 min, 83 cases
+  companion's ends dealt, whole record                    8 swaps a hunt  -0.36 (-1.04 to +0.36), 87 cases, p 0.0020
+  companion's ends dealt, whole record                   60 swaps a hunt  -0.35 (-1.05 to +0.34), 88 cases, p 0.0025
+  companion's ends dealt, whole record                  200 swaps a hunt  -0.34 (-1.03 to +0.34), 88 cases, p 0.0020
+  companion's ends dealt, fits before its next dive       8 swaps a hunt  -0.51 (-1.18 to +0.14), 85 cases, p 0.0050
+  companion's ends dealt, fits before its next dive      60 swaps a hunt  -0.52 (-1.22 to +0.15), 85 cases, p 0.0050
+  companion's ends dealt, fits before its next dive     200 swaps a hunt  -0.50 (-1.17 to +0.18), 85 cases, p 0.0035
+  companion's ends dealt, fits, swapped within 6 hours    8 swaps a hunt  -0.50 (-1.18 to +0.15), 85 cases, p 0.0050
+  companion's ends dealt, fits, swapped within 6 hours   60 swaps a hunt  -0.51 (-1.17 to +0.16), 85 cases, p 0.0040
+  companion's ends dealt, fits, swapped within 6 hours  200 swaps a hunt  -0.52 (-1.17 to +0.12), 85 cases, p 0.0050
+any start: -1.15 min, 173 cases
+  companion's ends dealt, whole record                    8 swaps a hunt  -0.35 (-0.82 to +0.14), 184 cases, p 0.0010
+  companion's ends dealt, whole record                   60 swaps a hunt  -0.35 (-0.81 to +0.14), 185 cases, p 0.0005
+  companion's ends dealt, whole record                  200 swaps a hunt  -0.35 (-0.79 to +0.13), 185 cases, p 0.0015
+  companion's ends dealt, fits before its next dive       8 swaps a hunt  -0.40 (-0.86 to +0.03), 178 cases, p 0.0010
+  companion's ends dealt, fits before its next dive      60 swaps a hunt  -0.40 (-0.86 to +0.05), 178 cases, p 0.0015
+  companion's ends dealt, fits before its next dive     200 swaps a hunt  -0.40 (-0.82 to +0.05), 178 cases, p 0.0005
+  companion's ends dealt, fits, swapped within 6 hours    8 swaps a hunt  -0.39 (-0.83 to +0.05), 179 cases, p 0.0005
+  companion's ends dealt, fits, swapped within 6 hours   60 swaps a hunt  -0.40 (-0.83 to +0.06), 178 cases, p 0.0015
+  companion's ends dealt, fits, swapped within 6 hours  200 swaps a hunt  -0.40 (-0.83 to +0.01), 179 cases, p 0.0020

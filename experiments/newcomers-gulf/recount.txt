@@ -1,0 +1,4 @@
+1759 pairs, 650 newcomers, 32 days
+  every newcomer alike   -0.022 (-0.073 to +0.013)
+  every pair alike       -0.020 (-0.063 to -0.001)
+  every day alike        -0.095 (-0.196 to -0.004)

@@ -1,0 +1,7 @@
+a hunt ends after 4 min of silence, rests of 8 to 30 min: 87 tags, 884 rests, slope +0.17 (95% -0.03 to +0.44), one-sided p 0.0060
+a hunt ends after 5 min of silence, rests of 8 to 30 min: 87 tags, 884 rests, slope +0.16 (95% -0.03 to +0.42), one-sided p 0.0045
+a hunt ends after 6 min of silence, rests of 8 to 30 min: 87 tags, 884 rests, slope +0.15 (95% -0.04 to +0.42), one-sided p 0.0040
+a hunt ends after 7 min of silence, rests of 8 to 30 min: 87 tags, 881 rests, slope +0.11 (95% -0.09 to +0.34), one-sided p 0.0885
+a hunt ends after 8 min of silence, rests of 8 to 30 min: 87 tags, 875 rests, slope -0.07 (95% -0.29 to +0.17), one-sided p 0.7741
+a hunt ends after 9 min of silence, rests of 9 to 30 min: 83 tags, 759 rests, slope -0.16 (95% -0.45 to +0.14), one-sided p 0.9010
+a hunt ends after 10 min of silence, rests of 10 to 30 min: 77 tags, 669 rests, slope -0.12 (95% -0.44 to +0.22), one-sided p 0.8001

@@ -1,0 +1,8 @@
+Pacific: groups 7 (FP, PALI, PO, REG, RI, SH, SI), dates 191
+   speed  from one length to another r +0.75  (renamed -0.00, 95% up to +0.54)  one-sided p 0.0024  | same length r +0.90
+   last   from one length to another r +0.64  (renamed -0.00, 95% up to +0.47)  one-sided p 0.0036  | same length r +0.81
+   first  from one length to another r +0.59  (renamed -0.00, 95% up to +0.42)  one-sided p 0.0060  | same length r +0.78
+Dominica: groups 8 (A, D, F, J, N, T, U, V), dates 83
+   speed  from one length to another r +0.18  (renamed +0.00, 95% up to +0.20)  one-sided p 0.0750  | same length r +0.33
+   last   from one length to another r +0.11  (renamed -0.00, 95% up to +0.16)  one-sided p 0.1218  | same length r +0.49
+   first  from one length to another r +0.08  (renamed +0.00, 95% up to +0.14)  one-sided p 0.1726  | same length r +0.44

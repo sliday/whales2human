@@ -1,0 +1,51 @@
+1. EARLIER WHALES 60 DEGREES AWAY OR MORE, 12 TO 45 MINUTES BEFORE. 95% intervals
+pace: 122 whales with an earlier one, 32 weeks, hat17 18, hat19 12, vac19 92
+   clock                against the usual value  +2.3% (-3.3% to +6.8%)
+   echosounder          against the usual value  +7.5% (-0.9% to +26.4%)
+   thermometer          against the usual value  +0.1% (+0.0% to +0.4%)
+   noise and loudness   against the usual value  +0.5% (+0.0% to +1.4%)
+   all instruments      against the usual value  +4.4% (+0.8% to +12.4%)
+   earlier whales       against the usual value  +0.0% (+0.0% to +0.0%)
+   both                 against the usual value  +3.2% (+0.0% to +10.6%)
+   earlier whales beyond all instruments     -1.2% (-3.1% to -0.2%)
+      hat17: all instruments +10.4% (+0.4% to +42.5%), earlier whales beyond them -1.0% (-4.1% to +0.1%)
+      hat19: all instruments +1.3% (-0.0% to +3.8%), earlier whales beyond them -1.3% (-3.7% to +0.0%)
+      vac19: all instruments +3.0% (+0.2% to +11.9%), earlier whales beyond them -1.2% (-4.7% to +0.1%)
+course: 160 whales with an earlier one, 36 weeks, hat17 22, hat19 14, vac19 124
+   one fixed course     against the usual value  +0.0% (+0.0% to +0.0%)
+   clock                against the usual value  +0.0% (-0.0% to +0.0%)
+   echosounder          against the usual value  +2.0% (-0.8% to +5.3%)
+   thermometer          against the usual value  +3.5% (+0.1% to +8.4%)
+   all instruments      against the usual value  +2.1% (+0.2% to +5.6%)
+   earlier whales       against the usual value  -0.5% (-6.4% to +7.8%)
+   both                 against the usual value  +1.6% (-5.3% to +11.5%)
+   earlier whales beyond all instruments     -0.5% (-7.4% to +9.2%)
+      hat17: all instruments +0.4% (-0.0% to +1.5%), earlier whales beyond them -6.4% (-13.1% to +4.7%)
+      hat19: all instruments +2.5% (+0.2% to +7.2%), earlier whales beyond them +20.2% (-8.3% to +64.7%)
+      vac19: all instruments +2.6% (+0.1% to +8.1%), earlier whales beyond them -4.6% (-10.0% to +2.0%)
+2. ONE RECORDING, THE OTHERS IN THE FIRST HALF, A WHALE IN THE SECOND. 95% intervals
+pace: 191 whales with an earlier one, 39 weeks, hat17 66, hat19 38, vac19 87
+   clock                against the usual value  +2.5% (-0.6% to +6.4%)
+   echosounder          against the usual value  -0.0% (-0.0% to +0.0%)
+   thermometer          against the usual value  -3.6% (-10.9% to +7.1%)
+   noise and loudness   against the usual value  -0.1% (-2.5% to +3.1%)
+   all instruments      against the usual value  -1.2% (-6.9% to +8.2%)
+   earlier whales       against the usual value  -19.9% (-37.1% to +9.4%)
+   both                 against the usual value  -20.9% (-39.0% to +9.2%)
+   earlier whales beyond all instruments     -19.9% (-36.7% to +6.9%)
+      hat17: all instruments +0.7% (-1.4% to +2.8%), earlier whales beyond them -6.3% (-52.9% to +59.5%)
+      hat19: all instruments -2.0% (-18.7% to +9.6%), earlier whales beyond them -15.4% (-53.4% to +18.8%)
+      vac19: all instruments -1.7% (-8.9% to +23.4%), earlier whales beyond them -28.4% (-42.6% to +9.0%)
+3. LIKENESS BY THE ANGLE BETWEEN TWO WHALES. 95% intervals
+   pace    same recording     12 to  30 degrees  +0.59 (+0.24 to +0.99)  112 pairs, 31 weeks
+   pace    same recording     30 to  60 degrees  +0.35 (+0.17 to +0.53)  70 pairs, 21 weeks
+   pace    same recording     60 to 180 degrees  +0.70 (-0.11 to +2.26)  36 pairs, 13 weeks
+   pace    0.2 to 1.5 hours   12 to  30 degrees  +0.62 (+0.38 to +0.89)  691 pairs, 51 weeks
+   pace    0.2 to 1.5 hours   30 to  60 degrees  +0.29 (+0.12 to +0.45)  539 pairs, 41 weeks
+   pace    0.2 to 1.5 hours   60 to 180 degrees  +0.19 (+0.04 to +0.35)  389 pairs, 36 weeks
+   course  same recording     12 to  30 degrees  +0.55 (+0.33 to +0.80)  165 pairs, 35 weeks
+   course  same recording     30 to  60 degrees  +0.78 (+0.55 to +1.09)  97 pairs, 21 weeks
+   course  same recording     60 to 180 degrees  +0.51 (-0.23 to +1.25)  43 pairs, 14 weeks
+   course  0.2 to 1.5 hours   12 to  30 degrees  +0.50 (+0.37 to +0.67)  1025 pairs, 55 weeks
+   course  0.2 to 1.5 hours   30 to  60 degrees  +0.66 (+0.45 to +0.91)  753 pairs, 44 weeks
+   course  0.2 to 1.5 hours   60 to 180 degrees  +0.38 (+0.01 to +0.81)  507 pairs, 39 weeks

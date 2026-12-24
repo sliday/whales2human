@@ -1,0 +1,7 @@
+view,field,n,lo,median,hi,close
+all,before,231,21950,22114,22354,231
+all,after,231,21358,21975,22123,218
+clean,before,36,22109,22116.5,22351,36
+clean,after,36,21358,21934.0,21994,33
+matched,before,22,22109,22113.5,22334,22
+matched,after,22,21616,21962.5,21994,22

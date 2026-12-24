@@ -1,0 +1,14 @@
+1. Exact p of the planned rule (all sign patterns)
+   walk before and after  as planned         ratio 1.012 p 0.4060 | after minus mirror p 0.2252 | without L2019 1.07 p 0.0949
+   walk before and after  silent throughout  ratio 0.958 p 0.6754 | after minus mirror p 0.4482 | without L2019 1.06 p 0.2543
+   walk before only       as planned         ratio 1.138 p 0.0439 | after minus mirror p 0.0525 | without L2019 1.26 p 0.0059
+   walk before only       silent throughout  ratio 1.191 p 0.0508 | after minus mirror p 0.0365 | without L2019 1.30 p 0.0214
+2. How often is a planted link as low as the observed ratio when only the walk before is matched? 200 studies a row
+   as planned         observed 1.14, planted 1.00: middle 1.03, as low in 84.5%, as high in 15.5%
+   as planned         observed 1.14, planted 1.25: middle 1.18, as low in 32.5%, as high in 67.5%
+   as planned         observed 1.14, planted 1.50: middle 1.31, as low in 2.5%, as high in 97.5%
+   as planned         observed 1.14, planted 2.00: middle 1.54, as low in 0.0%, as high in 100.0%
+   silent throughout  observed 1.19, planted 1.00: middle 0.97, as low in 94.0%, as high in 6.0%
+   silent throughout  observed 1.19, planted 1.25: middle 1.19, as low in 50.5%, as high in 49.5%
+   silent throughout  observed 1.19, planted 1.50: middle 1.39, as low in 4.5%, as high in 95.5%
+   silent throughout  observed 1.19, planted 2.00: middle 1.84, as low in 0.0%, as high in 100.0%

@@ -1,0 +1,28 @@
+dates of the test on which the plan had a recorder at the same place: BLE 20191028, BLE 20191029, BLE 20191030, BLE 20191031, BLE 20191101, BLE 20191102, BLE 20191103, BLE 20191104, BLE 20191105, BLE 20191106, BLE 20191111
+801 of 22589 cases. Without them:
+PACE, 2202 starts and 2125 stops of another whale, 234 weeks. Longer gaps or louder clicks are positive. 97.5% intervals
+  after a start  +0.31% (-0.55 to +1.16)
+  after a stop   +0.45% (-0.44 to +1.38)
+  company        -0.07% (-0.71 to +0.55)
+  -> NO REACTION beyond the limit
+     BLE: company -0.14 (-1.14 to +0.73), 842 cases, 31 weeks
+     HAT: company +0.96 (-0.86 to +2.77), 220 cases, 39 weeks
+     JAX: company +1.12 (-1.60 to +4.45), 81 cases, 10 weeks
+     NEC: company -0.35 (-1.22 to +0.48), 2222 cases, 58 weeks
+     SAV: company +0.63 (-1.59 to +3.42), 99 cases, 22 weeks
+     VAC: company +0.22 (-1.21 to +1.57), 773 cases, 39 weeks
+     WIL: company +2.06 (-2.28 to +5.40), 69 cases, 26 weeks
+LOUDNESS, 10915 starts and 10620 stops of another whale, 614 weeks. Longer gaps or louder clicks are positive. 97.5% intervals
+  after a start  +0.05 dB (-0.01 to +0.11)
+  after a stop   -0.01 dB (-0.07 to +0.05)
+  company        +0.03 dB (-0.01 to +0.08)
+  -> NO REACTION beyond the limit
+     AE2: company -0.02 (-0.41 to +0.36), 262 cases, 22 weeks
+     BLE: company +0.03 (-0.03 to +0.14), 3682 cases, 55 weeks
+     CHB: company +0.06 (-0.10 to +0.23), 2218 cases, 76 weeks
+     HAT: company +0.03 (-0.13 to +0.18), 908 cases, 76 weeks
+     JAX: company +0.06 (-0.05 to +0.19), 2142 cases, 83 weeks
+     NEC: company +0.07 (-0.03 to +0.17), 4143 cases, 69 weeks
+     SAV: company +0.05 (-0.13 to +0.25), 547 cases, 48 weeks
+     VAC: company +0.03 (-0.06 to +0.12), 5063 cases, 68 weeks
+     WIL: company -0.08 (-0.15 to -0.01), 2570 cases, 117 weeks

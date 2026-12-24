@@ -1,0 +1,3 @@
+real       S 623 together 0.607   S' 632 past 0.595   r in band 0.934
+decoupled      together 0.257          past 0.392   r in band 0.909
+draws at or above the real share: together 0, past 0, of 300

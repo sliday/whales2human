@@ -28,7 +28,7 @@
 
 - From hour 6: 14 against 11.9 (p = .30). From hour 12: 11 against 8.7 (p = .26). Slides of 20 or 60 minutes: p = .15 and .12.
 - Dives from 100 m p = .07, surface at 5 m p = .08, at 20 m p = .04. No single pair is beyond chance.
-- **Arrivals** at the surface within a minute: 27 against 14.4 (p = .006). Coming up together shows more clearly than leaving together.
+- **Arrivals** at the surface within a minute: 27 against 14.4 (p = .006). Coming up together shows more clearly than leaving together. [T-2405](../current/up-together.md) asked whether these joint returns are only left over from going down together. Unclear: after dives begun more than five minutes apart there are 30, against 19 by its planned chance and 24 by a stricter one.
 - Control: 4405963 against four whales over 20 km away, 0 to 4 cases, none beyond chance.
 - A second program sharing no code gives 19 against 14.2, p = .13.
 
@@ -47,6 +47,8 @@ Two of their points we repeated with our own code ([review.py](../../experiments
 ## Limits
 
 One group on one occasion. [T-1540](https://github.com/DenisSergeevitch/whales2human/pull/1540) had already shown that these whales were up together more than by chance, so this was not a blind test. Timing alone shows no signal.
+
+**Counted again in [T-2544](companion-gain.md)** (24 December 2026), on these four whales, the four tagged in April and Dominica: 44 departures one to two minutes after a companion against 26.4 by chance, all 44 in the Gulf, 10 of them 4405963 after 4405841. The same whales, so no new confirmation. As a forecast for the next ten minutes a companion's departure stays undecided.
 
 ## What would settle it
 

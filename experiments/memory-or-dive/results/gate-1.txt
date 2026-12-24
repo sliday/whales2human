@@ -1,0 +1,8 @@
+1396 wearer codas with depth, 22 tags; without depth {}; credited twice 102
+1001 targets with two earlier own codas in the file, 14 whales, 11 days: sw061 375, sw078 79, sw085 153, sw090 125, sw091 70, sw100 62, sw103 25, sw106 43, sw114 19, sw119 30, sw133 20
+phase of targets: {'up': 107, 'down': 253, 'shallow': 557, 'deep': 84} ; phase differs from the last coda in 20
+planted weight 0: gain without phase -0.003, with phase -0.002 (sd 0.006, half-width 0.002); of 100: {'NO ANSWER': 100, 'upper below bar': np.int64(100), 'lower above 0': np.int64(0)}
+planted weight 0.05: gain without phase +0.045, with phase +0.029 (sd 0.023, half-width 0.048); of 100: {'NO ANSWER': 91, 'upper below bar': np.int64(20), 'lower above 0': np.int64(15), 'SUPPORTED': 2, 'REFUTED': 7}
+planted weight 0.1: gain without phase +0.088, with phase +0.067 (sd 0.033, half-width 0.068); of 100: {'NO ANSWER': 57, 'upper below bar': np.int64(2), 'lower above 0': np.int64(48), 'REFUTED': 43}
+planted weight 0.15: gain without phase +0.119, with phase +0.097 (sd 0.039, half-width 0.081); of 100: {'REFUTED': 66, 'upper below bar': np.int64(1), 'lower above 0': np.int64(66), 'NO ANSWER': 33, 'SUPPORTED': 1}
+planted weight 0.3: gain without phase +0.204, with phase +0.170 (sd 0.053, half-width 0.109); of 100: {'REFUTED': 91, 'upper below bar': np.int64(0), 'lower above 0': np.int64(91), 'NO ANSWER': 9}

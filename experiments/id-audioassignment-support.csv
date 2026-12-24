@@ -1,0 +1,9 @@
+step,trials,queries,days,names
+bank_screen,2656,43,5,4
+bank_mutual,702,19,2,3
+bank_four_components,640,19,2,3
+bank_four_durations,485,13,2,3
+strict_screen,2656,43,5,4
+strict_mutual,702,19,2,3
+strict_four_components,640,19,2,3
+strict_four_durations,485,13,2,3

@@ -1,0 +1,5 @@
+canyon2018: 12 of 355 tracks are not even
+rest2018: 32 of 873 tracks are not even
+canyon2019: 38 of 90 tracks are not even
+slope2019: 17 of 47 tracks are not even
+even tracks only: +8.1 in 100 (-1.2 to +17.1), p 0.003, near ends 86 of 251 pairs, 65.5 expected, 25 days

@@ -1,0 +1,16 @@
+Full-sample cross-count: 75,537 files, 15,878 eligible with shots, 11,115 whales, 3,217 both on 533 station-days.
+Supplied trains and shots; independent hourly stages and click search for deaf controls.
+5000 injections; 4911 deaf recovered; 4891 delay and 4813 pause plants; 3217 matched anchors.
+Delay: heard 0.00926637, matched 0.00926637, deaf -0.000124306, planted 0.121237, heard_planted 0.104324, other 0.0324092.
+  heard_minus_deaf: 0.00939068 ± 0.0380414
+  heard_minus_other: -0.0231428 ± 0.0270175
+  planted_minus_heard: 0.111971 ± 0.0294572
+  added_minus_real: 0.085667 ± 0.0402669
+  2/4 eligible stations positive; rule: undecided.
+Pause: heard 0.0401186, matched 0.0401186, deaf 0.0464162, planted 0.13283, heard_planted 0.129606, other 0.0296332.
+  heard_minus_deaf: -0.00629757 ± 0.0329473
+  heard_minus_other: 0.0104855 ± 0.0327427
+  planted_minus_heard: 0.0927114 ± 0.0322762
+  added_minus_real: 0.0957847 ± 0.0418349
+  3/4 eligible stations positive; rule: no.
+Verdict: undecided.

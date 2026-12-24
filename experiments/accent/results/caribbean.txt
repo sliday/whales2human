@@ -1,0 +1,4 @@
+groups: 12 (5 dates), 15 (2 dates), 16 (3 dates), 4 (3 dates), 5 (2 dates), EC1 (64 dates), K (6 dates), P (3 dates), X (2 dates)
+   speed  r +0.75 (band +0.07 to +1.44, renamed -0.01)  one-sided p 0.0024  | same length r +0.89
+   last   r +0.14 (band -0.04 to +0.31, renamed +0.00)  one-sided p 0.0590  | same length r +0.41
+   first  r +0.24 (band +0.01 to +0.46, renamed +0.00)  one-sided p 0.0120  | same length r +0.67

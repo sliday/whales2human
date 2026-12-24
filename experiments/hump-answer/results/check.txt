@@ -1,0 +1,9 @@
+mn23_201a mn23_201b: marked caller the same, lag kept 102 of 113; marked caller changes, lag kept 7 of 7
+mn23_201a mn23_201c: marked caller the same, lag kept 38 of 46; marked caller changes, lag kept 2 of 3
+mn23_201b mn23_201c: marked caller the same, lag kept 49 of 55; marked caller changes, lag kept 7 of 9
+mn23_204b mn23_204c: marked caller the same, lag kept 229 of 269; marked caller changes, lag kept 12 of 20
+mn24_202a mn24_202b: marked caller the same, lag kept 23 of 27; marked caller changes, lag kept 4 of 6
+mn25_174a mn25_174b: marked caller the same, lag kept 29 of 29; marked caller changes, lag kept 0 of 0
+mn25_174a mn25_174c: marked caller the same, lag kept 6 of 8; marked caller changes, lag kept 0 of 0
+mn25_174b mn25_174c: marked caller the same, lag kept 2 of 2; marked caller changes, lag kept 0 of 0
+mn25_176a mn25_176b: marked caller the same, lag kept 1 of 1; marked caller changes, lag kept 1 of 1

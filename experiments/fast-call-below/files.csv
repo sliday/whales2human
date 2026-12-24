@@ -1,0 +1,27 @@
+recording,date,start,state_at_call,state_later,goes_or_stays_below
+037,26 Feb,slower,not under,not under,0
+038,26 Feb,slower,not under,not under,0
+070,28 Feb-1 Mar,fast,unclear,not under,0
+086,2 Mar,fast,not under,under,1
+093,2-3 Mar,fast,unclear,under,1
+093b,2-3 Mar,fast,under,under,1
+104,3-4 Mar,slower,not under,not under,0
+109,4 Mar,slower,under,under,1
+116,4 Mar,slower,not under,under,1
+131,5 Mar,fast,under,under,1
+163,7-9 Mar,fast,under,not under,0
+163b,7-9 Mar,fast,under,under,1
+163c,7-9 Mar,fast,under,not under,0
+184,9-10 Mar,fast,under,not under,0
+190,9-10 Mar,slower,not under,not under,0
+192,9-10 Mar,slower,under,under,1
+205,13 Mar,fast,under,not under,0
+213,13 Mar,fast,not under,not under,0
+213b,13 Mar,fast,under,under,1
+221,13 Mar,slower,not under,under,1
+222,13 Mar,slower,not under,not under,0
+223,13 Mar,slower,not under,not under,0
+224,13 Mar,slower,not under,not under,0
+225,13 Mar,fast,under,under,1
+232,15 Mar,fast,under,under,1
+239,15 Mar,fast,not under,not under,0

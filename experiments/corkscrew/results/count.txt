@@ -1,0 +1,3 @@
+tags 22, ways down 139, ways up 125, minutes 1030 and 797; spin against the change of roll while level: r 0.98 (lowest 0.91)
+   turning on the way down, both ways added: 2.87 turns in the median
+   turning on the way up, both ways added: 1.19 turns in the median

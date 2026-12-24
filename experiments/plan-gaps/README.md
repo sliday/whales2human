@@ -65,6 +65,8 @@ One paragraph in [AGENTS.md](../../AGENTS.md#before-looking-at-the-answer), unde
 
 > **Put the whole method in the text.** Write every rule and constant that decides who qualifies or how a case is scored into the plan: thresholds, clock offsets, where a record begins and which calls a screen covers. A reader with the plan and the source files, without your program, should reach your counts. Copy a rule you take from another plan or program and link its origin. A rule settled while coding goes in as a dated note before scoring. One found afterwards is named on the result page with the count under the other reading.
 
+**Done for three of the four, 23 December 2026:** [three blind readers](readers.md) followed the text and not the program in #1354 and #1369, and found #1445 clear. Each text had a second gap.
+
 **Next test.** Give the four texts to T-1359's blind calculators as they stand and see which reading each takes. Ask the authors of #1354 and #1369 which reading they meant.
 
 ## Corrected after review
@@ -76,5 +78,9 @@ One paragraph in [AGENTS.md](../../AGENTS.md#before-looking-at-the-answer), unde
 3. **#1401 did not begin from the text.** Its pair lists and clock seconds came from the PR's program. By the plan's own rule it is listed and not counted, so five of eight became four of seven.
 
 The [plan](plan.md) is left as first committed. Its sentence "Five recounts needed a rule from the program" counts #1401.
+
+## Added 23 December 2026
+
+[Three blind readers of #1452](readers-1452.md) found that two of its four stays rest on a sensor fault in 133b, which the program reads as a dive. My own code repeated the four and did not notice it. The counts of #1452 on this page (4, 6 and 2) are for the pressure as recorded. Without the fault they are 2, 3 and 2. The verdict stays.
 
 Data behind the recounts: [S01](../../SOURCES.md#s01-dominica-dialogues) · [S06](../../SOURCES.md#s06-depth-and-posture) · [S19A](../../SOURCES.md#s19a-retagged-deployment) · [S160W](../../SOURCES.md#s160w-norway-2019-paired-tags) · [S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales). No source rows are published.

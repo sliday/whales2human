@@ -1,0 +1,11 @@
+pair                     minutes  of these heading changed by 15 degrees or more:  minutes  score as published  new
+sw14_106a sw14_106b       96                                                        17          +0.68          +0.84
+sw14_114a sw14_114b      174                                                        69          +0.51          +0.68
+sw14_119a sw14_119b      304                                                        92          +0.55          +0.51
+sw15_078a sw15_078b       96                                                        33          -0.17          -0.41
+sw15_078a sw15_078c      295                                                        34          +0.30          +0.40
+sw15_078b sw15_078c       90                                                        12          +0.51          +0.16
+sw15_090a sw15_090b      268                                                        99          +0.47          +0.55
+sw15_091a sw15_091b      246                                                        55          +0.41          +0.63
+sw15_100a sw15_100b       64                                                         4          +0.39          +0.11
+together: 415 minutes, +0.48 as published, +0.53 with the new heading; higher in 18 of 29 shared dives (62%)

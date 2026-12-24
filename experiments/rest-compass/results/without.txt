@@ -1,0 +1,13 @@
+nose above level, degrees: median near the surface (depth below 1.5 m) and in rest, by eighths and quarters of the record; share of rest within 45 degrees
+   mn09_127a: surface 3 3 3 -1 1 1 -1 1; rest -6 15 4 11; 91%
+   mn09_148a: surface -0 -0 -0 0 1 0 0 -6; rest -5 -4 -2 -6; 99%
+   mn09_152a: surface 3 3 -3 -4 -4 -5 -4 -16; rest 6 -9 -10 -3; 94%
+   mn10_132a: surface 72 71 72 72 65 65 65 59; rest 63 64 62 65; 10%
+   mn10_133a: surface 2 2 1 -0 -2 -4 0 -2; rest -1 -0 -5 -4; 99%
+   mn10_139a: surface 2 1 1 1 5 4 4 -77; rest -1 2 -2 3; 100%
+   mn10_144a: surface -5 -3 3 7 9 11 13 -2; rest -2 1 13 12; 84%
+   mn10_151a: surface 3 1 0 0 1 1 2 -4; rest -5 -4 -4 1; 99%
+all eight: rest +0.28 (p 0.136), travel +0.46 (p 0.032), exploring +0.49 (p 0.027), feeding +0.22 (p 0.192)
+   travel minus rest +0.19, above zero in 4 of 8, two-sided p 0.64 (every flip of signs); rest against travel of the same whale +0.38
+without mn10_132a: rest +0.20 (p 0.227), travel +0.61 (p 0.010), exploring +0.47 (p 0.042), feeding +0.35 (p 0.102)
+   travel minus rest +0.41, above zero in 4 of 7, two-sided p 0.34 (every flip of signs); rest against travel of the same whale +0.43

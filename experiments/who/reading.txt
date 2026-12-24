@@ -1,0 +1,2 @@
+Northeast Channel, three seasons: 4992 tracks, 1667 clear in both halves: less than 0.1 ms apart 99.8%, 0.1 to 0.3 0.2%, 0.3 to 0.5 0.0%, more than 0.5 0.0%
+Inside the Gulf, six recorders: 1699 tracks, 588 clear in both halves: less than 0.1 ms apart 99.7%, 0.1 to 0.3 0.2%, 0.3 to 0.5 0.0%, more than 0.5 0.2%

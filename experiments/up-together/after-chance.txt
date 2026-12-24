@@ -1,0 +1,5 @@
+no link, whole records slid                apart 19.7; planned dealing 20.7, p <= .025 in 1%, <= .05 in 2%; fitting dealing 20.5, 1%, 1%
+meet in 16%                                apart 32.9; planned dealing 21.0, p <= .025 in 68%, <= .05 in 80%; fitting dealing 21.6, 68%, 77%
+meet in 16%, later dives move along        apart 32.4; planned dealing 20.4, p <= .025 in 67%, <= .05 in 79%; fitting dealing 22.4, 55%, 71%
+meet in 30%, later dives move along        apart 42.8; planned dealing 20.4, p <= .025 in 99%, <= .05 in 100%; fitting dealing 23.6, 97%, 100%
+no link below, wait at the surface, 0.9    apart 18.2; planned dealing 18.3, p <= .025 in 3%, <= .05 in 4%; fitting dealing 18.3, 2%, 2%

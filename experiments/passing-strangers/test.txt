@@ -1,0 +1,14 @@
+no link at all                                                   COMPANY   0% PLACE   0% UNDECIDED   0% NOTHING TO EXPLAIN 100%   mean strangers +0.01 companions +0.00
+no link, each whale keeps its own course for days                COMPANY   0% PLACE   0% UNDECIDED   0% NOTHING TO EXPLAIN 100%   mean strangers +0.01 companions -0.00
+place only, 0.7                                                  COMPANY   0% PLACE  89% UNDECIDED  11% NOTHING TO EXPLAIN   0%   mean strangers +0.66 companions +0.67
+place only, 0.5                                                  COMPANY   2% PLACE  60% UNDECIDED  38% NOTHING TO EXPLAIN   0%   mean strangers +0.47 companions +0.48
+place only, 0.3                                                  COMPANY   3% PLACE  10% UNDECIDED  32% NOTHING TO EXPLAIN  56%   mean strangers +0.28 companions +0.29
+company only, 0.7                                                COMPANY  98% PLACE   0% UNDECIDED   2% NOTHING TO EXPLAIN   0%   mean strangers +0.01 companions +0.68
+company only, 0.5                                                COMPANY  90% PLACE   0% UNDECIDED  10% NOTHING TO EXPLAIN   0%   mean strangers +0.01 companions +0.48
+company only, 0.3                                                COMPANY  30% PLACE   0% UNDECIDED  16% NOTHING TO EXPLAIN  54%   mean strangers +0.01 companions +0.29
+half place, half company, 0.35 each                              COMPANY  41% PLACE   6% UNDECIDED  54% NOTHING TO EXPLAIN   0%   mean strangers +0.33 companions +0.67
+ARTEFACT company 0.7, a third of the strangers are companions    COMPANY  70% PLACE   1% UNDECIDED  29% NOTHING TO EXPLAIN   0%   mean strangers +0.22 companions +0.68
+ARTEFACT no link, both fixes share an error of 8 km              COMPANY   3% PLACE  10% UNDECIDED  29% NOTHING TO EXPLAIN  58%   mean strangers +0.30 companions +0.29
+ARTEFACT company 0.7, both fixes share an error of 8 km          COMPANY  66% PLACE   2% UNDECIDED  32% NOTHING TO EXPLAIN   0%   mean strangers +0.30 companions +0.77
+whole tracks without any link, course kept 0.05 from day to day {'NOTHING TO EXPLAIN': 197, 'COMPANY': 3}  mean strangers +0.03 companions +0.05, days 94 and 29
+whole tracks without any link, course kept 0.60 from day to day {'NOTHING TO EXPLAIN': 178, 'COMPANY': 9, 'TOO FEW': 11, 'UNDECIDED': 2}  mean strangers -0.00 companions +0.03, days 79 and 12

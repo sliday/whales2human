@@ -1,0 +1,26 @@
+cluster	region	units_or_dates	repertoires	positive	share
+east.1	east	Pylos+Veneti+Zak+Zakpylos+Zante	14	7	0.500000
+east.2	east	Chromo	6	2	0.333333
+east.3	east	Bestend	3	0	0.000000
+east.4	east	Keri	6	3	0.500000
+east.5	east	Ippolyti	1	0	0.000000
+east.6	east	Palaio	2	0	0.000000
+east.7	east	Kythira	3	1	0.333333
+east.8	east	Antikythira	1	0	0.000000
+east.9	east	Casper	3	1	0.333333
+east.10	east	Lakon	2	1	0.500000
+east.11	east	Falasa	1	0	0.000000
+west.1	west	2004-07-31 to 2004-08-02	3	0	0.000000
+west.2	west	2006-07-23 to 2006-07-23	1	0	0.000000
+west.3	west	2019-05-15 to 2019-05-31	2	1	0.500000
+west.4	west	2019-08-15 to 2019-09-07	3	0	0.000000
+west.5	west	2020-06-25 to 2020-06-25	1	0	0.000000
+west.6	west	2021-06-08 to 2021-07-04	2	0	0.000000
+west.7	west	2021-09-12 to 2021-09-12	1	0	0.000000
+west.8	west	2007-07-11 to 2007-07-11	1	0	0.000000
+west.9	west	2014-07-27 to 2014-08-05	2	0	0.000000
+west.10	west	2018-07-19 to 2018-07-24	2	0	0.000000
+west.11	west	2008-07-20 to 2008-07-20	1	0	0.000000
+west.12	west	2005-07-19 to 2005-07-22	3	0	0.000000
+west.13	west	2017-08-04 to 2017-08-23	2	0	0.000000
+west.14	west	2013-07-15 to 2013-08-01	2	1	0.500000

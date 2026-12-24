@@ -1,0 +1,4 @@
+independent clocks, 50 data sets: wearer median ratio 1.05, interval above 1 in 5, below 1 in 2; non-wearer median ratio 0.98, interval above 1 in 0, below 1 in 2
+clocks plus joint starts, 50 data sets: wearer median ratio 1.00, interval above 1 in 0, below 1 in 6; non-wearer median ratio 0.92, interval above 1 in 0, below 1 in 7
+own steady paces plus joint starts, 50 data sets: wearer median ratio 0.89, interval above 1 in 0, below 1 in 8; non-wearer median ratio 0.87, interval above 1 in 0, below 1 in 15
+joiner held back, rate x 0.35, 50 data sets: wearer median ratio 0.69, interval above 1 in 0, below 1 in 38; non-wearer median ratio 0.65, interval above 1 in 0, below 1 in 47

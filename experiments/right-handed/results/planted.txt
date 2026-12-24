@@ -1,0 +1,6 @@
+tags 25, whales 18, rolls over 1769, dives 164, by tag 106a 66, 106b 72, 114a 66, 114b 80, 119a 89, 119b 85, 061a 64, 061b 64, 061c 72, 078a 115, 078b 42, 078c 104, 085a 88, 090a 90, 090b 66, 090c 68, 091a 63, 091b 82, 097a 60, 100a 25, 100b 71, 103a 66, 115a 13, 133a 106, 134a 52
+no side: test 1 finds 0.01, test 2 0.03
+all whales 55 to 45: test 1 finds 0.78, test 2 0.02
+all whales 60 to 40: test 1 finds 1.00, test 2 0.04
+each its own, spread 10 points: test 1 finds 0.04, test 2 0.96
+each its own, spread 20 points: test 1 finds 0.02, test 2 1.00

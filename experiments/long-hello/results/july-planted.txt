@@ -1,0 +1,15 @@
+silence of 60 s: 11 exchanges, 934 calls, 5.13 clicks a call
+   first call 0 clicks longer: found in 2%
+   first call 0.5 clicks longer: found in 24%
+   first call 1 clicks longer: found in 92%
+   first call 1.5 clicks longer: found in 100%
+silence of 30 s: 20 exchanges, 1122 calls, 5.12 clicks a call
+   first call 0 clicks longer: found in 3%
+   first call 0.5 clicks longer: found in 45%
+   first call 1 clicks longer: found in 100%
+   first call 1.5 clicks longer: found in 100%
+silence of 15 s: 49 exchanges, 3129 calls, 5.15 clicks a call
+   first call 0 clicks longer: found in 3%
+   first call 0.5 clicks longer: found in 94%
+   first call 1 clicks longer: found in 100%
+   first call 1.5 clicks longer: found in 100%

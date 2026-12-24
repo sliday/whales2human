@@ -1,0 +1,4 @@
+none    last 0.82, 2 to 4 min ago 0.84, next 0.88; one side only: last 0.80, next 0.94; T-128 says shared timing in 0 of 20
+answer  last 1.91, 2 to 4 min ago 0.74, next 0.87; one side only: last 2.07, next 0.98; T-128 says shared timing in 0 of 20
+spells  last 1.50, 2 to 4 min ago 1.29, next 1.42; one side only: last 1.67, next 1.67; T-128 says shared timing in 20 of 20
+sight   last 1.16, 2 to 4 min ago 0.94, next 1.60; one side only: last 1.45, next 2.05; T-128 says shared timing in 0 of 20

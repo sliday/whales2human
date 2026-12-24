@@ -1,0 +1,85 @@
+== seven dates, accelerometer on all three
+1. shared course
+  sw14_106a sw14_106b FRUIT   SOURSOP   103 minutes  score +0.691   within dives +0.329
+  sw14_114a sw14_114b SOPH    JOCASTA   175 minutes  score +0.540   within dives -0.032
+  sw14_119a sw14_119b SALLY   TBB       306 minutes  score +0.633   within dives +0.138
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.368   within dives +0.176
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.611   within dives +0.004
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.099
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  average of 7 dates +0.540 (dates resampled +0.419 to +0.630). Strangers +0.068, 95% below +0.270, p 0.0000. Needed +0.270
+  strangers at the same time after tagging +0.050, 90 pairs
+3. course changes within dives +0.066. Strangers -0.000, 95% below +0.083, p 0.0912
+2. next two minutes, partial correlation
+  given own last five minutes: +0.149 on 1348 forecasts. Strangers +0.022, 95% below +0.077, p 0.002
+  given also own older course: +0.104 on 1348 forecasts. Strangers +0.003, 95% below +0.046, p 0.002
+== seven dates, 106b by the magnetometer
+1. shared course
+  sw14_106a sw14_106b FRUIT   SOURSOP   103 minutes  score +0.254   within dives -0.065
+  sw14_114a sw14_114b SOPH    JOCASTA   175 minutes  score +0.540   within dives -0.032
+  sw14_119a sw14_119b SALLY   TBB       306 minutes  score +0.633   within dives +0.138
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.368   within dives +0.176
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.611   within dives +0.004
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.099
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  average of 7 dates +0.478 (dates resampled +0.352 to +0.589). Strangers +0.076, 95% below +0.272, p 0.0000. Needed +0.272
+  strangers at the same time after tagging +0.080, 90 pairs
+3. course changes within dives +0.010. Strangers -0.001, 95% below +0.079, p 0.4060
+2. next two minutes, partial correlation
+  given own last five minutes: +0.147 on 1348 forecasts. Strangers +0.025, 95% below +0.081, p 0.002
+  given also own older course: +0.106 on 1348 forecasts. Strangers +0.006, 95% below +0.049, p 0.002
+== seven dates, 119b by the magnetometer
+1. shared course
+  sw14_106a sw14_106b FRUIT   SOURSOP   103 minutes  score +0.691   within dives +0.329
+  sw14_114a sw14_114b SOPH    JOCASTA   175 minutes  score +0.540   within dives -0.032
+  sw14_119a sw14_119b SALLY   TBB       306 minutes  score -0.313   within dives -0.031
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.368   within dives +0.176
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.611   within dives +0.004
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.099
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  average of 7 dates +0.405 (dates resampled +0.143 to +0.604). Strangers +0.037, 95% below +0.237, p 0.0005. Needed +0.237
+  strangers at the same time after tagging +0.013, 90 pairs
+3. course changes within dives +0.042. Strangers +0.000, 95% below +0.083, p 0.1898
+2. next two minutes, partial correlation
+  given own last five minutes: +0.080 on 1348 forecasts. Strangers +0.010, 95% below +0.067, p 0.023
+  given also own older course: +0.059 on 1348 forecasts. Strangers -0.002, 95% below +0.042, p 0.010
+== seven dates, 106b and 119b by the magnetometer
+1. shared course
+  sw14_106a sw14_106b FRUIT   SOURSOP   103 minutes  score +0.254   within dives -0.065
+  sw14_114a sw14_114b SOPH    JOCASTA   175 minutes  score +0.540   within dives -0.032
+  sw14_119a sw14_119b SALLY   TBB       306 minutes  score -0.313   within dives -0.031
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.368   within dives +0.176
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.611   within dives +0.004
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.099
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  average of 7 dates +0.343 (dates resampled +0.097 to +0.541). Strangers +0.043, 95% below +0.240, p 0.0032. Needed +0.240
+  strangers at the same time after tagging +0.034, 90 pairs
+3. course changes within dives -0.014. Strangers -0.000, 95% below +0.082, p 0.6108
+2. next two minutes, partial correlation
+  given own last five minutes: +0.081 on 1348 forecasts. Strangers +0.013, 95% below +0.069, p 0.021
+  given also own older course: +0.062 on 1348 forecasts. Strangers +0.000, 95% below +0.043, p 0.010
+== seven dates, magnetometer on all three
+1. shared course
+  sw14_106a sw14_106b FRUIT   SOURSOP   103 minutes  score +0.254   within dives -0.065
+  sw14_114a sw14_114b SOPH    JOCASTA   175 minutes  score -0.060   within dives +0.037
+  sw14_119a sw14_119b SALLY   TBB       306 minutes  score -0.313   within dives -0.031
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.368   within dives +0.176
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.611   within dives +0.004
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.099
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  average of 7 dates +0.257 (dates resampled +0.005 to +0.491). Strangers +0.054, 95% below +0.251, p 0.0445. Needed +0.251
+  strangers at the same time after tagging +0.064, 90 pairs
+3. course changes within dives -0.005. Strangers -0.000, 95% below +0.082, p 0.5320
+2. next two minutes, partial correlation
+  given own last five minutes: +0.068 on 1348 forecasts. Strangers +0.020, 95% below +0.075, p 0.078
+  given also own older course: +0.055 on 1348 forecasts. Strangers +0.004, 95% below +0.045, p 0.018

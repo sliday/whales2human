@@ -1,0 +1,2 @@
+hits 305; later minus early 87.2 km; 584 of 40000 shuffles as large, p = 0.0146
+hits 305; later minus early 87.2 km; 549 of 40000 shuffles as large, p = 0.0137

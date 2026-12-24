@@ -1,0 +1,106 @@
+losses 117  meetings 38  joint days watched 719
+expected by accident 27.3 (10.6 to 47.3)  ratio 1.39  p more 0.145  p fewer 0.856
+lasting losses 53  meetings 13  watched 341 expected by accident 11.4 (0.0 to 27.5)  p more 0.373
+VERDICT UNDECIDED
+
+planned variants, none decides
+season 2002                                  losses  41  watched  282  meetings   7  by accident   0.0 (0.0 to 0.0)  p more 0.001
+season 2003                                  losses  50  watched  262  meetings  23  by accident  11.2 (3.2 to 21.2)  p more 0.014
+season 2004                                  losses   0  watched    0  meetings   0  by accident   0.0 (0.0 to 0.0)  p more 1.000
+season 2005                                  losses  12  watched   60  meetings   1  by accident   3.6 (0.0 to 30.0)  p more 0.408
+season 2011                                  losses  14  watched  115  meetings   7  by accident   3.5 (0.0 to 17.7)  p more 0.181
+season 2013                                  losses   0  watched    0  meetings   0  by accident   0.0 (0.0 to 0.0)  p more 1.000
+NEAR 8.3 instead of 16                       losses  67  watched  493  meetings  15  by accident   6.7 (0.0 to 21.4)  p more 0.106
+FAR 60 instead of 40                         losses  99  watched  600  meetings  30  by accident  20.4 (6.7 to 38.0)  p more 0.130
+FAR 80 instead of 40                         losses  79  watched  521  meetings  21  by accident  13.7 (0.0 to 30.1)  p more 0.161
+JOINT 4 instead of 2.5                       losses 131  watched  883  meetings  44  by accident  39.5 (20.0 to 64.1)  p more 0.335
+FOLLOW 30 instead of 60                      losses 117  watched  570  meetings  28  by accident  21.0 (5.1 to 39.8)  p more 0.226
+FOLLOW 120 instead of 60                     losses 117  watched  849  meetings  40  by accident  30.6 (11.6 to 52.2)  p more 0.205
+
+every pair with a loss; days from loss to meeting
+2002 2505647 2505650 losses 1 meetings 0 watched 20 
+2002 2505647 2505726 losses 1 meetings 0 watched 16 
+2002 2505649 2505655 losses 1 meetings 0 watched 10 
+2002 2505649 2505701 losses 2 meetings 1 watched 8 2d
+2002 2505649 2505709 losses 1 meetings 0 watched 6 
+2002 2505649 2505719 losses 1 meetings 0 watched 1 
+2002 2505650 2505655 losses 1 meetings 0 watched 16 
+2002 2505650 2505660 losses 1 meetings 0 watched 5 
+2002 2505650 2505701 losses 1 meetings 0 watched 26 
+2002 2505650 2505709 losses 1 meetings 0 watched 17 
+2002 2505650 2505726 losses 1 meetings 0 watched 9 
+2002 2505654 2505701 losses 1 meetings 0 watched 0 
+2002 2505655 2505660 losses 1 meetings 0 watched 1 
+2002 2505655 2505669 losses 2 meetings 1 watched 9 18d
+2002 2505655 2505670 losses 1 meetings 0 watched 6 
+2002 2505655 2505685 losses 1 meetings 0 watched 1 
+2002 2505655 2505701 losses 2 meetings 1 watched 12 19d
+2002 2505655 2505709 losses 2 meetings 1 watched 9 13d
+2002 2505655 2505726 losses 2 meetings 1 watched 10 1d
+2002 2505660 2505701 losses 1 meetings 0 watched 9 
+2002 2505660 2505709 losses 1 meetings 0 watched 2 
+2002 2505660 2505726 losses 1 meetings 0 watched 3 
+2002 2505669 2505685 losses 1 meetings 0 watched 1 
+2002 2505669 2505709 losses 2 meetings 1 watched 4 23d
+2002 2505669 2505710 losses 1 meetings 0 watched 6 
+2002 2505669 2505726 losses 1 meetings 0 watched 12 
+2002 2505670 2505726 losses 1 meetings 0 watched 7 
+2002 2505685 2505701 losses 1 meetings 0 watched 6 
+2002 2505685 2505726 losses 2 meetings 1 watched 1 7d
+2002 2505701 2505709 losses 1 meetings 0 watched 1 
+2002 2505701 2505710 losses 1 meetings 0 watched 9 
+2002 2505701 2505726 losses 1 meetings 0 watched 21 
+2002 2505709 2505710 losses 1 meetings 0 watched 6 
+2002 2505709 2505726 losses 1 meetings 0 watched 12 
+2003 2800826 2800833 losses 1 meetings 0 watched 3 
+2003 2800826 2800843 losses 2 meetings 0 watched 3 
+2003 2800827 2800833 losses 1 meetings 0 watched 0 
+2003 2800827 2800843 losses 1 meetings 1 watched 5 22d
+2003 2800827 2805678 losses 1 meetings 1 watched 9 33d
+2003 2800827 2805719 losses 1 meetings 0 watched 1 
+2003 2800827 2810820 losses 1 meetings 0 watched 0 
+2003 2800828 2800829 losses 1 meetings 0 watched 7 
+2003 2800828 2800833 losses 1 meetings 0 watched 2 
+2003 2800828 2800843 losses 2 meetings 1 watched 21 54d
+2003 2800828 2805710 losses 1 meetings 0 watched 14 
+2003 2800828 2805719 losses 2 meetings 1 watched 17 40d
+2003 2800829 2801385 losses 1 meetings 0 watched 6 
+2003 2800829 2805719 losses 5 meetings 4 watched 25 29d 28d 27d 18d
+2003 2800829 2805720 losses 2 meetings 1 watched 2 3d
+2003 2800833 2805719 losses 3 meetings 2 watched 20 27d 42d
+2003 2800833 2805720 losses 2 meetings 2 watched 8 16d 3d
+2003 2800833 2810820 losses 1 meetings 0 watched 0 
+2003 2800843 2801385 losses 1 meetings 0 watched 11 
+2003 2800843 2805710 losses 1 meetings 0 watched 11 
+2003 2800843 2805719 losses 7 meetings 6 watched 41 32d 39d 27d 33d 45d 14d
+2003 2800843 2805720 losses 2 meetings 1 watched 5 16d
+2003 2801385 2805710 losses 1 meetings 1 watched 1 12d
+2003 2801385 2805719 losses 1 meetings 0 watched 11 
+2003 2805654 2805710 losses 1 meetings 0 watched 11 
+2003 2805678 2805710 losses 2 meetings 1 watched 5 23d
+2003 2805678 2805719 losses 1 meetings 0 watched 1 
+2003 2805678 2810820 losses 1 meetings 0 watched 0 
+2003 2805710 2805719 losses 2 meetings 1 watched 13 39d
+2003 2805719 2805720 losses 1 meetings 0 watched 9 
+2005 3700836 3700846 losses 1 meetings 0 watched 9 
+2005 3700836 3701386 losses 1 meetings 0 watched 6 
+2005 3700836 3705709 losses 1 meetings 0 watched 5 
+2005 3700836 3705800 losses 1 meetings 0 watched 0 
+2005 3700846 3705650 losses 1 meetings 0 watched 1 
+2005 3700846 3705654 losses 1 meetings 0 watched 2 
+2005 3700846 3705709 losses 1 meetings 0 watched 9 
+2005 3700846 3705726 losses 2 meetings 1 watched 16 44d
+2005 3701386 3705650 losses 1 meetings 0 watched 2 
+2005 3701386 3705654 losses 1 meetings 0 watched 4 
+2005 3701386 3705709 losses 1 meetings 0 watched 6 
+2011 2010GoM-Pma-00849 2011 2011GoM-Pma-05921 2011 losses 1 meetings 0 watched 8 
+2011 2011GoM-Pma-00823 2011 2011GoM-Pma-00845 2011 losses 2 meetings 1 watched 10 9d
+2011 2011GoM-Pma-00823 2011 2011GoM-Pma-05921 2011 losses 2 meetings 2 watched 9 7d 2d
+2011 2011GoM-Pma-00832 2011 2011GoM-Pma-05640 2011 losses 1 meetings 0 watched 10 
+2011 2011GoM-Pma-00832 2011 2011GoM-Pma-05826 2011 losses 2 meetings 1 watched 4 4d
+2011 2011GoM-Pma-00838 2011 2011GoM-Pma-00845 2011 losses 1 meetings 1 watched 7 7d
+2011 2011GoM-Pma-00845 2011 2011GoM-Pma-05654 2011 losses 1 meetings 1 watched 10 10d
+2011 2011GoM-Pma-00845 2011 2011GoM-Pma-05655 2011 losses 1 meetings 0 watched 22 
+2011 2011GoM-Pma-05640 2011 2011GoM-Pma-05826 2011 losses 1 meetings 0 watched 6 
+2011 2011GoM-Pma-05654 2011 2011GoM-Pma-05921 2011 losses 1 meetings 1 watched 3 3d
+2011 2011GoM-Pma-05910 2011 2011GoM-Pma-05921 2011 losses 1 meetings 0 watched 26 

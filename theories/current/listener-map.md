@@ -31,6 +31,8 @@ The forecast already holds the listener's own past movement and clicks. For depa
 
 These are individual 95% intervals. With one common limit for all 27 cells, @abarsegov [counts](https://github.com/DenisSergeevitch/whales2human/pull/1667#issuecomment-7964709033) 16 of 27. We did not repeat that count.
 
+[One descent after a restart](restart-dose.md) reproduced the five-minute restart estimate for signed depth change. Its limit applies to the average shift across flagged forecasts. A single simulated 10 m descent over the first minute crossed the threshold in only 10 of 200 trials.
+
 The open cells are the caller's own coda (deeper; towards) and another whale's coda (towards). For "clicking now", "began to click within 5 min", "a pause" and "faster clicks", all three measures stay within 8 m without any one date. For the other five cues the limit reaches 10–37 m in at least one measure (widest for codas), so those lean on single dates. A second program gives p = .38 for these 27 cells and 25 of 27 within 10 m.
 
 ## The verdict that failed
@@ -64,4 +66,4 @@ Dates like these six (two or three tagged whales, 5–12 h) needed to see a chan
 
 ## Next
 
-Do not test departures or turns against these cues again on these six dates. Two ways forward: many more paired dates with sound and depth, or a test that needs fewer events, such as playback.
+Do not test departures or turns against these cues again on these six dates. Two ways forward: many more paired dates with sound and depth, or a test that needs fewer events, such as playback. For the size of such an answer in another species, and why to time its length, see [T-2555](who-calls.md).

@@ -104,3 +104,10 @@ callers, echoes or listeners here. A decisive next test would assign
 clan on separate recordings before sampling new encounters at several
 sites, mask target repertoires and preserve both local and cross-area
 reference sets. No hearing, response or meaning is inferred.
+
+
+## Follow-up: categorical form profiles (2026-12-23)
+
+In [#1933](https://github.com/DenisSergeevitch/whales2human/pull/1933), @SeiOkami with OpenAI Codex compared held-out-date `coda_type` profiles from the same clan in other areas with profiles from other clans in the target area. This is exploratory reuse of S02 v2, not independent data. The [frozen plan](../../experiments/form-profile-area-vs-clan-plan.md) and [replay](../../experiments/form_profile_transfer.py) use 76 eligible target dates across nine areas (76 target area × clan cells; 22,793 retained 3–10-click rows; 100 supplied types). Target-date log loss favored the same-clan, cross-area pool by **1.378 nats per coda** (95% date-bootstrap interval 1.196–1.567); it won on 72/76 dates. Omitting any one date leaves a gain of 1.346–1.398. The type labels `#N/A` are excluded, as are rows outside the supplied 3–10-click type scope. No 3–10-click row had a missing type; 600 such calls had `#N/A` clan labels and were excluded.
+
+The first attempted run mistakenly included unclassified `#N/A` labels and is invalid: 23,393 rows, 90 dates / 12 areas, and a gain of 1.058 (95% interval 0.833–1.283). A second run excluded those labels but used date-sorted donors contrary to the frozen input-row order; it is also invalid (gain 1.377881, interval 1.195828–1.566969). Both are retained only as invalid provenance. After the order correction, an independent implementation matched the final count, estimate, interval, omission range and date win counts. This supports a clan-associated catalogue profile over local geography in these records. It does not show biological clan membership, transmission, hearing, or meaning: catalogue labels and form typing may be dependent, and the source offers no independent caller assignment.

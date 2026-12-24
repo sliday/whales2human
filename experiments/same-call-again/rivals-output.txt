@@ -1,0 +1,9 @@
+type misread in 10% of overlapped codas  same again 0.007  another form 0.025  not told from shared phases 0.023  no 0.945  undecided 0.000
+type misread in 20% of overlapped codas  same again 0.006  another form 0.039  not told from shared phases 0.021  no 0.925  undecided 0.009
+type misread in 30% of overlapped codas  same again 0.003  another form 0.037  not told from shared phases 0.040  no 0.907  undecided 0.013
+10% of overlapped wearer codas not listed  same again 0.010  another form 0.019  not told from shared phases 0.025  no 0.946  undecided 0.000
+20% of overlapped wearer codas not listed  same again 0.012  another form 0.025  not told from shared phases 0.024  no 0.939  undecided 0.000
+shared phases of 10 s, others 30% as busy and 20% fewer changes lost  same again 0.140  another form 0.000  not told from shared phases 0.170  no 0.650  undecided 0.040
+shared phases of 30 s, others 30% as busy and 20% fewer changes lost  same again 0.020  another form 0.000  not told from shared phases 0.175  no 0.730  undecided 0.075
+shared phases of 120 s, others 30% as busy and 20% fewer changes lost  same again 0.025  another form 0.010  not told from shared phases 0.060  no 0.780  undecided 0.125
+shared phases of 300 s, others 30% as busy and 20% fewer changes lost  same again 0.015  another form 0.005  not told from shared phases 0.045  no 0.810  undecided 0.125

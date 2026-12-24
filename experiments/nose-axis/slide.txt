@@ -1,0 +1,57 @@
+inside dives, first half to second half
+  nose, to the side: 49 cases, 9 tags, slope -0.00 (95% -0.06 to 0.04), without any one tag -0.02 to 0.02; says 10 degrees or more: 7, nearer to a still tag 7
+  nose, up or down: 49 cases, 9 tags, slope 0.01 (95% -0.64 to 0.24), without any one tag -0.21 to 0.05; says 10 degrees or more: 2, nearer to a still tag 2
+  tail beats, to the side: 41 cases, 8 tags, slope -0.24 (95% -0.77 to 0.28), without any one tag -0.41 to 0.03; says 10 degrees or more: 6, nearer to a still tag 6
+  nose, to the side, without sw16_133b: 47 cases, 8 tags, slope -0.00 (95% -0.06 to 0.04), without any one tag -0.02 to 0.02; says 10 degrees or more: 7, nearer to a still tag 7
+
+across the surface, second half to first half of the next dive
+  nose, to the side: 39 cases, 9 tags, slope 0.12 (95% -0.01 to 0.54), without any one tag 0.03 to 0.16; says 10 degrees or more: 15, nearer to a still tag 12
+  nose, up or down: 39 cases, 9 tags, slope 0.53 (95% -0.03 to 1.49), without any one tag 0.44 to 0.58; says 10 degrees or more: 1, nearer to a still tag 1
+  tail beats, to the side: 33 cases, 8 tags, slope 0.22 (95% -0.13 to 0.75), without any one tag 0.02 to 0.40; says 10 degrees or more: 13, nearer to a still tag 9
+  nose, to the side, without sw16_133b: 38 cases, 8 tags, slope 0.11 (95% -0.01 to 0.54), without any one tag 0.02 to 0.13; says 10 degrees or more: 15, nearer to a still tag 12
+
+left out: the turn says more than 45 degrees, or one sensor axis has the wrong sign
+  sw14_106b between 6775-14239: says +16, seen +4, tail beats -3
+  sw14_106b dive    14239-16754: says +20, seen +1, tail beats -2
+  sw14_106b between 16754-19904: says +76, seen +74, tail beats -70
+  sw14_114b between 3784-4309: says +8, seen +14, tail beats -13
+  sw14_114b between 18335-18844: says -17, seen -0, tail beats -0
+  sw14_114b dive    18844-21962: says -28, seen -2, tail beats +3
+  sw14_114b between 21962-22396: says +67, seen +0, tail beats +27
+  sw14_114b dive    22396-23339: says +0, seen +14, tail beats -5
+  sw15_061c between 3163-3682: says -154, seen -153, tail beats +38
+
+hours the published nose is off, against the typical one
+tag        turn     dives readable  worn known  >=15  >=30  >=90  worst  not marked in T-1632: >=15  >=30
+sw14_106a  fixed       6        6   5.7   5.7   0.0   0.0   0.0      6                           0.0   0.0
+sw14_106b  changes     8        7   8.9   8.0   3.8   3.5   0.0     43                           3.8   3.5
+sw14_114a  fixed       6        6   6.9   6.9   4.1   0.0   0.0     17                           4.1   0.0
+sw14_114b  changes     7        7   6.5   6.2   1.2   0.7   0.0     59                           1.2   0.7
+sw14_119a  fixed       9        9   9.1   8.0   2.8   0.0   0.0     16                           2.8   0.0
+sw14_119b  fixed       8        8   8.8   7.9   2.8   0.0   0.0     16                           1.9   0.0
+sw15_061a  fixed       5        5   4.2   4.1   0.0   0.0   0.0      5                           0.0   0.0
+sw15_061b  changes     7        6   7.4   5.3   1.6   0.4   0.0     37                           1.6   0.4
+sw15_061c  changes     6        6   6.0   5.4   1.0   0.3   0.0     40                           1.0   0.3
+sw15_078a  fixed       8        7   9.9   6.5   0.0   0.0   0.0     10                           0.0   0.0
+sw15_078b  fixed       3        3   5.1   2.6   0.0   0.0   0.0     14                           0.0   0.0
+sw15_078c  fixed       9        9  10.0   8.0   0.0   0.0   0.0      8                           0.0   0.0
+sw15_085a  fixed       7        7   9.5   8.7   0.0   0.0   0.0      7                           0.0   0.0
+sw15_090a  changes     7        7  10.2   8.8   1.8   0.4   0.0     47                           1.8   0.4
+sw15_090b  fixed       6        6   9.0   8.3   2.0   0.9   0.0     49                           0.0   0.0
+sw15_090c  fixed       6        6   7.9   7.5   1.9   1.9   0.0     40                           0.0   0.0
+sw15_091a  changes     9        9   8.8   7.3   0.3   0.0   0.0     29                           0.3   0.0
+sw15_091b  fixed       7        6   6.7   5.8   1.8   0.0   0.0     17                           1.0   0.0
+sw15_097a  fixed       7        7   6.4   6.3   0.0   0.0   0.0      3                           0.0   0.0
+sw15_100a  changes     3        3   5.7   3.4   0.5   0.0   0.0     25                           0.5   0.0
+sw15_100b  fixed       8        8   9.4   6.7   0.0   0.0   0.0     14                           0.0   0.0
+sw16_103a  changes     6        6   6.1   5.8   0.7   0.0   0.0     23                           0.7   0.0
+sw16_115a  fixed       5        4   4.7   2.8   2.8   1.8   0.0     55                           0.0   0.0
+sw16_115b  fixed       1        1   0.8   0.8   0.8   0.8   0.0     74                           0.8   0.8
+sw16_133a  changes     7        6   6.2   6.1   0.8   0.7   0.4    168                           0.8   0.7
+sw16_133b  changes     3        2   3.9   0.3   0.1   0.0   0.0     26                           0.1   0.0
+sw16_134a  changes     4        4   3.7   3.6   0.1   0.0   0.0     17                           0.1   0.0
+fixed: 16 files, wear 114.1 h, known 96.7 h, off15 18.9 h, off30 5.4 h, off90 0.0 h, new15 10.6 h, new30 0.8 h
+changes: 11 files, wear 73.4 h, known 60.2 h, off15 11.9 h, off30 6.0 h, off90 0.4 h, new15 11.9 h, new30 6.0 h
+all: 27 files, wear 187.5 h, known 156.9 h, off15 30.8 h, off30 11.4 h, off90 0.4 h, new15 22.4 h, new30 6.8 h
+
+the nose in the tag's own frame moves between the halves of a dive by 10 degrees or more in 3 of 161 readable dives, by 15 or more in 0

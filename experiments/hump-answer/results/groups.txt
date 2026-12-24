@@ -1,0 +1,5 @@
+mn23_201: 48 answers against 13.4 by chance (7 to 21), p 0.0002 | marked caller louder by 1.3 dB in the median, by 6 dB or more in 15% of 1549, softer in 35%
+mn23_204: 21 answers against 12.2 by chance (5 to 19), p 0.0095 | marked caller louder by 5.3 dB in the median, by 6 dB or more in 45% of 841, softer in 10%
+mn24_202: 11 answers against 4.1 by chance (1 to 9), p 0.0107 | marked caller louder by 9.2 dB in the median, by 6 dB or more in 70% of 305, softer in 9%
+mn25_174: 19 answers against 11.6 by chance (6 to 18), p 0.0255 | marked caller louder by 12.1 dB in the median, by 6 dB or more in 77% of 875, softer in 4%
+mn25_176: 5 answers against 3.3 by chance (0 to 7), p 0.3794 | marked caller louder by 9.5 dB in the median, by 6 dB or more in 75% of 581, softer in 6%

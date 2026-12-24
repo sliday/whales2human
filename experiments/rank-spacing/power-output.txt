@@ -1,0 +1,15 @@
+observed -0.0363 m/s, lower 95% limit -0.133
+no push    +0.00 m/s: shows as +0.030, found in 6% of tries
+reactive   -0.20 m/s: shows as -0.118, found in 48% of tries; NOT excluded by the 95% interval
+reactive   -0.25 m/s: shows as -0.155, found in 66% of tries; excluded by the 95% interval
+reactive   +0.25 m/s: shows as +0.217, found in 83% of tries
+persistent -0.20 m/s: shows as -0.055, found in 18% of tries; NOT excluded by the 95% interval
+persistent -0.30 m/s: shows as -0.090, found in 36% of tries; NOT excluded by the 95% interval
+persistent -0.40 m/s: shows as -0.118, found in 53% of tries; NOT excluded by the 95% interval
+persistent -0.50 m/s: shows as -0.141, found in 65% of tries; excluded by the 95% interval
+
+--by-season
+observed -0.0486 m/s, lower 95% limit -0.142
+reactive   -0.25 m/s: shows as -0.149, found in 63% of tries; excluded by the 95% interval
+persistent -0.30 m/s: shows as -0.084, found in 32% of tries; NOT excluded by the 95% interval
+persistent -0.50 m/s: shows as -0.132, found in 60% of tries; NOT excluded by the 95% interval

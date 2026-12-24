@@ -1,0 +1,15 @@
+turning on the gap, as scored: -0.51 (95% -0.73 to -0.28), below zero on 17 of 20, one-sided p 0.0002
+rate of roll on the gap: -0.37 (95% -0.72 to +0.02), below zero on 14 of 20, one-sided p 0.0367
+size of the strokes on the gap: -0.35 (95% -0.61 to -0.06), below zero on 15 of 20, one-sided p 0.0130
+turning, roll taken out: -0.44 (95% -0.63 to -0.25), below zero on 17 of 20, one-sided p 0.0003
+turning, roll and strokes taken out: -0.40 (95% -0.58 to -0.21), below zero on 17 of 20, one-sided p 0.0005
+roll, turning taken out: -0.21 (95% -0.54 to +0.13), below zero on 12 of 20, one-sided p 0.1189
+up and down only: +0.21 (95% -0.14 to +0.56), below zero on 6 of 20, one-sided p 0.8641
+left and right only: -0.88 (95% -1.13 to -0.62), below zero on 18 of 20, one-sided p 0.0001
+net turn from the first to the last second: -0.64 (95% -0.93 to -0.30), below zero on 16 of 20, one-sided p 0.0005
+windows more than 60 s from a buzz: -0.51 (95% -0.73 to -0.28), below zero on 16 of 20, one-sided p 0.0003
+windows more than 120 s from a buzz: -0.50 (95% -0.75 to -0.24), below zero on 16 of 20, one-sided p 0.0008
+gap now, turning 40 s earlier: +0.23 (95% +0.11 to +0.36), below zero on 0 of 4, one-sided p 1.0000
+gap now, turning 20 s earlier: -0.31 (95% -0.58 to -0.04), below zero on 11 of 14, one-sided p 0.0243
+gap now, turning 20 s later: -0.00 (95% -0.26 to +0.29), below zero on 8 of 14, one-sided p 0.4933
+gap now, turning 40 s later: +0.12 (95% -0.39 to +0.59), below zero on 1 of 4, one-sided p 0.7475

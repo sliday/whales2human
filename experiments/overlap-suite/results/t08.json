@@ -1,0 +1,33 @@
+{
+  "task_id": "T08",
+  "verdict": "INCONCLUSIVE (underpowered)",
+  "support_ok": false,
+  "n_dev": 427,
+  "n_cue1": 7,
+  "n_cue0": 420,
+  "mixed_dates": 1,
+  "dev_base": 0.38522,
+  "dev_cue": 0.394518,
+  "dev_gain": -0.009298,
+  "dev_rel_pct": -2.414,
+  "full_beta": 0.198893,
+  "sign_folds": "7/7",
+  "jk_min": -0.029743,
+  "jk_max": -0.000644,
+  "p_rot": 0.8971,
+  "placebo_gain": -0.009642,
+  "placebo_beta": 0.286118,
+  "later_n": 92,
+  "later_c1": 7,
+  "later_mixed": 4,
+  "later_gain": 0.005439,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": true,
+    "g5b": true
+  },
+  "task_name": "a_larger_ipi"
+}

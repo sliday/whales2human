@@ -1,0 +1,12 @@
+May 2018 tags, echo tolerance 3 ms: 752 codas kept, 6 dropped, 27 groups: near 20, far 63, ratio 0.74 (0.34 to 1.07)
+   sw140a_Coda_15 1/3, sw140a_Coda_16 0/1, sw140a_Coda_2 0/3, sw140a_Coda_3 0/3, sw140b_Coda_11 2/5, sw140b_Coda_12 1/0, sw140b_Coda_13 0/5, sw140b_Coda_25 5/7, sw140b_Coda_27 2/7, sw140b_Coda_28 2/2, sw140b_Coda_30 0/3, sw140b_Coda_31 0/2, sw140b_Coda_33 0/2, sw140b_Coda_36 5/9, sw140b_Coda_7 0/1, sw143a_Coda_3 0/1, sw143a_Coda_5 0/2, sw143a_Coda_7 0/3, sw143a_Coda_8 2/4
+May 2018 tags, echo tolerance 1 ms: 756 codas kept, 2 dropped, 27 groups: near 21, far 64, ratio 0.77 (0.38 to 1.11)
+May 2018 tags, echo tolerance 10 ms: 717 codas kept, 41 dropped, 27 groups: near 18, far 54, ratio 0.78 (0.38 to 1.13)
+remote 2022-23, echo tolerance 3 ms: 1058 codas kept, 126 dropped, 27 groups: near 44, far 100, ratio 1.03 (0.62 to 1.42)
+   CETI22-027 5/14, CETI23-037 2/5, CETI23-038 1/3, CETI23-086 1/1, CETI23-104 0/2, CETI23-109 0/1, CETI23-116 0/1, CETI23-157 0/3, CETI23-163 3/1, CETI23-164 0/2, CETI23-181 0/2, CETI23-190 1/0, CETI23-203 14/21, CETI23-213 1/4, CETI23-222 7/8, CETI23-223 2/16, CETI23-224 4/8, CETI23-225 1/4, CETI23-232 1/0, CETI23-239 1/4
+remote 2022-23, echo tolerance 1 ms: 1071 codas kept, 113 dropped, 27 groups: near 49, far 102, ratio 1.12 (0.72 to 1.56)
+remote 2022-23, echo tolerance 10 ms: 1019 codas kept, 165 dropped, 27 groups: near 37, far 87, ratio 0.99 (0.56 to 1.47)
+birth 2023, echo tolerance 3 ms: 5379 codas kept, 349 dropped, 17 groups: near 289, far 773, ratio 0.87 (0.74 to 0.99)
+   CETI23-277 22/76, CETI23-278 17/67, CETI23-279 25/62, CETI23-280 2/5, CETI23-281 11/19, CETI23-282 18/29, CETI23-283 13/33, CETI23-285 16/47, CETI23-286 5/17, CETI23-287 26/54, CETI23-288 5/13, CETI23-289 6/20, CETI23-290 3/22, CETI23-291 1/7, CETI23-292 84/194, CETI23-293 29/93, CETI23-294 6/15
+birth 2023, echo tolerance 1 ms: 5454 codas kept, 274 dropped, 17 groups: near 305, far 797, ratio 0.89 (0.76 to 1.00)
+birth 2023, echo tolerance 10 ms: 4882 codas kept, 846 dropped, 17 groups: near 205, far 587, ratio 0.81 (0.70 to 0.92)

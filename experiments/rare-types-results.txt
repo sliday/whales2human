@@ -1,0 +1,110 @@
+planted worlds, share of the 29 rare types' worlds above their own 95% chance line, and with the right parent and click
+  missed share 0.0  true 0.00  above line 0.03  right 0.04  matched by any 0.01
+  missed share 0.1  true 0.05  above line 0.09  right 0.28  matched by any 0.03
+  missed share 0.2  true 0.09  above line 0.21  right 0.38  matched by any 0.04
+  missed share 0.3  true 0.14  above line 0.32  right 0.44  matched by any 0.05
+  missed share 0.4  true 0.18  above line 0.38  right 0.46  matched by any 0.06
+  missed share 0.5  true 0.23  above line 0.43  right 0.49  matched by any 0.08
+  missed share 0.6  true 0.27  above line 0.48  right 0.52  matched by any 0.09
+  missed share 0.7  true 0.31  above line 0.52  right 0.55  matched by any 0.10
+  missed share 0.8  true 0.36  above line 0.54  right 0.55  matched by any 0.12
+  missed share 0.9  true 0.40  above line 0.56  right 0.55  matched by any 0.13
+  missed share 1.0  true 0.45  above line 0.59  right 0.58  matched by any 0.15
+  added  share 0.0  true 0.00  above line 0.03  right 0.04  matched by any 0.09
+  added  share 0.1  true 0.05  above line 0.11  right 0.27  matched by any 0.10
+  added  share 0.2  true 0.10  above line 0.16  right 0.41  matched by any 0.12
+  added  share 0.3  true 0.16  above line 0.22  right 0.47  matched by any 0.13
+  added  share 0.4  true 0.21  above line 0.27  right 0.53  matched by any 0.15
+  added  share 0.5  true 0.26  above line 0.34  right 0.58  matched by any 0.17
+  added  share 0.6  true 0.31  above line 0.39  right 0.62  matched by any 0.18
+  added  share 0.7  true 0.36  above line 0.43  right 0.64  matched by any 0.20
+  added  share 0.8  true 0.42  above line 0.47  right 0.66  matched by any 0.22
+  added  share 0.9  true 0.48  above line 0.54  right 0.67  matched by any 0.24
+  added  share 1.0  true 0.52  above line 0.59  right 0.69  matched by any 0.25
+one wrong click in every coda: share that lands nearest to a rare type
+  added  first 3502/22032 = 15.9%; at 5% of 22032 codas 175 rare rows
+  added  inner 6211/22032 = 28.2%; at 5% of 22032 codas 311 rare rows
+  added  last  3683/22032 = 16.7%; at 5% of 22032 codas 184 rare rows
+  missed first 3016/15991 = 18.9%; at 5% of 15991 codas 151 rare rows
+  missed inner 22999/68107 = 33.8%; at 5% of 15991 codas 270 rare rows
+  missed last  2397/15991 = 15.0%; at 5% of 15991 codas 120 rare rows
+
+missed: type, codas, parent, click | matched by best (chance 50%, 95%) p adjusted | matched by any | share explained [95%] | wrong rate needed in the parent | reading
+    41   22    51    first | 0.00 (0.00, 0.05) p 1.0000 1.000 | 0.00 | 0.00 [0.0, 0.2] | 0.0% of 1439, 0.0% of 0 on its dates | no better than chance
+   410   37    51    first | 0.00 (0.00, 0.03) p 1.0000 1.000 | 0.00 | 1.00 [0.0, 1.0] | 0.0% of 1439, 0.0% of 4 on its dates | no better than chance
+    44   92    51   2 of 5 | 0.02 (0.00, 0.08) p 0.2844 1.000 | 0.04 | 1.00 [0.0, 1.0] | 0.1% of 1439, 9.5% of 21 on its dates | no better than chance
+    46  168    51    first | 0.00 (0.00, 0.01) p 1.0000 1.000 | 0.00 | 0.00 [0.0, 0.4] | 0.0% of 1439, 0.0% of 213 on its dates | no better than chance
+    47  111    51    first | 0.00 (0.00, 0.01) p 1.0000 1.000 | 0.00 | 0.50 [0.0, 1.0] | 0.0% of 1439, 0.0% of 14 on its dates | no better than chance
+    48  117    51    first | 0.00 (0.00, 0.02) p 1.0000 1.000 | 0.00 | 0.20 [0.0, 1.0] | 0.0% of 1439, 0.0% of 7 on its dates | no better than chance
+    49  156    51    first | 0.00 (0.00, 0.01) p 1.0000 1.000 | 0.00 | 0.00 [0.0, 0.8] | 0.0% of 1439, 0.0% of 88 on its dates | no better than chance
+   511  176   614     last | 0.02 (0.01, 0.03) p 0.1379 1.000 | 0.05 | 0.20 [0.0, 1.0] | 1.6% of 247, 2.5% of 160 on its dates | no better than chance
+   512  233    62     last | 0.67 (0.00, 0.20) p 0.0005 0.029 | 0.74 | 1.00 [1.0, 1.0] | 35.9% of 437, 40.6% of 387 on its dates | fits, too many
+   513  292    66     last | 0.05 (0.01, 0.02) p 0.0015 0.075 | 0.14 | 1.00 [0.4, 1.0] | 3.1% of 488, 4.5% of 334 on its dates | no better than chance
+   514  244   610   4 of 6 | 0.01 (0.01, 0.03) p 0.4488 1.000 | 0.04 | 0.36 [0.0, 1.0] | 1.7% of 177, 5.5% of 55 on its dates | no better than chance
+    52  324   613    first | 0.08 (0.01, 0.05) p 0.0040 0.168 | 0.24 | 1.00 [0.7, 1.0] | 9.9% of 252, 10.5% of 239 on its dates | no better than chance
+    53  270    64    first | 0.09 (0.01, 0.04) p 0.0005 0.029 | 0.13 | 1.00 [0.4, 1.0] | 8.7% of 264, 10.6% of 216 on its dates | fits, too many
+    54  149   611    first | 0.25 (0.00, 0.11) p 0.0015 0.075 | 0.45 | 1.00 [0.8, 1.0] | 9.4% of 395, 23.1% of 160 on its dates | no better than chance
+    55  116   610   2 of 6 | 0.03 (0.01, 0.10) p 0.2504 1.000 | 0.09 | 0.27 [0.0, 1.0] | 1.7% of 177, 3.2% of 95 on its dates | no better than chance
+    56   76    64   5 of 6 | 0.07 (0.00, 0.04) p 0.0215 0.795 | 0.08 | 1.00 [0.1, 1.0] | 1.9% of 264, 4.7% of 107 on its dates | no better than chance
+    57  237   611    first | 0.03 (0.00, 0.05) p 0.1619 1.000 | 0.04 | 0.08 [0.0, 1.0] | 1.5% of 395, 1.9% of 312 on its dates | no better than chance
+    58  152    66    first | 0.29 (0.01, 0.18) p 0.0145 0.565 | 0.40 | 1.00 [0.5, 1.0] | 9.0% of 488, 55.7% of 79 on its dates | no better than chance
+   612   92    74    first | 0.07 (0.00, 0.00) p 0.0020 0.092 | 0.08 | 1.00 [0.7, 1.0] | 2.3% of 264, 16.2% of 37 on its dates | no better than chance
+    65   43    71    first | 0.00 (0.00, 0.00) p 1.0000 1.000 | 0.00 | 1.00 [0.0, 1.0] | 0.0% of 565, 0.0% of 0 on its dates | no better than chance
+    67   92    79    first | 0.07 (0.00, 0.01) p 0.0015 0.075 | 0.11 | 1.00 [0.5, 1.0] | 2.4% of 245, 7.7% of 78 on its dates | no better than chance
+    69   96    77    first | 0.06 (0.00, 0.03) p 0.0220 0.795 | 0.07 | 1.00 [0.2, 1.0] | 3.4% of 176, 100.0% of 6 on its dates | no better than chance
+   710  104    83     last | 0.01 (0.00, 0.00) p 0.0015 0.075 | 0.01 | 1.00 [0.1, 1.0] | 0.9% of 109, 7.7% of 13 on its dates | no better than chance
+   713   40    81    first | 0.00 (0.00, 0.00) p 1.0000 1.000 | 0.00 | 1.00 [0.0, 1.0] | 0.0% of 628, 0.0% of 2 on its dates | no better than chance
+   714   55    81    first | 0.00 (0.00, 0.00) p 1.0000 1.000 | 0.00 | 0.50 [0.0, 1.0] | 0.0% of 628, 0.0% of 0 on its dates | no better than chance
+    75    2    81    first | 0.00 (0.00, 0.00) p 1.0000 1.000 | 0.00 | 1.00 [0.0, 1.0] | 0.0% of 628, 0.0% of 0 on its dates | no better than chance
+    76   82    89   3 of 8 | 0.02 (0.00, 0.01) p 0.0265 0.901 | 0.05 | 0.40 [0.1, 1.0] | 0.9% of 212, 1.5% of 134 on its dates | no better than chance
+    78   57    84   2 of 8 | 0.49 (0.00, 0.14) p 0.0060 0.246 | 0.54 | 0.58 [0.5, 1.0] | 6.5% of 432, 7.0% of 398 on its dates | no better than chance
+    87   39    93   8 of 9 | 0.03 (0.00, 0.00) p 0.0005 0.029 | 0.03 | 1.00 [0.3, 1.0] | 1.1% of 91, 25.0% of 4 on its dates | can be errors
+  all 3674: matched by any 15.3%, explained 67.5% [29.3%, 95.9%]
+  all types together, planted worlds: no errors 1.8% matched [0.6%, 3.9%], errors in 43% of rows 16.6% [10.0%, 21.7%]; seen 15.3% -> errors in 40% of rows [30%, 43%]
+    can be errors: 1 types, 39 rows
+    fits, too many: 2 types, 503 rows
+    no better than chance: 26 types, 3132 rows
+  common types run through the same search: unadjusted p at most .05 in 34 of 44, rare 14 of 29; mean matched by best 0.20, rare 0.08
+  best click is the first or last: 22 of 29; by position Counter({'first': 18, 'inner': 7, 'last': 4}), expected if any click 9.3
+  same date: parent chosen on other dates ranks 0.62 among common types of its count (chance .50, p 0.0522, 25 types), median ratio 1.21
+  within 5 places in the list: parent chosen on other dates ranks 0.68 among common types of its count (chance .50, p 0.0119, 21 types), median ratio 1.15
+
+added: type, codas, parent, click | matched by best (chance 50%, 95%) p adjusted | matched by any | share explained [95%] | wrong rate needed in the parent | reading
+    41   22   311    first | 0.00 (0.00, 0.00) p 1.0000 1.000 | 0.00 | 1.00 [0.0, 1.0] | 0.0% of 630, 0.0% of 0 on its dates | no better than chance
+   410   37   312    first | 0.05 (0.05, 0.32) p 0.5687 1.000 | 0.05 | 0.00 [0.0, 1.0] | 0.5% of 428, 50.0% of 4 on its dates | no better than chance
+    44   92    33   2 of 4 | 0.42 (0.42, 0.83) p 0.5082 1.000 | 0.79 | 0.55 [0.0, 1.0] | 5.7% of 679, 12.6% of 309 on its dates | no better than chance
+    46  168    33     last | 0.71 (0.15, 0.58) p 0.0035 0.150 | 0.95 | 1.00 [1.0, 1.0] | 17.7% of 679, 31.0% of 387 on its dates | no better than chance
+    47  111   312   2 of 4 | 0.23 (0.11, 0.23) p 0.0280 0.924 | 0.61 | 1.00 [0.8, 1.0] | 6.1% of 428, 38.2% of 68 on its dates | no better than chance
+    48  117    39     last | 0.13 (0.08, 0.19) p 0.2084 1.000 | 0.26 | 1.00 [0.0, 1.0] | 5.3% of 284, 250.0% of 6 on its dates | no better than chance
+    49  156    35     last | 0.23 (0.05, 0.19) p 0.0020 0.092 | 0.54 | 1.00 [nan, nan] | 14.8% of 244, 23.2% of 155 on its dates | no better than chance
+   511  176    43   2 of 5 | 0.07 (0.03, 0.05) p 0.0085 0.340 | 0.18 | 0.74 [0.3, 1.0] | 3.6% of 364, 13.4% of 97 on its dates | no better than chance
+   512  233    42    first | 0.18 (0.01, 0.14) p 0.0150 0.570 | 0.31 | 1.00 [0.0, 0.4] | 8.1% of 529, 42.6% of 101 on its dates | no better than chance
+   513  292   414    first | 0.11 (0.02, 0.07) p 0.0010 0.051 | 0.34 | 1.00 [nan, nan] | 7.9% of 407, 12.6% of 253 on its dates | no better than chance
+   514  244   411    first | 0.14 (0.09, 0.28) p 0.3173 1.000 | 0.36 | 0.71 [0.0, 1.0] | 6.1% of 560, 10.3% of 331 on its dates | no better than chance
+    52  324   411    first | 0.08 (0.05, 0.10) p 0.2274 1.000 | 0.35 | 1.00 [0.3, 1.0] | 4.6% of 560, 6.5% of 399 on its dates | no better than chance
+    53  270    45    first | 0.08 (0.04, 0.07) p 0.0480 1.000 | 0.29 | 1.00 [0.5, 1.0] | 4.1% of 508, 6.1% of 346 on its dates | no better than chance
+    54  149    43     last | 0.16 (0.01, 0.05) p 0.0005 0.029 | 0.21 | 1.00 [nan, nan] | 6.6% of 364, 47.1% of 51 on its dates | fits, too many
+    55  116    43   3 of 5 | 0.08 (0.01, 0.04) p 0.0215 0.795 | 0.15 | 1.00 [0.4, 1.0] | 2.5% of 364, 5.7% of 158 on its dates | no better than chance
+    56   76    45   3 of 5 | 0.05 (0.03, 0.09) p 0.2359 1.000 | 0.14 | 1.00 [0.1, 1.0] | 0.8% of 508, 2.8% of 145 on its dates | no better than chance
+    57  237    42     last | 0.22 (0.01, 0.07) p 0.0025 0.110 | 0.34 | 1.00 [0.9, 1.0] | 9.8% of 529, 25.9% of 201 on its dates | no better than chance
+    58  152    42     last | 0.09 (0.03, 0.24) p 0.2689 1.000 | 0.12 | 0.35 [0.0, 1.0] | 2.6% of 529, 25.5% of 55 on its dates | no better than chance
+   612   92    51    first | 0.01 (0.00, 0.01) p 0.0625 1.000 | 0.01 | 0.20 [0.0, 1.0] | 0.1% of 1439, 1.4% of 74 on its dates | no better than chance
+    65   43    51    first | 0.00 (0.00, 0.00) p 1.0000 1.000 | 0.00 | 1.00 [0.0, 1.0] | 0.0% of 1439, 0.0% of 0 on its dates | no better than chance
+    67   92    51   5 of 6 | 0.03 (0.01, 0.05) p 0.1699 1.000 | 0.10 | 0.55 [0.0, 1.0] | 0.2% of 1439, 0.8% of 399 on its dates | no better than chance
+    69   96    51   2 of 6 | 0.01 (0.00, 0.01) p 0.0825 1.000 | 0.01 | 0.05 [0.0, 1.0] | 0.1% of 1439, 16.7% of 6 on its dates | no better than chance
+   710  104   611    first | 0.18 (0.00, 0.01) p 0.0005 0.029 | 0.38 | 0.90 [0.7, 1.0] | 4.8% of 395, 8.1% of 236 on its dates | can be errors
+   713   40    61   3 of 7 | 0.15 (0.00, 0.28) p 0.1344 1.000 | 0.25 | 0.80 [0.0, 1.0] | 2.9% of 206, 42.9% of 14 on its dates | no better than chance
+   714   55   611     last | 0.33 (0.00, 0.00) p 0.0005 0.029 | 0.42 | 0.87 [0.6, 1.0] | 4.6% of 395, 6.4% of 280 on its dates | can be errors
+    75    2    61    first | 0.00 (0.00, 0.00) p 1.0000 1.000 | 0.00 | 0.70 [0.0, 1.0] | 0.0% of 206, 0.0% of 0 on its dates | no better than chance
+    76   82    61    first | 0.01 (0.00, 0.02) p 0.3198 1.000 | 0.06 | 0.60 [0.1, 1.0] | 0.5% of 206, 2.0% of 49 on its dates | no better than chance
+    78   57    62    first | 0.60 (0.00, 0.14) p 0.0005 0.029 | 0.67 | 1.00 [0.7, 1.0] | 7.8% of 437, 680.0% of 5 on its dates | fits, too many
+    87   39    71    first | 0.00 (0.00, 0.00) p 1.0000 1.000 | 0.00 | 1.00 [0.0, 1.0] | 0.0% of 565, 0.0% of 3 on its dates | no better than chance
+  all 3674: matched by any 32.3%, explained 84.8% [26.2%, 96.2%]
+  all types together, planted worlds: no errors 10.9% matched [7.8%, 14.6%], errors in 53% of rows 26.8% [22.1%, 33.3%]; seen 32.3% -> errors in 53% of rows [52%, 53%]
+    can be errors: 2 types, 159 rows
+    fits, too many: 2 types, 206 rows
+    no better than chance: 25 types, 3309 rows
+  common types run through the same search: unadjusted p at most .05 in 34 of 44, rare 13 of 29; mean matched by best 0.27, rare 0.15
+  best click is the first or last: 21 of 29; by position Counter({'first': 14, 'inner': 8, 'last': 7}), expected if any click 11.2
+  same date: parent chosen on other dates ranks 0.70 among common types of its count (chance .50, p 0.0012, 28 types), median ratio 0.97
+  within 5 places in the list: parent chosen on other dates ranks 0.63 among common types of its count (chance .50, p 0.0335, 25 types), median ratio 1.07

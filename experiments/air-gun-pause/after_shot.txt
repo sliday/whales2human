@@ -1,0 +1,7 @@
+$ python3 after_shot.py TABLES
+shots not heard in the click band: 9919 recordings, 49 weeks, 2892599 peaks up to 1.5 s after a shot
+  1.009 ± 0.003  1.001 ± 0.002  0.996 ± 0.003  1.001 ± 0.002  0.998 ± 0.002  0.999 ± 0.002  1.000 ± 0.002  1.000 ± 0.002  0.997 ± 0.002  0.997 ± 0.002  1.000 ± 0.002  0.997 ± 0.002  0.999 ± 0.003  1.000 ± 0.002  1.001 ± 0.001
+  off by more than 5%: none
+shots heard in the click band: 6386 recordings, 47 weeks, 1964013 peaks up to 1.5 s after a shot
+  1.640 ± 0.058  1.822 ± 0.068  1.260 ± 0.041  1.100 ± 0.034  1.097 ± 0.035  1.142 ± 0.028  1.135 ± 0.036  1.067 ± 0.029  1.005 ± 0.015  1.004 ± 0.017  1.010 ± 0.017  1.010 ± 0.014  0.991 ± 0.011  0.970 ± 0.009  0.963 ± 0.010
+  off by more than 5%: 0.0 to 0.1 s, 0.1 to 0.2 s, 0.2 to 0.3 s, 0.3 to 0.4 s, 0.4 to 0.5 s, 0.5 to 0.6 s, 0.6 to 0.7 s, 0.7 to 0.8 s

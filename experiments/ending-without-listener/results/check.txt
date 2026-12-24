@@ -1,0 +1,100 @@
+1. CALLS
+   twins on two tags of one date dropped (the text): qualify 115, forecasts 74, right 71, dates with forecasts 5
+   twins on the same tag dropped too: qualify 115, forecasts 74, right 71, dates with forecasts 5
+   templates: 115, n 9 to 25, r 1.71 to 3.28, 35 of them with 9 to 11 clicks
+   W01 in ms                                            fires 74 of 115 = 64.3%, right 95.9%, counting 62.4%, skill 0.892
+   in units of the pace, each call its own template     fires 74 of 115 = 64.3%, right 95.9%, counting 62.4%, skill 0.892
+
+2. BUZZES of 60 clicks or more with at least 1 s of silence after: 2836 of 20 whales
+
+3. THE THREE VERSIONS, whales equally
+   in units of the pace                                 20 whales: fires 92.5% [88.9%, 95.5%], right 58.0%, counting 36.5%, skill 0.361 [0.284, 0.452]; skill of the mean shares 0.338
+      pieces that qualify 100.0%, fires in 92.5% of all pieces; each buzz equally within its whale: right 57.9%, counting 36.6%, skill 0.360
+      clicks left when it fires, 0 / 1 / 2 / 3 / 4 or more: 29% / 15% / 15% / 15% / 27%
+   own numbers: 30 to 60 ms and 100 ms                  20 whales: fires 82.7% [72.9%, 90.8%], right 97.4%, counting 28.9%, skill 0.957 [0.898, 0.991]; skill of the mean shares 0.963
+      pieces that qualify 20.6%, fires in 19.1% of all pieces; each buzz equally within its whale: right 96.3%, counting 28.4%, skill 0.943
+      clicks left when it fires, 0 / 1 / 2 / 3 / 4 or more: 78% / 14% / 5% / 2% / 1%
+   any opening up to 60 ms, limit 100 ms                20 whales: fires 80.7% [70.4%, 89.2%], right 90.9%, counting 51.6%, skill 0.819 [0.758, 0.872]; skill of the mean shares 0.813
+      pieces that qualify 97.0%, fires in 78.3% of all pieces; each buzz equally within its whale: right 89.9%, counting 51.4%, skill 0.799
+      clicks left when it fires, 0 / 1 / 2 / 3 / 4 or more: 51% / 25% / 15% / 6% / 3%
+   other readings
+   in units of the pace, only pieces that pass step 1   20 whales: fires 92.6% [89.0%, 95.7%], right 59.2%, counting 36.7%, skill 0.377 [0.299, 0.470]; skill of the mean shares 0.355
+   own numbers without step 1                           20 whales: fires 82.5% [72.8%, 90.6%], right 97.4%, counting 28.8%, skill 0.958 [0.902, 0.990]; skill of the mean shares 0.964
+   any opening, steps 1 and 2 applied too               20 whales: fires 80.9% [70.6%, 89.4%], right 91.0%, counting 51.4%, skill 0.821 [0.753, 0.877]; skill of the mean shares 0.814
+
+   (pace: median gap of the middle third of a buzz, ms)
+   whale buzzes pace | units of the pace            | own numbers                  | any opening up to 60 ms
+                     | fired fires right count skill | fired fires right count skill | fired fires right count skill 
+   W001     192   19 | 21161   96%   48%   31%  0.24 |  5854   93%   99%   28%  0.99 | 19453   92%   94%   52%  0.88 
+   W002     338   19 | 37181   96%   77%   44%  0.58 |  7444   82%   98%   28%  0.97 | 28868   76%   96%   54%  0.91 
+   W003     123   19 |  9724   69%   98%   60%  0.95 |   514   20%  100%   27%  1.00 |  2300   16%   97%   57%  0.92 
+   W004     137   17 | 14801   94%   68%   40%  0.46 |  1789   82%  100%   28%  1.00 | 13444   86%   95%   53%  0.89 
+   W005     375   18 | 38362   89%   39%   25%  0.18 |  7479   94%   96%   26%  0.94 | 33445   86%   75%   48%  0.52 
+   W006      74   18 |  8363   98%   53%   35%  0.28 |  1532   98%   95%   29%  0.93 |  7970   97%   88%   48%  0.77 
+   W007     203   16 | 21431   92%   60%   38%  0.36 |  3466   83%  100%   28%  1.00 | 18504   80%   90%   51%  0.80 
+   W008      93   17 |  8330   78%   61%   38%  0.37 |   464   47%   99%   27%  0.99 |  3668   35%   94%   55%  0.86 
+   W009      86   17 |  9871  100%   48%   33%  0.22 |  2066   99%  100%   29%  1.00 |  9686   99%   97%   52%  0.93 
+   W010      35   18 |  4011  100%   48%   31%  0.25 |   961  100%  100%   28%  1.00 |  3738   94%   92%   52%  0.82 
+   W011      93   18 | 10296   96%   58%   35%  0.36 |  1935   91%   97%   28%  0.96 |  9423   92%   87%   51%  0.73 
+   W012     106   16 | 12081   99%   66%   38%  0.45 |   806   91%  100%   31%  1.00 | 11285   93%   98%   54%  0.95 
+   W013     122   18 | 12875   92%   56%   36%  0.32 |  2323   83%  100%   28%  1.00 | 11281   82%   92%   50%  0.83 
+   W014      71   16 |  7989   98%   37%   26%  0.14 |  1361   94%   99%   28%  0.98 |  7454   95%   86%   50%  0.72 
+   W015     125   18 | 13868   96%   42%   30%  0.17 |  3505   95%   99%   28%  0.98 | 12778   96%   91%   49%  0.82 
+   W016     194   17 | 21768   98%   49%   33%  0.24 |  4290   88%  100%   28%  1.00 | 19200   87%   96%   53%  0.92 
+   W017     279   17 | 27887   87%   60%   38%  0.35 |  3274   45%  100%   27%  1.00 | 16053   50%   99%   57%  0.97 
+   W018      92   17 |  9831   93%   83%   47%  0.68 |  2516   81%   99%   29%  0.99 |  8665   82%   94%   51%  0.89 
+   W019      84   16 |  9017   93%   46%   33%  0.19 |  1706   91%   99%   28%  0.99 |  8213   86%   90%   50%  0.81 
+   W020      14   27 |  1403   87%   64%   40%  0.40 |  1121   96%   69%   45%  0.44 |  1333   90%   70%   46%  0.45 
+
+4. A GAP over the median of the five before it (median within a whale, mean log over whales)
+   last gap: +172.7% (the mean logarithm itself: +1.003)
+   12th from the end, the last being the 1st: +6.7% (the mean logarithm itself: +0.065)
+   other reading, the last being the 0th: +5.3% (the mean logarithm itself: +0.052)
+
+5. MY MEASURE: how often is a gap the longest of the ten that end with it? Chance: 10%
+   last gap: 84.8%
+   12th from the end: 52.2%
+   30th from the end: 30.6%
+   at a random click of the middle third: 10.3%
+   last gap of the 80 calls of 12 clicks or more: 91.2%
+   typical last 12 gaps in ms, oldest first
+      buzzes   24   24   25   27   28   31   34   40   50   67   96  149
+      calls         41   41   42   43   45   48   55   67   88  122  177
+
+6. DOUBTS IN NUMBERS (mine, not in the plan)
+   a. A forecast in a piece of 9 to 11 clicks cannot be wrong.
+      calls: 3 of the 35 short ones fire, 4.1% of the forecasts
+      buzzes, in units of the pace: 85.5% of the short pieces fire, 28.0% of the forecasts
+      buzzes, own numbers: 30 to 60 ms and 100 ms: 82.0% of the short pieces fire, 89.6% of the forecasts
+      buzzes, any opening up to 60 ms, limit 100 ms: 78.2% of the short pieces fire, 27.5% of the forecasts
+      only templates of 12 clicks or more, counting among the calls of 12 or more
+   calls                                                fires 71 of 80 = 88.8%, right 95.8%, counting 64.0%, skill 0.883
+   in units of the pace                                 20 whales: fires 95.5% [92.7%, 97.8%], right 41.4%, counting 38.5%, skill 0.090 [-0.009, 0.212]; skill of the mean shares 0.048
+   own numbers: 30 to 60 ms and 100 ms                  19 whales: fires 90.5% [84.6%, 95.6%], right 83.0%, counting 15.4%, skill 0.795 [0.689, 0.879]; skill of the mean shares 0.800
+   any opening up to 60 ms, limit 100 ms                20 whales: fires 81.7% [71.4%, 90.1%], right 87.8%, counting 60.6%, skill 0.708 [0.626, 0.781]; skill of the mean shares 0.689
+   b. own numbers: which pieces qualify depends on their length, so counting among those that qualify
+      all templates: right 97.4%, counting 89.8%, skill 0.846
+      12 clicks or more: right 83.0%, counting 64.5%, skill 0.538
+   c. cut at a random click of the middle third: fires in 0.13%, 0.00%, 0.00%
+   d. 25 usable buzzes contain a gap of 0.2785 s or more, against the definition (the longest: 17.9 s). Without them
+   in units of the pace                                 20 whales: fires 92.6% [89.0%, 95.6%], right 58.3%, counting 36.7%, skill 0.364 [0.286, 0.456]; skill of the mean shares 0.342
+   own numbers: 30 to 60 ms and 100 ms                  20 whales: fires 82.7% [72.9%, 90.8%], right 97.7%, counting 29.0%, skill 0.962 [0.911, 0.992]; skill of the mean shares 0.968
+   any opening up to 60 ms, limit 100 ms                20 whales: fires 80.6% [70.3%, 89.1%], right 91.3%, counting 51.8%, skill 0.825 [0.769, 0.874]; skill of the mean shares 0.820
+   e. the rule in ms run along the whole buzz, no templates, end unknown
+      limit  60 ms: fires in 94.6% of the buzzes, right in 50.3%   | the 115 calls: fires in 85.2%, right in 40.8%
+      limit  80 ms: fires in 88.3% of the buzzes, right in 72.8%   | the 115 calls: fires in 69.6%, right in 85.0%
+      limit 100 ms: fires in 81.7% of the buzzes, right in 87.4%   | the 115 calls: fires in 64.3%, right in 95.9%
+      limit 120 ms: fires in 72.8% of the buzzes, right in 93.8%   | the 115 calls: fires in 59.1%, right in 100.0%
+      limit 150 ms: fires in 54.8% of the buzzes, right in 97.7%   | the 115 calls: fires in 52.2%, right in 100.0%
+   f. buzzes of 60 clicks or more: 3619 with a known pause, 783 of them go on clicking within 1 s and are left out by the plan
+      any opening, limit 100 ms, right by the clock in all of them: 91.3%
+      if every buzz that goes on is a miss: 70.8%; if it has just one more click: 88.7%
+   g. isolated long gaps, 1.6 to 2.6 times their neighbours (lost or uneven clicks), by place from the end: 2 to 3: 7.6%, 4 to 5: 8.7%, 6 to 7: 6.5%, 8 to 10: 3.5%, 26 to 50: 0.3%
+      with such gaps removed by a running median of three
+   in units of the pace                                 20 whales: fires 91.5% [87.7%, 94.8%], right 64.0%, counting 39.7%, skill 0.426 [0.343, 0.520]; skill of the mean shares 0.404
+      templates of 12 clicks or more                    20 whales: fires 94.3% [91.1%, 96.9%], right 49.7%, counting 43.1%, skill 0.160 [0.050, 0.288]; skill of the mean shares 0.115
+   any opening up to 60 ms, limit 100 ms                20 whales: fires 78.9% [68.5%, 87.5%], right 94.5%, counting 52.9%, skill 0.890 [0.830, 0.940]; skill of the mean shares 0.884
+      templates of 12 clicks or more                    20 whales: fires 79.3% [68.9%, 87.9%], right 92.6%, counting 62.7%, skill 0.822 [0.735, 0.897]; skill of the mean shares 0.801
+
+7. THE PLAN'S VERDICT, first step that holds (intervals: mean of the whales' skills, whales drawn anew)
+   step 4, in between: step 3 holds only in milliseconds

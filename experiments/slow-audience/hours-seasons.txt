@@ -1,0 +1,15 @@
+2023: 230 hours with slow clicks in 29 weeks
+  others in the hour -6 to +6: 0.90 0.78 0.92 0.97 1.02 1.07 1.64 1.05 0.98 0.94 0.86 0.78 0.91
+  1 to 3 hours, after less before: -0.027 whales (-0.170 to +0.117), -3% (-18% to +13%) of 1.01
+  neither drawn nor driven away
+  4 to 12 hours, after less before: -0.087 whales (-0.290 to +0.082), -10% (-30% to +11%) of 0.88
+2024: 198 hours with slow clicks in 27 weeks
+  others in the hour -6 to +6: 0.46 0.55 0.58 0.60 0.63 0.59 1.26 0.62 0.58 0.57 0.60 0.62 0.70
+  1 to 3 hours, after less before: -0.018 whales (-0.099 to +0.077), -3% (-18% to +13%) of 0.60
+  neither drawn nor driven away
+  4 to 12 hours, after less before: +0.041 whales (-0.014 to +0.099), +7% (-3% to +20%) of 0.58
+2022 and 2023 and 2024: 735 hours with slow clicks in 92 weeks
+  others in the hour -6 to +6: 0.57 0.57 0.63 0.71 0.70 0.76 1.32 0.80 0.69 0.65 0.64 0.59 0.68
+  1 to 3 hours, after less before: -0.004 whales (-0.066 to +0.057), -1% (-9% to +8%) of 0.72
+  neither drawn nor driven away
+  4 to 12 hours, after less before: -0.000 whales (-0.080 to +0.066), -0% (-12% to +12%) of 0.61

@@ -1,0 +1,4 @@
+pace-test-other bell         score +0.630. At s = 0.40 as high or higher in 2.5%, at s = 0.88 as low or lower in 2.7%
+pace-test-other very uneven  score +0.630. At s = 0.13 as high or higher in 2.7%, at s = 0.94 as low or lower in 2.3%
+pace-test-third bell         score +0.594. At s = 0.43 as high or higher in 2.1%, at s = 0.81 as low or lower in 3.2%
+pace-test-third very uneven  score +0.594. At s = 0.25 as high or higher in 2.8%, at s = 0.89 as low or lower in 2.7%

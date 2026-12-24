@@ -1,0 +1,6 @@
+tags 25, hours 99; with 5 rolls or more 16, rolls 298, by tag 09_234a 9, 09_235a 10, 09_237c 0, 09_237d 17, 09_239a 16, 09_240a 19, 09_244a 43, 09_245b 6, 09_247a 1, 10_256a 44, 10_261a 3, 10_261m 0, 10_264m 10, 10_265a 16, 10_265m 45, 11_224a 8, 11_224b 4, 11_244a 3, 11_244b 0, 11_245a 5, 11_246a 20, 11_248a 1, 11_248b 1, 14_263m 23, 14_264m 7
+share by one side 50%, whales differ by 0 points: found 0.06
+share by one side 55%, whales differ by 0 points: found 0.25
+share by one side 62%, whales differ by 0 points: found 0.88
+share by one side 50%, whales differ by 15 points: found 0.06
+share by one side 62%, whales differ by 15 points: found 0.62

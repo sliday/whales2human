@@ -1,0 +1,114 @@
+{
+  "checks": {
+    "focal CoML": {
+      "matches": 29,
+      "score": 0.03809523809523809,
+      "voyages": 7
+    },
+    "focal Maury": {
+      "matches": 89,
+      "score": -0.0037477954144620822,
+      "voyages": 27
+    },
+    "isolated": {
+      "matches": 24,
+      "score": -0.011111111111111112,
+      "voyages": 15
+    },
+    "other named": {
+      "matches": 118,
+      "score": -0.020588235294117647,
+      "voyages": 34
+    },
+    "pretrend": {
+      "matches": 81,
+      "score": -0.09911255411255411,
+      "voyages": 30
+    },
+    "receiver CoML": {
+      "matches": 11,
+      "score": -0.1875,
+      "voyages": 8
+    },
+    "receiver Maury": {
+      "matches": 107,
+      "score": 0.019233630952380953,
+      "voyages": 32
+    },
+    "unnamed": {
+      "matches": 118,
+      "score": -0.03466386554621849,
+      "voyages": 34
+    }
+  },
+  "coverage": {
+    "assigned focal strikes": 262,
+    "assigned focal windows": 522,
+    "candidate focal days": 562,
+    "candidate focal voyages": 53,
+    "candidate receiver voyages": 73,
+    "candidate windows": 2763,
+    "covered days": 53984,
+    "eligible focal sightings": 1747,
+    "excluded focal sightings": 658,
+    "ineligible activity": 4392,
+    "isolated single-row days": 265,
+    "out-of-scope position/source": 23765,
+    "raw segment-days": 82406,
+    "sightings-only voyages": 70,
+    "unmatched assigned windows": 286
+  },
+  "primary": {
+    "control before/after reports": [
+      19,
+      25
+    ],
+    "equal-voyage strike/control shift": [
+      0.05889355742296919,
+      0.054026610644257705
+    ],
+    "intervals": {
+      "envelope": [
+        -0.1499334842317098,
+        0.16731938308216007
+      ],
+      "focal": [
+        -0.12107930672268907,
+        0.13750525210084028
+      ],
+      "receiver": [
+        -0.13666162520616035,
+        0.16731938308216007
+      ],
+      "year": [
+        -0.1499334842317098,
+        0.1430616678654875
+      ]
+    },
+    "leave-one-out range": [
+      -0.05654761904761905,
+      0.04834869431643625
+    ],
+    "matches": 118,
+    "pair contrast counts": {
+      "-2": 2,
+      "-1": 23,
+      "0": 73,
+      "1": 19,
+      "2": 1
+    },
+    "post hoc year lower-tail check": [
+      -0.15408262170516812,
+      -0.14590900742627136
+    ],
+    "receiver voyages": 48,
+    "score": 0.004866946778711484,
+    "strike before/after reports": [
+      28,
+      28
+    ],
+    "verdict": "decline of 0.15 excluded",
+    "voyages": 34,
+    "years": 20
+  }
+}

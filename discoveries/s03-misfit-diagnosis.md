@@ -6,6 +6,8 @@ Builds on [T-203 / PR #203](https://github.com/DenisSergeevitch/whales2human/pul
 [S02](../SOURCES.md#s02-pacific-codas) GAL clans and
 [S03](../SOURCES.md#s03-galapagos-codas) (automated vowel category `autovbycoda`).
 
+The [gap-order follow-up](../experiments/s03-uniform-gap-order/) ([#2359](https://github.com/DenisSergeevitch/whales2human/pull/2359), @SeiOkami) compared ordered and sorted intervals for the two uniform labels. The result was inconclusive.
+
 ## One sentence
 
 Fitting a separate clan mixture to each S03 subset gives TV **0.179** on 374

@@ -1,0 +1,24 @@
+S19A kept codas 3527, days 14, exchanges 254
+
+1. Planted split: one voice cut in two, false pairs only
+   wearer voices: 81 voices, 11 days, false near pairs per split 1153, step W +0.0505, pass the size certificate 0.1%, pass OVERLAP 0.0% (a voice has no overlap with itself)
+   all voices   : 229 voices, 14 days, false near pairs per split 3043, step W +0.0740, pass the size certificate 0.9%, pass OVERLAP 0.0% (a voice has no overlap with itself)
+   arm ALL: days that count 14, codas 2347, near pairs 7346
+   arm OVERLAP: days that count 14, codas 2175, near pairs 6652
+   arm SIZE: days that count 6, codas 236, near pairs 532
+   arm BOTH: days that count 6, codas 220, near pairs 481
+
+3. Made worlds. A shared part of sd 0.211 raises ALL by 0.04 (rise by sd: 0: +0.0000, 0.05: +0.0093, 0.1: +0.0150, 0.15: +0.0306, 0.2: +0.0366, 0.3: +0.0675)
+   Shared tempo between all voices (200 worlds)
+      passes: ALL 80%, OVERLAP 72%, SIZE 14%, BOTH 15%
+      mean step: ALL +0.0406, OVERLAP +0.0426, SIZE +0.0275, BOTH +0.0282
+      verdicts: LABELS DO NOT EXPLAIN IT 13%, NO STEP TO EXPLAIN 20%, UNDECIDED 66%
+   No link between voices (200 worlds)
+      passes: ALL 6%, OVERLAP 5%, SIZE 4%, BOTH 4%
+      mean step: ALL +0.0006, OVERLAP +0.0002, SIZE -0.0013, BOTH -0.0011
+      verdicts: LABELS DO NOT EXPLAIN IT 2%, NO STEP TO EXPLAIN 94%, UNDECIDED 5%
+      arm at most a third of .04 with upper end below .04: OVERLAP 71%, SIZE 50%
+   No link between voices, 10% of codas given a wrong label (200 worlds)
+      passes: ALL 19%, OVERLAP 10%, SIZE 2%, BOTH 2%
+      mean step: ALL +0.0119, OVERLAP +0.0074, SIZE -0.0018, BOTH -0.0017
+      verdicts: LABELS DO NOT EXPLAIN IT 0%, LABELS MAY EXPLAIN IT 0%, NO STEP TO EXPLAIN 81%, UNDECIDED 18%

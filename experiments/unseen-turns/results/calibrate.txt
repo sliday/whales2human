@@ -1,0 +1,5 @@
+200 runs each: true ratio, mean estimate, interval holds the truth, interval above 1/2, interval below 1/2
+  0.25  0.24  86%  0%  63%
+  0.50  0.49  90%  4%  7%
+  0.75  0.73  90%  45%  0%
+  1.00  1.00  90%  96%  0%

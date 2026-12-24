@@ -1,0 +1,70 @@
+== four dates, files as released
+1. shared course
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     319 minutes  score +0.365   within dives +0.173
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_090a sw15_090b PINCHY  FORK      292 minutes  score +0.607   within dives +0.010
+  sw15_091a sw15_091b TBB     SAM       274 minutes  score +0.492   within dives -0.043
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  average of 4 dates +0.478 (dates resampled +0.308 to +0.604). Strangers +0.086, 95% below +0.332, p 0.0016. Needed +0.332
+  strangers at the same time after tagging +0.061, 55 pairs
+3. course changes within dives +0.022. Strangers -0.001, 95% below +0.107, p 0.3541
+2. next two minutes, partial correlation
+  given own last five minutes: +0.136 on 951 forecasts. Strangers +0.029, 95% below +0.093, p 0.004
+  given also own older course: +0.100 on 951 forecasts. Strangers +0.005, 95% below +0.057, p 0.000
+== without sw15_078
+1. shared course
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.611   within dives +0.004
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.099
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  sw15_078a sw15_078b FORK    NALGENE    95 minutes  score -0.246   within dives -0.022  an hour off: -0.11 -0.19
+  sw15_078a sw15_078c FORK    TWEAK     233 minutes  score +0.184   within dives +0.035  an hour off: +0.37 +0.13
+  sw15_078b sw15_078c NALGENE TWEAK      89 minutes  score +0.373   within dives +0.062  an hour off: -0.22 +0.20
+  average of 3 dates +0.569 (dates resampled +0.495 to +0.611). Strangers +0.093, 95% below +0.403, p 0.0025. Needed +0.403
+  strangers at the same time after tagging +0.064, 55 pairs
+3. course changes within dives -0.034. Strangers -0.003, 95% below +0.130, p 0.6525
+2. next two minutes, partial correlation
+  given own last five minutes: +0.204 on 487 forecasts. Strangers +0.027, 95% below +0.130, p 0.001
+  given also own older course: +0.117 on 487 forecasts. Strangers +0.004, 95% below +0.084, p 0.008
+== without sw15_090
+1. shared course
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.368   within dives +0.176
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.099
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  sw15_090a sw15_090b PINCHY  FORK      179 minutes  score +0.579   within dives -0.075  an hour off: +0.56 +0.61
+  average of 3 dates +0.436 (dates resampled +0.212 to +0.600). Strangers +0.090, 95% below +0.364, p 0.0143. Needed +0.364
+  strangers at the same time after tagging +0.064, 55 pairs
+3. course changes within dives +0.008. Strangers -0.003, 95% below +0.115, p 0.4432
+2. next two minutes, partial correlation
+  given own last five minutes: +0.117 on 646 forecasts. Strangers +0.028, 95% below +0.100, p 0.024
+  given also own older course: +0.098 on 646 forecasts. Strangers +0.006, 95% below +0.058, p 0.002
+== without sw15_091
+1. shared course
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.368   within dives +0.176
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.611   within dives +0.004
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008
+  sw15_091a sw15_091b TBB     SAM       246 minutes  score +0.486   within dives -0.111  an hour off: +0.38 +0.41
+  average of 3 dates +0.474 (dates resampled +0.212 to +0.611). Strangers +0.090, 95% below +0.364, p 0.0057. Needed +0.364
+  strangers at the same time after tagging +0.064, 55 pairs
+3. course changes within dives +0.042. Strangers -0.003, 95% below +0.115, p 0.2557
+2. next two minutes, partial correlation
+  given own last five minutes: +0.132 on 678 forecasts. Strangers +0.028, 95% below +0.100, p 0.005
+  given also own older course: +0.101 on 678 forecasts. Strangers +0.006, 95% below +0.058, p 0.002
+== without sw15_100
+1. shared course
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.134   within dives +0.108
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.368   within dives +0.176
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.401   within dives +0.107
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.611   within dives +0.004
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.099
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.600   within dives -0.008  an hour off: +0.20 +0.71
+  average of 3 dates +0.439 (dates resampled +0.212 to +0.611). Strangers +0.090, 95% below +0.364, p 0.0138. Needed +0.364
+  strangers at the same time after tagging +0.064, 55 pairs
+3. course changes within dives +0.012. Strangers -0.003, 95% below +0.115, p 0.4240
+2. next two minutes, partial correlation
+  given own last five minutes: +0.136 on 832 forecasts. Strangers +0.028, 95% below +0.100, p 0.005
+  given also own older course: +0.099 on 832 forecasts. Strangers +0.006, 95% below +0.058, p 0.002

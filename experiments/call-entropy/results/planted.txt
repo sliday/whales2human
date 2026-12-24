@@ -1,0 +1,12 @@
+FP: 26 sequences, 2583 calls, 56 types, 1425 calls after repeats are taken out
+PALI: 15 sequences, 2124 calls, 57 types, 1362 calls after repeats are taken out
+PO: 15 sequences, 2082 calls, 51 types, 1520 calls after repeats are taken out
+REG: 50 sequences, 8289 calls, 60 types, 4527 calls after repeats are taken out
+RI: 19 sequences, 1776 calls, 51 types, 1300 calls after repeats are taken out
+SH: 49 sequences, 5229 calls, 72 types, 3401 calls after repeats are taken out
+SI: 16 sequences, 1265 calls, 55 types, 881 calls after repeats are taken out
+Dominica, by caller: 41 sequences, 3267 calls, 39 types, 1000 calls after repeats are taken out
+one call in none follows a rule: Pacific z [ 0.4 -0.5  0.6  1.3  0.8 -1. ], 0.002 bits; Dominica z [ 0.5  0.5  2.2  0.1 -1.9 -0.4], 0.003 bits
+one call in 33 follows a rule: Pacific z [1.6 0.2 1.4 2.6 1.8 1. ], 0.007 bits; Dominica z [ 0.   0.3  2.2  0.5 -1.4 -0.2], 0.004 bits
+one call in 17 follows a rule: Pacific z [2.4 1.9 2.3 4.  4.  1.5], 0.014 bits; Dominica z [ 1.1  1.4  1.8  1.3 -0.6  1.3], 0.020 bits
+one call in 8 follows a rule: Pacific z [7.6 8.4 7.1 8.3 7.3 8.7], 0.043 bits; Dominica z [2.3 2.2 3.9 6.1 0.3 1.8], 0.046 bits

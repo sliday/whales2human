@@ -180,6 +180,7 @@ Each run was the same single scoring.
   including them gave 949 cues on 7 dates, D −0.0105 [−0.049, +0.020] and a
   date-mean gain of −0.00045, so the verdict stays failed. These are the
   reviewer's numbers; this PR's scripts were not rerun on the larger set.
+- **It does not see people who nod** (23 December 2026, [#2374](https://github.com/DenisSergeevitch/whales2human/pull/2374)). At this size and noise the same test says yes in 1% of samples of [people in meetings](../current/nod-control.md), who nod mostly while the other still speaks. So the failure here cannot rule out a weak answer or one like a nod. It does count against a frequent startle just after the coda: with a movement added after 30% of the calls the test says yes in 87% of samples. *Corrected on 24 December 2026:* this note first said that people hold still and that the failure is no evidence.
 - **Sensitivity.** With 391 paired cues the interval still allows an effect
   of about +0.045 in spike probability. [#89](positive-control.md) shows how
   listener designs can miss known responses.
@@ -189,6 +190,10 @@ Each run was the same single scoring.
 - **Voices.** "Another whale" pools all non-wearer roles in S01. Some
   of these may be distant or echoes. A response limited to close callers would
   be diluted.
+
+## Cross-sensor follow-up
+
+The [cross-sensor jerk audit](../../experiments/coda-jerk-corroboration/README.md) compared the same tag’s acceleration and magnetometer around wearer and non-wearer marks. Recovery of known implanted events fell below its planned calibration gate. The original forecast result remains in force.
 
 ## Next test
 

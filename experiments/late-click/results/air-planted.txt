@@ -1,0 +1,4 @@
+pauses below 100 m: announced 14429, abrupt 4238, tags 148, place-years 28, depth quartiles [497.0, 649.0, 789.0] m
+planted +0.0: difference -0.014, 97.5% interval -0.101 to +0.082
+planted -0.1: difference -0.114, 97.5% interval -0.192 to -0.011
+planted -0.2: difference -0.214, 97.5% interval -0.303 to -0.125

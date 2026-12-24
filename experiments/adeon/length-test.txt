@@ -1,0 +1,7 @@
+length-test.csv: spacing clear in 8% of 3254 whales with company. 140 of 3567 pairs have both. Spacing 3.11, 4.05, 5.05 ms (10%, middle, 90%)
+  length                                   +0.29  95% [-0.03, +0.61]  140 pairs, 46 station-days, 33 of them above 0
+  length, whales of other days             -0.07  95% below +0.12, p 0.0015
+  length, both spacings below 3.4 ms       -0.55  95% [-0.91, +0.46]  10 pairs, 5 station-days, 2 of them above 0
+  pace, the same pairs                     +0.39  95% [+0.13, +0.60]  140 pairs, 46 station-days, 31 of them above 0
+  pace, length taken out                   +0.37  95% [+0.11, +0.60]  140 pairs, 46 station-days, 32 of them above 0
+  the click interval grows by +0.3% [-1.8%, +3.0%] when the spacing grows by 10%, 223 whales

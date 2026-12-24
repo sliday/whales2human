@@ -1,0 +1,12 @@
+14_106a FRUIT    6 dives, speed 1.5 m/s, share explained 0.95 to 0.97, odd against even steps 1 degrees; published heading off by, dive after dive: -0 -0 -1 -0 -0 -1
+14_114a SOPH     6 dives, speed 1.4 m/s, share explained 0.96 to 0.99, odd against even steps 1 degrees; published heading off by, dive after dive: +4 +3 +2 +3 +1 +1
+14_119a SALLY    9 dives, speed 1.5 m/s, share explained 0.81 to 0.98, odd against even steps 1 degrees; published heading off by, dive after dive: -5 -1 -3 -4 -3 -1 -0 -1 -1
+15_078a FORK     8 dives, speed 1.6 m/s, share explained 0.61 to 0.98, odd against even steps 1 degrees; published heading off by, dive after dive: +1 -0 -0 -0 +0 +0 +0 -2
+15_078b NALGENE  3 dives, speed 1.5 m/s, share explained 0.95 to 0.98, odd against even steps 0 degrees; published heading off by, dive after dive: -0 +0 +0
+15_078c TWEAK    9 dives, speed 1.5 m/s, share explained 0.92 to 0.98, odd against even steps 1 degrees; published heading off by, dive after dive: +1 -0 +1 -1 +0 -0 -0 +0 +2
+15_090a PINCHY   7 dives, speed 1.5 m/s, share explained 0.96 to 0.98, odd against even steps 1 degrees; published heading off by, dive after dive: +1 -2 -2 -3 +1 -4 +2
+15_090b FORK     7 dives, speed 1.5 m/s, share explained 0.96 to 0.98, odd against even steps 1 degrees; published heading off by, dive after dive: +4 +1 +3 +3 +2 -8 -8
+15_091a TBB      9 dives, speed 1.5 m/s, share explained 0.95 to 0.98, odd against even steps 1 degrees; published heading off by, dive after dive: -1 +0 -0 +1 -0 +0 +0 +1 +2
+15_091b SAM      7 dives, speed 1.5 m/s, share explained 0.90 to 0.99, odd against even steps 1 degrees; published heading off by, dive after dive: +3 +2 -0 +1 +0 -1 -1
+15_100a LAIUS    3 dives, speed 1.3 m/s, share explained 0.93 to 0.97, odd against even steps 1 degrees; published heading off by, dive after dive: +1 +5 -3
+15_100b SOPH     8 dives, speed 1.4 m/s, share explained 0.91 to 0.99, odd against even steps 1 degrees; published heading off by, dive after dive: +0 -0 +0 +0 +1 +2 +3 -0

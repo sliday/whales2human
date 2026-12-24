@@ -1,0 +1,4 @@
+S02 verified, SHA-256 96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf
+S01 verified, SHA-256 53dd44fbfb0040da93656aa44883954f3abe18dd6539e90c625af86a96db6b45
+Pacific: groups 7, types 33, mean product +0.0401 (chance +0.0001), one-sided p 0.0023
+Dominica: groups 5, types 7, mean product +0.0029 (chance +0.0014), one-sided p 0.4269

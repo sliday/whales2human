@@ -1,0 +1,11 @@
+all                        tags 21 gaps  67281 | once 1.31% (moved 0.26) at 98 | twice 0.79% (moved 0.19) at 106
+way down (pitch < -30)     tags 21 gaps  16273 | once 0.97% (moved 0.45) at 53 | twice 0.66% (moved 0.35) at 123
+bottom (-30 to 30)         tags 20 gaps  41746 | once 1.82% (moved 0.31) at 109 | twice 0.92% (moved 0.24) at 104
+way up (pitch > 30)        tags 17 gaps   8841 | once 0.80% (moved 0.74) at 120 | twice 0.61% (moved 0.52) at 86
+first half                 tags 20 gaps  33795 | once 1.07% (moved 0.43) at 76 | twice 0.82% (moved 0.26) at 107
+second half                tags 20 gaps  33486 | once 1.50% (moved 0.45) at 102 | twice 0.74% (moved 0.30) at 100
+swing 1.5 to 3 degrees     tags 20 gaps   7905 | once 1.19% (moved 0.48) at 98 | twice 0.28% (moved 0.41) at 104
+swing 3 to 6 degrees       tags 21 gaps  39600 | once 1.35% (moved 0.34) at 99 | twice 0.62% (moved 0.23) at 102
+swing over 6 degrees       tags 19 gaps  19601 | once 1.37% (moved 0.51) at 100 | twice 1.86% (moved 0.39) at 118
+usual gap 0.2 to 0.6 s     tags 21 gaps  62742 | once 1.36% (moved 0.27) at 98 | twice 0.82% (moved 0.19) at 106
+usual gap 0.6 to 0.9 s     tags 13 gaps   3745 | once 0.90% (moved 0.77) at 108 | twice 0.34% (moved 0.65) at 122

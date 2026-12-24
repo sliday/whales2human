@@ -1,0 +1,23 @@
+Five valid phase values: 39 empty cepstrum: 14 of these also invalid autocorrelation: 2
+planned usable 25 scored 12 dates 9
+sheet scored credit1 credit5 expected
+A 1 0 1 1/4
+F&U 4 1 0 4/3
+J 4 4 3 3/2
+R 3 1/2 1 7/6
+date means (one, five, guess) 0.583333 0.5 0.361111
+omit one test date, gain range 0.166667 0.3125
+shuffles 9999 scored range 9 14
+one-click score >= observed 844 p 0.0845
+gain over guess >= observed 712 p 0.0713
+phase usable 39 scored 32 dates 16
+sheet scored credit1 credit5 expected
+A 7 2 5 11/4
+F&U 10 1 1 67/30
+J 10 8 5 10/3
+R 5 1/2 0 5/3
+date means (one, five, guess) 0.348958 0.3125 0.294792
+omit one test date, gain range 0.004444 0.08
+shuffles 9999 scored range 21 34
+one-click score >= observed 3691 p 0.3692
+gain over guess >= observed 3484 p 0.3485

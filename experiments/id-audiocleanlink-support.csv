@@ -1,0 +1,7 @@
+screen,excluded_bank,triples,clips,components,queries,days,names
+all,0,2955,83,63,44,5,4
+duplicate,2,2656,81,62,43,5,4
+mixed,103,139,32,32,13,5,4
+cross,34,1827,69,54,32,5,4
+duplicate_mixed,104,109,31,31,12,5,4
+strict,104,109,31,31,12,5,4

@@ -1,0 +1,25 @@
+1. the whole planned rule, one limit changed at a time
+as planned                                   sperm 340, near 19 chance 15.3 p 0.179, extra 0.012 (-0.009 to 0.033); minus baleen -0.026 to 0.021; NO
+near 0-3 days                                sperm 340, near 8 chance 5.1 p 0.134, extra 0.010 (-0.003 to 0.023); minus baleen -0.011 to 0.021; NO
+near 0-5 days                                sperm 340, near 12 chance 8.0 p 0.101, extra 0.015 (-0.001 to 0.032); minus baleen -0.008 to 0.023; NO
+near 0-14 days                               sperm 340, near 28 chance 21.0 p 0.047, extra 0.027 (-0.004 to 0.061); minus baleen -0.023 to 0.040; UNDECIDED
+50-150 km                                    sperm 340, near 9 chance 6.1 p 0.138, extra 0.010 (-0.001 to 0.021); minus baleen -0.016 to 0.016; NO
+50-200 km                                    sperm 340, near 11 chance 8.6 p 0.224, extra 0.007 (-0.008 to 0.022); minus baleen -0.026 to 0.014; NO
+50-400 km                                    sperm 340, near 32 chance 22.8 p 0.023, extra 0.035 (-0.005 to 0.081); minus baleen -0.019 to 0.067; UNDECIDED
+50-500 km                                    sperm 340, near 36 chance 26.9 p 0.034, extra 0.037 (-0.006 to 0.083); minus baleen -0.031 to 0.057; UNDECIDED
+50-1000 km                                   sperm 340, near 55 chance 42.6 p 0.028, extra 0.057 (0.002 to 0.116); minus baleen -0.033 to 0.080; UNDECIDED
+joined within 10 km and 3 days               sperm 342, near 19 chance 15.3 p 0.166, extra 0.011 (-0.009 to 0.033); minus baleen -0.069 to 0.016; NO
+joined within 50 km and 14 days              sperm 335, near 19 chance 14.8 p 0.136, extra 0.015 (-0.007 to 0.038); minus baleen -0.020 to 0.030; NO
+without dates on the 1st and 15th            sperm 313, near 15 chance 12.4 p 0.243, extra 0.009 (-0.012 to 0.032); minus baleen -0.031 to 0.016; NO
+one whale of 1981 counted once               sperm 339, near 18 chance 14.9 p 0.223, extra 0.009 (-0.012 to 0.031); minus baleen -0.028 to 0.017; NO
+the same, 50-400 km                          sperm 339, near 31 chance 22.4 p 0.024, extra 0.033 (-0.009 to 0.077); minus baleen -0.020 to 0.065; UNDECIDED
+2. chance from season, years and place alone: years shuffled within coast and decade, 4000 tables
+   all 340                 sperm near 19 chance 12.1 p 0.0282 surplus 0.020 | baleen near 110 chance 85.1 p 0.0027 surplus 0.022 | sperm minus baleen -0.002, chance range (90%) -0.020 to 0.021
+   one whale counted once  sperm near 18 chance 12.0 p 0.0395 surplus 0.018 | baleen near 110 chance 85.1 p 0.0027 surplus 0.022 | sperm minus baleen -0.005, chance range (90%) -0.019 to 0.020
+3. near 0-10 days against days 31-120 (check.py, part 7): the difference between the kinds, whole winters drawn again, the same for both
+   all 340                 sperm 0.026 (0.007 to 0.045), baleen 0.019 (0.002 to 0.036), difference 0.007 (-0.017 to 0.031)
+   one whale counted once  sperm 0.023 (0.004 to 0.043), baleen 0.019 (0.002 to 0.036), difference 0.004 (-0.020 to 0.028)
+4. could a near pair be one whale found twice? km a day between the two finds (days + 1, because a date may be off by hours)
+   near pairs 19; more than 50 km a day in 5, more than 100 in 2; [11, 13, 13, 18, 22, 24, 25, 25, 28, 28, 29, 31, 40, 42, 54, 74, 86, 119, 133]
+   second finds dropped: 3
+all three American pairs taken as one whale  sperm 337, near 16 chance 14.3 p 0.355, extra 0.003 (-0.016 to 0.023); minus baleen -0.032 to 0.008; NO

@@ -1,0 +1,4 @@
+page,plausible,found_80,published,replayed,any_cue,share,this_cue,any_verdict,this_verdict,basis
+buzz-clustering,0.0481694,0.00105045,2166 .535216 .536101,2166 0.535216 0.536101,0.0203993,2.36,0.01887,no room,no room,script; no yes/no cue can pass 0.0397
+gap-shrink,1.87118,0.0173542,1755 37.4235 37.4326,1755 37.4235 37.4326,15.9527,0.12,15.0529,keeps,keeps,script
+gulf-ascent,0.0082773,0.00480982,429 .091970 .094908,429 0.0919704 0.0949085,0.00423364,1.96,0.00407591,no room,no room,script; both are exact

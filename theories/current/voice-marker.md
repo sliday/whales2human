@@ -53,6 +53,8 @@ Use role `1` as a caller identity only where the voice agrees. Before scoring a 
 2. Apply it unchanged to deployments not in this table. Examples are the 2018 Gubnitsky and Diamant tag recordings ([S04](../../SOURCES.md#s04-may-recordings)) or raw DSWP tag audio. Measure IPI there yourself from the waveform.
 3. Prediction: at least 90 % of singly credited focal codas agree; double credits resolve to one wearer in both views. If the rule fails there, use waveform direction or tag acceleration (the flutter a whale's own click produces on its tag) instead of IPI.
 
+**A check with names from photographs, 24 December 2026.** [T-2547](../failed/photo-names.md) named 62 recordings of hunting clicks by the tail photographed just before. The nearest pulse interval gave the right whale in 48% of 32 scored dives, against 30% for shuffled names (p = .084, not shown). The test was too weak to refute the marker. For 13 of 14 tags the wearer's codas read higher than the clicks after its photographed dives, by 0.01 to 0.24 ms. So do not mix the two without a check.
+
 **What would change our minds.** IPI read independently from raw audio that disagrees with the table values. Or a second deployment of SALLY at about 2.92 ms, which would return the 29 April double credits to her.
 
 [Plan](../../experiments/ipi-roles-plan.md) · [Replay](../../experiments/README.md#voice-marker-audit) · [Log](../../LOG.md) · [Sources](../../SOURCES.md#s19a-retagged-deployment)

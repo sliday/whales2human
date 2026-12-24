@@ -1,0 +1,15 @@
+35636 decisions, 775 silences, 138 speakers
+   F link     119/ 8656   1.4%
+   F long     115/12187   0.9%
+   F short    475/ 6958   6.8%
+   F yes       66/ 7835   0.8%
+   S 1-2      371/ 8590   4.3%
+   S 14+       67/13225   0.5%
+   S 3-5      210/ 5015   4.2%
+   S 6-13     127/ 8806   1.4%
+   G bye      487/ 1112  43.8%
+   G long      75/20241   0.4%
+   G short    130/12569   1.0%
+   G thanks    83/ 1714   4.8%
+x1: G p <= .05 in 100/100, on top bye+ 98, thanks+ 2; F p <= .05 in 81/100, on top link+ 1, short+ 80; S p <= .05 in 55/100, on top 1-2+ 21, 14+- 18, 3-5+ 16
+x3: G p <= .05 in 100/100, on top bye+ 100; F p <= .05 in 100/100, on top short+ 100; S p <= .05 in 100/100, on top 1-2+ 30, 14+- 61, 3-5+ 9

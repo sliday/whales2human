@@ -1,0 +1,514 @@
+# Controls on made-up data (no table needed)
+
+$ python -IB -X utf8 $E/controls_prove.py "$O"
+{'n': 200, 'mismatches': 0} 36 of 36
+all zero                     D=+0.0000 dp=4457400 list=4457400 ties=4457400 True
+all one                      D=+0.0000 dp=4457400 list=4457400 ties=4457400 True
+only east 14 =1              D=+0.0909 dp=1961256 list=1961256 ties=1961256 True
+only one west =1             D=-0.0714 dp=4457400 list=4457400 ties=2496144 True
+only a 1-of-14               D=+0.0065 dp=1961256 list=1961256 ties=1961256 True
+east all 1, west 0           D=+1.0000 dp=1 list=1 ties=1 True
+west all 1, east 0           D=-1.0000 dp=1 list=1 ties=1 True
+east 14 + east 2             D=+0.1818 dp=817190 list=817190 ties=817190 True
+tie-rich: 5 e + 5 w at 1     D=+0.0974 dp=3106050 list=3106050 ties=1261260 True
+tie-rich: 3 e + 8 w at 1     D=-0.2987 dp=1012530 list=1012530 ties=495495 True
+D near 0                     D=+0.0065 dp=4457400 list=4457400 ties=1441440 True
+random like A01              D=-0.0952 dp=1025202 list=1025202 ties=705432 True
+random like A02              D=-0.0195 dp=3810754 list=3810754 ties=293930 True
+random like A03              D=+0.1515 dp=817190 list=817190 ties=817190 True
+random like A04              D=-0.0206 dp=3843072 list=3843072 ties=183040 True
+random like A05              D=-0.0682 dp=2660228 list=2660228 ties=131274 True
+random like A06              D=+0.0758 dp=2939572 list=2939572 ties=265200 True
+random like A07              D=-0.2045 dp=956694 list=956694 ties=53856 True
+random like A08              D=-0.0963 dp=2603583 list=2603583 ties=87360 True
+random like A09              D=-0.0963 dp=2619795 list=2619795 ties=87516 True
+random like A10              D=+0.1699 dp=1489370 list=1489370 ties=300560 True
+random like A11              D=-0.0325 dp=3688632 list=3688632 ties=150293 True
+random like B01              D=+0.2489 dp=37332 list=37332 ties=34272 True
+random like B02              D=+0.3550 dp=136200 list=136200 ties=12831 True
+random like B03              D=+0.3701 dp=250002 list=250002 ties=135660 True
+random like B04              D=+0.1623 dp=1129296 list=1129296 ties=85540 True
+random like B05              D=+0.0963 dp=1519426 list=1519426 ties=148512 True
+random like B06              D=+0.1483 dp=1816190 list=1816190 ties=130130 True
+random uniform 0             D=+0.3355 dp=351672 list=351672 ties=39798 True
+random uniform 1             D=+0.1082 dp=2543628 list=2543628 ties=89460 True
+random uniform 2             D=-0.1201 dp=2196405 list=2196405 ties=102762 True
+random uniform 3             D=+0.1959 dp=1232772 list=1232772 ties=148512 True
+random uniform 4             D=+0.0455 dp=3295876 list=3295876 ties=188760 True
+random uniform 5             D=-0.2511 dp=656746 list=656746 ties=37895 True
+random uniform 6             D=+0.0000 dp=4457400 list=4457400 ties=256068 True
+random uniform 7             D=+0.0216 dp=3976260 list=3976260 ties=148170 True
+east 1, west 0 {'D': 1.0, 'sign': 1, 'count': 1, 'total': 4457400, 'p': 2.2434603131870596e-07, 'label': 'holds'}
+east 14 and one east 2 at 1 {'D': 0.18181818181818182, 'sign': 1, 'count': 817190, 'total': 4457400, 'p': 0.18333333333333332, 'label': 'not established'}
+literal: 8 east at .5 {'D': 0.31601731601731603, 'sign': 1, 'count': 2885, 'total': 4457400, 'p': 0.0006472383003544667, 'label': 'holds'}
+attainable: east size-3 at 1/3 {'D': 0.27056277056277056, 'sign': 1, 'count': 6980, 'total': 4457400, 'p': 0.0015659352986045678, 'label': 'holds'}
+attainable: east size-3 at 2/3 {'D': 0.36147186147186144, 'sign': 1, 'count': 2885, 'total': 4457400, 'p': 0.0006472383003544667, 'label': 'holds'}
+{'m': 0.1, 'rho': 0.05, 'got_m': np.float64(0.10047875), 'got_rho': np.float64(0.048173128130220684)}
+{'m': 0.25, 'rho': 0.3, 'got_m': np.float64(0.2498025), 'got_rho': np.float64(0.2993241649629509)}
+{'m': 0.4, 'rho': 0.6, 'got_m': np.float64(0.40010125), 'got_rho': np.float64(0.5985182328748702)}
+{'m': 0.077, 'rho': 0.3, 'got_m': np.float64(0.07736375), 'got_rho': np.float64(0.30313497504256653)}
+24 s
+
+$ python -IB -X utf8 $E/controls_run.py "$O" main A01 A02 A03 A04 A05 A06 A07 A08 A09 A10 A11
+A01 done 0.8 s
+A02 done 0.7 s
+A03 done 0.7 s
+A04 done 1.0 s
+A05 done 0.9 s
+A06 done 0.9 s
+A07 done 1.2 s
+A08 done 1.2 s
+A09 done 1.2 s
+A10 done 1.0 s
+A11 done 1.0 s
+
+$ python -IB -X utf8 $E/controls_run.py "$O" main B01 B02 B03 B04 B05 B06 C01 C02 D01 D02
+B01 done 0.9 s
+B02 done 0.9 s
+B03 done 0.8 s
+B04 done 0.9 s
+B05 done 0.9 s
+B06 done 0.9 s
+C01 done 0.6 s
+C02 done 0.7 s
+D01 done 0.4 s
+D02 done 0.4 s
+
+$ python -IB -X utf8 $E/controls_run.py "$O" extra A01 A02 A03 A04 A05 A06 A07 A08 A09 A10 A11 B01 B02 B03 B04 B05 B06
+X_A01 done 2.0 s
+X_A02 done 1.8 s
+X_A03 done 1.8 s
+X_A04 done 1.8 s
+X_A05 done 1.9 s
+X_A06 done 1.8 s
+X_A07 done 1.8 s
+X_A08 done 1.8 s
+X_A09 done 1.8 s
+X_A10 done 1.8 s
+X_A11 done 1.8 s
+X_B01 done 1.8 s
+X_B02 done 1.9 s
+X_B03 done 1.9 s
+X_B04 done 1.8 s
+X_B05 done 1.9 s
+X_B06 done 2.1 s
+
+$ python -IB -X utf8 $E/controls_recheck.py "$O"
+36 0
+A01 {'holds': 0.014, 'p02': 0.015, 'p10': 0.088}
+A02 {'holds': 0.0055, 'p02': 0.0055, 'p10': 0.0665}
+A03 {'holds': 0.0025, 'p02': 0.003, 'p10': 0.056}
+A04 {'holds': 0.012, 'p02': 0.016, 'p10': 0.1045}
+A05 {'holds': 0.012, 'p02': 0.0165, 'p10': 0.093}
+A06 {'holds': 0.0055, 'p02': 0.01, 'p10': 0.0805}
+A07 {'holds': 0.0115, 'p02': 0.0185, 'p10': 0.088}
+A08 {'holds': 0.0075, 'p02': 0.0155, 'p10': 0.098}
+A09 {'holds': 0.007, 'p02': 0.013, 'p10': 0.0875}
+A10 {'holds': 0.007, 'p02': 0.017, 'p10': 0.1005}
+A11 {'holds': 0.0175, 'p02': 0.019, 'p10': 0.0885}
+B01 {'holds': 0.5375, 'p02': 0.5375, 'p10': 0.77}
+B02 {'holds': 0.437, 'p02': 0.437, 'p10': 0.69}
+B03 {'holds': 0.3265, 'p02': 0.3265, 'p10': 0.618}
+B04 {'holds': 0.118, 'p02': 0.118, 'p10': 0.309}
+B05 {'holds': 0.0975, 'p02': 0.0975, 'p10': 0.2735}
+B06 {'holds': 0.0765, 'p02': 0.077, 'p10': 0.2355}
+C01 {'holds': 0.0015, 'p02': 0.0015, 'p10': 0.0605}
+
+$ python -IB -X utf8 $E/controls_c02.py "$O"
+passed {'world': 'C02', 'params': {'no': 302}, 'sets': 5000, 'mean_D': 0.08571017316017314, 'se_mean_D': 0.0012015771270453518, 'median_p': 0.39710144927536234, 'share': {'holds': 0.035, 'reversed': 0.0, 'borderline': 0.1668, 'not established': 0.7982, 'p<=.02': 0.035, 'p<.10': 0.2018}, 'se': {'holds': 0.002599038283673405, 'reversed': 0.0, 'borderline': 0.005272148708069605, 'not established': 0.0056758569397052285, 'p<=.02': 0.002599038283673405, 'p<.10': 0.0056758569397052285}} ['data set 658: p = 0.02021, count 90100', 'data set 4035: p = 0.09972, count 444482'] mean k/n: [0.6   0.077 0.075 0.076 0.078 0.075 0.501 0.073 0.079 0.077 0.076 0.077
+ 0.078 0.074 0.08  0.076 0.08  0.072 0.078 0.074 0.077 0.081 0.074 0.076
+ 0.079]
+
+$ python -IB -X utf8 $E/controls_table.py "$O"
+38 rows written to controls.tsv
+control A: largest share of p <= .02 0.0210 (limit .03), of p < .10 0.0956 (limit .115)
+control C01: holds in 0.0010 (limit .10)
+control C02: holds in 0.0350 (limit .10)
+
+# First program: numpy and pandas
+
+$ python -IB -X utf8 $E/first_structure.py "$T" "$O"
+sha ok 67148f6eed6d8373755eabe9409941e4fc033d34c365949d3a77897f5ebe2d71
+ok  rows: 5291
+{'loc': {'BAL': 2752, 'HEL': 2539}, 'codacontam': {'clean': 4879, 'contam': 412}} dialectname values ['NA', 'fast', 'slow']
+codatype blanks/min/max 31 107 codamax float64 0
+ok  HEL reps: 42
+ok  BAL reps: 26
+strings, well sampled: ['Antikythira', 'Bestend', 'Casper', 'Chromo', 'Falasa', 'Ippolyti', 'Keri', 'KeriUNK', 'Kythira', 'Lakon', 'Palaio', 'Pylos', 'PylosUNK', 'PylosVeneti', 'Zak', 'Zakpylos', 'Zante']
+strings, whole file not in well sampled: []
+ok  n strings: 17
+ok  n names: 15
+ok  east primary: [14, 6, 6, 3, 3, 3, 2, 2, 1, 1, 1]
+links from all strings give same clusters: True
+links from all strings give same clusters: True
+ok  west 30-day in date order: [3, 3, 1, 1, 1, 2, 2, 2, 2, 2, 3, 1, 2, 1]
+ok  rule a: [6, 6, 6, 3, 3, 3, 3, 3, 2, 2, 2, 1, 1, 1]
+ok  east_year: 7
+   sizes [10, 9, 6, 6, 5, 3, 3]
+ok  west_year: 12
+   sizes [5, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1]
+ok  west7: 20
+   sizes [3, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+unit strings with >1 date: [(52, [datetime.date(2021, 6, 8), datetime.date(2021, 6, 9)])]
+ok  BAL >=50: 18
+ok  HEL >=50: 22
+ok  BAL Jul-Aug: 19
+ok  HEL Jul-Aug: 42
+dialectname constant within repertoire: True
+STEP 1 PASSED
+
+$ python -IB -X utf8 $E/first_gate.py "$T" "$O"
+GATE {'HEL': 15, 'BAL': 2} published HEL 15 of 42, BAL 2 of 26
+GATE PASSED exactly
+
+$ python -IB -X utf8 $E/first_tests.py "$T" "$O"
+primary              E 42/11 W 26/14 pos 15,2 D=+0.155844 n=373320/4457400 p=0.083753 borderline  [0s]
+boot {'lo': -0.006493506493506496, 'hi': 0.30303030303030304}
+c1.drop.east.1       E 28/10 W 26/14 pos 8,2 D=+0.128571 n=349282/1961256 p=0.178091 not established  [1s]
+c1.drop.east.2       E 36/10 W 26/14 pos 13,2 D=+0.145238 n=215356/1961256 p=0.109805 not established  [1s]
+c1.drop.east.3       E 39/10 W 26/14 pos 15,2 D=+0.178571 n=102256/1961256 p=0.052138 borderline  [1s]
+c1.drop.east.4       E 36/10 W 26/14 pos 12,2 D=+0.128571 n=349282/1961256 p=0.178091 not established  [1s]
+c1.drop.east.5       E 41/10 W 26/14 pos 15,2 D=+0.178571 n=102256/1961256 p=0.052138 borderline  [1s]
+c1.drop.east.6       E 40/10 W 26/14 pos 15,2 D=+0.178571 n=102256/1961256 p=0.052138 borderline  [1s]
+c1.drop.east.7       E 39/10 W 26/14 pos 14,2 D=+0.145238 n=215356/1961256 p=0.109805 not established  [1s]
+c1.drop.east.8       E 41/10 W 26/14 pos 15,2 D=+0.178571 n=102256/1961256 p=0.052138 borderline  [1s]
+c1.drop.east.9       E 39/10 W 26/14 pos 14,2 D=+0.145238 n=215356/1961256 p=0.109805 not established  [1s]
+c1.drop.east.10      E 40/10 W 26/14 pos 14,2 D=+0.128571 n=349282/1961256 p=0.178091 not established  [1s]
+c1.drop.east.11      E 41/10 W 26/14 pos 15,2 D=+0.178571 n=102256/1961256 p=0.052138 borderline  [1s]
+c1.drop.west.1       E 42/11 W 23/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.2       E 42/11 W 25/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.3       E 42/11 W 24/13 pos 15,1 D=+0.188811 n=58072/2496144 p=0.023265 borderline  [1s]
+c1.drop.west.4       E 42/11 W 23/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.5       E 42/11 W 25/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.6       E 42/11 W 24/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.7       E 42/11 W 25/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.8       E 42/11 W 25/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.9       E 42/11 W 24/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.10      E 42/11 W 24/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.11      E 42/11 W 25/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.12      E 42/11 W 23/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.13      E 42/11 W 24/13 pos 15,2 D=+0.150350 n=248184/2496144 p=0.099427 borderline  [1s]
+c1.drop.west.14      E 42/11 W 24/13 pos 15,1 D=+0.188811 n=58072/2496144 p=0.023265 borderline  [1s]
+c1.dropyear.2005     E 37/11 W 26/14 pos 13,2 D=+0.157773 n=360944/4457400 p=0.080976 borderline  [1s]
+c1.dropyear.2006     E 33/9 W 26/14 pos 14,2 D=+0.243386 n=16325/817190 p=0.019977 holds  [1s]
+c1.dropyear.2007     E 36/11 W 26/14 pos 12,2 D=+0.108874 n=871454/4457400 p=0.195507 not established  [1s]
+c1.dropyear.2008     E 36/10 W 26/14 pos 12,2 D=+0.165693 n=102256/1961256 p=0.052138 borderline  [1s]
+c1.dropyear.2009     E 32/10 W 26/14 pos 12,2 D=+0.151905 n=214914/1961256 p=0.109580 not established  [1s]
+c1.dropyear.2014     E 39/11 W 26/14 pos 14,2 D=+0.170996 n=329120/4457400 p=0.073837 borderline  [1s]
+c1.dropyear.2019     E 39/10 W 26/14 pos 13,2 D=+0.124725 n=349282/1961256 p=0.178091 not established  [1s]
+c2a                  E 38/11 W 26/14 pos 12,2 D=+0.106257 n=822834/4457400 p=0.184600 not established  [1s]
+  dropped {'slow': [76, 104, 111, 113], 'fast': []} NA: []
+c2b                  E 42/11 W 26/14 pos 3,0 D=+0.058442 n=817190/4457400 p=0.183333 not established  [1s]
+c3                   E 42/11 W 26/14 pos 5,2 D=+0.000000 n=4457400/4457400 p=1.000000 not established  [1s]
+  repertoires with no confident coda at all: []
+c4a                  E 42/11 W 26/14 pos 5,2 D=+0.000000 n=4457400/4457400 p=1.000000 not established  [1s]
+c4b                  E 42/11 W 26/14 pos 3,0 D=+0.058442 n=817190/4457400 p=0.183333 not established  [1s]
+c4c                  E 42/11 W 26/14 pos 15,2 D=+0.155844 n=373320/4457400 p=0.083753 borderline  [1s]
+c4d                  E 42/11 W 26/14 pos 30,16 D=+0.156926 n=1203398/4457400 p=0.269978 not established  [1s]
+c5a                  E 42/11 W 26/14 pos 15,2 D=+0.090542 n=597856/4457400 p=0.134127 not established  [1s]
+c5b                  E 22/8 W 18/12 pos 8,2 D=+0.163099 n=12714/125970 p=0.100929 not established  [1s]
+ok  c5b clusters/total: [8, 12, 125970]
+c5c                  E 42/11 W 19/11 pos 15,1 D=+0.181818 n=44772/705432 p=0.063467 borderline  [1s]
+ok  c5c clusters: [11, 11]
+c6                   E 42/11 W 26/14 pos 15,2 D=+0.038261 n=346902/4457400 p=0.077826 borderline  [1s]
+  other tolerances {'c5a': (597856, {'1e-12': 597856, '1e-07': 597856}), 'c5b': (12714, {'1e-12': 12714, '1e-07': 12714}), 'c6': (346902, {'1e-12': 346902, '1e-07': 346902})}
+c7.rule_a            E 42/14 W 26/14 pos 15,2 D=+0.226190 n=1392096/40116600 p=0.034701 borderline  [1s]
+c7.east_year         E 42/7 W 26/14 pos 15,2 D=+0.330159 n=163/116280 p=0.001402 holds  [1s]
+c7.west_year         E 42/11 W 26/12 pos 15,2 D=+0.168939 n=81809/1352078 p=0.060506 borderline  [1s]
+c7.west_7day         E 42/11 W 26/20 pos 15,2 D=+0.127273 n=22368788/84672315 p=0.264181 not established  [1s]
+c7.west_alone        E 42/11 W 26/26 pos 15,2 D=+0.150350 n=101276787/854992152 p=0.118453 not established  [1s]
+c7.alone             E 42/42 W 26/26 pos 15,2 D=+0.280220 n=84398226404266516/4376839919762295216 p=0.019283 holds  [1s]
+  hypergeometric p 0.01928291368921031
+c8                   E 42/11 W 26/14 pos 15,2 D=+0.280220 n=139672/4457400 p=0.031335 borderline  [1s]
+DONE 1 s
+
+$ python -IB -X utf8 $E/first_selftests.py "$T" "$O"
+PASS primary: listing 373320/4457400, program 373320/4457400 (2s)
+PASS c1.dropyear.2005: listing 360944/4457400, program 360944/4457400 (2s)
+PASS c1.dropyear.2006: listing 16325/817190, program 16325/817190 (0s)
+PASS c1.dropyear.2007: listing 871454/4457400, program 871454/4457400 (2s)
+PASS c1.dropyear.2008: listing 102256/1961256, program 102256/1961256 (1s)
+PASS c1.dropyear.2009: listing 214914/1961256, program 214914/1961256 (1s)
+PASS c1.dropyear.2014: listing 329120/4457400, program 329120/4457400 (1s)
+PASS c1.dropyear.2019: listing 349282/1961256, program 349282/1961256 (1s)
+PASS c5c: listing 44772/705432, program 44772/705432 (0s)
+PASS c7.east_year: listing 163/116280, program 163/116280 (0s)
+PASS c2a: listing 822834/4457400, program 822834/4457400 (1s)
+PASS c8 139672 4457400
+PASS q grpvar 66 n=68 k=1: exact 0.367647 product 0.367647 simulated 0.365825 (se 0.002411)
+PASS q grpvar 108 n=126 k=1: exact 0.198413 product 0.198413 simulated 0.198275 (se 0.001994)
+PASS q grpvar 113 n=32 k=19: exact 1.000000 product 1.000000 simulated 1.000000 (se 0.000000)
+
+$ python -IB -X utf8 $E/first_listing.py "$T" "$O"
+PASS c5a 597856 597856
+PASS c5b 12714 12714
+PASS c6 346902 346902
+
+$ python -IB -X utf8 $E/first_detail.py "$T" "$O"
+32 BAL  west.3 13/221 {49: 9, 47: 4} confident {49: 8, 47: 1}
+66 BAL  west.14 1/68 {47: 1} confident {47: 1}
+73 HEL Zak east.1 5/92 {43: 4, 33: 1} confident {33: 1}
+76 HEL Zak east.1 23/26 {41: 23} confident {41: 17}
+86 HEL PylosVeneti east.1 6/97 {33: 6} confident {33: 3}
+87 HEL Keri east.4 2/163 {43: 2} confident {}
+89 HEL Chromo east.2 2/60 {43: 2} confident {}
+91 HEL Kythira east.7 1/86 {43: 1} confident {}
+93 HEL Zante east.1 1/39 {43: 1} confident {}
+94 HEL Pylos east.1 1/43 {43: 1} confident {}
+96 HEL Chromo east.2 1/34 {43: 1} confident {}
+98 HEL Keri east.4 1/146 {43: 1} confident {}
+101 HEL Casper east.9 1/66 {43: 1} confident {}
+107 HEL Pylos east.1 1/43 {43: 1} confident {}
+108 HEL Keri east.4 1/126 {43: 1} confident {}
+111 HEL Lakon east.10 27/44 {41: 27} confident {41: 18}
+113 HEL Zante east.1 19/32 {41: 19} confident {41: 13}
+slow HEL [76, 104, 111, 113] slow in BAL? {'NA': 46, 'slow': 26}
+
+# Second, independent program: standard library only
+
+$ python -IB -X utf8 $E/second_structure.py "$T"
+no BOM non-ascii bytes 0
+5291 rows; unique codanum 5291
+loc [('BAL', 2752), ('HEL', 2539)]
+socunit [('', 2752), ('Antikythira', 51), ('Bestend', 125), ('Casper', 149), ('Chromo', 369), ('Falasa', 46), ('Ippolyti', 50), ('Keri', 532), ('KeriUNK', 62), ('Kythira', 189), ('Lakon', 73), ('Palaio', 176), ('Pylos', 187), ('PylosUNK', 50), ('PylosVeneti', 97), ('Zak', 177), ('Zakpylos', 135), ('Zante', 71)]
+codacontam [('clean', 4879), ('contam', 412)]
+dialectname [('NA', 371), ('fast', 2370), ('slow', 2550)]
+codatype [('101', 11), ('102', 2), ('103', 8), ('104', 4), ('105', 10), ('106', 5), ('107', 2), ('31', 203), ('32', 70), ('33', 156), ('41', 475), ('42', 410), ('43', 884), ('44', 93), ('45', 308), ('46', 337), ('47', 386), ('48', 102), ('49', 541), ('51', 40), ('52', 99), ('53', 99), ('54', 240), ('55', 86), ('61', 168), ('62', 124), ('71', 153), ('72', 56), ('81', 17), ('82', 117), ('83', 14), ('91', 10), ('92', 27), ('93', 4), ('94', 7), ('95', 2), ('96', 6), ('97', 6), ('98', 6), ('99', 3)]
+month [('5', 284), ('6', 183), ('7', 2949), ('8', 1634), ('9', 241)]
+year [('2003', 19), ('2004', 524), ('2005', 774), ('2006', 753), ('2007', 570), ('2008', 332), ('2009', 564), ('2013', 177), ('2014', 355), ('2015', 36), ('2016', 17), ('2017', 152), ('2018', 128), ('2019', 543), ('2020', 133), ('2021', 214)]
+groups 116 with >=25 68
+groups with several loc []
+groups with several socunit []
+groups with several dialectname []
+groups with several date [('52', 73, ['6/8/2021', '6/9/2021'])]
+groups with several year []
+unit strings, well sampled ['', 'Antikythira', 'Bestend', 'Casper', 'Chromo', 'Falasa', 'Ippolyti', 'Keri', 'KeriUNK', 'Kythira', 'Lakon', 'Palaio', 'Pylos', 'PylosUNK', 'PylosVeneti', 'Zak', 'Zakpylos', 'Zante']
+unit strings, others [('1', 'BAL', '', 19), ('10', 'BAL', '', 4), ('11', 'BAL', '', 7), ('12', 'BAL', '', 1), ('13', 'BAL', '', 6), ('14', 'BAL', '', 5), ('15', 'BAL', '', 7), ('16', 'BAL', '', 3), ('17', 'BAL', '', 3), ('18', 'BAL', '', 23), ('19', 'BAL', '', 2), ('20', 'BAL', '', 3), ('21', 'BAL', '', 5), ('22', 'BAL', '', 7), ('23', 'BAL', '', 5), ('24', 'BAL', '', 20), ('25', 'BAL', '', 2), ('26', 'BAL', '', 2), ('27', 'BAL', '', 5), ('28', 'BAL', '', 2), ('29', 'BAL', '', 3), ('30', 'BAL', '', 14), ('31', 'BAL', '', 15), ('34', 'BAL', '', 2), ('36', 'BAL', '', 7), ('37', 'BAL', '', 5), ('39', 'BAL', '', 7), ('4', 'BAL', '', 21), ('40', 'BAL', '', 16), ('42', 'BAL', '', 16), ('44', 'BAL', '', 24), ('45', 'BAL', '', 4), ('46', 'BAL', '', 9), ('47', 'BAL', '', 7), ('48', 'BAL', '', 2), ('49', 'BAL', '', 5), ('5', 'BAL', '', 6), ('50', 'BAL', '', 7), ('51', 'BAL', '', 8), ('53', 'BAL', '', 1), ('55', 'BAL', '', 1), ('57', 'BAL', '', 10), ('6', 'BAL', '', 3), ('7', 'BAL', '', 13), ('78', 'HEL', 'Bestend', 10), ('8', 'BAL', '', 2), ('85', 'HEL', 'Chromo', 13), ('9', 'BAL', '', 9)]
+cells with outer spaces 0
+date column disagrees with y/m/d 0
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" sanity
+sanity (Fraction(3, 4), 1, 10) (Fraction(3, 4), 1, 1, 10) OK
+sanity (Fraction(1, 1), 2, 6) (Fraction(1, 1), 2, 2, 6) OK
+sanity (Fraction(5, 12), 4, 6) (Fraction(5, 12), 4, 4, 6) OK
+big-number branch (Fraction(5, 12000036), 4, 4, 6)
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" gate
+structure matches every expected count
+east 1 Pylos+PylosUNK+PylosVeneti+Zak+Zakpylos+Zante [73, 74, 76, 79, 86, 92, 93, 94, 103, 104, 105, 106, 107, 113]
+east 2 Chromo [75, 84, 89, 90, 96, 97]
+east 3 Bestend [77, 82, 102]
+east 4 Keri+KeriUNK [80, 87, 98, 108, 109, 110]
+east 5 Ippolyti [81]
+east 6 Palaio [83, 116]
+east 7 Kythira [88, 91, 114]
+east 8 Antikythira [95]
+east 9 Casper [99, 100, 101]
+east 10 Lakon [111, 112]
+east 11 Falasa [115]
+west 1 2004-07-31 2004-08-02 [2, 68, 71]
+west 2 2006-07-23 2006-07-23 [3]
+west 3 2019-05-15 2019-05-31 [32, 33]
+west 4 2019-08-15 2019-09-07 [35, 38, 41]
+west 5 2020-06-25 2020-06-25 [43]
+west 6 2021-06-08 2021-07-04 [52, 54]
+west 7 2021-09-12 2021-09-12 [56]
+west 8 2007-07-11 2007-07-11 [58]
+west 9 2014-07-27 2014-08-05 [59, 67]
+west 10 2018-07-19 2018-07-24 [60, 63]
+west 11 2008-07-20 2008-07-20 [61]
+west 12 2005-07-19 2005-07-22 [62, 70, 72]
+west 13 2017-08-04 2017-08-23 [64, 65]
+west 14 2013-07-15 2013-08-01 [66, 69]
+gate HEL 15 of 42 (published 15); BAL 2 of 26 (published 2)
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" primary
+primary: 11+14 D=0.155844155844 count=373320 (tolerance 373320) of 4457400 p=0.083752860412 0.8s
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" c1 1 11
+c1.drop.east.1: 10+14 D=0.128571428571 count=349282 (tolerance 349282) of 1961256 p=0.178090978434 0.3s
+c1.drop.east.2: 10+14 D=0.145238095238 count=215356 (tolerance 215356) of 1961256 p=0.109805145274 0.4s
+c1.drop.east.3: 10+14 D=0.178571428571 count=102256 (tolerance 102256) of 1961256 p=0.052138017678 0.3s
+c1.drop.east.4: 10+14 D=0.128571428571 count=349282 (tolerance 349282) of 1961256 p=0.178090978434 0.3s
+c1.drop.east.5: 10+14 D=0.178571428571 count=102256 (tolerance 102256) of 1961256 p=0.052138017678 0.3s
+c1.drop.east.6: 10+14 D=0.178571428571 count=102256 (tolerance 102256) of 1961256 p=0.052138017678 0.3s
+c1.drop.east.7: 10+14 D=0.145238095238 count=215356 (tolerance 215356) of 1961256 p=0.109805145274 0.3s
+c1.drop.east.8: 10+14 D=0.178571428571 count=102256 (tolerance 102256) of 1961256 p=0.052138017678 0.3s
+c1.drop.east.9: 10+14 D=0.145238095238 count=215356 (tolerance 215356) of 1961256 p=0.109805145274 0.3s
+c1.drop.east.10: 10+14 D=0.128571428571 count=349282 (tolerance 349282) of 1961256 p=0.178090978434 0.3s
+c1.drop.east.11: 10+14 D=0.178571428571 count=102256 (tolerance 102256) of 1961256 p=0.052138017678 0.3s
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" c1 12 25
+c1.drop.west.1: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.2: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.3: 11+13 D=0.188811188811 count=58072 (tolerance 58072) of 2496144 p=0.023264683448 0.4s
+c1.drop.west.4: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.5: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.6: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.7: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.8: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.9: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.10: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.11: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.12: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.13: 11+13 D=0.150349650350 count=248184 (tolerance 248184) of 2496144 p=0.099426956137 0.4s
+c1.drop.west.14: 11+13 D=0.188811188811 count=58072 (tolerance 58072) of 2496144 p=0.023264683448 0.4s
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" checks
+dialect names among the 68: [(('BAL', 'slow'), 26), (('HEL', 'fast'), 38), (('HEL', 'slow'), 4)] dropped in 2(a): [76, 104, 111, 113]
+c2a: 11+14 D=0.106257378985 count=822834 (tolerance 822834) of 4457400 p=0.184599542334 0.7s
+4(b) positives {'HEL': 3, 'BAL': 0}
+c4b: 11+14 D=0.058441558442 count=817190 (tolerance 817190) of 4457400 p=0.183333333333 0.7s
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" c5a
+c5a: 11+14 D=0.090542278649 count=597856 (tolerance 597856) of 4457400 p=0.134126620900 2.9s
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" rule_a
+c7.rule_a: 14+14 D=0.226190476190 count=1392096 (tolerance 1392096) of 40116600 p=0.034701245868 6.9s
+
+$ python -IB -X utf8 $E/second_run.py "$T" "$O" collect
+291 keys; alone D 0.280219780220 p 0.019282913689
+east 1 Pylos+PylosUNK+PylosVeneti+Zak+Zakpylos+Zante 7/14
+east 2 Chromo 2/6
+east 3 Bestend 0/3
+east 4 Keri+KeriUNK 3/6
+east 5 Ippolyti 0/1
+east 6 Palaio 0/2
+east 7 Kythira 1/3
+east 8 Antikythira 0/1
+east 9 Casper 1/3
+east 10 Lakon 1/2
+east 11 Falasa 0/1
+west 1 2004-07-31+2004-08-01+2004-08-02 0/3
+west 2 2006-07-23 0/1
+west 3 2019-05-15+2019-05-31 1/2
+west 4 2019-08-15+2019-09-03+2019-09-07 0/3
+west 5 2020-06-25 0/1
+west 6 2021-06-08+2021-07-04 0/2
+west 7 2021-09-12 0/1
+west 8 2007-07-11 0/1
+west 9 2014-07-27+2014-08-05 0/2
+west 10 2018-07-19+2018-07-24 0/2
+west 11 2008-07-20 0/1
+west 12 2005-07-19+2005-07-20+2005-07-22 0/3
+west 13 2017-08-04+2017-08-23 0/2
+west 14 2013-07-15+2013-08-01 1/2
+east-rule-a 1 Zak 2/3
+east-rule-a 2 Chromo 2/6
+east-rule-a 3 Bestend 0/3
+east-rule-a 4 Pylos+PylosUNK+PylosVeneti 3/6
+east-rule-a 5 Keri+KeriUNK 3/6
+east-rule-a 6 Ippolyti 0/1
+east-rule-a 7 Palaio 0/2
+east-rule-a 8 Kythira 1/3
+east-rule-a 9 Zante 2/2
+east-rule-a 10 Antikythira 0/1
+east-rule-a 11 Casper 1/3
+east-rule-a 12 Zakpylos 0/3
+east-rule-a 13 Lakon 1/2
+east-rule-a 14 Falasa 0/1
+LABEL: Borderline
+
+$ python -IB -X utf8 $E/second_fit.py "$T" "$O"
+n range 25 300
+>=50 rows 18 BAL 22 HEL (plan 18, 22)
+Jul/Aug 19 of 26, 42 of 42 (plan 19, 42)
+years 12 BAL [2005, 2006, 2007, 2008, 2009, 2014, 2019] HEL (plan 12, 7)
+eastern dates with two repertoires [('2006-07-23', [(81, 'Ippolyti'), (114, 'Kythira')]), ('2006-07-24', [(82, 'Bestend'), (115, 'Falasa')]), ('2007-08-03', [(91, 'Kythira'), (116, 'Palaio')])]
+positive repertoires: grpvar, unit, dialect, date, foreign rows / rows
+  32 BAL  slow 2019-05-15 {47: 4, 49: 9} 13/221 = 5.9% type 41 0.0%
+  66 BAL  slow 2013-07-15 {47: 1} 1/68 = 1.5% type 41 0.0%
+  73 HEL Zak fast 2005-07-24 {33: 1, 43: 4} 5/92 = 5.4% type 41 0.0%
+  76 HEL Zak slow 2005-08-31 {41: 23} 23/26 = 88.5% type 41 88.5%
+  86 HEL PylosVeneti fast 2006-08-09 {33: 6} 6/97 = 6.2% type 41 0.0%
+  87 HEL Keri fast 2007-07-20 {43: 2} 2/163 = 1.2% type 41 0.0%
+  89 HEL Chromo fast 2007-07-27 {43: 2} 2/60 = 3.3% type 41 0.0%
+  91 HEL Kythira fast 2007-08-03 {43: 1} 1/86 = 1.2% type 41 0.0%
+  93 HEL Zante fast 2008-08-15 {43: 1} 1/39 = 2.6% type 41 0.0%
+  94 HEL Pylos fast 2008-08-03 {43: 1} 1/43 = 2.3% type 41 0.0%
+  96 HEL Chromo fast 2008-08-06 {43: 1} 1/34 = 2.9% type 41 0.0%
+  98 HEL Keri fast 2009-07-15 {43: 1} 1/146 = 0.7% type 41 0.0%
+  101 HEL Casper fast 2009-07-24 {43: 1} 1/66 = 1.5% type 41 0.0%
+  104 HEL Zakpylos slow 2009-08-11 {} 0/44 = 0.0% type 41 0.0%
+  107 HEL Pylos fast 2009-08-08 {43: 1} 1/43 = 2.3% type 41 0.0%
+  108 HEL Keri fast 2014-07-24 {43: 1} 1/126 = 0.8% type 41 0.0%
+  111 HEL Lakon slow 2019-07-24 {41: 27} 27/44 = 61.4% type 41 61.4%
+  113 HEL Zante slow 2019-08-08 {41: 19} 19/32 = 59.4% type 41 59.4%
+type 82 in BAL, whole repertoires 0
+gaps between western repertoires in days [1, 1, 351, 1, 2, 366, 353, 375, 1821, 17, 360, 9, 1095, 19, 330, 5, 295, 16, 76, 19, 4, 292, 348, 25, 70]
+union of names: strings with two real names ['PylosVeneti']
+  positions far apart in 3 BAL 194 km
+  positions far apart in 41 BAL 78 km
+  positions far apart in 70 BAL 113 km
+
+# Added after the score, not planned
+
+$ python -IB -X utf8 $E/after.py "$T" "$O"
+Added after the score
+=====================
+
+a. The 17 positive repertoires: their foreign identity codas
+ rep region unit         rows foreign codas by type  contam >=.80 both
+  32 west   -             221 47:4 49:9                   1     9    9
+  66 west   -              68 47:1                        0     1    1
+  73 east   Zak            92 33:1 43:4                   4     1    1
+  76 east   Zak            26 41:23                       0    17   17
+  86 east   PylosVeneti    97 33:6                        1     3    3
+  87 east   Keri          163 43:2                        2     1    0
+  89 east   Chromo         60 43:2                        0     0    0
+  91 east   Kythira        86 43:1                        0     0    0
+  93 east   Zante          39 43:1                        1     0    0
+  94 east   Pylos          43 43:1                        1     0    0
+  96 east   Chromo         34 43:1                        1     1    0
+  98 east   Keri          146 43:1                        0     0    0
+ 101 east   Casper         66 43:1                        1     0    0
+ 107 east   Pylos          43 43:1                        1     0    0
+ 108 east   Keri          126 43:1                        0     0    0
+ 111 east   Lakon          44 41:27                       0    18   18
+ 113 east   Zante          32 41:19                       1    14   13
+
+   Pooled: the 12 type 43 codas of the 10 eastern repertoires that are positive through type 43 alone
+   contam 7, codamax >= 0.80 2, both clean and >= 0.80 0
+   median duration 0.401 s, median codamax 0.543
+   duration below 0.462 s (centroid of type 46, Table S2 of the paper): 7
+   duration below 0.532 s (halfway between types 46 and 43, 0.462 and 0.603 s): 8
+
+b. Types 43, 41 and 47 over all 5,291 codas, by region
+   (groups of fewer than 10 codas: counts only)
+type region codas  contam   codamax quartiles      duration quartiles, s
+  43 east      16  0.6875   0.527 0.539 0.616      0.315 0.367 0.532
+  43 west     868  0.0242   0.794 0.915 0.958      0.539 0.610 0.680
+  41 east      69  0.0145   0.769 0.926 0.979      0.867 0.890 0.945
+  41 west     406  0.0911   0.830 0.972 0.991      0.893 0.965 1.022
+  47 east     381  0.0761   0.767 0.896 0.949      0.171 0.238 0.285
+  47 west       5   0 of 5
+
+c. The two halves of check 3, and the codamax limit alone (primary design)
+every coda counts (the primary test)         15 of 42, 2 of 26  D = +0.155844  373,320 of 4,457,400  p = 0.083753
+(i) clean codas only, any codamax             9 of 42, 2 of 26  D = +0.075758  1,642,302 of 4,457,400  p = 0.368444
+(ii) codamax >= 0.80 only, any flag           7 of 42, 2 of 26  D = +0.030303  3,222,894 of 4,457,400  p = 0.723043
+both halves (check 3)                         5 of 42, 2 of 26  D = +0.000000  4,457,400 of 4,457,400  p = 1.000000
+(iii) codamax >= 0.50, any flag              15 of 42, 2 of 26  D = +0.155844  373,320 of 4,457,400  p = 0.083753
+(iii) codamax >= 0.60, any flag              10 of 42, 2 of 26  D = +0.090909  1,064,166 of 4,457,400  p = 0.238741
+(iii) codamax >= 0.70, any flag               8 of 42, 2 of 26  D = +0.045455  2,643,432 of 4,457,400  p = 0.593043
+(iii) codamax >= 0.80, any flag               7 of 42, 2 of 26  D = +0.030303  3,222,894 of 4,457,400  p = 0.723043
+(iii) codamax >= 0.90, any flag               5 of 42, 1 of 26  D = +0.044372  2,282,318 of 4,457,400  p = 0.512029
+
+d. Every repertoire alone (the count the paper implies), hypergeometric two-sided p
+every coda counts                            15 of 42, 2 of 26  p = 0.019283
+without type 43                               5 of 42, 2 of 26  p = 0.699809
+clean and codamax >= 0.80 only                5 of 42, 2 of 26  p = 0.699809
+both: without type 43, confident only         5 of 42, 2 of 26  p = 0.699809
+
+# First against second, and this run against the files kept here
+
+$ python -IB -X utf8 $E/compare.py "$O"
+first program 453 keys, second 291, shared 291, only in the second 0
+differences: 0 []; largest gap in D or p 0.0e+00
+first-compare.tsv    identical to the file kept here
+second-compare.tsv   identical to the file kept here
+clusters.tsv         identical to the file kept here
+cluster_table.tsv    identical to the file kept here
+checks.tsv           identical to the file kept here
+controls.tsv         identical to the file kept here
+after.tsv            identical to the file kept here

@@ -1,0 +1,14 @@
+FP: call returns after one other 28.2%, shuffled 21.1% (z 9.4) | without A B A (788 calls) order takes +0.066 bits (z 3.1) | blocks of four +0.063 (z 3.1) | click counts only +0.081 (z 4.3)
+PALI: call returns after one other 23.8%, shuffled 16.7% (z 10.4) | without A B A (806 calls) order takes +0.040 bits (z 2.1) | blocks of four +0.051 (z 3.5) | click counts only +0.059 (z 3.7)
+PO: call returns after one other 19.5%, shuffled 14.9% (z 6.3) | without A B A (1012 calls) order takes +0.020 bits (z 1.4) | blocks of four +0.027 (z 2.0) | click counts only +0.025 (z 2.4)
+REG: call returns after one other 28.6%, shuffled 26.0% (z 6.9) | without A B A (2507 calls) order takes +0.035 bits (z 3.1) | blocks of four +0.024 (z 2.5) | click counts only +0.014 (z 1.9)
+RI: call returns after one other 20.3%, shuffled 16.8% (z 4.3) | without A B A (850 calls) order takes +0.029 bits (z 1.6) | blocks of four +0.073 (z 4.3) | click counts only +0.077 (z 4.7)
+SH: call returns after one other 25.5%, shuffled 20.2% (z 10.3) | without A B A (2041 calls) order takes +0.047 bits (z 3.4) | blocks of four +0.050 (z 3.7) | click counts only +0.045 (z 4.1)
+SI: call returns after one other 25.3%, shuffled 22.5% (z 3.4) | without A B A (541 calls) order takes +0.066 bits (z 2.7) | blocks of four +0.084 (z 3.2) | click counts only +0.066 (z 3.5)
+Dominica, by caller: call returns after one other 31.2%, shuffled 20.9% (z 11.3) | without A B A (504 calls) order takes +0.074 bits (z 3.4) | blocks of four +0.122 (z 6.7) | click counts only +0.130 (z 4.3)
+seven clans, without A B A: +0.043 bits, z 6.1, reached by 0 of 100
+seven clans, blocks of four: +0.053 bits, z 7.4, reached by 0 of 100
+seven clans, click counts only: +0.053 bits, z 9.7, reached by 0 of 100
+direction with a rule in 3% of calls: p 0.740; single callers p 0.741
+direction with a rule in 6% of calls: p 0.050; single callers p 0.766
+direction with a rule in 12% of calls: p 0.001; single callers p 0.008

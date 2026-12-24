@@ -1,0 +1,19 @@
+  rear copies front                      +0.076 (-0.12 to +0.50), p 0.370  255 pair-minutes, 13 station-days
+    2019-2020                            +0.268 (-0.11 to +0.57), p 0.211  116 pair-minutes, 9 station-days
+    2017-2018                            -0.024  139 pair-minutes, 4 station-days, too few for an interval
+    without ble20180910                  +0.097 (-0.14 to +0.54), p 0.496  166 pair-minutes, 12 station-days
+    ble20180714 +0.161  weight 0%
+    ble20180910 +0.047  weight 43%
+    ble20180911 -0.182  weight 22%
+    ble20181006 +0.746  weight 1%
+    ble20200607 +0.531  weight 6%
+    ble20200608 +0.391  weight 1%
+    ble20200609 +0.214  weight 5%
+    ble20200615 +0.430  weight 2%
+    ble20200621 -0.728  weight 0%
+    ble20200626 -0.148  weight 10%
+    ble20200703 +0.499  weight 0%
+    ble20200704 -0.098  weight 1%
+    ble20200706 +0.623  weight 9%
+  index of a rear whale that copies half: +0.444
+verdict: undetermined

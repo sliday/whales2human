@@ -1,0 +1,18 @@
+# T-1980 · Typed tempo in longer untyped codas
+
+**A clan’s tempo from ordinary typed codas predicts the tempo of its later long codas better than an area-level rate model in this reused S02 sample.** This is a descriptive temporal generalization result for the table’s carried clan labels. It does not show that whales recognise clan labels or that the clan assignment is independent of repertoire history.
+
+The frozen rule used `log(mean ICI)` predicted from click count. For each target `(area, date, clan)` cell of 11–29-click codas without `coda_type`, it fitted a clan-specific line using only earlier 3–10-click typed codas from that area. It required at least two earlier dates, five calls and three click counts for the target clan and one competing clan. Same and later dates were excluded from every fit. The target cell, not each coda, was the scoring unit; uncertainty resampled whole dates.
+
+The catalogue boundary audit confirmed that all 23,429 calls with 3–10 clicks had `coda_type`, and all 672 calls with 11–29 clicks lacked it. Of the latter, 58 lacked a clan label and were excluded; 614 carried a named clan. The rule had 65 eligible cells on 65 dates (356 long codas): 60 cells / 351 calls at GAL and five / five at CHL_N. It was ineligible on 55 of 120 named-clan long-call cells for lack of the frozen prior support. Date-averaged absolute log-ICI error was **0.2628** for the clan-specific typed-tempo line and **0.3829** for the frequency-weighted pooled rate line, a reduction of **0.1201** (10,000 date bootstrap, 95% interval **0.0597 to 0.1799**). The equal-cell pooled rate baseline was **0.3875**, a gain of **0.1247**. GAL alone gave **+0.1116**. The typed line had lower error in 48 cells, higher in 16, and tied in one. The strongest counterexample was PALI at GAL on 2013-02-15: 11 long calls, where the clan-specific line had 0.4967 more error than the frequency-weighted baseline. The exact frequency-only classification sanity baseline—choose the same-area clan with the most earlier typed calls, lexical clan name on ties—named 25 of 65 target cells correctly. Leaving any one target date out leaves the primary gain positive, from 0.1087 to 0.1298.
+
+The source table supplies clan labels for the untyped 11+ calls, but their independent provenance is undocumented. The archive’s 808 untyped rows include 2-click calls as well as 11–29-click calls; this test excluded the 2-click rows. All S02 dates already have uses, so this is not an independent replication. Repeated animals, crews and historical label circularity remain possible. The result only says that the timing pattern transfers to longer forms under the rule above. It cannot establish an independent clan identity or listener use.
+
+**Reproduce** with the pinned S02 v2 file at `../inputs/pacific_coda_data.csv` from the worktree root:
+
+```sh
+python -I experiments/typed-long-tempo-transfer/score.py ../inputs/pacific_coda_data.csv ../inputs/typed-long-cells.csv
+python -I experiments/typed-long-tempo-transfer/check.py ../inputs/pacific_coda_data.csv ../inputs/typed-long-cells.csv
+```
+
+The second program independently rebuilds the groups and weighted fits using direct normal-equation sums, then checks every target-cell metric. Both returned identical summaries and cell results. **Bootstrap generator note, 2026-12-23:** 10,000 date draws use Python `random.Random` (MT19937), state version 3, seed 33033, drawing with replacement from lexicographically sorted target dates. The initial state SHA-256 is `5465704e704f123c03d8212411bb32b67030cb67eae49688da579bc217578a62`; both programs report and agree on it. The plan was committed before scoring at `b4460fc7f6efd69a06223c053bc5c59e3932e603`; there were no analysis-rule changes after scoring.

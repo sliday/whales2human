@@ -1,0 +1,32 @@
+1. FIRST PING, group by group
+   2019_01: five seconds before 8.0 whistles/s, seconds 3-6 18.0, 7-14 19.2, 15-24 9.5 | SD units: burst +3.35, promised +1.41, came +3.79
+   2019_07: five seconds before 2.0 whistles/s, seconds 3-6 17.0, 7-14 5.8, 15-24 4.8 | SD units: burst +3.50, promised +1.47, came +0.68
+   2019_08: five seconds before 1.4 whistles/s, seconds 3-6 16.8, 7-14 4.8, 15-24 0.0 | SD units: burst +2.98, promised +1.25, came +0.63
+   2021_08: five seconds before 8.0 whistles/s, seconds 3-6 29.0, 7-14 14.4, 15-24 8.7 | SD units: burst +3.00, promised +1.26, came +0.72
+   2021_09: five seconds before 0.8 whistles/s, seconds 3-6 3.0, 7-14 0.8, 15-24 2.9 | SD units: burst +1.75, promised +0.73, came -0.07
+   2021_10: five seconds before 16.6 whistles/s, seconds 3-6 33.5, 7-14 19.5, 15-24 15.9 | SD units: burst +2.52, promised +1.06, came +0.06
+   2021_12: five seconds before 3.6 whistles/s, seconds 3-6 4.5, 7-14 4.8, 15-24 5.0 | SD units: burst +0.27, promised +0.11, came +0.38
+   2021_13: five seconds before 1.2 whistles/s, seconds 3-6 1.2, 7-14 0.7, 15-24 0.4 | SD units: burst +0.46, promised +0.19, came +0.08
+2. NATURAL BURSTS AS LARGE: seconds without sonar whose burst is within 0.5 SD of the first-ping burst, own group before the ping, then all
+   came after the first ping +0.78; after natural bursts of the same size +0.96 (95% of sets of eight +0.16 to +1.89), as low 0.374
+   after no burst at all -0.02 (95% -0.28 to +0.34), as high 0.001
+   natural bursts as large: [82, 65, 120, 119, 617, 207, 10523, 5723]
+3. INSIDE THE CYCLE: subtract the mean over all 25 shifts of the schedule, which removes slow drift
+   sonar: promised +0.133, came +0.033 (t +0.66), share +0.25 (-1.92 to +1.17): undecided
+   no sound: promised -0.022, came +0.005 (t +0.10), share +nan (+nan to +nan): undecided: no push
+   made-up, burst 0.25, kept 0.0: middle share -0.02 {'dies out': 50, 'undecided: no push': 25, 'undecided': 25}
+   made-up, burst 0.25, kept 1.0: middle share +0.43 {'carries on': 23, 'undecided: no push': 19, 'dies out': 26, 'part': 8, 'undecided': 24}
+   made-up, burst 0.36, kept 0.0: middle share -0.08 {'dies out': 69, 'undecided: no push': 13, 'undecided': 18}
+   made-up, burst 0.36, kept 1.0: middle share +0.41 {'carries on': 21, 'undecided: no push': 16, 'dies out': 28, 'part': 18, 'undecided': 17}
+4. HOW FAST: first ping and later pings apart, level minus five seconds before, mean over groups (groups above zero of 8)
+   first ping 0:+0.34(4) 1:+2.19(7) 2:+4.09(8) 3:+2.48(6) 4:+1.90(7) 5:+2.11(7) 6:+2.32(7) 7:+2.03(8) 8:+0.68(5) 9:+0.92(5) 10:+1.07(6) 11:+1.00(6) 12:-0.09(2) 13:+0.31(3) 14:+0.13(2) 15:+1.44(7) 16:+0.65(4) 17:-0.04(4) 18:+0.13(3) 19:-0.08(3) 20:-0.01(2) 21:+0.09(4) 22:+0.20(2) 23:+0.57(4) 24:+0.00(4)
+   pings 2-24 0:+0.34(6) 1:+0.24(5) 2:+0.58(5) 3:+0.42(5) 4:+0.27(5) 5:+0.17(5) 6:+0.10(5) 7:+0.24(7) 8:+0.03(5) 9:-0.03(5) 10:+0.06(5) 11:+0.03(5) 12:-0.06(3) 13:-0.09(4) 14:-0.04(4) 15:+0.01(5) 16:-0.01(4) 17:-0.08(3) 18:-0.01(5) 19:-0.02(5) 20:-0.06(3) 21:+0.14(7) 22:-0.00(3) 23:-0.15(2) 24:+0.01(4)
+5. FIRST PING, how much hangs on one group and on the seconds next to the burst
+   later (7, 14), all 8: promised +0.94, came +0.78 (middle +0.50, above zero 7), share +0.84 (-0.37 to +1.88): undecided
+   later (7, 14), without 2019_01: promised +0.87, came +0.36 (middle +0.38, above zero 6), share +0.41 (+0.09 to +0.79): part
+   later (10, 17), all 8: promised +0.78, came +0.59 (middle +0.22, above zero 6), share +0.75 (-0.45 to +1.94): undecided
+   later (10, 17), without 2019_01: promised +0.73, came +0.24 (middle +0.17, above zero 5), share +0.33 (-0.19 to +1.20): undecided
+   later (15, 22), all 8: promised +0.65, came +0.33 (middle +0.15, above zero 4), share +0.51 (-0.57 to +1.87): undecided
+   later (15, 22), without 2019_01: promised +0.61, came +0.21 (middle -0.00, above zero 3), share +0.34 (-0.88 to +2.26): undecided
+6. FIRST PING, seconds 0-7, t over groups: 0:+0.5 1:+2.5 2:+3.8 3:+2.7 4:+3.9 5:+4.7 6:+4.0 7:+3.5
+   the same second in experiments without sound, mean (groups above zero): 0:-0.06(2) 1:+0.23(4) 2:+0.10(3) 3:+0.09(4) 4:+0.21(2) 5:+0.42(4) 6:+0.63(4) 7:+0.57(3)

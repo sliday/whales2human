@@ -1,0 +1,107 @@
+{
+  "inventory": {
+    "sw078a": {
+      "retained": 53,
+      "spacing": 59,
+      "starts": 112
+    },
+    "sw085a": {
+      "motion": 7,
+      "retained": 119,
+      "spacing": 102,
+      "starts": 228
+    },
+    "sw090b": {
+      "motion": 41,
+      "retained": 96,
+      "spacing": 118,
+      "starts": 255
+    },
+    "sw097a": {
+      "motion": 29,
+      "starts": 29
+    },
+    "sw100b": {
+      "motion": 41,
+      "retained": 36,
+      "spacing": 41,
+      "starts": 118
+    },
+    "sw103a": {
+      "motion": 78,
+      "retained": 6,
+      "spacing": 3,
+      "starts": 87
+    },
+    "sw106a": {
+      "motion": 54,
+      "retained": 1,
+      "starts": 55
+    },
+    "sw115b": {
+      "retained": 19,
+      "spacing": 19,
+      "starts": 38
+    },
+    "sw119a": {
+      "retained": 20,
+      "spacing": 16,
+      "starts": 36
+    },
+    "sw133a": {
+      "motion": 20,
+      "retained": 1,
+      "starts": 21
+    }
+  },
+  "simulations": [
+    {
+      "error": 0.0,
+      "gain": -5.982887903146047,
+      "mean_win": 0.386,
+      "pass_rate": 0.0,
+      "rate": 0.0,
+      "vs_auto": -3.960237333406284
+    },
+    {
+      "error": 0.2,
+      "gain": -5.930100505830587,
+      "mean_win": 0.372,
+      "pass_rate": 0.0,
+      "rate": 0.0,
+      "vs_auto": -3.907449936090825
+    },
+    {
+      "error": 0.0,
+      "gain": 9.226482121986571,
+      "mean_win": 0.528,
+      "pass_rate": 0.0,
+      "rate": 0.5,
+      "vs_auto": 3.686609227133425
+    },
+    {
+      "error": 0.2,
+      "gain": 5.918360708124143,
+      "mean_win": 0.475,
+      "pass_rate": 0.0,
+      "rate": 0.5,
+      "vs_auto": 0.4255393652353413
+    },
+    {
+      "error": 0.0,
+      "gain": 24.999450579103087,
+      "mean_win": 0.748,
+      "pass_rate": 0.0,
+      "rate": 1.0,
+      "vs_auto": 11.887659387627162
+    },
+    {
+      "error": 0.2,
+      "gain": 17.875387167774942,
+      "mean_win": 0.522,
+      "pass_rate": 0.0,
+      "rate": 1.0,
+      "vs_auto": 4.797942541086246
+    }
+  ]
+}

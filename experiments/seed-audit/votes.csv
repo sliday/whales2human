@@ -1,0 +1,651 @@
+study,number,seeds,value,rule
+T-369,reading 1,0,46.0,fails
+T-369,reading 1,1,58.5,fails
+T-369,reading 1,2,54.5,fails
+T-369,reading 1,3,55.0,fails
+T-369,reading 1,4,54.5,fails
+T-369,reading 1,5,57.0,fails
+T-369,reading 1,6,52.5,fails
+T-369,reading 1,7,49.0,fails
+T-369,reading 1,8,53.0,fails
+T-369,reading 1,9,47.0,fails
+T-369,reading 1,10,51.5,fails
+T-369,reading 1,11,51.0,fails
+T-369,reading 1,12,57.5,fails
+T-369,reading 1,13,52.5,fails
+T-369,reading 1,14,54.5,fails
+T-369,reading 1,15,55.5,fails
+T-369,reading 1,16,48.5,fails
+T-369,reading 1,17,53.0,fails
+T-369,reading 1,18,58.5,fails
+T-369,reading 1,19,53.5,fails
+T-369,reading 1,20,55.5,fails
+T-369,reading 1,21,51.0,fails
+T-369,reading 1,22,53.0,fails
+T-369,reading 1,23,56.0,fails
+T-369,reading 1,24,58.0,fails
+T-369,reading 2,0,69.5,fails
+T-369,reading 2,1,77.5,fails
+T-369,reading 2,2,73.0,fails
+T-369,reading 2,3,74.0,fails
+T-369,reading 2,4,76.5,fails
+T-369,reading 2,5,76.0,fails
+T-369,reading 2,6,71.5,fails
+T-369,reading 2,7,73.0,fails
+T-369,reading 2,8,70.5,fails
+T-369,reading 2,9,71.0,fails
+T-369,reading 2,10,74.5,fails
+T-369,reading 2,11,77.0,fails
+T-369,reading 2,12,77.0,fails
+T-369,reading 2,13,75.5,fails
+T-369,reading 2,14,72.0,fails
+T-369,reading 2,15,70.0,fails
+T-369,reading 2,16,67.0,fails
+T-369,reading 2,17,74.0,fails
+T-369,reading 2,18,76.5,fails
+T-369,reading 2,19,73.0,fails
+T-369,reading 2,20,75.0,fails
+T-369,reading 2,21,75.5,fails
+T-369,reading 2,22,73.5,fails
+T-369,reading 2,23,73.5,fails
+T-369,reading 2,24,74.5,fails
+T-369,reading 3,0,93.5,fails
+T-369,reading 3,1,92.0,fails
+T-369,reading 3,2,93.5,fails
+T-369,reading 3,3,94.5,fails
+T-369,reading 3,4,95.0,passes
+T-369,reading 3,5,89.0,fails
+T-369,reading 3,6,92.0,fails
+T-369,reading 3,7,93.0,fails
+T-369,reading 3,8,93.5,fails
+T-369,reading 3,9,94.5,fails
+T-369,reading 3,10,91.0,fails
+T-369,reading 3,11,92.5,fails
+T-369,reading 3,12,94.0,fails
+T-369,reading 3,13,92.0,fails
+T-369,reading 3,14,91.5,fails
+T-369,reading 3,15,92.5,fails
+T-369,reading 3,16,94.5,fails
+T-369,reading 3,17,93.5,fails
+T-369,reading 3,18,91.5,fails
+T-369,reading 3,19,92.5,fails
+T-369,reading 3,20,91.5,fails
+T-369,reading 3,21,94.5,fails
+T-369,reading 3,22,95.0,passes
+T-369,reading 3,23,93.0,fails
+T-369,reading 3,24,93.0,fails
+T-369,reading 4,0,93.0,fails
+T-369,reading 4,1,93.0,fails
+T-369,reading 4,2,94.5,fails
+T-369,reading 4,3,95.0,fails
+T-369,reading 4,4,95.5,passes
+T-369,reading 4,5,92.5,fails
+T-369,reading 4,6,93.0,fails
+T-369,reading 4,7,94.0,fails
+T-369,reading 4,8,94.5,fails
+T-369,reading 4,9,94.5,fails
+T-369,reading 4,10,92.5,fails
+T-369,reading 4,11,94.5,fails
+T-369,reading 4,12,95.5,passes
+T-369,reading 4,13,90.5,fails
+T-369,reading 4,14,94.0,fails
+T-369,reading 4,15,94.0,fails
+T-369,reading 4,16,96.0,passes
+T-369,reading 4,17,95.0,passes
+T-369,reading 4,18,92.5,fails
+T-369,reading 4,19,92.0,fails
+T-369,reading 4,20,93.5,fails
+T-369,reading 4,21,95.5,passes
+T-369,reading 4,22,95.0,passes
+T-369,reading 4,23,94.5,fails
+T-369,reading 4,24,94.0,fails
+T-369,reading 5,0,83.5,fails
+T-369,reading 5,1,92.0,fails
+T-369,reading 5,2,85.5,fails
+T-369,reading 5,3,86.5,fails
+T-369,reading 5,4,90.5,fails
+T-369,reading 5,5,86.0,fails
+T-369,reading 5,6,84.5,fails
+T-369,reading 5,7,89.5,fails
+T-369,reading 5,8,87.5,fails
+T-369,reading 5,9,88.0,fails
+T-369,reading 5,10,85.5,fails
+T-369,reading 5,11,91.0,fails
+T-369,reading 5,12,89.0,fails
+T-369,reading 5,13,85.0,fails
+T-369,reading 5,14,85.0,fails
+T-369,reading 5,15,85.5,fails
+T-369,reading 5,16,88.5,fails
+T-369,reading 5,17,88.5,fails
+T-369,reading 5,18,93.0,fails
+T-369,reading 5,19,90.5,fails
+T-369,reading 5,20,83.0,fails
+T-369,reading 5,21,92.0,fails
+T-369,reading 5,22,83.5,fails
+T-369,reading 5,23,84.5,fails
+T-369,reading 5,24,89.0,fails
+T-369,reading 6,0,80.0,fails
+T-369,reading 6,1,85.5,fails
+T-369,reading 6,2,77.5,fails
+T-369,reading 6,3,79.0,fails
+T-369,reading 6,4,84.0,fails
+T-369,reading 6,5,79.0,fails
+T-369,reading 6,6,83.0,fails
+T-369,reading 6,7,82.5,fails
+T-369,reading 6,8,83.0,fails
+T-369,reading 6,9,85.0,fails
+T-369,reading 6,10,82.5,fails
+T-369,reading 6,11,87.0,fails
+T-369,reading 6,12,82.5,fails
+T-369,reading 6,13,82.0,fails
+T-369,reading 6,14,79.5,fails
+T-369,reading 6,15,80.5,fails
+T-369,reading 6,16,84.0,fails
+T-369,reading 6,17,85.0,fails
+T-369,reading 6,18,85.0,fails
+T-369,reading 6,19,82.0,fails
+T-369,reading 6,20,80.0,fails
+T-369,reading 6,21,91.0,fails
+T-369,reading 6,22,79.0,fails
+T-369,reading 6,23,77.5,fails
+T-369,reading 6,24,84.5,fails
+T-369,reading 7,0,94.5,fails
+T-369,reading 7,1,95.0,passes
+T-369,reading 7,2,96.5,passes
+T-369,reading 7,3,94.0,fails
+T-369,reading 7,4,90.0,fails
+T-369,reading 7,5,94.0,fails
+T-369,reading 7,6,91.0,fails
+T-369,reading 7,7,92.5,fails
+T-369,reading 7,8,92.0,fails
+T-369,reading 7,9,96.5,passes
+T-369,reading 7,10,96.5,passes
+T-369,reading 7,11,95.0,passes
+T-369,reading 7,12,92.5,fails
+T-369,reading 7,13,94.5,fails
+T-369,reading 7,14,93.5,fails
+T-369,reading 7,15,95.0,passes
+T-369,reading 7,16,96.0,passes
+T-369,reading 7,17,94.5,fails
+T-369,reading 7,18,94.5,fails
+T-369,reading 7,19,95.0,fails
+T-369,reading 7,20,94.0,fails
+T-369,reading 7,21,93.5,fails
+T-369,reading 7,22,96.5,passes
+T-369,reading 7,23,95.5,passes
+T-369,reading 7,24,95.0,fails
+T-369,reading 8,0,86.5,fails
+T-369,reading 8,1,93.0,fails
+T-369,reading 8,2,95.0,passes
+T-369,reading 8,3,90.5,fails
+T-369,reading 8,4,86.0,fails
+T-369,reading 8,5,92.0,fails
+T-369,reading 8,6,88.0,fails
+T-369,reading 8,7,90.0,fails
+T-369,reading 8,8,88.5,fails
+T-369,reading 8,9,92.5,fails
+T-369,reading 8,10,91.5,fails
+T-369,reading 8,11,93.5,fails
+T-369,reading 8,12,88.5,fails
+T-369,reading 8,13,90.5,fails
+T-369,reading 8,14,90.0,fails
+T-369,reading 8,15,91.5,fails
+T-369,reading 8,16,90.5,fails
+T-369,reading 8,17,91.5,fails
+T-369,reading 8,18,93.0,fails
+T-369,reading 8,19,87.5,fails
+T-369,reading 8,20,90.0,fails
+T-369,reading 8,21,89.5,fails
+T-369,reading 8,22,93.5,fails
+T-369,reading 8,23,91.5,fails
+T-369,reading 8,24,93.5,fails
+T-369,reading 9,0,18.0,fails
+T-369,reading 9,1,22.5,fails
+T-369,reading 9,2,22.5,fails
+T-369,reading 9,3,19.0,fails
+T-369,reading 9,4,18.0,fails
+T-369,reading 9,5,19.0,fails
+T-369,reading 9,6,22.0,fails
+T-369,reading 9,7,31.5,fails
+T-369,reading 9,8,26.0,fails
+T-369,reading 9,9,23.5,fails
+T-369,reading 9,10,25.0,fails
+T-369,reading 9,11,28.0,fails
+T-369,reading 9,12,30.5,fails
+T-369,reading 9,13,24.5,fails
+T-369,reading 9,14,22.0,fails
+T-369,reading 9,15,23.0,fails
+T-369,reading 9,16,22.5,fails
+T-369,reading 9,17,25.5,fails
+T-369,reading 9,18,20.0,fails
+T-369,reading 9,19,22.5,fails
+T-369,reading 9,20,27.5,fails
+T-369,reading 9,21,23.5,fails
+T-369,reading 9,22,19.5,fails
+T-369,reading 9,23,25.5,fails
+T-369,reading 9,24,29.0,fails
+T-369,reading 10,0,18.0,fails
+T-369,reading 10,1,22.5,fails
+T-369,reading 10,2,22.5,fails
+T-369,reading 10,3,19.0,fails
+T-369,reading 10,4,18.0,fails
+T-369,reading 10,5,19.0,fails
+T-369,reading 10,6,22.0,fails
+T-369,reading 10,7,31.5,fails
+T-369,reading 10,8,26.0,fails
+T-369,reading 10,9,23.5,fails
+T-369,reading 10,10,25.0,fails
+T-369,reading 10,11,28.0,fails
+T-369,reading 10,12,30.5,fails
+T-369,reading 10,13,24.5,fails
+T-369,reading 10,14,22.0,fails
+T-369,reading 10,15,23.0,fails
+T-369,reading 10,16,22.5,fails
+T-369,reading 10,17,25.5,fails
+T-369,reading 10,18,20.0,fails
+T-369,reading 10,19,22.5,fails
+T-369,reading 10,20,27.5,fails
+T-369,reading 10,21,23.5,fails
+T-369,reading 10,22,19.5,fails
+T-369,reading 10,23,25.5,fails
+T-369,reading 10,24,29.0,fails
+T-369,reading 11,0,33.0,fails
+T-369,reading 11,1,35.5,fails
+T-369,reading 11,2,35.0,fails
+T-369,reading 11,3,38.5,fails
+T-369,reading 11,4,31.5,fails
+T-369,reading 11,5,33.0,fails
+T-369,reading 11,6,36.0,fails
+T-369,reading 11,7,40.5,fails
+T-369,reading 11,8,37.0,fails
+T-369,reading 11,9,35.0,fails
+T-369,reading 11,10,37.0,fails
+T-369,reading 11,11,35.5,fails
+T-369,reading 11,12,32.0,fails
+T-369,reading 11,13,36.0,fails
+T-369,reading 11,14,36.0,fails
+T-369,reading 11,15,37.5,fails
+T-369,reading 11,16,35.0,fails
+T-369,reading 11,17,37.5,fails
+T-369,reading 11,18,37.0,fails
+T-369,reading 11,19,29.0,fails
+T-369,reading 11,20,38.0,fails
+T-369,reading 11,21,34.0,fails
+T-369,reading 11,22,30.5,fails
+T-369,reading 11,23,34.5,fails
+T-369,reading 11,24,37.5,fails
+T-369,reading 12,0,33.0,fails
+T-369,reading 12,1,35.5,fails
+T-369,reading 12,2,35.0,fails
+T-369,reading 12,3,38.5,fails
+T-369,reading 12,4,31.5,fails
+T-369,reading 12,5,33.0,fails
+T-369,reading 12,6,36.0,fails
+T-369,reading 12,7,40.5,fails
+T-369,reading 12,8,37.0,fails
+T-369,reading 12,9,35.0,fails
+T-369,reading 12,10,37.0,fails
+T-369,reading 12,11,35.5,fails
+T-369,reading 12,12,32.0,fails
+T-369,reading 12,13,36.0,fails
+T-369,reading 12,14,36.0,fails
+T-369,reading 12,15,37.5,fails
+T-369,reading 12,16,35.0,fails
+T-369,reading 12,17,37.5,fails
+T-369,reading 12,18,37.0,fails
+T-369,reading 12,19,29.0,fails
+T-369,reading 12,20,38.0,fails
+T-369,reading 12,21,34.0,fails
+T-369,reading 12,22,30.5,fails
+T-369,reading 12,23,34.5,fails
+T-369,reading 12,24,37.5,fails
+T-369,reading 13,0,31.5,fails
+T-369,reading 13,1,30.5,fails
+T-369,reading 13,2,31.0,fails
+T-369,reading 13,3,28.0,fails
+T-369,reading 13,4,30.5,fails
+T-369,reading 13,5,35.0,fails
+T-369,reading 13,6,35.0,fails
+T-369,reading 13,7,31.0,fails
+T-369,reading 13,8,33.0,fails
+T-369,reading 13,9,32.0,fails
+T-369,reading 13,10,30.5,fails
+T-369,reading 13,11,29.5,fails
+T-369,reading 13,12,35.5,fails
+T-369,reading 13,13,31.0,fails
+T-369,reading 13,14,31.5,fails
+T-369,reading 13,15,33.0,fails
+T-369,reading 13,16,31.0,fails
+T-369,reading 13,17,35.0,fails
+T-369,reading 13,18,36.5,fails
+T-369,reading 13,19,29.0,fails
+T-369,reading 13,20,33.5,fails
+T-369,reading 13,21,33.0,fails
+T-369,reading 13,22,39.5,fails
+T-369,reading 13,23,35.0,fails
+T-369,reading 13,24,33.0,fails
+T-369,reading 14,0,31.5,fails
+T-369,reading 14,1,30.5,fails
+T-369,reading 14,2,31.0,fails
+T-369,reading 14,3,28.0,fails
+T-369,reading 14,4,30.5,fails
+T-369,reading 14,5,35.0,fails
+T-369,reading 14,6,35.0,fails
+T-369,reading 14,7,31.0,fails
+T-369,reading 14,8,33.0,fails
+T-369,reading 14,9,32.0,fails
+T-369,reading 14,10,30.5,fails
+T-369,reading 14,11,29.5,fails
+T-369,reading 14,12,35.5,fails
+T-369,reading 14,13,31.0,fails
+T-369,reading 14,14,31.5,fails
+T-369,reading 14,15,33.0,fails
+T-369,reading 14,16,31.0,fails
+T-369,reading 14,17,35.0,fails
+T-369,reading 14,18,36.5,fails
+T-369,reading 14,19,29.0,fails
+T-369,reading 14,20,33.5,fails
+T-369,reading 14,21,33.0,fails
+T-369,reading 14,22,39.5,fails
+T-369,reading 14,23,35.0,fails
+T-369,reading 14,24,33.0,fails
+T-369,reading 15,0,61.0,fails
+T-369,reading 15,1,62.0,fails
+T-369,reading 15,2,63.0,fails
+T-369,reading 15,3,60.5,fails
+T-369,reading 15,4,59.5,fails
+T-369,reading 15,5,60.5,fails
+T-369,reading 15,6,64.5,fails
+T-369,reading 15,7,61.0,fails
+T-369,reading 15,8,66.0,fails
+T-369,reading 15,9,62.5,fails
+T-369,reading 15,10,62.0,fails
+T-369,reading 15,11,67.5,fails
+T-369,reading 15,12,65.0,fails
+T-369,reading 15,13,67.0,fails
+T-369,reading 15,14,58.0,fails
+T-369,reading 15,15,59.5,fails
+T-369,reading 15,16,62.5,fails
+T-369,reading 15,17,61.0,fails
+T-369,reading 15,18,62.0,fails
+T-369,reading 15,19,62.0,fails
+T-369,reading 15,20,66.0,fails
+T-369,reading 15,21,67.0,fails
+T-369,reading 15,22,65.0,fails
+T-369,reading 15,23,62.5,fails
+T-369,reading 15,24,64.5,fails
+T-369,reading 16,0,61.0,fails
+T-369,reading 16,1,62.0,fails
+T-369,reading 16,2,63.0,fails
+T-369,reading 16,3,60.5,fails
+T-369,reading 16,4,59.5,fails
+T-369,reading 16,5,60.5,fails
+T-369,reading 16,6,64.5,fails
+T-369,reading 16,7,61.0,fails
+T-369,reading 16,8,66.0,fails
+T-369,reading 16,9,62.5,fails
+T-369,reading 16,10,62.0,fails
+T-369,reading 16,11,67.5,fails
+T-369,reading 16,12,65.0,fails
+T-369,reading 16,13,67.0,fails
+T-369,reading 16,14,58.0,fails
+T-369,reading 16,15,59.5,fails
+T-369,reading 16,16,62.5,fails
+T-369,reading 16,17,61.0,fails
+T-369,reading 16,18,62.0,fails
+T-369,reading 16,19,62.0,fails
+T-369,reading 16,20,66.0,fails
+T-369,reading 16,21,67.0,fails
+T-369,reading 16,22,65.0,fails
+T-369,reading 16,23,62.5,fails
+T-369,reading 16,24,64.5,fails
+T-1171,push on the beat,0,0.01,passes
+T-1171,push on the beat,1,0.005,passes
+T-1171,push on the beat,2,0.012,passes
+T-1171,push on the beat,3,0.005,passes
+T-1171,push on the beat,4,0.007,passes
+T-1171,push on the beat,5,0.009,passes
+T-1171,push on the beat,6,0.006,passes
+T-1171,push on the beat,7,0.015,passes
+T-1171,push on the beat,8,0.008,passes
+T-1171,push on the beat,9,0.006,passes
+T-1171,push on the beat,10,0.008,passes
+T-1171,push on the beat,11,0.007,passes
+T-1171,push on the beat,12,0.01,passes
+T-1171,push on the beat,13,0.009,passes
+T-1171,push on the beat,14,0.012,passes
+T-1171,push on the beat,15,0.012,passes
+T-1171,push on the beat,16,0.013,passes
+T-1171,push on the beat,17,0.013,passes
+T-1171,push on the beat,18,0.013,passes
+T-1171,push on the beat,19,0.006,passes
+T-1171,push on the beat,20,0.008,passes
+T-1171,push on the beat,21,0.007,passes
+T-1171,push on the beat,22,0.009,passes
+T-1171,push on the beat,23,0.01,passes
+T-1171,push on the beat,24,0.008,passes
+T-1229,step 1,0,0.0376,passes
+T-1229,step 1,1,0.0374,passes
+T-1229,step 1,2,0.0381,passes
+T-1229,step 1,3,0.0386,passes
+T-1229,step 1,4,0.0382,passes
+T-1229,step 1,5,0.0347,passes
+T-1229,step 1,6,0.0395,passes
+T-1229,step 1,7,0.0427,passes
+T-1229,step 1,8,0.0378,passes
+T-1229,step 1,9,0.0379,passes
+T-1229,step 1,10,0.0382,passes
+T-1229,step 1,11,0.0356,passes
+T-1229,step 1,12,0.0367,passes
+T-1229,step 1,13,0.0357,passes
+T-1229,step 1,14,0.0373,passes
+T-1229,step 1,15,0.0396,passes
+T-1229,step 1,16,0.0403,passes
+T-1229,step 1,17,0.0384,passes
+T-1229,step 1,18,0.0367,passes
+T-1229,step 1,19,0.0406,passes
+T-1229,step 1,20,0.038,passes
+T-1229,step 1,21,0.0357,passes
+T-1229,step 1,22,0.0378,passes
+T-1229,step 1,23,0.037,passes
+T-1229,step 1,24,0.0346,passes
+T-1406,E3,0,0.0105,passes
+T-1406,E3,1,0.0042,passes
+T-1406,E3,2,0.0105,passes
+T-1406,E3,3,0.012,passes
+T-1406,E3,4,0.0072,passes
+T-1406,E3,5,0.0067,passes
+T-1406,E3,6,0.0097,passes
+T-1406,E3,7,0.0067,passes
+T-1406,E3,8,0.011,passes
+T-1406,E3,9,0.0102,passes
+T-1406,E3,10,0.0072,passes
+T-1406,E3,11,0.008,passes
+T-1406,E3,12,0.0112,passes
+T-1406,E3,13,0.0132,passes
+T-1406,E3,14,0.0112,passes
+T-1406,E3,15,0.011,passes
+T-1406,E3,16,0.0072,passes
+T-1406,E3,17,0.009,passes
+T-1406,E3,18,0.0115,passes
+T-1406,E3,19,0.0075,passes
+T-1406,E3,20,0.0097,passes
+T-1406,E3,21,0.0075,passes
+T-1406,E3,22,0.0105,passes
+T-1406,E3,23,0.01,passes
+T-1406,E3,24,0.01,passes
+T-1577,"sound, leaving",0,0.023,passes
+T-1577,"sound, leaving",1,0.026,fails
+T-1577,"sound, leaving",2,0.017,passes
+T-1577,"sound, leaving",3,0.021,passes
+T-1577,"sound, leaving",4,0.023,passes
+T-1577,"sound, leaving",5,0.028,fails
+T-1577,"sound, leaving",6,0.013,passes
+T-1577,"sound, leaving",7,0.024,passes
+T-1577,"sound, leaving",8,0.02,passes
+T-1577,"sound, leaving",9,0.026,fails
+T-1577,"sound, leaving",10,0.028,fails
+T-1577,"sound, leaving",11,0.017,passes
+T-1577,"sound, leaving",12,0.028,fails
+T-1577,"sound, leaving",13,0.021,passes
+T-1577,"sound, leaving",14,0.023,passes
+T-1577,"sound, leaving",15,0.018,passes
+T-1577,"sound, leaving",16,0.025,passes
+T-1577,"sound, leaving",17,0.029,fails
+T-1577,"sound, leaving",18,0.026,fails
+T-1577,"sound, leaving",19,0.028,fails
+T-1577,"sound, leaving",20,0.023,passes
+T-1577,"sound, leaving",21,0.02,passes
+T-1577,"sound, leaving",22,0.015,passes
+T-1577,"sound, leaving",23,0.014,passes
+T-1577,"sound, leaving",24,0.02,passes
+T-1642,from 10 min before,0,0.0475,passes
+T-1642,from 10 min before,1,0.0535,fails
+T-1642,from 10 min before,2,0.043,passes
+T-1642,from 10 min before,3,0.044,passes
+T-1642,from 10 min before,4,0.0505,fails
+T-1642,from 10 min before,5,0.0515,fails
+T-1642,from 10 min before,6,0.059,fails
+T-1642,from 10 min before,7,0.042,passes
+T-1642,from 10 min before,8,0.0515,fails
+T-1642,from 10 min before,9,0.048,passes
+T-1642,from 10 min before,10,0.044,passes
+T-1642,from 10 min before,11,0.0515,fails
+T-1642,from 10 min before,12,0.0435,passes
+T-1642,from 10 min before,13,0.0415,passes
+T-1642,from 10 min before,14,0.0465,passes
+T-1642,from 10 min before,15,0.0485,passes
+T-1642,from 10 min before,16,0.0485,passes
+T-1642,from 10 min before,17,0.046,passes
+T-1642,from 10 min before,18,0.039,passes
+T-1642,from 10 min before,19,0.053,fails
+T-1642,from 10 min before,20,0.0455,passes
+T-1642,from 10 min before,21,0.035,passes
+T-1642,from 10 min before,22,0.054,fails
+T-1642,from 10 min before,23,0.04,passes
+T-1642,from 10 min before,24,0.0455,passes
+T-1642,planned score,0,0.0061,passes
+T-1642,planned score,1,0.0046,passes
+T-1642,planned score,2,0.0045,passes
+T-1642,planned score,3,0.0062,passes
+T-1642,planned score,4,0.0055,passes
+T-1642,planned score,5,0.0042,passes
+T-1642,planned score,6,0.0052,passes
+T-1642,planned score,7,0.0057,passes
+T-1642,planned score,8,0.006,passes
+T-1642,planned score,9,0.0048,passes
+T-1642,planned score,10,0.0049,passes
+T-1642,planned score,11,0.0044,passes
+T-1642,planned score,12,0.0046,passes
+T-1642,planned score,13,0.0049,passes
+T-1642,planned score,14,0.0051,passes
+T-1642,planned score,15,0.0065,passes
+T-1642,planned score,16,0.0052,passes
+T-1642,planned score,17,0.0047,passes
+T-1642,planned score,18,0.0051,passes
+T-1642,planned score,19,0.0058,passes
+T-1642,planned score,20,0.0068,passes
+T-1642,planned score,21,0.0047,passes
+T-1642,planned score,22,0.0047,passes
+T-1642,planned score,23,0.0042,passes
+T-1642,planned score,24,0.0054,passes
+T-1667,whole map,0,0.039,passes
+T-1667,whole map,1,0.057,fails
+T-1667,whole map,2,0.066,fails
+T-1667,whole map,3,0.063,fails
+T-1667,whole map,4,0.073,fails
+T-1667,whole map,5,0.048,passes
+T-1667,whole map,6,0.045,passes
+T-1667,whole map,7,0.077,fails
+T-1667,whole map,8,0.057,fails
+T-1667,whole map,9,0.068,fails
+T-1667,whole map,10,0.041,passes
+T-1667,whole map,11,0.04,passes
+T-1667,whole map,12,0.048,passes
+T-1667,whole map,13,0.055,fails
+T-1667,whole map,14,0.053,fails
+T-1667,whole map,15,0.05,passes
+T-1667,whole map,16,0.054,fails
+T-1667,whole map,17,0.033,passes
+T-1667,whole map,18,0.056,fails
+T-1667,whole map,19,0.049,passes
+T-1667,whole map,20,0.055,fails
+T-1667,whole map,21,0.048,passes
+T-1667,whole map,22,0.029,passes
+T-1667,whole map,23,0.048,passes
+T-1667,whole map,24,0.065,fails
+T-2405,begun apart,0,0.0098,passes
+T-2405,begun apart,1,0.0085,passes
+T-2405,begun apart,2,0.008,passes
+T-2405,begun apart,3,0.007,passes
+T-2405,begun apart,4,0.0074,passes
+T-2405,begun apart,5,0.0082,passes
+T-2405,begun apart,6,0.008,passes
+T-2405,begun apart,7,0.0085,passes
+T-2405,begun apart,8,0.007,passes
+T-2405,begun apart,9,0.0089,passes
+T-2405,begun apart,10,0.0077,passes
+T-2405,begun apart,11,0.0085,passes
+T-2405,begun apart,12,0.0089,passes
+T-2405,begun apart,13,0.0074,passes
+T-2405,begun apart,14,0.0079,passes
+T-2405,begun apart,15,0.0082,passes
+T-2405,begun apart,16,0.0089,passes
+T-2405,begun apart,17,0.0085,passes
+T-2405,begun apart,18,0.0084,passes
+T-2405,begun apart,19,0.0087,passes
+T-2405,begun apart,20,0.0087,passes
+T-2405,begun apart,21,0.0072,passes
+T-2405,begun apart,22,0.0081,passes
+T-2405,begun apart,23,0.0098,passes
+T-2405,begun apart,24,0.0074,passes
+T-2405,pairs of T-1434,0,0.0498,passes
+T-2405,pairs of T-1434,1,0.0426,passes
+T-2405,pairs of T-1434,2,0.0418,passes
+T-2405,pairs of T-1434,3,0.0498,passes
+T-2405,pairs of T-1434,4,0.0456,passes
+T-2405,pairs of T-1434,5,0.0488,passes
+T-2405,pairs of T-1434,6,0.0466,passes
+T-2405,pairs of T-1434,7,0.051,fails
+T-2405,pairs of T-1434,8,0.0526,fails
+T-2405,pairs of T-1434,9,0.046,passes
+T-2405,pairs of T-1434,10,0.0478,passes
+T-2405,pairs of T-1434,11,0.0542,fails
+T-2405,pairs of T-1434,12,0.0428,passes
+T-2405,pairs of T-1434,13,0.0408,passes
+T-2405,pairs of T-1434,14,0.0524,fails
+T-2405,pairs of T-1434,15,0.0414,passes
+T-2405,pairs of T-1434,16,0.0486,passes
+T-2405,pairs of T-1434,17,0.0466,passes
+T-2405,pairs of T-1434,18,0.0502,fails
+T-2405,pairs of T-1434,19,0.0422,passes
+T-2405,pairs of T-1434,20,0.0476,passes
+T-2405,pairs of T-1434,21,0.0486,passes
+T-2405,pairs of T-1434,22,0.0484,passes
+T-2405,pairs of T-1434,23,0.0452,passes
+T-2405,pairs of T-1434,24,0.0454,passes
+T-2405 mended,begun apart,0,0.0695,fails
+T-2405 mended,begun apart,1,0.062,fails
+T-2405 mended,begun apart,2,0.0595,fails
+T-2405 mended,begun apart,3,0.061,fails
+T-2405 mended,begun apart,4,0.061,fails
+T-2405 mended,begun apart,5,0.0675,fails
+T-2405 mended,begun apart,6,0.0635,fails
+T-2405 mended,begun apart,7,0.053,fails
+T-2405 mended,begun apart,8,0.0635,fails
+T-2405 mended,begun apart,9,0.0635,fails
+T-2405 mended,begun apart,10,0.0565,fails
+T-2405 mended,begun apart,11,0.056,fails
+T-2405 mended,begun apart,12,0.058,fails
+T-2405 mended,begun apart,13,0.0675,fails
+T-2405 mended,begun apart,14,0.0635,fails
+T-2405 mended,begun apart,15,0.0675,fails
+T-2405 mended,begun apart,16,0.0575,fails
+T-2405 mended,begun apart,17,0.068,fails
+T-2405 mended,begun apart,18,0.062,fails
+T-2405 mended,begun apart,19,0.0585,fails
+T-2405 mended,begun apart,20,0.0595,fails
+T-2405 mended,begun apart,21,0.071,fails
+T-2405 mended,begun apart,22,0.066,fails
+T-2405 mended,begun apart,23,0.0565,fails
+T-2405 mended,begun apart,24,0.058,fails

@@ -1,0 +1,26 @@
+rows, first block 20 calls: 10617 runs, returns 4934, shuffled 4898, p 0.339
+rows, first block 16 calls: 10617 runs, returns 4934, shuffled 4969, p 0.649
+rows, first block 12 calls: 10617 runs, returns 4934, shuffled 4902, p 0.367
+rows, first block 8 calls: 10617 runs, returns 4934, shuffled 4851, p 0.174
+rows, first block 4 calls: 10617 runs, returns 4934, shuffled 4884, p 0.265
+merged, first block 20 calls: 10617 runs, returns 4934, shuffled 4849, p 0.202
+merged, first block 16 calls: 10617 runs, returns 4934, shuffled 4795, p 0.082
+merged, first block 12 calls: 10617 runs, returns 4934, shuffled 4728, p 0.028
+merged, first block 8 calls: 10617 runs, returns 4934, shuffled 4727, p 0.042
+merged, first block 4 calls: 10617 runs, returns 4934, shuffled 4758, p 0.042
+restart, first block 20 calls: 10617 runs, returns 4934, shuffled 4705, p 0.018
+restart, first block 16 calls: 10617 runs, returns 4934, shuffled 4780, p 0.082
+restart, first block 12 calls: 10617 runs, returns 4934, shuffled 4811, p 0.150
+restart, first block 8 calls: 10617 runs, returns 4934, shuffled 4637, p 0.010
+restart, first block 4 calls: 10617 runs, returns 4934, shuffled 4661, p 0.010
+any other day, callers mixed (as first published): 184 runs, returns 19, shuffled 16.9 (14 to 20), p 0.1479
+over 30 days, callers mixed: 184 runs, returns 8, shuffled 8.1 (7 to 10), p 0.7772
+any other day, inside one caller: 184 runs, returns 19, shuffled 17.8 (15 to 21), p 0.3157
+over 30 days, inside one caller: 184 runs, returns 8, shuffled 7.7 (7 to 9), p 0.6014
+by conversation, any other day, callers mixed (as first published): 172 runs, returns 17, shuffled 14.4 (12 to 17), p 0.0659
+by conversation, over 30 days, callers mixed: 172 runs, returns 7, shuffled 7.1 (6 to 9), p 0.7802
+by conversation, any other day, inside one caller: 172 runs, returns 17, shuffled 16.7 (16 to 18), p 0.6124
+by conversation, over 30 days, inside one caller: 172 runs, returns 7, shuffled 7.2 (7 to 8), p 1.0000
+one fixed phrase a clan written over three neighbouring calls, one per 200 runs: 53 places, found 0 of 20, median p 0.18
+one fixed phrase a clan written over three neighbouring calls, one per 110 runs: 97 places, found 12 of 20, median p 0.02
+one fixed phrase a clan written over three neighbouring calls, once every clan date: 195 places, found 20 of 20, median p 0.01

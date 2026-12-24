@@ -1,0 +1,136 @@
+interior -6000 1052 13
+buzz sw05_199a 1054 0
+interior 0 1052 0
+interior 6000 1052 20
+interior -6000 797 22
+buzz sw05_199b 799 0
+interior 0 797 0
+interior 6000 797 28
+interior -6000 771 10
+buzz sw05_199c 773 0
+interior 0 771 0
+interior 6000 771 8
+minimum 36 0.1 28
+minimum 36 1 30
+minimum 38 0.1 30
+minimum 38 1 35
+196a 340 0.05 [0, 0, 0]
+196a 340 0.1 [0, 0, 0]
+196a 340 0.25 [0, 0, 0]
+196a 340 0.5 [4, 0, 0]
+196a 340 1 [11, 0, 0]
+196a 342 0.05 [0, 0, 0]
+196a 342 0.1 [0, 0, 0]
+196a 342 0.25 [0, 0, 0]
+196a 342 0.5 [4, 0, 0]
+196a 342 1 [11, 0, 0]
+196a omit 3 7 ranks 172 173 174 175 176 177 178
+other lists 0.1 1 32 0 0
+other lists 0.1 2 29 0 0
+other lists 0.1 3 32 0 0
+other lists 0.1 4 37 0 0
+other lists 0.25 1 32 0 0
+other lists 0.25 2 29 0 0
+other lists 0.25 3 32 0 0
+other lists 0.25 4 37 0 0
+other lists 0.5 1 32 0 0
+other lists 0.5 2 29 0 0
+other lists 0.5 3 32 0 0
+other lists 0.5 4 37 5 27
+row 1 0.05 0 0
+row 1 0.1 1 0
+ranks / error / unique omissions 14 28 15 0.067602 15
+row 1 0.25 1 0
+row 1 0.5 1 0
+row 1 1 1 0
+row 2 0.05 0 0
+row 2 0.1 0 0
+row 2 0.25 0 0
+row 2 0.5 0 0
+row 2 1 0 0
+row 3 0.05 0 0
+row 3 0.1 1 0
+ranks / error / unique omissions 50 65 16 0.077059 16
+row 3 0.25 1 0
+row 3 0.5 1 0
+row 3 1 1 0
+row 4 0.05 0 0
+row 4 0.1 1 0
+ranks / error / unique omissions 75 82 8 0.057417 8
+row 4 0.25 1 0
+row 4 0.5 1 0
+row 4 1 1 1
+tag, first red columns, seconds per pixel a [1515 1696 1783 1901 1978] 77.58620689655173
+clock a 1039 mean [195.834   0.913 169.164] median [24.23   0.883 21.771]
+tag, first red columns, seconds per pixel b [297 397 431 471 663 982] 54.310344827586206
+clock b 759 mean [455.919  36.337 439.418] median [73.562  0.786 64.624]
+tag, first red columns, seconds per pixel c [1483 1801] 54.310344827586206
+clock c 759 mean [537.351   0.798 573.805] median [171.441   0.652 193.158]
+outside-date baseline training minutes 4335
+identified times [[17640.4 17696.3]
+ [34909.4 34936.6]]
+earlier SC 0 0
+earlier SC 0 0
+recipient/caller phase and controls post SON 05 post SON 05 773 1012 762 960 681
+pixel0 a 525 -25.4 62.119 32.119 30.0 -0.091
+pixel0 a 813 -14.4 B shallow
+pixel0 b 428 2.6 B shallow
+pixel0 b 716 13.6 B shallow
+pixel0 mean 1 62.119 32.119 30.0 -0.0907
+pixel6 a 531 334.6 31.911 1.911 30.0 -9.361
+pixel6 a 819 345.6 277.454 307.454 -30.0 -18.0
+pixel6 b 433 302.6 B shallow
+pixel6 b 721 313.6 B shallow
+pixel6 mean 2 154.6824 154.6824 0.0 -13.6804
+pixel7 a 532 394.6 11.065 18.935 -7.871 -9.361
+pixel7 a 820 405.6 322.554 352.554 -30.0 -6.0
+pixel7 b 434 362.6 B shallow
+pixel7 b 722 373.6 B shallow
+pixel7 mean 2 166.8091 185.7444 -18.9353 -7.6804
+recipient/caller phase and controls post SON 05 post SON 05 776 855 1012 447 960
+first0 a 528 154.6 2.626 27.374 -24.748 12.096
+recipient/caller phase and controls post SON 05 post SON 05 283 642 335 443 494
+first0 a 816 165.6 389.776 419.776 -30.0 -5.401
+first0 b 430 122.6 B shallow
+first0 b 718 133.6 B shallow
+first0 mean 2 196.2012 223.5752 -27.374 3.3472
+first-1 a 528 154.6 2.626 27.374 -24.748 12.096
+first-1 a 816 165.6 389.776 419.776 -30.0 -5.401
+first-1 b 430 122.6 B shallow
+first-1 b 718 133.6 B shallow
+first-1 mean 2 196.2012 223.5752 -27.374 3.3472
+first1 a 528 154.6 2.626 27.374 -24.748 12.096
+first1 a 816 165.6 389.776 419.776 -30.0 -5.401
+first1 b 430 122.6 B shallow
+first1 b 718 133.6 B shallow
+first1 mean 2 196.2012 223.5752 -27.374 3.3472
+first-10 a 528 154.6 2.626 27.374 -24.748 12.096
+first-10 a 816 165.6 389.776 419.776 -30.0 -5.401
+first-10 b 430 122.6 B shallow
+first-10 b 718 133.6 B shallow
+first-10 mean 2 196.2012 223.5752 -27.374 3.3472
+first10 a 528 154.6 2.626 27.374 -24.748 12.096
+first10 a 816 165.6 389.776 419.776 -30.0 -5.401
+first10 b 431 182.6 B shallow
+first10 b 718 133.6 B shallow
+first10 mean 2 196.2012 223.5752 -27.374 3.3472
+first-60 a 527 94.6 20.822 50.822 -30.0 23.909
+first-60 a 815 105.6 323.484 353.484 -30.0 -9.515
+first-60 b 429 62.6 B shallow
+first-60 b 717 73.6 B shallow
+first-60 mean 2 172.153 202.153 -30.0 7.1969
+first60 a 529 214.6 2.296 32.296 -30.0 12.096
+first60 a 817 225.6 383.643 413.643 -30.0 -19.919
+first60 b 431 182.6 B shallow
+first60 b 719 193.6 B shallow
+first60 mean 2 192.9694 222.9694 -30.0 -3.9117
+last a 529 214.6 2.296 32.296 -30.0 12.096
+last a 816 165.6 389.776 419.776 -30.0 -5.401
+last b 431 182.6 B shallow
+last b 719 193.6 B shallow
+last mean 2 196.0362 226.0362 -30.0 3.3472
+exclude-rising a 528 154.6 already rising
+exclude-rising a 816 165.6 389.776 419.776 -30.0 -5.401
+exclude-rising b 430 122.6 B shallow
+exclude-rising b 718 133.6 B shallow
+exclude-rising mean 1 389.7763 419.7763 -30.0 -5.4011

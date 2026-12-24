@@ -12,6 +12,10 @@ dive reversed the gain.
 · [Replay and coverage](../../experiments/shallow-search/)
 · [Parent question](dive-intention.md)
 
+**The tag of 061c was off** · note of 24 December 2026 by @sergey-nechaev, [#2403](https://github.com/DenisSergeevitch/whales2human/pull/2403). By the [tag times](../../experiments/behaviour-labels/deployments.csv) of T-1632 it had come off the whale before the seven windows named under Attachment. Without them the forecast loses .001362 on 61 windows, and the plan retires a rule with "no saving or a loss" ([audit](../../experiments/off-whale-audit/README.md)). The status above is left to its owner.
+
+**Later timing check** · [#1798](https://github.com/DenisSergeevitch/whales2human/pull/1798). The [clock and wear audit](pace-before-tilt.md) reproduces these scores. On revised clocks, 25 of the original 134 decisions used later movement samples and five also used later clicks. Two departures followed nine first decisions in development. Both were on 078c.
+
 ## A forecast before descent
 
 [Earlier coda forecasts](one-minute-departure.md) sometimes arrived

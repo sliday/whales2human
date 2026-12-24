@@ -1,0 +1,649 @@
+sample,mode,group,labels,scope,key,n,components,partition,partition_tie,wrong_partition,issued,exact,false,wrong_split,wrong_labels_only,wrong_name_set,refused
+original,intact,given,all,all,,20,18,20,0,0,15,10,5,0,5,5,5
+original,intact,given,all,day,2005-02-02,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,given,all,drop_day,2005-02-02,18,16,18,0,0,13,8,5,0,5,5,5
+original,intact,given,all,day,2005-02-03,14,13,14,0,0,10,7,3,0,3,3,4
+original,intact,given,all,drop_day,2005-02-03,6,5,6,0,0,5,3,2,0,2,2,1
+original,intact,given,all,day,2005-02-07,3,2,3,0,0,2,1,1,0,1,1,1
+original,intact,given,all,drop_day,2005-02-07,17,16,17,0,0,13,9,4,0,4,4,4
+original,intact,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+original,intact,given,all,drop_day,2005-02-17,19,17,19,0,0,14,10,4,0,4,4,5
+original,intact,given,all,names,5130 5561,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,given,all,names,5560 5561,14,13,14,0,0,10,7,3,0,3,3,4
+original,intact,given,all,names,5560 5727,4,3,4,0,0,3,1,2,0,2,2,1
+original,intact,given,given,all,,20,18,20,0,0,14,14,0,0,0,0,6
+original,intact,given,given,day,2005-02-02,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,given,given,drop_day,2005-02-02,18,16,18,0,0,12,12,0,0,0,0,6
+original,intact,given,given,day,2005-02-03,14,13,14,0,0,9,9,0,0,0,0,5
+original,intact,given,given,drop_day,2005-02-03,6,5,6,0,0,5,5,0,0,0,0,1
+original,intact,given,given,day,2005-02-07,3,2,3,0,0,3,3,0,0,0,0,0
+original,intact,given,given,drop_day,2005-02-07,17,16,17,0,0,11,11,0,0,0,0,6
+original,intact,given,given,day,2005-02-17,1,1,1,0,0,0,0,0,0,0,0,1
+original,intact,given,given,drop_day,2005-02-17,19,17,19,0,0,14,14,0,0,0,0,5
+original,intact,given,given,names,5130 5561,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,given,given,names,5560 5561,14,13,14,0,0,8,8,0,0,0,0,6
+original,intact,given,given,names,5560 5727,4,3,4,0,0,4,4,0,0,0,0,0
+original,intact,joint,all,all,,20,18,6,9,5,9,6,3,3,0,1,11
+original,intact,joint,all,day,2005-02-02,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,joint,all,drop_day,2005-02-02,18,16,4,9,5,7,4,3,3,0,1,11
+original,intact,joint,all,day,2005-02-03,14,13,4,6,4,7,4,3,3,0,1,7
+original,intact,joint,all,drop_day,2005-02-03,6,5,2,3,1,2,2,0,0,0,0,4
+original,intact,joint,all,day,2005-02-07,3,2,0,2,1,0,0,0,0,0,0,3
+original,intact,joint,all,drop_day,2005-02-07,17,16,6,7,4,9,6,3,3,0,1,8
+original,intact,joint,all,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+original,intact,joint,all,drop_day,2005-02-17,19,17,6,8,5,9,6,3,3,0,1,10
+original,intact,joint,all,names,5130 5561,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,joint,all,names,5560 5561,14,13,4,7,3,6,4,2,2,0,0,8
+original,intact,joint,all,names,5560 5727,4,3,0,2,2,1,0,1,1,0,1,3
+original,intact,joint,given,all,,20,18,8,8,4,11,8,3,3,0,0,9
+original,intact,joint,given,day,2005-02-02,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,joint,given,drop_day,2005-02-02,18,16,6,8,4,9,6,3,3,0,0,9
+original,intact,joint,given,day,2005-02-03,14,13,5,6,3,7,5,2,2,0,0,7
+original,intact,joint,given,drop_day,2005-02-03,6,5,3,2,1,4,3,1,1,0,0,2
+original,intact,joint,given,day,2005-02-07,3,2,1,1,1,2,1,1,1,0,0,1
+original,intact,joint,given,drop_day,2005-02-07,17,16,7,7,3,9,7,2,2,0,0,8
+original,intact,joint,given,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+original,intact,joint,given,drop_day,2005-02-17,19,17,8,7,4,11,8,3,3,0,0,8
+original,intact,joint,given,names,5130 5561,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,joint,given,names,5560 5561,14,13,4,7,3,6,4,2,2,0,0,8
+original,intact,joint,given,names,5560 5727,4,3,2,1,1,3,2,1,1,0,0,1
+original,intact,level,all,all,,20,18,14,0,6,13,6,7,3,4,4,7
+original,intact,level,all,day,2005-02-02,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,level,all,drop_day,2005-02-02,18,16,12,0,6,11,4,7,3,4,4,7
+original,intact,level,all,day,2005-02-03,14,13,11,0,3,9,4,5,2,3,3,5
+original,intact,level,all,drop_day,2005-02-03,6,5,3,0,3,4,2,2,1,1,1,2
+original,intact,level,all,day,2005-02-07,3,2,0,0,3,1,0,1,1,0,0,2
+original,intact,level,all,drop_day,2005-02-07,17,16,14,0,3,12,6,6,2,4,4,5
+original,intact,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+original,intact,level,all,drop_day,2005-02-17,19,17,13,0,6,12,6,6,3,3,3,7
+original,intact,level,all,names,5130 5561,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,level,all,names,5560 5561,14,13,11,0,3,9,4,5,2,3,3,5
+original,intact,level,all,names,5560 5727,4,3,1,0,3,2,0,2,1,1,1,2
+original,intact,level,given,all,,20,18,14,0,6,12,8,4,4,0,0,8
+original,intact,level,given,day,2005-02-02,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,level,given,drop_day,2005-02-02,18,16,12,0,6,10,6,4,4,0,0,8
+original,intact,level,given,day,2005-02-03,14,13,11,0,3,8,6,2,2,0,0,6
+original,intact,level,given,drop_day,2005-02-03,6,5,3,0,3,4,2,2,2,0,0,2
+original,intact,level,given,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,0,1
+original,intact,level,given,drop_day,2005-02-07,17,16,14,0,3,10,8,2,2,0,0,7
+original,intact,level,given,day,2005-02-17,1,1,1,0,0,0,0,0,0,0,0,1
+original,intact,level,given,drop_day,2005-02-17,19,17,13,0,6,12,8,4,4,0,0,7
+original,intact,level,given,names,5130 5561,2,2,2,0,0,2,2,0,0,0,0,0
+original,intact,level,given,names,5560 5561,14,13,11,0,3,7,5,2,2,0,0,7
+original,intact,level,given,names,5560 5727,4,3,1,0,3,3,1,2,2,0,0,1
+original,first,given,all,all,,20,18,20,0,0,10,0,10,0,10,10,10
+original,first,given,all,day,2005-02-02,2,2,2,0,0,1,0,1,0,1,1,1
+original,first,given,all,drop_day,2005-02-02,18,16,18,0,0,9,0,9,0,9,9,9
+original,first,given,all,day,2005-02-03,14,13,14,0,0,5,0,5,0,5,5,9
+original,first,given,all,drop_day,2005-02-03,6,5,6,0,0,5,0,5,0,5,5,1
+original,first,given,all,day,2005-02-07,3,2,3,0,0,3,0,3,0,3,3,0
+original,first,given,all,drop_day,2005-02-07,17,16,17,0,0,7,0,7,0,7,7,10
+original,first,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+original,first,given,all,drop_day,2005-02-17,19,17,19,0,0,9,0,9,0,9,9,10
+original,first,given,all,names,5130 5561,2,2,2,0,0,1,0,1,0,1,1,1
+original,first,given,all,names,5560 5561,14,13,14,0,0,5,0,5,0,5,5,9
+original,first,given,all,names,5560 5727,4,3,4,0,0,4,0,4,0,4,4,0
+original,first,joint,all,all,,20,18,5,7,8,10,0,10,6,4,10,10
+original,first,joint,all,day,2005-02-02,2,2,2,0,0,1,0,1,0,1,1,1
+original,first,joint,all,drop_day,2005-02-02,18,16,3,7,8,9,0,9,6,3,9,9
+original,first,joint,all,day,2005-02-03,14,13,1,5,8,7,0,7,6,1,7,7
+original,first,joint,all,drop_day,2005-02-03,6,5,4,2,0,3,0,3,0,3,3,3
+original,first,joint,all,day,2005-02-07,3,2,2,1,0,2,0,2,0,2,2,1
+original,first,joint,all,drop_day,2005-02-07,17,16,3,6,8,8,0,8,6,2,8,9
+original,first,joint,all,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+original,first,joint,all,drop_day,2005-02-17,19,17,5,6,8,10,0,10,6,4,10,9
+original,first,joint,all,names,5130 5561,2,2,2,0,0,1,0,1,0,1,1,1
+original,first,joint,all,names,5560 5561,14,13,1,6,7,6,0,6,5,1,6,8
+original,first,joint,all,names,5560 5727,4,3,2,1,1,3,0,3,1,2,3,1
+original,first,level,all,all,,20,18,14,0,6,9,0,9,4,5,9,11
+original,first,level,all,day,2005-02-02,2,2,2,0,0,1,0,1,0,1,1,1
+original,first,level,all,drop_day,2005-02-02,18,16,12,0,6,8,0,8,4,4,8,10
+original,first,level,all,day,2005-02-03,14,13,11,0,3,5,0,5,2,3,5,9
+original,first,level,all,drop_day,2005-02-03,6,5,3,0,3,4,0,4,2,2,4,2
+original,first,level,all,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,2,1
+original,first,level,all,drop_day,2005-02-07,17,16,14,0,3,7,0,7,2,5,7,10
+original,first,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+original,first,level,all,drop_day,2005-02-17,19,17,13,0,6,8,0,8,4,4,8,11
+original,first,level,all,names,5130 5561,2,2,2,0,0,1,0,1,0,1,1,1
+original,first,level,all,names,5560 5561,14,13,11,0,3,5,0,5,2,3,5,9
+original,first,level,all,names,5560 5727,4,3,1,0,3,3,0,3,2,1,3,1
+original,second,given,all,all,,20,18,20,0,0,12,0,12,0,12,12,8
+original,second,given,all,day,2005-02-02,2,2,2,0,0,1,0,1,0,1,1,1
+original,second,given,all,drop_day,2005-02-02,18,16,18,0,0,11,0,11,0,11,11,7
+original,second,given,all,day,2005-02-03,14,13,14,0,0,8,0,8,0,8,8,6
+original,second,given,all,drop_day,2005-02-03,6,5,6,0,0,4,0,4,0,4,4,2
+original,second,given,all,day,2005-02-07,3,2,3,0,0,2,0,2,0,2,2,1
+original,second,given,all,drop_day,2005-02-07,17,16,17,0,0,10,0,10,0,10,10,7
+original,second,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+original,second,given,all,drop_day,2005-02-17,19,17,19,0,0,11,0,11,0,11,11,8
+original,second,given,all,names,5130 5561,2,2,2,0,0,1,0,1,0,1,1,1
+original,second,given,all,names,5560 5561,14,13,14,0,0,8,0,8,0,8,8,6
+original,second,given,all,names,5560 5727,4,3,4,0,0,3,0,3,0,3,3,1
+original,second,joint,all,all,,20,18,4,8,8,8,0,8,5,3,8,12
+original,second,joint,all,day,2005-02-02,2,2,2,0,0,1,0,1,0,1,1,1
+original,second,joint,all,drop_day,2005-02-02,18,16,2,8,8,7,0,7,5,2,7,11
+original,second,joint,all,day,2005-02-03,14,13,2,5,7,7,0,7,5,2,7,7
+original,second,joint,all,drop_day,2005-02-03,6,5,2,3,1,1,0,1,0,1,1,5
+original,second,joint,all,day,2005-02-07,3,2,0,2,1,0,0,0,0,0,0,3
+original,second,joint,all,drop_day,2005-02-07,17,16,4,6,7,8,0,8,5,3,8,9
+original,second,joint,all,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+original,second,joint,all,drop_day,2005-02-17,19,17,4,7,8,8,0,8,5,3,8,11
+original,second,joint,all,names,5130 5561,2,2,2,0,0,1,0,1,0,1,1,1
+original,second,joint,all,names,5560 5561,14,13,2,6,6,6,0,6,4,2,6,8
+original,second,joint,all,names,5560 5727,4,3,0,2,2,1,0,1,1,0,1,3
+original,second,level,all,all,,20,18,14,0,6,11,0,11,2,9,11,9
+original,second,level,all,day,2005-02-02,2,2,2,0,0,1,0,1,0,1,1,1
+original,second,level,all,drop_day,2005-02-02,18,16,12,0,6,10,0,10,2,8,10,8
+original,second,level,all,day,2005-02-03,14,13,11,0,3,8,0,8,1,7,8,6
+original,second,level,all,drop_day,2005-02-03,6,5,3,0,3,3,0,3,1,2,3,3
+original,second,level,all,day,2005-02-07,3,2,0,0,3,1,0,1,1,0,1,2
+original,second,level,all,drop_day,2005-02-07,17,16,14,0,3,10,0,10,1,9,10,7
+original,second,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+original,second,level,all,drop_day,2005-02-17,19,17,13,0,6,10,0,10,2,8,10,9
+original,second,level,all,names,5130 5561,2,2,2,0,0,1,0,1,0,1,1,1
+original,second,level,all,names,5560 5561,14,13,11,0,3,8,0,8,1,7,8,6
+original,second,level,all,names,5560 5727,4,3,1,0,3,2,0,2,1,1,2,2
+original,single,given,all,all,,40,18,40,0,0,22,0,22,0,22,22,18
+original,single,given,all,day,2005-02-02,4,2,4,0,0,2,0,2,0,2,2,2
+original,single,given,all,drop_day,2005-02-02,36,16,36,0,0,20,0,20,0,20,20,16
+original,single,given,all,day,2005-02-03,28,13,28,0,0,13,0,13,0,13,13,15
+original,single,given,all,drop_day,2005-02-03,12,5,12,0,0,9,0,9,0,9,9,3
+original,single,given,all,day,2005-02-07,6,2,6,0,0,5,0,5,0,5,5,1
+original,single,given,all,drop_day,2005-02-07,34,16,34,0,0,17,0,17,0,17,17,17
+original,single,given,all,day,2005-02-17,2,1,2,0,0,2,0,2,0,2,2,0
+original,single,given,all,drop_day,2005-02-17,38,17,38,0,0,20,0,20,0,20,20,18
+original,single,given,all,names,5130 5561,4,2,4,0,0,2,0,2,0,2,2,2
+original,single,given,all,names,5560 5561,28,13,28,0,0,13,0,13,0,13,13,15
+original,single,given,all,names,5560 5727,8,3,8,0,0,7,0,7,0,7,7,1
+original,single,joint,all,all,,40,18,9,15,16,18,0,18,11,7,18,22
+original,single,joint,all,day,2005-02-02,4,2,4,0,0,2,0,2,0,2,2,2
+original,single,joint,all,drop_day,2005-02-02,36,16,5,15,16,16,0,16,11,5,16,20
+original,single,joint,all,day,2005-02-03,28,13,3,10,15,14,0,14,11,3,14,14
+original,single,joint,all,drop_day,2005-02-03,12,5,6,5,1,4,0,4,0,4,4,8
+original,single,joint,all,day,2005-02-07,6,2,2,3,1,2,0,2,0,2,2,4
+original,single,joint,all,drop_day,2005-02-07,34,16,7,12,15,16,0,16,11,5,16,18
+original,single,joint,all,day,2005-02-17,2,1,0,2,0,0,0,0,0,0,0,2
+original,single,joint,all,drop_day,2005-02-17,38,17,9,13,16,18,0,18,11,7,18,20
+original,single,joint,all,names,5130 5561,4,2,4,0,0,2,0,2,0,2,2,2
+original,single,joint,all,names,5560 5561,28,13,3,12,13,12,0,12,9,3,12,16
+original,single,joint,all,names,5560 5727,8,3,2,3,3,4,0,4,2,2,4,4
+original,single,level,all,all,,40,18,28,0,12,20,0,20,6,14,20,20
+original,single,level,all,day,2005-02-02,4,2,4,0,0,2,0,2,0,2,2,2
+original,single,level,all,drop_day,2005-02-02,36,16,24,0,12,18,0,18,6,12,18,18
+original,single,level,all,day,2005-02-03,28,13,22,0,6,13,0,13,3,10,13,15
+original,single,level,all,drop_day,2005-02-03,12,5,6,0,6,7,0,7,3,4,7,5
+original,single,level,all,day,2005-02-07,6,2,0,0,6,3,0,3,3,0,3,3
+original,single,level,all,drop_day,2005-02-07,34,16,28,0,6,17,0,17,3,14,17,17
+original,single,level,all,day,2005-02-17,2,1,2,0,0,2,0,2,0,2,2,0
+original,single,level,all,drop_day,2005-02-17,38,17,26,0,12,18,0,18,6,12,18,20
+original,single,level,all,names,5130 5561,4,2,4,0,0,2,0,2,0,2,2,2
+original,single,level,all,names,5560 5561,28,13,22,0,6,13,0,13,3,10,13,15
+original,single,level,all,names,5560 5727,8,3,2,0,6,5,0,5,3,2,5,3
+original,both,given,all,all,,20,18,20,0,0,9,0,9,0,9,9,11
+original,both,given,all,day,2005-02-02,2,2,2,0,0,2,0,2,0,2,2,0
+original,both,given,all,drop_day,2005-02-02,18,16,18,0,0,7,0,7,0,7,7,11
+original,both,given,all,day,2005-02-03,14,13,14,0,0,3,0,3,0,3,3,11
+original,both,given,all,drop_day,2005-02-03,6,5,6,0,0,6,0,6,0,6,6,0
+original,both,given,all,day,2005-02-07,3,2,3,0,0,3,0,3,0,3,3,0
+original,both,given,all,drop_day,2005-02-07,17,16,17,0,0,6,0,6,0,6,6,11
+original,both,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+original,both,given,all,drop_day,2005-02-17,19,17,19,0,0,8,0,8,0,8,8,11
+original,both,given,all,names,5130 5561,2,2,2,0,0,2,0,2,0,2,2,0
+original,both,given,all,names,5560 5561,14,13,14,0,0,3,0,3,0,3,3,11
+original,both,given,all,names,5560 5727,4,3,4,0,0,4,0,4,0,4,4,0
+original,both,joint,all,all,,20,18,4,9,7,5,0,5,1,4,5,15
+original,both,joint,all,day,2005-02-02,2,2,1,1,0,1,0,1,0,1,1,1
+original,both,joint,all,drop_day,2005-02-02,18,16,3,8,7,4,0,4,1,3,4,14
+original,both,joint,all,day,2005-02-03,14,13,2,5,7,3,0,3,1,2,3,11
+original,both,joint,all,drop_day,2005-02-03,6,5,2,4,0,2,0,2,0,2,2,4
+original,both,joint,all,day,2005-02-07,3,2,1,2,0,1,0,1,0,1,1,2
+original,both,joint,all,drop_day,2005-02-07,17,16,3,7,7,4,0,4,1,3,4,13
+original,both,joint,all,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+original,both,joint,all,drop_day,2005-02-17,19,17,4,8,7,5,0,5,1,4,5,14
+original,both,joint,all,names,5130 5561,2,2,1,1,0,1,0,1,0,1,1,1
+original,both,joint,all,names,5560 5561,14,13,2,6,6,2,0,2,0,2,2,12
+original,both,joint,all,names,5560 5727,4,3,1,2,1,2,0,2,1,1,2,2
+original,both,level,all,all,,20,18,14,0,6,8,0,8,2,6,8,12
+original,both,level,all,day,2005-02-02,2,2,2,0,0,2,0,2,0,2,2,0
+original,both,level,all,drop_day,2005-02-02,18,16,12,0,6,6,0,6,2,4,6,12
+original,both,level,all,day,2005-02-03,14,13,11,0,3,3,0,3,0,3,3,11
+original,both,level,all,drop_day,2005-02-03,6,5,3,0,3,5,0,5,2,3,5,1
+original,both,level,all,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,2,1
+original,both,level,all,drop_day,2005-02-07,17,16,14,0,3,6,0,6,0,6,6,11
+original,both,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+original,both,level,all,drop_day,2005-02-17,19,17,13,0,6,7,0,7,2,5,7,12
+original,both,level,all,names,5130 5561,2,2,2,0,0,2,0,2,0,2,2,0
+original,both,level,all,names,5560 5561,14,13,11,0,3,3,0,3,0,3,3,11
+original,both,level,all,names,5560 5727,4,3,1,0,3,3,0,3,2,1,3,1
+shared,intact,given,all,all,,10,8,10,0,0,7,2,5,0,5,5,3
+shared,intact,given,all,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,given,all,drop_day,2005-02-02,9,7,9,0,0,6,1,5,0,5,5,3
+shared,intact,given,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,intact,given,all,drop_day,2005-02-03,5,4,5,0,0,4,2,2,0,2,2,1
+shared,intact,given,all,day,2005-02-07,3,2,3,0,0,2,1,1,0,1,1,1
+shared,intact,given,all,drop_day,2005-02-07,7,6,7,0,0,5,1,4,0,4,4,2
+shared,intact,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shared,intact,given,all,drop_day,2005-02-17,9,7,9,0,0,6,2,4,0,4,4,3
+shared,intact,given,all,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,given,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shared,intact,given,all,names,5560 5727,4,3,4,0,0,3,1,2,0,2,2,1
+shared,intact,given,given,all,,10,8,10,0,0,6,6,0,0,0,0,4
+shared,intact,given,given,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,given,given,drop_day,2005-02-02,9,7,9,0,0,5,5,0,0,0,0,4
+shared,intact,given,given,day,2005-02-03,5,4,5,0,0,2,2,0,0,0,0,3
+shared,intact,given,given,drop_day,2005-02-03,5,4,5,0,0,4,4,0,0,0,0,1
+shared,intact,given,given,day,2005-02-07,3,2,3,0,0,3,3,0,0,0,0,0
+shared,intact,given,given,drop_day,2005-02-07,7,6,7,0,0,3,3,0,0,0,0,4
+shared,intact,given,given,day,2005-02-17,1,1,1,0,0,0,0,0,0,0,0,1
+shared,intact,given,given,drop_day,2005-02-17,9,7,9,0,0,6,6,0,0,0,0,3
+shared,intact,given,given,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,given,given,names,5560 5561,5,4,5,0,0,1,1,0,0,0,0,4
+shared,intact,given,given,names,5560 5727,4,3,4,0,0,4,4,0,0,0,0,0
+shared,intact,joint,all,all,,10,8,1,6,3,3,1,2,2,0,1,7
+shared,intact,joint,all,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,joint,all,drop_day,2005-02-02,9,7,0,6,3,2,0,2,2,0,1,7
+shared,intact,joint,all,day,2005-02-03,5,4,0,3,2,2,0,2,2,0,1,3
+shared,intact,joint,all,drop_day,2005-02-03,5,4,1,3,1,1,1,0,0,0,0,4
+shared,intact,joint,all,day,2005-02-07,3,2,0,2,1,0,0,0,0,0,0,3
+shared,intact,joint,all,drop_day,2005-02-07,7,6,1,4,2,3,1,2,2,0,1,4
+shared,intact,joint,all,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+shared,intact,joint,all,drop_day,2005-02-17,9,7,1,5,3,3,1,2,2,0,1,6
+shared,intact,joint,all,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,joint,all,names,5560 5561,5,4,0,4,1,1,0,1,1,0,0,4
+shared,intact,joint,all,names,5560 5727,4,3,0,2,2,1,0,1,1,0,1,3
+shared,intact,joint,given,all,,10,8,3,5,2,5,3,2,2,0,0,5
+shared,intact,joint,given,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,joint,given,drop_day,2005-02-02,9,7,2,5,2,4,2,2,2,0,0,5
+shared,intact,joint,given,day,2005-02-03,5,4,1,3,1,2,1,1,1,0,0,3
+shared,intact,joint,given,drop_day,2005-02-03,5,4,2,2,1,3,2,1,1,0,0,2
+shared,intact,joint,given,day,2005-02-07,3,2,1,1,1,2,1,1,1,0,0,1
+shared,intact,joint,given,drop_day,2005-02-07,7,6,2,4,1,3,2,1,1,0,0,4
+shared,intact,joint,given,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+shared,intact,joint,given,drop_day,2005-02-17,9,7,3,4,2,5,3,2,2,0,0,4
+shared,intact,joint,given,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,joint,given,names,5560 5561,5,4,0,4,1,1,0,1,1,0,0,4
+shared,intact,joint,given,names,5560 5727,4,3,2,1,1,3,2,1,1,0,0,1
+shared,intact,level,all,all,,10,8,7,0,3,6,1,5,1,4,4,4
+shared,intact,level,all,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,level,all,drop_day,2005-02-02,9,7,6,0,3,5,0,5,1,4,4,4
+shared,intact,level,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,intact,level,all,drop_day,2005-02-03,5,4,2,0,3,3,1,2,1,1,1,2
+shared,intact,level,all,day,2005-02-07,3,2,0,0,3,1,0,1,1,0,0,2
+shared,intact,level,all,drop_day,2005-02-07,7,6,7,0,0,5,1,4,0,4,4,2
+shared,intact,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shared,intact,level,all,drop_day,2005-02-17,9,7,6,0,3,5,1,4,1,3,3,4
+shared,intact,level,all,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,level,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shared,intact,level,all,names,5560 5727,4,3,1,0,3,2,0,2,1,1,1,2
+shared,intact,level,given,all,,10,8,7,0,3,5,3,2,2,0,0,5
+shared,intact,level,given,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,level,given,drop_day,2005-02-02,9,7,6,0,3,4,2,2,2,0,0,5
+shared,intact,level,given,day,2005-02-03,5,4,5,0,0,2,2,0,0,0,0,3
+shared,intact,level,given,drop_day,2005-02-03,5,4,2,0,3,3,1,2,2,0,0,2
+shared,intact,level,given,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,0,1
+shared,intact,level,given,drop_day,2005-02-07,7,6,7,0,0,3,3,0,0,0,0,4
+shared,intact,level,given,day,2005-02-17,1,1,1,0,0,0,0,0,0,0,0,1
+shared,intact,level,given,drop_day,2005-02-17,9,7,6,0,3,5,3,2,2,0,0,4
+shared,intact,level,given,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shared,intact,level,given,names,5560 5561,5,4,5,0,0,1,1,0,0,0,0,4
+shared,intact,level,given,names,5560 5727,4,3,1,0,3,3,1,2,2,0,0,1
+shared,first,given,all,all,,10,8,10,0,0,8,0,8,0,8,8,2
+shared,first,given,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shared,first,given,all,drop_day,2005-02-02,9,7,9,0,0,7,0,7,0,7,7,2
+shared,first,given,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,first,given,all,drop_day,2005-02-03,5,4,5,0,0,5,0,5,0,5,5,0
+shared,first,given,all,day,2005-02-07,3,2,3,0,0,3,0,3,0,3,3,0
+shared,first,given,all,drop_day,2005-02-07,7,6,7,0,0,5,0,5,0,5,5,2
+shared,first,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shared,first,given,all,drop_day,2005-02-17,9,7,9,0,0,7,0,7,0,7,7,2
+shared,first,given,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shared,first,given,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shared,first,given,all,names,5560 5727,4,3,4,0,0,4,0,4,0,4,4,0
+shared,first,joint,all,all,,10,8,4,4,2,6,0,6,2,4,6,4
+shared,first,joint,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shared,first,joint,all,drop_day,2005-02-02,9,7,3,4,2,5,0,5,2,3,5,4
+shared,first,joint,all,day,2005-02-03,5,4,1,2,2,3,0,3,2,1,3,2
+shared,first,joint,all,drop_day,2005-02-03,5,4,3,2,0,3,0,3,0,3,3,2
+shared,first,joint,all,day,2005-02-07,3,2,2,1,0,2,0,2,0,2,2,1
+shared,first,joint,all,drop_day,2005-02-07,7,6,2,3,2,4,0,4,2,2,4,3
+shared,first,joint,all,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+shared,first,joint,all,drop_day,2005-02-17,9,7,4,3,2,6,0,6,2,4,6,3
+shared,first,joint,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shared,first,joint,all,names,5560 5561,5,4,1,3,1,2,0,2,1,1,2,3
+shared,first,joint,all,names,5560 5727,4,3,2,1,1,3,0,3,1,2,3,1
+shared,first,level,all,all,,10,8,7,0,3,7,0,7,2,5,7,3
+shared,first,level,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shared,first,level,all,drop_day,2005-02-02,9,7,6,0,3,6,0,6,2,4,6,3
+shared,first,level,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,first,level,all,drop_day,2005-02-03,5,4,2,0,3,4,0,4,2,2,4,1
+shared,first,level,all,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,2,1
+shared,first,level,all,drop_day,2005-02-07,7,6,7,0,0,5,0,5,0,5,5,2
+shared,first,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shared,first,level,all,drop_day,2005-02-17,9,7,6,0,3,6,0,6,2,4,6,3
+shared,first,level,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shared,first,level,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shared,first,level,all,names,5560 5727,4,3,1,0,3,3,0,3,2,1,3,1
+shared,second,given,all,all,,10,8,10,0,0,6,0,6,0,6,6,4
+shared,second,given,all,day,2005-02-02,1,1,1,0,0,0,0,0,0,0,0,1
+shared,second,given,all,drop_day,2005-02-02,9,7,9,0,0,6,0,6,0,6,6,3
+shared,second,given,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,second,given,all,drop_day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,second,given,all,day,2005-02-07,3,2,3,0,0,2,0,2,0,2,2,1
+shared,second,given,all,drop_day,2005-02-07,7,6,7,0,0,4,0,4,0,4,4,3
+shared,second,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shared,second,given,all,drop_day,2005-02-17,9,7,9,0,0,5,0,5,0,5,5,4
+shared,second,given,all,names,5130 5561,1,1,1,0,0,0,0,0,0,0,0,1
+shared,second,given,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shared,second,given,all,names,5560 5727,4,3,4,0,0,3,0,3,0,3,3,1
+shared,second,joint,all,all,,10,8,2,5,3,3,0,3,2,1,3,7
+shared,second,joint,all,day,2005-02-02,1,1,1,0,0,0,0,0,0,0,0,1
+shared,second,joint,all,drop_day,2005-02-02,9,7,1,5,3,3,0,3,2,1,3,6
+shared,second,joint,all,day,2005-02-03,5,4,1,2,2,3,0,3,2,1,3,2
+shared,second,joint,all,drop_day,2005-02-03,5,4,1,3,1,0,0,0,0,0,0,5
+shared,second,joint,all,day,2005-02-07,3,2,0,2,1,0,0,0,0,0,0,3
+shared,second,joint,all,drop_day,2005-02-07,7,6,2,3,2,3,0,3,2,1,3,4
+shared,second,joint,all,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+shared,second,joint,all,drop_day,2005-02-17,9,7,2,4,3,3,0,3,2,1,3,6
+shared,second,joint,all,names,5130 5561,1,1,1,0,0,0,0,0,0,0,0,1
+shared,second,joint,all,names,5560 5561,5,4,1,3,1,2,0,2,1,1,2,3
+shared,second,joint,all,names,5560 5727,4,3,0,2,2,1,0,1,1,0,1,3
+shared,second,level,all,all,,10,8,7,0,3,5,0,5,1,4,5,5
+shared,second,level,all,day,2005-02-02,1,1,1,0,0,0,0,0,0,0,0,1
+shared,second,level,all,drop_day,2005-02-02,9,7,6,0,3,5,0,5,1,4,5,4
+shared,second,level,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,second,level,all,drop_day,2005-02-03,5,4,2,0,3,2,0,2,1,1,2,3
+shared,second,level,all,day,2005-02-07,3,2,0,0,3,1,0,1,1,0,1,2
+shared,second,level,all,drop_day,2005-02-07,7,6,7,0,0,4,0,4,0,4,4,3
+shared,second,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shared,second,level,all,drop_day,2005-02-17,9,7,6,0,3,4,0,4,1,3,4,5
+shared,second,level,all,names,5130 5561,1,1,1,0,0,0,0,0,0,0,0,1
+shared,second,level,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shared,second,level,all,names,5560 5727,4,3,1,0,3,2,0,2,1,1,2,2
+shared,single,given,all,all,,20,8,20,0,0,14,0,14,0,14,14,6
+shared,single,given,all,day,2005-02-02,2,1,2,0,0,1,0,1,0,1,1,1
+shared,single,given,all,drop_day,2005-02-02,18,7,18,0,0,13,0,13,0,13,13,5
+shared,single,given,all,day,2005-02-03,10,4,10,0,0,6,0,6,0,6,6,4
+shared,single,given,all,drop_day,2005-02-03,10,4,10,0,0,8,0,8,0,8,8,2
+shared,single,given,all,day,2005-02-07,6,2,6,0,0,5,0,5,0,5,5,1
+shared,single,given,all,drop_day,2005-02-07,14,6,14,0,0,9,0,9,0,9,9,5
+shared,single,given,all,day,2005-02-17,2,1,2,0,0,2,0,2,0,2,2,0
+shared,single,given,all,drop_day,2005-02-17,18,7,18,0,0,12,0,12,0,12,12,6
+shared,single,given,all,names,5130 5561,2,1,2,0,0,1,0,1,0,1,1,1
+shared,single,given,all,names,5560 5561,10,4,10,0,0,6,0,6,0,6,6,4
+shared,single,given,all,names,5560 5727,8,3,8,0,0,7,0,7,0,7,7,1
+shared,single,joint,all,all,,20,8,6,9,5,9,0,9,4,5,9,11
+shared,single,joint,all,day,2005-02-02,2,1,2,0,0,1,0,1,0,1,1,1
+shared,single,joint,all,drop_day,2005-02-02,18,7,4,9,5,8,0,8,4,4,8,10
+shared,single,joint,all,day,2005-02-03,10,4,2,4,4,6,0,6,4,2,6,4
+shared,single,joint,all,drop_day,2005-02-03,10,4,4,5,1,3,0,3,0,3,3,7
+shared,single,joint,all,day,2005-02-07,6,2,2,3,1,2,0,2,0,2,2,4
+shared,single,joint,all,drop_day,2005-02-07,14,6,4,6,4,7,0,7,4,3,7,7
+shared,single,joint,all,day,2005-02-17,2,1,0,2,0,0,0,0,0,0,0,2
+shared,single,joint,all,drop_day,2005-02-17,18,7,6,7,5,9,0,9,4,5,9,9
+shared,single,joint,all,names,5130 5561,2,1,2,0,0,1,0,1,0,1,1,1
+shared,single,joint,all,names,5560 5561,10,4,2,6,2,4,0,4,2,2,4,6
+shared,single,joint,all,names,5560 5727,8,3,2,3,3,4,0,4,2,2,4,4
+shared,single,level,all,all,,20,8,14,0,6,12,0,12,3,9,12,8
+shared,single,level,all,day,2005-02-02,2,1,2,0,0,1,0,1,0,1,1,1
+shared,single,level,all,drop_day,2005-02-02,18,7,12,0,6,11,0,11,3,8,11,7
+shared,single,level,all,day,2005-02-03,10,4,10,0,0,6,0,6,0,6,6,4
+shared,single,level,all,drop_day,2005-02-03,10,4,4,0,6,6,0,6,3,3,6,4
+shared,single,level,all,day,2005-02-07,6,2,0,0,6,3,0,3,3,0,3,3
+shared,single,level,all,drop_day,2005-02-07,14,6,14,0,0,9,0,9,0,9,9,5
+shared,single,level,all,day,2005-02-17,2,1,2,0,0,2,0,2,0,2,2,0
+shared,single,level,all,drop_day,2005-02-17,18,7,12,0,6,10,0,10,3,7,10,8
+shared,single,level,all,names,5130 5561,2,1,2,0,0,1,0,1,0,1,1,1
+shared,single,level,all,names,5560 5561,10,4,10,0,0,6,0,6,0,6,6,4
+shared,single,level,all,names,5560 5727,8,3,2,0,6,5,0,5,3,2,5,3
+shared,both,given,all,all,,10,8,10,0,0,8,0,8,0,8,8,2
+shared,both,given,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shared,both,given,all,drop_day,2005-02-02,9,7,9,0,0,7,0,7,0,7,7,2
+shared,both,given,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,both,given,all,drop_day,2005-02-03,5,4,5,0,0,5,0,5,0,5,5,0
+shared,both,given,all,day,2005-02-07,3,2,3,0,0,3,0,3,0,3,3,0
+shared,both,given,all,drop_day,2005-02-07,7,6,7,0,0,5,0,5,0,5,5,2
+shared,both,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shared,both,given,all,drop_day,2005-02-17,9,7,9,0,0,7,0,7,0,7,7,2
+shared,both,given,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shared,both,given,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shared,both,given,all,names,5560 5727,4,3,4,0,0,4,0,4,0,4,4,0
+shared,both,joint,all,all,,10,8,3,6,1,4,0,4,1,3,4,6
+shared,both,joint,all,day,2005-02-02,1,1,0,1,0,0,0,0,0,0,0,1
+shared,both,joint,all,drop_day,2005-02-02,9,7,3,5,1,4,0,4,1,3,4,5
+shared,both,joint,all,day,2005-02-03,5,4,2,2,1,3,0,3,1,2,3,2
+shared,both,joint,all,drop_day,2005-02-03,5,4,1,4,0,1,0,1,0,1,1,4
+shared,both,joint,all,day,2005-02-07,3,2,1,2,0,1,0,1,0,1,1,2
+shared,both,joint,all,drop_day,2005-02-07,7,6,2,4,1,3,0,3,1,2,3,4
+shared,both,joint,all,day,2005-02-17,1,1,0,1,0,0,0,0,0,0,0,1
+shared,both,joint,all,drop_day,2005-02-17,9,7,3,5,1,4,0,4,1,3,4,5
+shared,both,joint,all,names,5130 5561,1,1,0,1,0,0,0,0,0,0,0,1
+shared,both,joint,all,names,5560 5561,5,4,2,3,0,2,0,2,0,2,2,3
+shared,both,joint,all,names,5560 5727,4,3,1,2,1,2,0,2,1,1,2,2
+shared,both,level,all,all,,10,8,7,0,3,7,0,7,2,5,7,3
+shared,both,level,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shared,both,level,all,drop_day,2005-02-02,9,7,6,0,3,6,0,6,2,4,6,3
+shared,both,level,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shared,both,level,all,drop_day,2005-02-03,5,4,2,0,3,4,0,4,2,2,4,1
+shared,both,level,all,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,2,1
+shared,both,level,all,drop_day,2005-02-07,7,6,7,0,0,5,0,5,0,5,5,2
+shared,both,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shared,both,level,all,drop_day,2005-02-17,9,7,6,0,3,6,0,6,2,4,6,3
+shared,both,level,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shared,both,level,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shared,both,level,all,names,5560 5727,4,3,1,0,3,3,0,3,2,1,3,1
+shifted,intact,given,all,all,,10,8,10,0,0,7,2,5,0,5,4,3
+shifted,intact,given,all,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,given,all,drop_day,2005-02-02,9,7,9,0,0,6,1,5,0,5,4,3
+shifted,intact,given,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,2,2
+shifted,intact,given,all,drop_day,2005-02-03,5,4,5,0,0,4,2,2,0,2,2,1
+shifted,intact,given,all,day,2005-02-07,3,2,3,0,0,2,1,1,0,1,1,1
+shifted,intact,given,all,drop_day,2005-02-07,7,6,7,0,0,5,1,4,0,4,3,2
+shifted,intact,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,intact,given,all,drop_day,2005-02-17,9,7,9,0,0,6,2,4,0,4,3,3
+shifted,intact,given,all,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,given,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,2,2
+shifted,intact,given,all,names,5560 5727,4,3,4,0,0,3,1,2,0,2,2,1
+shifted,intact,given,given,all,,10,8,10,0,0,7,6,1,0,1,0,3
+shifted,intact,given,given,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,given,given,drop_day,2005-02-02,9,7,9,0,0,6,5,1,0,1,0,3
+shifted,intact,given,given,day,2005-02-03,5,4,5,0,0,3,2,1,0,1,0,2
+shifted,intact,given,given,drop_day,2005-02-03,5,4,5,0,0,4,4,0,0,0,0,1
+shifted,intact,given,given,day,2005-02-07,3,2,3,0,0,3,3,0,0,0,0,0
+shifted,intact,given,given,drop_day,2005-02-07,7,6,7,0,0,4,3,1,0,1,0,3
+shifted,intact,given,given,day,2005-02-17,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,intact,given,given,drop_day,2005-02-17,9,7,9,0,0,7,6,1,0,1,0,2
+shifted,intact,given,given,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,given,given,names,5560 5561,5,4,5,0,0,2,1,1,0,1,0,3
+shifted,intact,given,given,names,5560 5727,4,3,4,0,0,4,4,0,0,0,0,0
+shifted,intact,joint,all,all,,10,8,3,6,1,2,1,1,0,1,1,8
+shifted,intact,joint,all,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,joint,all,drop_day,2005-02-02,9,7,2,6,1,1,0,1,0,1,1,8
+shifted,intact,joint,all,day,2005-02-03,5,4,1,4,0,0,0,0,0,0,0,5
+shifted,intact,joint,all,drop_day,2005-02-03,5,4,2,2,1,2,1,1,0,1,1,3
+shifted,intact,joint,all,day,2005-02-07,3,2,0,2,1,0,0,0,0,0,0,3
+shifted,intact,joint,all,drop_day,2005-02-07,7,6,3,4,0,2,1,1,0,1,1,5
+shifted,intact,joint,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,intact,joint,all,drop_day,2005-02-17,9,7,2,6,1,1,1,0,0,0,0,8
+shifted,intact,joint,all,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,joint,all,names,5560 5561,5,4,2,3,0,1,0,1,0,1,1,4
+shifted,intact,joint,all,names,5560 5727,4,3,0,3,1,0,0,0,0,0,0,4
+shifted,intact,joint,given,all,,10,8,5,4,1,4,3,1,1,0,0,6
+shifted,intact,joint,given,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,joint,given,drop_day,2005-02-02,9,7,4,4,1,3,2,1,1,0,0,6
+shifted,intact,joint,given,day,2005-02-03,5,4,2,3,0,1,1,0,0,0,0,4
+shifted,intact,joint,given,drop_day,2005-02-03,5,4,3,1,1,3,2,1,1,0,0,2
+shifted,intact,joint,given,day,2005-02-07,3,2,1,1,1,2,1,1,1,0,0,1
+shifted,intact,joint,given,drop_day,2005-02-07,7,6,4,3,0,2,2,0,0,0,0,5
+shifted,intact,joint,given,day,2005-02-17,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,intact,joint,given,drop_day,2005-02-17,9,7,4,4,1,4,3,1,1,0,0,5
+shifted,intact,joint,given,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,joint,given,names,5560 5561,5,4,2,3,0,0,0,0,0,0,0,5
+shifted,intact,joint,given,names,5560 5727,4,3,2,1,1,3,2,1,1,0,0,1
+shifted,intact,level,all,all,,10,8,7,0,3,6,1,5,1,4,3,4
+shifted,intact,level,all,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,level,all,drop_day,2005-02-02,9,7,6,0,3,5,0,5,1,4,3,4
+shifted,intact,level,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,2,2
+shifted,intact,level,all,drop_day,2005-02-03,5,4,2,0,3,3,1,2,1,1,1,2
+shifted,intact,level,all,day,2005-02-07,3,2,0,0,3,1,0,1,1,0,0,2
+shifted,intact,level,all,drop_day,2005-02-07,7,6,7,0,0,5,1,4,0,4,3,2
+shifted,intact,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,intact,level,all,drop_day,2005-02-17,9,7,6,0,3,5,1,4,1,3,2,4
+shifted,intact,level,all,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,level,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,2,2
+shifted,intact,level,all,names,5560 5727,4,3,1,0,3,2,0,2,1,1,1,2
+shifted,intact,level,given,all,,10,8,7,0,3,6,3,3,2,1,0,4
+shifted,intact,level,given,day,2005-02-02,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,level,given,drop_day,2005-02-02,9,7,6,0,3,5,2,3,2,1,0,4
+shifted,intact,level,given,day,2005-02-03,5,4,5,0,0,3,2,1,0,1,0,2
+shifted,intact,level,given,drop_day,2005-02-03,5,4,2,0,3,3,1,2,2,0,0,2
+shifted,intact,level,given,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,0,1
+shifted,intact,level,given,drop_day,2005-02-07,7,6,7,0,0,4,3,1,0,1,0,3
+shifted,intact,level,given,day,2005-02-17,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,intact,level,given,drop_day,2005-02-17,9,7,6,0,3,6,3,3,2,1,0,3
+shifted,intact,level,given,names,5130 5561,1,1,1,0,0,1,1,0,0,0,0,0
+shifted,intact,level,given,names,5560 5561,5,4,5,0,0,2,1,1,0,1,0,3
+shifted,intact,level,given,names,5560 5727,4,3,1,0,3,3,1,2,2,0,0,1
+shifted,first,given,all,all,,10,8,10,0,0,8,0,8,0,8,8,2
+shifted,first,given,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,given,all,drop_day,2005-02-02,9,7,9,0,0,7,0,7,0,7,7,2
+shifted,first,given,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,first,given,all,drop_day,2005-02-03,5,4,5,0,0,5,0,5,0,5,5,0
+shifted,first,given,all,day,2005-02-07,3,2,3,0,0,3,0,3,0,3,3,0
+shifted,first,given,all,drop_day,2005-02-07,7,6,7,0,0,5,0,5,0,5,5,2
+shifted,first,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,given,all,drop_day,2005-02-17,9,7,9,0,0,7,0,7,0,7,7,2
+shifted,first,given,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,given,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,first,given,all,names,5560 5727,4,3,4,0,0,4,0,4,0,4,4,0
+shifted,first,joint,all,all,,10,8,6,4,0,5,0,5,0,5,5,5
+shifted,first,joint,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,joint,all,drop_day,2005-02-02,9,7,5,4,0,4,0,4,0,4,4,5
+shifted,first,joint,all,day,2005-02-03,5,4,2,3,0,1,0,1,0,1,1,4
+shifted,first,joint,all,drop_day,2005-02-03,5,4,4,1,0,4,0,4,0,4,4,1
+shifted,first,joint,all,day,2005-02-07,3,2,2,1,0,2,0,2,0,2,2,1
+shifted,first,joint,all,drop_day,2005-02-07,7,6,4,3,0,3,0,3,0,3,3,4
+shifted,first,joint,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,joint,all,drop_day,2005-02-17,9,7,5,4,0,4,0,4,0,4,4,5
+shifted,first,joint,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,joint,all,names,5560 5561,5,4,3,2,0,2,0,2,0,2,2,3
+shifted,first,joint,all,names,5560 5727,4,3,2,2,0,2,0,2,0,2,2,2
+shifted,first,level,all,all,,10,8,7,0,3,7,0,7,2,5,7,3
+shifted,first,level,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,level,all,drop_day,2005-02-02,9,7,6,0,3,6,0,6,2,4,6,3
+shifted,first,level,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,first,level,all,drop_day,2005-02-03,5,4,2,0,3,4,0,4,2,2,4,1
+shifted,first,level,all,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,2,1
+shifted,first,level,all,drop_day,2005-02-07,7,6,7,0,0,5,0,5,0,5,5,2
+shifted,first,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,level,all,drop_day,2005-02-17,9,7,6,0,3,6,0,6,2,4,6,3
+shifted,first,level,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,first,level,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,first,level,all,names,5560 5727,4,3,1,0,3,3,0,3,2,1,3,1
+shifted,second,given,all,all,,10,8,10,0,0,6,0,6,0,6,6,4
+shifted,second,given,all,day,2005-02-02,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,second,given,all,drop_day,2005-02-02,9,7,9,0,0,6,0,6,0,6,6,3
+shifted,second,given,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,second,given,all,drop_day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,second,given,all,day,2005-02-07,3,2,3,0,0,2,0,2,0,2,2,1
+shifted,second,given,all,drop_day,2005-02-07,7,6,7,0,0,4,0,4,0,4,4,3
+shifted,second,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,second,given,all,drop_day,2005-02-17,9,7,9,0,0,5,0,5,0,5,5,4
+shifted,second,given,all,names,5130 5561,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,second,given,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,second,given,all,names,5560 5727,4,3,4,0,0,3,0,3,0,3,3,1
+shifted,second,joint,all,all,,10,8,4,5,1,2,0,2,0,2,2,8
+shifted,second,joint,all,day,2005-02-02,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,second,joint,all,drop_day,2005-02-02,9,7,3,5,1,2,0,2,0,2,2,7
+shifted,second,joint,all,day,2005-02-03,5,4,2,3,0,1,0,1,0,1,1,4
+shifted,second,joint,all,drop_day,2005-02-03,5,4,2,2,1,1,0,1,0,1,1,4
+shifted,second,joint,all,day,2005-02-07,3,2,0,2,1,0,0,0,0,0,0,3
+shifted,second,joint,all,drop_day,2005-02-07,7,6,4,3,0,2,0,2,0,2,2,5
+shifted,second,joint,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,second,joint,all,drop_day,2005-02-17,9,7,3,5,1,1,0,1,0,1,1,8
+shifted,second,joint,all,names,5130 5561,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,second,joint,all,names,5560 5561,5,4,3,2,0,2,0,2,0,2,2,3
+shifted,second,joint,all,names,5560 5727,4,3,0,3,1,0,0,0,0,0,0,4
+shifted,second,level,all,all,,10,8,7,0,3,5,0,5,1,4,5,5
+shifted,second,level,all,day,2005-02-02,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,second,level,all,drop_day,2005-02-02,9,7,6,0,3,5,0,5,1,4,5,4
+shifted,second,level,all,day,2005-02-03,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,second,level,all,drop_day,2005-02-03,5,4,2,0,3,2,0,2,1,1,2,3
+shifted,second,level,all,day,2005-02-07,3,2,0,0,3,1,0,1,1,0,1,2
+shifted,second,level,all,drop_day,2005-02-07,7,6,7,0,0,4,0,4,0,4,4,3
+shifted,second,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,second,level,all,drop_day,2005-02-17,9,7,6,0,3,4,0,4,1,3,4,5
+shifted,second,level,all,names,5130 5561,1,1,1,0,0,0,0,0,0,0,0,1
+shifted,second,level,all,names,5560 5561,5,4,5,0,0,3,0,3,0,3,3,2
+shifted,second,level,all,names,5560 5727,4,3,1,0,3,2,0,2,1,1,2,2
+shifted,single,given,all,all,,20,8,20,0,0,14,0,14,0,14,14,6
+shifted,single,given,all,day,2005-02-02,2,1,2,0,0,1,0,1,0,1,1,1
+shifted,single,given,all,drop_day,2005-02-02,18,7,18,0,0,13,0,13,0,13,13,5
+shifted,single,given,all,day,2005-02-03,10,4,10,0,0,6,0,6,0,6,6,4
+shifted,single,given,all,drop_day,2005-02-03,10,4,10,0,0,8,0,8,0,8,8,2
+shifted,single,given,all,day,2005-02-07,6,2,6,0,0,5,0,5,0,5,5,1
+shifted,single,given,all,drop_day,2005-02-07,14,6,14,0,0,9,0,9,0,9,9,5
+shifted,single,given,all,day,2005-02-17,2,1,2,0,0,2,0,2,0,2,2,0
+shifted,single,given,all,drop_day,2005-02-17,18,7,18,0,0,12,0,12,0,12,12,6
+shifted,single,given,all,names,5130 5561,2,1,2,0,0,1,0,1,0,1,1,1
+shifted,single,given,all,names,5560 5561,10,4,10,0,0,6,0,6,0,6,6,4
+shifted,single,given,all,names,5560 5727,8,3,8,0,0,7,0,7,0,7,7,1
+shifted,single,joint,all,all,,20,8,10,9,1,7,0,7,0,7,7,13
+shifted,single,joint,all,day,2005-02-02,2,1,2,0,0,1,0,1,0,1,1,1
+shifted,single,joint,all,drop_day,2005-02-02,18,7,8,9,1,6,0,6,0,6,6,12
+shifted,single,joint,all,day,2005-02-03,10,4,4,6,0,2,0,2,0,2,2,8
+shifted,single,joint,all,drop_day,2005-02-03,10,4,6,3,1,5,0,5,0,5,5,5
+shifted,single,joint,all,day,2005-02-07,6,2,2,3,1,2,0,2,0,2,2,4
+shifted,single,joint,all,drop_day,2005-02-07,14,6,8,6,0,5,0,5,0,5,5,9
+shifted,single,joint,all,day,2005-02-17,2,1,2,0,0,2,0,2,0,2,2,0
+shifted,single,joint,all,drop_day,2005-02-17,18,7,8,9,1,5,0,5,0,5,5,13
+shifted,single,joint,all,names,5130 5561,2,1,2,0,0,1,0,1,0,1,1,1
+shifted,single,joint,all,names,5560 5561,10,4,6,4,0,4,0,4,0,4,4,6
+shifted,single,joint,all,names,5560 5727,8,3,2,5,1,2,0,2,0,2,2,6
+shifted,single,level,all,all,,20,8,14,0,6,12,0,12,3,9,12,8
+shifted,single,level,all,day,2005-02-02,2,1,2,0,0,1,0,1,0,1,1,1
+shifted,single,level,all,drop_day,2005-02-02,18,7,12,0,6,11,0,11,3,8,11,7
+shifted,single,level,all,day,2005-02-03,10,4,10,0,0,6,0,6,0,6,6,4
+shifted,single,level,all,drop_day,2005-02-03,10,4,4,0,6,6,0,6,3,3,6,4
+shifted,single,level,all,day,2005-02-07,6,2,0,0,6,3,0,3,3,0,3,3
+shifted,single,level,all,drop_day,2005-02-07,14,6,14,0,0,9,0,9,0,9,9,5
+shifted,single,level,all,day,2005-02-17,2,1,2,0,0,2,0,2,0,2,2,0
+shifted,single,level,all,drop_day,2005-02-17,18,7,12,0,6,10,0,10,3,7,10,8
+shifted,single,level,all,names,5130 5561,2,1,2,0,0,1,0,1,0,1,1,1
+shifted,single,level,all,names,5560 5561,10,4,10,0,0,6,0,6,0,6,6,4
+shifted,single,level,all,names,5560 5727,8,3,2,0,6,5,0,5,3,2,5,3
+shifted,both,given,all,all,,10,8,10,0,0,7,0,7,0,7,7,3
+shifted,both,given,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,both,given,all,drop_day,2005-02-02,9,7,9,0,0,6,0,6,0,6,6,3
+shifted,both,given,all,day,2005-02-03,5,4,5,0,0,2,0,2,0,2,2,3
+shifted,both,given,all,drop_day,2005-02-03,5,4,5,0,0,5,0,5,0,5,5,0
+shifted,both,given,all,day,2005-02-07,3,2,3,0,0,3,0,3,0,3,3,0
+shifted,both,given,all,drop_day,2005-02-07,7,6,7,0,0,4,0,4,0,4,4,3
+shifted,both,given,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,both,given,all,drop_day,2005-02-17,9,7,9,0,0,6,0,6,0,6,6,3
+shifted,both,given,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,both,given,all,names,5560 5561,5,4,5,0,0,2,0,2,0,2,2,3
+shifted,both,given,all,names,5560 5727,4,3,4,0,0,4,0,4,0,4,4,0
+shifted,both,joint,all,all,,10,8,4,5,1,3,0,3,0,3,3,7
+shifted,both,joint,all,day,2005-02-02,1,1,0,1,0,0,0,0,0,0,0,1
+shifted,both,joint,all,drop_day,2005-02-02,9,7,4,4,1,3,0,3,0,3,3,6
+shifted,both,joint,all,day,2005-02-03,5,4,2,2,1,1,0,1,0,1,1,4
+shifted,both,joint,all,drop_day,2005-02-03,5,4,2,3,0,2,0,2,0,2,2,3
+shifted,both,joint,all,day,2005-02-07,3,2,1,2,0,1,0,1,0,1,1,2
+shifted,both,joint,all,drop_day,2005-02-07,7,6,3,3,1,2,0,2,0,2,2,5
+shifted,both,joint,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,both,joint,all,drop_day,2005-02-17,9,7,3,5,1,2,0,2,0,2,2,7
+shifted,both,joint,all,names,5130 5561,1,1,0,1,0,0,0,0,0,0,0,1
+shifted,both,joint,all,names,5560 5561,5,4,3,1,1,2,0,2,0,2,2,3
+shifted,both,joint,all,names,5560 5727,4,3,1,3,0,1,0,1,0,1,1,3
+shifted,both,level,all,all,,10,8,7,0,3,6,0,6,2,4,6,4
+shifted,both,level,all,day,2005-02-02,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,both,level,all,drop_day,2005-02-02,9,7,6,0,3,5,0,5,2,3,5,4
+shifted,both,level,all,day,2005-02-03,5,4,5,0,0,2,0,2,0,2,2,3
+shifted,both,level,all,drop_day,2005-02-03,5,4,2,0,3,4,0,4,2,2,4,1
+shifted,both,level,all,day,2005-02-07,3,2,0,0,3,2,0,2,2,0,2,1
+shifted,both,level,all,drop_day,2005-02-07,7,6,7,0,0,4,0,4,0,4,4,3
+shifted,both,level,all,day,2005-02-17,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,both,level,all,drop_day,2005-02-17,9,7,6,0,3,5,0,5,2,3,5,4
+shifted,both,level,all,names,5130 5561,1,1,1,0,0,1,0,1,0,1,1,0
+shifted,both,level,all,names,5560 5561,5,4,5,0,0,2,0,2,0,2,2,3
+shifted,both,level,all,names,5560 5727,4,3,1,0,3,3,0,3,2,1,3,1

@@ -1,0 +1,20 @@
+1. Structure
+   S01: 3840 rows, 219 files, several conversations in {'sw061b002': 3, 'sw061b003': 31, 'sw061b004': 3, 'sw100b003': 3}
+   S19A: 3933 rows, 233 files, several conversations in {'sw061b00': 37}
+   S01, other whales: 2182 steps from a number to its next coda, 62 cross a conversation, 60 of them on 2 March, 36 are 60 s or shorter; 8 rows matched by time are over 2 ms off
+
+2. T-129: codas that start inside another whale's coda. Effect = ratio - 1
+   number in a file, chance over the file (published): 663 against 374.87, ratio 1.769 (one date out 1.40 to 1.83), effect left 100%
+   number in a conversation, chance over the file (the study): 663 against 399.46, ratio 1.660 (one date out 1.40 to 1.71), effect left 86%
+   number in a conversation, chance over the conversation: 663 against 495.55, ratio 1.338 (one date out 1.30 to 1.40), effect left 44%
+   40 sets of wrong cuts, chance over the file: ratio 1.660 to 1.670, middle 1.664
+   40 sets of wrong cuts, chance over the piece: ratio 1.384 to 1.484, middle 1.429
+
+3. T-1752: pairs of steps of two voices that share more than half of the shorter one
+   as published: 3164 pairs
+   others cut: 1897 pairs
+   everybody cut: 1590 pairs
+
+4. T-765, idle time: which whale silent now, heard in the last 10 s, calls next
+   number in a file: 1474 cases on 14 dates, idle longer 0.6335, called last 0.3139
+   number in a conversation: 1479 cases on 14 dates, idle longer 0.6328, called last 0.3141

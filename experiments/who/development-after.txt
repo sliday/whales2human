@@ -1,0 +1,12 @@
+2022
+  as planned                                     its own +0.69 (+0.44 to +0.87), another's +0.01 (-0.14 to +0.22)  180 whales, 20 weeks
+  every day once                                 its own +0.64 (+0.41 to +0.84), another's +0.08 (-0.08 to +0.26)  180 whales, 20 weeks
+  12 to 48 minutes earlier                       its own +0.75 (+0.57 to +0.90), another's +0.08 (-0.08 to +0.23)  119 whales, 18 weeks
+  0.8 to 3 hours earlier                         its own +0.47 (+0.17 to +0.73), another's +0.14 (-0.08 to +0.40)  144 whales, 19 weeks
+  the own past within 20 degrees only            its own +0.75 (+0.53 to +0.96), another's -0.05 (-0.18 to +0.14)  151 whales, 19 weeks
+  mean gap to its own earlier pace 0.157, to another's 0.220, difference -0.06 (-0.13 to -0.01)
+  spacing clear from 8                           its own +0.67 (+0.44 to +0.82), another's +0.06 (-0.10 to +0.27)  212 whales, 24 weeks
+  spacing clear from 20                          its own +0.85 (+0.58 to +1.10), another's -0.12 (-0.28 to +0.09)  121 whales, 15 weeks
+  three times the next peak                      its own +0.58 (+0.29 to +0.85), another's +0.11 (-0.06 to +0.31)  128 whales, 16 weeks
+  one whale below 0.05 ms                        its own +0.66 (+0.33 to +0.92), another's +0.09 (-0.10 to +0.34)  143 whales, 20 weeks
+  two whales from 0.5 ms                         its own +0.64 (+0.46 to +0.77), another's -0.01 (-0.18 to +0.22)  125 whales, 19 weeks

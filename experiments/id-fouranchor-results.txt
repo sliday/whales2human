@@ -1,0 +1,27 @@
+ms method raw final agree wrong short_wrong focus_agree focus_wrong
+500 length 19 19 19 0 0 7 0
+500 full 14 14 14 0 0 7 0
+500 unique 63 46 1 45 0 0 0
+500 strict 0 0 0 0 0 0 0
+length/full agreements Counter({(True, True): 13, (False, False): 8, (True, False): 6, (False, True): 1})
+focus 296 47 114 0|5561|5720|5722 32
+focus 297 43 111 0|5561|5720|5722 36
+focus 300 18 116 5722 18
+focus 301 23 130 5561|5722 22
+focus 353 12 193 0|5722 10
+focus 354 29 120 0|5561|5722 25
+focus 358 2 122 5722 2
+all seven, alternatives, other id, same id 174 29 145
+470 length 19 19 19 0 0 7 0
+470 full 0 0 0 0 0 0 0
+470 unique 8 8 0 8 1 0 0
+470 strict 0 0 0 0 0 0 0
+530 length 19 19 19 0 0 7 0
+530 full 0 0 0 0 0 0 0
+530 unique 13 11 0 11 0 0 0
+530 strict 0 0 0 0 0 0 0
+0 length 11 11 0 11 4 0 0
+0 full 2 2 0 2 2 0 0
+0 unique 62 47 0 47 1 0 0
+0 strict 0 0 0 0 0 0 0
+alternative IDN Counter({'5722': 145, '0': 20, '5561': 6, '5720': 3})

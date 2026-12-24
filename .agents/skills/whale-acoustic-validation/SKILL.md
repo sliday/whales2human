@@ -20,4 +20,4 @@ For [W03](../../../discoveries/paired-starts.md), the indirect route via B canno
 
 ## Keep the forecast auditable
 
-Freeze features and provisional assignments at decision time. Change all later marks and verify unchanged decisions. Report later exclusions separately by cue class. Inspect B's movement before the first arrival and at decision time. Test clock extremes, pre-cue outcomes and shifts within comparable bouts. Report how many decisions change, which examples reverse and which assumptions are still unverified.
+Freeze features and provisional assignments at decision time. Change all later marks and verify unchanged decisions. Then add the predicted event exactly at the cutoff: its own history must not change ([helper](../../../tools/cutoff-check.md)). Report later exclusions separately by cue class. Inspect B's movement before the first arrival and at decision time. Test clock extremes, pre-cue outcomes and shifts within comparable bouts. Report how many decisions change, which examples reverse and which assumptions are still unverified.

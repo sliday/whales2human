@@ -1,0 +1,56 @@
+LOST AND FOUND within a recording, no vote
+  under 6 degrees, silent for a minute or more     72 pairs on 66 dates: one spacing 55, two whales 7, neither 10; two whales 11% of the judged
+    entrance                                       41 pairs on 39 dates: one spacing 29, two whales 5, neither 7; two whales 15% of the judged
+    inside the Gulf                                31 pairs on 27 dates: one spacing 26, two whales 2, neither 3; two whales 7% of the judged
+    under 3 degrees                                55 pairs on 52 dates: one spacing 45, two whales 3, neither 7; two whales 6% of the judged
+  under 6 degrees, silent for 30 s or less         8 pairs on 8 dates: one spacing 3, two whales 4, neither 1; two whales 57% of the judged
+  6 to 25 degrees, mostly other whales             24 pairs on 21 dates: one spacing 0, two whales 13, neither 11; two whales 100% of the judged
+  under 6 degrees, but 1 to 3 days before          2977 pairs on 268 dates: one spacing 574, two whales 1643, neither 760; two whales 74% of the judged
+MAIN entrance, three seasons, dates
+  pairs 510 anchored, 1005 unanchored | close: anchored 17.5% (12.0% to 22.2%), unanchored 24.3% (20.6% to 28.1%), far 15.8%, one whale 84.3%
+  share of the unanchored that may be the whale itself: at least 10.2% (2.6% to 18.4%), at most 12.4% (7.0% to 18.2%) | slopes: anchored +0.37 (+0.14 to +0.57), unanchored +0.25 (+0.11 to +0.37), all +0.30 (+0.15 to +0.43)
+  slope this makes: E_lo +0.10 (+0.03 to +0.17), E_hi +0.12 (+0.07 to +0.17)
+  D = unanchored less anchored -0.12 (-0.33 to +0.09), labels dealt anew within dates p 0.7351
+  VERDICT undecided
+without the date with most anchored pairs
+  pairs 402 anchored, 976 unanchored | close: anchored 16.2% (10.9% to 22.1%), unanchored 24.4% (20.6% to 28.4%), far 15.8%, one whale 84.3%
+  share of the unanchored that may be the whale itself: at least 12.1% (3.3% to 19.9%), at most 12.5% (7.0% to 18.5%) | slopes: anchored +0.37 (+0.13 to +0.58), unanchored +0.24 (+0.11 to +0.37), all +0.29 (+0.14 to +0.42)
+  slope this makes: E_lo +0.11 (+0.03 to +0.18), E_hi +0.12 (+0.07 to +0.17)
+  D = unanchored less anchored -0.13 (-0.34 to +0.09), labels dealt anew within dates p 0.8045
+  VERDICT undecided
+whole weeks
+  pairs 510 anchored, 1005 unanchored | close: anchored 17.5% (13.0% to 21.1%), unanchored 24.3% (19.7% to 28.7%), far 15.8%, one whale 84.3%
+  share of the unanchored that may be the whale itself: at least 10.2% (2.5% to 17.4%), at most 12.4% (6.0% to 18.3%) | slopes: anchored +0.37 (+0.14 to +0.58), unanchored +0.25 (+0.11 to +0.38), all +0.30 (+0.15 to +0.44)
+close is 6 degrees
+  pairs 510 anchored, 1005 unanchored | close: anchored 6.5% (4.1% to 9.7%), unanchored 13.1% (10.7% to 15.9%), far 8.3%, one whale 56.3%
+  share of the unanchored that may be the whale itself: at least 13.4% (5.8% to 20.3%), at most 10.1% (4.7% to 16.7%) | slopes: anchored +0.37 (+0.14 to +0.57), unanchored +0.25 (+0.11 to +0.37), all +0.30 (+0.15 to +0.43)
+close is 25 degrees
+  pairs 510 anchored, 1005 unanchored | close: anchored 38.0% (28.2% to 45.5%), unanchored 46.2% (41.5% to 50.9%), far 30.7%, one whale 102.7%
+  share of the unanchored that may be the whale itself: at least 12.6% (0.0% to 26.2%), at most 21.5% (14.8% to 29.2%) | slopes: anchored +0.37 (+0.14 to +0.57), unanchored +0.25 (+0.11 to +0.37), all +0.30 (+0.15 to +0.43)
+only where an anchor was possible
+  pairs 510 anchored, 555 unanchored | close: anchored 17.5% (12.0% to 22.2%), unanchored 22.2% (17.4% to 26.9%), far 15.8%, one whale 84.3%
+  share of the unanchored that may be the whale itself: at least 7.1% (0.0% to 16.3%), at most 9.3% (2.4% to 16.7%) | slopes: anchored +0.37 (+0.14 to +0.57), unanchored +0.27 (+0.12 to +0.41), all +0.33 (+0.17 to +0.47)
+one pair for each whale, the nearest in time
+  pairs 256 anchored, 580 unanchored | close: anchored 18.8% (12.9% to 24.9%), unanchored 26.6% (22.4% to 30.8%), far 15.8%, one whale 84.3%
+  share of the unanchored that may be the whale itself: at least 11.9% (1.5% to 21.0%), at most 15.7% (9.2% to 22.8%) | slopes: anchored +0.33 (+0.09 to +0.53), unanchored +0.20 (+0.06 to +0.33), all +0.25 (+0.10 to +0.38)
+anchor track 12 degrees or more from its partner
+  pairs 416 anchored, 1099 unanchored | close: anchored 11.5% (5.1% to 16.7%), unanchored 25.9% (22.3% to 29.8%), far 15.8%, one whale 84.3%
+  share of the unanchored that may be the whale itself: at least 19.8% (11.9% to 28.7%), at most 14.8% (9.5% to 20.5%) | slopes: anchored +0.30 (+0.05 to +0.53), unanchored +0.28 (+0.15 to +0.40), all +0.30 (+0.15 to +0.43)
+two whales are 0.5 ms apart
+  pairs 282 anchored, 763 unanchored | close: anchored 16.3% (10.6% to 22.6%), unanchored 21.5% (17.6% to 25.6%), far 15.2%, one whale 84.6%
+  share of the unanchored that may be the whale itself: at least 7.6% (0.0% to 16.3%), at most 9.1% (3.5% to 15.3%) | slopes: anchored +0.33 (+0.10 to +0.57), unanchored +0.22 (+0.07 to +0.37), all +0.27 (+0.12 to +0.43)
+12 to 48 minutes
+  pairs 304 anchored, 540 unanchored | close: anchored 18.4% (12.1% to 23.9%), unanchored 27.2% (22.8% to 31.8%), far 15.8%, one whale 92.8%
+  share of the unanchored that may be the whale itself: at least 11.8% (3.0% to 20.7%), at most 14.8% (8.8% to 21.1%) | slopes: anchored +0.33 (+0.10 to +0.54), unanchored +0.18 (+0.05 to +0.32), all +0.25 (+0.11 to +0.38)
+0.8 to 3 hours
+  pairs 426 anchored, 1257 unanchored | close: anchored 14.8% (9.7% to 19.1%), unanchored 20.2% (16.2% to 24.4%), far 15.8%, one whale 55.8%
+  share of the unanchored that may be the whale itself: at least 13.2% (1.5% to 26.6%), at most 11.0% (1.5% to 21.1%) | slopes: anchored +0.30 (+0.10 to +0.48), unanchored +0.29 (+0.16 to +0.41), all +0.30 (+0.15 to +0.43)
+test seasons only, 2023 to 2025
+  pairs 164 anchored, 621 unanchored | close: anchored 21.3% (13.9% to 29.9%), unanchored 29.0% (24.6% to 33.9%), far 17.5%, one whale 104.2%
+  share of the unanchored that may be the whale itself: at least 9.2% (0.0% to 18.8%), at most 13.2% (7.9% to 20.0%) | slopes: anchored +0.29 (-0.18 to +0.71), unanchored +0.23 (+0.05 to +0.38), all +0.25 (+0.04 to +0.44)
+inside the Gulf, six recorders
+  pairs 493 anchored, 274 unanchored | close: anchored 14.2% (9.5% to 28.6%), unanchored 30.7% (20.4% to 45.7%), far 11.9%, one whale 118.8%
+  share of the unanchored that may be the whale itself: at least 15.7% (4.2% to 29.4%), at most 17.5% (7.0% to 32.0%) | slopes: anchored +0.02 (-0.45 to +0.36), unanchored -0.13 (-0.38 to +0.13), all -0.08 (-0.34 to +0.17)
+inside the Gulf, three more
+  pairs 496 anchored, 365 unanchored | close: anchored 21.6% (15.9% to 30.3%), unanchored 26.0% (17.7% to 39.0%), far 11.5%, one whale 135.0%
+  share of the unanchored that may be the whale itself: at least 3.9% (0.0% to 19.4%), at most 11.8% (4.0% to 30.0%) | slopes: anchored +0.02 (-0.17 to +0.16), unanchored +0.06 (-0.14 to +0.26), all +0.08 (-0.07 to +0.23)

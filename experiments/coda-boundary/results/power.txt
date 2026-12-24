@@ -1,0 +1,6 @@
+development non-wearer calls 1507 {'1 incomplete or out of range': 77, '2 no predecessor': 265, '4 B active': 399, '5 other start': 113, '6 no unique recent B': 454, '7 early': 9, '7 no target in 5 s': 22, '7 tie': 1, '8 disputed': 1, '9 release': 3, 'kept': 163}
+later non-wearer calls 381 {'1 incomplete or out of range': 13, '2 no predecessor': 74, '4 B active': 94, '5 other start': 14, '6 no unique recent B': 140, '7 early': 2, '7 no target in 5 s': 5, '8 disputed': 2, 'kept': 37}
+flagged on development with the all-development table: 18 of 163
+planted lift 0.0: reached 2% gain with positive slope in 5/200 tries
+planted lift 0.2: reached 2% gain with positive slope in 40/200 tries
+planted lift 0.4: reached 2% gain with positive slope in 105/200 tries

@@ -1,0 +1,27 @@
+rows complete >=4 tags dates tag-pairs 3933 3919 3863 23 14 10
+exclusions Counter()
+panel 62 62
+Counter({('5720', 'sw106a', 'agree', 'single_view', False): 28, ('5719', 'sw106b', 'agree', 'single_view', False): 19, ('5719', None, 'absent', 'single_view', False): 15})
+Counter({('5719', '1+1+3', 'single_view'): 24, ('5720', '5R1', 'single_view'): 12, ('5720', '1+1+3', 'single_view'): 9, ('5719', '5R1', 'single_view'): 7, ('5720', '9I', 'single_view'): 4, ('5720', '10I', 'single_view'): 2, ('5719', '6I', 'single_view'): 2, ('5720', '8I', 'single_view'): 1, ('5719', '8I', 'single_view'): 1})
+panel 333 333
+Counter({('5586', 'sw061b', 'agree', 'single_view', False): 333})
+Counter({('5586', '1+1+3', 'single_view'): 270, ('5586', '5R1', 'single_view'): 40, ('5586', '6I', 'single_view'): 11, ('5586', '8D', 'single_view'): 4, ('5586', '9I', 'single_view'): 2, ('5586', '10R', 'single_view'): 2, ('5586', '7D2', 'single_view'): 2, ('5586', '8I', 'single_view'): 1, ('5586', '10I', 'single_view'): 1})
+test clusters Counter({('sw061b', 24): 26, ('sw061b', 28): 26, ('sw061b', 19): 24, ('sw061b', 9): 20, ('sw061b', 20): 19, ('sw061b', 3): 18, ('sw061b', 4): 18, ('sw061b', 1): 17, ('sw061b', 14): 16, ('sw061b', 11): 15, ('sw061b', 33): 13, ('sw061b', 22): 12, ('sw061b', 6): 11, ('sw061b', 18): 11, ('sw061b', 5): 10, ('sw061b', 32): 9, ('sw061b', 12): 8, ('sw061b', 30): 8, ('sw061b', 25): 6, ('sw061b', 29): 6, ('sw061b', 31): 6, ('sw061b', 7): 4, ('sw061b', 16): 4, ('sw061b', 26): 4, ('sw061b', 15): 3, ('sw061b', 17): 3, ('sw061b', 21): 3, ('sw061b', 23): 3, ('sw061b', 2): 2, ('sw061b', 8): 2, ('sw061b', 10): 2, ('sw061b', 13): 2, ('sw061b', 27): 2})
+dual pairs []
+full 0 {'calls': 333, 'offers': 138, 'offer5719': 36, 'offer5720': 102}
+dual 0 {'calls': 333, 'offers': 138, 'offer5719': 36, 'offer5720': 102}
+linked 0 {'calls': 333, 'offers': 138, 'offer5719': 36, 'offer5720': 102}
+wide 0 {'calls': 333, 'offers': 138, 'offer5719': 36, 'offer5720': 102}
+metadata 15 {'calls': 333, 'offers': 148, 'withdrawn': 5, 'added': 15, 'offer5719': 38, 'offer5720': 110}
+union 15 {'calls': 333, 'offers': 148, 'withdrawn': 5, 'added': 15, 'offer5719': 38, 'offer5720': 110}
+raw pair sw106a sw106b 105 68 0 0 0
+possible Counter()
+supported Counter()
+2014-106 Counter({('sw106a', '1.0', '1'): 50, ('sw106a', '0.0', '2'): 41, ('sw106b', '1.0', '1'): 35, ('sw106b', '0.0', '2'): 26, ('sw106a', '0.0', '3'): 10, ('sw106b', '0.0', '3'): 7, ('sw106a', '0.0', '4'): 4})
+2015-061 Counter({('sw061b', '0.0', '2'): 603, ('sw061b', '1.0', '1'): 407, ('sw061b', '0.0', '3'): 202, ('sw061b', '0.0', '4'): 46, ('sw061b', '0.0', '5'): 9, ('sw061b', '0.0', '6'): 2, ('sw061b', '0.0', '9'): 1})
+full clusters with offers, equal-cluster, omission range 25 0.362141959295773 0.3474172288570992 0.3734588955237659
+metadata clusters with offers, equal-cluster, omission range 27 0.3991264345155423 0.384255385594153 0.411599135594153
+type matches Counter({('test', False, True): 333, ('train', False, True): 47})
+sw106a ['10:50:14'] 10000.4041 31397.0402 panel excerpts Counter({'sw106a004_30827': 9, 'sw106a002_9999': 7, 'sw106a002_10120': 7, 'sw106a004_31356': 5})
+sw106b ['14:25:12'] 26934.4242 27710.5666 panel excerpts Counter({'sw106b004_27027': 5, 'sw106b004_27585': 5, 'sw106b004_27688': 5, 'sw106b004_26933': 4})
+sw061b ['11:20:26'] 126.0372 25086.9932 panel excerpts Counter({'sw061b00': 185, 'sw061b001_124': 19, 'sw061b002_14375': 19, 'sw061b001_3872': 18, 'sw061b002_11093': 16, 'sw061b001_513': 15, 'sw061b002_13766': 15, 'sw061b001_4333': 10, 'sw061b001_7223': 10, 'sw061b002_13901': 8, 'sw061b001_7071': 7, 'sw061b002_11205': 4, 'sw061b001_629': 3, 'sw061b002_11267': 2, 'sw061b002_13975': 2})

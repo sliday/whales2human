@@ -64,6 +64,7 @@ def main():
     ap.add_argument("data", type=Path)
     ap.add_argument("--plot", type=Path)
     args = ap.parse_args()
+    ca.tables(args.data, "held-out")  # stops if a listed file is missing
     review = args.data / "held-out-review"
     with (review / "key.csv").open() as f:
         key = {r["number"]: r for r in csv.DictReader(f)}

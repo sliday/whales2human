@@ -30,6 +30,7 @@ Before looking we planted changes into the Pacific data. A change of 20% from qu
 ## Limits
 
 - This is about the length of calls and the number of clicks. It does not test strandings, routes or the magnetic sense.
+- Added 24 December 2026: [T-2707](ashore-together.md) counted how close in time sperm whales come ashore on separate beaches. Within ten days it found no more bunching than in baleen whales. It did not look at storms.
 - Boats stay in port in bad weather, not in magnetic storms, so the choice of days should be fair. How often whales called is not in the catalogues.
 - Only 22 of the days were stormy, two of them in the Mediterranean. The 15 in the Pacific come from 9 of 24 expeditions, and only one day there reaches Ap 50 (it had 53). So *quiet to storm* mostly extends a slope from weaker days.
 - Ap covers the day in UTC. Pacific sites lie up to 12 hours away, so half of a local day can fall on the next one. A reader averaged over the local day and found −0.3% for length and +0.3% for clicks ([comment](https://github.com/DenisSergeevitch/whales2human/pull/1481)).

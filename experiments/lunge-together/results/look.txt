@@ -1,0 +1,16 @@
+1. 419 and 418 lunges in 71 h. Within 15 s of one of the other: 406 of 419. Lag s 5/25/50/75/95%: [-1.  1.  2.  4.  9.], behind in 321, ahead in 36
+   above 50 m: 10 of 13 in step, median lag 4 s
+   50 to 150 m: 243 of 247 in step, median lag 2 s
+   below 150 m: 153 of 159 in step, median lag 3 s
+   from 9 to 17 h: 214 of 220 in step, median lag 2 s
+   depth of the one behind minus the other at a lunge, m, 5/25/50/75/95%: [-8.  -3.2  0.6  4.4  8. ]
+2. By rolls over 60 degrees, without the marks: 351 and 409 rolls, in step within 7 s 70%, by chance 7% (most 13%)
+3. Sides in 370 common lunges with a roll over 45 degrees: the front whale rolls right in 360, the one behind right in 206, left in 164
+   sides of the one behind change in 194 runs, dealt anew 184 (least 151)
+   in order: RRRRllRRlRRllRRRlRRRRRRlRlllRRlRlRlRlRlRllRRlRRRRRlRlllllRllRlRlllRRllRRlllRRRlRlRlRRlRRlRllllllRlRlllRlRRlRRRRRlllRRlRRRlRRRRllRlllRRRRlRlRRRRllRlRllRRlRRllRRlllRRlllRlRlllRllRRllRRRRRlRRlRlRRllRRRRRRlRlllRRlRlRlRRRRRlllRlllRlRRlRRRRRlllRRRlRlRRlRRllRlRllRRRRlllllRlRlRlRllllllRRRlRRRlllRllRlRRRlRRlRRRRRRRRRlRlllRlRlRRlRRlRlRRRlRRRlllRlRRRlRlRlRllRRRRRRRRlRRRRlRlRRRll
+   depth difference: left -0.1, right +2.3
+   lag: left +3.0, right +1.0
+4. gaps between lunges of the one behind, 181, median 107 s: median error by mean gap 9.3 s
+4. gaps between lunges of the one behind, 181, median 107 s: median error by own last gap 8.6 s
+4. gaps between lunges of the one behind, 181, median 107 s: median error by gap of the partner 2.0 s
+5. dives below 30 m: 248 and 240, begun within a minute of each other 226. The one behind goes down +6 s (-4 to +14) and comes up +37 s (+28 to +66) after the other, later up in 225 of 226

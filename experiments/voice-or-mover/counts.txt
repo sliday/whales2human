@@ -1,0 +1,43 @@
+date       group   triples  silent  first calls  with a companion  cases  mirror cases
+20170806 HM2017      3939      3381        23        15        26        20
+20170823 HM2017      5817      5729         2         2         6         7
+20170824 HM2017      4810      4385        21         9        22        23
+20170825 HM2017      6954      6557        12         9        20        23
+20170903 HM2017      3017      2430        21        10        23        15
+20170905 HM2017      2513      2385         9         7        12         7
+20190623 HM2019      4710      4154        23        12        28        21
+20190624 HM2019      9170      8397        29        18        53        43
+20190625 HM2019      5226      4875        24        10        20        18
+20190626 HM2019      9000      8706        11         8        22        20
+20190627 HM2019      7551      6837        26        11        34        34
+20190628 HM2019       764       745        23         1         1         4
+20190713 HM2019     15100     13922        28        15        78        67
+20190714 HM2019     13141     12193        26        12        61        36
+20190715 HM2019     17587     16666        19        10        61        41
+20190718 HM2019      8351      8219         6         3         7        10
+20190805 L2019     20872     18110        28        21       117        82
+20190806 L2019     16974     15933        18        13        54        26
+20190807 L2019     18087     17425        14        10        46        43
+20190808 L2019     14818     13848        25        13        55        45
+20190809 L2019     10229      9372        41        18        56        39
+20190811 L2019     10726      9992        29        11        49        31
+20190812 L2019     10021      9208        21        10        43        30
+all                219377    203469       479       248       894       685
+first calls per 1,000 steps by the caller's own movement (<1, 1-2, 2-5, 5-10, >10 m): [ 2.11  1.67  2.78  5.64 12.68]
+cases with fewer than 50 silent moments of the same caller, left out: 0
+difference between call and comparison, in spreads: ten nearest moments | all silent moments
+  caller moved, last 60 s                      0.13   0.31
+  caller moved, last 20 s                      0.05   0.35
+  caller away from companion, last 60 s       -0.03  -0.10
+  companion moved, last 60 s                  -0.00  -0.02
+  companion moved, last 5 min                  0.03  -0.03
+  distance                                     0.04   0.11
+  others walking, share                        0.06   0.06
+  pull of the group's middle                   0.05   0.18
+  drift of the group's middle, last 120 s     -0.03  -0.08
+  other callers, last 120 s                    0.24   0.48
+  companion called, last 120 s                 0.09   0.17
+  time of day                                 -0.02  -0.09
+  caller moved, next 60 s                      0.22   0.94
+  caller moved, next 120 s                     0.17   0.81
+  caller away from companion, next 120 s       0.05  -0.03

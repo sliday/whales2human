@@ -1,0 +1,6 @@
+exchanges that begin with the wearer above 30 m: 54; 5R1 is the first call in 1, makes 1% of the 2306 later calls, occurs at all in 4; commonest first calls 1+1+3 25, 10i 10, 5R2 7, 3R 2
+exchanges that begin with the wearer down: 39; 5R1 is the first call in 4, makes 55% of the 831 later calls, occurs at all in 31; commonest first calls 8R 11, 9i 7, 5R1 4, 1+1+3 4
+exchanges that begin with the wearer up: 17; 5R1 is the first call in 0, makes 0% of the 414 later calls, occurs at all in 1; commonest first calls 1+1+3 13, 5R3 3, 6i 1
+exchanges that begin with the wearer level: 2; 5R1 is the first call in 0, makes 0% of the 22 later calls, occurs at all in 0; commonest first calls 1+1+3 2
+within 31 such exchanges on the way down, mean place of 5R1 (0 first, 1 last) 0.53, dealt anew 0.50, two-sided p 0.028
+exchanges in which the wearer changes its way, share of 5R1: above 30 m 4 of 197, down 15 of 187, up 1 of 374, level 5 of 236

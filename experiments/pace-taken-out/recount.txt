@@ -1,0 +1,7 @@
+pace-test-other.csv score +0.630, four taken out +0.249. s 0.70, unevenness 0.0: a fall as large in 3 of 1837 worlds
+pace-test-other.csv score +0.630, four taken out +0.249. s 0.70, unevenness 0.8: a fall as large in 2 of 1184 worlds
+pace-test-third.csv score +0.594, four taken out +0.408. s 0.65, unevenness 0.0: a fall as large in 1 of 2265 worlds
+pace-test-third.csv score +0.594, four taken out +0.408. s 0.65, unevenness 0.8: a fall as large in 0 of 1492 worlds
+pace-test-third.csv score +0.594, four taken out +0.408. s 0.00, unevenness 0.0: unrelated whales reach the score left in 0.0%
+pace-test-third.csv score +0.594, four taken out +0.408. s 0.00, unevenness 0.5: unrelated whales reach the score left in 0.4%
+pace-test-third.csv score +0.594, four taken out +0.408. s 0.00, unevenness 0.8: unrelated whales reach the score left in 2.5%

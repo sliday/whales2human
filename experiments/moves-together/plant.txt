@@ -1,0 +1,7 @@
+turn      second whale three days away or more, planted 0.00: mean +0.004, sd 0.133, 95% below +0.216, interval above 0 in 4% of 100 runs
+vertical  second whale three days away or more, planted 0.00: mean +0.003, sd 0.052, 95% below +0.086, interval above 0 in 4% of 100 runs
+turn      second whale [0.2, 1.5], planted 0.00: mean +0.007, sd 0.096, 95% below +0.160, interval above 0 in 2% of 100 runs
+vertical  second whale [0.2, 1.5], planted 0.00: mean +0.079, sd 0.044, 95% below +0.147, interval above 0 in 24% of 100 runs
+vertical  second whale three days away or more, planted 0.10: mean +0.100, sd 0.062, 95% below +0.210, interval above 0 in 37% of 100 runs
+vertical  second whale three days away or more, planted 0.15: mean +0.150, sd 0.067, 95% below +0.268, interval above 0 in 65% of 100 runs
+vertical  second whale three days away or more, planted 0.20: mean +0.199, sd 0.072, 95% below +0.324, interval above 0 in 80% of 100 runs

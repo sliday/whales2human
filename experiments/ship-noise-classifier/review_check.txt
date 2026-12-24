@@ -1,0 +1,73 @@
+# counts
+codas 1398, noise 476, quiet 922, dates 13, records 21, runs of one mark 67
+bouts 111, with both marks 11, stretches 87, next coda has the same mark 96.7%
+codas with a twin on another tag 109, twin pairs 58, same mark in 49
+dates with two or three tags 7: 706 codas, 297 of the 476 noise codas
+  clock of sw106b on 2014-04-16: no twins -> tag-on time kept
+  clock of sw114b on 2014-04-24: no twins -> tag-on time kept
+  clock of sw119b on 2014-04-29: 37 of 39 twin pairs with sw119a agree on +0 s 
+  clock of sw078b on 2015-03-19: no twins -> tag-on time kept
+  clock of sw078c on 2015-03-19: no twins -> tag-on time kept
+  clock of sw090b on 2015-03-31: 8 of 8 twin pairs with sw090a agree on +3600 s 
+  clock of sw091b on 2015-04-01: 6 of 11 twin pairs with sw091a agree on -10 s 
+  clock of sw100b on 2015-04-10: no twins -> tag-on time kept
+twin pairs at the same time on a clock set by twins 51, different marks in 6
+  2014-04-29 sw119a/sw119b, codas with a coda on the other tag within 10 s: 92, same mark 62, if the marks were unrelated 43
+  2015-03-31 sw090a/sw090b, codas with a coda on the other tag within 10 s: 30, same mark 20, if the marks were unrelated 13
+  2015-04-01 sw091a/sw091b, codas with a coda on the other tag within 10 s: 66, same mark 31, if the marks were unrelated 31
+  all three dates: 188, same mark 113 (60%), if unrelated 88
+  2014-04-29 sw119a/sw119b, codas with a coda on the other tag within 60 s: 101, same mark 62, if the marks were unrelated 46
+  2015-03-31 sw090a/sw090b, codas with a coda on the other tag within 60 s: 47, same mark 31, if the marks were unrelated 21
+  2015-04-01 sw091a/sw091b, codas with a coda on the other tag within 60 s: 74, same mark 33, if the marks were unrelated 33
+  all three dates: 222, same mark 126 (57%), if unrelated 100
+bouts on one clock per date 100, stretches 77
+# main 999 5
+planned: each record turned on its own, twins dropped only with stretches out
+  random test codas   true 71.6  moved 63.0 (58.5 to 69.6)  p 0.007
+  whole units out     true 60.1  moved 52.0 (47.0 to 58.9)  p 0.017
+# dates 999 5
+each record turned on its own, twins dropped in both
+  random test codas   true 71.6  moved 63.2 (59.1 to 69.8)  p 0.005
+  whole units out     true 62.2  moved 51.9 (47.1 to 58.6)  p 0.005
+tags of a date turned together, planned splits
+  random test codas   true 71.6  moved 63.3 (58.1 to 70.6)  p 0.015
+  whole units out     true 60.1  moved 52.9 (47.4 to 59.2)  p 0.020
+tags of a date turned together, twins dropped in both, stretches cut on the date's clock
+  random test codas   true 71.6  moved 63.0 (58.1 to 70.1)  p 0.014
+  whole units out     true 62.2  moved 52.6 (47.1 to 58.9)  p 0.005
+tags of a date turned together, second score with whole dates out
+  random test codas   true 71.6  moved 63.0 (58.0 to 69.8)  p 0.013
+  whole units out     true 63.0  moved 50.2 (44.1 to 58.1)  p 0.003
+# depth 999 5 S06_FOLDER
+like depth, cut 25 m
+  random test codas   true 71.6  moved 65.1 (60.0 to 70.8)  p 0.015
+  whole units out     true 60.1  moved 54.3 (48.9 to 60.8)  p 0.046
+like depth and speed, cuts 25 m and 0.5 m/s
+  random test codas   true 71.6  moved 68.7 (62.7 to 74.0)  p 0.133
+  whole units out     true 60.1  moved 57.0 (49.0 to 63.9)  p 0.200
+like depth and speed, cuts 25 m and 0.3 m/s
+  random test codas   true 71.6  moved 68.5 (63.2 to 73.2)  p 0.117
+  whole units out     true 60.1  moved 56.7 (49.7 to 64.0)  p 0.190
+like depth and speed, cuts 25 m and 0.7 m/s
+  random test codas   true 71.6  moved 70.1 (64.4 to 74.9)  p 0.289
+  whole units out     true 60.1  moved 58.8 (51.2 to 65.4)  p 0.361
+like depth and speed, cuts 25 m and 1.0 m/s
+  random test codas   true 71.6  moved 69.7 (64.5 to 74.0)  p 0.220
+  whole units out     true 60.1  moved 58.4 (50.7 to 65.0)  p 0.338
+like depth and speed, cuts 10 m and 0.5 m/s
+  random test codas   true 71.6  moved 68.9 (63.1 to 73.8)  p 0.150
+  whole units out     true 60.1  moved 58.0 (50.3 to 65.0)  p 0.286
+like depth and speed, cuts 50 m and 0.5 m/s
+  random test codas   true 71.6  moved 69.6 (64.5 to 74.4)  p 0.210
+  whole units out     true 60.1  moved 58.8 (51.6 to 64.9)  p 0.367
+like depth and speed, cuts 100 m and 0.5 m/s
+  random test codas   true 71.6  moved 70.4 (65.7 to 75.2)  p 0.307
+  whole units out     true 60.1  moved 59.9 (53.1 to 67.2)  p 0.482
+placebo classes of the same sizes, 100 dealings: median p 0.025 and 0.040; both at most .05 in 63; both above .05 in 13
+# false 200
+tags of a date have their own habits, 200 data sets without any reaction
+  records turned on their own (the plan): YES 3, random part alone 11, stretch part alone 6
+  tags of a date turned together: YES 4, random part alone 9, stretch part alone 8
+tags calling in the same minutes share their habits, 200 data sets without any reaction
+  records turned on their own (the plan): YES 1, random part alone 2, stretch part alone 3
+  tags of a date turned together: YES 1, random part alone 1, stretch part alone 1

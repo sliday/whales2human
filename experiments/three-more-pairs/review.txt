@@ -1,0 +1,27 @@
+1 without one case at a time (its two hunts are not compared in chance either)
+  without 14_106a hunt 2: -2.56 min, p 0.060
+  without 14_106a hunt 3: -2.06 min, p 0.118
+  without 14_114b hunt 2: -2.92 min, p 0.032
+  without 15_100a hunt 2: -3.01 min, p 0.048
+  without 15_100a hunt 3: -2.30 min, p 0.107
+  first hunts begun under 480 s after tag-on, left out by T-1229: 14_106b, 14_114b, 15_100b
+  without them: 4 cases, -2.19 min, p 0.094
+  lengths of 100a's hunts in order: [36.9, 33.3, 31.5]
+2 where the listener's end falls, minutes after the companion's, every pair of hunts begun 3 to 15 min apart
+  14_106a hunt 2 against 14_106b hunt 1: +17.6, planned case, in the row from 10 min before
+  14_106a hunt 3 against 14_106b hunt 2: +7.6, planned case, in the row from 10 min before
+  14_106b hunt 1 against 14_106a hunt 2: -17.6
+  14_106b hunt 2 against 14_106a hunt 3: -7.6, in the row from 10 min before
+  14_114a hunt 2 against 14_114b hunt 2: -17.1
+  14_114b hunt 2 against 14_114a hunt 2: +17.1, planned case, in the row from 10 min before
+  15_100a hunt 2 against 15_100b hunt 2: +13.8, planned case, in the row from 10 min before
+  15_100a hunt 3 against 15_100b hunt 3: +8.5, planned case, in the row from 10 min before
+  15_100b hunt 2 against 15_100a hunt 2: -13.8
+  15_100b hunt 3 against 15_100a hunt 3: -8.5, in the row from 10 min before
+3 depth: the companion after its last click, and at the time the listener reaches 5 m
+  14_106a hunt 2: companion 592 m deep at its last click, up 6.7 min later; listener up +15.9 min after it, companion then at 5 m
+  14_106a hunt 3: companion 558 m deep at its last click, up 5.9 min later; listener up +6.9 min after it, companion then at -0 m
+  14_114b hunt 2: companion 557 m deep at its last click, up 6.5 min later; listener up +17.0 min after it, companion then at 5 m
+  15_100a hunt 2: companion 527 m deep at its last click, up 6.8 min later; listener up +15.0 min after it, companion then at 336 m
+  15_100a hunt 3: companion 540 m deep at its last click, up 6.5 min later; listener up +9.3 min after it, companion then at 0 m
+4 the planted model: chance that none of five listeners stops within three minutes when half do: 0.031

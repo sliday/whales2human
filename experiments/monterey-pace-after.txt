@@ -1,0 +1,35 @@
+POST HOC: looked at after the score, decides nothing
+Held-out visits
+trains kept in all visits 6839 in the visits used 6763 visits before the drop 158 after 155
+decay 68 mean 0.1024 median 0.0446 larger in 39 sign test one-sided 0.1375
+  without the 1 largest: mean 0.0923 p 0.00070
+  without the 3 largest: mean 0.0739 p 0.00195
+  without the 5 largest: mean 0.0580 p 0.00805
+  without the 10 largest: mean 0.0247 p 0.10779
+  same visits: near 0.2054 day 0.1030
+near calendar months as the unit: 46 months, p 0.00005, sum above 0 in 44
+noise calendar months as the unit: 45 months, p 0.00005, sum above 0 in 39
+decay calendar months as the unit: 40 months, p 0.00055, sum above 0 in 25
+day later calendar months as the unit: 40 months, p 0.00080, sum above 0 in 29
+two days calendar months as the unit: 33 months, p 0.00330, sum above 0 in 23
+2019 near 28 closer 25 gain 0.213 decay visits 18 mean 0.103
+2020 near 31 closer 30 gain 0.234 decay visits 20 mean 0.121
+2021 near 28 closer 22 gain 0.155 decay visits 16 mean 0.026
+2022 near 27 closer 24 gain 0.181 decay visits 14 mean 0.163
+Development visits
+trains kept in all visits 8704 in the visits used 8704 visits before the drop 146 after 146
+decay 67 mean 0.1095 median 0.0524 larger in 46 sign test one-sided 0.0015
+  without the 1 largest: mean 0.0945 p 0.00015
+  without the 3 largest: mean 0.0737 p 0.00095
+  without the 5 largest: mean 0.0563 p 0.00340
+  without the 10 largest: mean 0.0308 p 0.04500
+  same visits: near 0.1609 day 0.0515
+near calendar months as the unit: 40 months, p 0.00005, sum above 0 in 40
+noise calendar months as the unit: 40 months, p 0.00005, sum above 0 in 39
+decay calendar months as the unit: 36 months, p 0.00060, sum above 0 in 23
+day later calendar months as the unit: 38 months, p 0.04695, sum above 0 in 22
+two days calendar months as the unit: 34 months, p 0.29894, sum above 0 in 24
+2015 near 11 closer 9 gain 0.106 decay visits 6 mean 0.045
+2016 near 35 closer 30 gain 0.180 decay visits 21 mean 0.086
+2017 near 34 closer 32 gain 0.192 decay visits 20 mean 0.124
+2018 near 31 closer 28 gain 0.191 decay visits 20 mean 0.139

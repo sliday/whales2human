@@ -1,0 +1,10 @@
+tags of 2014 to 2016: 72 exchanges, 14 groups, 3075 calls after the first; silence before a call 3.4 s in the median, over 10 s before 137
+   0 clicks more for each doubling: found in 2%
+   0.05 clicks more for each doubling: found in 57%
+   0.1 clicks more for each doubling: found in 98%
+   0.2 clicks more for each doubling: found in 100%
+boats of 2022 and 2023: 22 exchanges, 13 groups, 1084 calls after the first; silence before a call 2.4 s in the median, over 10 s before 26
+   0 clicks more for each doubling: found in 2%
+   0.05 clicks more for each doubling: found in 37%
+   0.1 clicks more for each doubling: found in 90%
+   0.2 clicks more for each doubling: found in 100%

@@ -1,0 +1,3 @@
+sperm whales on right -0.4 degrees a second, to the right on 1 of 23, p 0.0000
+sperm whales on left +0.4 degrees a second, to the right on 23 of 23, p 0.0000
+sperm whales on upright -0.1 degrees a second, to the right on 11 of 23, p 0.2712

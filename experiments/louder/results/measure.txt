@@ -1,0 +1,7 @@
+sw061b: codas 218, clicks stand 67 dB above the middle of the clip (lowest 25)
+        codas  measured  peak_clipped  tail_clipped
+tag                                                
+sw061b    108       108             1             0
+sw140a     39        39            23             0
+sw140b     23        23             4             0
+sw143a    117       117            85             0

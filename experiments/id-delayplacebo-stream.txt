@@ -1,0 +1,35 @@
+group observed_gain null_mean_gain q95_gain upper_tail distinct_scores distinct_vectors variable_pairs
+20190415 0.5 -0.00122 0.3 0.0024 11 243 5
+20190415 ties observed_WLT 5 0 0 null_mean_WLT 1.4316 1.4438 2.1245
+20190415 wins observed_WLT 0 0 0 null_mean_WLT 0.0 0.0 0.0
+20200620 0.0 -0.001017 0.25 0.599 11 243 5
+20200620 ties observed_WLT 2 2 1 null_mean_WLT 1.8578 1.87 1.2722
+20200620 wins observed_WLT 1 0 0 null_mean_WLT 1.0 0.0 0.0
+20200703 0.0 -0.036004 0.0 0.64 2 2 1
+20200703 ties observed_WLT 0 0 1 null_mean_WLT 0.0 0.36 0.64
+20200703 wins observed_WLT 4 0 0 null_mean_WLT 4.0 0.0 0.0
+20200704 0.0 0.0 0.0 1.0 1 1 0
+20200704 ties observed_WLT 0 0 0 null_mean_WLT 0.0 0.0 0.0
+20200704 wins observed_WLT 3 0 0 null_mean_WLT 3.0 0.0 0.0
+20190131 0.071429 0.000507 0.071429 0.3182 3 3 1
+20190131 ties observed_WLT 1 0 0 null_mean_WLT 0.3181 0.311 0.3708
+20190131 wins observed_WLT 6 0 0 null_mean_WLT 6.0 0.0 0.0
+20190410 0.105263 0.012701 0.131579 0.1251 18 8671 10
+20190410 ties observed_WLT 5 1 4 null_mean_WLT 3.753 3.2703 2.9767
+20190410 wins observed_WLT 9 0 0 null_mean_WLT 9.0 0.0 0.0
+20200616 0.214286 0.001422 0.214286 0.1184 15 2151 7
+20200616 ties observed_WLT 5 2 0 null_mean_WLT 2.1703 2.1504 2.6793
+20200616 wins observed_WLT 0 0 0 null_mean_WLT 0.0 0.0 0.0
+channelcheck 0.125 -0.00956 0.0875 0.0082 89 9428 11
+channelcheck ties observed_WLT 7 2 2 null_mean_WLT 3.2894 3.6739 4.0367
+channelcheck wins observed_WLT 8 0 0 null_mean_WLT 8.0 0.0 0.0
+omit_20190415 0.0 -0.01234 0.083333 0.4646 22 486 6
+omit_20200620 0.166667 -0.012408 0.066667 0.0018 12 486 6
+omit_20200703 0.166667 -0.000746 0.122222 0.0118 86 8982 10
+omit_20200704 0.166667 -0.012747 0.116667 0.0082 89 9428 11
+delayreplicate 0.130326 0.004877 0.100251 0.0163 205 9998 18
+delayreplicate ties observed_WLT 11 3 4 null_mean_WLT 6.2414 5.7318 6.0268
+delayreplicate wins observed_WLT 15 0 0 null_mean_WLT 15.0 0.0 0.0
+omit_20190131 0.159774 0.007061 0.142857 0.0343 198 9998 17
+omit_20190410 0.142857 0.000964 0.142857 0.0601 15 5033 8
+omit_20200616 0.088346 0.006604 0.075188 0.043 51 9541 11

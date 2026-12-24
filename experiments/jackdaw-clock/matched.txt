@@ -1,0 +1,12 @@
+correlation less roost, cloud and rain: first with first, largest with largest, first with slope before largest (plan)
+M1 authors' slopes   -0.59 -0.57 -0.50
+   my hour slopes   -0.62 -0.53 -0.62
+M2 planted calling, 400 sets a row: size | the three correlations | same-clock effect | yes no undecided, limit 0.9 | the same, limit 1.15 | p at or under .05
+    3.3 | -0.50 -0.36 -0.49 | 0.91 |  57   3  40 |  57   9  34 |  57
+    4.0 | -0.56 -0.41 -0.56 | 1.11 |  68   2  30 |  68   6  26 |  68
+    4.5 | -0.60 -0.43 -0.60 | 1.21 |  77   0  23 |  77   5  18 |  77
+M3 twice as many mornings (each morning used twice with new sound), 200 sets a row
+   60 mornings, 12 roosts          3.3 | -0.48 -0.35 -0.48 | 0.90 |  84   4  12 |  84  12   4 |  84
+   60 mornings, 12 roosts          4.0 | -0.54 -0.39 -0.53 | 1.02 |  92   1   7 |  92   6   2 |  92
+   60 mornings, the same 6 roosts  3.3 | -0.47 -0.32 -0.47 | 0.82 |  86   5   8 |  86  12   1 |  86
+   60 mornings, the same 6 roosts  4.0 | -0.53 -0.37 -0.53 | 1.02 |  94   2   4 |  94   6   0 |  94

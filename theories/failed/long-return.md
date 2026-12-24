@@ -165,6 +165,12 @@ Binary floating point originally put it above the boundary (sound 18/20,
 speed 20/20 in that subset). Exact decimals give 17/19 and 19/19. No
 forecast, primary count or other audit assignment changed.
 
+**Close movement votes.** The [#1696 reanalysis](../../experiments/stay-close-vote.md)
+scores forecasts when the earlier movement neighbors voted 3–2. The tempo
+update raised Brier loss from 0.074380 for an equally strong confidence-only
+update to 0.169587 on the three qualifying excursions. Fast openings and
+returns each appear on one date, below the planned floor.
+
 **Decision.** Retire this fixed accuracy prediction. The probability
 gain depends on the comparison. Seek new paired tags where independently
 identified callers produce both tempos at similar listener speeds and

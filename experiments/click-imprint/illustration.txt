@@ -1,0 +1,177 @@
+W02, S19A and ID 2100 [(2067, '7007')]
+W02, S19A and ID 2152 [(2118, '7059')]
+matches, double, named IDs, matched names, double among names 334 51 172 45 15
+8456 8546 double, max gap error ms 0 1.225
+8471 8566 double, max gap error ms 6 0.4416
+8530 8624 double, max gap error ms 3 0.15
+8516 8610 double, max gap error ms 17 0.15
+sw14_119a blocks, away from pressure flags 562 562
+sw14_119b blocks, away from pressure flags 399 397
+partner, named sw14_119a sw14_119b
+3d first 15 75
+A other, named, difference (rank) 0.854498 (11) -0.048672 (145) -0.903170 (288)
+reversed other, named, difference (rank) 0.301767 (72) 0.044979 (129) -0.256788 (197)
+fault screen other, named, difference (rank) 0.854498 (11) -0.057050 (146) -0.911548 (289)
+length other, named, difference (rank) 0.045398 (128) 0.174514 (95) 0.129116 (95)
+M other, named, difference (rank) -0.631489 (285) -0.633330 (228) -0.001841 (114)
+A without flagged supports 220 of 243
+A by coda [-0.3704  4.1641 -3.6728 -4.9247  2.8503 -4.0198  0.7799 -0.0409  0.5465
+ -2.0056 -1.1109 -0.2029  1.7071 -6.2731 -0.9743] positive 5 equal -0.90317
+A halves -0.74192 -1.04427
+A omit -1.26511 -0.5196 226 310
+excluded by nearby rows [8546 8550 8551]
+3d first screened 12 60
+A other, named, difference (rank) 0.858428 (18) -0.142211 (168) -1.000639 (284)
+reversed other, named, difference (rank) 0.356409 (68) 0.193612 (98) -0.162797 (177)
+fault screen other, named, difference (rank) 0.858428 (18) -0.145893 (169) -1.004320 (284)
+length other, named, difference (rank) 0.034545 (227) 0.137790 (171) 0.103245 (145)
+M other, named, difference (rank) -0.891898 (311) -0.763279 (242) 0.128619 (97)
+A without flagged supports 233 of 263
+A by coda [ 4.1641 -3.6728 -4.9247  0.7799 -0.0409  0.5465 -2.0056 -1.1109 -0.2029
+  1.7071 -6.2731 -0.9743] positive 4 equal -1.00064
+A halves -0.52465 -1.47662
+A omit -1.47016 -0.52132 222 309
+partner, named sw14_119a sw14_119b
+3d second 6 31
+A other, named, difference (rank) -1.261790 (310) -0.260292 (214) 1.001497 (57)
+reversed other, named, difference (rank) -0.694435 (264) -0.320481 (227) 0.373954 (118)
+fault screen other, named, difference (rank) -1.261790 (310) -0.219736 (206) 1.042054 (57)
+length other, named, difference (rank) 0.043585 (1) 0.125070 (37) 0.081485 (56)
+M other, named, difference (rank) 0.439130 (110) -0.344911 (114) -0.784041 (185)
+A by coda [ 1.0689  2.5886  1.7151  1.8241  0.9296 -1.5975] positive 5 equal 1.08813
+A halves 1.79086 0.26147
+A omit 0.69628 1.62526 27 89
+partner, named sw14_119a sw14_119b
+5b 3 19
+A other, named, difference (rank) 0.531672 (81) -0.342473 (227) -0.874145 (255)
+reversed other, named, difference (rank) 0.652631 (66) -0.737853 (263) -1.390483 (281)
+fault screen other, named, difference (rank) 0.531672 (81) -0.338218 (226) -0.869890 (255)
+length other, named, difference (rank) 0.064032 (31) 0.094794 (73) 0.030763 (96)
+M other, named, difference (rank) -3.141388 (320) -1.681614 (273) 1.459774 (70)
+A by coda [-1.6763  0.0448 -1.2201] positive 1 equal -0.95054
+A halves -1.67635 -0.58764
+A omit -1.41019 -0.58764 234 278
+partner, named sw14_119a sw14_119b
+TBB 24 125
+A other, named, difference (rank) 0.280589 (68) -0.145811 (208) -0.426400 (258)
+reversed other, named, difference (rank) 0.108040 (123) -0.164646 (220) -0.272686 (231)
+fault screen other, named, difference (rank) 0.280589 (68) -0.140133 (206) -0.420723 (257)
+length other, named, difference (rank) 0.047781 (58) 0.150134 (67) 0.102354 (79)
+M other, named, difference (rank) -0.747480 (312) -0.721141 (229) 0.026339 (107)
+A without flagged supports 196 of 243
+A by coda [-0.3704  4.1641 -3.6728 -4.9247  2.8503 -4.0198  0.7799 -0.0409  0.5465
+ -2.0056 -1.1109 -0.2029  1.7071 -6.2731 -0.9743  1.0689  2.5886  1.7151
+  1.8241  0.9296 -1.5975 -1.6763  0.0448 -1.2201] positive 11 equal -0.41127
+A halves -0.66727 -0.20406
+A omit -0.61767 -0.18279 207 281
+excluded by nearby rows [8546 8550 8551]
+TBB screened 21 110
+A other, named, difference (rank) 0.204472 (94) -0.210079 (225) -0.414552 (256)
+reversed other, named, difference (rank) 0.111428 (132) -0.112158 (206) -0.223586 (223)
+fault screen other, named, difference (rank) 0.204472 (94) -0.199923 (223) -0.404395 (253)
+length other, named, difference (rank) 0.042186 (88) 0.126779 (105) 0.084593 (111)
+M other, named, difference (rank) -0.905338 (317) -0.803997 (241) 0.101342 (90)
+A without flagged supports 209 of 263
+A by coda [ 4.1641 -3.6728 -4.9247  0.7799 -0.0409  0.5465 -2.0056 -1.1109 -0.2029
+  1.7071 -6.2731 -0.9743  1.0689  2.5886  1.7151  1.8241  0.9296 -1.5975
+ -1.6763  0.0448 -1.2201] positive 10 equal -0.39669
+A halves -0.47603 -0.36332
+A omit -0.63258 -0.13557 199 279
+partner, named sw14_119a sw14_119b
+double 9 50
+A other, named, difference (rank) -0.580274 (272) -0.291521 (240) 0.288753 (156)
+reversed other, named, difference (rank) -0.182550 (188) -0.479082 (269) -0.296532 (233)
+fault screen other, named, difference (rank) -0.580274 (272) -0.264759 (233) 0.315515 (151)
+length other, named, difference (rank) 0.051355 (5) 0.113565 (50) 0.062211 (70)
+M other, named, difference (rank) -0.921467 (294) -0.852858 (212) 0.068609 (110)
+A by coda [ 1.0689  2.5886  1.7151  1.8241  0.9296 -1.5975 -1.6763  0.0448 -1.2201] positive 6 equal 0.40857
+A halves 1.79918 -0.71819
+A omit 0.03321 0.54597 117 186
+partner, named sw14_119a sw14_119b
+without 8571 23 119
+A other, named, difference (rank) 0.343376 (52) -0.023977 (179) -0.367354 (245)
+reversed other, named, difference (rank) 0.093200 (122) -0.010180 (175) -0.103381 (198)
+fault screen other, named, difference (rank) 0.343376 (52) -0.019909 (178) -0.363285 (243)
+length other, named, difference (rank) 0.048405 (59) 0.154330 (68) 0.105925 (79)
+M other, named, difference (rank) -0.850945 (316) -0.668125 (226) 0.182820 (81)
+A without flagged supports 191 of 243
+A by coda [-0.3704  4.1641 -3.6728 -4.9247  2.8503 -4.0198  0.7799 -0.0409  0.5465
+ -2.0056 -1.1109 -0.2029  1.7071 -6.2731 -0.9743  1.0689  2.5886  1.7151
+  1.8241  0.9296 -1.6763  0.0448 -1.2201] positive 11 equal -0.35969
+A halves -0.70949 -0.07333
+A omit -0.5661 -0.10833 189 275
+excluded by nearby rows [8546 8550 8551]
+without 8571 screened 20 104
+A other, named, difference (rank) 0.271924 (80) -0.074381 (194) -0.346305 (239)
+reversed other, named, difference (rank) 0.094643 (130) 0.067614 (159) -0.027029 (184)
+fault screen other, named, difference (rank) 0.271924 (80) -0.065808 (194) -0.337731 (239)
+length other, named, difference (rank) 0.042578 (89) 0.130232 (108) 0.087654 (115)
+M other, named, difference (rank) -1.032834 (319) -0.748115 (230) 0.284719 (75)
+A without flagged supports 198 of 263
+A by coda [ 4.1641 -3.6728 -4.9247  0.7799 -0.0409  0.5465 -2.0056 -1.1109 -0.2029
+  1.7071 -6.2731 -0.9743  1.0689  2.5886  1.7151  1.8241  0.9296 -1.6763
+  0.0448 -1.2201] positive 10 equal -0.33665
+A halves -0.47603 -0.22619
+A omit -0.5741 -0.04697 179 273
+partner, named sw14_119a sw14_119b
+S10 17 92
+A other, named, difference (rank) 0.307064 (83) -0.492966 (249) -0.800030 (276)
+reversed other, named, difference (rank) 0.335784 (75) -0.418042 (232) -0.753826 (270)
+fault screen other, named, difference (rank) 0.307064 (83) -0.480306 (249) -0.787369 (273)
+length other, named, difference (rank) 0.038205 (30) 0.096426 (95) 0.058222 (114)
+M other, named, difference (rank) -1.528761 (315) -1.341495 (286) 0.187266 (133)
+A by coda [-1.0032 -9.2864 -0.7363 -2.0752 -0.5705  1.7738  1.8911  1.4456 -0.4261
+ -0.8359  0.8028  0.8206 -1.8985 -0.6987 -1.6763  0.0448 -1.2201] positive 6 equal -0.80286
+A halves -1.06546 -0.5671
+A omit -0.95469 -0.31231 226 286
+7059 7344 double, max gap error ms 0 0.3244
+7092 7380 double, max gap error ms 0 0.1335
+sw15_090a blocks, away from pressure flags 438 438
+sw15_090b blocks, away from pressure flags 423 423
+partner, named sw15_090b sw15_090a
+Pinchy 11 55
+A other, named, difference (rank) 0.079077 (131) -0.830288 (230) -0.909365 (234)
+reversed other, named, difference (rank) -0.497189 (238) -0.440740 (176) 0.056449 (124)
+fault screen other, named, difference (rank) 0.079077 (131) -0.830288 (230) -0.909365 (234)
+length other, named, difference (rank) 0.020432 (38) 0.053028 (15) 0.032596 (23)
+M other, named, difference (rank) 0.409480 (76) -0.213950 (144) -0.623430 (197)
+A by coda [-0.7338  0.7491 -2.2162 -0.8804  2.553   3.26   -3.2804 -7.6731 -0.4303
+ -2.3666  1.0157] positive 4 equal -0.90937
+A halves -0.10567 -1.57911
+A omit -1.3263 -0.23299 158 267
+excluded by nearby rows [7065]
+Pinchy screened 10 50
+A other, named, difference (rank) -0.148648 (178) -0.820912 (233) -0.672264 (218)
+reversed other, named, difference (rank) -0.478622 (239) -0.270858 (153) 0.207764 (107)
+fault screen other, named, difference (rank) -0.148648 (178) -0.820912 (233) -0.672264 (218)
+length other, named, difference (rank) 0.019051 (61) 0.053589 (23) 0.034538 (23)
+M other, named, difference (rank) 0.467601 (84) -0.390749 (163) -0.858349 (220)
+A by coda [-0.7338  0.7491 -2.2162 -0.8804  2.553   3.26   -7.6731 -0.4303 -2.3666
+  1.0157] positive 4 equal -0.67226
+A halves -0.10567 -1.23886
+A omit -1.10918 0.10561 122 265
+partner, named sw15_090a sw15_090b
+Fork 4 34
+A other, named, difference (rank) 2.958903 (4) 1.743181 (30) -1.215722 (243)
+reversed other, named, difference (rank) 2.560018 (8) 1.325650 (54) -1.234369 (245)
+fault screen other, named, difference (rank) 2.958903 (4) 1.743181 (30) -1.215722 (243)
+length other, named, difference (rank) 0.161564 (9) 0.081629 (26) -0.079935 (315)
+M other, named, difference (rank) -0.681837 (170) 3.134907 (23) 3.816744 (40)
+A by coda [-0.6035 -2.2028 -2.2899  0.2801] positive 1 equal -1.20401
+A halves -1.40312 -1.0049
+A omit -1.67597 -0.86039 220 257
+7564 7655 double, max gap error ms 6 0.175
+sw15_091a blocks, away from pressure flags 400 400
+sw15_091b blocks, away from pressure flags 369 369
+partner, named sw15_091a sw15_091b
+Sam 6 30
+A other, named, difference (rank) -0.284761 (203) -0.514113 (219) -0.229351 (187)
+reversed other, named, difference (rank) -0.546615 (242) -0.450830 (212) 0.095785 (158)
+fault screen other, named, difference (rank) -0.284761 (203) -0.514113 (219) -0.229351 (187)
+length other, named, difference (rank) 0.034684 (81) 0.078807 (17) 0.044122 (21)
+M other, named, difference (rank) 2.299366 (12) 0.107185 (133) -2.192181 (269)
+A by coda [-1.2401  1.1635 -0.6279 -2.7094  1.9205  0.1173] positive 3 equal -0.22935
+A halves -0.23482 -0.22388
+A omit -0.65932 0.26666 138 217
+wins, always b, total [19 34 45]
+equal names [0.39299 0.75   ]

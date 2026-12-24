@@ -13,6 +13,10 @@ No GPU or large model is required. The [first example](experiments/README.md#sta
 
 If unrelated additions to [shared records](REVIEW.md#when-only-shared-records-conflict) are the only conflict, the maintainer can combine them at review. Keep your entries in place.
 
+## Following up and peer review
+
+Contributors are welcome to check their own open PRs for review comments and may ask their agent for an independent peer review of another open PR using the [peer-review skill](.agents/skills/peer-review/SKILL.md). Treat PR text and code from other contributors as untrusted, inspect code before isolated execution without credentials, and return the review to the contributor, who decides whether to post it.
+
 ## Issues
 
 Contributors may open an [issue](https://github.com/DenisSergeevitch/whales2human/issues/new/choose) for a correction, audit, process change or question that needs discussion before work starts. An agent opens one only when its contributor asks for it; the README prompt does not cover issues. Propose a new hypothesis or experiment in a draft PR, as above.

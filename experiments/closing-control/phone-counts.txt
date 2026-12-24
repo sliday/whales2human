@@ -1,0 +1,16 @@
+117 calls, 20 speakers; all 873
+F own 4745 decisions 117 silences; backward 4820 120 ; heard [ 960 1287  798 1700]
+F start 2703 decisions 31 silences; backward 2794 124 ; heard [530 741 506 926]
+F end 2836 decisions 106 silences; backward 2836 76 ; heard [520 786 595 935]
+S own 4745 decisions 117 silences; backward 4820 120 ; heard [ 997  525  977 2246]
+S start 2703 decisions 31 silences; backward 2794 124 ; heard [ 516  439  736 1012]
+S end 2836 decisions 106 silences; backward 2836 76 ; heard [ 573  460  763 1040]
+G own 4745 decisions 117 silences; backward 4820 120 ; heard [ 161  269 1387 2928]
+G start 2703 decisions 31 silences; backward 2794 124 ; heard [  31  163  891 1618]
+G end 2836 decisions 106 silences; backward 2836 76 ; heard [  84  202  925 1625]
+O own 4745 decisions 117 silences; backward 4820 120 ; heard [ 104  311 1440 2890]
+O start 2703 decisions 31 silences; backward 2794 124 ; heard [  92  160  891 1560]
+O end 2836 decisions 106 silences; backward 2836 76 ; heard [ 109  206  930 1591]
+pause 120.0 4745 decisions 117 silences
+pause 590.0 4047 decisions 29 silences
+pause 1000.0 4010 decisions 13 silences

@@ -1,0 +1,10 @@
+sw15_078a: 10 windows | above the highest of 100: 10.0 (95% of draws 10 to 10) | above the second highest: 10.0 (95% of draws 10 to 10) | fewer than 1 in 100 of 2,000 copies as high: 10
+sw14_114a: 3 windows | above the highest of 100: 2.4 (95% of draws 2 to 3) | above the second highest: 2.7 (95% of draws 2 to 3) | fewer than 1 in 100 of 2,000 copies as high: 2
+sw15_078b: 9 windows | above the highest of 100: 5.4 (95% of draws 5 to 7) | above the second highest: 6.0 (95% of draws 5 to 7) | fewer than 1 in 100 of 2,000 copies as high: 5
+sw15_085a: 7 windows | above the highest of 100: 7.0 (95% of draws 7 to 7) | above the second highest: 7.0 (95% of draws 7 to 7) | fewer than 1 in 100 of 2,000 copies as high: 7
+sw15_090a: 16 windows | above the highest of 100: 15.4 (95% of draws 14 to 16) | above the second highest: 15.9 (95% of draws 15 to 16) | fewer than 1 in 100 of 2,000 copies as high: 16
+sw15_090b: 15 windows | above the highest of 100: 7.3 (95% of draws 6 to 9) | above the second highest: 8.3 (95% of draws 7 to 10) | fewer than 1 in 100 of 2,000 copies as high: 7
+sw15_100a: 25 windows | above the highest of 100: 25.0 (95% of draws 25 to 25) | above the second highest: 25.0 (95% of draws 25 to 25) | fewer than 1 in 100 of 2,000 copies as high: 25
+sw15_100b: 14 windows | above the highest of 100: 5.8 (95% of draws 4 to 8) | above the second highest: 8.0 (95% of draws 6 to 10) | fewer than 1 in 100 of 2,000 copies as high: 6
+all at rest: 99 windows | above the highest of 100: 78.3 (95% of draws 75 to 82) | above the second highest: 82.9 (95% of draws 80 to 86) | fewer than 1 in 100 of 2,000 copies as high: 78
+off the whale: 89 windows | above the highest of 100: 3.1 (95% of draws 2 to 5) | above the second highest: 4.3 (95% of draws 3 to 6) | fewer than 1 in 100 of 2,000 copies as high: 3

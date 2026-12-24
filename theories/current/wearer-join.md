@@ -183,6 +183,14 @@ The unchanged model was frozen again and scored on the S04 May 2018 tags (differ
   - *Corrected after review (#737), following @lemonleks's later correction in [#1068](remote-join.md) and [T-1081](listener-rule.md#what-this-changes-for-the-remote-results):* an earlier version of this bullet said the comparable tag figure is 2.14 (cues unlike the wearer, or unknown) and cited a post hoc z-test against the 2018 holdout (z 2.17, p 0.03). Neither is like-for-like. 2.14 and the holdout's 2.10 use wearer labels; the z-test was unplanned, its p nominal, and it compares against all labelled tag onsets. Putting the 2014–2016 tags through the same pulse-interval listener rule gives HR 1.43 (0.88–2.32) or 1.71 (1.15–2.54), and #1068's 1.11 (0.69–1.76) includes both (p 0.47 and 0.18; their figures, not recomputed here). By @lemonleks's own reading, #1068 therefore does not count against T-737.
   - Caveats: listener identity is inferred, and overlapping codas missed on remote recordings (#129's overlap deficit, 0.794) could hide joining. This does not show the tag excess is an artefact.
 - **Measured-unlike cues only** ([@abarsegov](https://github.com/DenisSergeevitch/whales2human/pull/737), post hoc; [plan](https://github.com/abarsegov/whales2human/blob/af21e1b36480abd4a46fd7878698b8c74699756e/experiments/known-intervals-plan.md), [counts and replay](https://github.com/abarsegov/whales2human/blob/f7b3f2ff34390885c582c3c86cdd1cd16c917b46/experiments/known-intervals.md)). On S19A, 159 of the 160 exposed starts behind the 2.14 "unlike or unknown" figure already have a measured mismatch. Splitting out unknowns: measured unlike (> 0.10 ms) 159 vs 90.49 expected, HR 2.119 (delete-date 1.535–2.925) with both other onset indicators, 2.027 alone; held-out gain +0.0283 / +0.0247 nats per start, positive on 13 of 14 dates. On May 2018 with the #1056 audio screen, 15 of 21 pooled exposures lack a reliable interval; only 6 measured mismatches remain vs 5.04 expected (HR 1.078 alone), which gives little precision there.
+- **Clicks marked for both whales** ([T-2538](double-marks.md), [#2538](https://github.com/DenisSergeevitch/whales2human/pull/2538), 24 December 2026). With every shared click deleted from *both* codas the ratio is 2.41 (2.00 to 2.89). The 1.99 of the shared-click screen is probably too strict: leaving out as many overlapping codas without a shared click gives 2.06. Whether 2.54 is somewhat inflated stayed undecided. Same recordings, no person has checked it.
+
+- **When the pulse measurements were available** ([T-2616](../failed/join-pulse-clock.md),
+  @Serouce). Of the 159 starts above, 48 had a third click of the
+  dissimilar cue before the wearer started. With a prior reference
+  and estimated attachment, 40 retained the pulse difference using
+  three timely readings, 80 using two and 120 using one. This limits
+  the interpretation of the pulse split. The onset result reproduces.
 
 ## What this does and does not show
 
@@ -200,3 +208,9 @@ The unchanged model was frozen again and scored on the S04 May 2018 tags (differ
 
 - Freeze this model and the #548 model together on recordings not used before, with complete annotation of non-wearer codas checked from audio.
 - On localized pairs, separate onsets the wearer could already have heard from those it could not. A reaction predicts an excess only for heard onsets. Shared anticipation predicts both.
+
+## Boundary and assignment audit
+
+On the same spent S19A tags, symmetric cluster and annotation-span guards leave a lag/lead hazard ratio of 1.56 (date jackknife 1.14–2.12; 1.37 without 2015-03-02), close to #865's 1.57. Removing shared clicks and wearer-like pulse intervals lowers it to 1.34. A post hoc fit on the same 930 starts that excludes only comparison moments within one second of a wearer start gives 1.09 (0.58–2.05), or 0.81 without 2015-03-02. This retrospective restriction uses future information and shows sensitivity to the choice of comparison moments. Future other-voice onsets are associated with wearer starts (HR 1.95 in the primary fit and 3.35 with the isolated comparison moments). [Audit, ablations and replay](../../experiments/wearer-onset-direction/README.md) · [#1715](https://github.com/DenisSergeevitch/whales2human/pull/1715).
+
+After review, eight of nine disputed sw106a marks contributed guarded starts. Omitting their outcomes, censoring at disputed marks, reassigning all nine or removing sw106a gave ratios from 1.52 to 1.59. [Review sensitivity and replay](../../experiments/wearer-onset-direction/README.md#post-hoc-review-of-nine-disputed-wearer-assignments).

@@ -1,0 +1,33 @@
+{
+  "task_id": "T38",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 334,
+  "n_cue1": 37,
+  "n_cue0": 297,
+  "mixed_dates": 3,
+  "dev_base": 0.105012,
+  "dev_cue": 0.100037,
+  "dev_gain": 0.004975,
+  "dev_rel_pct": 4.738,
+  "full_beta": -0.668926,
+  "sign_folds": "7/7",
+  "jk_min": -0.004251,
+  "jk_max": 0.011101,
+  "p_rot": 0.164835,
+  "n_rot": 1000,
+  "placebo_gain": null,
+  "placebo_beta": null,
+  "later_n": 71,
+  "later_c1": 10,
+  "later_mixed": 4,
+  "later_gain": 0.001574,
+  "gates": {
+    "g1": true,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5b": true
+  },
+  "name": "rev_opening_tempo"
+}

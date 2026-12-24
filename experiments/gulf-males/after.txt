@@ -1,0 +1,34 @@
+1. Labels and midnight UTC. Neighbouring slots that both have a label:
+   small  flag changes across midnight in 48 of 806 (6.0%), elsewhere in 830 of 248682 (0.33%)
+   middle flag changes across midnight in 48 of 806 (6.0%), elsewhere in 691 of 248682 (0.28%)
+   large  flag changes across midnight in 14 of 806 (1.7%), elsewhere in 376 of 248682 (0.15%)
+   of 267 large episodes 39 begin in the first hour of a UTC day and 20 end in the last one, an even spread gives 11
+2. The hours next to the episode, 24 h is the vote
+    3 h, 1 h left out: before 3.92 h a day, after 5.63; after/before 1.44 (1.08 to 1.98), p 0.015; 168 episodes, 122 weeks
+    6 h, 1 h left out: before 4.20 h a day, after 5.27; after/before 1.25 (0.97 to 1.66), p 0.093; 168 episodes, 122 weeks
+   12 h, 1 h left out: before 4.47 h a day, after 4.87; after/before 1.09 (0.87 to 1.37), p 0.451; 168 episodes, 122 weeks
+   24 h, 1 h left out: before 4.60 h a day, after 4.88; after/before 1.06 (0.89 to 1.27), p 0.513; 168 episodes, 122 weeks
+    3 h, 0 h left out: before 3.91 h a day, after 5.43; after/before 1.39 (1.06 to 1.87), p 0.019; 168 episodes, 122 weeks
+    6 h, 0 h left out: before 4.05 h a day, after 5.32; after/before 1.31 (1.02 to 1.73), p 0.037; 168 episodes, 122 weeks
+   12 h, 0 h left out: before 4.45 h a day, after 4.90; after/before 1.10 (0.89 to 1.38), p 0.381; 168 episodes, 122 weeks
+   24 h, 0 h left out: before 4.57 h a day, after 4.86; after/before 1.06 (0.90 to 1.27), p 0.483; 168 episodes, 122 weeks
+    3 h, DT: before 0.20 h a day, after 0.90; after/before 4.55 (0.00 to nan), p 0.374; 37 episodes, 33 weeks
+    3 h, GC: before 0.82 h a day, after 3.51; after/before 4.29 (1.88 to 22.72), p 0.004; 57 episodes, 30 weeks
+    3 h, MC: before 8.16 h a day, after 9.63; after/before 1.18 (0.86 to 1.64), p 0.303; 74 episodes, 59 weeks
+    3 h, without GC in 2016 and MC in 2012: before 4.30 h a day, after 4.93; after/before 1.15 (0.79 to 1.75), p 0.490; 94 episodes, 81 weeks
+    3 h, the middle class in place of the large one: before 4.76 h a day, after 5.71; after/before 1.20 (0.93 to 1.55), p 0.167; 238 episodes, 179 weeks
+3. Episodes by their edges. If a label is held to the end of the day, a large whale that follows a group begins at midnight, so the first line loses such cases
+   24 h, no edge at midnight: before 4.12 h a day, after 4.65; after/before 1.13 (0.92 to 1.40), p 0.264; 132 episodes, 100 weeks
+    3 h, no edge at midnight: before 2.59 h a day, after 5.69; after/before 2.19 (1.52 to 3.35), p 0.000; 132 episodes, 100 weeks
+   24 h, an edge at midnight: before 6.38 h a day, after 5.73; after/before 0.90 (0.63 to 1.20), p 0.500; 36 episodes, 31 weeks
+    3 h, an edge at midnight: before 8.78 h a day, after 5.43; after/before 0.62 (0.35 to 0.92), p 0.027; 36 episodes, 31 weeks
+    3 h, no edge at midnight, middle class: before 3.98 h a day, after 6.20; after/before 1.56 (1.14 to 2.22), p 0.007; 152 episodes, 123 weeks
+    3 h, no edge at midnight: groups only after in 32 episodes, only before in 10, both 24, neither 66
+4. The last deployment at GC, from 20 July 2016
+   DT: 5 of 53 large episodes since then
+   GC: 54 of 70 large episodes since then, 18.2 in 100 recorded days, before 1.0
+   MC: 6 of 144 large episodes since then
+   24 h, only it: before 2.17 h a day, after 3.25; after/before 1.50 (0.96 to 2.53), p 0.096; 51 episodes, 24 weeks
+    3 h, only it: before 0.67 h a day, after 3.71; after/before 5.57 (2.32 to 178.50), p 0.002; 51 episodes, 24 weeks
+   24 h, everything without it: before 5.75 h a day, after 5.70; after/before 0.99 (0.82 to 1.20), p 0.924; 117 episodes, 98 weeks
+    3 h, everything without it: before 5.33 h a day, after 6.47; after/before 1.21 (0.90 to 1.66), p 0.221; 117 episodes, 98 weeks

@@ -1,0 +1,152 @@
+# control
+all labels together: spread between bouts 0.168 s, within 0.083 s, lag-one 0.69
+test 1, no difference: p < .05 in 4.5%  {'not seen at the published size': 382, 'inconclusive': 10, 'survives, smaller': 8}
+test 1, no difference, wandering tempo: p < .05 in 7.5%  {'not seen at the published size': 370, 'inconclusive': 25, 'survives, smaller': 5}
+test 1, -0.05 s: p < .05 in 91.8%  {'not seen at the published size': 33, 'survives, smaller': 338, 'inconclusive': 29}
+test 1, -0.132 s: p < .05 in 100.0%  {'survives': 387, 'survives, smaller': 13}
+test 2, ATWOOD, 128 i in 19 bouts: one length (normal bouts) called two by the ordinary test 0%; one length (uniform bouts) called two by the ordinary test 0%; two lengths picked per coda found 95%; two lengths picked per bout found 66%;
+test 2, FORK, 92 i in 20 bouts: one length (normal bouts) called two by the ordinary test 6%; one length (uniform bouts) called two by the ordinary test 17%; two lengths picked per coda found 58%; two lengths picked per bout found 31%;
+test 2, PINCHY, 55 i in 13 bouts: one length (normal bouts) called two by the ordinary test 0%; one length (uniform bouts) called two by the ordinary test 1%; two lengths picked per coda found 48%; two lengths picked per bout found 28%;
+test 2, TBB, 15 i in 3 bouts: one length (normal bouts) called two by the ordinary test 54%; one length (uniform bouts) called two by the ordinary test 56%; two lengths picked per coda found 2%; two lengths picked per bout found 2%;
+
+# score1
+published model: 628 codas, i - a = -0.1318 s, t = -6.84 {np.str_('ATWOOD'): [1.106, -0.154], np.str_('FORK'): [1.208, -0.146], np.str_('PINCHY'): [1.281, -0.101], np.str_('TBB'): [1.274, -0.126]}
+
+Test 1, i minus a inside a bout
+PRIMARY: -0.0504 s [-0.1009, +0.0000], p = 0.0033, 25 bouts, 227 codas | inconclusive
+bouts of 60 s: -0.1139 s [-0.1879, -0.0400], p = 0.0000, 20 bouts, 360 codas | survives
+without ATWOOD: -0.0488 s [-0.1043, +0.0068], p = 0.0029, 22 bouts, 190 codas | inconclusive
+without FORK: -0.0479 s [-0.1193, +0.0236], p = 0.0686, 13 bouts, 125 codas | not seen at the published size
+without PINCHY: -0.0380 s [-0.1080, +0.0320], p = 0.1034, 17 bouts, 160 codas | not seen at the published size
+without TBB: -0.0630 s [-0.1131, -0.0130], p = 0.0002, 23 bouts, 206 codas | survives, smaller
+only ATWOOD: -0.0638 s [-0.4047, +0.2771], p = 0.5035, 3 bouts, 37 codas | inconclusive
+only FORK: -0.0534 s [-0.1464, +0.0397], p = 0.0106, 12 bouts, 102 codas | inconclusive
+only PINCHY: -0.0768 s [-0.1505, -0.0030], p = 0.0023, 8 bouts, 67 codas | survives
+only TBB: +0.0603 s [-0.7206, +0.8412], p = 0.3091, 2 bouts, 21 codas | inconclusive
+labels agree: -0.0770 s [-0.1434, -0.0105], p = 0.0008, 15 bouts, 147 codas | survives
+without codas credited twice: -0.0506 s [-0.1022, +0.0010], p = 0.0040, 24 bouts, 222 codas | inconclusive
+all whales: -0.0439 s [-0.0908, +0.0029], p = 0.0081, 29 bouts, 243 codas | inconclusive
+neighbours, a then i: i - a = -0.0087 s, 15 pairs, i shorter in 10
+neighbours, i then a: i - a = -0.0240 s, 19 pairs, i shorter in 14
+neighbours with one label: mean absolute change 0.0309 s, 483 pairs
+published model, labels rotated over each day: |t| > 2 in 11.8%, |t| >= 6.84 in 0.0%, slope as large in 0.0%
+published model above 20 m: 449 codas (283 i), -0.1299 s, t = -4.67 {np.str_('ATWOOD'): [1.143, -0.188], np.str_('FORK'): [1.199, -0.14], np.str_('PINCHY'): [1.269, -0.082], np.str_('TBB'): [1.236, -0.109]}
+missing depth 0
+
+Test 3, mean length by day
+ATWOOD sw061b a 1.101 s, 132
+ATWOOD sw061b i 0.953 s, 128
+FORK sw078a a 1.047 s, 24
+FORK sw078a i 1.130 s, 28
+FORK sw085a a 1.260 s, 92
+FORK sw085a i 1.017 s, 54
+FORK sw090b a 1.158 s, 4
+FORK sw090b i 1.057 s, 10
+PINCHY sw090a a 1.266 s, 51
+PINCHY sw090a i 1.194 s, 55
+TBB sw091a a 1.258 s, 5
+TBB sw091a i 0.997 s, 8
+TBB sw097a a 0.728 s, 2
+TBB sw119b a 1.338 s, 28
+TBB sw119b i 1.269 s, 7
+
+# score2
+Test 2, two lengths of i
+bout ATWOOD: 128 i, 19 bouts, dip 0.0513, ordinary p 0.0112, spread between bouts 0.079 within 0.094, calibrated p normal 0.0004 uniform 0.0004
+bout FORK: 92 i, 20 bouts, dip 0.0821, ordinary p 0.0002, spread between bouts 0.205 within 0.065, calibrated p normal 0.0020 uniform 0.0102
+bout PINCHY: 55 i, 13 bouts, dip 0.0293, ordinary p 0.9916, spread between bouts 0.080 within 0.058, calibrated p normal 0.9394 uniform 0.9502
+bout TBB: 15 i, 3 bouts, dip 0.1317, ordinary p 0.0140, spread between bouts 0.185 within 0.028, calibrated p normal 0.4501 uniform 0.4703
+wide ATWOOD: 128 i, 12 bouts, dip 0.0513, ordinary p 0.0146, spread between bouts 0.060 within 0.106, calibrated p normal 0.0004 uniform 0.0002
+wide FORK: 92 i, 12 bouts, dip 0.0821, ordinary p 0.0002, spread between bouts 0.204 within 0.078, calibrated p normal 0.0016 uniform 0.0116
+wide PINCHY: 55 i, 6 bouts, dip 0.0293, ordinary p 0.9964, spread between bouts 0.074 within 0.068, calibrated p normal 0.9314 uniform 0.9430
+wide TBB: 15 i, 2 bouts, dip 0.1317, ordinary p 0.0138, spread between bouts 0.192 within 0.036, calibrated p normal 0.4353 uniform 0.4715
+ATWOOD: cut 0.943 s, short 0.844 (62), long 1.056 (66); neighbours on two sides 5 of 103, shuffled mean 51.9, p 0.00005; bouts with both 8 of 18; {('sw061b', 'long'): 66, ('sw061b', 'short'): 62}
+FORK: cut 1.053 s, short 0.879 (49), long 1.256 (43); neighbours on two sides 2 of 70, shuffled mean 35.2, p 0.00005; bouts with both 2 of 14; {('sw078a', 'long'): 18, ('sw078a', 'short'): 10, ('sw085a', 'long'): 21, ('sw085a', 'short'): 33, ('sw090b', 'long'): 4, ('sw090b', 'short'): 6}
+PINCHY: cut 1.141 s, short 1.046 (12), long 1.236 (43); neighbours on two sides 2 of 39, shuffled mean 13.5, p 0.00005; bouts with both 2 of 10; {('sw090a', 'long'): 43, ('sw090a', 'short'): 12}
+TBB: cut 1.121 s, short 0.997 (8), long 1.269 (7); neighbours on two sides 0 of 11, shuffled mean 5.9, p 0.00010; bouts with both 0 of 2; {('sw091a', 'short'): 8, ('sw119b', 'long'): 7}
+
+# after (chosen after the score)
+A. Change of length where the label changes, i minus a
+all: -0.0173 s [-0.0352, +0.0007], 34 changes in 21 bouts
+labels rotated inside each bout: two-sided p = 0.0002
+both labels confirmed by the automatic class: -0.0205 s [-0.0535, +0.0126], 12 changes in 8 bouts
+without ATWOOD: -0.0123 s [-0.0300, +0.0054], 29 changes in 18 bouts
+without FORK: -0.0248 s [-0.0454, -0.0043], 22 changes in 12 bouts
+without PINCHY: -0.0152 s [-0.0433, +0.0128], 21 changes in 14 bouts
+without TBB: -0.0180 s [-0.0384, +0.0025], 30 changes in 19 bouts
+
+B. Before and after a change of label, signed so that a published-size effect is -0.132
+coda 1 after against coda 1 before: -0.0290 s [-0.0470, -0.0110], 39 changes in 25 bouts
+coda 2 after against coda 2 before: -0.0389 s [-0.0920, +0.0142], 20 changes in 13 bouts
+coda 3 after against coda 3 before: -0.0580 s [-0.1631, +0.0471], 11 changes in 9 bouts
+coda 4 after against coda 4 before: -0.0963 s [-0.2673, +0.0746], 5 changes in 5 bouts
+over the two codas before the change (runs of three or more on both sides): +0.0027 s [-0.0163, +0.0217], 11 changes in 9 bouts
+over the two codas after it (runs of three or more on both sides): -0.0158 s [-0.0655, +0.0339], 11 changes in 9 bouts
+
+C. All a and i codas of one tag, by the time between them
+0 to 10 s: -0.0164 s, 75 pairs from 21 bout pairs
+10 to 60 s: -0.0951 s, 704 pairs from 54 bout pairs
+60 to 600 s: -0.1854 s, 2084 pairs from 98 bout pairs
+600 to 3600 s: -0.1297 s, 9633 pairs from 184 bout pairs
+3600 to 1e+09 s: -0.1664 s, 13121 pairs from 474 bout pairs
+
+D. Whole bouts
+ATWOOD: bouts of a only 1.180 s (15), of i only 0.958 s (16), difference -0.221
+FORK: bouts of a only 1.242 s (18), of i only 1.179 s (8), difference -0.063
+PINCHY: bouts of a only 1.257 s (5), of i only 1.134 s (5), difference -0.123
+TBB: bouts of a only 1.253 s (5), of i only 0.997 s (1), difference -0.256
+days with both labels, i minus a: {'sw061b': -0.148, 'sw078a': 0.083, 'sw085a': -0.244, 'sw090a': -0.072, 'sw090b': -0.101, 'sw091a': -0.262, 'sw119b': -0.069}
+share of the spread of all lengths that lies between bouts: 0.83
+
+E. Depth as a smooth term, one level per whale, leaving out one bout at a time
+all depths, 628 codas (290 i): no depth -0.1399 s [-0.2012, -0.0787]; log depth -0.0699 s [-0.1417, +0.0020]; and its square -0.0380 s [-0.0991, +0.0231]
+above 20 m, 449 codas (283 i): no depth -0.1203 s [-0.2020, -0.0386]; log depth -0.0407 s [-0.0958, +0.0143]; and its square -0.0395 s [-0.0921, +0.0130]
+under 10 m, 231 codas (192 i): no depth -0.1095 s [-0.1825, -0.0365]; log depth -0.0899 s [-0.1761, -0.0038]; and its square -0.0834 s [-0.1691, +0.0023]
+10 to 20 m, 218 codas (91 i): no depth +0.0001 s [-0.0683, +0.0686]; log depth +0.0026 s [-0.0551, +0.0602]; and its square +0.0103 s [-0.0599, +0.0805]
+above 20 m, a and i by whale: {'ATWOOD': (3, 121), 'FORK': (107, 92), 'PINCHY': (40, 55), 'TBB': (16, 15)}
+the intervals below count every bout, also those with one label, so they are slightly narrower than test 1
+inside bouts of 10 s: no depth -0.0504 s [-0.0997, -0.0011]; log depth -0.0213 s [-0.0582, +0.0155]
+inside bouts of 60 s: no depth -0.1139 s [-0.1862, -0.0417]; log depth -0.0869 s [-0.1575, -0.0163]
+
+F. Inside a bout, by the silence that ends it
+8 s: -0.0162 s [-0.0612, +0.0288], p = 0.2576, 22 bouts
+10 s: -0.0504 s [-0.1009, +0.0000], p = 0.0036, 25 bouts
+12 s: -0.0716 s [-0.1317, -0.0115], p = 0.0006, 25 bouts
+15 s: -0.1053 s [-0.1831, -0.0276], p = 0.0002, 24 bouts
+20 s: -0.1000 s [-0.1763, -0.0237], p = 0.0000, 23 bouts
+30 s: -0.1086 s [-0.1812, -0.0360], p = 0.0001, 20 bouts
+60 s: -0.1139 s [-0.1879, -0.0400], p = 0.0000, 20 bouts
+10 s, leaving out one tag at a time: -0.0504 s [-0.0947, -0.0062]
+
+G. Codas credited to two wearers, matched by the day in the tag name
+29 of 628 codas left out (the scored program found 19)
+inside a bout: -0.0515 s [-0.1043, +0.0012], p = 0.0039, 23 bouts, 217 codas | inconclusive
+published model: -0.1218 s, t = -5.00
+where the label changes: -0.0168 s [-0.0360, +0.0023], 32 changes in 19 bouts
+
+H. Dip values as in Table 3
+{'a': {'ATWOOD': 0.0296, 'FORK': 0.0233, 'PINCHY': 0.061, 'TBB': 0.0755}, 'i': {'ATWOOD': 0.0513, 'FORK': 0.0821, 'PINCHY': 0.0293, 'TBB': 0.1317}}
+share of the spread within whales that lies between bouts: 0.79
+
+I. One length of i again, with neighbours in a bout alike (correlation .72, the independent check's estimate)
+ATWOOD, normal bouts: p = 0.0003
+ATWOOD, uniform bouts: p = 0.0007
+FORK, normal bouts: p = 0.0050
+FORK, uniform bouts: p = 0.0240
+
+J. Section B again on fixed sets of changes
+20 changes with 2 or more codas on both sides: -0.0399 -0.0389
+11 changes with 3 or more codas on both sides: -0.0448 -0.0533 -0.0580
+5 changes with 4 or more codas on both sides: -0.0707 -0.0625 -0.0918 -0.0963
+
+# second program
+verified 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856 S19A/retag.csv
+verified e3fc6b402eeafa94a168ed215255255ed3d3acbeef2d65abe54312526b42a899 S58B/codamd.csv
+628 codas, 98 bouts
+published model: -0.1318 s, t = -6.84
+inside a bout: -0.0504 s [-0.1009, +0.0000], p = 0.0039, 25 bouts, 227 codas
+where the label changes: -0.0173 s, 34 changes, i shorter in 24
+ATWOOD dip of i 0.0513 128
+FORK dip of i 0.0821 92
+PINCHY dip of i 0.0293 55
+TBB dip of i 0.1317 15

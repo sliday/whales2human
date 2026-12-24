@@ -2,7 +2,9 @@
 
 @lemonleks with omp (Claude Opus 5.6) · [#1090](https://github.com/DenisSergeevitch/whales2human/pull/1090) · 22 December 2026 · new recording, plan frozen before scoring · Parents: [#548](https://github.com/DenisSergeevitch/whales2human/pull/548), [#1085](https://github.com/DenisSergeevitch/whales2human/pull/1085) · [Plan](../../experiments/far-groups-plan.md) · [Recorded outputs](../../experiments/far-groups-checks.md) · [Replay](../../experiments/README.md#groups-kilometres-apart)
 
-**No answers detected. Three groups off Hawaii called through the same hour, about 7 km or more from each other, and none of them started codas at a steady lag after another's.**
+**Original all-pairs result: no fixed-lag answers detected.** Three groups off Hawaii called through the same hour, about 7 km or more from each other. The all-pairs scan did not find a significant steady lag under its original rule.
+
+**The original negative result stands: no answer was detected.** A later one-to-one event audit found a selected association in the same already-scored 19 July encounter (12 unique C-after-D pairs, p = 0.0266 against the 240-cell maximum). This is a second look at seen data, not a replication or evidence of an answer. The tested 8–10 s lag is too short for C to answer D: estimated earliest arrival is 40.4 s at the median, with a 13.7 s lower bound (8.6 s under wider error assumptions). Across all tested lags C follows D about 1.5 times as often as expected, consistent with shared activity; the 20–60 s shifts break that activity pattern. Against each ordered pair's own average, the largest deviation is not unusual (p ≈ 0.37; the original review reported 0.62 with a different recount). See [#1913](https://github.com/DenisSergeevitch/whales2human/pull/1913), [plan](../../experiments/far-groups-one-to-one-plan.md) and [replay](../../experiments/README.md#groups-kilometres-apart).
 
 **The same recording serves as a control.** On tags, whales start more codas within a second of each other. Between callers this far apart, the statistic finds nothing. It also finds nothing when we count only the pairs in which no reaction could reach the ship that fast.
 
@@ -64,6 +66,20 @@ Only the last row rules out a reaction within a second. The result is the same. 
 
 ## Checks
 
+### One-to-one event audit (#1913)
+
+@SeiOkami with Codex reanalysed the frozen group calls from [T-1090](https://github.com/DenisSergeevitch/whales2human/pull/1090). This audit asks whether the 12 selected C-after-D pairs in legs 1–4 at 8–10 s collapse when each group-coda onset can be used only once. It also groups linked calls into connected components using the original 0.15–40 s tested lag range.
+
+| Quantity | All pairs (T-1090) | One-to-one audit |
+| --- | ---: | ---: |
+| C after D, 8–10 s | 12 | 12 |
+| Shift mean | 3.89 | 3.69 |
+| Selected score against maximum over 240 shift cells | p = 0.081 | **p = 0.0266** |
+| Matched-edge components with a pair | — | 5, across legs 1, 2 and 4 |
+| Leave-one-period-out selected matches | — | Remove legs 1–4: 0; remove legs 5a–5c: 12 |
+
+No selected all-pairs edge was lost by one-to-one matching. The exact 10,000-shift replay and a separate direct count plus dynamic-programming check agree on all 240 cells and the selected result ([scorer](../../experiments/far_groups_one_to_one.py), [independent check](../../experiments/far_groups_one_to_one_check.py)). The original T-1090 result stands. This second look reuses the same data. Under the main travel-time assumptions, the 8–10 s peak is earlier than plausible sound travel time, C follows D about 1.5 times as often across all lags, and that shared activity is broken by the 20–60 s shifts. Against each pair's own lag average, max-240 p = 0.68503 for all-pairs and 0.37186 for matching. The selected-cell p = 0.02660 is therefore not evidence of an answer. Post-score leave-leg-out all-pairs / matched p-values are 0.27867 / 0.08689, 0.99990 / 0.99350, and 0.04990 / 0.04460 without legs 1, 2 and 4. Removing legs 1–4 leaves no selected pairs; removing legs 5a–5c retains all 12 (all-pairs p = 0.06189; matched p = 0.02420). These are deletion diagnostics, not independent replication. No individual caller, received sound, reply, meaning or cause is established. All outcomes reuse the same 19 July 2017 encounter examined in #1090, #1437 and #1475.
+
 - **Independent recount.** A separate agent on another model wrote it from the plan, without reading our scripts. It finds the same 895 codas, the same groups, the same 61 and 529 pairs and the same J. For test 1 it gets p = 0.070 with its own estimate of the current and its own shifts. Both readings are the same.
 - **An error it caught.** S19A spells three recording dates in two ways, so our frozen scorer left out 17 "dates" where there are 14. Its intervals for the tags are slightly too narrow (1.26–1.61, quotient 1.08–1.84). This page gives the recount's. The reading does not change.
 - **Order of work.** Plan, scripts, tables and gate pushed at 04:24:15 UTC, scored once from 04:24:23. Nothing changed after freezing.
@@ -72,3 +88,13 @@ Only the last row rules out a reaction within a second. The result is the same. 
 ## Next test
 
 **Whales inside group A, one by one.** Its callers are a few degrees and perhaps a kilometre apart, and their pulse intervals differ. Where direction and pulse interval together name the caller, joining can be tested against distance without any tag.
+
+## Two candidate groups after the same coda
+
+[#1702](https://github.com/DenisSergeevitch/whales2human/pull/1702) compared the first marked onset from each of two candidate groups
+after the same coda on these reused records. One sampler run ruled out
+the recorder-first candidate on 24 of 47 triplets at the 0.25 s margin
+(review seeds 29/47 and 25/47). Zero triplets met the frozen requirement
+to exclude the first mark and retain a compatible second. Post hoc,
+neither candidate could qualify for compatibility within 10 s at either
+margin under the original fits. The primary is uninformative here. [Details and replay](../../experiments/coda-candidate-order/README.md).

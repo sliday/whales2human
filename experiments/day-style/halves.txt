@@ -1,0 +1,62 @@
+1. CHECK B FOR LENGTHS ONE CLICK APART: do the changes from the first to the second half of a day go together?
+   all seas                                       +0.116 (+0.029 to +0.200)  p 0.0437, one-sided 0.0230  days 210 blocks 146 pairs 496
+     PACIFIC                                      +0.119 (+0.021 to +0.210)  p 0.0788, one-sided 0.0405  days 136 blocks 87 pairs 352
+     CARIBBEAN                                    -0.013 (-0.186 to +0.154)  p 0.8983, one-sided 0.5508  days 49 blocks 40 pairs 104
+     GREECE                                       +0.357 (+0.021 to +0.621)  p 0.0674, one-sided 0.0333  days 25 blocks 19 pairs 40
+   two clicks apart or more, as in result.txt     +0.060 (-0.017 to +0.120)  p 0.1501, one-sided 0.0787  days 193 blocks 137 pairs 716
+     without Pacific PALI GAL 1 2013-02-11 (21%)  +0.095 (+0.013 to +0.186)  p 0.0915, one-sided 0.0453  days 209 blocks 146 pairs 490
+     without Greece Pylos fast 2008 2008-08-03 (16%) +0.100 (+0.019 to +0.174)  p 0.0702, one-sided 0.0340  days 209 blocks 145 pairs 494
+     without the three days that add most         +0.062 (-0.007 to +0.136)  p 0.2579, one-sided 0.1305  days 207 blocks 145 pairs 484
+     without block Pacific PALI GAL 1 (25%)       +0.101 (+0.015 to +0.193)  p 0.0745, one-sided 0.0389  days 202 blocks 145 pairs 469
+     each clan by its own spread                  +0.159 (+0.038 to +0.278)  p 0.0042, one-sided 0.0023  days 210 blocks 146 pairs 496
+     Pacific clan FP                              +0.111 (-0.006 to +0.433)  p 0.4602, one-sided 0.2269  days 19 blocks 15 pairs 38
+     Pacific clan PALI                            +0.174 (-0.068 to +0.210)  p 0.3503, one-sided 0.1794  days 10 blocks 2 pairs 34
+     Pacific clan PO                              +0.357 (+0.121 to +0.615)  p 0.0036, one-sided 0.0023  days 14 blocks 8 pairs 43
+     Pacific clan REG                             +0.331 (-0.014 to +0.562)  p 0.0155, one-sided 0.0075  days 40 blocks 21 pairs 115
+     Pacific clan RI                              +0.106 (-0.137 to +0.323)  p 0.4366, one-sided 0.2207  days 16 blocks 13 pairs 44
+     Pacific clan SH                              -0.031 (-0.254 to +0.161)  p 0.8471, one-sided 0.5777  days 31 blocks 24 pairs 65
+     Pacific clan SI                              -0.249 (-0.294 to +0.402)  p 0.7095, one-sided 0.6476  days 6 blocks 4 pairs 13
+     five calls or more in each half              +0.123 (-0.001 to +0.243)  p 0.0746, one-sided 0.0396  days 144 blocks 107 pairs 304
+   halves by the row of the table and not by the number of the call; days cut differently: 16 of 367
+     all seas                                     +0.101 (+0.001 to +0.190)  p 0.0769, one-sided 0.0386  days 210 blocks 145 pairs 496
+     two clicks apart or more                     +0.057 (-0.020 to +0.117)  p 0.1673, one-sided 0.0863  days 193 blocks 136 pairs 720
+2. THE SAME AS @solucas1 DID IT: daily values of each half; same half minus different halves
+   all seas                                       +0.127 (+0.024 to +0.213)  p 0.0797, one-sided 0.0400  days 93 blocks 33 pairs 192  same half +0.277, other half +0.150
+     PACIFIC                                      +0.111 (-0.049 to +0.198)  p 0.1881, one-sided 0.0944  days 69 blocks 23 pairs 159  same half +0.280, other half +0.169
+       without the 1 day(s) that add most         +0.055 (-0.053 to +0.201)  p 0.4942, one-sided 0.2505  days 68 blocks 23 pairs 153  same half +0.239, other half +0.184
+       without the 3 day(s) that add most         -0.019 (-0.110 to +0.146)  p 0.8064, one-sided 0.5980  days 66 blocks 23 pairs 148  same half +0.129, other half +0.148
+     CARIBBEAN                                    +0.288 (+0.025 to +0.493)  p 0.1054, one-sided 0.0525  days 15 blocks 6 pairs 24  same half +0.024, other half -0.263
+     GREECE                                       +0.086 (-0.074 to +0.376)  p 0.1708, one-sided 0.0831  days 9 blocks 4 pairs 9  same half +0.685, other half +0.599
+   two clicks apart or more                       +0.109 (+0.058 to +0.229)  p 0.0244, one-sided 0.0173  days 80 blocks 27 pairs 244  same half +0.081, other half -0.027
+   all seas: link of one half with the OTHER half, one click apart +0.150, p 0.0709 (days dealt out)
+     PACIFIC: link of one half with the OTHER half, one click apart +0.169, p 0.0589 (days dealt out)
+     CARIBBEAN: link of one half with the OTHER half, one click apart -0.263, p 0.0827 (days dealt out)
+     GREECE: link of one half with the OTHER half, one click apart +0.599, p 0.0377 (days dealt out)
+   two or more apart, without Pacific PALI GAL 1 2013-02-16 (39%) +0.070 (+0.035 to +0.233)  p 0.1265, one-sided 0.0705  days 79 blocks 27 pairs 237  same half +0.057, other half -0.013
+   Pacific, halves by the row of the table        +0.116 (-0.041 to +0.206)  p 0.1748, one-sided 0.0881  days 71 blocks 24 pairs 159  same half +0.285, other half +0.169
+3. CAN WRONG CLICK COUNTS MAKE IT? made-up days without any link, or with one, 200 each; check B, one click apart, all seas
+   no link, counts right                                      mean +0.002, 5% to 95% -0.101 to +0.093, highest +0.161; p <= .05 in 1.5%
+   true change of .2 inside the day                           mean +0.111, 5% to 95% +0.009 to +0.202, highest +0.304; p <= .05 in 46.5%
+   true change of .4 inside the day                           mean +0.180, 5% to 95% +0.086 to +0.267, highest +0.333; p <= .05 in 88.0%
+   no link, any in 4.8% of calls                              mean +0.059, 5% to 95% -0.024 to +0.143, highest +0.218; p <= .05 in 22.0%
+   no link, any in 4.8% of calls, on one day in five          mean +0.043, 5% to 95% -0.071 to +0.137, highest +0.246; p <= .05 in 13.5%
+   no link, any in 20.0% of calls                             mean +0.125, 5% to 95% +0.037 to +0.202, highest +0.244; p <= .05 in 77.5%
+   no link, before in 4.8% of calls                           mean +0.079, 5% to 95% -0.022 to +0.172, highest +0.244; p <= .05 in 27.0%
+   no link, before in 4.8% of calls, on one day in five       mean +0.046, 5% to 95% -0.054 to +0.154, highest +0.211; p <= .05 in 15.5%
+   no link, before in 20.0% of calls                          mean +0.218, 5% to 95% +0.131 to +0.314, highest +0.360; p <= .05 in 96.0%
+   no link, echo in 4.8% of calls                             mean +0.075, 5% to 95% -0.022 to +0.165, highest +0.251; p <= .05 in 26.5%
+   no link, echo in 4.8% of calls, on one day in five         mean +0.050, 5% to 95% -0.053 to +0.153, highest +0.202; p <= .05 in 14.0%
+   no link, echo in 20.0% of calls                            mean +0.209, 5% to 95% +0.127 to +0.283, highest +0.330; p <= .05 in 97.0%
+   no link, first missed in 4.8% of calls                     mean +0.048, 5% to 95% -0.046 to +0.142, highest +0.275; p <= .05 in 10.5%
+   no link, first missed in 4.8% of calls, on one day in five mean +0.032, 5% to 95% -0.065 to +0.128, highest +0.173; p <= .05 in 8.0%
+   no link, first missed in 20.0% of calls                    mean +0.170, 5% to 95% +0.059 to +0.270, highest +0.302; p <= .05 in 77.5%
+4. WHAT THE PACIFIC TABLE KNOWS ABOUT RECORDINGS (all dated rows)
+   columns that are not gaps: clan_name, within_clan_correlation, coda_type, grpvar, loc, year, date, latitude, longitude, coda_number, nclicks, duration
+   days 257; with more than one position 51 (4029 of 24201 calls); of these, in number order each position is one unbroken stretch on 50
+   days whose numbers jump by more than 1,000 or change their letters: 44
+   Pacific, check B, days without such a jump     +0.127 (+0.013 to +0.239)  p 0.1160, one-sided 0.0572  days 100 blocks 70 pairs 244
+   Pacific, check B, days with such a jump        +0.089 (-0.107 to +0.239)  p 0.4320, one-sided 0.2151  days 36 blocks 26 pairs 108
+   days of one group on which two lengths one click apart have 3 calls each in two parts of the day or more:
+     PACIFIC, parts are positions: 15
+     CARIBBEAN, parts are recordings (column REC): 36
+     GREECE, parts are recordings (column file): 11

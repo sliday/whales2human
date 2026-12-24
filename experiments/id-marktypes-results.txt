@@ -1,0 +1,5 @@
+all pairs sharing multiple dates 4 with shared type each day 3 with type change 1
+unshared pairs sharing multiple dates 4 with shared type each day 3 with type change 0
+singleton pairs sharing multiple dates 3 with shared type each day 1 with type change 0
+unique pairs sharing multiple dates 3 with shared type each day 0 with type change 0
+shared window, clip/mark/label 775 [('227', '3', '5560'), ('251', '2', '5561')]

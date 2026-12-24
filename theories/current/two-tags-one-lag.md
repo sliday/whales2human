@@ -57,7 +57,9 @@ So 248 supports an error of two to three seconds on leaving the surface. For 250
 
 ## The Dominica departures with this error
 
-Twelve pairs of departures within a minute of each other, on four dates.
+Twelve pairs of departures within a minute of each other, on four dates: 29 April 2014, 2 March, 31 March and 1 April 2015.
+
+**Dates and encounters** (*added 2026-12-22 in [#1744](https://github.com/DenisSergeevitch/whales2human/pull/1744)*). The four dates need not be four separate meetings. With dates less than 4 days apart joined, 31 March and 1 April count as one, which leaves three. This is a cautious rule on the calendar, not a record of who was met: on 31 March the [S01](../../SOURCES.md#s01-dominica-dialogues) catalogue names units F and U, on 1 April unit S. No number on this page counts dates.
 
 | | Above 10 m | Above 2 m |
 | --- | ---: | ---: |

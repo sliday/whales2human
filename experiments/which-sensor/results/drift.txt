@@ -1,0 +1,4 @@
+19 sound tags on 13 dates: 16 end west of where they began. East -5.8 km on average, spread 5.1, from -13.0 to +4.7
+14_106b: accelerometer blamed +2.4 km east, +4.7 north; magnetometer -4.4 east, +2.9 north; accelerometer against magnetometer 0.3 to 1; companion a -4.0 east, +9.3 north
+14_114b: accelerometer blamed +3.6 km east, +4.3 north; magnetometer -5.2 east, +2.0 north; accelerometer against magnetometer 0.21 to 1; companion a +4.7 east, +1.4 north
+14_119b: accelerometer blamed -15.7 km east, +5.4 north; magnetometer +11.0 east, +12.4 north; accelerometer against magnetometer 11 to 1; companion a -12.8 east, +2.6 north

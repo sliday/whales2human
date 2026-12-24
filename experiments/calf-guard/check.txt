@@ -1,0 +1,94 @@
+PART 1. The author's two rules, rewritten from the plan
+planned rule, code F
+  2 adults: calf 29 of 57 = 50.9%, no calf 239 of 347 = 68.9%
+  3 adults: calf 2 of 20 = 10.0%, no calf 25 of 59 = 42.4%
+  main row                                             -0.182 (-0.291 to -0.072)   77 against 406  YES
+  calf here against first diver with calf elsewhere    -0.107 (-0.250 to +0.035)   77 against 102  UNDECIDED
+  calf elsewhere against none                          -0.039 (-0.150 to +0.071)  102 against 304  NO
+  three or more adults, a second one follows           -0.432 (-0.607 to -0.256)   50 against  80  YES
+the nine codes chosen after the score
+  2 adults: calf 153 of 235 = 65.1%, no calf 244 of 353 = 69.1%
+  3 adults: calf 17 of 60 = 28.3%, no calf 27 of 64 = 42.2%
+  main row                                             -0.050 (-0.129 to +0.028)  295 against 417  NO
+  calf here against first diver with calf elsewhere    -0.004 (-0.114 to +0.105)  295 against 106  NO
+  calf elsewhere against none                          -0.046 (-0.155 to +0.063)  106 against 311  NO
+  three or more adults, a second one follows           -0.227 (-0.355 to -0.099)   98 against  85  YES
+
+PART 2a. Is the row 'the same first diver' about the same whales? (nine codes)
+  calf cases whose first diver also led a no-calf case that same day: 40 of 295
+  calf cases whose first diver is anywhere among the no-calf cases of this row: 213 of 295
+  truly the same whale on the same day: 74 cases, 30 whale-days, 28 days
+  same whale, same day (whale-day and number of adults) +0.155 (-0.024 to +0.335)   40 against  34  NO
+  same whale, any day (whale, year, number of adults)  -0.012 (-0.094 to +0.070)  295 against 417  NO
+
+PART 2b. Which codes carry the corrected answer
+  F NNF ESCF                                           -0.094 (-0.175 to -0.013)  290 against 406  YES
+    and ESF                                            -0.045 (-0.124 to +0.035)  292 against 406  NO
+    and SLOWF                                          -0.093 (-0.174 to -0.012)  290 against 413  YES
+    and FF                                             -0.102 (-0.184 to -0.021)  293 against 409  YES
+    and NN1F NN2F FFF                                  -0.094 (-0.175 to -0.012)  290 against 407  YES
+    and ESF, FF                                        -0.053 (-0.132 to +0.026)  295 against 409  NO
+  the nine codes                                       -0.050 (-0.129 to +0.028)  295 against 417  NO
+  nine without SLOWF                                   -0.053 (-0.132 to +0.027)  295 against 410  NO
+  nine without ESF                                     -0.100 (-0.181 to -0.019)  293 against 417  YES
+  rows by year: 2005 ESCF 57, 2006 ESCF 2, 2007 ESCF 13, 2008 ESCF 95, 2009 ESCF 11, 2010 ESCF 136, 2011 ESF 35, 2012 ESCF 3, 2012 ESF 34, 2012 SLOWF 110, 2014 ESCF 3, 2015 ESCF 11, 2016 ESCF 144
+
+PART 2c. Adult dives the nine codes still leave out
+  rows with a named adult and a mixed fluke code: {'calf': 67, 'no calf': 25}
+  clusters that change from 'one stayed' to 'all left': calf 7, no calf 0
+  the first of them: 200501008, 200832009, 200861001, 200920003, 201015053, 201520002
+  2 adults: calf 159 of 237 = 67.1%, no calf 244 of 353 = 69.1%
+  3 adults: calf 18 of 60 = 30.0%, no calf 27 of 64 = 42.2%
+  main row, nine codes and mixed ones                  -0.027 (-0.104 to +0.050)  297 against 417  NO
+  two adults only                                      -0.009 (-0.096 to +0.078)  237 against 353  NO
+  three adults only                                    -0.154 (-0.336 to +0.029)   60 against  64  UNDECIDED
+  three or more adults, a second one follows           -0.219 (-0.346 to -0.092)   98 against  85  YES
+
+PART 2d. Unnamed adults: a dive with no whale number cannot count
+  calf: 120 clusters 'one stayed', 4 of them hold an unnamed adult's dive
+  no calf: 146 clusters 'one stayed', 3 of them hold an unnamed adult's dive
+
+PART 2e. Seen again 2 to 20 minutes later, 2015 left out
+  F      2334    1.7%
+  NNF     815    1.1%
+  ESCF    173    3.5%
+  ESF      18    0.0%
+  SLOWF    11    9.1%
+  FF       38    0.0%
+  SF      166   34.9%
+  NNSF     10   50.0%
+  ESCSF     3   66.7%
+  NNLD     44   40.9%
+  NNRD     33   45.5%
+  LD      117   52.1%
+  RD      122   50.8%
+  mixed    31    6.5%
+
+PART 2f. Calf marks shuffled among the clusters of one year and number of adults (nine codes, 1,000 times)
+  nine codes     -0.052, as low or lower by chance 0.111
+  planned rule   -0.192, as low or lower by chance 0.004
+
+PARTS 2g to 2j were added when the review was worked in, also after the results
+PART 2g. The years 2011 and 2012, the only ones with the code ESF
+  F NNF ESCF, 2011 and 2012 only                       -0.309 (-0.557 to -0.061)   32 against  53  YES
+  F NNF ESCF, all other years                          -0.056 (-0.139 to +0.026)  258 against 353  NO
+  nine codes, 2011 and 2012 only                       -0.027 (-0.247 to +0.194)   34 against  61  UNDECIDED
+  nine codes, all other years                          -0.056 (-0.139 to +0.026)  261 against 356  NO
+
+PART 2h. Mixed codes under narrower readings
+  nine codes and mixed, no plain F of class AC         -0.027 (-0.104 to +0.050)  297 against 417  NO
+  F NNF ESCF and mixed ones without ESF                -0.067 (-0.147 to +0.014)  292 against 407  NO
+
+PART 2i. The drop in larger clusters, a second adult within 60 s (nine codes)
+  three adults, calf: 39 of 60, 3.0 adults on average
+  three adults, no calf: 47 of 64, 3.0 adults on average
+  three adults                                         -0.156 (-0.312 to +0.001)   60 against  64  UNDECIDED
+  four or more, calf: 12 of 38, 5.1 adults on average
+  four or more, no calf: 13 of 21, 4.6 adults on average
+  four or more                                         -0.312 (-0.628 to +0.004)   38 against  21  UNDECIDED
+
+PART 2j. Counts named on the page
+  rows of adults: NNF 2357, ESCF 475, ESF 69
+  of these with a calf counted in the cluster: F 1590, NNF 2347, ESCF 475, ESF 69
+  code of the first diver, 295 calf cases: {'NNF': 143, 'F': 71, 'ESCF': 68, 'ESF': 9, 'FF': 4}
+  a lone adult beside a calf dives: 664 times on 230 days; the calf's flukes in 94, with mixed codes in 109

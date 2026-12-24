@@ -1,0 +1,24 @@
+3822 calls, 4 second credits dropped, 3034 targets, 13 days
+  last 1.535
+  none 1.551
+  T    1.433
+  K    1.431
+  TM   1.434
+  TC   1.431
+  P1 +0.1182, 12/13 days
+  P2 +0.1022, 11/13 days
+  P3 -0.0014, 5/13 days
+  P4 +0.0018, 10/13 days
+  seven development days: P1 +0.1090, P2 +0.0781, P3 -0.0019, P4 +0.0090
+  six later days: P1 +0.1289, P2 +0.1304, P3 -0.0009, P4 -0.0066
+DIRECT: does the caller repeat its last kind?
+  raw: 874/1185 without, 1388/1849 with
+  same recording, caller and wait (steps of 25%): with minus without +0.015 [-0.002, +0.054], 591 calls without and 883 with, 294 cells
+  leaving out one day: +0.009 to +0.026
+POST HOC, after the result was known
+  again +0.015; other voices rotated in time: mean +0.001, middle 95% -0.035 to +0.040, share as high 0.247
+  in-between call of the caller's last kind, minus of another kind +0.140; other voices rotated in time: mean +0.088, middle 95% +0.029 to +0.146, share as high 0.045
+  did the caller already repeat before the other call? -0.018; next repeat among the same calls +0.021 with that earlier repeat held equal
+  the call in between was of the caller's last kind +0.074, of another kind -0.067
+  only calls that fit entirely in the pause +0.043
+  development days +0.013, later days +0.020

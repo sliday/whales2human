@@ -1,0 +1,42 @@
+test 1, same tag
+   forecast at 90 s: 77 dives in 12 strata, 20 after a call; -33 s, p later 0.961
+   forecast at 120 s: 77 dives in 12 strata, 23 after a call; -50 s, p later 0.998
+   without depth: 82 dives in 12 strata, 19 after a call; +16 s, p later 0.251
+   log seconds: 82 dives in 12 strata, 19 after a call; -0.03 log, p later 0.615
+   without sw061: 75 dives in 11 strata, 15 after a call; -18 s, p later 0.750
+   without sw078: 82 dives in 12 strata, 19 after a call; -8 s, p later 0.615
+   without sw085: 75 dives in 11 strata, 18 after a call; -1 s, p later 0.473
+   without sw090: 68 dives in 10 strata, 16 after a call; -6 s, p later 0.559
+   without sw091: 66 dives in 10 strata, 16 after a call; +1 s, p later 0.442
+   without sw097: 75 dives in 11 strata, 18 after a call; -7 s, p later 0.583
+   without sw100: 74 dives in 11 strata, 17 after a call; -28 s, p later 0.886
+   without sw103: 77 dives in 11 strata, 17 after a call; -8 s, p later 0.590
+   without sw106: 77 dives in 11 strata, 18 after a call; -1 s, p later 0.513
+   without sw114: 76 dives in 11 strata, 18 after a call; -8 s, p later 0.602
+   without sw119: 82 dives in 12 strata, 19 after a call; -8 s, p later 0.607
+   without sw133: 75 dives in 11 strata, 18 after a call; -4 s, p later 0.528
+test 2, same tag and same calling of the wearer
+   forecast at 90 s: 20 dives in 4 strata, 7 after a call; -20 s, p later 0.798
+   forecast at 120 s: 19 dives in 5 strata, 7 after a call; -10 s, p later 0.665
+   without depth: 51 dives in 10 strata, 13 after a call; +21 s, p later 0.193
+   log seconds: 51 dives in 10 strata, 13 after a call; +0.04 log, p later 0.366
+   without sw061: 44 dives in 8 strata, 9 after a call; -12 s, p later 0.702
+   without sw078: 51 dives in 10 strata, 13 after a call; +3 s, p later 0.441
+   without sw085: 49 dives in 9 strata, 12 after a call; +8 s, p later 0.361
+   without sw090: 38 dives in 8 strata, 10 after a call; +20 s, p later 0.256
+   without sw091: 35 dives in 7 strata, 10 after a call; +21 s, p later 0.173
+   without sw097: 51 dives in 10 strata, 13 after a call; +3 s, p later 0.437
+   without sw100: 44 dives in 9 strata, 12 after a call; -11 s, p later 0.683
+   without sw103: 51 dives in 10 strata, 13 after a call; +3 s, p later 0.447
+   without sw106: 51 dives in 10 strata, 13 after a call; +3 s, p later 0.447
+   without sw114: 45 dives in 9 strata, 12 after a call; +5 s, p later 0.429
+   without sw119: 51 dives in 10 strata, 13 after a call; +3 s, p later 0.437
+   without sw133: 51 dives in 10 strata, 13 after a call; +3 s, p later 0.440
+the wearer's own codas as the cue
+   same tag: 87 dives in 13 strata, 18 after a call; -77 s, p later 1.000
+   same tag and same calling of others: 55 dives in 11 strata, 12 after a call; -85 s, p later 0.999
+median start after 10 m, by who called in the first 60 s
+   nobody listed: 87 dives, 216 s (153 to 269)
+   only another whale: 9 dives, 197 s (165 to 219)
+   only the wearer: 8 dives, 154 s (120 to 177)
+   both: 10 dives, 164 s (144 to 267)

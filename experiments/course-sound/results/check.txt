@@ -1,0 +1,5 @@
+19 March: Fork and Nalgene -0.145 (95 min), Fork and Tweak +0.368 (295 min), Nalgene and Tweak +0.393 (91 min)
+31 March: Pinchy and Fork +0.607 (269 min)
+1 April: TBB and Sam +0.490 (246 min)
+10 April: Laius and Soph +0.610 (63 min)
+average of four dates +0.478. Strangers +0.104, 95% below +0.342, p 0.0030

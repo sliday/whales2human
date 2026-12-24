@@ -1,0 +1,35 @@
+1. Is the reaction there? All cues, planned departure 15 m, then 30 m
+   >= 2 callers, 15 m: 442 cues, 50 left, 33.6 expected, ratio 1.49 (1.08 to 2.15), strangers 0.72, p 0.005
+   >= 2 callers, 30 m: 442 cues, 5 left, 4.4 expected, ratio 1.15 (0.22 to 2.77), strangers 0.57, p 0.104
+   >= 3 callers, 15 m: 204 cues, 26 left, 15.1 expected, ratio 1.73 (1.18 to 2.54), strangers 0.90, p 0.005
+   >= 3 callers, 30 m: 204 cues, 5 left, 1.7 expected, ratio 3.00 (0.82 to 7.17), strangers 0.81, p 0.010
+   control valid: True
+2. The same with the other animals still (at most a third moved more than 5 m in the last 60 s)
+   15 m: 250 cues, 30 left, 12.1 expected, ratio 2.49 (1.52 to 4.22), strangers 1.22, p 0.005
+   30 m: 250 cues, 3 left, 1.9 expected, ratio 1.56 (0.00 to 4.04), strangers 1.67, p 0.527
+3. T-128 on all cues
+   15 m: says shared, p 0.0017; placebo 369 cues, 39 left, 30.0 expected, p 0.0440; abstained 195 and 154
+   30 m: says no, p 0.4435; placebo 369 cues, 4 left, 4.8 expected, p 0.7292; abstained 195 and 154
+4. Studies as small as the whale one. Share with p < .05 (in brackets: that say support by all rules of T-128)
+   30 m, move calls 21: 4.2% (0.1%)  50: 8.0% (0.0%)  100: 8.0% (0.0%)  200: 10.0% (0.0%)  400: 19.5% (0.0%)  800: 25.5% (0.0%)
+   30 m, strangers  21: 3.3% (0.6%)  50: 4.0% (0.0%)  100: 4.5% (0.0%)  200: 5.5% (0.0%)  400: 5.0% (0.0%)  800: 10.5% (0.0%)
+   30 m, any call   21: 3.2% (0.3%)  50: 4.5% (0.0%)  100: 7.5% (0.0%)  200: 12.0% (0.0%)  400: 12.5% (0.0%)  800: 13.0% (0.0%)
+   30 m, any call: median ratio 0.79, 389 cues on average
+   15 m, move calls 21: 11.5% (3.1%)  50: 16.5% (2.0%)  100: 27.5% (1.0%)  200: 53.0% (3.0%)  400: 83.5% (2.5%)  800: 95.5% (0.0%)
+   15 m, strangers  21: 2.9% (0.6%)  50: 3.0% (0.0%)  100: 4.0% (0.0%)  200: 4.0% (0.5%)  400: 4.5% (0.0%)  800: 8.0% (0.0%)
+   15 m, any call   21: 3.5% (1.1%)  50: 4.5% (1.0%)  100: 4.5% (0.5%)  200: 7.5% (0.0%)  400: 10.0% (1.0%)  800: 12.5% (1.0%)
+   15 m, any call: median ratio 0.77, 389 cues on average
+5. Does it matter which call it is? Ratio after move calls over ratio after any call
+   15 m: 1.92 (1.39 to 2.73)
+   30 m: 1.53 (0.32 to 3.34)
+6. One kind at a time, as many calls as move calls or fewer, 50 draws, no vote
+   mo   442 cues, ratio 15 m 1.49, 30 m 1.15
+   ld   199 cues, ratio 15 m 1.73, 30 m 1.90
+   al   267 cues, ratio 15 m 1.50, 30 m 0.81
+   sn   523 cues, ratio 15 m 1.07, 30 m 0.85
+   cc   372 cues, ratio 15 m 0.71, 30 m 0.79
+   soc  515 cues, ratio 15 m 0.85, 30 m 0.70
+   agg  450 cues, ratio 15 m 0.81, 30 m 0.25
+VERDICT, move calls, 21 cues, 30 m: blind (4.2%)
+VERDICT, any call, 21 cues, 30 m: blind (3.2%)
+VERDICT, which call it is: matters

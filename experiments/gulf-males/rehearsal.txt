@@ -1,0 +1,39 @@
+THE VOTE, 24 h before and after: before 3.64 h a day, after 4.01; after/before 1.10 (0.93 to 1.32), p 0.277; 168 episodes, 122 weeks
+  share of all hours by site: DT 4%, GC 14%, MC 82%; weeks with any difference 69 of 122
+Beside it, no decision. (*) must be named in the headline if it does not agree
+  (*) no small flag within 3 h of the first and the last flag: before 0.63 h a day, after 0.84; after/before 1.35 (0.72 to 2.59), p 0.354; 101 episodes, 77 weeks
+  DT alone: before 0.44 h a day, after 1.01; after/before 2.32 (0.17 to 6.61), p 0.187; 37 episodes, 33 weeks
+  without DT: before 4.55 h a day, after 4.85; after/before 1.07 (0.89 to 1.28), p 0.464; 131 episodes, 89 weeks
+  GC alone: before 1.75 h a day, after 1.45; after/before 0.82 (0.52 to 1.33), p 0.408; 57 episodes, 30 weeks
+  without GC: before 4.61 h a day, after 5.32; after/before 1.15 (0.96 to 1.40), p 0.131; 111 episodes, 92 weeks
+  MC alone: before 6.70 h a day, after 7.48; after/before 1.12 (0.93 to 1.36), p 0.255; 74 episodes, 59 weeks
+  without MC: before 1.24 h a day, after 1.28; after/before 1.03 (0.66 to 1.58), p 0.882; 94 episodes, 63 weeks
+  2010 to 2013: before 5.86 h a day, after 6.26; after/before 1.07 (0.88 to 1.31), p 0.500; 84 episodes, 68 weeks
+  2014 to 2017: before 1.43 h a day, after 1.76; after/before 1.23 (0.84 to 1.90), p 0.313; 84 episodes, 54 weeks
+  (*) without GC in 2016: before 4.43 h a day, after 4.88; after/before 1.10 (0.92 to 1.32), p 0.290; 127 episodes, 106 weeks
+  (*) without MC in 2012: before 2.52 h a day, after 2.63; after/before 1.04 (0.81 to 1.33), p 0.731; 135 episodes, 97 weeks
+  site-years weigh the same: before 2.48 h a day, after 2.78; after/before 1.12 (0.89 to 1.57), p 0.366; 18 episodes, 18 weeks
+  (*) without the three weeks that differ most: before 3.54 h a day, after 3.81; after/before 1.08 (0.92 to 1.27), p 0.350; 162 episodes, 119 weeks
+  12 h before and after: before 4.23 h a day, after 4.43; after/before 1.05 (0.80 to 1.36), p 0.725; 159 episodes, 118 weeks
+  48 h before and after: before 3.28 h a day, after 3.59; after/before 1.09 (0.93 to 1.31), p 0.290; 149 episodes, 105 weeks
+  labels up to 6 h apart make one episode: before 3.56 h a day, after 3.76; after/before 1.06 (0.89 to 1.27), p 0.528; 194 episodes, 124 weeks
+  labels up to 24 h apart make one episode: before 3.62 h a day, after 3.96; after/before 1.09 (0.91 to 1.32), p 0.342; 150 episodes, 122 weeks
+  labels up to 50 h apart make one episode: before 3.82 h a day, after 4.16; after/before 1.09 (0.90 to 1.34), p 0.380; 122 episodes, 114 weeks
+  episodes with five labelled slots or more: before 3.58 h a day, after 3.94; after/before 1.10 (0.90 to 1.35), p 0.351; 119 episodes, 95 weeks
+  no slot with both labels inside: before 1.40 h a day, after 1.72; after/before 1.23 (0.83 to 1.88), p 0.322; 119 episodes, 89 weeks
+  the middle class in place of the large one: before 3.49 h a day, after 3.59; after/before 1.03 (0.87 to 1.23), p 0.762; 238 episodes, 179 weeks
+  clicks without a label count as the nearest label: before 5.24 h a day, after 5.44; after/before 1.04 (0.89 to 1.22), p 0.635; 168 episodes, 122 weeks
+  (*) every slot with clicks and no middle or large flag counts as a group: before 5.97 h a day, after 6.45; after/before 1.08 (0.94 to 1.25), p 0.292; 168 episodes, 122 weeks
+  hours of the small class a day, by distance from the episode:
+     -72 to  -48 h: 3.70 (167)
+     -48 to  -24 h: 3.79 (168)
+     -24 to  -12 h: 3.49 (168)
+     -12 to   -6 h: 3.83 (168)
+      -6 to   -1 h: 3.86 (168)
+      -1 to   +0 h: 4.35 (167)
+      +0 to   +1 h: 4.24 (168)
+      +1 to   +6 h: 4.49 (168)
+      +6 to  +12 h: 4.27 (168)
+     +12 to  +24 h: 3.65 (168)
+     +24 to  +48 h: 4.08 (168)
+     +48 to  +72 h: 4.06 (168)

@@ -1,0 +1,5 @@
+exact time: CB 2017-06-15 00:00:00
+exact time: KOA 2019-09-04 19:00:00
+exact time: QN 2017-07-01 10:00:00
+all after 2016: visits 44, missing +0.066 (-0.145 to +0.262), mirror -0.124, undecided
+read from the drawing: visits 41, missing +0.055 (-0.152 to +0.248), mirror -0.113, no

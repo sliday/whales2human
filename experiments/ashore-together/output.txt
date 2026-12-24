@@ -1,0 +1,24 @@
+EU+MED+US left out winters (1994, 2015) strandings {'sperm': 340, 'baleen': 1118, 'beaked': 566, 'pilot': 1222}
+  sperm near 19, chance 15.3, p 0.1780; reference 58; R 1.29 (0.81-1.85); baleen R 1.19 (1.00-1.36); ratio 1.09 (0.69-1.56)
+  extra strandings per stranding: sperm 0.012 (-0.010 to 0.033), baleen 0.015 (-0.000 to 0.030), difference -0.003 (-0.026 to 0.019)
+  without winter 1997/1998: n 322, near 15, chance 13.2, p 0.3251, ratio to baleen 1.00
+  without Scotland and N England: n 230, near 8, chance 6.1, p 0.2521, ratio to baleen 1.02
+  north-west Europe alone: n 187, near 16, reference 45, R 1.49
+  Mediterranean and US alone: n 153, near 3, reference 13, R 0.84
+  VERDICT NO
+  sperm   n 340 near 19 chance 15.5 p 0.1798 reference 58 season factor 0.258 R 1.29 extra 0.012
+  baleen  n 1118 near 110 chance 100.6 p 0.1528 reference 440 season factor 0.212 R 1.19 extra 0.015
+  beaked  n 566 near 49 chance 29.5 p 0.0010 reference 95 season factor 0.191 R 2.71 extra 0.055
+  pilot   n 1222 near 360 chance 306.1 p 0.0010 reference 1256 season factor 0.227 R 1.26 extra 0.061
+EU+MED+US left out winters () strandings {'sperm': 360, 'baleen': 1151, 'beaked': 585, 'pilot': 1264}
+  sperm near 20, chance 16.3, p 0.1810; reference 63; R 1.24 (0.81-1.75); baleen R 1.16 (0.99-1.33); ratio 1.07 (0.69-1.49)
+  extra strandings per stranding: sperm 0.010 (-0.010 to 0.031), baleen 0.013 (-0.002 to 0.027), difference -0.003 (-0.024 to 0.019)
+  without winter 1997/1998: n 342, near 16, chance 14.2, p 0.3399, ratio to baleen 0.97
+  without Scotland and N England: n 244, near 8, chance 6.4, p 0.2961, ratio to baleen 1.01
+  north-west Europe alone: n 203, near 17, reference 49, R 1.40
+  Mediterranean and US alone: n 157, near 3, reference 14, R 0.80
+  VERDICT NO
+  sperm   n 360 near 20 chance 16.4 p 0.1888 reference 63 season factor 0.261 R 1.24 extra 0.010
+  baleen  n 1151 near 110 chance 101.5 p 0.1748 reference 446 season factor 0.214 R 1.16 extra 0.013
+  beaked  n 585 near 49 chance 29.8 p 0.0020 reference 96 season factor 0.195 R 2.63 extra 0.052
+  pilot   n 1264 near 366 chance 313.1 p 0.0020 reference 1297 season factor 0.225 R 1.25 extra 0.058

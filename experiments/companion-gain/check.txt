@@ -1,0 +1,4 @@
+rows 24890 down, 12142 not
+cases 838 after came up, 345 after went down; own forecast wrong in 16.1 of 100
+gain +1.33% , moved companions +0.10%, difference +1.22%; p 0.040
+wrong forecasts fewer per 100: +0.21

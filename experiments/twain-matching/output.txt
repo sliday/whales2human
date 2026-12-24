@@ -1,0 +1,8 @@
+PLANNED: all 27 pairs                        n 27  r -0.17  upper p 0.7787  lower p 0.2213  mirror +0.47  not shown
+phase 1 alone                                n 14  r +0.45  upper p 0.0565  lower p 0.9435  mirror +0.57  not shown
+phase 2 alone                                n 13  r -0.45  upper p 0.9301  lower p 0.0700  mirror +0.39  not shown
+without pairs 1, 15, 21                      n 24  r -0.77  upper p 1.0000  lower p 0.0001  mirror +0.49  opposite
+timeline, every answered broadcast           n 30  r -0.11  upper p 0.7291  lower p 0.2710  mirror +0.33  not shown
+matches by the authors' rule, phase 1: 9; her delays shuffled inside the phase: middle 7, average 7.2, 95% range 5 to 10, share as high 0.153
+matches by the authors' rule, phase 2: 2; her delays shuffled inside the phase: middle 4, average 4.1, 95% range 1 to 7, share as high 0.970
+odds ratio of the phases after shuffling: middle 2.2, share 9.9 or more 0.040

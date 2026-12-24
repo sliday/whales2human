@@ -1,0 +1,28 @@
+corrected/heading-windows.csv: 617 whales, 44 station-days, 172341 pairs more than a day apart
+   0.3 to  1.5 h  +0.131 (+0.100 to +0.151)  4780 pairs, 26 runs of days
+   1.5 to  4.0 h  +0.049 (+0.022 to +0.063)  4837 pairs, 14 runs of days
+   4.0 to  5.2 h  -0.040 (-0.164 to +0.080)  1489 pairs, 7 runs of days
+   5.2 to  7.2 h  -0.098 (-0.187 to -0.023)  2270 pairs, 5 runs of days
+   7.2 to 11.4 h  -0.123 (-0.167 to +0.076)  2713 pairs, 6 runs of days
+  11.4 to 13.4 h  -0.198 (-0.256 to -0.065)  182 pairs, 4 runs of days
+  13.4 to 17.6 h  -0.047 (-0.158 to +0.210)  204 pairs, 6 runs of days
+  17.6 to 19.6 h  -0.042 (-0.330 to -0.005)  56 pairs, 4 runs of days
+  19.6 to 23.5 h  -0.052 (-0.158 to +0.113)  56 pairs, 4 runs of days
+  23.5 to 26.0 h  -0.386 (-0.664 to +0.270)  63 pairs, 3 runs of days
+  26.0 to 48.0 h  -0.039 (-0.074 to +0.189)  2268 pairs, 5 runs of days
+  12.4 h minus 6.2 h  -0.100 (-0.185 to +0.119), 6 runs of days
+corrected/season-windows.csv: 521 whales, 39 station-days, 52460 pairs more than a day apart
+   0.3 to  1.5 h  +0.337 (+0.199 to +0.352)  4614 pairs, 25 runs of days
+   1.5 to  4.0 h  +0.120 (-0.013 to +0.136)  3036 pairs, 15 runs of days
+   4.0 to  5.2 h  +0.051 (-0.188 to +0.059)  700 pairs, 7 runs of days
+   5.2 to  7.2 h  -0.090 (-0.182 to +0.068)  824 pairs, 4 runs of days
+   7.2 to 11.4 h  -0.186 (-0.187 to +0.135)  6132 pairs, 5 runs of days
+  11.4 to 13.4 h  -0.093 (-1.187 to +0.080)  2563 pairs, 4 runs of days
+  13.4 to 17.6 h  -0.109 (-0.113 to +0.165)  2633 pairs, 2 runs of days
+  17.6 to 19.6 h  +0.202 (+0.128 to +0.202)  580 pairs, 2 runs of days
+  19.6 to 23.5 h  +0.206 (-0.332 to +0.210)  5383 pairs, 4 runs of days
+  23.5 to 26.0 h  +0.238 (-0.007 to +0.241)  1895 pairs, 3 runs of days
+  26.0 to 48.0 h  -0.082 (-0.083 to +0.184)  8024 pairs, 5 runs of days
+  12.4 h minus 6.2 h  -0.003 (-1.702 to +0.203), 6 runs of days
+all files together
+  12.4 h minus 6.2 h  -0.009 (-0.185 to +0.082), 12 runs of days

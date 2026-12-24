@@ -1,0 +1,4 @@
+rolled over 60 degrees against back up, gap between clicks: -2.72% (95% by date -3.9 to -1.5), shorter on 17 of 22 tags, exact sign flips over dates two-sided p 0.0065
+   turning sideways taken out: -2.78% (95% by date -3.8 to -1.8), shorter on 18 of 22 tags, exact sign flips over dates two-sided p 0.0012
+   turning up and down taken out too: -2.74% (95% by date -3.8 to -1.7), shorter on 19 of 22 tags, exact sign flips over dates two-sided p 0.0009
+   what the turning sideways takes away: +0.06% (95% by date -0.2 to +0.5), shorter on 13 of 22 tags, exact sign flips over dates two-sided p 0.3792

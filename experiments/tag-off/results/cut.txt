@@ -1,0 +1,176 @@
+== before-speaking/score.py --real
+own calls: 55, tags 17
+   M1 tilt       +3.4 rank points (-4.2 to +11.1)  p 0.3756  dates above zero 7/13  without sw061b +4.3 one-sided p 0.1557
+   M2 slow push  +6.4 rank points (-1.1 to +13.8)  p 0.0986  dates above zero 9/13  without sw061b +7.9 one-sided p 0.0327
+calls of others, guard: 581, tags 16
+   M1 tilt       +0.7 rank points (-1.7 to +3.1)  p 0.5548  dates above zero 3/11  without sw061b +2.9 one-sided p 0.0274
+   M2 slow push  +1.3 rank points (-1.1 to +3.7)  p 0.2663  dates above zero 5/11  without sw061b +3.4 one-sided p 0.0121
+
+== moved-first/score.py --real
+wearer codas credited to two wearers 109 rows
+before another whale's call: starts 124, tags 16, dates 11
+   M1 turning  +2.4 rank points (-2.7 to +7.5)  p 0.3597   dates above zero 8/11   without sw061b +5.1 p 0.0955
+   M2 effort  -11.7 rank points (-16.7 to -6.6)  p 0.0001   dates above zero 2/11   without sw061b -10.5 p 0.0007
+   M3 depth   +18.1 rank points (+13.1 to +23.2)  p 0.0001   dates above zero 11/11   without sw061b +16.9 p 0.0001
+after another whale's call: starts 124, tags 16, dates 11
+   M1 turning  +3.0 rank points (-2.1 to +8.1)  p 0.2399   dates above zero 6/11   without sw061b +5.8 p 0.0528
+   M2 effort   -8.3 rank points (-13.3 to -3.2)  p 0.0016   dates above zero 3/11   without sw061b -4.9 p 0.1021
+   M3 depth   +18.8 rank points (+13.7 to +23.9)  p 0.0001   dates above zero 11/11   without sw061b +20.1 p 0.0001
+before the wearer's own call: starts 71, tags 20, dates 13
+   M1 turning  +0.8 rank points (-6.0 to +7.6)  p 0.8152   dates above zero 6/13   without sw061b -1.5 p 0.6867
+   M2 effort  -10.5 rank points (-17.2 to -3.8)  p 0.0017   dates above zero 3/13   without sw061b -9.2 p 0.0132
+   M3 depth   +17.9 rank points (+11.1 to +24.8)  p 0.0001   dates above zero 11/13   without sw061b +13.1 p 0.0006
+after the wearer's own call: starts 71, tags 20, dates 13
+   M1 turning +11.5 rank points (+4.8 to +18.1)  p 0.0008   dates above zero 11/13   without sw061b +10.7 p 0.0050
+   M2 effort   +4.0 rank points (-2.6 to +10.6)  p 0.2474   dates above zero 7/13   without sw061b +7.1 p 0.0583
+   M3 depth   +18.4 rank points (+11.7 to +25.0)  p 0.0001   dates above zero 10/13   without sw061b +14.6 p 0.0003
+
+== woken/score.py --real
+silent listener  starts 33  +8.0 rank points (-1.8 to +17.7)  p 0.1124  effort x1.27  dates above zero 4/9  without sw061b +13.2 one-sided p 0.0133 (n 23)
+wearer replies   starts 25  +29.3 rank points (+18.1 to +40.5)  p 0.0001  effort x2.10  dates above zero 8/8  without sw061b +31.0 one-sided p 0.0001 (n 19)
+
+== moved-first/deaf.py
+sw078a sw078b no copies
+sw078a hears sw078c: copies   9, offset   +2466.8 s, same gaps             surface   0/ 17  below   9/ 23
+sw078a hears sw078c: copies   9, offset   +2466.8 s, same number of clicks surface   0/ 17  below  16/ 23
+sw078b sw078a no copies
+sw078b sw078c copies on one clock 4 - left out
+sw078c hears sw078a: copies   9, offset   -2466.8 s, same gaps             surface   6/118  below   3/  8
+sw078c hears sw078a: copies   9, offset   -2466.8 s, same number of clicks surface  11/118  below   6/  8
+sw078c sw078b copies on one clock 4 - left out
+sw090a hears sw090b: copies 176, offset   +1449.7 s, same gaps             surface   1/ 42  below 104/141
+sw090a hears sw090b: copies 176, offset   +1449.7 s, same number of clicks surface   4/ 42  below 133/141
+sw090b hears sw090a: copies 176, offset   -1449.7 s, same gaps             surface  11/ 21  below  93/123
+sw090b hears sw090a: copies 176, offset   -1449.7 s, same number of clicks surface  18/ 21  below 119/123
+sw091a hears sw091b: copies  60, offset   +2000.2 s, same gaps             surface   0/ 18  below   1/  1
+sw091a hears sw091b: copies  60, offset   +2000.2 s, same number of clicks surface   0/ 18  below   1/  1
+sw091b hears sw091a: copies  60, offset   -2000.2 s, same gaps             surface   0/ 49  below   1/  1
+sw091b hears sw091a: copies  60, offset   -2000.2 s, same number of clicks surface   0/ 49  below   1/  1
+sw100a sw100b copies on one clock 1 - left out
+sw100b sw100a copies on one clock 1 - left out
+sw106a sw106b no copies
+sw106b sw106a no copies
+sw114a sw114b no copies
+sw114b sw114a no copies
+sw119a hears sw119b: copies  74, offset   +1870.2 s, same gaps             surface   0/  0  below  53/ 73
+sw119a hears sw119b: copies  74, offset   +1870.2 s, same number of clicks surface   0/  0  below  73/ 73
+sw119b hears sw119a: copies  74, offset   -1870.2 s, same gaps             surface   1/  2  below  51/ 71
+sw119b hears sw119a: copies  74, offset   -1870.2 s, same number of clicks surface   1/  2  below  71/ 71
+same gaps: pairs 4, loss at the surface +42 points, shifted +2, excess +39 (+20 to +60), one-sided p 0.0002
+same number of clicks: pairs 4, loss at the surface +58 points, shifted +1, excess +57 (+33 to +83), one-sided p 0.0002
+
+== right-handed/score.py --real
+tags 25, whales 18, rolls over 1768, dives 164, by tag 106a 66, 106b 72, 114a 66, 114b 80, 119a 89, 119b 85, 061a 64, 061b 64, 061c 72, 078a 115, 078b 42, 078c 104, 085a 88, 090a 90, 090b 66, 090c 67, 091a 63, 091b 82, 097a 60, 100a 25, 100b 71, 103a 66, 115a 13, 133a 106, 134a 52
+1. all whales: 62.3% by the positive side, whales over half 16 of 18, two-sided p 0.0001
+2. own side: spread of the tags 9.5 points, dives dealt at random 6.8, p 0.0012
+   by tag, % positive: 106a FRUIT 70 (66), 106b SOURSOP 49 (72), 114a SOPH 65 (66), 114b JOCASTA 40 (80), 119a SALLY 64 (89), 119b TBB 46 (85), 061a ? 62 (64), 061b ATWOOD 62 (64), 061c ? 65 (72), 078a FORK 57 (115), 078b NALGENE 67 (42), 078c TWEAK 50 (104), 085a FORK 60 (88), 090a PINCHY 63 (90), 090b FORK 70 (66), 090c ? 73 (67), 091a TBB 65 (63), 091b SAM 74 (82), 097a TBB 50 (60), 100a LAIUS 60 (25), 100b SOPH 80 (71), 103a UNID 59 (66), 115a ? 62 (13), 133a JOCASTA 67 (106), 134a LAIUS 58 (52)
+   the same whale on two tags (9 pairs): differ by 12.1 points, any two tags 10.5, p 0.7340
+
+== right-handed/dates.py, #1993
+all tags: 25 tags on 14 dates, by the left side 60.9% (95% over dates 57.7 to 64.0), over half on 13, exact two-sided p 0.00024; by date 106 59, 114 53, 119 55, 061 63, 078 58, 085 60, 090 69, 091 70, 097 50, 100 70, 103 59, 115 62, 133 67, 134 58
+without the three tags with a turned axis: 22 tags on 14 dates, by the left side 63.2% (95% over dates 60.1 to 66.0), over half on 13, exact two-sided p 0.00024; by date 106 70, 114 65, 119 64, 061 63, 078 58, 085 60, 090 69, 091 70, 097 50, 100 70, 103 59, 115 62, 133 67, 134 58
+
+== sleeping-heart/score.py --real
+sw14_114a rest at  6263 s: beat  14.7 a minute, height 0.33 (shuffled 99% 0.09), p 0.002, thirds 15.1 14.7 13.5, coherence with pressure 0.01
+sw15_078b rest at  4506 s: beat  10.8 a minute, height 0.26 (shuffled 99% 0.09), p 0.002, thirds 11.0 5.4 10.7, coherence with pressure 0.08
+sw15_078b rest at  6366 s: beat  10.9 a minute, height 0.23 (shuffled 99% 0.11), p 0.002, thirds 11.5 10.7 10.6, coherence with pressure 0.01
+sw15_078b rest at  8561 s: beat  10.9 a minute, height 0.36 (shuffled 99% 0.13), p 0.002, thirds 11.0 11.1 10.4, coherence with pressure 0.11
+sw15_085a rest at  5839 s: beat  14.1 a minute, height 0.49 (shuffled 99% 0.11), p 0.002, thirds 13.6 14.5 14.6, coherence with pressure 0.05
+sw15_085a rest at  7282 s: beat  13.6 a minute, height 0.55 (shuffled 99% 0.13), p 0.002, thirds 13.3 13.9 13.6, coherence with pressure 0.12
+sw15_085a rest at 15190 s: beat  12.8 a minute, height 0.46 (shuffled 99% 0.14), p 0.002, thirds 11.7 13.6 13.0, coherence with pressure 0.07
+sw15_085a rest at 16251 s: beat  13.0 a minute, height 0.36 (shuffled 99% 0.17), p 0.002, thirds 11.3 14.0 14.3, coherence with pressure 0.02
+sw15_090a rest at 13494 s: beat  14.9 a minute, height 0.44 (shuffled 99% 0.09), p 0.002, thirds 14.1 15.1 15.1, coherence with pressure 0.02
+sw15_090a rest at 15104 s: beat  14.7 a minute, height 0.45 (shuffled 99% 0.14), p 0.002, thirds 14.9 14.6 14.7, coherence with pressure 0.00
+sw15_090a rest at 16542 s: beat  14.3 a minute, height 0.37 (shuffled 99% 0.10), p 0.002, thirds 12.7 15.1 14.5, coherence with pressure 0.09
+sw15_090a rest at 18086 s: beat  14.4 a minute, height 0.45 (shuffled 99% 0.10), p 0.002, thirds 13.9 14.3 14.6, coherence with pressure 0.01
+sw15_090a rest at 19728 s: beat  13.9 a minute, height 0.36 (shuffled 99% 0.11), p 0.002, thirds 13.4 13.8 14.3, coherence with pressure 0.01
+sw15_090b rest at 12053 s: beat  12.4 a minute, height 0.24 (shuffled 99% 0.10), p 0.002, thirds 12.4 13.0 12.2, coherence with pressure 0.01
+sw15_090b rest at 13652 s: beat  11.4 a minute, height 0.22 (shuffled 99% 0.13), p 0.002, thirds 10.4 11.7 11.2, coherence with pressure 0.01
+sw15_090b rest at 15099 s: beat  11.6 a minute, height 0.15 (shuffled 99% 0.10), p 0.002, thirds 6.3 13.1 11.0, coherence with pressure 0.02
+sw15_090b rest at 16636 s: beat  11.3 a minute, height 0.24 (shuffled 99% 0.10), p 0.002, thirds 21.9 5.6 11.3, coherence with pressure 0.04
+sw15_090b rest at 18272 s: beat  12.0 a minute, height 0.42 (shuffled 99% 0.16), p 0.002, thirds 12.7 15.4 11.3, coherence with pressure 0.02
+sw15_100a rest at  4065 s: beat  16.3 a minute, height 0.53 (shuffled 99% 0.10), p 0.002, thirds 16.7 16.3 16.0, coherence with pressure 0.10
+sw15_100a rest at  5741 s: beat  16.0 a minute, height 0.51 (shuffled 99% 0.12), p 0.002, thirds 16.4 16.1 15.8, coherence with pressure 0.28
+sw15_100a rest at 13440 s: beat  16.0 a minute, height 0.43 (shuffled 99% 0.08), p 0.002, thirds 16.5 15.8 15.5, coherence with pressure 0.03
+sw15_100a rest at 15487 s: beat  14.9 a minute, height 0.43 (shuffled 99% 0.09), p 0.002, thirds 15.4 14.5 14.8, coherence with pressure 0.00
+sw15_100a rest at 17188 s: beat  14.5 a minute, height 0.49 (shuffled 99% 0.10), p 0.002, thirds 15.0 14.6 14.2, coherence with pressure 0.03
+sw15_100a rest at 19070 s: beat  15.3 a minute, height 0.51 (shuffled 99% 0.10), p 0.002, thirds 15.7 14.9 15.1, coherence with pressure 0.02
+sw15_100b rest at 10683 s: beat  13.4 a minute, height 0.28 (shuffled 99% 0.09), p 0.002, thirds 13.3 14.0 13.2, coherence with pressure 0.03
+sw15_100b rest at 12748 s: beat  13.0 a minute, height 0.20 (shuffled 99% 0.09), p 0.002, thirds 12.1 13.3 13.1, coherence with pressure 0.01
+sw15_100b rest at 14429 s: beat  13.9 a minute, height 0.17 (shuffled 99% 0.10), p 0.002, thirds 14.1 4.2 12.6, coherence with pressure 0.03
+sw15_100b rest at 16324 s: beat  12.8 a minute, height 0.26 (shuffled 99% 0.09), p 0.002, thirds 14.0 12.4 12.9, coherence with pressure 0.05
+1. a beat in 28 of 28 rests
+2. rate by tag: sw14_114a 14.7 (from 14.7 to 14.7), sw15_078b 10.9 (from 10.8 to 10.9), sw15_085a 13.4 (from 12.8 to 14.1), sw15_090a 14.4 (from 13.9 to 14.9), sw15_090b 11.7 (from 11.3 to 12.4), sw15_100a 15.5 (from 14.5 to 16.3), sw15_100b 13.3 (from 12.8 to 13.9) | tags dealt anew p 0.0001
+3. sw14_114a rest at  6263: a push is like the mean of the others r 0.61, random phases 0.43 (best of 100 0.46)
+3. sw15_078b rest at  4506: a push is like the mean of the others r 0.78, random phases 0.52 (best of 100 0.55)
+3. sw15_078b rest at  6366: a push is like the mean of the others r 0.81, random phases 0.59 (best of 100 0.62)
+3. sw15_078b rest at  8561: a push is like the mean of the others r 0.86, random phases 0.61 (best of 100 0.65)
+3. sw15_085a rest at  5839: a push is like the mean of the others r 0.71, random phases 0.46 (best of 100 0.49)
+3. sw15_085a rest at  7282: a push is like the mean of the others r 0.73, random phases 0.45 (best of 100 0.49)
+3. sw15_085a rest at 15190: a push is like the mean of the others r 0.72, random phases 0.49 (best of 100 0.53)
+3. sw15_085a rest at 16251: a push is like the mean of the others r 0.66, random phases 0.53 (best of 100 0.57)
+3. sw15_090a rest at 13494: a push is like the mean of the others r 0.60, random phases 0.45 (best of 100 0.47)
+3. sw15_090a rest at 15104: a push is like the mean of the others r 0.46, random phases 0.49 (best of 100 0.52)
+3. sw15_090a rest at 16542: a push is like the mean of the others r 0.61, random phases 0.42 (best of 100 0.45)
+3. sw15_090a rest at 18086: a push is like the mean of the others r 0.57, random phases 0.41 (best of 100 0.44)
+3. sw15_090a rest at 19728: a push is like the mean of the others r 0.54, random phases 0.40 (best of 100 0.43)
+3. sw15_090b rest at 12053: a push is like the mean of the others r 0.44, random phases 0.44 (best of 100 0.47)
+3. sw15_090b rest at 13652: a push is like the mean of the others r 0.45, random phases 0.49 (best of 100 0.53)
+3. sw15_090b rest at 15099: a push is like the mean of the others r 0.45, random phases 0.41 (best of 100 0.44)
+3. sw15_090b rest at 16636: a push is like the mean of the others r 0.44, random phases 0.41 (best of 100 0.44)
+3. sw15_090b rest at 18272: a push is like the mean of the others r 0.43, random phases 0.59 (best of 100 0.62)
+3. sw15_100a rest at  4065: a push is like the mean of the others r 0.77, random phases 0.50 (best of 100 0.53)
+3. sw15_100a rest at  5741: a push is like the mean of the others r 0.80, random phases 0.41 (best of 100 0.46)
+3. sw15_100a rest at 13440: a push is like the mean of the others r 0.76, random phases 0.44 (best of 100 0.47)
+3. sw15_100a rest at 15487: a push is like the mean of the others r 0.79, random phases 0.48 (best of 100 0.52)
+3. sw15_100a rest at 17188: a push is like the mean of the others r 0.78, random phases 0.49 (best of 100 0.53)
+3. sw15_100a rest at 19070: a push is like the mean of the others r 0.80, random phases 0.52 (best of 100 0.55)
+3. sw15_100b rest at 10683: a push is like the mean of the others r 0.46, random phases 0.40 (best of 100 0.43)
+3. sw15_100b rest at 12748: a push is like the mean of the others r 0.46, random phases 0.41 (best of 100 0.44)
+3. sw15_100b rest at 14429: a push is like the mean of the others r 0.51, random phases 0.43 (best of 100 0.45)
+3. sw15_100b rest at 16324: a push is like the mean of the others r 0.47, random phases 0.43 (best of 100 0.46)
+3. fixed shape in 24 of 28 rests
+   sw15_078b: mean pushes of two rests alike r 0.93
+   sw15_085a: mean pushes of two rests alike r 0.84
+   sw15_090a: mean pushes of two rests alike r 0.84
+   sw15_090b: mean pushes of two rests alike r 0.74
+   sw15_100a: mean pushes of two rests alike r 0.89
+   sw15_100b: mean pushes of two rests alike r 0.76
+4a. coherence with pressure below .2 in 27 of 28
+4b. sw15_090a and sw15_090b, common rest at 13494 s: 14.9 and 12.4 a minute, together r +0.09, at far lags 95% +0.15
+4b. sw15_090a and sw15_090b, common rest at 15104 s: 14.6 and 11.4 a minute, together r +0.09, at far lags 95% +0.22
+4b. sw15_090a and sw15_090b, common rest at 16542 s: 14.3 and 11.5 a minute, together r +0.10, at far lags 95% +0.15
+4b. sw15_090a and sw15_090b, common rest at 18086 s: 14.4 and 11.3 a minute, together r +0.14, at far lags 95% +0.18
+4b. sw15_090a and sw15_090b, common rest at 19728 s: 13.9 and 12.0 a minute, together r +0.10, at far lags 95% +0.14
+4b. sw15_100a and sw15_100b, common rest at 13440 s: 16.0 and 13.3 a minute, together r +0.03, at far lags 95% +0.07
+4b. sw15_100a and sw15_100b, common rest at 15487 s: 14.9 and 12.9 a minute, together r +0.07, at far lags 95% +0.10
+4b. sw15_100a and sw15_100b, common rest at 17188 s: 14.5 and 13.9 a minute, together r +0.05, at far lags 95% +0.08
+4b. sw15_100a and sw15_100b, common rest at 19070 s: 15.3 and 12.8 a minute, together r +0.03, at far lags 95% +0.09
+5. last third minus first +0.14 a minute, higher in 11 of 27 rests, one-sided p 0.3438 (tags whole)
+
+== roll-to-look/score.py --real, #1993
+22 tags on 14 dates, 66 hours; on a side 29%, upright 22%, rolling faster than 2 degrees a second 64%
+VOTE 1, share of the turning toward back or belly: 59%, above one half on 22 of 22 tags, one-sided p over dates 0.00006
+VOTE 2, turning seen from above, on a side against upright: x1.28, above one on 18 of 22 tags, one-sided p over dates 0.00012
+   turning up and down, on a side against upright: x0.85, below one on 17 of 22, one-sided p for smaller 0.05573
+   on a side, net turning to one hand as a share of all turning seen from above: +32%
+
+== roll-to-look/check.py, #1993
+share of the turning toward back or belly: median tag 0.60, above 0.5 on 22 of 22, two-sided Wilcoxon p 0.000000
+turning seen from above, on a side against upright: median tag 1.35, above 1 on 20 of 22, two-sided Wilcoxon p 0.000005
+turning up and down, on a side against upright: median tag 0.85, above 1 on 6 of 22, two-sided Wilcoxon p 0.014095
+
+== scan-or-gaze/score.py --real, #1990
+18 tags on 13 dates, 738 windows; speed 1.55 m/s, scatter within dives 24%, trust of the speed 0.92
+turning sideways on the gap -0.43 (-0.87 to -0.10); on the speed as measured -0.21 (-0.38 to -0.06)
+THE VOTE, error of the speed allowed for: -0.23 (95% over dates -0.41 to -0.06) -> not the speed: no gaze, no curved path; above zero on 4 of 18 tags
+   14_106a -0.05 (41), 14_114a +0.07 (32), 14_119a -0.34 (72), 15_061b -0.12 (33), 15_078a -0.96 (63), 15_078b -0.41 (36), 15_078c -0.51 (29), 15_085a -0.16 (27), 15_090a +0.21 (52), 15_090c -0.78 (28), 15_091a -0.04 (47), 15_091b -0.17 (35), 15_097a -0.54 (62), 15_100b -0.13 (40), 16_103a -0.47 (27), 16_133a +0.18 (33), 16_134a -0.24 (30), 15_061c +0.31 (51)
+
+== belly-up/rolled.py, #1908
+vote 1, back up against belly up, clicks of sw16_134ad: +6.47% (95% by date +3.8 to +9.8), above zero on 17 of 22, two-sided p 0.002
+vote 2, right side up against left side up, clicks of sw16_134ad: -0.11% (95% by date -2.8 to +2.1), above zero on 11 of 22, two-sided p 0.854
+on a side against back up: gap -2.47% (95% by date -3.5 to -1.3), above zero on 4 of 22, mean of dates -2.20%, below zero on 12 of 14, exact sign flips over dates two-sided p 0.0116
+belly up against back up: gap -3.00% (95% by date -4.9 to -1.3), above zero on 6 of 22, mean of dates -3.23%, below zero on 9 of 14, exact sign flips over dates two-sided p 0.0125
+belly up against on a side: gap -0.54% (95% by date -2.2 to +0.9), above zero on 9 of 22, mean of dates -1.03%, below zero on 9 of 14, exact sign flips over dates two-sided p 0.2933
+rolled, side or belly, against back up: gap -2.74% (95% by date -4.0 to -1.5), above zero on 6 of 22, mean of dates -2.71%, below zero on 11 of 14, exact sign flips over dates two-sided p 0.0068
+

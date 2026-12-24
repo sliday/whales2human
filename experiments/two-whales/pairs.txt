@@ -1,0 +1,22 @@
+5151 unit U  codas 342  blocks of 3 or more 7
+5560 unit F  codas 285  blocks of 3 or more 12
+5561 unit F  codas 136  blocks of 3 or more 8
+5562 unit U  codas 76  blocks of 3 or more 5
+5722 unit F  codas 300  blocks of 3 or more 13
+5727 unit F  codas 216  blocks of 3 or more 8
+5978 unit J  codas 136  blocks of 3 or more 5
+5981 unit J  codas 120  blocks of 3 or more 8
+5987 unit J  codas 123  blocks of 3 or more 8
+pair        unit  codas  dates  shared  S       p
+5151 5562   U     418    10      2   0.934   0.00446
+5560 5561   F     421    17      5   0.812   0.00057
+5560 5722   F     585    23      4   0.971   0.00005
+5560 5727   F     501    19      5   0.715   0.00265
+5561 5722   F     436    19      2   0.898   0.00020
+5561 5727   F     352    15      3   0.721   0.00663
+5722 5727   F     516    18      5   0.980   0.00002
+5978 5981   J     256     9      5   0.565   0.09375
+5978 5987   J     259    10      4   0.820   0.01667
+5981 5987   J     243    11      5   0.784   0.00625
+with 5722: 3 pairs, median S 0.971, from 0.898 to 0.980
+without 5722: 7 pairs, median S 0.784, from 0.565 to 0.934

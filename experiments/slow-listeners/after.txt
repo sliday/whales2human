@@ -1,0 +1,19 @@
+2022 and 2024 to 2025
+  as scored                                      -0.010  95% [-0.027, +0.005]  1047 listeners, 54 weeks
+    2022                                         -0.014  95% [-0.038, +0.007]  591 listeners, 30 weeks
+    2024                                         -0.004  95% [-0.029, +0.014]  456 listeners, 24 weeks
+  clear bouts only, 7 clicks, gaps steady within 5% -0.007  95% [-0.035, +0.015]  286 listeners, 41 weeks
+  faint half of the bouts                        -0.007  95% [-0.028, +0.012]  539 listeners, 46 weeks
+  first bout of a day only                       -0.016  95% [-0.043, +0.012]  332 listeners, 52 weeks
+  listeners within 60 degrees of the caller      +0.004  95% [-0.017, +0.023]  366 listeners, 50 weeks
+  clicking just before, still clicking in the next 15 s +0.713  95% [+0.662, +0.761]  275 listeners. Random moments 0.760 (0.717 to 0.804)
+All three years
+  as scored                                      -0.010  95% [-0.023, +0.002]  1606 listeners, 79 weeks
+    2022                                         -0.014  95% [-0.038, +0.007]  591 listeners, 30 weeks
+    2023                                         -0.011  95% [-0.031, +0.013]  559 listeners, 25 weeks
+    2024                                         -0.004  95% [-0.029, +0.014]  456 listeners, 24 weeks
+  clear bouts only, 7 clicks, gaps steady within 5% -0.001  95% [-0.020, +0.015]  482 listeners, 59 weeks
+  faint half of the bouts                        -0.010  95% [-0.028, +0.006]  837 listeners, 67 weeks
+  first bout of a day only                       -0.013  95% [-0.038, +0.013]  464 listeners, 74 weeks
+  listeners within 60 degrees of the caller      -0.005  95% [-0.025, +0.013]  513 listeners, 71 weeks
+  clicking just before, still clicking in the next 15 s +0.739  95% [+0.693, +0.779]  425 listeners. Random moments 0.757 (0.724 to 0.794)

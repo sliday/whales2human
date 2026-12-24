@@ -1,0 +1,12 @@
+EC1   duration 0.66 s, 3.39 bits a call (days drawn anew 3.13 to 3.67), 5.2 bits a second
+EC2   duration 1.22 s, 2.09 bits a call (days drawn anew 1.73 to 2.44), 1.7 bits a second
+FP    duration 1.13 s, 5.83 bits a call (days drawn anew 5.26 to 6.57), 5.1 bits a second
+PALI  duration 0.70 s, 4.94 bits a call (days drawn anew 4.42 to 5.56), 7.1 bits a second
+PO    duration 1.21 s, 3.20 bits a call (days drawn anew 2.82 to 3.58), 2.6 bits a second
+REG   duration 1.24 s, 3.82 bits a call (days drawn anew 3.55 to 4.13), 3.1 bits a second
+RI    duration 0.54 s, 6.96 bits a call (days drawn anew 6.35 to 7.66), 12.9 bits a second
+SH    duration 0.65 s, 4.91 bits a call (days drawn anew 4.50 to 5.35), 7.6 bits a second
+SI    duration 1.08 s, 3.53 bits a call (days drawn anew 3.12 to 3.90), 3.3 bits a second
+1. spread of the rate 59%, spread of the duration 32%, p 0.9491, slope of bits on duration -0.63
+bits expected from the click counts alone: EC1 4.21, EC2 4.70, FP 6.04, PALI 6.66, PO 6.02, REG 6.35, RI 6.21, SH 4.85, SI 5.72
+2. beyond the click counts: correlation with duration -0.75, p 0.9861

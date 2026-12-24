@@ -1,0 +1,13 @@
+calls {'2017-07-16': 151, '2017-07-31': 244, '2017-09-18': 321, '2017-10-28': 330, '2017-07-19 leg 1': 134, '2017-07-19 leg 2': 86, '2017-07-19 leg 3': 19, '2017-07-19 leg 4': 80, '2017-07-19 leg 5a': 92, '2017-07-19 leg 5b': 54, '2017-07-19 leg 5c': 41} | echo copies dropped 7
+NEAR callers, five encounters         1092 starts,  70 in the cue window vs  76.4 | HR 0.97 (0.74-1.27), one-sided lower limit 0.77, p 0.404 | uncorrected 0.89, no-effect worlds 0.92
+   without one encounter: {'2017-07-16': 0.97, '2017-07-19': 1.13, '2017-07-31': 0.99, '2017-09-18': 0.91, '2017-10-28': 0.93}
+READING: NO PAUSE AS LARGE AS ON: remote 2022-23, tags 2018
+
+Reported, never in a reading, except that the far row must lie above the near one to transfer
+19 July, groups 7 km or more apart     430 starts,  93 in the cue window vs 100.3 | HR 0.99 (0.78-1.27), one-sided lower limit 0.81, p 0.471 | uncorrected 1.03, no-effect worlds 1.03
+19 July, callers of one group          430 starts,  40 in the cue window vs  48.2 | HR 0.93 (0.64-1.35), one-sided lower limit 0.68, p 0.369 | uncorrected 0.83, no-effect worlds 0.89
+four other encounters                  662 starts,  30 in the cue window vs  28.3 | HR 1.05 (0.68-1.63), one-sided lower limit 0.73, p 0.591 | uncorrected 1.04, no-effect worlds 0.99
+near, 0-0.5 s after the end           1092 starts,  16 in the cue window vs  18.2 | HR 0.94 (0.56-1.57), one-sided lower limit 0.61, p 0.397 | uncorrected 0.88, no-effect worlds 0.94
+near, 0.5-1 s after the end           1092 starts,  20 in the cue window vs  21.6 | HR 1.00 (0.47-2.15), one-sided lower limit 0.53, p 0.509 | uncorrected 0.92, no-effect worlds 0.92
+near, 1-2 s after the end             1092 starts,  36 in the cue window vs  41.1 | HR 0.91 (0.64-1.28), one-sided lower limit 0.68, p 0.347 | uncorrected 0.86, no-effect worlds 0.95
+near, 2-4 s after the end             1092 starts,  66 in the cue window vs  78.7 | HR 0.82 (0.62-1.10), one-sided lower limit 0.65, p 0.075 | uncorrected 0.79, no-effect worlds 0.95

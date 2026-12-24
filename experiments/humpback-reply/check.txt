@@ -1,0 +1,2 @@
+all, five groups   starts  997  heard 139  chance 106.8  ratio 1.30
+clear, B and C     starts  294  heard  13  chance  16.9  ratio 0.77

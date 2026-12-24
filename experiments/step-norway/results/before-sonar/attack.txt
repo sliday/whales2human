@@ -1,0 +1,12 @@
+as scored: 5 tags, 935 trains, -0.64 (-0.82 to -0.52), below zero on 5, one-sided p 0.0030
+bottom alone, deeper than 70% of the dive: 4 tags, 783 trains, -0.74 (-0.95 to -0.55), below zero on 4, one-sided p 0.0030
+bottom alone, and pitch under 30 degrees: 4 tags, 619 trains, -0.85 (-1.02 to -0.73), below zero on 4, one-sided p 0.0020
+the first and the last tenth of the dive left out: 5 tags, 836 trains, -0.69 (-0.86 to -0.56), below zero on 5, one-sided p 0.0020
+place in the dive, depth and time between taken out as curves: 5 tags, 935 trains, -0.65 (-1.02 to -0.29), below zero on 4, one-sided p 0.0020
+the same, bottom alone: 4 tags, 783 trains, -0.78 (-1.13 to -0.55), below zero on 4, one-sided p 0.0010
+no chase right before or after: 3 tags, 425 trains, -0.34 (-0.88 to +0.13), below zero on 2, one-sided p 0.2468
+gaps under 1.2 s: 5 tags, 918 trains, -0.64 (-0.81 to -0.52), below zero on 5, one-sided p 0.0030
+below 400 m: 4 tags, 802 trains, -0.83 (-1.42 to -0.50), below zero on 4, one-sided p 0.0010
+above 400 m: 2 tags, 75 trains, -0.18 (-0.61 to +0.30), below zero on 1, one-sided p 0.4376
+turn + 1 degrees in place of 3: 5 tags, 935 trains, -0.70 (-0.86 to -0.58), below zero on 5, one-sided p 0.0020
+turn + 10 degrees in place of 3: 5 tags, 935 trains, -0.50 (-0.68 to -0.41), below zero on 5, one-sided p 0.0020

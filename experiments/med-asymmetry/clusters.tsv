@@ -1,0 +1,69 @@
+grpvar	loc	date	n_rows	socunit	cluster_primary	cluster_rule_a	cluster_west_year	cluster_west_7day	cluster_east_year	y	n_foreign_identity
+2	BAL	2004-08-02	215		west.1		west.1	west.1		0	0
+3	BAL	2006-07-23	164		west.2		west.2	west.2		0	0
+32	BAL	2019-05-15	221		west.3		west.3	west.3		1	13
+33	BAL	2019-05-31	61		west.3		west.3	west.4		0	0
+35	BAL	2019-08-15	53		west.4		west.3	west.5		0	0
+38	BAL	2019-09-03	28		west.4		west.3	west.6		0	0
+41	BAL	2019-09-07	38		west.4		west.3	west.6		0	0
+43	BAL	2020-06-25	59		west.5		west.4	west.7		0	0
+52	BAL	2021-06-08,2021-06-09	73		west.6		west.5	west.8		0	0
+54	BAL	2021-07-04	25		west.6		west.5	west.9		0	0
+56	BAL	2021-09-12	96		west.7		west.5	west.10		0	0
+58	BAL	2007-07-11	26		west.8		west.6	west.11		0	0
+59	BAL	2014-08-05	41		west.9		west.7	west.12		0	0
+60	BAL	2018-07-24	43		west.10		west.8	west.13		0	0
+61	BAL	2008-07-20	48		west.11		west.9	west.14		0	0
+62	BAL	2005-07-22	49		west.12		west.10	west.15		0	0
+63	BAL	2018-07-19	51		west.10		west.8	west.13		0	0
+64	BAL	2017-08-23	54		west.13		west.11	west.16		0	0
+65	BAL	2017-08-04	64		west.13		west.11	west.17		0	0
+66	BAL	2013-07-15	68		west.14		west.12	west.18		1	1
+67	BAL	2014-07-27	72		west.9		west.7	west.19		0	0
+68	BAL	2004-08-01	80		west.1		west.1	west.1		0	0
+69	BAL	2013-08-01	81		west.14		west.12	west.20		0	0
+70	BAL	2005-07-20	165		west.12		west.10	west.15		0	0
+71	BAL	2004-07-31	229		west.1		west.1	west.1		0	0
+72	BAL	2005-07-19	300		west.12		west.10	west.15		0	0
+73	HEL	2005-07-24	92	Zak	east.1	east.1			east.1	1	5
+74	HEL	2005-07-31	59	Zak	east.1	east.1			east.1	0	0
+75	HEL	2005-08-11	47	Chromo	east.2	east.2			east.1	0	0
+76	HEL	2005-08-31	26	Zak	east.1	east.1			east.1	1	23
+77	HEL	2005-08-07	26	Bestend	east.3	east.3			east.1	0	0
+79	HEL	2006-07-12	50	PylosUNK	east.1	east.4			east.2	0	0
+80	HEL	2006-07-14	62	KeriUNK	east.4	east.5			east.2	0	0
+81	HEL	2006-07-23	50	Ippolyti	east.5	east.6			east.2	0	0
+82	HEL	2006-07-24	49	Bestend	east.3	east.3			east.2	0	0
+83	HEL	2006-07-25	56	Palaio	east.6	east.7			east.2	0	0
+84	HEL	2006-07-27	99	Chromo	east.2	east.2			east.2	0	0
+86	HEL	2006-08-09	97	PylosVeneti	east.1	east.4			east.2	1	6
+87	HEL	2007-07-20	163	Keri	east.4	east.5			east.3	1	2
+88	HEL	2007-07-25	57	Kythira	east.7	east.8			east.3	0	0
+89	HEL	2007-07-27	60	Chromo	east.2	east.2			east.3	1	2
+90	HEL	2007-08-02	58	Chromo	east.2	east.2			east.3	0	0
+91	HEL	2007-08-03	86	Kythira	east.7	east.8			east.3	1	1
+92	HEL	2008-07-14	50	Pylos	east.1	east.4			east.4	0	0
+93	HEL	2008-08-15	39	Zante	east.1	east.9			east.4	1	1
+94	HEL	2008-08-03	43	Pylos	east.1	east.4			east.4	1	1
+95	HEL	2008-08-04	51	Antikythira	east.8	east.10			east.4	0	0
+96	HEL	2008-08-06	34	Chromo	east.2	east.2			east.4	1	1
+97	HEL	2008-08-07	58	Chromo	east.2	east.2			east.4	0	0
+98	HEL	2009-07-15	146	Keri	east.4	east.5			east.5	1	1
+99	HEL	2009-07-16	41	Casper	east.9	east.11			east.5	0	0
+100	HEL	2009-07-21	42	Casper	east.9	east.11			east.5	0	0
+101	HEL	2009-07-24	66	Casper	east.9	east.11			east.5	1	1
+102	HEL	2009-07-31	40	Bestend	east.3	east.3			east.5	0	0
+103	HEL	2009-08-10	43	Zakpylos	east.1	east.12			east.5	0	0
+104	HEL	2009-08-11	44	Zakpylos	east.1	east.12			east.5	0	0
+105	HEL	2009-08-12	48	Zakpylos	east.1	east.12			east.5	0	0
+106	HEL	2009-08-07	51	Pylos	east.1	east.4			east.5	0	0
+107	HEL	2009-08-08	43	Pylos	east.1	east.4			east.5	1	1
+108	HEL	2014-07-24	126	Keri	east.4	east.5			east.6	1	1
+109	HEL	2014-07-30	57	Keri	east.4	east.5			east.6	0	0
+110	HEL	2014-07-31	40	Keri	east.4	east.5			east.6	0	0
+111	HEL	2019-07-24	44	Lakon	east.10	east.13			east.7	1	27
+112	HEL	2019-08-02	29	Lakon	east.10	east.13			east.7	0	0
+113	HEL	2019-08-08	32	Zante	east.1	east.9			east.7	1	19
+114	HEL	2006-07-23	46	Kythira	east.7	east.8			east.2	0	0
+115	HEL	2006-07-24	46	Falasa	east.11	east.14			east.2	0	0
+116	HEL	2007-08-03	120	Palaio	east.6	east.7			east.3	0	0

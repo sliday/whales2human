@@ -1,0 +1,9 @@
+95 tags, 69 days, 20 with two or more, 33 pairs
+  common spread the same everywhere, likeness 0: reads -0.00 (spread 0.17), found in 6%
+  common spread the same everywhere, likeness 0.3: reads +0.26 (spread 0.18), found in 45%
+  common spread the same everywhere, likeness 0.5: reads +0.42 (spread 0.18), found in 81%
+  common spread the same everywhere, likeness 0.7: reads +0.58 (spread 0.18), found in 97%
+  common spread as the place, likeness 0: reads -0.00 (spread 0.15), found in 4%
+  common spread as the place, likeness 0.3: reads +0.18 (spread 0.17), found in 28%
+  common spread as the place, likeness 0.5: reads +0.33 (spread 0.17), found in 64%
+  common spread as the place, likeness 0.7: reads +0.50 (spread 0.17), found in 94%

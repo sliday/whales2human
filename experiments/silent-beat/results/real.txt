@@ -1,0 +1,6 @@
+A. pauses after a late click 3553 of 147 tags; B. tag on the nose 99 pauses in 25 dives
+A. after a late click: 3553 pauses, 147 groups, mean cosine above the smooth fall +0.001 (error 0.012), one-sided p 0.4842
+B. tag on the nose: 99 pauses, 25 groups, mean cosine above the smooth fall +0.065 (error 0.079), one-sided p 0.2083
+other pauses of A, no late click: 2991 pauses, 144 groups, mean cosine above the smooth fall +0.015 (error 0.013), one-sided p 0.1263
+all pauses of 2.5 to 3.5 gaps: 631 pauses, 107 groups, mean cosine above the smooth fall +0.075 (error 0.028), one-sided p nan
+a beat kept in every pause of 4 to 10 gaps would give about +0.27

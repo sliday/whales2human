@@ -1,0 +1,6 @@
+jolts that stand alone: 17 on accepted tags (6), 19 on weak tags
+accepted tags, 4 to 42 s after, planned: jolts used 10 of 17, beat changes by +2.6% (-3.2 to +8.7), one-sided p 0.1822
+   078a -4%, 078a +8%, 078b -8%, 085a +4%, 085a +9%, 090a +13%, 100a +10%, 100a -3%, 100a +0%, 100a +6%
+accepted tags, 4 to 24 s after: jolts used 13 of 17, beat changes by +9.4% (+1.8 to +17.5), one-sided p 0.0060
+weak tags, 4 to 42 s after: jolts used 11 of 19, beat changes by +2.0% (-6.8 to +11.8), one-sided p 0.3271
+   090b +8%, 090b +36%, 090b +28%, 090b +16%, 090b -9%, 090b +12%, 100b -22%, 100b -25%, 100b -29%, 100b +19%, 100b +8%

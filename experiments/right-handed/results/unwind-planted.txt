@@ -1,0 +1,5 @@
+rolls 1769, pairs in one dive 1605
+same side +0 points: found 0.03
+same side -5 points: found 0.96
+same side -10 points: found 1.00
+same side +10 points: found 1.00

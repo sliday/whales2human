@@ -1,0 +1,9 @@
+bottom pauses: announced 4771, abrupt 1288; tags with 5 of each 76 (3702 and 1197), with movement 20 (652 and 290)
+turning before the last click  against within 2%            -11.6% (-16.4 to -5.6), above zero in 3 of 20 tags
+turning before the last click  against 5% early to 2% late  -13.7% (-19.6 to -4.6), above zero in 4 of 21 tags
+length of the series           against within 2%            +13.1% (+7.1 to +20.6), above zero in 53 of 76 tags
+length of the series           against 5% early to 2% late  +13.7% (+7.7 to +19.1), above zero in 68 of 87 tags
+length of the pause            against within 2%            -14.7% (-18.4 to -9.8), above zero in 13 of 76 tags
+length of the pause            against 5% early to 2% late  -16.1% (-19.7 to -11.7), above zero in 15 of 87 tags
+jerk before the last click     against within 2%            -11.7% (-17.3 to -5.0), above zero in 5 of 20 tags
+jerk before the last click     against 5% early to 2% late  -14.9% (-21.1 to -5.5), above zero in 4 of 21 tags

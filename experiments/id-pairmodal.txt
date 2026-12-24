@@ -1,0 +1,6 @@
+2005-01-23/2005-02-03 320 194.0
+2005-01-23/2005-02-17 80 61.0
+2005-02-03/2005-02-17 100 43.0
+clip screen {'linked': 117, 'outside': 114}
+pure / clips / components 0 73 57
+pure / clips / components 1 23 23

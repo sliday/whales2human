@@ -1,0 +1,7 @@
+8 tags, 31 rests, 49 stretches in one posture, 437 min; size of the turn 7.2 degrees a minute
+THE VOTE: mean turn round the own axis -0.7 degrees a minute, plus on 4 of 8 tags, exact two-sided p 0.797; 14_114a SOPH -11.2, 15_078a FORK +2.4, 15_078b NALGENE +10.6, 15_085a FORK -3.7, 15_090a PINCHY -7.5, 15_090b FORK +0.3, 15_100a LAIUS -5.5, 15_100b SOPH +9.0
+   whales 1 of 5 plus, p 0.812
+   head up: own axis -2.3, plus on 3 of 8, p 0.461
+   head down: own axis +1.9, plus on 2 of 4, p 0.625
+   as seen in the world: -1.7, plus on 3 of 8, p 0.562
+   single stretches: plus in 24 of 49; turn against sinking r +0.18

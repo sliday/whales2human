@@ -1,0 +1,21 @@
+1. Does a western whale that calls faster shorten the pause as much as the opening?
+  types 41, 43, 46 (three and one): 46 repertoires, 1511 calls, openings of repertoires 159 to 545 ms
+    between repertoires: slope 0.75 (0.69 to 0.85), with error on both sides 0.81 (0.76 to 0.91), r 0.92
+    inside repertoires: slope 0.66, with error on both sides 1.03, r 0.64
+    at the eastern opening of 58 ms this rule gives a pause of 94 ms (70 to 103 by the four ends of the bands); the east has 201 ms
+  all with the last gap longest: 54 repertoires, 2135 calls, openings of repertoires 178 to 571 ms
+    between repertoires: slope 0.69 (0.60 to 0.81), with error on both sides 0.80 (0.70 to 0.92), r 0.87
+    inside repertoires: slope 0.49, with error on both sides 0.71, r 0.69
+    at the eastern opening of 58 ms this rule gives a pause of 98 ms (63 to 116 by the four ends of the bands); the east has 201 ms
+2. Calls of four clicks by the length of the opening (first to third click)
+  west: 2221 calls, under 100 ms 0.7%, 100 to 200 ms 8.8%, over 200 ms 90.5%
+  east: 1315 calls, under 100 ms 71.5%, 100 to 200 ms 5.9%, over 200 ms 22.6%
+  eastern types 47 and 49: 912 calls, 40 repertoires, 16 named units, median gaps 28 30 201 ms
+  middle 80%: opening 50 to 73 ms, pause 103 to 246 ms
+  calls whose two first gaps differ by less than a quarter: 76%
+  share of these types among the four-click calls of each named unit: Antikythira 25 of 27, Bestend 28 of 49, Casper 3 of 34, Chromo 110 of 181, Falasa 32 of 35, Ippolyti 29 of 35, Keri 229 of 271, KeriUNK 46 of 48, Kythira 45 of 85, Lakon 0 of 47, Palaio 101 of 106, Pylos 54 of 80, PylosUNK 32 of 35, PylosVeneti 33 of 49, Zak 78 of 113, Zakpylos 39 of 68, Zante 28 of 52
+3. Is there such a close triple elsewhere? Calls of four or more clicks with the first two gaps both under 50 ms
+  BAL 29 of 2434; HEL 1156 of 2427
+  #N/A 68 of 474; FP 19 of 2262; PALI 153 of 1960; PO 0 of 1977; REG 55 of 8043; RI 441 of 1494; SH 102 of 2493; SI 5 of 737
+  EC1 335 of 7656; EC2 11 of 940
+  AtPAN 1 of 313; BAK 0 of 80; BAL 7 of 1547; CAR 318 of 11480; CHI 49 of 4854; EAS 0 of 87; ECU 14 of 500; GAL 138 of 9178; GOM 0 of 102; JAR 0 of 146; NEW 0 of 19; PER 0 of 401; PacPAN 0 of 39; TON 0 of 148

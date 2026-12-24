@@ -1,0 +1,2 @@
+types at least 0 clicks apart: 10617 runs, returns 4934, shuffled 4893.0 (4718 to 5079), p 0.2857
+types at least 2 clicks apart: 826 runs, returns 81, shuffled 76.4 (71 to 81), p 0.0797

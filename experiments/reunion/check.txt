@@ -1,0 +1,28 @@
+train prefix checks 2077 issued 571 single joiners 38
+boundary prefix checks 311 issued 33 single joiners 1
+later prefix checks 552 issued 113 single joiners 7
+local / typed lower bounds by complementary counts {'1+1+3': 6, '5R1': 1} {'1+1+3': 7, '5R1': 1}
+excerpt; joiner (initial speed); joiner/keeper return rows; history length; prior type seen last3/all; signed starts relative to keeper clicks 1,2,3 (us)
+sw097a001_480 fast 2868 2869 0 empty empty -805800 -892167 -986150
+sw100b001_131 fast 2979 2978 4 no no 351800 136920 -92478
+sw100b003 fast 3123 3122 6 no no 80800 -137770 -366843
+sw133b001_5956 fast 3729 3728 8 yes yes 123100 -102840 -325816
+sw133b002_8905 fast 3759 3758 4 yes yes 314300 -29706 -377546
+sw134a001_10 fast 3805 3806 2 no no -3025400 -3371177 -3686736
+sw134a001_10 slow 3810 3811 3 yes yes -504100 -746124 -997420
+retag prefix checks 547 issued 112 single joiners 7
+extra prefix checks 120 issued 21 single joiners 1
+spaced prefix checks 552 issued 52 single joiners 2
+minus prefix checks 552 issued 113 single joiners 8
+plus prefix checks 552 issued 116 single joiners 8
+train scored 352
+boundary scored 21
+later scored 83
+retag scored 82
+extra scored 11
+spaced scored 42
+minus scored 85
+plus scored 85
+clean scored 57
+strict scored 66
+OK decisions, labels, histories, timing, destinations, controls, probabilities and loss within 1e-9

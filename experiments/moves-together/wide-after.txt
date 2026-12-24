@@ -1,0 +1,22 @@
+as planned                                                same +0.31 (+0.22 to +0.43)  another +0.02 (-0.07 to +0.12)  difference +0.28 (+0.18 to +0.42)  278304/210 and 20367/118
+only whales with partners of both kinds                   same +0.25 (+0.15 to +0.44)  another +0.05 (-0.06 to +0.16)  difference +0.20 (+0.09 to +0.38)  193640/106 and 18839/84
+2017-2018                                                 same +0.28 (+0.15 to +0.54)  another +0.10 (-0.07 to +0.31)  difference +0.18 (+0.04 to +0.41)  182227/84 and 13651/38
+2019-2020                                                 same +0.33 (+0.24 to +0.46)  another -0.04 (-0.15 to +0.06)  difference +0.37 (+0.23 to +0.54)  96077/126 and 6716/80
+without ble                                               same +0.46 (+0.35 to +0.60)  another +0.03 (-0.14 to +0.20)  difference +0.43 (+0.24 to +0.64)  13959/170 and 3178/80
+without chb                                               same +0.31 (+0.22 to +0.43)  another +0.03 (-0.07 to +0.13)  difference +0.27 (+0.17 to +0.41)  278258/206 and 20046/110
+without hat                                               same +0.29 (+0.20 to +0.42)  another -0.09 (-0.21 to +0.00)  difference +0.37 (+0.23 to +0.58)  273256/179 and 13705/71
+without jax                                               same +0.29 (+0.20 to +0.42)  another +0.06 (-0.05 to +0.17)  difference +0.23 (+0.12 to +0.38)  276433/199 and 17923/109
+without sav                                               same +0.31 (+0.21 to +0.43)  another +0.03 (-0.08 to +0.14)  difference +0.28 (+0.17 to +0.43)  275683/202 and 18094/101
+without vac                                               same +0.31 (+0.22 to +0.44)  another +0.02 (-0.10 to +0.14)  difference +0.28 (+0.17 to +0.45)  275948/191 and 17712/88
+without wil                                               same +0.30 (+0.21 to +0.44)  another +0.02 (-0.09 to +0.13)  difference +0.29 (+0.17 to +0.44)  276287/200 and 11177/94
+another station 90 to 250 km away                         same +0.31 (+0.22 to +0.43)  another -0.08 (-0.32 to +0.14)  difference +0.38 (+0.17 to +0.66)  278304/210 and 3694/53
+another station 250 to 500 km away                        same +0.31 (+0.22 to +0.43)  another +0.10 (-0.07 to +0.28)  difference +0.20 (+0.00 to +0.43)  278304/210 and 2326/38
+another station 500 to 1000 km away                       same +0.31 (+0.22 to +0.43)  another +0.02 (-0.10 to +0.15)  difference +0.28 (+0.16 to +0.45)  278304/210 and 14347/68
+ONE WHALE HEARD TWICE can make whales of one station alike, but not whales of two stations
+one recording, so two whales for certain                  same +0.41 (+0.30 to +0.54)  another +0.05 (-0.12 to +0.18)  difference +0.36 (+0.20 to +0.56)  6557/142 and 4813/71
+the same without ble                                      same +0.60 (+0.40 to +0.82)  another +0.05 (-0.12 to +0.18)  difference +0.55 (+0.36 to +0.80)  673/104 and 4813/71
+3 to 12 hours apart, both                                 same +0.21 (+0.13 to +0.34)  another +0.01 (-0.09 to +0.11)  difference +0.20 (+0.11 to +0.34)  184506/143 and 15647/110
+PLANTED: a common part of all stations, drawn anew for every 12 hours, that carries a share of the spread
+  share 0.1: another station +0.07 on average, interval above 0 in 10% of 40 runs
+  share 0.2: another station +0.11 on average, interval above 0 in 35% of 40 runs
+  share 0.3: another station +0.16 on average, interval above 0 in 68% of 40 runs

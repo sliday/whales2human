@@ -1,0 +1,22 @@
+1. Could the program have taken one whale for the other where their angles cross?
+  as planned: +0.20 (+0.04 to +0.28), 243 moments, 70 whales, 11 days, 7.2%
+  never nearer than 0.03 in sine: +0.27 (+0.12 to +0.34), 214 moments, 65 whales, 11 days, 9.8%
+      changes of five minutes: +0.05 (-0.06 to +0.19), 141 steps, 85 whales, 10 days
+      the largest changes: +0.12 (+0.02 to +0.27), 32 steps, 37 whales, 6 days
+  never nearer than 0.05 in sine: +0.28 (+0.12 to +0.36), 185 moments, 57 whales, 10 days, 10.3%
+      changes of five minutes: +0.02 (-0.12 to +0.17), 121 steps, 72 whales, 10 days
+      the largest changes: +0.14 (-0.03 to +0.34), 27 steps, 27 whales, 3 days
+  never nearer than 0.08 in sine: +0.28 (+0.02 to +0.37), 132 moments, 38 whales, 6 days, 10.1%
+      changes of five minutes: +0.07 (-0.26 to +0.13), 91 steps, 54 whales, 9 days
+      the largest changes: +0.18 (+0.06 to +0.24), 23 steps, 24 whales, 3 days
+2. A longer past of its own
+  heard for 8 minutes or longer before: +0.28 (-0.01 to +0.44), 190 moments, 58 whales, 11 days, 8.8%
+  heard for 12 minutes or longer before: +0.11 (-0.22 to +0.30), 155 moments, 48 whales, 9 days, -0.7%
+  heard for 16 minutes or longer before: -0.04 (-0.25 to +0.20), 109 moments, 34 whales, 8 days, -0.9%
+3. The hour or the company? Whales of the same recording that had fallen silent 10 minutes or longer before
+  whales that are gone: +0.70 (+0.11 to +1.51), 310 moments, 78 whales, 10 days, 10.7%
+  whales that were gone before this one was heard: +0.70 (+0.10 to +1.56), 249 moments, 71 whales, 9 days, 12.3%
+   both in one forecast: those here now, those gone  +0.16 (+0.02 to +0.39), +0.22 (-0.94 to +1.61), 210 moments, 62 whales, 9 days
+4. Is it their latest pace that counts? Their pace in the last 4 minutes, and their pace before
+   both in one forecast: latest, before  +0.20 (+0.05 to +0.36), +0.07 (-0.20 to +0.23), 215 moments, 63 whales, 10 days
+  only their pace before: +0.13 (-0.13 to +0.25), 269 moments, 70 whales, 11 days, 0.6%

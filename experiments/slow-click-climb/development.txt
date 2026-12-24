@@ -1,0 +1,32 @@
+                                                 dives whales   seen  others   chance
+THE RULE                                            30      7   1.23    1.00  0.00011
+   never more than 5 m deeper again                 30      7   1.00    0.86  0.01068
+   no regular clicking after 30 s                   30      7   0.57    0.30  0.00139
+also as long into the dive and after a buzz         30      7   1.23    0.98  0.00003
+   never more than 5 m deeper again                 30      7   1.00    0.82  0.00257
+   no regular clicking after 30 s                   30      7   0.57    0.29  0.00084
+also clicking or not in the last 30 s               26      5   1.24    0.99  0.00016
+   never more than 5 m deeper again                 26      5   1.00    0.84  0.01041
+   no regular clicking after 30 s                   26      5   0.58    0.25  0.00063
+depth within 10%, speed within 0.2 m/s              25      6   1.25    1.07  0.00125
+   never more than 5 m deeper again                 25      6   1.00    0.87  0.03528
+   no regular clicking after 30 s                   25      6   0.56    0.33  0.01015
+dives outside sound sessions                        20      6   1.21    1.02  0.00962
+   never more than 5 m deeper again                 20      6   1.00    0.89  0.11248
+   no regular clicking after 30 s                   20      6   0.65    0.27  0.00086
+no slow click on another tag within 10 s            30      7   1.23    1.00  0.00011
+   never more than 5 m deeper again                 30      7   1.00    0.86  0.01068
+   no regular clicking after 30 s                   30      7   0.57    0.30  0.00139
+
+31 climbs with a slow click, 30 with two other dives to compare
+  depth, m                 251.59 others  254.80
+  climb speed, m/s           1.26 others    1.24
+  minutes into the dive     24.52 others   24.00
+  minutes since a buzz       4.43 others    4.95
+whale, dives, seen minus others: sw16_134a 2 +0.42, sw16_136a 3 +0.36, sw17_179a 3 +0.20, sw17_182a 1 +0.29, sw17_186b 1 -0.35, sw17_188a 8 +0.21, sw17_191a 12 +0.23
+smallest difference without one whale +0.21
+
+random moments of random climbs in place of the slow clicks: chance below .05 in 2.6% of 500 runs
+13 whales drawn from these 16, 100% of the difference: the rule holds in 87% of 500 runs
+13 whales drawn from these 16, 70% of the difference: the rule holds in 78% of 500 runs
+13 whales drawn from these 16, 50% of the difference: the rule holds in 50% of 500 runs

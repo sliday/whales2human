@@ -1,0 +1,1 @@
+March 2007, planned test           hunts 228, with a cue 224 | pull +0.133, one-sided 95% bounds -0.11 and +0.52 | p 0.2650 | no listening: shared drift 134 over 1.9 h, own 74.5 over 1.1 h, noise 73.2

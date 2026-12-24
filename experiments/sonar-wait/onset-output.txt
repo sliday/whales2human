@@ -1,0 +1,42 @@
+2 clicks within 60 s: 114 dives, median start 198 s, 4 capped, 119b 338 s
+   another whale's, same tag, with depth: -8 s (-48 to +24), p later 0.619, p earlier 0.3810
+   another whale's, same tag, without depth: +16 s (-26 to +50), p later 0.242, p earlier 0.7584
+   another whale's, same calling of the wearer, with depth: +3 s (-32 to +44), p later 0.426, p earlier 0.5742
+   another whale's, same calling of the wearer, without depth: +21 s (-16 to +64), p later 0.193, p earlier 0.8070
+   the wearer's own, same tag, with depth: -77 s (-120 to -34), p later 1.000, p earlier 0.0006
+   the wearer's own, same tag, without depth: -27 s (-74 to +18), p later 0.835, p earlier 0.1648
+3 clicks within 10 s: 114 dives, median start 198 s, 4 capped, 119b 338 s
+   another whale's, same tag, with depth: -8 s (-48 to +24), p later 0.619, p earlier 0.3810
+   another whale's, same tag, without depth: +16 s (-26 to +50), p later 0.242, p earlier 0.7584
+   another whale's, same calling of the wearer, with depth: +3 s (-32 to +44), p later 0.426, p earlier 0.5742
+   another whale's, same calling of the wearer, without depth: +21 s (-16 to +64), p later 0.193, p earlier 0.8070
+   the wearer's own, same tag, with depth: -77 s (-120 to -34), p later 1.000, p earlier 0.0006
+   the wearer's own, same tag, without depth: -27 s (-74 to +18), p later 0.835, p earlier 0.1648
+5 clicks within 10 s: 114 dives, median start 198 s, 4 capped, 119b 338 s
+   another whale's, same tag, with depth: -8 s (-48 to +24), p later 0.619, p earlier 0.3810
+   another whale's, same tag, without depth: +16 s (-26 to +50), p later 0.242, p earlier 0.7584
+   another whale's, same calling of the wearer, with depth: +3 s (-32 to +44), p later 0.426, p earlier 0.5742
+   another whale's, same calling of the wearer, without depth: +21 s (-16 to +64), p later 0.193, p earlier 0.8070
+   the wearer's own, same tag, with depth: -77 s (-120 to -34), p later 1.000, p earlier 0.0006
+   the wearer's own, same tag, without depth: -27 s (-74 to +18), p later 0.835, p earlier 0.1648
+5 clicks within 20 s: 114 dives, median start 198 s, 4 capped, 119b 338 s
+   another whale's, same tag, with depth: -8 s (-48 to +24), p later 0.619, p earlier 0.3810
+   another whale's, same tag, without depth: +16 s (-26 to +50), p later 0.242, p earlier 0.7584
+   another whale's, same calling of the wearer, with depth: +3 s (-32 to +44), p later 0.426, p earlier 0.5742
+   another whale's, same calling of the wearer, without depth: +21 s (-16 to +64), p later 0.193, p earlier 0.8070
+   the wearer's own, same tag, with depth: -77 s (-120 to -34), p later 1.000, p earlier 0.0006
+   the wearer's own, same tag, without depth: -27 s (-74 to +18), p later 0.835, p earlier 0.1648
+10 clicks within 20 s: 114 dives, median start 198 s, 4 capped, 119b 338 s
+   another whale's, same tag, with depth: -8 s (-48 to +24), p later 0.619, p earlier 0.3810
+   another whale's, same tag, without depth: +16 s (-26 to +50), p later 0.242, p earlier 0.7584
+   another whale's, same calling of the wearer, with depth: +3 s (-32 to +44), p later 0.426, p earlier 0.5742
+   another whale's, same calling of the wearer, without depth: +21 s (-16 to +64), p later 0.193, p earlier 0.8070
+   the wearer's own, same tag, with depth: -77 s (-120 to -34), p later 1.000, p earlier 0.0006
+   the wearer's own, same tag, without depth: -27 s (-74 to +18), p later 0.835, p earlier 0.1648
+20 clicks within 40 s: 114 dives, median start 198 s, 4 capped, 119b 338 s
+   another whale's, same tag, with depth: -6 s (-46 to +28), p later 0.574, p earlier 0.4262
+   another whale's, same tag, without depth: +18 s (-24 to +52), p later 0.211, p earlier 0.7890
+   another whale's, same calling of the wearer, with depth: +3 s (-32 to +44), p later 0.426, p earlier 0.5742
+   another whale's, same calling of the wearer, without depth: +21 s (-16 to +64), p later 0.193, p earlier 0.8070
+   the wearer's own, same tag, with depth: -74 s (-118 to -30), p later 1.000, p earlier 0.0006
+   the wearer's own, same tag, without depth: -25 s (-70 to +20), p later 0.812, p earlier 0.1880

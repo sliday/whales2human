@@ -1,0 +1,36 @@
+planned: +8.0 in 100 (-0.7 to +16.9), p 0.002, near ends 87 of 254 pairs, 66.7 expected, 26 days
+without the day with most pairs (20180917): +10.0 in 100 (-2.5 to +18.3), p 0.001, near ends 73 of 191 pairs, 53.9 expected, 25 days
+ends within 2 minutes: +5.2 in 100 (-0.7 to +10.3), p 0.006, near ends 43 of 254 pairs, 29.9 expected, 26 days
+ends within 10 minutes: +6.0 in 100 (-3.3 to +15.6), p 0.029, near ends 133 of 254 pairs, 117.9 expected, 26 days
+begun under 3 minutes apart: +8.7 in 100 (-10.1 to +20.6), p 0.128, near ends 16 of 43 pairs, 12.2 expected, 16 days
+begun 3 to 15 minutes apart: +5.4 in 100 (-4.1 to +13.8), p 0.078, near ends 42 of 133 pairs, 34.8 expected, 24 days
+begun 15 minutes apart or more: +12.0 in 100 (+2.5 to +27.6), p 0.006, near ends 29 of 78 pairs, 19.6 expected, 17 days
+angles 0.2 apart or more: +9.2 in 100 (-4.4 to +30.5), p 0.059, near ends 18 of 53 pairs, 13.1 expected, 11 days
+resumed tracks left in: +6.7 in 100 (+1.5 to +12.4), p 0.003, near ends 143 of 412 pairs, 115.6 expected, 29 days
+day, pairs, near ends, expected
+  20180626 2 1 0.5
+  20180702 5 2 1.6
+  20180703 14 2 4.7
+  20180704 2 1 0.3
+  20180706 14 2 3.6
+  20180707 47 20 11.0
+  20180709 17 2 3.5
+  20180710 31 14 8.3
+  20180711 6 4 2.4
+  20180712 2 1 0.9
+  20180713 1 1 0.5
+  20180715 1 0 0.3
+  20180717 2 2 0.7
+  20180725 7 2 2.1
+  20180726 1 1 0.4
+  20180729 1 1 1.0
+  20180730 5 1 1.6
+  20180731 2 1 0.7
+  20180917 63 14 12.7
+  20180918 5 1 0.5
+  20180919 1 1 0.7
+  20180921 12 9 3.9
+  20191117 2 0 0.9
+  20191209 7 4 1.9
+  20191214 3 0 0.9
+  20191227 1 0 0.0

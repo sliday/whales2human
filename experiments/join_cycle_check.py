@@ -644,7 +644,8 @@ def report(des, evs, niv):
 
 # ---------------------------------------------------------------- post hoc (code review of #548)
 # Recipient-specific baselines: one stratum per recipient voice, and/or the voice's own
-# onset count in (t - 60 s, t] as a covariate r (entered as log(1 + n)).
+# onset count in (t - 60 s, t) as a covariate r (entered as log(1 + n)). Until 23 December
+# 2026 it included t, and so counted the start that the model predicts.
 def design_own(evs, ivs, T):
     out = []
     for ev in evs:
@@ -655,7 +656,7 @@ def design_own(evs, ivs, T):
             iv = ivs[j]
             z, c, w = cov(info, iv['voice'], t, info['won'], info['wend'])
             o, q = cov_other(info, iv['voice'], t)
-            r = cnt(info['von'].get(iv['voice'], []), t - 60 * SEC, t)
+            r = cnt(info['von'].get(iv['voice'], []), t - 60 * SEC, t - 1)   # strictly before t
             key = (z, c, w, o, q, r)
             cc[key] += 1
             if j == ev['i']:

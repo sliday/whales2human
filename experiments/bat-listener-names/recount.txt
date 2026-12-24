@@ -1,0 +1,5 @@
+calls left 17144 in blocks 5147
+blocks 979 runs 2472 calls 3256 same calls as the selection True
+strict test 0.5679 {207: 0.609, 208: 0.432, 210: 0.535, 211: 0.637, 215: 0.59, 216: 0.568, 220: 0.534, 230: 0.641, 231: 0.565}
+ridge        share 0.5679, dealt again 0.4970 (sd 0.0165), p 0.01
+plain means  share 0.5807, dealt again 0.4986 (sd 0.0205), p 0.01

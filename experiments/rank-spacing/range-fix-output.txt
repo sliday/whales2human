@@ -1,0 +1,46 @@
+== range_fix.py
+As published: the range turned twice, in the table and here
+  795 forecasts. Near neighbour: -0.0363 (-0.133 to +0.036), p 0.362, 377 near on 23 days
+  2019-2020 -0.0698 (-0.192 to -0.003), p 0.077, 262 near on 14 days
+  2017-2018 +0.0066 (-0.201 to +0.285), p 0.972, 115 near on 9 days
+  a baseline for each season -0.0486 (-0.142 to +0.020), p 0.202, 377 near on 23 days
+  wide +0.0249 (-0.115 to +0.120), p 0.682, 316 near on 22 days
+  less strangers -0.046
+  15 degrees apart -0.1001 (-0.258 to +0.071), p 0.308, 144 near on 18 days
+  two minutes ahead -0.1008 (-0.205 to -0.014), p 0.043, 173 near on 17 days
+  no outer edge -0.0055 (-0.104 to +0.052), p 0.884, 502 near on 28 days
+  FAIL (active spacing not supported; 95% CI inside +-0.15 m/s)
+
+The old table, its range taken as it is
+  769 forecasts. Near neighbour: -0.0235 (-0.121 to +0.051), p 0.564, 365 near on 24 days
+  2019-2020 -0.0515 (-0.175 to +0.023), p 0.233, 250 near on 14 days
+  2017-2018 +0.0177 (-0.189 to +0.303), p 0.903, 115 near on 10 days
+  a baseline for each season -0.0314 (-0.126 to +0.041), p 0.426, 365 near on 24 days
+  wide +0.0541 (-0.078 to +0.148), p 0.461, 311 near on 22 days
+  less strangers -0.037
+  15 degrees apart -0.0796 (-0.237 to +0.087), p 0.380, 143 near on 18 days
+  two minutes ahead -0.0967 (-0.217 to -0.004), p 0.069, 163 near on 17 days
+  no outer edge -0.0030 (-0.097 to +0.055), p 0.939, 508 near on 29 days
+  FAIL (active spacing not supported; 95% CI inside +-0.15 m/s)
+
+THE RIGHT ONE: the corrected table, its range taken as it is
+  762 forecasts. Near neighbour: -0.0017 (-0.103 to +0.078), p 0.966, 360 near on 24 days
+  2019-2020 -0.0197 (-0.143 to +0.059), p 0.691, 248 near on 14 days
+  2017-2018 +0.0303 (-0.199 to +0.309), p 0.846, 112 near on 10 days
+  a baseline for each season -0.0054 (-0.106 to +0.072), p 0.898, 360 near on 24 days
+  wide +0.0274 (-0.108 to +0.132), p 0.695, 313 near on 21 days
+  less strangers -0.016
+  15 degrees apart -0.0665 (-0.235 to +0.099), p 0.471, 143 near on 17 days
+  two minutes ahead -0.0730 (-0.193 to +0.014), p 0.157, 163 near on 18 days
+  no outer edge +0.0010 (-0.095 to +0.064), p 0.982, 509 near on 28 days
+  FAIL (active spacing not supported; 95% CI inside +-0.15 m/s)
+
+== range_fix.py --power, corrected table
+observed -0.0017 m/s, lower 95% limit -0.103
+no push    +0.00 m/s: shows as -0.017, found in 7% of tries
+reactive   -0.15 m/s: shows as -0.126, found in 52% of tries; excluded by the 95% interval
+reactive   -0.20 m/s: shows as -0.162, found in 70% of tries; excluded by the 95% interval
+reactive   -0.25 m/s: shows as -0.198, found in 82% of tries; excluded by the 95% interval
+persistent -0.30 m/s: shows as -0.131, found in 61% of tries; excluded by the 95% interval
+persistent -0.40 m/s: shows as -0.159, found in 74% of tries; excluded by the 95% interval
+persistent -0.50 m/s: shows as -0.180, found in 80% of tries; excluded by the 95% interval

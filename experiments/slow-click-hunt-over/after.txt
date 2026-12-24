@@ -1,0 +1,18 @@
+                                                            cases whales  seen expected   chance    whales    signs
+time scale from the first gap, largest misfit 5.2 m            34      6     3      5.7   0.0320     4 to 0   0.0625
+time scale from the smallest gap, largest misfit 5.2 m         33      6     3      5.7   0.0302     4 to 0   0.0625
+time scale from the last gap, largest misfit 7.8 m             35      6     4      5.8   0.0630     4 to 0   0.0625
+test, slow clicks moved by -120 s                              47      6     2     17.7   0.0000     5 to 0   0.0312
+test, slow clicks moved by -60 s                               51      6     3     12.8   0.0000     5 to 0   0.0312
+test, slow clicks moved by 0 s                                 35      6     4      6.5   0.0404     4 to 0   0.0625
+test, slow clicks moved by 60 s                                18      4     4      4.9   0.1544     2 to 1   0.2500
+2016 and 2017, slow clicks moved by -120 s                     93     13     1     20.8   0.0000    11 to 0   0.0005
+2016 and 2017, slow clicks moved by -60 s                      97     12     0     15.8   0.0000     8 to 0   0.0039
+2016 and 2017, slow clicks moved by 0 s                        48     10     0      9.2   0.0001     7 to 0   0.0078
+2016 and 2017, slow clicks moved by 60 s                       29      8     0      2.5   0.0393     5 to 0   0.0312
+2016 and 2017 with page 22 read from 09:00, misfit 0.2 m       50     11     0      9.2   0.0001     7 to 0   0.0078
+
+hunt again       regular clicking in the minute    no regular clicking (6 s or less)
+                slow click   none             slow click   none
+test                3 of 8      404 of 686       1 of 28       0 of 152
+2016 and 2017       0 of 24     944 of 1753      0 of 27       8 of 580

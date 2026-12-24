@@ -1,0 +1,95 @@
+1. SECOND METHOD: success inside blocks, whistled and silent trials (weights: Mantel-Haenszel)
+  all failures, both: 75% against 54%, p = 0.00005, 641 trials
+  all failures, females: 79% against 60%, p = 0.00005, 401 trials
+  all failures, males: 71% against 47%, p = 0.00045, 240 trials
+  near miss only, both: 82% against 72%, p = 0.00895, 478 trials
+  near miss only, females: 92% against 86%, p = 0.09815, 268 trials
+  near miss only, males: 70% against 56%, p = 0.03125, 210 trials
+
+2. SHORTER BLOCKS
+  Q1, runs of 8 trials | 2.57 | 1.50 to 4.42 | yes | 374 trials, 31 days
+  Q3, runs of 8 trials | 1.68 | 1.02 to 2.78 | yes | 229 trials, 22 days
+  Q1, runs of 5 trials | 2.19 | 1.24 to 3.87 | yes | 275 trials, 29 days
+  Q3, runs of 5 trials | 1.52 | 0.79 to 2.89 | undecided | 171 trials, 19 days
+  Q1, same outcome on the trial before | 2.80 | 1.68 to 4.67 | yes | 432 trials, 30 days
+  Q3, same outcome on the trial before | 1.88 | 1.09 to 3.25 | yes | 255 trials, 22 days
+  Q1, same outcome and whistling on the trial before | 3.22 | 1.70 to 6.09 | yes | 332 trials, 28 days
+  Q3, same outcome and whistling on the trial before | 2.21 | 1.27 to 3.86 | yes | 193 trials, 18 days
+  Q1, first three trials of a session left out | 3.61 | 1.90 to 6.86 | yes | 395 trials, 27 days
+
+3. WHISTLES OF OTHER TRIALS (same block and session, whistle of the trial n places away)
+  both -4: 0.97 (0.58-1.61); -3: 0.96 (0.53-1.74); -2: 0.71 (0.41-1.22); -1: 1.18 (0.76-1.82); +0: 3.14 (1.87-5.29); +1: 1.37 (0.81-2.33); +2: 1.21 (0.70-2.10); +3: 0.80 (0.48-1.35); +4: 1.25 (0.86-1.82)
+  females -4: 1.11 (0.52-2.41); -3: 0.79 (0.33-1.89); -2: 0.64 (0.29-1.41); -1: 0.83 (0.44-1.57); +0: 3.60 (1.56-8.32); +1: 1.44 (0.72-2.89); +2: 0.58 (0.30-1.13); +3: 0.77 (0.35-1.67); +4: 1.86 (1.03-3.36)
+  males -4: 0.81 (0.35-1.89); -3: 1.20 (0.50-2.89); -2: 0.79 (0.36-1.76); -1: 1.69 (0.90-3.17); +0: 2.82 (1.37-5.83); +1: 1.31 (0.55-3.11); +2: 2.64 (1.02-6.86); +3: 0.84 (0.38-1.85); +4: 0.87 (0.52-1.47)
+  Q2 both this 2.54, before 1.28, after 1.38
+  Q2 females this 3.28, before 0.90, after 1.35
+  Q2 males this 2.06, before 1.83, after 1.40
+  Q2 leaving out one day: 1.66 to 2.14 {'yes': 42, 'undecided': 1} [(1.7716411625500157, 'undecided', ('CA', '02/06/2018'))]
+
+4. HOW LONG MUST A MOOD LAST? made-up moods with the size of Q1, 400 sets each
+  memory | strength | Q1 mean | ratio Q2 mean | as high as the real 1.92 | Q2 yes | verdict yes
+  0.00 | 1.38 | 3.18 | 3.48 | 98.2% | 99.0% | 97.8%
+  0.30 | 1.40 | 3.16 | 2.60 | 89.8% | 95.2% | 93.5%
+  0.50 | 1.43 | 3.04 | 2.05 | 59.2% | 74.8% | 74.2%
+  0.70 | 1.55 | 3.01 | 1.68 | 30.8% | 46.2% | 45.8%
+  0.80 | 1.70 | 3.02 | 1.53 | 20.5% | 35.0% | 35.0%
+  0.90 | 2.00 | 2.79 | 1.36 | 13.5% | 19.2% | 19.0%
+  0.95 | 2.50 | 2.65 | 1.27 | 10.0% | 12.2% | 11.8%
+  whistle helps, 3.14: this 3.18, neighbours 1.06, ratio as low as the real one 6.2%
+
+5. INSIDE SUCCESSES: is the gap shorter with a whistle? (odds of a gap up to the limit; only successes)
+  both, up to 0.2 s: 0.92 (0.51 to 1.64), 294 trials, 28 days
+  both, up to 0.3 s: 0.75 (0.44 to 1.27), 322 trials, 29 days
+  both, up to 0.5 s: 0.70 (0.42 to 1.16), 311 trials, 30 days
+  females, up to 0.2 s: 0.68 (0.31 to 1.49), 217 trials, 15 days
+  females, up to 0.3 s: 0.67 (0.36 to 1.24), 219 trials, 16 days
+  females, up to 0.5 s: 0.50 (0.27 to 0.94), 207 trials, 16 days
+  males, up to 0.2 s: 1.96 (0.68 to 5.69), 77 trials, 13 days
+  males, up to 0.3 s: 0.95 (0.31 to 2.85), 103 trials, 13 days
+  males, up to 0.5 s: 1.17 (0.52 to 2.66), 104 trials, 14 days
+  middle gap of a success: 0.35 s
+
+6. BY PHASE
+  females phase 0: no usable estimate
+  females phase 1: 3.04, too few days, 94 trials, 4 days
+  females phase 2: 0.72, too few days, 32 trials, 2 days
+  females phase 3: 8.27, 2.09 to 32.74, 161 trials, 7 days
+  females phase 4: 1.52, too few days, 30 trials, 1 days
+  females phase 5: 0.90, too few days, 36 trials, 2 days
+  females phase 6: no usable estimate
+  females phase 7: no usable estimate
+  females phase 8: no usable estimate
+  males phase 0: 0.81, too few days, 21 trials, 2 days
+  males phase 1: 2.46, too few days, 114 trials, 4 days
+  males phase 2: no usable estimate
+  males phase 3: no usable estimate
+  males phase 4: no usable estimate
+  males phase 5: 10.34, too few days, 21 trials, 2 days
+  males phase 6: 6.86, too few days, 30 trials, 4 days
+  males phase 7: 1.83, too few days, 8 trials, 1 days
+  males phase 8: 1.61, too few days, 22 trials, 3 days
+
+7. SHARE OF TRIALS THAT COUNT
+  both: 580 of 1021
+  females: 364 of 478
+  males: 216 of 543
+
+8. HOW MUCH OF THE PUBLISHED EXCESS IS TRAINING MIX
+  females: 91 whistled successes; 75.6 expected overall, 78.5 expected with blocks kept; mix is 19% of the excess
+  males: 330 whistled successes; 310.5 expected overall, 318.4 expected with blocks kept; mix is 41% of the excess
+
+9. IF WHISTLES COME AT A STEADY RATE, how much shorter must a failed trial be?
+  near miss, females: a whistle on 22% of successes and 13% of failures of the same blocks; whistling time 44% shorter
+  near miss, males: a whistle on 80% of successes and 70% of failures of the same blocks; whistling time 25% shorter
+  all failures, females: a whistle on 29% of successes and 13% of failures of the same blocks; whistling time 61% shorter
+  all failures, males: a whistle on 82% of successes and 69% of failures of the same blocks; whistling time 32% shorter
+
+10. THE PAPER'S OTHER COUNTS
+  females: whistles 177, whistled trials with both presses 102, trials with no second press 82
+  males: whistles 1130, whistled trials with both presses 405, trials with no second press 38
+
+11. THE PAPER'S PRECISION TEST: log of the gap, whistled minus silent (published t: females -2.3, males -3.6)
+  females, all trials with two presses: -0.37, t = -2.40 (102 whistled, 294 silent)
+  females, successes only: 0.06, t = 0.51 (91 whistled, 210 silent)
+  males, all trials with two presses: -0.44, t = -3.68 (405 whistled, 100 silent)
+  males, successes only: -0.15, t = -1.24 (329 whistled, 63 silent)

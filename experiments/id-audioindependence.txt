@@ -1,0 +1,51 @@
+clips components mixed mixed_rows shared_marks affected 231 172 45 103 19 30
+clips components mixed mixed_rows shared_marks affected 78 55 14 37 4 4
+clips components mixed mixed_rows shared_marks affected 153 117 31 66 15 26
+fingerprints 2 [{'a': 171, 'b': 190, 'label_a': np.str_('5560'), 'label_b': np.str_('5130'), 'day_a': np.str_('2005-02-01'), 'day_b': np.str_('2005-02-01'), 'n': 5, 'max_tenth_ms': 17}, {'a': 189, 'b': 235, 'label_a': np.str_('5130'), 'label_b': np.str_('5560'), 'day_a': np.str_('2005-02-01'), 'day_b': np.str_('2005-02-03'), 'n': 5, 'max_tenth_ms': 14}]
+fingerprint coverage Counter({5: 190, 7: 22, 6: 14, 8: 10, 9: 6, 10: 2}) positive 244
+1802 purge issued hidden 137 0 20 117 46 0 0
+1802 purge issued known 411 123 13 275 142 0 0
+1802 purge_split issued hidden 137 0 1 136 65 0 0
+1802 purge_split issued known 411 41 9 361 228 0 0
+1802 raw issued hidden 137 0 66 71 0 0 0
+1802 raw issued known 411 256 22 133 0 0 0
+1802 raw_split issued hidden 137 0 32 105 34 0 0
+1802 raw_split issued known 411 155 17 239 109 3 0
+2128 purge issued hidden 137 0 42 95 25 10 0
+2128 purge issued known 411 300 36 75 11 14 0
+2128 purge stable hidden 137 0 32 105 0 1 0
+2128 purge stable known 411 253 27 131 11 7 0
+2128 purge_split issued hidden 137 0 42 95 25 10 0
+2128 purge_split issued known 411 300 36 75 11 14 0
+2128 purge_split stable hidden 137 0 32 105 0 1 0
+2128 purge_split stable known 411 253 27 131 11 7 0
+2128 raw issued hidden 137 0 57 80 0 0 0
+2128 raw issued known 411 295 38 78 0 0 0
+2128 raw stable hidden 137 0 31 106 0 0 0
+2128 raw stable known 411 258 26 127 0 0 0
+2128 raw_split issued hidden 137 0 57 80 0 0 0
+2128 raw_split issued known 411 295 38 78 0 0 0
+2128 raw_split stable hidden 137 0 31 106 0 0 0
+2128 raw_split stable known 411 258 26 127 0 0 0
+2130 purge issued hidden 190 0 43 147 4 8 0
+2130 purge issued known 393 101 2 290 25 2 0
+2130 purge stable hidden 190 0 7 183 6 3 0
+2130 purge stable known 393 14 0 379 6 3 0
+2130 purge_gap issued hidden 47 0 14 33 3 2 0
+2130 purge_gap issued known 94 24 0 70 1 2 0
+2130 purge_gap stable hidden 47 0 4 43 4 3 0
+2130 purge_gap stable known 94 4 0 90 2 2 0
+2130 raw issued hidden 190 0 39 151 0 0 0
+2130 raw issued known 393 124 2 267 0 0 0
+2130 raw stable hidden 190 0 10 180 0 0 0
+2130 raw stable known 393 17 0 376 0 0 0
+2130 raw_gap issued hidden 47 0 15 32 0 0 0
+2130 raw_gap issued known 94 23 0 71 0 0 0
+2130 raw_gap stable hidden 47 0 6 41 0 1 0
+2130 raw_gap stable known 94 4 0 90 0 0 0
+rank-capable winner slots raw_split 7 raw offers on impossible slots Counter({'known': 109, 'hidden': 34})
+rank-capable winner slots purge 7 raw offers on impossible slots Counter({'known': 141, 'hidden': 39})
+rank-capable winner slots purge_split 2 raw offers on impossible slots Counter({'known': 228, 'hidden': 65})
+surviving errors, blocks, dates 1802 1 1 1
+surviving errors, blocks, dates 2128 32 31 5
+surviving errors, blocks, dates 2130 7 7 3

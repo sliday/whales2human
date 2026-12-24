@@ -1,0 +1,14 @@
+sw14_106a  30688: beats  63, period  9.8 s | second part over trough x0.86 | after over before x1.11 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 18.43 14.80 9.39 8.30 6.62 8.36 6.80
+sw14_106b  32217: beats 315, period  5.7 s | second part over trough x0.64 | after over before x1.02 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 4.50 4.01 2.19 1.46 1.42 1.50 1.45
+sw14_114b  23431: beats 169, period 12.1 s | second part over trough x0.74 | after over before x1.12 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 4.44 3.53 2.02 1.99 1.47 1.67 1.59
+sw14_119a  33494: beats 315, period  4.2 s | second part over trough x0.81 | after over before x0.97 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 8.75 6.32 3.72 3.44 3.38 3.45 3.50
+sw14_119b  31644: beats 313, period  4.9 s | second part over trough x0.74 | after over before x1.16 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 5.08 4.77 2.45 2.27 1.84 2.51 2.06
+sw15_078a  35637: beats 430, period  5.5 s | second part over trough x0.86 | after over before x0.99 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 6.27 4.43 2.38 2.27 2.15 2.50 2.13
+sw15_090b  32521: beats 344, period  3.8 s | second part over trough x0.85 | after over before x1.09 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 6.52 4.68 2.82 2.83 2.36 2.72 2.46
+sw15_090c  30157: beats 283, period  6.0 s | second part over trough x0.93 | after over before x1.02 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 10.41 6.60 4.07 4.43 3.82 4.32 3.76
+sw15_091a  31599: beats 228, period  7.7 s | second part over trough x0.80 | after over before x1.20 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 11.94 9.71 5.38 5.32 4.24 5.23 4.50
+sw15_091b  29588: beats 401, period  4.5 s | second part over trough x0.81 | after over before x0.96 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 5.55 4.07 2.37 2.11 2.10 2.21 2.11
+sw15_097a  23152: beats 429, period  3.6 s | second part over trough x0.76 | after over before x1.02 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 5.74 4.76 2.51 2.50 2.00 2.32 2.13
+sw15_100b  33910: beats 524, period  3.8 s | second part over trough x0.84 | after over before x1.05 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 4.76 3.21 2.07 2.01 1.70 1.90 2.02
+sw16_133a  22312: beats 164, period  7.7 s | second part over trough x0.77 | after over before x1.05 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 8.41 6.40 3.49 3.22 3.01 3.17 2.62
+13 bare tags: second part over trough x0.80, above one on 0; after over before x1.06, above one on 10; the right way round on 7

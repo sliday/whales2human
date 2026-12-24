@@ -1,0 +1,4 @@
+units ['Bestend', 'Casper', 'Chromo', 'Keri', 'Kythira', 'Palaio', 'Pylos', 'Zak', 'Zakpylos']
+speed      mean rank link -0.12, renamed -0.00, one-sided p 0.8081
+last gap   mean rank link +0.12, renamed +0.00, one-sided p 0.2239
+first gap  mean rank link +0.15, renamed +0.01, one-sided p 0.2258

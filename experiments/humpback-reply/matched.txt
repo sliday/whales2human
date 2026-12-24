@@ -1,0 +1,37 @@
+1. Calls while every whale of the group had a tag
+  A  569 of 733 calls (78%)   overlap of the tags, minutes: 205
+  B   51 of 356 calls (14%)   overlap of the tags, minutes: 40
+  C  264 of 833 calls (32%)   overlap of the tags, minutes: 81, 81, 81
+  D   60 of 885 calls ( 7%)   overlap of the tags, minutes: 58
+  E  169 of 861 calls (20%)   overlap of the tags, minutes: 29, 29, 29
+  all 1113 of 3668
+
+2. Main test, every whale tagged
+  all calls, A-E                     starts  336  heard  31  chance   22.8  ratio  1.36  p 0.0035
+  CLEAR calls, B and C               starts  123  heard   5  chance    3.5  ratio  1.43  p 0.1184
+  all calls, B and C                 starts  147  heard  12  chance    8.4  ratio  1.43  p 0.0270
+  A, all calls                       starts  117  heard   5  chance    4.8  ratio  1.04  p 0.6767
+  B, all calls                       starts    1  heard   0  chance    0.0  ratio   nan  p 1.0000
+  C, all calls                       starts  146  heard  12  chance    8.4  ratio  1.43  p 0.0280
+  D, all calls                       starts   14  heard   2  chance    1.8  ratio  1.10  p 0.6557
+  E, all calls                       starts   58  heard  12  chance    7.7  ratio  1.55  p 0.0615
+
+2. Main test, the rest of the time
+  all calls, A-E                     starts  635  heard 104  chance   80.5  ratio  1.29  p 0.0090
+  CLEAR calls, B and C               starts  149  heard   7  chance   11.1  ratio  0.63  p 0.9815
+  all calls, B and C                 starts  241  heard  31  chance   27.0  ratio  1.15  p 0.2534
+  A, all calls                       starts   24  heard   1  chance    1.9  ratio  0.54  p 0.9870
+  B, all calls                       starts   49  heard  12  chance   11.6  ratio  1.04  p 0.5242
+  C, all calls                       starts  192  heard  19  chance   15.4  ratio  1.23  p 0.2769
+  D, all calls                       starts   92  heard  26  chance   23.1  ratio  1.13  p 0.2309
+  E, all calls                       starts  278  heard  46  chance   28.6  ratio  1.61  p 0.0240
+
+3. The 100 s number, every whale tagged, A-E
+  changes of caller                  real 0.85   moved 8-16 s 0.86   moved anywhere 0.75
+  calls followed by the other whale  real 0.32   moved 8-16 s 0.32   moved anywhere 0.22
+
+4. What would the clear test see in so little time? Strangers, B and C, every whale tagged, 400 trials
+   0% replies: ratio 0.96 (95% of trials 0.00 to 2.83), p<=.05 in 0.04, chance 1.9
+  10% replies: ratio 1.64 (95% of trials 0.78 to 3.78), p<=.05 in 0.32, chance 2.8
+  20% replies: ratio 1.94 (95% of trials 1.08 to 3.78), p<=.05 in 0.53, chance 3.2
+  30% replies: ratio 2.00 (95% of trials 1.25 to 3.90), p<=.05 in 0.59, chance 3.8

@@ -1,0 +1,10 @@
+tracks 109, codas 669, scored just after another 84, just before another 35
+just after another   -1.15 dB (-3.00 to +0.69)  one-sided p 0.8839
+just before another  -1.12 dB (-2.88 to +0.64)  one-sided p 0.8928
+after minus before   -0.03 dB (-2.22 to +2.15)  one-sided p 0.5154
+    2017-07-16: just after another -10.7 dB, codas 2
+    2017-07-19: just after another -1.5 dB, codas 68
+    2017-07-22-78: just after another +3.5 dB, codas 1
+    2017-07-31: just after another -1.0 dB, codas 1
+    2017-09-18: just after another +2.6 dB, codas 10
+    2017-10-28: just after another -1.2 dB, codas 2

@@ -1,0 +1,1 @@
+71 pauses and 61 losses in 451 pairs, 74.2 pauses expected, excess -0.0072, p 0.714, 300 moves

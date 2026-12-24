@@ -1,0 +1,56 @@
+S19A: kept codas 3527. Bands: near to 15 s, middle to 45 s, far beyond. short = D(middle) - D(near), long = D(far) - D(middle)
+
+   OVERLAP, class of the plan (decides): days 11, codas 1494
+      step     value    95% interval        p      rotated  days>0  one day out
+      short   +0.0620  [+0.0206, +0.1231]  0.0015  +0.0003   9/11   [+0.0363, +0.0703]
+      long    +0.0162  [-0.0205, +0.0634]  0.2380  -0.0004   7/11   [-0.0018, +0.0247]
+      D(near) 0.2375, rotated 0.2866      D(middle) 0.2995, rotated 0.2869      D(far) 0.3157, rotated 0.2865
+
+   Steps by day (codas), short / long
+      sw061: +0.0298  +0.0207  ( 702)
+      sw078: +0.0226  +0.0269  ( 118)
+      sw085: -0.0011  +0.0359  ( 234)
+      sw090: +0.0417  +0.0326  ( 149)
+      sw091: +0.0092  +0.0200  (  10)
+      sw097: -0.0022  -0.0005  (   5)
+      sw100: +0.0589  -0.0311  ( 112)
+      sw103: +0.0788  -0.0688  (  36)
+      sw106: +0.0405  -0.0621  (  62)
+      sw114: +0.1042  -0.0480  (  13)
+      sw115: +0.3186  +0.1964  (  10)
+      sw119: +0.1645  +0.0050  (   2)
+      sw133: -0.0213  +0.0554  (  48)
+
+DECISION (S19A, OVERLAP): SHORT RANGE
+
+Reported, not deciding:
+
+   ALL, class of the plan: days 11, codas 1579
+      step     value    95% interval        p      rotated  days>0  one day out
+      short   +0.0681  [+0.0218, +0.1268]  0.0005  -0.0002   9/11   [+0.0430, +0.0770]
+      long    +0.0115  [-0.0328, +0.0613]  0.3430  +0.0009   7/11   [-0.0069, +0.0261]
+      D(near) 0.2376, rotated 0.2890      D(middle) 0.3057, rotated 0.2889      D(far) 0.3172, rotated 0.2897
+
+   OVERLAP, tempo within the listed coda type: days 11, codas 1494
+      step     value    95% interval        p      rotated  days>0  one day out
+      short   +0.0253  [+0.0024, +0.0547]  0.0140  -0.0003   7/11   [+0.0143, +0.0310]
+      long    +0.0204  [-0.0173, +0.0551]  0.0830  +0.0004   9/11   [+0.0086, +0.0351]
+      D(near) 0.1899, rotated 0.2128      D(middle) 0.2152, rotated 0.2125      D(far) 0.2356, rotated 0.2129
+
+   OVERLAP, listed coda type, pairs of the same type only: days 7, codas 785
+      step     value    95% interval        p      rotated  days>0  one day out
+      short   +0.0223  [+0.0082, +0.0378]  0.0215  +0.0003   6/7    [+0.0159, +0.0264]
+      long    +0.0097  [-0.0000, +0.0218]  0.1875  +0.0001   6/7    [+0.0060, +0.0124]
+      D(near) 0.0988, rotated 0.1610      D(middle) 0.1212, rotated 0.1614      D(far) 0.1309, rotated 0.1614
+
+   OVERLAP, class of the plan, without pairs under 1 s apart: days 11, codas 1494
+      step     value    95% interval        p      rotated  days>0  one day out
+      short   +0.0624  [+0.0199, +0.1219]  0.0005  +0.0004   9/11   [+0.0364, +0.0708]
+      long    +0.0162  [-0.0213, +0.0640]  0.2380  -0.0001   7/11   [-0.0018, +0.0247]
+      D(near) 0.2371, rotated 0.2865      D(middle) 0.2995, rotated 0.2869      D(far) 0.3157, rotated 0.2868
+
+   S01 (same recordings, other table), OVERLAP: days 10, codas 1808
+      step     value    95% interval        p      rotated  days>0  one day out
+      short   +0.0613  [+0.0157, +0.1243]  0.0020  -0.0002   9/10   [+0.0319, +0.0707]
+      long    +0.0320  [-0.0069, +0.0795]  0.0930  +0.0001   8/10   [+0.0132, +0.0443]
+      D(near) 0.2398, rotated 0.3030      D(middle) 0.3011, rotated 0.3028      D(far) 0.3331, rotated 0.3029

@@ -1,0 +1,239 @@
+order,program,read,reason
+1,experiments/w01_listener_start_check.py,no,"second program, check or follow-up"
+2,experiments/risk_bound.py,no,needs a recording or table we do not hold
+3,experiments/caller_ascent_check.py,no,"second program, check or follow-up"
+4,experiments/return_history.py,no,"second program, check or follow-up"
+5,experiments/alert-limits/steps.py,no,"second program, check or follow-up"
+6,experiments/pace-before-tilt/audit.py,no,"second program, check or follow-up"
+7,experiments/wearer_physics.py,no,needs a recording or table we do not hold
+8,experiments/mismatch-risk/score.py,yes,
+9,experiments/buzz-next-move/checks.py,no,"second program, check or follow-up"
+10,experiments/caller_audio.py,no,needs a recording or table we do not hold
+11,experiments/delayed_buzz.py,yes,
+12,experiments/adeon_attribution_check.py,no,"second program, check or follow-up"
+13,experiments/audience_identity_check.py,no,"second program, check or follow-up"
+14,experiments/gate_brier.py,yes,
+15,experiments/thirdvoice.py,yes,
+16,experiments/depth_shrink.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+17,experiments/duet.py,no,needs a recording or table we do not hold
+18,experiments/next_role_transfer.py,no,needs a recording or table we do not hold
+19,experiments/entry.py,no,needs a recording or table we do not hold
+20,experiments/late-click/after.py,no,"second program, check or follow-up"
+21,experiments/caller_dive.py,yes,
+22,experiments/quiet_recruit_posthoc.py,no,"second program, check or follow-up"
+23,experiments/chorus_dive.py,yes,
+24,experiments/buzz_turn.py,no,needs a recording or table we do not hold
+25,experiments/path_profile_rows.py,no,"second program, check or follow-up"
+26,experiments/overlap-suite/iter08/check.py,no,"second program, check or follow-up"
+27,experiments/stay_close_vote.py,no,needs a recording or table we do not hold
+28,experiments/sixth_code.py,no,needs a recording or table we do not hold
+29,experiments/layer_pass_check.py,no,"second program, check or follow-up"
+30,experiments/risk-availability/levels.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+31,experiments/stroke_dip.py,yes,
+32,experiments/split_switch_check.py,no,"second program, check or follow-up"
+33,experiments/shared_pause.py,yes,
+34,experiments/keep-five/check.py,no,"second program, check or follow-up"
+35,experiments/type_switch.py,yes,
+36,experiments/pause-coverage/next.py,no,"second program, check or follow-up"
+37,experiments/return_clock.py,yes,
+38,experiments/adeon-onsets/summarize.py,no,"second program, check or follow-up"
+39,experiments/continuation_calibration.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+40,experiments/repeated_buzz_check.py,no,"second program, check or follow-up"
+41,experiments/join_order_check.py,no,"second program, check or follow-up"
+42,experiments/deep_rise_check.py,no,"second program, check or follow-up"
+43,experiments/rhythm_evidence.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+44,experiments/triad-buzz-choice/check.py,no,"second program, check or follow-up"
+45,experiments/buzz_turnback.py,yes,
+46,experiments/triplet.py,no,needs a recording or table we do not hold
+47,experiments/first_down_review.py,no,"second program, check or follow-up"
+48,experiments/warning_clock.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+49,experiments/next_role_score.py,yes,
+50,experiments/shared_foraging.py,no,needs a recording or table we do not hold
+51,experiments/caller_acceleration.py,yes,
+52,experiments/search-pause/score.py,no,needs a recording or table we do not hold
+53,experiments/plan-only/grade.py,no,"second program, check or follow-up"
+54,experiments/pulse_risk.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+55,experiments/prefix_mix.py,no,needs a recording or table we do not hold
+56,experiments/overlap-suite/tasks/t37.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+57,experiments/w04_fifth_click.py,no,needs a recording or table we do not hold
+58,experiments/id_activitymemory.py,no,needs a recording or table we do not hold
+59,experiments/heard_coda_surfacing.py,yes,
+60,experiments/donorpairs.py,no,needs a recording or table we do not hold
+61,experiments/triad_rank.py,no,needs a recording or table we do not hold
+62,experiments/coda_exit_contour.py,yes,
+63,experiments/id_edgeenergy.py,no,needs a recording or table we do not hold
+64,experiments/individual-check/benchmarks.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+65,experiments/quiet_recruit_check.py,no,"second program, check or follow-up"
+66,experiments/buzz_switch.py,yes,
+67,experiments/paired-turn-cue/turn.py,yes,
+68,experiments/dialogue_unit.py,yes,
+69,experiments/overlap-suite/core.py,no,engine without a score of its own
+70,experiments/plan-only/blind/24.py,no,"second program, check or follow-up"
+71,experiments/shared_pause_check.py,no,"second program, check or follow-up"
+72,experiments/buzz_tempo_transfer.py,no,needs a recording or table we do not hold
+73,experiments/buzz_recency.py,yes,
+74,experiments/other_role_check.py,no,"second program, check or follow-up"
+75,experiments/sound_travel.py,no,needs a recording or table we do not hold
+76,experiments/sixth_transfer.py,no,needs a recording or table we do not hold
+77,experiments/bout_opening_repeat.py,yes,
+78,experiments/search_level.py,no,needs a recording or table we do not hold
+79,experiments/duet_check.py,no,"second program, check or follow-up"
+80,experiments/buzz_tempo_transfer_check.py,no,"second program, check or follow-up"
+81,experiments/buzz_maneuver.py,yes,
+82,experiments/coda_822_revise.py,no,"second program, check or follow-up"
+83,experiments/listener_sensitivity.py,no,no forecast
+84,experiments/norway_pair_separation.py,no,no forecast
+85,experiments/id_filecontrast.py,no,needs a recording or table we do not hold
+86,experiments/year_decay.py,no,fourth program of one author
+87,experiments/paired_opening.py,no,needs a recording or table we do not hold
+88,experiments/later_repertoire.py,yes,
+89,experiments/caller_ascent.py,yes,
+90,experiments/dominica_order_gap.py,yes,
+91,experiments/choice-of-ending/history.py,no,"second program, check or follow-up"
+92,experiments/adeon_attribution.py,no,needs a recording or table we do not hold
+93,experiments/first-beat-wave/wave.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+94,experiments/pause-coverage/run.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+95,experiments/join_order.py,yes,
+96,experiments/quorum_descent_check.py,no,"second program, check or follow-up"
+97,experiments/first_beat_alarm.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+98,experiments/vowel_switch_check.py,no,"second program, check or follow-up"
+99,experiments/risk-availability/transport.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+100,experiments/listener.py,no,fourth program of one author
+101,experiments/alert-limits/odds.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+102,experiments/peak_transfer_check.py,no,"second program, check or follow-up"
+103,experiments/size_reply.py,yes,
+104,experiments/deep_rise.py,yes,
+105,experiments/buzz_ffi.py,no,needs a recording or table we do not hold
+106,experiments/quiet_recruit.py,no,fourth program of one author
+107,experiments/calf_contact_check.py,no,"second program, check or follow-up"
+108,experiments/identified_floor_check.py,no,"second program, check or follow-up"
+109,experiments/triad-buzz-choice/score.py,no,needs a recording or table we do not hold
+110,experiments/overlap-suite/tasks/t38.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+111,experiments/shallow-search/score.py,yes,
+112,experiments/buzz_retreat_gap.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+113,experiments/chorus_join_check.py,no,"second program, check or follow-up"
+114,experiments/sonar-restart/restart.py,yes,
+115,experiments/voice_stability.py,yes,
+116,experiments/w02-before-crossing/score.py,yes,
+117,experiments/variety_sex.py,no,needs a recording or table we do not hold
+118,experiments/roll.py,yes,
+119,experiments/instability.py,yes,
+120,experiments/depth-context/verify.py,no,"second program, check or follow-up"
+121,experiments/quorum_descent.py,yes,
+122,experiments/w01_count_hazard_review2.py,no,"second program, check or follow-up"
+123,experiments/subdivision/meter.py,yes,
+124,experiments/social_brake_lc02.py,yes,
+125,experiments/id_eighthpeak_controls.py,no,"second program, check or follow-up"
+126,experiments/id_activitymemory_direction.py,no,needs a recording or table we do not hold
+127,experiments/tempo_return.py,no,needs a recording or table we do not hold
+128,experiments/crossclan.py,no,needs a recording or table we do not hold
+129,experiments/wearer_heard_type.py,yes,
+130,experiments/buzz_travel_order.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+131,experiments/target_clock.py,no,needs a recording or table we do not hold
+132,experiments/vowel_match.py,no,fourth program of one author
+133,experiments/onset-order/shape.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+134,experiments/onset-order/phrase.py,yes,
+135,experiments/after-overlap/score.py,yes,
+136,experiments/stroke_pause_check.py,no,"second program, check or follow-up"
+137,experiments/sixth_code_check.py,no,"second program, check or follow-up"
+138,experiments/rhythm-roles/check.py,no,"second program, check or follow-up"
+139,experiments/sudden_move_check.py,no,"second program, check or follow-up"
+140,experiments/id_eighthtag_check.py,no,"second program, check or follow-up"
+141,experiments/adeon_timescale_decay.py,no,needs a recording or table we do not hold
+142,experiments/prolong.py,no,fourth program of one author
+143,experiments/forage-start/score.py,no,needs a recording or table we do not hold
+144,experiments/continuation_time.py,yes,
+145,experiments/depth-context/compare.py,yes,
+146,experiments/time_budget.py,no,needs a recording or table we do not hold
+147,experiments/plan-only/blind/08.py,no,"second program, check or follow-up"
+148,experiments/forecast_census.py,no,needs a recording or table we do not hold
+149,experiments/personal_pause_check.py,no,"second program, check or follow-up"
+150,experiments/resurfacing.py,no,fourth program of one author
+151,experiments/waveforms.py,no,needs a recording or table we do not hold
+152,experiments/pulse_guard_check.py,no,"second program, check or follow-up"
+153,experiments/sparring_clock.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+154,experiments/sudden_move.py,no,fourth program of one author
+155,experiments/late-click/score.py,yes,
+156,experiments/adeon-onsets/independent.py,no,"second program, check or follow-up"
+157,experiments/buzz_vertical_retreat_check.py,no,"second program, check or follow-up"
+158,experiments/fourth_cross_order.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+159,experiments/overlap-suite/tasks/t32.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+160,experiments/search_gap.py,no,needs a recording or table we do not hold
+161,experiments/crossings_check.py,no,"second program, check or follow-up"
+162,experiments/path_profile.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+163,experiments/check_three_click_acceleration.py,no,"second program, check or follow-up"
+164,experiments/context_role_diagnostic.py,no,"second program, check or follow-up"
+165,experiments/quorum_descent_replay_table.py,no,"second program, check or follow-up"
+166,experiments/overlap-suite/tasks/t36.py,no,"no event tables of its own: works on stored forecasts, a stored table or simulated calls"
+167,experiments/contrary_openings.py,no,fourth program of one author
+168,experiments/context.py,no,fourth program of one author
+169,experiments/s07_ambient_context.py,no,needs a recording or table we do not hold
+170,experiments/onset-order/check.py,no,"second program, check or follow-up"
+171,experiments/buzz_locality.py,yes,
+172,experiments/choice-of-ending/score.py,yes,
+173,experiments/complementary/run.py,yes,
+174,experiments/audience_identity.py,no,fourth program of one author
+175,experiments/wearer_physics_check.py,no,"second program, check or follow-up"
+176,experiments/size_reply_check.py,no,"second program, check or follow-up"
+177,experiments/w01_listener_start.py,yes,
+178,experiments/unfamiliar_turns.py,yes,
+179,experiments/s07_ambient_context_check.py,no,"second program, check or follow-up"
+180,experiments/buzz-arrival/check.py,no,"second program, check or follow-up"
+181,experiments/split_switch.py,yes,
+182,experiments/path_profile_check.py,,not reached
+183,experiments/plan-only/blind/02.py,,not reached
+184,experiments/opening-effort/simulate.py,,not reached
+185,experiments/overlap-suite/tasks/t39.py,,not reached
+186,experiments/overlap-suite/tasks/t40.py,,not reached
+187,experiments/last_buzz.py,,not reached
+188,experiments/next_role_april.py,,not reached
+189,experiments/buzz_level.py,,not reached
+190,experiments/listener_dive.py,,not reached
+191,experiments/sparring_clock_check.py,,not reached
+192,experiments/second-gap-surprise/rhythm.py,,not reached
+193,experiments/risk-availability/run.py,,not reached
+194,experiments/fair-chance-replay/reach.py,,not reached
+195,experiments/long_return.py,,not reached
+196,experiments/repeated_buzz.py,,not reached
+197,experiments/bottom_pressure.py,,not reached
+198,experiments/w04_recent_lengths_posthoc.py,,not reached
+199,experiments/variety_next.py,,not reached
+200,experiments/shared_pause_posthoc.py,,not reached
+201,experiments/voice_reply_check.py,,not reached
+202,experiments/vowel_switch.py,,not reached
+203,experiments/turn_reversal.py,,not reached
+204,experiments/recipient/movement.py,,not reached
+205,experiments/overlap-suite/iter08/score.py,,not reached
+206,experiments/last_buzz_review.py,,not reached
+207,experiments/final_slowdown.py,,not reached
+208,experiments/wearer_physics_replay_table.py,,not reached
+209,experiments/duet/stress.py,,not reached
+210,experiments/buzz_history.py,,not reached
+211,experiments/buzz_vertical_retreat.py,,not reached
+212,experiments/stroke_reversal.py,,not reached
+213,experiments/delayed_motion.py,,not reached
+214,experiments/mark_prefix.py,,not reached
+215,experiments/recognition_history.py,,not reached
+216,experiments/buzz_maneuver_check.py,,not reached
+217,experiments/chorus_join.py,,not reached
+218,experiments/repeat_dose.py,,not reached
+219,experiments/spectral_entry.py,,not reached
+220,experiments/buzz-start-or-carry/score.py,,not reached
+221,experiments/run-boundaries/check.py,,not reached
+222,experiments/pause_direction.py,,not reached
+223,experiments/bout_opening_repeat_check.py,,not reached
+224,experiments/duet/duet.py,,not reached
+225,experiments/coda-boundary/score.py,,not reached
+226,experiments/stroke_pause.py,,not reached
+227,experiments/peak_transfer.py,,not reached
+228,experiments/gulf_ascent.py,,not reached
+229,experiments/tempo_pause.py,,not reached
+230,experiments/voice_reply.py,,not reached
+231,experiments/id_eighthpeak.py,,not reached
+232,experiments/first-beat-wave/check.py,,not reached
+233,experiments/buzz-direction/score.py,,not reached
+234,experiments/identified_floor.py,,not reached
+235,experiments/unit_arrival.py,,not reached
+236,experiments/triad_rank_check.py,,not reached
+237,experiments/id_gapempty.py,,not reached
+238,experiments/recognition_donors.py,,not reached

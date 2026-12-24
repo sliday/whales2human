@@ -1,0 +1,21 @@
+18-19 July 2005, 659 minutes shared by three whales
+   sw05_199a: starts +0.0 s from the first
+   sw05_199b: starts -32.0 s from the first
+   sw05_199c: starts -35.0 s from the first
+   Surface: 776 minutes at risk (each listener minute counts for two senders), 110 times it leaves the surface
+   Descent: 640 minutes at risk (each listener minute counts for two senders), 98 times it ends the way down
+   LRS: 1386 minutes at risk (each listener minute counts for two senders), 110 times it ends the search at depth
+   Ascent: 656 minutes at risk (each listener minute counts for two senders), 92 times it ends the way up
+   1 Jul 2017, 5 to 23 km: 274 shared baseline minutes
+   5 Jul 2017, 40 to 54 km: 263 shared baseline minutes
+power at p .05 and at the strictest step, .0167. 200 made-up nights a row
+   buzzes, leaves the surface: x1 for each minute -> 5%, 1%
+   buzzes, leaves the surface: x1.17 for each minute -> 48%, 30%
+   buzzes, leaves the surface: x1.3 for each minute -> 86%, 64%
+   buzzes, leaves the surface: x1.59 for each minute -> 100%, 98%
+   buzzes, all four moves: x1 for each minute -> 6%, 4%
+   buzzes, all four moves: x1.2 for each minute -> 72%, 56%
+   buzzes, all four moves: x1.4 for each minute -> 100%, 98%
+   usual clicks, all four moves: x1 for each minute -> 6%, 1%
+   usual clicks, all four moves: x1.2 for each minute -> 48%, 30%
+   usual clicks, all four moves: x1.4 for each minute -> 98%, 91%

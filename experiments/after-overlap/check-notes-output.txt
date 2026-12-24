@@ -1,0 +1,10 @@
+1. 498 joint starts, 15 without a next start
+   wearer: opener 160/136.1, joiner 87/72.7, joiner/opener x1.02
+   non-wearer: opener 129/121.4, joiner 64/108.5, joiner/opener x0.55
+   both x0.78
+2. 576 cases nobody joined, 32 without a next start, 30 of them cut by the last mark
+   waiting 2060 s, with the cut 1610 s, newcomers 17, rate 0.0083 and 0.0106 per s
+3. May 2018: 399 codas, credited to both wearers: sw140a_Coda_15 rows 3 4 5, sw140a_Coda_16 rows 13 14 15 16 17 18
+   76 joint starts. Wearer back within 4 s
+   calm codas all: joint 26/11.7, calm 28/20.3, pooled x1.61, within dates x1.29
+   calm codas in company: joint 26/11.7, calm 18/9.4, pooled x1.15, within dates x0.91

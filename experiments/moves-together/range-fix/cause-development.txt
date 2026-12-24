@@ -1,0 +1,21 @@
+development-whales.csv: 677 whales with depth and pace
+  a whale's pace and its own depth                    -0.309 (-0.484 to -0.148)  677 whales, 79 station-days
+  own depth explains 15.7% of the spread in pace
+  same recording: pace                                +0.153 (+0.025 to +0.312)  336 whales, 22 station-days
+  same recording: pace, own depth taken out           +0.111 (-0.023 to +0.300)  336 whales, 22 station-days
+  same recording: depth                               +0.327 (+0.063 to +0.574)  336 whales, 22 station-days
+  0.2 to 1.5 hours: pace                              +0.450 (+0.183 to +0.826)  583 whales, 46 station-days
+  0.2 to 1.5 hours: pace, own depth taken out         +0.441 (+0.179 to +0.791)  583 whales, 46 station-days
+  0.2 to 1.5 hours: depth                             +0.378 (+0.231 to +0.530)  583 whales, 46 station-days
+  1.5 to 6 hours: pace                                +0.301 (+0.109 to +0.596)  568 whales, 33 station-days
+  1.5 to 6 hours: pace, own depth taken out           +0.261 (+0.074 to +0.510)  568 whales, 33 station-days
+  1.5 to 6 hours: depth                               +0.146 (-0.021 to +0.333)  568 whales, 33 station-days
+  if 80% of the spread in measured depth is true, a shared depth accounts for +0.067 of the likeness of pace at 0.2 to 1.5 hours
+  if 60% of the spread in measured depth is true, a shared depth accounts for +0.120 of the likeness of pace at 0.2 to 1.5 hours
+  if 40% of the spread in measured depth is true, a shared depth accounts for +0.269 of the likeness of pace at 0.2 to 1.5 hours
+  three days or more, same time of day: pace          -0.003 (-0.064 to +0.053)  671 whales, 77 station-days
+  three days or more, other time of day: pace         -0.025 (-0.055 to +0.004)  677 whales, 79 station-days
+  three to ten days: pace                             +0.132 (-0.009 to +0.305)  447 whales, 56 station-days
+  three days or more, same time of day: depth         +0.028 (-0.027 to +0.084)  671 whales, 77 station-days
+  three days or more, other time of day: depth        -0.033 (-0.049 to -0.019)  677 whales, 79 station-days
+  three to ten days: depth                            +0.163 (+0.051 to +0.289)  447 whales, 56 station-days

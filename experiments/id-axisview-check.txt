@@ -1,0 +1,18 @@
+main n lag angle
+131 -0.03561 0.100903
+unique shifts 67 identity 3
+disjoint
+74 0.047734 0.189925
+unique shifts 36 identity 6
+reverse n lag angle
+131 -0.04815 0.118255
+unique shifts 67 identity 3
+disjoint
+74 0.018988 0.19572
+unique shifts 36 identity 6
+wide n lag angle
+131 -0.03561 0.100903
+unique shifts 67 identity 3
+disjoint
+74 0.047734 0.189925
+unique shifts 36 identity 6

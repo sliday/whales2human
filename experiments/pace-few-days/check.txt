@@ -1,0 +1,105 @@
+first set, 2018-2020: 3372 pairs, 113 station-days, 122 days in 6 seasons of 1 to 45 days. Score +0.485 (+0.360 to +0.596)
+    bell           a drawn range as wide as the real one in at most 32.6% of worlds
+        true s 0.0: middle score -0.01 (95% -0.13 to +0.10). Drawn range holds s in  93.0%, all below s   5.1%, starts above 0   1.9%
+        true s 0.3: middle score +0.28 (95% +0.16 to +0.40). Drawn range holds s in  91.8%, all below s   6.4%, starts above 0  99.1%
+        true s 0.6: middle score +0.59 (95% +0.48 to +0.67). Drawn range holds s in  91.5%, all below s   7.2%, starts above 0 100.0%
+    long tails     a drawn range as wide as the real one in at most 60.3% of worlds
+        true s 0.0: middle score -0.01 (95% -0.13 to +0.10). Drawn range holds s in  93.0%, all below s   5.0%, starts above 0   1.9%
+        true s 0.3: middle score +0.29 (95% +0.15 to +0.41). Drawn range holds s in  92.8%, all below s   5.5%, starts above 0  98.0%
+        true s 0.6: middle score +0.58 (95% +0.45 to +0.68). Drawn range holds s in  91.2%, all below s   7.8%, starts above 0 100.0%
+    days in a row  a drawn range as wide as the real one in at most 33.6% of worlds
+        true s 0.0: middle score -0.01 (95% -0.13 to +0.10). Drawn range holds s in  92.8%, all below s   5.3%, starts above 0   1.8%
+        true s 0.3: middle score +0.28 (95% +0.15 to +0.39). Drawn range holds s in  90.2%, all below s   8.3%, starts above 0  98.4%
+        true s 0.6: middle score +0.58 (95% +0.46 to +0.67). Drawn range holds s in  88.0%, all below s  10.5%, starts above 0 100.0%
+    uneven days    a drawn range as wide as the real one in at most 85.3% of worlds
+        true s 0.0: middle score -0.01 (95% -0.17 to +0.15). Drawn range holds s in  91.2%, all below s   5.5%, starts above 0   3.3%
+        true s 0.3: middle score +0.28 (95% +0.11 to +0.43). Drawn range holds s in  91.8%, all below s   6.4%, starts above 0  88.9%
+        true s 0.6: middle score +0.58 (95% +0.43 to +0.69). Drawn range holds s in  91.0%, all below s   7.2%, starts above 0 100.0%
+    very uneven    a drawn range as wide as the real one in at most 95.8% of worlds
+        true s 0.0: middle score -0.01 (95% -0.22 to +0.21). Drawn range holds s in  90.8%, all below s   5.2%, starts above 0   3.9%
+        true s 0.3: middle score +0.28 (95% +0.05 to +0.48). Drawn range holds s in  90.5%, all below s   6.5%, starts above 0  75.0%
+        true s 0.6: middle score +0.58 (95% +0.36 to +0.72). Drawn range holds s in  90.7%, all below s   7.1%, starts above 0  99.0%
+test 1, Blake Escarpment: 1693 pairs, 31 station-days, 31 days in 2 seasons of 14 to 17 days. Score +0.244 (-0.186 to +0.602)
+    bell           a drawn range as wide as the real one in at most 0.0% of worlds. DOES NOT COUNT
+        true s 0.0: middle score -0.01 (95% -0.21 to +0.19). Drawn range holds s in  90.2%, all below s   5.3%, starts above 0   4.5%
+        true s 0.3: middle score +0.28 (95% +0.06 to +0.47). Drawn range holds s in  91.3%, all below s   6.5%, starts above 0  75.2%
+        true s 0.6: middle score +0.58 (95% +0.38 to +0.72). Drawn range holds s in  90.5%, all below s   7.8%, starts above 0  99.7%
+    long tails     a drawn range as wide as the real one in at most 0.2% of worlds. DOES NOT COUNT
+        true s 0.0: middle score -0.01 (95% -0.21 to +0.19). Drawn range holds s in  91.1%, all below s   5.1%, starts above 0   3.9%
+        true s 0.3: middle score +0.28 (95% +0.02 to +0.51). Drawn range holds s in  89.2%, all below s   8.8%, starts above 0  71.4%
+        true s 0.6: middle score +0.57 (95% +0.30 to +0.76). Drawn range holds s in  86.6%, all below s  12.1%, starts above 0  98.1%
+    days in a row  a drawn range as wide as the real one in at most 0.0% of worlds. DOES NOT COUNT
+        true s 0.0: middle score -0.01 (95% -0.21 to +0.19). Drawn range holds s in  91.2%, all below s   5.1%, starts above 0   3.7%
+        true s 0.3: middle score +0.26 (95% +0.03 to +0.47). Drawn range holds s in  86.8%, all below s  11.0%, starts above 0  69.2%
+        true s 0.6: middle score +0.56 (95% +0.34 to +0.72). Drawn range holds s in  82.7%, all below s  15.5%, starts above 0  99.6%
+    uneven days    a drawn range as wide as the real one in at most 2.5% of worlds. DOES NOT COUNT
+        true s 0.0: middle score -0.01 (95% -0.30 to +0.27). Drawn range holds s in  90.0%, all below s   5.8%, starts above 0   4.2%
+        true s 0.3: middle score +0.27 (95% -0.04 to +0.54). Drawn range holds s in  89.0%, all below s   8.3%, starts above 0  62.8%
+        true s 0.6: middle score +0.57 (95% +0.28 to +0.77). Drawn range holds s in  88.1%, all below s  10.0%, starts above 0  96.0%
+    very uneven    a drawn range as wide as the real one in at most 9.4% of worlds. DOES NOT COUNT
+        true s 0.0: middle score -0.01 (95% -0.38 to +0.38). Drawn range holds s in  88.2%, all below s   5.7%, starts above 0   6.1%
+        true s 0.3: middle score +0.27 (95% -0.16 to +0.64). Drawn range holds s in  87.5%, all below s   7.9%, starts above 0  56.0%
+        true s 0.6: middle score +0.57 (95% +0.16 to +0.83). Drawn range holds s in  86.6%, all below s   9.4%, starts above 0  90.0%
+test 2, Hatteras and Jacksonville: 54 pairs, 15 station-days, 15 days in 3 seasons of 2 to 9 days. Score +0.630 (+0.213 to +0.884)
+    bell           a drawn range as wide as the real one in at most 34.2% of worlds
+        true s 0.0: middle score -0.06 (95% -0.43 to +0.31). Drawn range holds s in  85.8%, all below s  11.2%, starts above 0   3.0%
+        true s 0.3: middle score +0.21 (95% -0.20 to +0.56). Drawn range holds s in  84.7%, all below s  13.3%, starts above 0  28.4%
+        true s 0.6: middle score +0.52 (95% +0.12 to +0.77). Drawn range holds s in  83.1%, all below s  15.3%, starts above 0  78.6%
+    long tails     a drawn range as wide as the real one in at most 37.5% of worlds
+        true s 0.0: middle score -0.06 (95% -0.41 to +0.31). Drawn range holds s in  86.4%, all below s  10.3%, starts above 0   3.4%
+        true s 0.3: middle score +0.22 (95% -0.22 to +0.59). Drawn range holds s in  85.4%, all below s  12.4%, starts above 0  28.4%
+        true s 0.6: middle score +0.52 (95% +0.06 to +0.80). Drawn range holds s in  82.0%, all below s  16.5%, starts above 0  73.4%
+    days in a row  a drawn range as wide as the real one in at most 35.2% of worlds
+        true s 0.0: middle score -0.07 (95% -0.42 to +0.31). Drawn range holds s in  86.7%, all below s  10.2%, starts above 0   3.1%
+        true s 0.3: middle score +0.19 (95% -0.23 to +0.55). Drawn range holds s in  82.6%, all below s  16.0%, starts above 0  23.2%
+        true s 0.6: middle score +0.49 (95% +0.07 to +0.76). Drawn range holds s in  78.1%, all below s  20.8%, starts above 0  72.1%
+    uneven days    a drawn range as wide as the real one in at most 49.0% of worlds
+        true s 0.0: middle score -0.07 (95% -0.50 to +0.42). Drawn range holds s in  85.0%, all below s  10.2%, starts above 0   4.9%
+        true s 0.3: middle score +0.22 (95% -0.32 to +0.64). Drawn range holds s in  84.4%, all below s  12.3%, starts above 0  29.1%
+        true s 0.6: middle score +0.53 (95% -0.01 to +0.82). Drawn range holds s in  83.4%, all below s  13.9%, starts above 0  71.2%
+    very uneven    a drawn range as wide as the real one in at most 59.6% of worlds
+        true s 0.0: middle score -0.06 (95% -0.60 to +0.53). Drawn range holds s in  86.0%, all below s   7.6%, starts above 0   6.5%
+        true s 0.3: middle score +0.22 (95% -0.42 to +0.73). Drawn range holds s in  83.7%, all below s  10.3%, starts above 0  29.1%
+        true s 0.6: middle score +0.53 (95% -0.15 to +0.88). Drawn range holds s in  82.6%, all below s  11.8%, starts above 0  64.7%
+test 3, Savannah and Wilmington: 160 pairs, 30 station-days, 30 days in 6 seasons of 2 to 14 days. Score +0.594 (+0.367 to +0.766)
+    bell           a drawn range as wide as the real one in at most 81.0% of worlds
+        true s 0.0: middle score -0.06 (95% -0.32 to +0.21). Drawn range holds s in  88.0%, all below s  10.2%, starts above 0   1.8%
+        true s 0.3: middle score +0.22 (95% -0.07 to +0.48). Drawn range holds s in  84.8%, all below s  14.0%, starts above 0  39.8%
+        true s 0.6: middle score +0.53 (95% +0.26 to +0.72). Drawn range holds s in  82.2%, all below s  16.6%, starts above 0  96.0%
+    long tails     a drawn range as wide as the real one in at most 82.5% of worlds
+        true s 0.0: middle score -0.06 (95% -0.33 to +0.21). Drawn range holds s in  87.5%, all below s  10.4%, starts above 0   2.1%
+        true s 0.3: middle score +0.23 (95% -0.09 to +0.52). Drawn range holds s in  85.4%, all below s  12.8%, starts above 0  42.0%
+        true s 0.6: middle score +0.53 (95% +0.21 to +0.74). Drawn range holds s in  81.8%, all below s  16.8%, starts above 0  92.1%
+    days in a row  a drawn range as wide as the real one in at most 80.0% of worlds
+        true s 0.0: middle score -0.07 (95% -0.32 to +0.21). Drawn range holds s in  87.4%, all below s  10.9%, starts above 0   1.7%
+        true s 0.3: middle score +0.21 (95% -0.10 to +0.47). Drawn range holds s in  82.7%, all below s  16.3%, starts above 0  39.0%
+        true s 0.6: middle score +0.52 (95% +0.23 to +0.72). Drawn range holds s in  79.8%, all below s  19.2%, starts above 0  95.2%
+    uneven days    a drawn range as wide as the real one in at most 88.7% of worlds
+        true s 0.0: middle score -0.07 (95% -0.39 to +0.30). Drawn range holds s in  87.4%, all below s   9.7%, starts above 0   3.0%
+        true s 0.3: middle score +0.22 (95% -0.16 to +0.53). Drawn range holds s in  84.6%, all below s  13.2%, starts above 0  35.9%
+        true s 0.6: middle score +0.53 (95% +0.16 to +0.76). Drawn range holds s in  83.7%, all below s  14.3%, starts above 0  86.9%
+    very uneven    a drawn range as wide as the real one in at most 92.7% of worlds
+        true s 0.0: middle score -0.05 (95% -0.48 to +0.41). Drawn range holds s in  87.3%, all below s   7.8%, starts above 0   4.9%
+        true s 0.3: middle score +0.22 (95% -0.26 to +0.63). Drawn range holds s in  84.8%, all below s  10.4%, starts above 0  34.0%
+        true s 0.6: middle score +0.53 (95% +0.03 to +0.82). Drawn range holds s in  84.0%, all below s  11.5%, starts above 0  78.2%
+the three tests together: 1907 pairs, 76 station-days, 76 days in 11 seasons of 2 to 17 days. Score +0.490 (+0.288 to +0.655)
+    bell           a drawn range as wide as the real one in at most 4.8% of worlds. DOES NOT COUNT
+        true s 0.0: middle score -0.04 (95% -0.19 to +0.11). Drawn range holds s in  88.6%, all below s  10.3%, starts above 0   1.1%
+        true s 0.3: middle score +0.24 (95% +0.08 to +0.39). Drawn range holds s in  85.8%, all below s  13.6%, starts above 0  84.5%
+        true s 0.6: middle score +0.55 (95% +0.41 to +0.66). Drawn range holds s in  84.7%, all below s  14.8%, starts above 0 100.0%
+    long tails     a drawn range as wide as the real one in at most 17.0% of worlds
+        true s 0.0: middle score -0.04 (95% -0.20 to +0.11). Drawn range holds s in  88.3%, all below s  10.6%, starts above 0   1.1%
+        true s 0.3: middle score +0.25 (95% +0.06 to +0.42). Drawn range holds s in  85.5%, all below s  13.4%, starts above 0  80.5%
+        true s 0.6: middle score +0.55 (95% +0.36 to +0.69). Drawn range holds s in  82.3%, all below s  16.8%, starts above 0 100.0%
+    days in a row  a drawn range as wide as the real one in at most 5.0% of worlds. DOES NOT COUNT
+        true s 0.0: middle score -0.04 (95% -0.19 to +0.12). Drawn range holds s in  88.8%, all below s   9.9%, starts above 0   1.2%
+        true s 0.3: middle score +0.23 (95% +0.06 to +0.39). Drawn range holds s in  81.0%, all below s  18.4%, starts above 0  80.5%
+        true s 0.6: middle score +0.53 (95% +0.38 to +0.66). Drawn range holds s in  75.4%, all below s  24.0%, starts above 0 100.0%
+    uneven days    a drawn range as wide as the real one in at most 45.0% of worlds
+        true s 0.0: middle score -0.04 (95% -0.25 to +0.18). Drawn range holds s in  89.5%, all below s   8.5%, starts above 0   2.1%
+        true s 0.3: middle score +0.24 (95% +0.01 to +0.44). Drawn range holds s in  86.6%, all below s  12.3%, starts above 0  66.8%
+        true s 0.6: middle score +0.55 (95% +0.33 to +0.70). Drawn range holds s in  85.1%, all below s  13.9%, starts above 0  99.2%
+    very uneven    a drawn range as wide as the real one in at most 73.2% of worlds
+        true s 0.0: middle score -0.04 (95% -0.31 to +0.26). Drawn range holds s in  89.0%, all below s   7.4%, starts above 0   3.6%
+        true s 0.3: middle score +0.25 (95% -0.06 to +0.52). Drawn range holds s in  86.9%, all below s  10.2%, starts above 0  54.9%
+        true s 0.6: middle score +0.55 (95% +0.25 to +0.75). Drawn range holds s in  85.9%, all below s  11.6%, starts above 0  95.1%

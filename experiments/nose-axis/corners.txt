@@ -1,0 +1,32 @@
+tag        corners  broken line misses the file by at most   corners to the nearest end of a dive, seconds
+sw14_106a        0  0.0000 degrees                          one turn for the whole record
+sw14_106b        8  0.0000 degrees                          middle 11, within 30 s 8 of 8
+sw14_114a        0  0.0000 degrees                          one turn for the whole record
+sw14_114b       10  0.0000 degrees                          middle 9, within 30 s 10 of 10
+sw14_119a        0  0.0000 degrees                          one turn for the whole record
+sw14_119b        0  0.0000 degrees                          one turn for the whole record
+sw15_061a        0  0.0000 degrees                          one turn for the whole record
+sw15_061b       12  0.0000 degrees                          middle 9, within 30 s 11 of 12
+sw15_061c       12  0.0000 degrees                          middle 9, within 30 s 11 of 12
+sw15_078a        0  0.0000 degrees                          one turn for the whole record
+sw15_078b        0  0.0000 degrees                          one turn for the whole record
+sw15_078c        0  0.0000 degrees                          one turn for the whole record
+sw15_085a        0  0.0000 degrees                          one turn for the whole record
+sw15_090a       18  0.0000 degrees                          middle 10, within 30 s 13 of 18
+sw15_090b        0  0.0000 degrees                          one turn for the whole record
+sw15_090c        0  0.0000 degrees                          one turn for the whole record
+sw15_091a       16  0.0000 degrees                          middle 9, within 30 s 16 of 16
+sw15_091b        0  0.0000 degrees                          one turn for the whole record
+sw15_097a        0  0.0000 degrees                          one turn for the whole record
+sw15_100a       11  0.0000 degrees                          middle 606, within 30 s 4 of 11
+sw15_100b        0  0.0000 degrees                          one turn for the whole record
+sw16_103a       10  0.0000 degrees                          middle 10, within 30 s 10 of 10
+sw16_115a        0  0.0000 degrees                          one turn for the whole record
+sw16_115b        0  0.0000 degrees                          one turn for the whole record
+sw16_133a       12  0.0000 degrees                          middle 9, within 30 s 12 of 12
+sw16_133b        6  0.0000 degrees                          middle 2899, within 30 s 1 of 6
+sw16_134a        6  0.0000 degrees                          middle 12, within 30 s 6 of 6
+
+11 files whose turn changes. Only between dives: sw16_133b, at most 1.2 degrees in its 3 dives
+10 files in which it moves within dives, 64 dives, 101 of 115 corners within 30 s of the start or the end of a dive. The turn moves within the dive by 5 degrees or more in 42, 10 degrees or more in 30, 20 degrees or more in 16, 30 degrees or more in 10, 90 degrees or more in 2
+by 20 or more: sw14_106b 14239-16754 s 40; sw14_106b 17202-19398 s 180; sw14_106b 19904-22208 s 39; sw14_114b 18844-21962 s 61; sw15_061b 4265-7323 s 40; sw15_061b 7972-10505 s 22; sw15_061b 18783-21504 s 27; sw15_061c 11550-14158 s 39; sw15_090a 5765-9144 s 26; sw15_090a 29779-33079 s 47; sw15_090a 33596-36572 s 22; sw15_091a 7803-10373 s 62; sw15_100a 6826-9652 s 25; sw16_103a 243-3616 s 30; sw16_103a 15419-18394 s 20; sw16_133a 17093-19536 s 178

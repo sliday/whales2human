@@ -1,0 +1,3 @@
+the vote: 9 whales; weight of each day: pm10_222 4/36, pm10_228 12/36, sw03_253 14/36, sw14_114 6/36
+new pairs: r +0.375 with the clocks as given; moved 48 ways: mean +0.09, -0.35 to +0.43, above the given clocks in 10%
+first set: r +0.350 with the clocks as given; moved 48 ways: mean +0.26, -0.12 to +0.49, above the given clocks in 23%

@@ -1,0 +1,1529 @@
+program,arguments,result,seeds,changed,page
+experiments/acceleration.py,$D --events,no crossing,2,2,experiments/README.md
+experiments/adeon-run-types/score.py,$D/S01/sperm-whale-dialogues.csv $O/pacific_coda_data.csv $D $D,no seed set,2,0,experiments/README.md
+experiments/adeon/heading_leverage.py,,no crossing,4,4,discoveries/shared-course-leverage.md
+experiments/adeon_attribution_check.py,--power-check,no seed set,2,0,experiments/README.md
+experiments/adeon_listener_check.py,--selftest,too slow,2,0,experiments/README.md
+experiments/adeon_wideband_ipi_check.py,--primary-json /tmp/adeon_ipi_primary.json,too slow,0,0,experiments/README.md
+experiments/adeon_wideband_ipi_check.py,--selftest,no seed set,0,0,theories/current/adeon-wideband-ipi.md
+experiments/adeon_wideband_ipi_posthoc.py,--out-json /tmp/adeon_ipi_posthoc.json,too slow,0,0,experiments/README.md
+experiments/adeon_wideband_ipi_score.py,--out-json /tmp/adeon_ipi_primary.json,too slow,0,0,experiments/README.md
+experiments/after-overlap/duration-risk.py,$D --cases $OUT.positive --positive-only,no seed set,0,0,experiments/README.md
+experiments/after-overlap/rivals.py,$D,too slow,2,0,experiments/README.md
+experiments/after-overlap/rivals.py,$D --last-look,no crossing,2,2,experiments/README.md
+experiments/after-overlap/rivals.py,--synthetic,too slow,0,0,experiments/README.md
+experiments/after-overlap/rivals.py,--synthetic --note5,too slow,0,0,experiments/README.md
+experiments/after-overlap/score.py,$D --cases $O/cases.csv,too slow,2,0,experiments/README.md
+experiments/after-overlap/score.py,--synthetic,too slow,0,0,experiments/README.md
+experiments/after-tagging/after_tagging.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/after-tagging/after_tagging.py,$D/S06 --plan,no crossing,2,2,experiments/README.md
+experiments/after-tagging/checks.py,$D/S06,p,2,2,experiments/README.md
+experiments/after-tagging/recount.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/agreement_scale.py,--dialogues $D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/agreement_scale.py,--dialogues $D/S01/sperm-whale-dialogues.csv --simulate 40,too slow,2,0,experiments/README.md
+experiments/agreement_scale_check.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/alternation_runs.py,$D/S01/sperm-whale-dialogues.csv --details,no crossing,2,2,theories/failed/alternation-runs.md
+experiments/approach_click.py,$D,no seed set,0,0,experiments/README.md
+experiments/arrival_order.py,$D/S19A/retag.csv --per-tag,no crossing,2,2,experiments/README.md
+experiments/arrival_order.py,$D/S19A/retag.csv --reps 1000 --reused --splits,no crossing,2,2,experiments/README.md
+experiments/arrival_order_check.py,$D/S19A/retag.csv,no crossing,2,2,experiments/README.md
+experiments/atwood-cadence/check.py,$D $O/out,no seed set,0,0,theories/failed/atwood-cadence.md
+experiments/audience_identity.py,$D --test --cases scorer.tsv,too slow,2,0,experiments/README.md
+experiments/audience_identity_check.py,$D --cases check.tsv,no crossing,2,2,experiments/README.md
+experiments/audience_identity_check.py,$D --reach 10 --cases check.reach10.tsv,no crossing,2,2,experiments/README.md
+experiments/audience_identity_check.py,$D --recover --cases check.recover.tsv,no crossing,2,2,experiments/README.md
+experiments/audience_identity_check.py,$D --recover --reach 10 --cases check.recover-reach10.tsv,no crossing,2,2,experiments/README.md
+experiments/audio_ipi.py,--self-test --out $D,too slow,2,0,experiments/README.md
+experiments/axis_order.py,$D,no crossing,2,2,experiments/README.md
+experiments/backtrack.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/backtrack/paths.py,$O/out,no crossing,2,2,theories/failed/return-after-switch.md
+experiments/backtrack/run.py,$D,no seed set,2,0,theories/failed/return-after-switch.md
+experiments/balearic/balearic.py,$D/S01/sperm-whale-dialogues.csv --train-only,no seed set,0,0,experiments/README.md
+experiments/bat-control/score.py,$D --planted,no seed set,0,0,experiments/bat-control/README.md
+experiments/beat_never_met.py,,p,2,2,experiments/README.md
+experiments/beat_never_met.py,--check 12,too slow,2,0,experiments/README.md
+experiments/beat_pace.py,--test,same,2,0,experiments/README.md
+experiments/beat_trains.py,,too slow,2,0,experiments/README.md
+experiments/beat_trains.py,--moves 999 --procs 8,too slow,2,0,experiments/README.md
+experiments/before-answer/score.py,$D,same,2,0,experiments/before-answer/README.md
+experiments/before-joining/score.py,$D --detail,too slow,0,0,experiments/README.md
+experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --planted,number,2,2,experiments/before-speaking/README.md
+experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --real,p,2,2,experiments/before-speaking/README.md
+experiments/behaviour-labels/lookahead.py,--sum $O/cuts.txt,same,2,0,experiments/README.md
+experiments/belly-up/match.py,$D/clall.txt S06 S06_NEW,same,2,0,experiments/belly-up/README.md
+experiments/between_unit_overlap.py,--input $D/S01/DominicaCodas.csv,too slow,0,0,experiments/README.md
+experiments/between_unit_overlap.py,--input $D/S01/DominicaCodas.csv --details-dir $D,too slow,0,0,experiments/README.md
+experiments/between_unit_overlap.py,--input $D/S01/DominicaCodas.csv --review,too slow,0,0,experiments/README.md
+experiments/bit-rate/check.py,S02.csv S01.csv,same,2,0,experiments/bit-rate/README.md
+experiments/blind_audio_w01_check.py,--rows experiments/blind-audio-w01-rows.tsv --sha experiments/blind-audio-w01-archives.sha256 --r2-rows experiments/blind-audio-w01-r2-rows.tsv --r2-sha experiments/blind-audio-w01-r2-archives.sha256,p,4,4,experiments/README.md
+experiments/blind_audio_w01_r2_replay.py,--r1-rows experiments/blind-audio-w01-rows.tsv --r2-rows experiments/blind-audio-w01-r2-rows.tsv,p,4,4,experiments/README.md
+experiments/blind_audio_w01_replay_table.py,--rows experiments/blind-audio-w01-rows.tsv,no crossing,4,4,experiments/README.md
+experiments/breath-ahead/more.py,$D/clall.txt ListOfTagsUsed.txt,p,2,2,experiments/breath-ahead/README.md
+experiments/breath-ahead/payment.py,$D/clall.txt,near,2,2,experiments/breath-ahead/README.md
+experiments/breath-ahead/score.py,$D/clall.txt ListOfTagsUsed.txt --real,same,2,0,experiments/breath-ahead/README.md
+experiments/buzz-after-buzz/after.py,$D,no seed set,2,0,experiments/README.md
+experiments/buzz-after-buzz/more_dates.py,$D --calibrate,near,2,2,experiments/README.md
+experiments/buzz-after-buzz/more_dates.py,$D --checks,no seed set,2,0,experiments/README.md
+experiments/buzz-after-buzz/more_dates.py,$D --score,no seed set,2,0,experiments/README.md
+experiments/buzz-after-buzz/surface.py,$D,no seed set,2,0,experiments/README.md
+experiments/buzz-after-buzz/surface.py,$D --power,near,2,2,experiments/README.md
+experiments/buzz-after-gap/test_synthetic.py,,no seed set,0,0,experiments/buzz-after-gap/README.md
+experiments/buzz-direction/check.py,$D $O/run.txt,same,2,0,experiments/README.md
+experiments/buzz-next-move/checks.py,$D/Supplementary_data.Rdata,too slow,2,0,experiments/README.md
+experiments/buzz-next-move/clock_fix.py,$D/Supplementary_data.Rdata,too slow,0,0,experiments/README.md
+experiments/buzz-next-move/full_fit.py,$D/Supplementary_data.Rdata,too slow,2,0,experiments/README.md
+experiments/buzz-next-move/next_move.py,$D/Supplementary_data.Rdata,near,2,2,experiments/README.md
+experiments/buzz-next-move/next_move.py,$D/Supplementary_data.Rdata --plan,too slow,2,0,experiments/README.md
+experiments/buzz-next-move/recount.py,$D/Supplementary_data.Rdata,too slow,2,0,experiments/README.md
+experiments/buzz-retrace/score.py,$D/Supplementary_data.Rdata $O/cases.csv,no crossing,2,2,experiments/README.md
+experiments/buzz-step/score.py,$D --rows,no seed set,0,0,experiments/README.md
+experiments/buzz-target-coverage/depth_only.py,$D/Supplementary_data.Rdata,no seed set,0,0,theories/failed/buzz-target-coverage.md
+experiments/buzz_ceiling.py,$D $O/windows.csv,no crossing,2,2,experiments/README.md
+experiments/buzz_clustering.py,$D,no crossing,2,2,experiments/README.md
+experiments/buzz_clustering.py,$D --events,no crossing,2,2,experiments/README.md
+experiments/buzz_layer.py,$D/Supplementary_data.Rdata --details,no crossing,2,2,experiments/README.md
+experiments/buzz_pulse.py,$D/Supplementary_data.Rdata $O/results.csv,no crossing,2,2,experiments/README.md
+experiments/buzz_recency_746.py,$D/Supplementary_data.Rdata --rows,no seed set,0,0,experiments/README.md
+experiments/buzz_retreat_coverage.py,$D $O/review.csv,no seed set,0,0,experiments/README.md
+experiments/buzz_tempo_transfer.py,--test,word,2,2,experiments/README.md
+experiments/buzz_velocity.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/california_codas.py,DATA --test,too slow,4,0,experiments/README.md
+experiments/california_files.py,--test,no seed set,0,0,experiments/README.md
+experiments/california_leads.py,DATA,no seed set,4,0,experiments/README.md
+experiments/california_rate_coupling.py,--selftest,too slow,2,0,experiments/README.md
+experiments/california_rate_coupling_check.py,--selftest,same,2,0,experiments/README.md
+experiments/california_rate_coupling_replay_table.py,,number,2,2,experiments/README.md
+experiments/california_review.py,--test,no seed set,4,0,experiments/README.md
+experiments/california_review.py,DATA held-out,no seed set,2,0,experiments/california-codas-plan.md
+experiments/california_review.py,DATA held-out --score,no seed set,2,0,experiments/california-codas-plan.md
+experiments/california_second_look.py,,no seed set,4,0,experiments/README.md
+experiments/call-entropy/attack.py,S02.csv $D/S19A.csv,no seed set,2,0,experiments/call-entropy/README.md
+experiments/call-entropy/miscount.py,S02.csv,no seed set,2,0,experiments/call-entropy/README.md
+experiments/call-entropy/score.py,S02.csv $D/S19A.csv --real,no seed set,2,0,experiments/call-entropy/README.md
+experiments/call-entropy/seeds.py,S02.csv $D/S19A.csv --part=0,same,2,0,experiments/call-entropy/README.md
+experiments/call_memory.py,--dialogues $D/S01/sperm-whale-dialogues.csv --simulate 12 --turns 40 --part 8,too slow,0,0,experiments/README.md
+experiments/call_memory.py,--dialogues $D/S01/sperm-whale-dialogues.csv --turns 200 --kinds count,too slow,0,0,experiments/README.md
+experiments/call_memory.py,--dialogues $D/S01/sperm-whale-dialogues.csv --turns 200 --kinds fine,too slow,0,0,experiments/README.md
+experiments/call_memory.py,--dialogues $D/S01/sperm-whale-dialogues.csv --turns 400,too slow,0,0,experiments/README.md
+experiments/call_memory_check.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/caller-variability/score.py,$D/DominicaCodas.csv --out $O/caller-variability.json,no crossing,2,2,experiments/README.md
+experiments/caller_acceleration.py,$D --details,too slow,2,0,experiments/README.md
+experiments/caller_acceleration.py,$D --shuffles 0 --power,no crossing,2,2,experiments/README.md
+experiments/caller_ascent.py,--selftest,same,4,0,experiments/README.md
+experiments/caller_ascent_replay_table.py,,no crossing,4,4,experiments/README.md
+experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --dev,no seed set,2,0,experiments/README.md
+experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --held,no crossing,2,2,experiments/README.md
+experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --held --no-exclusions,no crossing,2,2,experiments/README.md
+experiments/caller_dive_recount.py,$D/S01/retag.csv $D/S06,no crossing,2,2,experiments/README.md
+experiments/caller_dive_review.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256,no crossing,2,2,experiments/README.md
+experiments/caller_own_turn.py,--retag $D/S01/retag.csv --tags $D/S06 --dev,no seed set,0,0,experiments/caller-own-turn-dev.md
+experiments/caller_own_turn.py,--retag $D/S01/retag.csv --tags $D/S06 --held,no crossing,2,2,experiments/README.md
+experiments/caller_own_turn_check.py,$D/S01/retag.csv $D/S06,no crossing,2,2,experiments/README.md
+experiments/caller_own_turn_posthoc.py,--retag $D/S01/retag.csv --tags $D/S06,no crossing,2,2,experiments/README.md
+experiments/caller_own_turn_review.py,--retag $D/S01/retag.csv --tags $D/S06,no crossing,2,2,experiments/README.md
+experiments/calling-together/before.py,$D/S06 $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/calling-together/before.py,$D/S06 $D/retag.csv --plan,no crossing,2,2,experiments/README.md
+experiments/calling-together/calling_together.py,$D/S06 $D/retag.csv,same,2,0,experiments/README.md
+experiments/calling-together/calling_together.py,$D/S06 $D/retag.csv --plan,too slow,2,0,experiments/README.md
+experiments/calling-together/checks.py,$D/S06 $D/retag.csv,same,2,0,experiments/README.md
+experiments/calling-together/checks_2.py,$D/S06 $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/calls-after-leaving/recount.py,,no crossing,2,2,experiments/README.md
+experiments/calls-after-leaving/supply.py,count $D/S06 $D/retag.csv tools/encounters.csv,no seed set,2,0,experiments/README.md
+experiments/calls-after-leaving/supply.py,plant,too slow,2,0,experiments/README.md
+experiments/catch_up_check.py,$D --test,no crossing,2,2,experiments/README.md
+experiments/catch_up_forecast_check.py,$D --test,no crossing,2,2,experiments/README.md
+experiments/change_following.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/check_between_unit_overlap.py,$D/S01/DominicaCodas.csv,too slow,0,0,experiments/README.md
+experiments/check_between_unit_overlap.py,$D/S01/DominicaCodas.csv --review,too slow,0,0,experiments/README.md
+experiments/check_hidden.py,,stops,2,2,experiments/README.md
+experiments/chorus_dive.py,$D/retagged/codas.csv $D/S06 --details,no crossing,2,2,experiments/README.md
+experiments/chorus_join.py,$D --details --cases cases.tsv,no crossing,2,2,experiments/README.md
+experiments/chorus_join.py,$D --details --diagnostics --positive-gaps --cases cases_pg.tsv,no crossing,2,2,experiments/README.md
+experiments/chorus_join.py,--self-test,same,2,0,experiments/README.md
+experiments/chorus_join_check.py,$D --cases check.tsv --shuffles 0,no seed set,2,0,experiments/README.md
+experiments/chorus_join_check.py,$D --cases check_pg.tsv --positive-gaps,too slow,2,0,experiments/README.md
+experiments/chorus_join_check.py,--self-test,no seed set,2,0,experiments/README.md
+experiments/clan_change.py,$D --all --details,no crossing,2,2,experiments/README.md
+experiments/clan_pause.py,$D --all --details,no crossing,2,2,experiments/README.md
+experiments/click-budget/check.py,$D/clall.txt,same,2,0,experiments/click-budget/README.md
+experiments/click-edge/score.py,$D --detail,no seed set,0,0,experiments/README.md
+experiments/click-horizon/check.py,$D $O/out,no seed set,0,0,theories/failed/click-horizon.md
+experiments/click-horizon/run.py,$D,no seed set,0,0,theories/failed/click-horizon.md
+experiments/click-maker/checks.py,$D/clall.txt,no seed set,2,0,experiments/README.md
+experiments/click-maker/click_maker.py,$D/clall.txt,same,2,0,experiments/README.md
+experiments/click-maker/click_maker.py,$D/clall.txt --develop,same,2,0,experiments/README.md
+experiments/click-maker/click_maker.py,$D/clall.txt --plan,no crossing,2,2,experiments/README.md
+experiments/click-maker/forward.py,$D/clall.txt,no crossing,2,2,experiments/README.md
+experiments/click-maker/recount.py,$D/clall.txt,same,2,0,experiments/README.md
+experiments/click-stroke/aim.py,SW17 $D/clall.txt S06 S06_NEW,same,2,0,experiments/click-stroke/README.md
+experiments/click-stroke/new.py,SW17 $D/clall.txt S06 S06_NEW --real,same,2,0,experiments/click-stroke/README.md
+experiments/click-stroke/new_check.py,SW17,same,2,0,experiments/click-stroke/README.md
+experiments/click-stroke/review.py,SW17 $D/clall.txt S06 S06_NEW,same,2,0,experiments/click-stroke/README.md
+experiments/click-stroke/slow.py,norway SW17,same,2,0,experiments/click-stroke/README.md
+experiments/click_avoid.py,$D --posthoc,near,2,2,experiments/README.md
+experiments/click_avoid.py,$D --test --cases scorer.tsv,no crossing,2,2,experiments/README.md
+experiments/click_clock.py,$D --missing,no seed set,2,0,experiments/README.md
+experiments/click_clock.py,$D --score,number,2,2,experiments/README.md
+experiments/click_vowel.py,--test,no crossing,2,2,experiments/README.md
+experiments/closing-support/field.py,$mode $D --workers 3,no seed set,2,0,experiments/closing-support/README.md
+experiments/closing-word/closing_word.py,$D/retag.csv --plan,no crossing,2,2,experiments/README.md
+experiments/co_onset.py,$D,too slow,2,0,experiments/co-onset-limits.md
+experiments/co_onset_bound.py,--test,no seed set,2,0,experiments/co-onset-limits.md
+experiments/co_onset_price.py,,same,2,0,experiments/co-onset-limits.md
+experiments/coarticulation_depth_audit.py,--selftest,same,2,0,experiments/README.md
+experiments/coda-boundary/check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/coda-boundary/README.md
+experiments/coda-boundary/score.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,no seed set,2,0,experiments/coda-boundary/plan.md
+experiments/coda-boundary/score.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv --power,too slow,2,0,experiments/coda-boundary/README.md
+experiments/coda-boundary/test_score.py,,same,2,0,experiments/coda-boundary/README.md
+experiments/coda-roll/score.py,$D --rows $O/review-replay-release.csv --release-only,no crossing,2,2,experiments/README.md
+experiments/coda_1150.py,,no crossing,2,2,experiments/README.md
+experiments/coda_1150_check.py,,no crossing,2,2,experiments/README.md
+experiments/coda_1202.py,$D/clall.txt --cases,no crossing,2,2,experiments/README.md
+experiments/coda_1202_check.py,$D/clall.txt --cases,no crossing,2,2,experiments/README.md
+experiments/coda_1550.py,$D/clall.txt,no seed set,0,0,experiments/README.md
+experiments/coda_814_revise.py,$D/retag.csv $D/S06,no seed set,0,0,experiments/README.md
+experiments/coda_context.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,too slow,0,0,experiments/README.md
+experiments/coda_end.py,$D --test,too slow,0,0,experiments/README.md
+experiments/coda_order_reversibility.py,--test,too slow,0,0,experiments/README.md
+experiments/cold-head/check.py,$D/S19A.csv $D/S06,no crossing,2,2,experiments/cold-head/README.md
+experiments/cold-head/flutter.py,$D/S19A.csv $D/S06,no seed set,2,0,experiments/cold-head/README.md
+experiments/cold-head/score.py,$D/S19A.csv $D/S06 --planted,no crossing,2,2,experiments/cold-head/README.md
+experiments/cold-head/score.py,$D/S19A.csv $D/S06 --real,no crossing,2,2,experiments/cold-head/README.md
+experiments/cold-head/spread.py,$D/S19A.csv $D/S06,no seed set,2,0,experiments/cold-head/README.md
+experiments/companion-depth/checks.py,$D/S429C/clall.txt $part,no seed set,2,0,experiments/README.md
+experiments/companion-depth/companion_depth.py,$D/S429C/clall.txt,too slow,2,0,experiments/README.md
+experiments/companion-depth/companion_depth.py,$D/S429C/clall.txt --plan,no crossing,2,2,experiments/README.md
+experiments/companion-depth/recount.py,$D/S429C/clall.txt,no crossing,2,2,experiments/README.md
+experiments/companion-stop/checks.py,$D/S429C/clall.txt,too slow,2,0,experiments/README.md
+experiments/companion-stop/companion_stop.py,$D/S429C/clall.txt,p,2,2,experiments/README.md
+experiments/companion-stop/companion_stop.py,$D/S429C/clall.txt --plan,too slow,2,0,experiments/README.md
+experiments/companion-stop/recount.py,$D/S429C/clall.txt,p,2,2,experiments/README.md
+experiments/companion-wait/after_score.py,$D/S429C/clall.txt $D/S06,too slow,2,0,experiments/README.md
+experiments/companion-wait/companion_wait.py,$D/S429C/clall.txt,too slow,2,0,experiments/README.md
+experiments/companion-wait/companion_wait.py,$D/S429C/clall.txt --plan,too slow,2,0,experiments/README.md
+experiments/companion-wait/companion_wait.py,$D/S429C/clall.txt --rehearse,too slow,2,0,experiments/companion-wait/plan.md
+experiments/companion-wait/recount.py,$D/S429C/clall.txt --score,too slow,2,0,experiments/README.md
+experiments/companion-wait/recount.py,$D/S429C/clall.txt --shift 7800,too slow,2,0,experiments/companion-wait/plan.md
+experiments/companion-wait/surface_time.py,$D/S429C/clall.txt $D/S06,no seed set,2,0,experiments/companion-wait/plan.md
+experiments/companion-wait/surface_time.py,$D/S429C/clall.txt $D/S06 --score,p,2,2,experiments/README.md
+experiments/companion_power.py,--self-test,no crossing,2,2,experiments/README.md
+experiments/company-below/company_below.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/company-below/company_below.py,$D/clall.txt --plan,no crossing,2,2,experiments/README.md
+experiments/company-below/departure.py,$D/clall.txt $D/S06,no crossing,2,2,experiments/README.md
+experiments/company-below/recount.py,$D/clall.txt,near,2,2,experiments/README.md
+experiments/contact_checks.py,$D $D/DominicaCodas.csv ../contact-output,no seed set,0,0,experiments/README.md
+experiments/contact_duet.py,$D ../contact-output,no seed set,0,0,experiments/README.md
+experiments/contact_longest.py,$D $D/DominicaCodas.csv ../contact-output,no seed set,0,0,experiments/README.md
+experiments/content_match.py,$D,too slow,0,0,experiments/README.md
+experiments/content_match.py,--test,no seed set,0,0,theories/current/content-match.md
+experiments/continuous_pos_control.py,--selftest,same,2,0,experiments/README.md
+experiments/continuous_pos_control_replay_table.py,,near,2,2,experiments/README.md
+experiments/convergence.py,$D --details,no seed set,0,0,experiments/convergence-plan.md
+experiments/corkscrew/check.py,S06 S06_NEW,same,2,0,experiments/corkscrew/README.md
+experiments/corkscrew/share.py,S06 S06_NEW,same,2,0,experiments/corkscrew/README.md
+experiments/count_direction.py,$D/S01/sperm-whale-dialogues.csv,near,2,2,experiments/README.md
+experiments/count_order.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv --out $O/count-run,no crossing,2,2,experiments/README.md
+experiments/count_order_audit.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv --out $O/count-checks.json,no seed set,2,0,theories/failed/count-order.md
+experiments/count_order_release.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv,no crossing,2,2,experiments/README.md
+experiments/count_order_repeats.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv,no seed set,2,0,theories/failed/count-order.md
+experiments/covered/runs.py,$D/retagged/codas.csv $D/S06,no crossing,2,1,experiments/covered/README.md
+experiments/covered/score.py,$D/retagged/codas.csv $D/S06,no crossing,2,2,experiments/covered/README.md
+experiments/crest.py,$D,no crossing,2,2,experiments/README.md
+experiments/cross_transition.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/crowd_pause.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,too slow,2,0,experiments/README.md
+experiments/crowd_pause.py,--self-check,no crossing,2,2,experiments/README.md
+experiments/crowd_pause_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/cumulative_turn.py,$D --events --transfer,no crossing,2,2,experiments/README.md
+experiments/cutoff_join_cycle.py,,no seed set,2,0,tools/cutoff-check.md
+experiments/cycle-surprise/run.py,$D,no seed set,0,0,theories/failed/cycle-surprise.md
+experiments/date-weights/after.py,$D,number,2,2,experiments/README.md
+experiments/date-weights/check.py,$D,number,2,2,experiments/README.md
+experiments/date-weights/moves.py,$D --calibrate $k,too slow,2,0,experiments/date-weights/plan.md
+experiments/date-weights/moves.py,$D --score $k,too slow,2,0,experiments/date-weights/plan.md
+experiments/date-weights/moves.py,$D --score labelled,too slow,2,0,experiments/README.md
+experiments/date-weights/pool.py,--self-check,no crossing,2,2,experiments/README.md
+experiments/date-weights/replies.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv --score $k,too slow,2,0,experiments/date-weights/plan.md
+experiments/date-weights/replies.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv --score once,too slow,2,0,experiments/README.md
+experiments/date-weights/sensitivity.py,$D lead,too slow,2,0,experiments/README.md
+experiments/day-talk/recount.py,$D/codas.csv $O/states.csv,no seed set,2,0,experiments/README.md
+experiments/dclde15_pace_coupling_check.py,--rows experiments/dclde15-pace-coupling-rows.tsv --bins experiments/dclde15-pace-coupling-bins.tsv --posthoc-l32-rows experiments/dclde15-pace-coupling-posthoc-l32-rows.tsv --files experiments/dclde15-pace-coupling-files.tsv --sha experiments/dclde15-pace-coupling-archives.sha256 --summary experiments/dclde15-pace-coupling-eval-summary.json,no crossing,4,4,experiments/README.md
+experiments/deaf-minute/checks.py,$D/S06 $D/retag.csv,p,2,2,experiments/README.md
+experiments/deaf-minute/deaf_minute.py,$D/S06 $D/retag.csv,p,2,2,experiments/README.md
+experiments/deaf-minute/deaf_minute.py,$D/S06 $D/retag.csv --plan,no crossing,2,2,experiments/README.md
+experiments/deaf-minute/mended.py,$D/S06 $D/retag.csv,too slow,2,0,experiments/README.md
+experiments/deaf-minute/recount.py,$D/S06 $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/deep_cadence.py,$D,no crossing,2,2,experiments/README.md
+experiments/deep_rise.py,$D,same,2,0,experiments/README.md
+experiments/delayed_buzz.py,$D/Supplementary_data.Rdata,no seed set,2,0,experiments/README.md
+experiments/delayed_buzz.py,$D/Supplementary_data.Rdata --transfer --details,no crossing,2,2,experiments/README.md
+experiments/depth-direction/score.py,$D/clall.txt $O/cases.csv,no crossing,2,2,experiments/README.md
+experiments/depth-disagreement/test_score.py,,no seed set,2,0,experiments/depth-disagreement/README.md
+experiments/depth-gauge/score.py,$D/S19A.csv S06 S06_NEW --real,same,2,0,experiments/depth-gauge/README.md
+experiments/depth-refresh/check.py,,no crossing,2,2,experiments/README.md
+experiments/depth-refresh/continuity.py,,no crossing,2,2,experiments/README.md
+experiments/depth-refresh/score.py,,no crossing,2,2,experiments/README.md
+experiments/depth-refresh/test_score.py,,no seed set,2,0,experiments/README.md
+experiments/depth-retrace.py,$D,no crossing,2,2,experiments/README.md
+experiments/depth-yield/score.py,--rows $O/directions.csv,no crossing,2,2,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --c 1500,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --dz 300,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --dz 75,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --dz 75 --local,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --dz 75 --tol 0.005,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --list,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --local,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --tol 0.002,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --tol 0.005,no seed set,2,0,experiments/README.md
+experiments/depth_credit.py,--test,same,2,0,experiments/README.md
+experiments/depth_credit_coverage.py,--retag $D/S01/retag.csv --tags $D/S06,no crossing,2,2,experiments/README.md
+experiments/depth_credit_posthoc.py,--retag $D/S01/retag.csv --tags $D/S06,no seed set,2,0,experiments/README.md
+experiments/depth_order.py,$D --events,no crossing,2,2,experiments/README.md
+experiments/depth_order.py,$D --events --transfer,no crossing,2,2,experiments/README.md
+experiments/depth_order_audit.py,$D,no seed set,2,0,experiments/README.md
+experiments/depth_peer.py,$D/clall.txt --rows,no crossing,2,2,experiments/README.md
+experiments/depth_trail.py,$D,no seed set,0,0,experiments/README.md
+experiments/depth_trail.py,$D --spent,no seed set,0,0,experiments/README.md
+experiments/dialect_clock.py,$D --synthetic,same,2,0,experiments/README.md
+experiments/discovery-numbers/starts.py,$D OUT,too slow,2,0,experiments/discovery-numbers/README.md
+experiments/dive-in-step/dive_in_step.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/dive-in-step/dive_in_step.py,$D/S06 --plan,no crossing,2,2,experiments/README.md
+experiments/dive-in-step/reclock.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/dive-in-step/recount.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/dive-in-turns/after.py,$D,too slow,2,0,experiments/README.md
+experiments/dive-in-turns/checks.py,$D,too slow,2,2,experiments/README.md
+experiments/dive-in-turns/dive_in_turns.py,$D,no crossing,2,2,experiments/README.md
+experiments/dive-in-turns/dive_in_turns.py,$D --plan,too slow,2,0,experiments/README.md
+experiments/dive-in-turns/recount.py,$D,number,2,2,experiments/README.md
+experiments/dive-in-turns/table.py,$D,no seed set,2,0,experiments/README.md
+experiments/dive-in-turns/table.py,--check,number,2,2,experiments/README.md
+experiments/dive-memory-again/checks.py,$D,p,2,2,experiments/README.md
+experiments/dive-memory-again/dive_memory_again.py,$D,no crossing,2,2,experiments/README.md
+experiments/dive-memory-again/dive_memory_again.py,$D --plan,no crossing,2,2,experiments/README.md
+experiments/dive-memory-again/recount.py,$D,no crossing,2,2,experiments/README.md
+experiments/dive-memory/checks.py,$D/clall.txt,p,2,2,experiments/README.md
+experiments/dive-memory/dive_memory.py,$D/clall.txt,near,2,2,experiments/README.md
+experiments/dive-memory/dive_memory.py,$D/clall.txt --plan,no crossing,2,2,experiments/README.md
+experiments/dive-memory/recount.py,$D/clall.txt,no crossing,2,2,experiments/README.md
+experiments/dive-memory/strangers.py,$D/clall.txt,no crossing,2,2,experiments/README.md
+experiments/dive_anchored.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,near,2,2,experiments/README.md
+experiments/dive_coupling.py,$D,no seed set,0,0,theories/failed/dive-coupling.md
+experiments/dive_depth.py,$D --test --details,no crossing,2,2,experiments/README.md
+experiments/double_gap_midpoint.py,$D,no crossing,2,2,experiments/README.md
+experiments/down-again/recount.py,$D,no crossing,2,2,experiments/README.md
+experiments/edge_types.py,$D/DominicaCodas.csv --out $O/out,no crossing,2,2,experiments/README.md
+experiments/effort_shift.py,$D,no crossing,2,2,experiments/README.md
+experiments/effort_shift.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/end-together/checks.py,$D/S06,p,2,2,experiments/README.md
+experiments/end-together/end_together.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/end-together/end_together.py,$D/S06 --plan,no crossing,2,2,experiments/README.md
+experiments/end-together/recount.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/end-together/table_061.py,--check $D/S06 experiments/end-together/dives-061.csv,no crossing,2,2,experiments/README.md
+experiments/ending-change/check.py,$D/retagged/codas.csv,near,2,2,experiments/ending-change/README.md
+experiments/ending-change/interval.py,$D/retagged/codas.csv $D/S06,p,2,2,experiments/ending-change/README.md
+experiments/ending-change/move.py,$D/retagged/codas.csv $D/S06,p,2,2,experiments/ending-change/README.md
+experiments/ending-change/move_check.py,$D/retagged/codas.csv $D/S06,no crossing,2,2,experiments/ending-change/README.md
+experiments/ending-change/same_distance.py,$D/retagged/codas.csv,no crossing,2,2,experiments/ending-change/README.md
+experiments/ending-change/score.py,$D/retagged/codas.csv $D/S06 --planted,too slow,2,0,experiments/ending-change/README.md
+experiments/ending-change/score.py,$D/retagged/codas.csv $D/S06 --real,number,2,2,experiments/ending-change/README.md
+experiments/ending_following.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/ending_silence_audit_s01.py,$D/s01.csv --json $O/s01-audit.json,no seed set,0,0,experiments/README.md
+experiments/ending_silence_audit_s01.py,$D/sperm-whale-dialogues.csv --json $O/ending-silence-s01.json,no seed set,0,0,experiments/ending_silence_audit_s01.md
+experiments/entry.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/entry_deferral.py,$D,no seed set,0,0,experiments/entry-deferral.md
+experiments/entry_exposure.py,--s01 $D/S01/sperm-whale-dialogues.csv --shifts 9999 --seed 26122304 --details,too slow,0,0,experiments/README.md
+experiments/entry_exposure_check.py,--s01 $D/S01/sperm-whale-dialogues.csv --shifts 9999 --seed 26122304,too slow,0,0,experiments/README.md
+experiments/entry_exposure_review.py,--s01 $D/S01/sperm-whale-dialogues.csv --shifts 9999 --seed 26122304,too slow,0,0,experiments/README.md
+experiments/entry_exposure_review_check.py,--s01 $D/S01/sperm-whale-dialogues.csv --shifts 9999 --seed 26122304,too slow,0,0,experiments/README.md
+experiments/entry_motion.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/exchange-state/activity.py,$D,no crossing,2,2,experiments/exchange-state/README.md
+experiments/exchange-state/checks.py,$D,p,2,2,experiments/exchange-state/README.md
+experiments/exchange-state/new_tags.py,--selftest,no crossing,2,2,experiments/exchange-state/README.md
+experiments/exchange-state/score.py,$D --held,no crossing,2,2,experiments/exchange-state/README.md
+experiments/exchange-state/score.py,$D --open,no crossing,2,2,experiments/exchange-state/README.md
+experiments/exchange-state/score.py,$D --power,too slow,2,0,experiments/exchange-state/README.md
+experiments/exchange-state/states.py,$D --choose,too slow,2,0,experiments/exchange-state/README.md
+experiments/exchange-state/states.py,$D --variants,too slow,2,0,experiments/exchange-state/README.md
+experiments/exchange-state/states.py,--windows $O/situations.csv,no seed set,0,0,experiments/exchange-state/README.md
+experiments/expected_turn.py,$D --details,same,2,0,experiments/expected-turn-plan.md
+experiments/expected_turn.py,$D --details --check-roles,same,2,0,experiments/README.md
+experiments/expected_turn.py,$D --later --details,no seed set,2,0,experiments/expected-turn-plan.md
+experiments/expected_turn.py,$D --later --details --check-roles,no seed set,2,0,experiments/README.md
+experiments/external_clock.py,,same,2,0,experiments/README.md
+experiments/failure_map.py,agree,no seed set,0,0,experiments/README.md
+experiments/failure_map.py,draw,no seed set,0,0,experiments/README.md
+experiments/faint_groups.py,--test,same,2,0,experiments/README.md
+experiments/faint_groups_check.py,$D --test,no seed set,2,0,experiments/README.md
+experiments/far-depth/checks.py,$D/GOC,too slow,2,0,experiments/README.md
+experiments/far-depth/far_depth.py,$D/GOC,no crossing,2,2,experiments/README.md
+experiments/far-depth/far_depth.py,$D/GOC --plan,too slow,2,0,experiments/README.md
+experiments/far-depth/recount.py,$D/GOC,no crossing,2,2,experiments/README.md
+experiments/far-drift/checks.py,$D/GOC,no seed set,0,0,experiments/README.md
+experiments/far-drift/far_drift.py,$D/GOC,no seed set,0,0,experiments/README.md
+experiments/far-drift/far_drift.py,$D/GOC --plan,no seed set,0,0,experiments/README.md
+experiments/far-drift/recount.py,$D/GOC,too slow,0,0,experiments/README.md
+experiments/far_edge.py,$D $O/events.csv,no crossing,2,2,experiments/README.md
+experiments/far_groups.py,$D,too slow,2,0,experiments/README.md
+experiments/far_groups.py,$D --plant 14 --procs 6,no seed set,2,0,experiments/README.md
+experiments/far_groups.py,$D --test,stops,2,1,experiments/README.md
+experiments/far_groups_check.py,$D,near,2,2,experiments/README.md
+experiments/far_groups_one_to_one.py,,too slow,0,0,experiments/README.md
+experiments/far_groups_one_to_one_check.py,,too slow,0,0,experiments/README.md
+experiments/far_groups_opening.py,,no seed set,0,0,experiments/far-groups-opening.md
+experiments/far_groups_posthoc.py,,too slow,2,0,experiments/README.md
+experiments/far_groups_review_diagnostics.py,,too slow,0,0,experiments/README.md
+experiments/fast_invites.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/feed-and-stay/checks.py,$D,too slow,2,0,experiments/README.md
+experiments/feed-and-stay/feed_and_stay.py,$D,too slow,2,0,experiments/README.md
+experiments/feed-and-stay/recount.py,$D,no seed set,2,0,experiments/README.md
+experiments/fifth_rank.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/final-gap-latency/check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,stops,2,2,experiments/README.md
+experiments/final-gap-latency/score.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/final_slowdown.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/first-click-cue/checks.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/first-click-cue/checks.py,$D/clall.txt 300 strangers,no crossing,2,2,experiments/README.md
+experiments/first-click-cue/checks.py,$D/clall.txt 600,too slow,2,0,experiments/README.md
+experiments/first-click-cue/first_click_cue.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/first-click-cue/first_click_cue.py,$D/clall.txt --plan,no seed set,2,0,experiments/README.md
+experiments/first-click-cue/review.py,$D/clall.txt,no seed set,2,0,experiments/README.md
+experiments/first-word/check.py,$D/S19A.csv,near,2,2,experiments/first-word/README.md
+experiments/first-word/score.py,$D/S19A.csv S06 S06_NEW --real,same,2,0,experiments/first-word/README.md
+experiments/first_click_clock.py,$D/S01/sperm-whale-dialogues.csv $D/S14/dswp-2014-2016-retagged-maor-2025.csv --details,no crossing,2,2,experiments/README.md
+experiments/first_down.py,first_down_dominica.py first-down.sha256,no seed set,0,0,experiments/README.md
+experiments/first_voice.py,$D,no crossing,2,2,experiments/README.md
+experiments/first_voice.py,$D --audit-clocks,no seed set,2,0,experiments/README.md
+experiments/first_voice.py,$D --later,same,2,0,experiments/README.md
+experiments/first_voice.py,$D --recover,no crossing,2,2,experiments/README.md
+experiments/first_voice.py,$D --recover --later,same,2,0,experiments/README.md
+experiments/five-brackets/audit.py,$D,no crossing,4,4,experiments/README.md
+experiments/five-switch/check.py,$D $O/out,no seed set,0,0,theories/failed/five-switch.md
+experiments/five-switch/run.py,$D,no seed set,0,0,theories/failed/five-switch.md
+experiments/five-switch/run.py,$D --sections,no seed set,0,0,theories/failed/five-switch.md
+experiments/five-switch/run.py,$D --split --cap,no seed set,0,0,theories/failed/five-switch.md
+experiments/fixed_starts.py,$D/S01/sperm-whale-dialogues.csv --check,no seed set,2,0,experiments/README.md
+experiments/fixed_starts.py,$D/S01/sperm-whale-dialogues.csv --details,no crossing,2,2,experiments/README.md
+experiments/floor_holding.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/forecast-limits/controls.py,$D --large,no seed set,2,0,experiments/forecast-limits/README.md
+experiments/forecast-limits/test_limits.py,,same,2,0,experiments/forecast-limits/README.md
+experiments/foreign-accent/score.py,--selftest,no seed set,0,0,experiments/foreign-accent/README.md
+experiments/fourth_extension.py,--self-test,no seed set,0,0,experiments/README.md
+experiments/front-rear/front_rear.py,after,no crossing,2,2,experiments/README.md
+experiments/front-rear/front_rear.py,design,no crossing,2,2,experiments/README.md
+experiments/front-rear/front_rear.py,score,no crossing,2,1,experiments/README.md
+experiments/galapagos-ocean/analysis.py,,no crossing,2,2,experiments/galapagos-ocean/README.md
+experiments/galapagos-ocean/test_analysis.py,,same,2,0,experiments/galapagos-ocean/README.md
+experiments/galapagos-ocean/verify.py,,stops,2,2,experiments/galapagos-ocean/README.md
+experiments/gap-reordering/check.py,$D/sperm-whale-dialogues.csv,same,2,0,experiments/README.md
+experiments/gap-reordering/score.py,$D/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/gap-sweep/score.py,$D,same,2,0,experiments/README.md
+experiments/gap_clock.py,$D/clall.txt $D --rows,no seed set,0,0,experiments/README.md
+experiments/gap_position.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/gap_position_check.py,$D/S01/sperm-whale-dialogues.csv,no seed set,2,0,experiments/README.md
+experiments/gap_position_motion.py,$D/S01/sperm-whale-dialogues.csv $D/S06,no crossing,2,2,experiments/README.md
+experiments/good-hunt/checks.py,$D/clall.txt,too slow,2,2,experiments/README.md
+experiments/good-hunt/good_hunt.py,$D/clall.txt,no crossing,2,2,experiments/README.md
+experiments/good-hunt/good_hunt.py,$D/clall.txt --plan,too slow,2,2,experiments/README.md
+experiments/good-hunt/limits.py,$D/clall.txt .05 10,no crossing,2,2,experiments/README.md
+experiments/good-hunt/limits.py,$D/clall.txt .1 30,no crossing,2,2,experiments/README.md
+experiments/good-hunt/limits.py,$D/clall.txt .2 10,no crossing,2,2,experiments/README.md
+experiments/good-hunt/opposite.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/good-hunt/recount.py,$D/clall.txt,no crossing,2,2,experiments/README.md
+experiments/good-hunt/review.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/greeting/ends.py,$O/S02.csv $O/S782M.csv,same,2,0,experiments/greeting/README.md
+experiments/gulf-clocks/after.py,$D,too slow,2,2,experiments/README.md
+experiments/gulf-clocks/checks.py,$D,near,2,2,experiments/README.md
+experiments/gulf-clocks/early.py,$D,too slow,2,0,experiments/README.md
+experiments/gulf-clocks/gulf_clocks.py,$D,no crossing,2,2,experiments/README.md
+experiments/gulf-clocks/gulf_clocks.py,$D --plan,no crossing,2,2,experiments/README.md
+experiments/gulf-clocks/own_clock.py,$D,no crossing,2,2,experiments/README.md
+experiments/gulf-clocks/power.py,$D,too slow,2,0,experiments/README.md
+experiments/gulf-clocks/recount.py,$D,near,2,2,experiments/README.md
+experiments/gulf_coda_bursts.py,,no crossing,4,4,experiments/README.md
+experiments/gulf_coda_bursts_posthoc.py,,no crossing,4,4,experiments/README.md
+experiments/gulf_codas.py,,no crossing,4,4,experiments/README.md
+experiments/gulf_codas.py,--minutes $D minutes.csv,no seed set,4,0,experiments/README.md
+experiments/gulf_codas.py,--table $D calls.csv,no seed set,4,0,experiments/README.md
+experiments/gulf_codas.py,--test,same,4,0,experiments/README.md
+experiments/gulf_codas_closing.py,,no seed set,4,0,experiments/README.md
+experiments/gulf_codas_recount.py,experiments,no crossing,4,4,experiments/README.md
+experiments/gulf_codas_second.py,,no seed set,4,0,experiments/README.md
+experiments/half-second/score.py,$D/retagged.csv --details,no crossing,2,2,experiments/README.md
+experiments/half-second/score.py,$D/retagged.csv --dev --details,no crossing,2,2,experiments/README.md
+experiments/hawaii-pause/score.py,$D --tags,too slow,2,0,experiments/hawaii-pause/README.md
+experiments/hawaii-pause/score.py,--selftest,no crossing,2,2,experiments/hawaii-pause/README.md
+experiments/hawaii_coda_effect.py,$D --test,too slow,2,0,experiments/README.md
+experiments/hawaii_coda_effect.py,TABLES --test,too slow,2,0,experiments/hawaii-coda-effect-plan.md
+experiments/hawaii_coda_effect_check.py,$D --held-out,same,2,0,experiments/README.md
+experiments/hawaii_coda_effect_check.py,$D --moves 499,same,2,0,experiments/README.md
+experiments/hawaii_coda_effect_check.py,$D --test,no seed set,2,0,experiments/README.md
+experiments/hawaii_coda_effect_check.py,TABLES --held-out,same,2,0,experiments/hawaii-coda-effect-plan.md
+experiments/hawaii_coda_effect_encounters.py,$D --check,same,2,0,experiments/README.md
+experiments/hawaii_codas_false_alarms.py,,no seed set,2,0,experiments/hawaii-false-alarm-design-audit.md
+experiments/hawaii_codas_score.py,,no seed set,2,0,experiments/hawaii-codas-card.md
+experiments/hawaii_codas_second.py,,same,2,0,experiments/hawaii-codas-second-plan.md
+experiments/hawaii_within_group_join.py,--ipi-csv experiments/hawaii-within-group-ipis.csv --shifts 2000,no crossing,2,2,experiments/README.md
+experiments/hawaii_within_group_join.py,--selftest,stops,2,1,experiments/README.md
+experiments/hawaii_within_group_join_check.py,--ipi-csv experiments/hawaii-within-group-ipis.csv --shifts 2000,too slow,2,0,experiments/README.md
+experiments/head_hold.py,$D,no seed set,0,0,experiments/head-hold.md
+experiments/heading_audit.py,$D/S19A/roles.csv $D --details --later,no seed set,0,0,experiments/README.md
+experiments/hear_catalogue_check.py,$D/S01/DominicaCodas.csv $D/S01/retag.csv,no crossing,2,2,experiments/README.md
+experiments/hear_catalogue_posthoc.py,$D/S01/DominicaCodas.csv $D/S01/retag.csv,no crossing,2,2,experiments/hear-catalogue/README.md
+experiments/hear_who_posthoc.py,$D/retag.csv $O/matches.csv,same,2,0,experiments/README.md
+experiments/hear_who_review.py,$D/retag.csv $O/matches.csv experiments/hear-who-clocks.tsv,same,2,0,experiments/README.md
+experiments/hear_who_score.py,$D/retag.csv $O/matches.csv experiments/hear-who-clocks.tsv,same,2,0,experiments/README.md
+experiments/heard_call.py,$D --calibrate,too slow,2,0,experiments/README.md
+experiments/heard_call.py,$D --details,near,2,2,experiments/README.md
+experiments/heard_call.py,$D --followup,too slow,2,0,experiments/README.md
+experiments/heard_call.py,$D --orientation,no seed set,2,0,experiments/README.md
+experiments/heard_call.py,$D --review,p,2,2,experiments/README.md
+experiments/heard_call_check.py,$D,near,2,2,experiments/README.md
+experiments/heard_coda.py,$D/S01/sperm-whale-dialogues.csv,same,2,0,experiments/README.md
+experiments/heard_coda.py,$D/S01/sperm-whale-dialogues.csv --challenge --details,same,2,0,experiments/README.md
+experiments/heard_coda.py,$D/S01/sperm-whale-dialogues.csv --details,same,2,0,experiments/heard-coda-plan.md
+experiments/heard_coda_surfacing.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,no crossing,2,2,experiments/README.md
+experiments/heard_coda_surfacing.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06 --posthoc,no crossing,2,2,experiments/README.md
+experiments/heard_coda_surfacing_check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06 199,no crossing,2,2,experiments/README.md
+experiments/heard_coda_surfacing_review2.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,too slow,2,0,experiments/README.md
+experiments/hidden_beat.py,--test,same,2,0,experiments/README.md
+experiments/hidden_starter.py,,number,2,2,experiments/README.md
+experiments/human_control.py,whales --retag $D/retag.csv,same,2,0,experiments/README.md
+experiments/human_control_after.py,compare experiments/human_control_scores.csv,no seed set,2,0,experiments/README.md
+experiments/hunt-together/checks.py,$D/clall.txt,p,2,2,experiments/README.md
+experiments/hunt-together/hunt_together.py,$D/clall.txt,no crossing,2,2,experiments/README.md
+experiments/hunt-together/hunt_together.py,$D/clall.txt --plan,no crossing,2,2,experiments/README.md
+experiments/hunt-together/pairs.py,$D/clall.txt,no seed set,2,0,experiments/README.md
+experiments/hunt-together/recount.py,$D/clall.txt,no crossing,2,2,experiments/README.md
+experiments/hunt-together/review.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/hunt-weber/check.py,$D/clall.txt,same,2,0,experiments/hunt-weber/README.md
+experiments/hunt-weber/floor.py,$D/clall.txt,no crossing,2,2,experiments/hunt-weber/README.md
+experiments/hush-then-call/after.py,$D/clall.txt $D/retag.csv,no crossing,2,2,experiments/README.md
+experiments/hush-then-call/checks.py,$D/clall.txt $D/retag.csv,no crossing,2,2,experiments/README.md
+experiments/hush-then-call/hush.py,$D/clall.txt $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/hush-then-call/hush.py,$D/clall.txt $D/retag.csv --old $D/S06,no seed set,2,0,experiments/README.md
+experiments/hush-then-call/hush.py,$D/clall.txt $D/retag.csv --plan,no crossing,2,2,experiments/README.md
+experiments/hush-then-call/review.py,$D/clall.txt $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/id_axisview.py,,no seed set,0,0,experiments/id-axisview.md
+experiments/id_bearingpool_check.py,,no seed set,2,0,experiments/id-bearingpool.md
+experiments/id_clockexact_check.py,,same,2,0,experiments/id-clockexact.md
+experiments/id_joint.py,export $D,no seed set,2,0,experiments/id-joint.md
+experiments/id_markmask_margins.py,,no seed set,0,0,experiments/id-markmask.md
+experiments/id_mixture.py,export $D experiments/id_pulse.py,no seed set,2,0,experiments/id-mixture.md
+experiments/id_mutual.py,--cached,no seed set,0,0,experiments/id-mutual.md
+experiments/id_mutual.py,--cached --bounds,no seed set,0,0,experiments/id-mutual.md
+experiments/id_outsiders_split.py,$D,no seed set,2,0,experiments/id-outsiders.md
+experiments/id_peakquality_picks.py,,no seed set,0,0,experiments/id-peakquality.md
+experiments/id_pooledlag_later.py,$D,no seed set,2,0,experiments/id-pooledlag.md
+experiments/id_presence.py,$D/S01/DominicaCodas.csv,no crossing,2,2,experiments/id-presence.md
+experiments/id_pulseassign.py,--replay,no seed set,0,0,experiments/id-pulseassign.md
+experiments/id_setconsistency_control.py,,no seed set,2,0,experiments/id-setconsistency.md
+experiments/id_sharedmarks_raw.py,$D,no seed set,2,0,experiments/id-sharedmarks.md
+experiments/identified_floor.py,$D,no crossing,2,2,experiments/README.md
+experiments/identified_floor.py,$D --cases,no seed set,2,0,experiments/README.md
+experiments/identified_floor.py,$D --counts,no seed set,2,0,experiments/README.md
+experiments/identified_floor.py,$D --power,too slow,2,0,experiments/README.md
+experiments/identified_floor.py,$D --sensitivity,no seed set,2,0,experiments/README.md
+experiments/identity_reply.py,$D,too slow,0,0,experiments/README.md
+experiments/incoming/score.py,$D,no crossing,2,2,experiments/incoming/plan.md
+experiments/incoming/score.py,$D --later,no seed set,2,0,experiments/incoming/plan.md
+experiments/incoming/score.py,$D --later --rows $O/later.csv,no seed set,2,0,experiments/README.md
+experiments/incoming/score.py,$D --rows $O/development.csv,no crossing,2,2,experiments/README.md
+experiments/injected_response.py,$D,too slow,0,0,experiments/README.md
+experiments/injected_response_check.py,$D --reps 200,too slow,0,0,experiments/README.md
+experiments/interrupted_opening.py,$D --details,no seed set,0,0,experiments/README.md
+experiments/interrupted_yields.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/intervening.py,$D --panel early --details,no crossing,2,2,experiments/README.md
+experiments/intervening.py,$D --panel later --details,no crossing,2,2,experiments/README.md
+experiments/intervening_check.py,$D $O/early.out $O/later.out,same,2,0,experiments/README.md
+experiments/ipi_clarity.py,$D --permutations 499 --procs 3,too slow,0,0,theories/failed/ipi-clarity.md
+experiments/ipi_clarity.py,$D --permutations 499 --procs 3 --cases /tmp/ipi-clarity-cases.tsv,too slow,0,0,experiments/README.md
+experiments/ipi_clarity.py,$D --permutations 499 --procs 3 --earlier,too slow,0,0,experiments/README.md
+experiments/ipi_clarity.py,--test,too slow,0,0,experiments/README.md
+experiments/ipi_clarity_check.py,$D --permutations 499,too slow,0,0,experiments/README.md
+experiments/join_advance.py,$D --cases,no crossing,2,2,experiments/README.md
+experiments/join_advance.py,$D --later --cases,no crossing,2,2,experiments/README.md
+experiments/join_cycle.py,$D --jobs 3 --cases scorer.tsv,too slow,0,0,experiments/README.md
+experiments/join_cycle.py,$D --posthoc-ipi --jobs 4,too slow,0,0,experiments/README.md
+experiments/join_cycle.py,$D --posthoc-split,too slow,0,0,experiments/README.md
+experiments/join_cycle.py,$D --posthoc-strata,too slow,0,0,experiments/README.md
+experiments/join_cycle.py,$D --posthoc-voice --jobs 3,too slow,0,0,experiments/README.md
+experiments/join_cycle.py,--test,too slow,0,0,experiments/README.md
+experiments/join_cycle_check.py,$D --cases check.tsv,too slow,0,0,experiments/README.md
+experiments/join_cycle_check.py,$D --posthoc-ipi,no seed set,0,0,experiments/README.md
+experiments/join_cycle_check.py,$D --posthoc-strata,no seed set,0,0,experiments/README.md
+experiments/join_cycle_check.py,$D --posthoc-voice,too slow,0,0,experiments/README.md
+experiments/join_cycle_opportunity_cap.py,$D --details --private-edges $O/cap-edges.json,too slow,0,0,experiments/README.md
+experiments/join_margin.py,$D,no crossing,2,2,experiments/README.md
+experiments/join_opening_match.py,$D --all --perms 499 --procs 6,too slow,0,0,experiments/README.md
+experiments/join_opening_match.py,--test,too slow,0,0,experiments/README.md
+experiments/join_pulse.py,$D --calibrate --order --cases,no crossing,2,2,experiments/README.md
+experiments/join_views.py,$D --cases,no seed set,2,0,experiments/README.md
+experiments/joiner_tempo.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv --details,no crossing,2,2,experiments/README.md
+experiments/joiner_tempo.py,--self-check,number,2,2,experiments/README.md
+experiments/joiner_tempo_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/joining_when_busy.py,$D checks,no seed set,0,0,experiments/README.md
+experiments/joining_when_busy.py,$D pooled --studies 300,too slow,0,0,experiments/README.md
+experiments/joining_when_busy.py,$D power,too slow,0,0,experiments/README.md
+experiments/joining_when_busy.py,$D score,too slow,0,0,experiments/README.md
+experiments/joining_when_busy_check.py,$D --studies 2000,too slow,0,0,experiments/README.md
+experiments/joint_quiet_posthoc2.py,$D/retagged.csv $D/S06,no crossing,2,2,experiments/joint-quiet-recheck.md
+experiments/joint_quiet_posthoc3.py,$D/retagged.csv $D/S06,no seed set,2,0,experiments/joint-quiet-recheck.md
+experiments/joint_quiet_recheck.py,$D/retagged.csv $D/S06,no crossing,2,2,experiments/README.md
+experiments/joint_quiet_recheck.py,$D/retagged.csv $D/S06 1.5,near,2,2,experiments/README.md
+experiments/joint_switch.py,--dialogues $D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/joint_switch.py,--dialogues $D/S01/sperm-whale-dialogues.csv --simulate 40,too slow,2,0,experiments/README.md
+experiments/joint_switch.py,--dialogues $D/S01/sperm-whale-dialogues.csv --two-voices,p,2,2,experiments/README.md
+experiments/joint_switch_check.py,$D/S01/sperm-whale-dialogues.csv,number,2,2,experiments/README.md
+experiments/joint_switch_size.py,--dialogues $D/S01/sperm-whale-dialogues.csv,too slow,2,0,experiments/README.md
+experiments/keep-five/score.py,$D,no crossing,2,2,experiments/README.md
+experiments/known-stop/audit.py,$D,no seed set,0,0,experiments/README.md
+experiments/labels-use/budget.py,,no crossing,2,2,experiments/README.md
+experiments/landing/test_landing.py,,same,2,0,experiments/landing/README.md
+experiments/landing/test_paths.py,,no seed set,0,0,experiments/landing/README.md
+experiments/landing/test_side.py,,no seed set,0,0,experiments/landing/README.md
+experiments/last-gap/habit.py,$D/S19A.csv,too slow,2,0,experiments/last-gap/README.md
+experiments/last-minute-new-pair/checks.py,$D/S06 $D/retag.csv,same,2,0,experiments/README.md
+experiments/last-minute-new-pair/new_pair.py,$D/S06 $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/last-minute-new-pair/new_pair.py,$D/S06 $D/retag.csv --old,no seed set,2,0,experiments/README.md
+experiments/last-minute-new-pair/new_pair.py,- $D/retag.csv --clock,no seed set,2,0,experiments/README.md
+experiments/last-minute/after.py,$D/S06 $D/retag.csv,near,2,2,experiments/README.md
+experiments/last-minute/checks.py,$D/S06 $D/retag.csv,near,2,2,experiments/README.md
+experiments/last-minute/last_minute.py,$D/S06 $D/retag.csv,no crossing,2,2,experiments/README.md
+experiments/last-minute/last_minute.py,$D/S06 $D/retag.csv --plan,no crossing,2,2,experiments/README.md
+experiments/last-minute/recount.py,$D/S06 $D/retag.csv,no crossing,2,2,experiments/README.md
+experiments/last-minute/review.py,$D/S06 $D/retag.csv,near,2,2,experiments/README.md
+experiments/last-word/score.py,$D/S19A.csv --planted,number,2,2,experiments/last-word/README.md
+experiments/last-word/score.py,$D/S19A.csv --real,no crossing,2,2,experiments/last-word/README.md
+experiments/last_voice.py,$D --rows,no crossing,2,2,experiments/README.md
+experiments/late-click/after.py,$D/clall.txt $O/ListOfTagsUsed.txt,no seed set,2,0,experiments/late-click/README.md
+experiments/late-click/air.py,$D/clall.txt $O/ListOfTagsUsed.txt --real,no seed set,2,0,experiments/late-click/README.md
+experiments/late-click/air_after.py,$D/clall.txt $O/ListOfTagsUsed.txt,no seed set,2,0,experiments/late-click/README.md
+experiments/late-click/air_check.py,$D/clall.txt,no crossing,2,2,experiments/late-click/README.md
+experiments/late-click/bottom.py,$D/clall.txt $O/ListOfTagsUsed.txt $D/S06 --real,no seed set,2,0,experiments/late-click/README.md
+experiments/late-click/bottom_check.py,$D/clall.txt $D/S06,no crossing,2,2,experiments/late-click/README.md
+experiments/late-click/check.py,$D/clall.txt,same,2,0,experiments/late-click/README.md
+experiments/late-click/curve.py,$D/clall.txt $O/ListOfTagsUsed.txt,no seed set,2,0,experiments/late-click/README.md
+experiments/late-click/kinds.py,$D/clall.txt,no crossing,2,2,experiments/late-click/README.md
+experiments/late-click/move_check.py,$D/clall.txt $D/S06,no crossing,2,2,experiments/late-click/README.md
+experiments/late-click/score.py,$D/clall.txt $O/ListOfTagsUsed.txt --real,no seed set,2,0,experiments/late-click/README.md
+experiments/late_surprise.py,$D --all-misses,no seed set,0,0,experiments/late-surprise.md
+experiments/layer_stay.py,$D --third-tag $partner --details,no seed set,0,0,experiments/README.md
+experiments/layer_stay.py,$D/Supplementary_data.Rdata --details,no crossing,2,2,experiments/README.md
+experiments/lead_placebo_interval.py,$D --procs 12,too slow,0,0,experiments/README.md
+experiments/lead_placebo_interval_check.py,$D --ranges,no seed set,0,0,experiments/README.md
+experiments/lead_placebo_interval_check.py,$D --tau 0.3 --procs 4,too slow,0,0,experiments/README.md
+experiments/leaving-or-hearing/after.py,$D/S06 $D/retag.csv,no crossing,2,2,experiments/README.md
+experiments/leaving-or-hearing/checks.py,$D/S06 $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/leaving-or-hearing/deaf.py,$D/S06 $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/leaving-or-hearing/leaving.py,$D/S06 $D/retag.csv,no seed set,2,0,experiments/README.md
+experiments/leaving-or-hearing/leaving.py,$D/S06 $D/retag.csv --plan,no crossing,2,2,experiments/README.md
+experiments/left-before-click/checks.py,$D/clall.txt $D/S06,too slow,2,0,experiments/README.md
+experiments/left-before-click/codas.py,$D/S06 $D/s19a.csv,no seed set,2,0,experiments/README.md
+experiments/left-before-click/left_before_click.py,$D/clall.txt $D/S06,too slow,2,2,experiments/README.md
+experiments/left-before-click/left_before_click.py,$D/clall.txt $D/S06 --plan,no seed set,2,0,experiments/README.md
+experiments/left-before-click/tag_errors.py,$D/clall.txt $D/S06 $D/s19a.csv,no seed set,2,0,experiments/README.md
+experiments/left-before-click/together.py,$D/clall.txt $D/S06,no crossing,2,2,experiments/README.md
+experiments/level_pitch.py,$D,no seed set,0,0,experiments/README.md
+experiments/level_pitch.py,$D --spent,no seed set,0,0,experiments/README.md
+experiments/listener-choice/replay.py,$D,same,2,0,experiments/README.md
+experiments/listener-choice/selftest.py,,same,2,0,experiments/README.md
+experiments/listener-days/check.py,$D/retagged/codas.csv $D/S06,too slow,0,0,experiments/listener-days/README.md
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06,too slow,0,0,experiments/listener-days/README.md
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --drop 2015-03-02,too slow,0,0,experiments/listener-days/README.md
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --first 40,too slow,0,0,experiments/listener-days/README.md
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet,too slow,0,0,experiments/listener-days/README.md
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet --pick 10,too slow,0,0,experiments/listener-days/README.md
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet --pick 5,too slow,0,0,experiments/listener-days/README.md
+experiments/listener-map/checks.py,$D/S06 $D/clall.txt $D/retag.csv,too slow,0,0,experiments/README.md
+experiments/listener-map/listener_map.py,$D/S06 $D/clall.txt $D/retag.csv,too slow,0,0,experiments/README.md
+experiments/listener-map/listener_map.py,$D/S06 $D/clall.txt $D/retag.csv --plan,too slow,0,0,experiments/README.md
+experiments/listener-map/own_forecasts.py,$D/S06 $D/clall.txt $D/retag.csv,no seed set,0,0,experiments/README.md
+experiments/listener-map/recount.py,$D/S06 $D/clall.txt $D/retag.csv,too slow,0,0,experiments/README.md
+experiments/listener-map/trimmed.py,$D/S06 $D/clall.txt $D/retag.csv,too slow,0,0,experiments/README.md
+experiments/listener-plan/power.py,table experiments/listener-plan/power.csv,same,2,0,experiments/README.md
+experiments/listener.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/listener_clock.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/listener_dive.py,$D --details,no seed set,0,0,experiments/README.md
+experiments/listener_dive_check.py,$D,no seed set,0,0,experiments/README.md
+experiments/listener_identity.py,$D/S01/sperm-whale-dialogues.csv $D/S01/DominicaCodas.csv --details,no crossing,2,2,experiments/listener-identity-plan.md
+experiments/listener_identity.py,$D/S01/sperm-whale-dialogues.csv $D/S01/DominicaCodas.csv --no-reply-yet,no crossing,2,2,experiments/README.md
+experiments/listener_identity_check.py,$D/S01/sperm-whale-dialogues.csv $D/S01/DominicaCodas.csv --no-reply-yet --oracle,too slow,2,2,experiments/README.md
+experiments/listener_sensitivity.py,,number,2,2,experiments/README.md
+experiments/listing-share/example.py,$D/S06,no seed set,2,0,experiments/README.md
+experiments/local_turn.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/local_turn.py,$D --transfer --details,no crossing,2,2,experiments/README.md
+experiments/long-hello/same_whale.py,$D/S19A.csv,no crossing,2,2,experiments/long-hello/README.md
+experiments/long_coda_long_pause.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/long_return.py,$D --later --details,no seed set,0,0,experiments/README.md
+experiments/louder/hawaii.py,experiments/hawaii-codas.csv --planted,too slow,2,0,experiments/louder/README.md
+experiments/louder/hawaii.py,experiments/hawaii-codas.csv --real,near,2,2,experiments/louder/README.md
+experiments/louder/hawaii_check.py,experiments/hawaii-codas.csv,no crossing,2,2,experiments/louder/README.md
+experiments/louder/score.py,$O/new.csv --real,no seed set,2,0,experiments/louder/README.md
+experiments/louder/score.py,$O/pilot-once.csv --real,no seed set,2,0,experiments/louder/README.md
+experiments/louder/score.py,$O/pilot.csv --planted,no seed set,2,0,experiments/louder/README.md
+experiments/louder/score.py,$O/pilot.csv --real,no seed set,2,0,experiments/louder/README.md
+experiments/lull-timing/origins.py,$D --table $O/origins.csv,too slow,2,0,experiments/README.md
+experiments/lull-timing/score.py,$D dev --rows,no crossing,2,2,experiments/README.md
+experiments/lull-timing/score.py,$D later --rows,no crossing,2,2,experiments/README.md
+experiments/male_slow_clicks_posthoc.py,,too slow,2,0,experiments/README.md
+experiments/male_slow_clicks_replay_table.py,experiments/male-slow-clicks-rows.tsv,no crossing,2,2,experiments/README.md
+experiments/marked_break.py,$D/clall.txt --details,no crossing,2,2,experiments/README.md
+experiments/marker_crossing.py,$D --details $O/crossings.tsv,no crossing,2,2,experiments/README.md
+experiments/matched_repeats.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/matched_start.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/matched_start.py,--self-check,no crossing,2,2,experiments/README.md
+experiments/matched_start_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/matched_turn.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/matched_turn.py,$D --development,no crossing,2,2,experiments/README.md
+experiments/matched_wearer_check.py,$D --test,no crossing,2,2,experiments/README.md
+experiments/may_join.py,--selftest,no crossing,2,2,experiments/README.md
+experiments/may_own_cycle.py,--test,too slow,0,0,experiments/README.md
+experiments/may_wearer_join.py,--test,too slow,0,0,experiments/README.md
+experiments/mirror_sharp.py,--test,same,2,0,experiments/lead-window-bounds.md
+experiments/miscredit.py,--test,same,2,0,experiments/README.md
+experiments/miscredit_posthoc.py,--figure,no seed set,2,0,experiments/README.md
+experiments/missed-codas/count.py,,no crossing,2,2,experiments/README.md
+experiments/missed_beat.py,$D/S19A/roles.csv --details --later,no seed set,0,0,experiments/README.md
+experiments/missed_beat.py,$D/S19A/roles.csv --review,no seed set,0,0,experiments/README.md
+experiments/missed_click_slope.py,--rates $D/sperm-whale-dialogues.csv $D/dswp-2014-2016-retagged-maor-2025.csv $D/DominicaCodas.csv,no seed set,0,0,experiments/missed-click-slope-plan.md
+experiments/missed_review.py,--list,no seed set,2,0,experiments/README.md
+experiments/missed_scores.py,,no crossing,2,2,experiments/README.md
+experiments/monterey-codas/search.py,experiments/monterey-codas/click_times_4_49.csv $D/S01.csv,no crossing,2,2,experiments/README.md
+experiments/monterey_accuracy.py,$D score,too slow,0,0,experiments/README.md
+experiments/motion_context.py,$D,no crossing,2,2,experiments/README.md
+experiments/motion_context_check.py,$D,no seed set,2,0,experiments/README.md
+experiments/motion_links.py,$D,no crossing,2,2,experiments/README.md
+experiments/motion_links.py,$D --omit-maximum,no crossing,2,2,experiments/README.md
+experiments/motion_links_check.py,$D,same,2,0,experiments/README.md
+experiments/motion_links_check.py,$D --omit-maximum,same,2,0,experiments/README.md
+experiments/motion_transfer_test.py,$D $D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/motion_transfer_test_check.py,$D $D/S01/sperm-whale-dialogues.csv,no seed set,2,0,experiments/README.md
+experiments/near-strangers/after.py,$O/S02.csv,same,2,0,experiments/near-strangers/README.md
+experiments/near-strangers/same_calls.py,$O/S02.csv,same,2,0,experiments/near-strangers/README.md
+experiments/near_join.py,,no seed set,2,0,experiments/README.md
+experiments/near_join.py,--test,same,2,0,experiments/README.md
+experiments/near_join_posthoc.py,,no seed set,2,0,experiments/README.md
+experiments/near_join_recount.py,,p,2,2,experiments/README.md
+experiments/near_overlap.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,no seed set,0,0,experiments/README.md
+experiments/neighbour_stops.py,--gate,no seed set,0,0,experiments/README.md
+experiments/neighbour_style_power.py,experiments/neighbour_style_points.csv,too slow,0,0,experiments/README.md
+experiments/newcomer/heard.py,,too slow,2,0,experiments/newcomer/README.md
+experiments/newcomer/score.py,--first,no crossing,2,2,experiments/newcomer/README.md
+experiments/newcomer/score.py,--power,too slow,2,0,experiments/newcomer/README.md
+experiments/newcomer/score.py,--score,no crossing,2,2,experiments/newcomer/README.md
+experiments/newcomer/score.py,--selftest,same,2,0,experiments/newcomer/README.md
+experiments/next-approach/check_yes.py,--look $O/example/films.csv $O/example/moves.csv $D/codas.csv $O/example/blind.csv --answers $O/answers.csv,same,2,0,experiments/README.md
+experiments/next-approach/check_yes.py,--self-test,same,2,0,experiments/README.md
+experiments/next-approach/late_check.py,,too slow,2,0,experiments/README.md
+experiments/next-approach/next_approach.py,--example $O/example,length,2,2,experiments/README.md
+experiments/next-approach/next_approach.py,--log $O/example/films.csv $O/example/moves.csv $D/codas.csv $O/example/blind.csv --counts $O/counts.csv,same,2,0,experiments/README.md
+experiments/next-approach/next_approach.py,--self-test,same,2,0,experiments/README.md
+experiments/next-approach/next_approach.py,--simulate,too slow,2,0,experiments/README.md
+experiments/next-approach/pooled.py,,too slow,2,0,experiments/README.md
+experiments/next-approach/recount.py,$O/example/films.csv $O/example/moves.csv $D/codas.csv $O/example/blind.csv,same,2,0,experiments/README.md
+experiments/next-move-again/again.py,--freeze $D/S06 $D/retag.csv,no seed set,0,0,experiments/README.md
+experiments/next-move/april.py,$D/GOC,too slow,2,0,experiments/README.md
+experiments/next-move/april.py,$D/GOC --plan,too slow,2,0,experiments/README.md
+experiments/next-move/next_move.py,$D/GOC --train,near,2,2,experiments/README.md
+experiments/next-move/next_move.py,$D/S06 $D/retag.csv,too slow,2,0,experiments/README.md
+experiments/next-move/next_move.py,$D/S06 $D/retag.csv --plan,too slow,2,0,experiments/README.md
+experiments/next_click.py,$D/clall.txt --calibrate,too slow,2,0,experiments/README.md
+experiments/next_click.py,$D/clall.txt --calibrate exact,too slow,2,0,experiments/README.md
+experiments/next_click.py,$D/clall.txt --score,too slow,2,0,experiments/README.md
+experiments/next_click.py,$D/clall.txt --score exact,too slow,2,0,experiments/README.md
+experiments/next_click.py,$D/clall.txt --score known,too slow,2,0,experiments/README.md
+experiments/next_click_after.py,$D/clall.txt clocks,no seed set,2,0,experiments/README.md
+experiments/next_click_after.py,$D/clall.txt drift 3 known sw18_140,no crossing,2,2,experiments/README.md
+experiments/next_click_after.py,$D/clall.txt level,no seed set,2,0,experiments/README.md
+experiments/next_click_after.py,$D/clall.txt power 3,too slow,2,0,experiments/README.md
+experiments/next_click_after.py,$D/clall.txt power 3 known,too slow,2,0,experiments/README.md
+experiments/next_click_after.py,$D/clall.txt power 3 known sw18_140 sw21_215 sw15_078,too slow,2,0,experiments/README.md
+experiments/next_click_after.py,$D/clall.txt shapes,too slow,2,0,experiments/README.md
+experiments/next_click_after.py,$D/clall.txt shared,no seed set,2,0,experiments/README.md
+experiments/next_role.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/next_role_april.py,$D/S01/sperm-whale-dialogues.csv $D/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/next_role_sensitivity.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/northeast-dip/extra.py,,no seed set,0,0,theories/current/northeast-dip.md
+experiments/null-bench/sweep.py,,too slow,0,0,experiments/README.md
+experiments/odd_calls.py,$D/S01/DominicaCodas.csv --name dominica,too slow,0,0,experiments/README.md
+experiments/odd_calls.py,$D/codas.csv --name mediterranean --deals 20,no seed set,0,0,experiments/README.md
+experiments/odd_calls_check.py,mediterranean $D/codas.csv,no seed set,0,0,experiments/README.md
+experiments/off-beat-audit/audit.py,$D --detail,no seed set,0,0,experiments/README.md
+experiments/off-beat/challenge.py,$D --runs 200,too slow,0,0,experiments/README.md
+experiments/off-beat/score.py,$D,too slow,0,0,experiments/README.md
+experiments/off-beat/simulate.py,$D --runs 300,too slow,0,0,experiments/README.md
+experiments/offbeat.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/offbeat.py,$D --transfer --details,no crossing,2,2,experiments/README.md
+experiments/offset.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/omnibus_form.py,$D/S19A/retag.csv --drop-disputed --nulls 200 --sensitivity --reused,too slow,0,0,experiments/README.md
+experiments/omnibus_form.py,$D/S19A/retag.csv --lam 1000,no seed set,0,0,experiments/README.md
+experiments/omnibus_form.py,$D/S19A/retag.csv --nulls 200 --details --sensitivity --reused,too slow,0,0,experiments/README.md
+experiments/omnibus_granger.py,$D/S19A/retag.csv --nulls 200 --details --sensitivity --reused,too slow,0,0,experiments/README.md
+experiments/omnibus_granger.py,$D/S19A/retag.csv --review --nulls 200,too slow,0,0,experiments/README.md
+experiments/one-sonar/checks.py,$D/clall.txt,too slow,2,0,experiments/one-sonar/README.md
+experiments/one-sonar/phase.py,$D/clall.txt,no crossing,2,2,experiments/one-sonar/README.md
+experiments/one-sonar/phase.py,--selftest,no crossing,2,2,experiments/one-sonar/README.md
+experiments/one-sonar/score.py,$D/clall.txt --power,too slow,2,0,experiments/one-sonar/README.md
+experiments/one-sonar/score.py,$D/clall.txt --score,no crossing,2,2,experiments/one-sonar/README.md
+experiments/one-sonar/score.py,--selftest,same,2,0,experiments/one-sonar/README.md
+experiments/one_whale_ranges.py,$D T-465 --procs 5,too slow,0,0,experiments/README.md
+experiments/one_whale_ranges.py,$D T-465 --ranges,no seed set,0,0,experiments/README.md
+experiments/one_whale_ranges.py,$D T-548 --null --studies 1000 --drop 2015-03-02,too slow,0,0,experiments/README.md
+experiments/one_whale_ranges.py,$D T-548 --procs 5,too slow,0,0,experiments/README.md
+experiments/one_whale_ranges.py,$D T-548 --ranges,no seed set,0,0,experiments/README.md
+experiments/one_whale_ranges_check.py,$D T-548 --days --tau 0.6,too slow,0,0,experiments/README.md
+experiments/onset-and-form.py,$D/retagged.csv,no seed set,0,0,theories/failed/onset-and-form.md
+experiments/onset-and-form.py,$D/retagged.csv --table daily,no seed set,0,0,theories/failed/onset-and-form.md
+experiments/onset-and-form.py,$D/retagged.csv --table support,no seed set,0,0,theories/failed/onset-and-form.md
+experiments/onset_completion_order.py,$D/S19A/retag.csv,no crossing,4,4,experiments/README.md
+experiments/onset_completion_order_check.py,$D/S19A/retag.csv,no crossing,4,4,experiments/README.md
+experiments/onset_completion_overlap_posthoc.py,$D/S19A/retag.csv,no crossing,2,2,experiments/onset-completion-overlap.md
+experiments/onset_completion_overlap_posthoc_check.py,$D/S19A/retag.csv,no seed set,2,0,experiments/onset-completion-overlap.md
+experiments/onset_race.py,$D,no crossing,2,2,experiments/README.md
+experiments/opener_invites.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/opening-credit/score.py,$D --detail,too slow,0,0,experiments/README.md
+experiments/opening-effort/coverage.py,$D $O/coverage.csv,no seed set,2,0,experiments/opening-effort/README.md
+experiments/opening-voice/joint.py,$D,no seed set,0,0,theories/failed/length-and-voice.md
+experiments/opening-voice/study.py,$D,no seed set,0,0,theories/failed/length-and-voice.md
+experiments/opening_contour.py,$D/dialogues.csv --s19a $D/retag.csv --details --verify,no crossing,2,2,experiments/README.md
+experiments/opening_contour_recount.py,$D/dialogues.csv,no seed set,2,0,experiments/README.md
+experiments/opening_pause_invites.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/orca-heart/gusts.py,DIR,too slow,2,0,experiments/orca-heart/README.md
+experiments/orca-right/power.py,,no crossing,2,2,experiments/orca-right/README.md
+experiments/orca-right/sperm_turns.py,S06 S06_NEW,same,2,0,experiments/orca-right/README.md
+experiments/orca-right/start.py,DIR,same,2,0,experiments/orca-right/README.md
+experiments/orca-right/turn_ways.py,DIR,same,2,0,experiments/orca-right/README.md
+experiments/orca-right/turns.py,DIR,same,2,0,experiments/orca-right/README.md
+experiments/orca-side/own_check.py,DIR,same,2,0,experiments/orca-side/README.md
+experiments/order_arrow_transfer.py,mediterranean $D/codas.csv,no seed set,0,0,experiments/README.md
+experiments/order_arrow_transfer_check.py,mediterranean $D/codas.csv,no seed set,0,0,experiments/README.md
+experiments/oregon-pair/table.py,,no crossing,4,4,experiments/README.md
+experiments/ornament_change.py,--self-test --calibrate 200,too slow,0,0,experiments/README.md
+experiments/ornament_change_review.py,--calibrate 200,too slow,0,0,theories/current/ornament-change.md
+experiments/ornament_choices.py,--test,no seed set,0,0,experiments/ornament-time.md
+experiments/other_count_release.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv,no seed set,0,0,theories/failed/other-count.md
+experiments/other_shortage_check.py,$D,no seed set,0,0,experiments/README.md
+experiments/other_voice_strokes.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,no crossing,2,2,experiments/README.md
+experiments/overhang.py,,no seed set,0,0,experiments/README.md
+experiments/overlap-suite/core.py,--selftest,no crossing,2,2,experiments/README.md
+experiments/overlap-suite/iter02/score.py,$D --details,near,2,2,experiments/overlap-suite/iter02/plan.md
+experiments/overlap-suite/iter02/score.py,--selftest,no crossing,2,2,experiments/overlap-suite/iter02/plan.md
+experiments/overlap-suite/iter03/score.py,$D --details,no crossing,2,2,experiments/overlap-suite/iter03/plan.md
+experiments/overlap-suite/iter03/score.py,--selftest,no crossing,2,2,experiments/overlap-suite/iter03/plan.md
+experiments/overlap-suite/iter04/score.py,$D --details,no crossing,2,2,experiments/overlap-suite/iter04/plan.md
+experiments/overlap-suite/iter04/score.py,--selftest,no crossing,2,2,experiments/overlap-suite/iter04/plan.md
+experiments/overlap-suite/iter05/score.py,$D --details,no crossing,2,2,experiments/overlap-suite/iter05/plan.md
+experiments/overlap-suite/iter05/score.py,--selftest,p,2,2,experiments/overlap-suite/iter05/plan.md
+experiments/overlap-suite/iter07/score.py,$D --details,no crossing,2,2,experiments/overlap-suite/iter07/plan.md
+experiments/overlap-suite/iter07/score.py,--selftest,no crossing,2,2,experiments/overlap-suite/iter07/plan.md
+experiments/overlap-suite/iter08/score.py,$D --details,too slow,2,0,experiments/overlap-suite/iter08/plan.md
+experiments/overlap-suite/iter08/score.py,--selftest,no crossing,2,2,experiments/overlap-suite/iter08/plan.md
+experiments/overlap-suite/iter09/score.py,$D --details,no crossing,2,2,experiments/overlap-suite/iter09/plan.md
+experiments/overlap-suite/iter09/score.py,--selftest,p,2,2,experiments/overlap-suite/iter09/plan.md
+experiments/overlap-suite/iter10/score.py,$D --details,no crossing,2,2,experiments/overlap-suite/iter10/plan.md
+experiments/overlap-suite/iter10/score.py,--selftest,p,2,2,experiments/overlap-suite/iter10/plan.md
+experiments/overlap-suite/iter11/check.py,$D,stops,2,2,experiments/overlap-suite/iter11/plan.md
+experiments/overlap-suite/iter11/score.py,$D --details,no crossing,2,2,experiments/overlap-suite/iter11/plan.md
+experiments/overlap-suite/iter11/score.py,--selftest,near,2,2,experiments/overlap-suite/iter11/plan.md
+experiments/overlap_phase_reset.py,--s01 $D/S01/sperm-whale-dialogues.csv --s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --details,too slow,0,0,experiments/README.md
+experiments/overlap_phase_reset_check.py,--s01 $D/S01/sperm-whale-dialogues.csv --s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,too slow,0,0,experiments/README.md
+experiments/overlap_tempo.py,$D --test --cases scorer.tsv,too slow,0,0,experiments/README.md
+experiments/overlap_tempo_check.py,$D --cases check.tsv,no seed set,0,0,experiments/README.md
+experiments/overlap_turn.py,$D,too slow,2,0,experiments/README.md
+experiments/overlap_turn.py,$D --details,too slow,2,0,experiments/overlap-turn-plan.md
+experiments/overlap_turn.py,--selftest,no crossing,2,2,experiments/README.md
+experiments/own_cycle.py,$D --cases scorer.tsv,too slow,0,0,experiments/README.md
+experiments/own_cycle.py,$D --rotations 0 --posthoc-review,too slow,0,0,experiments/README.md
+experiments/own_cycle.py,--test,too slow,0,0,experiments/README.md
+experiments/own_cycle_check.py,$D --cases check.tsv,too slow,0,0,experiments/README.md
+experiments/own_cycle_check.py,--test,no seed set,0,0,experiments/README.md
+experiments/own_cycle_recount.py,--selftest,no seed set,0,0,experiments/README.md
+experiments/own_tag_reply.py,$D --dev,no seed set,2,0,experiments/README.md
+experiments/own_tag_reply.py,$D --diagnostics,no seed set,2,0,experiments/README.md
+experiments/own_tag_reply.py,$D --f04,no crossing,2,2,experiments/README.md
+experiments/own_tag_reply.py,$D --f04 --review,no crossing,2,2,experiments/README.md
+experiments/own_tag_reply.py,$D --step1,no seed set,2,0,experiments/README.md
+experiments/own_tag_reply.py,$D --step1 --hour,no seed set,2,0,experiments/README.md
+experiments/own_tag_reply.py,--test,no crossing,2,1,experiments/README.md
+experiments/own_tag_reply_check.py,$D --f04,no crossing,2,2,experiments/README.md
+experiments/own_tag_reply_check.py,$D --f04 --review,no crossing,2,2,experiments/README.md
+experiments/own_tag_reply_check.py,$D --step1,no seed set,2,0,experiments/README.md
+experiments/own_tag_reply_check.py,--test,no seed set,2,0,experiments/README.md
+experiments/pace-before-tilt/audit.py,$D,same,2,0,experiments/README.md
+experiments/pace-before-tilt/test_audit.py,,no seed set,2,0,experiments/README.md
+experiments/pace-reset/run.py,$D,no seed set,0,0,theories/current/pace-reset.md
+experiments/pace-stability/run.py,$D,no crossing,2,2,theories/current/pace-stability.md
+experiments/pace-triangles/run.py,$D,no crossing,2,2,theories/failed/pace-triangles.md
+experiments/pace_adjustment.py,$D --rows,no seed set,0,0,experiments/README.md
+experiments/pace_bracket.py,$D/retagged.csv,no crossing,2,2,experiments/README.md
+experiments/pair_voice.py,$D,near,2,2,experiments/README.md
+experiments/pair_voice.py,$D --checks,near,2,2,experiments/README.md
+experiments/pair_voice.py,$D --details,near,2,2,experiments/README.md
+experiments/pair_voice_check.py,$D,no crossing,4,4,experiments/README.md
+experiments/pair_voice_neighbours.py,$D,number,2,2,experiments/README.md
+experiments/paired-changes/check.py,$D $O/out,no crossing,2,2,theories/failed/paired-changes.md
+experiments/paired-changes/run.py,$D,no seed set,2,0,theories/failed/paired-changes.md
+experiments/paired_ending.py,$D --rows,no crossing,2,2,experiments/README.md
+experiments/paired_pitch_rhythm.py,$D,no crossing,2,2,experiments/README.md
+experiments/paired_pitch_rhythm.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/paired_span.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv,no crossing,2,2,experiments/README.md
+experiments/paired_span_check.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv,no seed set,2,0,experiments/README.md
+experiments/paired_span_stream.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv,number,2,2,experiments/README.md
+experiments/paired_stay.py,$D,same,2,0,experiments/README.md
+experiments/paired_stay_check.py,$D,no seed set,2,0,experiments/README.md
+experiments/partner-loss.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/partner-power.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,theories/failed/partner-loss-audit.md
+experiments/past-phase/score.py,--replay,no crossing,2,2,experiments/past-phase/README.md
+experiments/path_rivals.py,$D,number,2,2,experiments/README.md
+experiments/path_rivals_check.py,$D,same,2,0,experiments/README.md
+experiments/pause-and-role.py,$D/retagged.csv,no seed set,0,0,theories/current/pause-and-role.md
+experiments/pause-and-role.py,$D/retagged.csv --table daily,no seed set,0,0,theories/current/pause-and-role.md
+experiments/pause-and-role.py,$D/retagged.csv --table support,no seed set,0,0,theories/current/pause-and-role.md
+experiments/pause_floor.py,$D,no seed set,0,0,experiments/README.md
+experiments/pause_floor.py,$D --interior --details,no seed set,0,0,experiments/README.md
+experiments/pause_phase.py,$D --details,too slow,2,0,experiments/README.md
+experiments/personal-cycle/run.py,$D,no seed set,0,0,theories/failed/personal-cycle.md
+experiments/personal_pause.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/personal_pause_check.py,$D/S01/sperm-whale-dialogues.csv,no seed set,2,0,experiments/personal-pause-plan.md
+experiments/phase-return/run.py,$D,number,2,2,theories/failed/phase-return.md
+experiments/phase_geometry.py,$D,no crossing,2,2,experiments/README.md
+experiments/phase_geometry_check.py,$D,no seed set,2,0,experiments/README.md
+experiments/phase_response.py,$D --sample dev,no crossing,2,2,theories/failed/phase-response.md
+experiments/phase_response.py,$D --sample dev --contrast,number,2,2,experiments/README.md
+experiments/phase_response.py,$D --sample dev --details,no crossing,2,2,experiments/README.md
+experiments/phase_response.py,$D --sample dev --placebo,no crossing,2,2,theories/failed/phase-response.md
+experiments/phase_response.py,$D --sample dev --power,too slow,2,0,theories/failed/phase-response.md
+experiments/phase_response_check.py,$D,no crossing,2,2,experiments/README.md
+experiments/phasehunter_verdict.py,,no seed set,0,0,theories/current/phasehunter-coda-benchmark.md
+experiments/phasehunter_verdict.py,--self-test,no seed set,0,0,theories/current/phasehunter-coda-benchmark.md
+experiments/pitch-phase/phase.py,$D --details,no seed set,0,0,experiments/pitch-phase/plan.md
+experiments/pitch-phase/phase.py,$D --replay --details,no seed set,0,0,experiments/pitch-phase/plan.md
+experiments/pitch-phase/test_method.py,,no seed set,0,0,experiments/pitch-phase/README.md
+experiments/pitch_cycles.py,$D/retag.csv $D/S06 --details --transfer,no crossing,2,2,experiments/README.md
+experiments/plan-gaps/blind/B-03.py,$D,no crossing,2,2,experiments/plan-gaps/readers.md
+experiments/plan-gaps/readers_1452_check.py,$D,same,2,0,experiments/plan-gaps/readers-1452.md
+experiments/pooled_course_power.py,,number,2,2,experiments/pooled-course-power.md
+experiments/pooled_course_power_check.py,,no crossing,2,2,experiments/pooled-course-power.md
+experiments/pooled_course_power_check.py,--drop 1,no crossing,2,2,experiments/pooled-course-power.md
+experiments/pooled_course_power_check.py,--drop 2,number,2,2,experiments/pooled-course-power.md
+experiments/pooled_course_power_check.py,--rho 0.5,no crossing,2,2,experiments/pooled-course-power.md
+experiments/pooled_course_power_check.py,--rho 0.75,no crossing,2,2,experiments/pooled-course-power.md
+experiments/pooled_course_power_check.py,--seed 8,no crossing,2,2,experiments/pooled-course-power.md
+experiments/positive_rate_check.py,--self-test,no seed set,0,0,experiments/README.md
+experiments/positive_rate_tests.py,,no seed set,0,0,experiments/README.md
+experiments/prefix_opportunity_calibration.py,$D --coalesce --details $O/coalesced.csv,no seed set,0,0,theories/failed/prefix-opportunity-calibration.md
+experiments/prefix_opportunity_calibration.py,$D --details $O/strict.csv,no seed set,0,0,theories/failed/prefix-opportunity-calibration.md
+experiments/prefix_tracks.py,,same,2,0,experiments/README.md
+experiments/pressure-faults/faults.py,$D/S06,no crossing,2,2,experiments/pressure-faults/README.md
+experiments/pressure-tempo/check.py,$D/retagged/codas.csv $D/S06,no crossing,2,1,experiments/pressure-tempo/README.md
+experiments/previous_cue.py,$D,no crossing,2,2,experiments/README.md
+experiments/previous_cue_check.py,$D,no crossing,2,2,experiments/README.md
+experiments/previous_cue_check.py,$D --mode scouting,no crossing,2,2,experiments/README.md
+experiments/prey_overlap/test_study.py,,same,2,0,experiments/prey_overlap/README.md
+experiments/prior_delay.py,$D --rows,no crossing,2,2,experiments/README.md
+experiments/projected-beat.py,$D/retagged.csv,no seed set,0,0,theories/failed/projected-beat.md
+experiments/projected-beat.py,$D/retagged.csv --table daily,no seed set,0,0,theories/failed/projected-beat.md
+experiments/projected-beat.py,$D/retagged.csv --table support,no seed set,0,0,theories/failed/projected-beat.md
+experiments/prolong.py,$D --rotations 199 --jobs 3,too slow,2,0,experiments/README.md
+experiments/prolong.py,--test,too slow,2,0,experiments/README.md
+experiments/prolong_review.py,"$D --rotations 0 --part ladder,power",no seed set,2,0,experiments/README.md
+experiments/prolong_review.py,$D --rotations 199 --part delay,no crossing,2,2,experiments/README.md
+experiments/prolong_review.py,$D --rotations 199 --part split,too slow,2,0,experiments/README.md
+experiments/prolong_review.py,$D --rotations 199 --part two,too slow,2,0,experiments/README.md
+experiments/pulse_passport.py,$D/S19A/roles.csv,no seed set,2,0,experiments/README.md
+experiments/pulse_passport.py,$D/S19A/roles.csv --details --sensors $D,no seed set,2,0,experiments/README.md
+experiments/pulse_passport.py,$D/S19A/roles.csv --grid,no crossing,2,2,experiments/README.md
+experiments/pulse_rival.py,$D/S19A/roles.csv,no seed set,2,0,experiments/README.md
+experiments/pulse_rival.py,$D/S19A/roles.csv --jitter,no crossing,2,2,experiments/README.md
+experiments/pulse_turn_5s.py,$D --audit --details,no crossing,2,2,experiments/README.md
+experiments/pulse_turn_5s.py,$D --transfer --details,no crossing,2,2,experiments/README.md
+experiments/punctuation/run.py,$D/roles.csv,no seed set,0,0,theories/failed/punctuation.md
+experiments/quick_answer_quick_return.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/quiet-sectors/summary.py,,no crossing,2,2,experiments/README.md
+experiments/quiet-sectors/summary.py,--implants,no seed set,2,0,experiments/quiet-sectors/README.md
+experiments/quiet-sectors/summary.py,--steered,no crossing,2,2,experiments/README.md
+experiments/quiet_recruit.py,$D --as-released --dump main-raw.csv,too slow,2,0,experiments/README.md
+experiments/quiet_recruit.py,$D --dump main.csv,too slow,2,0,experiments/README.md
+experiments/quiet_recruit.py,--self-test,no crossing,2,2,experiments/README.md
+experiments/quiet_recruit_coverage.py,$D,no seed set,2,0,experiments/README.md
+experiments/quiet_recruit_coverage.py,--self-test,no seed set,2,0,experiments/README.md
+experiments/quiet_recruit_posthoc.py,$D,too slow,2,0,experiments/README.md
+experiments/quorum_descent_replay_table.py,,p,4,4,experiments/README.md
+experiments/range-and-step/checks.py,$D,no seed set,2,0,experiments/README.md
+experiments/range-and-step/no_names.py,$D,no seed set,2,0,experiments/README.md
+experiments/range-and-step/range_and_step.py,$D,no seed set,2,0,experiments/README.md
+experiments/range-and-step/range_and_step.py,$D --plan,no crossing,2,2,experiments/README.md
+experiments/range-and-step/recount.py,$D,no seed set,2,0,experiments/README.md
+experiments/rank-spacing/check.py,--root .,near,4,4,experiments/README.md
+experiments/rank-spacing/power.py,,too slow,4,0,experiments/README.md
+experiments/rank-spacing/power.py,--by-season,too slow,4,0,experiments/README.md
+experiments/rank-spacing/recount.py,,near,4,4,experiments/README.md
+experiments/rank-spacing/score.py,--inject,near,2,2,experiments/rank-spacing/plan.md
+experiments/rank-spacing/score.py,--root . --inject,near,4,4,experiments/README.md
+experiments/rank-spacing/score.py,--self-test,no crossing,4,4,experiments/README.md
+experiments/rare_answers_rare.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/rare_invites.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/rare_turn.py,$D --by-end,no crossing,2,2,experiments/README.md
+experiments/rare_turn.py,$D --collision mark,no crossing,2,2,experiments/README.md
+experiments/rare_turn.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/rare_turn.py,$D --grid,word,2,2,experiments/README.md
+experiments/rare_turn.py,$D --log-depth,no crossing,2,2,experiments/README.md
+experiments/rare_turn.py,$D --s19a-dates,no crossing,2,2,experiments/README.md
+experiments/rare_turn.py,$D --tags original,no crossing,2,2,experiments/README.md
+experiments/rare_turn.py,$D --tags original --rarity as-scored,no crossing,2,2,experiments/README.md
+experiments/rare_turn.py,--selftest,same,2,0,experiments/README.md
+experiments/rareform_effort_check.py,$D/S01/DominicaCodas.csv,no crossing,2,2,experiments/README.md
+experiments/receiver_sample.py,,no seed set,0,0,experiments/README.md
+experiments/receiver_sample.py,vowel_move.py inputs.sha256,no seed set,0,0,experiments/README.md
+experiments/recent-starts/audit.py,$D --detail,no seed set,0,0,experiments/README.md
+experiments/recent-starts/check.py,$D $O/recent.txt,too slow,0,0,experiments/README.md
+experiments/recent_source.py,,same,2,0,experiments/README.md
+experiments/recent_source.py,$D --output $O/comparisons.json,same,2,0,experiments/README.md
+experiments/recipient/forecast.py,$D --details,no seed set,0,0,experiments/recipient-plan.md
+experiments/recipient/forecast.py,$D --extra --details,no seed set,0,0,experiments/README.md
+experiments/recipient_latency.py,$D/S01/sperm-whale-dialogues.csv --rows,no crossing,2,2,experiments/README.md
+experiments/recipient_latency.py,$D/S01/sperm-whale-dialogues.csv --rows --exclude-disputed,no crossing,2,2,experiments/README.md
+experiments/recipient_latency.py,--self-check,no seed set,2,0,theories/failed/recipient-latency.md
+experiments/recipient_pace.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/recipient_pace.py,$D --transfer --details,no seed set,0,0,experiments/README.md
+experiments/recipient_sex.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/recipient_sex.py,$D --spent --details,no crossing,2,2,experiments/README.md
+experiments/recipient_side.py,$D --rows,no crossing,2,2,experiments/README.md
+experiments/recipient_turn.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/recipient_turn.py,$D --followup --details,no crossing,2,2,experiments/README.md
+experiments/recipient_turn.py,experiments/three_click_pitch.py $D,no seed set,0,0,experiments/README.md
+experiments/reciprocity.py,$D/S01/sperm-whale-dialogues.csv $D/retagged.csv --out $O/turns-run,no crossing,2,2,experiments/README.md
+experiments/recurrence_input.py,--test,no seed set,2,0,experiments/recurrence-power.md
+experiments/recurrence_power.py,--test,same,2,0,experiments/recurrence-power.md
+experiments/recurrence_schedule.py,--test,same,2,0,experiments/recurrence-power.md
+experiments/regular_invites.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/regularity.py,$D --details,no crossing,2,2,experiments/regularity-plan.md
+experiments/regularity.py,$D --details --roles $D/Assayag/roles.csv,no crossing,2,2,experiments/README.md
+experiments/regularity_following.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/relative-role/run.py,$D,no crossing,2,2,theories/failed/relative-role.md
+experiments/repair_turn.py,$D,no seed set,0,0,experiments/repair-turn.md
+experiments/repeat-dynamics/run.py,$D,no seed set,0,0,theories/failed/repeat-dynamics.md
+experiments/repeat_dose.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/repeat_dose.py,--self-check,number,2,2,experiments/README.md
+experiments/repeat_dose_check.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/repeat_emphasis.py,$D --details --later,no seed set,0,0,experiments/README.md
+experiments/reply_direction.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/reply_gap_anchor.py,$D --sample dev,no crossing,2,2,theories/current/reply-gap-anchor.md
+experiments/reply_gap_anchor.py,$D --sample dev --profile,no seed set,2,0,theories/current/reply-gap-anchor.md
+experiments/reply_gap_anchor.py,$D --sample s01,no crossing,2,2,theories/current/reply-gap-anchor.md
+experiments/reply_gap_anchor.py,$D --sample s01 --details,no crossing,2,2,experiments/README.md
+experiments/reply_gap_anchor.py,$D --sample s01 --power 100,too slow,2,0,theories/current/reply-gap-anchor.md
+experiments/reply_gap_anchor.py,$D --sample s01 --v1,no crossing,2,2,experiments/README.md
+experiments/reply_peak_test.py,,no seed set,2,0,theories/current/reply-gap-anchor.md
+experiments/reply_power.py,--dialogues $D/S01/sperm-whale-dialogues.csv --test matched_repeats --effect .693 --shared 1 --worlds 1000 --slopes,no crossing,2,2,experiments/README.md
+experiments/reply_power.py,--dialogues $D/S01/sperm-whale-dialogues.csv --test matched_repeats --shared 1 --worlds 1000 --gain-only,no crossing,2,2,experiments/README.md
+experiments/reply_power.py,--dialogues $D/S01/sperm-whale-dialogues.csv --test rare_invites --effect .693 --shared 1,too slow,2,0,experiments/README.md
+experiments/reply_power.py,--dialogues $D/S01/sperm-whale-dialogues.csv --test rare_invites --link .3 --shared 1,too slow,2,0,experiments/README.md
+experiments/reply_power.py,--dialogues $D/S01/sperm-whale-dialogues.csv --test rare_invites --reproduce,no crossing,2,2,experiments/README.md
+experiments/reply_power_check.py,$D/S01/sperm-whale-dialogues.csv rare,too slow,2,0,experiments/README.md
+experiments/reply_sensitivity.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/reply_shortening.py,--dialogues $D/S01/sperm-whale-dialogues.csv,near,2,2,experiments/README.md
+experiments/reply_shortening.py,--dialogues $D/S01/sperm-whale-dialogues.csv --examples,no seed set,2,0,experiments/README.md
+experiments/reply_shortening.py,--self-test --calibrate 200,too slow,2,0,experiments/README.md
+experiments/reply_shortening_review.py,--dialogues $D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/response/dialogue.py,$D --details $D,no crossing,2,2,theories/failed/even-opening.md
+experiments/restart-dose/audit.py,$D --trials,number,2,2,experiments/README.md
+experiments/restart-dose/check.py,$D $O/restart-trials.txt,no crossing,2,2,experiments/README.md
+experiments/retagged_closing.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv --csv experiments/retagged-closing-cases.csv --details,same,4,0,discoveries/closing-retagged.md
+experiments/retagged_w04.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv --coverage,no seed set,0,0,discoveries/fourth-click-dominica.md
+experiments/retagged_w04.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv --csv experiments/retagged-w04-cases.csv --details,no crossing,4,4,discoveries/fourth-click-dominica.md
+experiments/retagged_w04.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv --later-coverage,no seed set,0,0,discoveries/fourth-click-dominica.md
+experiments/return-mirror/exposure.py,experiments/near-join-calls.csv,no seed set,0,0,theories/current/island-returns.md
+experiments/reunion/check.py,$D,same,2,0,experiments/reunion/README.md
+experiments/reunion/destinations.py,$D,no seed set,2,0,experiments/reunion/README.md
+experiments/reunion/reunion.py,$D,number,2,2,experiments/reunion/README.md
+experiments/reunion/test_reunion.py,,same,2,0,experiments/reunion/README.md
+experiments/reverse_pace.py,$D,no crossing,2,2,experiments/README.md
+experiments/reverse_pace.py,$D --as-scored,no crossing,2,2,experiments/README.md
+experiments/reverse_pace.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/reverse_pace.py,$D --drop-one-click,no crossing,2,2,experiments/README.md
+experiments/reverse_pace_check.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/review_window_roles.py,$D,no seed set,0,0,experiments/review-window-roles-plan.md
+experiments/review_window_roles_check.py,$D $O/review-window-roles-primary.json,no seed set,0,0,experiments/review-window-roles-plan.md
+experiments/rhythm-bend.py,$D,no crossing,2,2,experiments/README.md
+experiments/rhythm-bursts/score.py,$D --rows $O/bursts.csv --check-prefixes,no crossing,2,2,experiments/README.md
+experiments/rhythm-universals/series.py,$D/clall.txt $O/ListOfTagsUsed.txt --real,no seed set,2,0,experiments/rhythm-universals/README.md
+experiments/rhythm-universals/series_after.py,$D/clall.txt,no crossing,2,2,experiments/rhythm-universals/README.md
+experiments/rhythm-universals/series_check.py,$D/clall.txt,no crossing,2,2,experiments/rhythm-universals/README.md
+experiments/rhythm_disruption.py,$D,no crossing,2,2,experiments/README.md
+experiments/rhythm_disruption_check.py,$D,no crossing,2,2,experiments/README.md
+experiments/rhythm_disruption_check.py,$D --half 25,no crossing,2,2,experiments/README.md
+experiments/rhythm_evidence_power.py,,no seed set,0,0,experiments/README.md
+experiments/rhythm_exchange.py,$D/S01/sperm-whale-dialogues.csv,no seed set,2,0,theories/current/reciprocity.md
+experiments/rhythm_return.py,$D --details,no seed set,0,0,experiments/rhythm-return-plan.md
+experiments/rhythm_sex.py,$D --context --details,no crossing,2,2,experiments/README.md
+experiments/right-handed/catch_why.py,S06 S06_NEW $D/clall.txt,same,2,0,experiments/right-handed/README.md
+experiments/righting.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/role_arrival.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/role_clocks.py,$D/retagged.csv,no crossing,2,2,experiments/README.md
+experiments/role_clocks.py,$D/retagged.csv --parent-dates experiments/pause-and-role-dates.csv --parent-only,no seed set,2,0,experiments/README.md
+experiments/role_delta/compare.py,$D/retagged.csv --dialogues $D/dialogues.csv,no crossing,4,4,experiments/README.md
+experiments/role_delta/tests.py,,no seed set,4,0,experiments/README.md
+experiments/role_recovery.py,$D/retagged.csv,no crossing,2,2,experiments/README.md
+experiments/role_recovery.py,$D/retagged.csv --details,no crossing,2,2,experiments/README.md
+experiments/role_recovery_views.py,$D/retagged.csv --matches,no crossing,2,2,experiments/README.md
+experiments/role_recovery_views.py,$D/retagged.csv --shifts,no crossing,2,2,experiments/README.md
+experiments/role_recovery_views_check.py,$D/retagged.csv $O/view-shifts.txt,no crossing,2,2,experiments/README.md
+experiments/roll-to-look/attack.py,S06 S06_NEW ORCA_DIR,same,2,0,experiments/roll-to-look/README.md
+experiments/roll-to-look/orca_bands.py,ORCA_DIR,same,2,0,experiments/roll-to-look/README.md
+experiments/roll.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/rubato.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv,number,2,2,experiments/README.md
+experiments/rubato.py,$D/S14/dswp-2014-2016-retagged-maor-2025.csv --details,number,2,2,experiments/README.md
+experiments/rubato.py,--self-check,no crossing,2,2,experiments/README.md
+experiments/rubato_bound.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,theories/failed/rubato-following.md
+experiments/rubato_overlap.py,--dominica $D/S01/sperm-whale-dialogues.csv --split all --csv experiments/rubato-overlap-by-tag.csv,near,2,2,experiments/README.md
+experiments/rubato_overlap.py,--dominica $D/S01/sperm-whale-dialogues.csv --split dev,no crossing,2,2,experiments/README.md
+experiments/rubato_overlap.py,--dominica $D/S01/sperm-whale-dialogues.csv --split reserved,no crossing,2,2,experiments/README.md
+experiments/run-boundaries/run.py,$D,no seed set,0,0,theories/failed/run-boundaries.md
+experiments/s01_later_dates.py,$D/S01/sperm-whale-dialogues.csv $D/S01/DominicaCodas.csv,no seed set,0,0,experiments/README.md
+experiments/s02_duplicate_collision.py,$O/pacific_coda_data.csv --permutations 9999 --seed 5601,no seed set,0,0,experiments/s02-duplicate-collision-plan.md
+experiments/s02_duplicate_collision_check.py,$O/pacific_coda_data.csv --permutations 9999 --seed 5601,no seed set,0,0,experiments/s02-duplicate-collision-plan.md
+experiments/s02_duplicate_precision_sensitivity.py,$O/pacific_coda_data.csv --permutations 9999 --seed 5601,no seed set,0,0,experiments/README.md
+experiments/s02_duplicate_precision_sensitivity_check.py,$O/pacific_coda_data.csv --permutations 9999 --seed 5601,no seed set,0,0,experiments/README.md
+experiments/s07-join-audit/check.py,--self-test,same,2,0,experiments/README.md
+experiments/s07-join-audit/selftest.py,,same,2,0,experiments/README.md
+experiments/s09_3of4_pace_replay_table.py,,no crossing,2,2,experiments/README.md
+experiments/s09_3of4_pace_replay_table.py,--power,no crossing,2,2,experiments/README.md
+experiments/s19a_density_disagreement.py,--retagged $D/S19A/retag.csv,no crossing,2,1,experiments/README.md
+experiments/s19a_density_disagreement_check.py,--retagged $D/S19A/retag.csv,no crossing,2,1,experiments/README.md
+experiments/same-call/check.py,$D,too slow,2,0,experiments/README.md
+experiments/same-call/same_call.py,$D --follow-up,too slow,2,0,experiments/README.md
+experiments/same-call/same_call.py,$D --score,too slow,2,0,experiments/README.md
+experiments/same-call/same_call.py,--self-check,same,2,0,experiments/README.md
+experiments/same-company/attack.py,S02.csv --per=2,no seed set,2,0,experiments/same-company/README.md
+experiments/same-company/per_clan.py,S02.csv --per=2,no seed set,2,0,experiments/same-company/README.md
+experiments/same-company/score.py,S02.csv --real,no seed set,2,0,experiments/same-company/README.md
+experiments/same-depth-again/after.py,$D,no crossing,2,2,experiments/README.md
+experiments/same-depth-again/checks.py,$D,too slow,2,2,experiments/README.md
+experiments/same-depth-again/recount.py,$D,no crossing,2,2,experiments/README.md
+experiments/same-depth-again/same_depth_again.py,$D,no crossing,2,2,experiments/README.md
+experiments/same-depth-again/same_depth_again.py,$D --plan,too slow,2,0,experiments/README.md
+experiments/same-depth/checks.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/same-depth/same_depth.py,$D/S06,no seed set,2,0,experiments/README.md
+experiments/same-depth/same_depth.py,$D/S06 --plan,no crossing,2,2,experiments/README.md
+experiments/scan-or-gaze/attack.py,clall_dominica.txt S06 S06_NEW,same,2,0,experiments/scan-or-gaze/README.md
+experiments/scan-or-gaze/lag.py,clall_dominica.txt S06 S06_NEW,same,2,0,experiments/scan-or-gaze/README.md
+experiments/scan-or-gaze/score.py,clall_dominica.txt S06 S06_NEW --real,same,2,0,experiments/scan-or-gaze/README.md
+experiments/scan-or-gaze/signs.py,clall_dominica.txt S06 S06_NEW,same,2,0,experiments/scan-or-gaze/README.md
+experiments/scan-step/attack.py,$D/clall.txt S06 S06_NEW,same,2,0,experiments/scan-step/README.md
+experiments/scan-step/match.py,$D/clall.txt S06 S06_NEW,same,2,0,experiments/scan-step/README.md
+experiments/scan-step/robust.py,$D/clall.txt S06 S06_NEW,same,2,0,experiments/scan-step/README.md
+experiments/scan-step/scan_or_gaze.py,$D/clall.txt S06 S06_NEW,same,2,0,experiments/scan-step/README.md
+experiments/search-effort/test.py,,no seed set,0,0,experiments/search-effort/README.md
+experiments/search-return/score.py,$D --later --out $O/april.csv,no seed set,2,0,experiments/search-return/README.md
+experiments/search-return/score.py,$D --out $O/dev.csv,too slow,2,2,experiments/search-return/README.md
+experiments/search-return/test.py,,no seed set,2,0,experiments/search-return/README.md
+experiments/search_braking.py,$D --audit --rows,no crossing,2,2,experiments/README.md
+experiments/search_braking.py,$D --later --audit --rows,no seed set,2,0,experiments/README.md
+experiments/second_attempt.py,$D --later --details,no seed set,0,0,experiments/README.md
+experiments/second_call.py,$D,no crossing,2,2,experiments/README.md
+experiments/second_sensor.py,$D,same,2,0,experiments/README.md
+experiments/second_sensor.py,$D --later,no crossing,2,2,experiments/README.md
+experiments/sequence_heldout.py,$D/Assayag/roles.csv,no crossing,2,2,experiments/README.md
+experiments/sequence_heldout.py,$D/Assayag/roles.csv --details,no crossing,2,2,experiments/README.md
+experiments/sequence_heldout_explore.py,$D/Assayag/roles.csv,no crossing,2,2,experiments/README.md
+experiments/session-trend/blocks.py,$D/S01.csv $O/S82R.xlsx,no seed set,2,0,experiments/session-trend/README.md
+experiments/session-trend/order.py,$O/S02.csv $O/S782M.csv $D/S01.csv $O/S28V.xlsx $D/S19A.csv,same,2,0,experiments/session-trend/README.md
+experiments/session-trend/ordered.py,$O/S02.csv $O/S782M.csv $D/S01.csv,same,2,0,experiments/session-trend/README.md
+experiments/shallow-search/influence.py,$D $O/april.csv,too slow,2,0,experiments/shallow-search/README.md
+experiments/shallow-search/score.py,$D $O/april.csv --april,no seed set,2,0,experiments/shallow-search/plan.md
+experiments/shallow-search/score.py,$D $O/dev.csv,no crossing,2,2,experiments/shallow-search/README.md
+experiments/shallow-search/test.py,,no seed set,2,0,experiments/shallow-search/README.md
+experiments/shape-risk/check.py,$D/S01/sperm-whale-dialogues.csv,no seed set,0,0,experiments/shape-risk/README.md
+experiments/shared-layer/checks.py,$D/S429C/clall.txt,near,2,2,experiments/README.md
+experiments/shared-layer/near.py,$D/S429C/clall.txt,too slow,2,0,experiments/README.md
+experiments/shared-layer/no_sonar.py,$D/S429C/clall.txt,near,2,2,experiments/README.md
+experiments/shared-layer/recount.py,$D/S429C/clall.txt,near,2,2,experiments/README.md
+experiments/shared-layer/shared_layer.py,$D/S429C/clall.txt,p,2,2,experiments/README.md
+experiments/shared-layer/shared_layer.py,$D/S429C/clall.txt --plan,too slow,2,0,experiments/README.md
+experiments/shared-turn/attack_turn.py,$D/GOC/gps.csv,no crossing,2,2,experiments/README.md
+experiments/shared-turn/current.py,$D/GOC/gps.csv,no crossing,2,2,experiments/README.md
+experiments/shared-turn/place.py,$D/GOC/gps.csv,near,2,2,experiments/README.md
+experiments/shared-turn/place.py,$D/GOC/gps.csv --plan,too slow,2,0,experiments/README.md
+experiments/shared-turn/recount_turn.py,$D/GOC/gps.csv,no crossing,2,2,experiments/README.md
+experiments/shared-turn/shared_turn.py,$D/GOC/gps.csv --extra,near,2,2,experiments/README.md
+experiments/shared-turn/shared_turn.py,$D/GOC/gps.csv --plan,no crossing,2,2,experiments/README.md
+experiments/shared_occasion.py,$D/S01/DominicaCodas.csv,no crossing,2,2,experiments/README.md
+experiments/shared_occasion.py,$D/S01/DominicaCodas.csv --part .5,no crossing,2,2,experiments/README.md
+experiments/shared_occasion_check.py,$D/S01/DominicaCodas.csv,no crossing,2,2,experiments/README.md
+experiments/shared_overlap.py,$D --posthoc --cases scorer.tsv,no crossing,2,2,experiments/README.md
+experiments/shared_overlap.py,--test,no crossing,2,2,experiments/README.md
+experiments/shared_overlap_check.py,$D --cases check.tsv,no crossing,2,2,experiments/README.md
+experiments/shared_pause.py,$D --details,too slow,0,0,experiments/README.md
+experiments/shared_pause_check.py,$D,too slow,0,0,experiments/README.md
+experiments/shared_pause_posthoc.py,$D,too slow,0,0,experiments/README.md
+experiments/short_pulse_age_check.py,$D $O/dev.txt $O/replay.txt,same,2,0,experiments/README.md
+experiments/short_pulses.py,$D,no crossing,2,2,experiments/README.md
+experiments/short_pulses.py,$D --replay,same,2,0,experiments/README.md
+experiments/short_return.py,$D --details,no seed set,0,0,experiments/README.md
+experiments/shorter-rest/calibrate.py,$D/clall.txt,no seed set,2,0,experiments/README.md
+experiments/shorter-rest/checks.py,$D,no seed set,2,0,experiments/README.md
+experiments/shorter-rest/old_dates.py,$D/clall.txt,p,2,2,experiments/README.md
+experiments/shorter-rest/recount.py,$D,no crossing,2,2,experiments/README.md
+experiments/shorter-rest/shorter_rest.py,$D,no seed set,2,0,experiments/README.md
+experiments/shorter-rest/shorter_rest.py,$D --plan,no seed set,2,0,experiments/README.md
+experiments/side_roll.py,$D,no crossing,2,2,experiments/README.md
+experiments/silence-or-schedule/recount.py,$D,no seed set,2,0,experiments/README.md
+experiments/silent-beat/check.py,$D/clall.txt,too slow,2,0,experiments/silent-beat/README.md
+experiments/silent-beat/grid.py,$D/clall.txt ListOfTagsUsed.txt,near,2,2,experiments/silent-beat/README.md
+experiments/silent-beat/power.py,$D/clall.txt,no crossing,2,2,experiments/silent-beat/README.md
+experiments/silent-beat/score.py,$D/clall.txt SW17 --real,same,2,0,experiments/silent-beat/README.md
+experiments/silent-beat/shuffle.py,$D/clall.txt,near,2,2,experiments/silent-beat/README.md
+experiments/silent_repeat.py,$D,no seed set,0,0,experiments/silent-repeat.md
+experiments/size_reply.py,$D,no crossing,2,2,experiments/README.md
+experiments/size_reply.py,$D --coverage any,no crossing,2,2,experiments/README.md
+experiments/size_reply.py,$D --end-rule columns,no crossing,2,2,experiments/README.md
+experiments/size_reply.py,$D --ipi decimal,no crossing,2,2,experiments/README.md
+experiments/size_reply.py,$D --ipi float,no crossing,2,2,experiments/README.md
+experiments/size_reply.py,$D --strict,no crossing,2,2,experiments/README.md
+experiments/size_reply.py,$D --wearer-ipi all,no crossing,2,2,experiments/README.md
+experiments/size_reply.py,--self-test,same,2,0,experiments/README.md
+experiments/size_wait.py,--calibrate 200,too slow,2,0,experiments/README.md
+experiments/size_wait.py,--calibrate 200 --guard bound,too slow,2,0,experiments/README.md
+experiments/size_wait.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,no crossing,2,2,experiments/README.md
+experiments/size_wait.py,--self-test,same,2,0,experiments/README.md
+experiments/size_wait_posthoc.py,--dialogues $D/S01/sperm-whale-dialogues.csv,too slow,2,0,experiments/README.md
+experiments/sleepers-face/check.py,$D/S06,near,2,2,experiments/sleepers-face/README.md
+experiments/sleepers-face/check.py,$D/S06 --awake,no seed set,2,0,experiments/sleepers-face/README.md
+experiments/sleepers-face/posture.py,$D/S06,near,2,2,experiments/sleepers-face/README.md
+experiments/sleepers-face/score.py,$D/S06 --real,near,2,2,experiments/sleepers-face/README.md
+experiments/sleepers-face/sun.py,$D/S06 $D/S19A.csv,no crossing,2,2,experiments/sleepers-face/README.md
+experiments/sleeping-heart/after.py,$D/S06 $D/S19A.csv,too slow,2,0,experiments/sleeping-heart/README.md
+experiments/sleeping-heart/check.py,$D/S06,p,2,2,experiments/sleeping-heart/README.md
+experiments/sleeping-heart/offwhale.py,$D/S06 $D/clall.txt --real,no crossing,2,2,experiments/sleeping-heart/README.md
+experiments/sleeping-heart/offwhale_check.py,$D/S06,no crossing,2,2,experiments/sleeping-heart/README.md
+experiments/sleeping-heart/paper/masking.py,S06,same,2,0,experiments/sleeping-heart/paper/README.md
+experiments/sleeping-heart/rising.py,$D/S06 $D/clall.txt $D/S19A.csv,same,2,0,experiments/sleeping-heart/README.md
+experiments/sleeping-heart/score.py,$D/S06 --developed,no crossing,2,2,experiments/sleeping-heart/README.md
+experiments/sleeping-heart/score.py,$D/S06 --real,too slow,2,0,experiments/sleeping-heart/README.md
+experiments/slips/runs.py,$D/S19A.csv,same,2,0,experiments/slips/README.md
+experiments/slips/score.py,$D/S19A.csv --count,same,2,0,experiments/slips/README.md
+experiments/slips/score.py,$D/S19A.csv --real,no crossing,2,2,experiments/slips/README.md
+experiments/slower_retries.py,$D,no seed set,0,0,experiments/slower-retries.md
+experiments/small_caller_rise.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,no crossing,2,2,experiments/README.md
+experiments/small_caller_rise_power.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,near,2,2,experiments/README.md
+experiments/small_caller_rise_recount.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,no crossing,2,2,experiments/README.md
+experiments/social_brake.py,$D/clall.txt,no seed set,2,0,experiments/social-brake-results.md
+experiments/social_brake.py,$D/clall.txt --gate,no seed set,2,0,experiments/social-brake-results.md
+experiments/sonar-on/check.py,$D/S429C/clall.txt $O/rows.txt $D/S06,stops,2,2,experiments/README.md
+experiments/sonar-on/check.py,$D/S429C/clall.txt $O/rows.txt $D/S06 --rows,stops,2,2,experiments/README.md
+experiments/sonar-on/clock.py,$D/S429C/clall.txt,too slow,2,0,experiments/README.md
+experiments/sonar-on/sonar_on.py,$D/S429C/clall.txt --drop $O/shared.txt,stops,2,2,experiments/README.md
+experiments/sonar-on/sonar_on.py,$D/S429C/clall.txt --plan,too slow,2,0,experiments/README.md
+experiments/sonar-on/sonar_on.py,$D/S429C/clall.txt --rows,too slow,2,0,experiments/README.md
+experiments/sonar-rate/check.py,$D/S160W/Supplementary_data.Rdata,no crossing,2,2,experiments/README.md
+experiments/sonar-rate/rate.py,$D/S160W/Supplementary_data.Rdata --episodes,no crossing,2,2,experiments/README.md
+experiments/sonar-wait/sonar_wait.py,$D --plan,no crossing,2,2,experiments/README.md
+experiments/sonar_clearance.py,$D $O/clear.csv,no seed set,0,0,experiments/README.md
+experiments/speedup_invites.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/speedup_invites_check.py,$D/S01/sperm-whale-dialogues.csv,no seed set,0,0,experiments/README.md
+experiments/splice-slot.py,$D,no crossing,2,2,experiments/README.md
+experiments/split_switch.py,$D/S01/sperm-whale-dialogues.csv --details --sensitivity,no seed set,0,0,experiments/README.md
+experiments/split_switch.py,$D/S01/sperm-whale-dialogues.csv --details --sensitivity --tags $D/S06,no seed set,0,0,experiments/README.md
+experiments/start-before-turn/check.py,$D $O/race.csv,no crossing,2,2,experiments/README.md
+experiments/start-before-turn/forecast.py,$D --rows $O/race.csv,no crossing,2,2,experiments/README.md
+experiments/stay-for-food/pauses.py,$D,no seed set,2,0,experiments/README.md
+experiments/stay-for-food/recount.py,$D,no crossing,2,2,experiments/README.md
+experiments/stay-in-step/checks.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/stay-in-step/recount.py,$D/clall.txt,no crossing,2,2,experiments/README.md
+experiments/stay-in-step/review.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/stay-in-step/stay_in_step.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/stay-in-step/stay_in_step.py,$D/clall.txt --plan,too slow,2,0,experiments/README.md
+experiments/steady_target.py,$D/Supplementary_data.Rdata --cases,no crossing,2,2,experiments/README.md
+experiments/step-norway/coarse.py,clall_dominica.txt S06 S06_NEW,same,2,0,experiments/step-norway/README.md
+experiments/step-norway/coarse_tags.py,clall_dominica.txt S06 S06_NEW,same,2,0,experiments/step-norway/README.md
+experiments/step_radius.py,$D,no crossing,2,2,experiments/README.md
+experiments/step_radius_check.py,$D,no crossing,2,2,experiments/README.md
+experiments/stereo_caller_label.py,$D --details,no seed set,2,0,experiments/README.md
+experiments/stereo_caller_label.py,$D --feasibility,no seed set,2,0,experiments/README.md
+experiments/stereo_caller_label.py,$D --posthoc-track,no seed set,2,0,experiments/README.md
+experiments/stereo_caller_label.py,--self-test,no crossing,2,2,experiments/README.md
+experiments/stereo_caller_label_posthoc.py,$D --estimators,no seed set,2,0,experiments/README.md
+experiments/stereo_caller_label_posthoc.py,$D --onset,no seed set,2,0,experiments/README.md
+experiments/stereo_caller_label_posthoc.py,$D --same-source,no seed set,2,0,experiments/README.md
+experiments/stereo_caller_label_posthoc.py,$D --validation,no seed set,2,0,experiments/README.md
+experiments/stereo_swing.py,$D $O/cases.csv,no seed set,0,0,experiments/README.md
+experiments/stereotyped_run.py,$D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/stereotyped_run_check.py,$D/S01/sperm-whale-dialogues.csv,no seed set,0,0,experiments/README.md
+experiments/still_time.py,$D,no crossing,2,2,experiments/README.md
+experiments/stillness.py,$D,p,2,2,experiments/README.md
+experiments/stillness.py,$D --calibrate,too slow,2,0,experiments/README.md
+experiments/stillness.py,$D --followup,too slow,2,0,experiments/README.md
+experiments/stillness.py,$D --slide 1 24,too slow,2,0,experiments/README.md
+experiments/stillness_check.py,$D,too slow,2,0,experiments/README.md
+experiments/strangers/recount.py,$D/clall.txt,too slow,2,2,experiments/README.md
+experiments/strangers/replay_1351.py,$D/clall.txt,too slow,2,0,experiments/README.md
+experiments/strangers/replay_1546.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/strangers/strangers.py,$D/clall.txt --plan,too slow,2,0,experiments/README.md
+experiments/stretch.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/stroke_break.py,$D $O/errors.csv,no crossing,2,2,experiments/README.md
+experiments/stroke_dip.py,$D/Supplementary_data.Rdata,no seed set,2,0,experiments/README.md
+experiments/stroke_dip.py,$D/Supplementary_data.Rdata --pairs --details,no crossing,2,2,experiments/README.md
+experiments/stroke_high.py,$D/Supplementary_data.Rdata --cases,no crossing,2,2,experiments/README.md
+experiments/stroke_matching.py,$D/Supplementary_data.Rdata --cases,no crossing,2,2,experiments/README.md
+experiments/stroke_pause.py,$D --details,too slow,2,0,experiments/README.md
+experiments/stroke_pause.py,$D --diagnostics --perms 0,too slow,2,0,experiments/README.md
+experiments/stroke_pause.py,$D --test,same,2,0,experiments/README.md
+experiments/stroke_pause.py,$D --zero-ici-unknown,too slow,2,0,experiments/README.md
+experiments/stroke_pause_check.py,$D --cases checker.tsv,too slow,2,0,experiments/README.md
+experiments/stroke_pause_check.py,$D --diagnostics,too slow,2,0,experiments/README.md
+experiments/stroke_pause_check.py,$D --zero-ici-unknown,too slow,2,0,experiments/README.md
+experiments/stroke_pause_check.py,--test,no seed set,2,0,experiments/README.md
+experiments/stroke_range.py,$D,number,2,2,experiments/README.md
+experiments/stroke_replay.py,$D --cases $O/replay.csv,no seed set,2,0,experiments/README.md
+experiments/stroke_replay_check.py,$D $O/replay.csv,too slow,2,0,experiments/README.md
+experiments/stroke_replay_review.py,$D,no seed set,2,0,experiments/README.md
+experiments/sudden_move.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/sudden_move_check.py,$D,no crossing,2,2,experiments/README.md
+experiments/surface_chorus.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/surface_opening.py,$D,same,2,0,experiments/README.md
+experiments/surface_opening_posthoc.py,$D,no crossing,2,2,experiments/README.md
+experiments/sustained_strokes.py,$D/Supplementary_data.Rdata --cases,same,2,0,experiments/README.md
+experiments/swim-rhythm/bouts.py,$D/retagged/codas.csv $D/S06,number,2,2,experiments/swim-rhythm/README.md
+experiments/swim-rhythm/check.py,$D/retagged/codas.csv $D/S06,near,2,2,experiments/swim-rhythm/README.md
+experiments/swim-rhythm/score.py,$D/retagged/codas.csv $D/S06 --planted,number,2,2,experiments/swim-rhythm/README.md
+experiments/swim-rhythm/score.py,$D/retagged/codas.csv $D/S06 --real,near,2,2,experiments/swim-rhythm/README.md
+experiments/swing.py,$D,same,2,0,experiments/README.md
+experiments/switch-keys/run.py,$D/S19A/roles.csv,no seed set,0,0,theories/current/switch-keys.md
+experiments/switch_contagion.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/switch_contagion_check.py,$D/S01/sperm-whale-dialogues.csv,no seed set,2,0,experiments/README.md
+experiments/sync_buildup.py,--dialogues $D/S01/sperm-whale-dialogues.csv,p,2,2,experiments/README.md
+experiments/sync_buildup_review.py,--dialogues $D/S01/sperm-whale-dialogues.csv,too slow,2,0,experiments/README.md
+experiments/tagged-course/course.py,blind $D,too slow,0,0,experiments/README.md
+experiments/tagged-course/course.py,clocks $D,no seed set,0,0,experiments/README.md
+experiments/tagged-course/course.py,score $D,too slow,0,0,experiments/README.md
+experiments/taiwan_pulses.py,$O/marks-$p.log,same,2,0,experiments/README.md
+experiments/tempo-agreement-windows/check.py,--s01 $D/S01/sperm-whale-dialogues.csv --s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,too slow,0,0,theories/current/tempo-agreement-windows.md
+experiments/tempo-agreement-windows/score.py,--s01 $D/S01/sperm-whale-dialogues.csv --s19a $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --out experiments/tempo-agreement-windows/results.json,too slow,0,0,theories/current/tempo-agreement-windows.md
+experiments/tempo-roles/diagnostics.py,$D/S19A/roles.csv,number,2,2,theories/current/tempo-roles.md
+experiments/tempo-weights/extra.py,$D,number,4,4,experiments/README.md
+experiments/tempo_controls.py,$D/S01/sperm-whale-dialogues.csv --closed --precision --details,number,2,2,experiments/README.md
+experiments/tempo_controls.py,$D/S01/sperm-whale-dialogues.csv --precision --details,stops,2,2,experiments/README.md
+experiments/tempo_following.py,$D/S01/sperm-whale-dialogues.csv,near,2,2,experiments/README.md
+experiments/tempo_following_check.py,$D/S01/sperm-whale-dialogues.csv,no seed set,2,0,experiments/README.md
+experiments/test_axis_memory.py,,same,4,0,experiments/README.md
+experiments/test_buzz_recount.py,,no seed set,0,0,experiments/README.md
+experiments/test_click_clock.py,,same,2,0,experiments/README.md
+experiments/test_count_order.py,,same,2,0,experiments/README.md
+experiments/test_count_order_release.py,,no seed set,2,0,theories/failed/count-order.md
+experiments/test_edge_types.py,$O/out/cases.csv $O/out/independent.csv,same,2,0,experiments/README.md
+experiments/test_heard_call.py,,same,2,0,experiments/README.md
+experiments/test_next_click.py,,same,2,0,experiments/README.md
+experiments/test_paired_bank.py,,same,4,0,experiments/README.md
+experiments/test_paired_pitch_rhythm.py,,no seed set,2,0,experiments/README.md
+experiments/test_paired_quiet.py,,same,4,0,experiments/README.md
+experiments/test_paired_reversal.py,,same,4,0,experiments/README.md
+experiments/test_paired_smooth.py,,same,4,0,experiments/README.md
+experiments/test_paired_span.py,,same,2,0,experiments/README.md
+experiments/test_paired_speed_change.py,,same,4,0,experiments/README.md
+experiments/test_pause_floor.py,,no seed set,0,0,experiments/README.md
+experiments/test_pause_phase.py,,same,2,0,experiments/README.md
+experiments/test_reciprocity.py,,same,2,0,experiments/README.md
+experiments/test_review_window_roles.py,,no seed set,0,0,experiments/README.md
+experiments/test_rhythm_exchange.py,,no seed set,2,0,theories/current/reciprocity.md
+experiments/test_role_recovery.py,,no seed set,2,0,experiments/README.md
+experiments/test_search_braking.py,,same,2,0,experiments/README.md
+experiments/test_skipped_replies.py,,same,2,0,experiments/README.md
+experiments/test_sound_travel.py,,no seed set,0,0,experiments/README.md
+experiments/test_speed_swing.py,,no seed set,0,0,experiments/README.md
+experiments/test_stillness.py,,same,2,0,experiments/README.md
+experiments/third-shape/bounds.py,,same,2,0,experiments/third-shape/method.md
+experiments/thirty/c4_bottom.py,$D,near,2,2,experiments/README.md
+experiments/thirty/e6.py,$D --selftest,no crossing,2,2,experiments/README.md
+experiments/thirty/test_common.py,,no seed set,2,0,experiments/README.md
+experiments/three-cadence/queue.py,$D,no crossing,2,2,theories/failed/three-cadence.md
+experiments/three-cadence/run.py,$D,no seed set,2,0,theories/failed/three-cadence.md
+experiments/three_click_acceleration.py,$D/dialogues.csv --details $O/details.csv,no crossing,2,2,experiments/README.md
+experiments/three_click_pitch.py,$D --events,no crossing,2,2,experiments/README.md
+experiments/three_click_pitch.py,$D --transfer --events,no crossing,2,2,experiments/README.md
+experiments/tilt-mismatch/links.py,$D $O/tilt-dev.csv $O/tilt-later.csv,same,2,0,experiments/README.md
+experiments/tilt-mismatch/score.py,$D --later --rows $O/tilt-later.csv,no seed set,2,0,experiments/tilt-mismatch/plan.md
+experiments/tilt-mismatch/score.py,$D --rows $O/tilt-dev.csv,no crossing,2,2,experiments/README.md
+experiments/tilt_side.py,$D,no crossing,2,2,experiments/README.md
+experiments/tilt_side_check.py,$D,no seed set,2,0,experiments/README.md
+experiments/together-again/after.py,$D,p,2,2,experiments/README.md
+experiments/together-again/checks.py,$D,p,2,2,experiments/README.md
+experiments/together-again/recount.py,$D,no crossing,2,2,experiments/README.md
+experiments/together-again/review.py,$D,near,2,2,experiments/README.md
+experiments/together-again/together_again.py,$D,no crossing,2,2,experiments/README.md
+experiments/together-again/together_again.py,$D --plan,no crossing,2,2,experiments/README.md
+experiments/towards-buzz/recount.py,$D,no crossing,2,2,experiments/README.md
+experiments/towards-buzz/recount.py,$D --heard,near,2,2,experiments/README.md
+experiments/towards-buzz/recount.py,$D --other,no seed set,0,0,experiments/README.md
+experiments/train_braking.py,$D,no seed set,0,0,theories/failed/train-braking.md
+experiments/turn-allocation/check.py,$D $O/allocation-early.csv $O/allocation-later.csv,same,2,0,experiments/README.md
+experiments/turn-allocation/score.py,$D --later --rows $O/allocation-later.csv,no seed set,2,0,experiments/turn-allocation/plan.md
+experiments/turn-allocation/score.py,$D --rows $O/allocation-early.csv,no crossing,2,2,experiments/README.md
+experiments/turn-continuity/score.py,$D --out $O/turn-continuity.csv,no seed set,0,0,experiments/turn-continuity/plan.md
+experiments/turn-excess/score.py,$D --later --rows $O/later.csv,no seed set,2,0,experiments/turn-excess/plan.md
+experiments/turn-excess/score.py,$D --rows $O/early.csv,no crossing,2,2,experiments/README.md
+experiments/turn-reversal-placebo/score.py,$D/retag.csv $D/S06,too slow,0,0,experiments/README.md
+experiments/turn-reversal-placebo/score.py,$D/retag.csv $D/S06 --details,no seed set,0,0,experiments/turn-reversal-placebo-plan.md
+experiments/turn_reversal.py,$D/retag.csv $D/S06 --details --transfer,no crossing,2,2,experiments/README.md
+experiments/turn_sign.py,$D --details --check,no seed set,0,0,experiments/README.md
+experiments/turn_sources.py,$D,no seed set,2,0,experiments/README.md
+experiments/turn_speed.py,$D/sperm-whale-dialogues.csv --control normal,too slow,2,0,experiments/README.md
+experiments/turn_speed.py,$D/sperm-whale-dialogues.csv --score,number,2,2,experiments/README.md
+experiments/turn_speed_check.py,$D/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/turn_timing.py,$D --details,no seed set,0,0,experiments/README.md
+experiments/turn_timing.py,$D --tag-join --details,no seed set,0,0,experiments/README.md
+experiments/turn_window_check.py,$D $O/all.log --april,no crossing,2,2,experiments/README.md
+experiments/turn_window_check.py,$D $O/earlier.log,no seed set,2,0,experiments/README.md
+experiments/turns_boundaries.py,$D --export $O/clicks.csv,no seed set,0,0,experiments/README.md
+experiments/turns_boundaries_check.py,$D $O/clicks.csv,no seed set,0,0,experiments/README.md
+experiments/turns_long.py,$D --details,no seed set,0,0,experiments/README.md
+experiments/turns_long_check.py,$D $O/long.txt,no seed set,0,0,experiments/README.md
+experiments/turns_onset.py,$D --details,no seed set,0,0,experiments/README.md
+experiments/turns_onset_check.py,$D $O/onset.txt,no seed set,0,0,experiments/README.md
+experiments/turns_rhythm.py,$D --details,no seed set,0,0,experiments/README.md
+experiments/turns_rhythm_check.py,$D $O/rhythm.txt,no seed set,0,0,experiments/README.md
+experiments/two-animals-tempo/posthoc.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv,number,2,2,experiments/README.md
+experiments/two-animals-tempo/scale.py,controls $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,too slow,2,0,experiments/README.md
+experiments/two-animals-tempo/scale.py,posthoc $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,number,2,2,experiments/README.md
+experiments/two-animals-tempo/scale.py,score $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/two-animals-tempo/score.py,controls $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,too slow,2,0,experiments/README.md
+experiments/two-animals-tempo/score.py,score $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/two-tags-one-whale/after.py,$D,no seed set,2,0,experiments/README.md
+experiments/two-tags-one-whale/power.py,$D,no crossing,2,2,experiments/README.md
+experiments/two-tags-one-whale/review.py,$D,no crossing,2,2,experiments/README.md
+experiments/two-tags-one-whale/same_whale.py,$D,no crossing,2,2,experiments/README.md
+experiments/two-tags-one-whale/same_whale.py,$D --dev,no seed set,2,0,experiments/README.md
+experiments/two_kinds.py,$D blend,no seed set,2,0,experiments/README.md
+experiments/two_kinds.py,$D control slide,no seed set,2,0,experiments/README.md
+experiments/two_kinds.py,$D ends,no seed set,2,0,experiments/README.md
+experiments/two_kinds.py,$D score,no seed set,2,0,experiments/README.md
+experiments/two_kinds_second.py,$D,no seed set,2,0,experiments/README.md
+experiments/two_tags.py,$D/Supplementary_data.Rdata --details,no crossing,2,2,experiments/README.md
+experiments/type_switch.py,$D --alt,no seed set,0,0,experiments/README.md
+experiments/type_switch.py,$D --margin 0.2,no seed set,0,0,experiments/README.md
+experiments/type_switch.py,$D --secondary,no seed set,0,0,experiments/README.md
+experiments/unanswered.py,--self-test,stops,2,1,experiments/README.md
+experiments/unanswered_turn.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,no crossing,2,2,experiments/README.md
+experiments/unanswered_turn_check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,too slow,2,0,experiments/README.md
+experiments/unanswered_turn_latency.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,too slow,2,0,experiments/README.md
+experiments/unit_transfer.py,$D,no crossing,2,2,experiments/README.md
+experiments/unit_transfer.py,$D --rows,no crossing,2,2,experiments/README.md
+experiments/unseen-turns/again.py,fit,no seed set,0,0,experiments/unseen-turns/plan-2.md
+experiments/unseen-turns/again.py,hide 400,too slow,2,0,experiments/README.md
+experiments/unseen-turns/again.py,plant 400,too slow,2,0,experiments/README.md
+experiments/unseen-turns/again.py,score,too slow,2,0,experiments/README.md
+experiments/unseen-turns/check.py,,no crossing,2,2,experiments/README.md
+experiments/unseen-turns/check2.py,,no crossing,2,2,experiments/README.md
+experiments/unseen-turns/later.py,,too slow,2,0,experiments/README.md
+experiments/unseen-turns/later2.py,,too slow,2,0,experiments/README.md
+experiments/unseen-turns/later3.py,,too slow,2,0,experiments/README.md
+experiments/unseen-turns/score.py,calibrate 200,too slow,2,0,experiments/README.md
+experiments/unseen-turns/score.py,plant 400,too slow,2,0,experiments/README.md
+experiments/unseen-turns/score.py,share,too slow,2,0,experiments/README.md
+experiments/unseen-turns/score.py,turns,no crossing,2,2,experiments/README.md
+experiments/unseen-turns/season.py,calibrate 200,too slow,2,0,experiments/README.md
+experiments/unseen-turns/season.py,share,too slow,2,0,experiments/README.md
+experiments/unseen-turns/season.py,turns,no crossing,2,2,experiments/unseen-turns/plan-3.md
+experiments/variety_next.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/vertical-braking/check.py,$D $O/braking.csv,same,2,0,experiments/README.md
+experiments/vertical-braking/score.py,$D --out $O/braking.csv,no crossing,2,2,experiments/README.md
+experiments/vertical.py,$O/ble705.pkl $O/sav679.pkl $O/wil532.pkl $O/chb706.pkl,no seed set,2,0,experiments/README.md
+experiments/vertical_pace.py,$D --details,no seed set,0,0,experiments/README.md
+experiments/voice_dependence.py,--calibrate,too slow,0,0,experiments/README.md
+experiments/voice_dependence.py,--dialogues $D/S01/sperm-whale-dialogues.csv --power,too slow,0,0,experiments/README.md
+experiments/voice_dependence_posthoc.py,--dialogues $D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/voice_dependence_review.py,--dialogues $D/S01/sperm-whale-dialogues.csv,too slow,0,0,experiments/README.md
+experiments/voice_dependence_review.py,--dialogues $D/S01/sperm-whale-dialogues.csv --shadow,too slow,0,0,experiments/README.md
+experiments/voice_quorum.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,same,2,0,experiments/README.md
+experiments/voice_reply.py,$D --coverage any,no crossing,2,2,experiments/README.md
+experiments/voice_reply.py,$D --details,no crossing,2,2,experiments/README.md
+experiments/voice_reply.py,$D --ipi tick,no crossing,2,2,experiments/README.md
+experiments/voice_reply.py,$D --ipi tolerance,no crossing,2,2,experiments/README.md
+experiments/voice_reply.py,$D --strict,no crossing,2,2,experiments/README.md
+experiments/voice_reply.py,$D --zero-ici gap,no crossing,2,2,experiments/README.md
+experiments/voice_reply.py,$D --zero-ici gap --coverage any,no crossing,2,2,experiments/README.md
+experiments/voice_reply.py,--self-test,same,2,0,experiments/README.md
+experiments/vowel_length_check.py,$D,no seed set,2,0,experiments/README.md
+experiments/vowel_move.py,,no seed set,0,0,experiments/README.md
+experiments/w01_listener_start.py,$D/S01/sperm-whale-dialogues.csv,p,2,2,experiments/README.md
+experiments/w01_rhythm_template.py,--dominica $D/S01/sperm-whale-dialogues.csv --groups,no crossing,2,2,experiments/README.md
+experiments/w02_companions.py,--dialogues $D/S01/sperm-whale-dialogues.csv --tags $D/S06,near,2,1,experiments/README.md
+experiments/w02_later_review2.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S01/retag.csv --tags $D/S06,same,2,0,experiments/README.md
+experiments/w02_whale.py,--retag $D/S01/retag.csv,no crossing,2,1,experiments/w02-whale-plan.md
+experiments/w02_whale.py,--retag $D/S01/retag.csv --drop-disputed,no crossing,2,2,experiments/README.md
+experiments/w02_whale_check.py,--retag $D/S01/retag.csv,no crossing,2,2,experiments/README.md
+experiments/w02_whale_posthoc.py,--retag $D/S01/retag.csv,no seed set,2,0,experiments/README.md
+experiments/w02_whale_review.py,--retag $D/S01/retag.csv,no crossing,2,1,experiments/README.md
+experiments/w03-part1-funnels.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/w03-part2-geography.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/w03-part3-tag-own-19.py,experiments/paired-starts.csv,no crossing,2,2,experiments/README.md
+experiments/w03_onset_grid.py,--s01 $D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/w03_onset_grid.py,--s01 $D/S01/sperm-whale-dialogues.csv --canonical,no crossing,2,2,experiments/README.md
+experiments/w04_fifth_click.py,--dialogues $D/S01/sperm-whale-dialogues.csv --calibrate,same,2,0,experiments/w04-fifth-click-plan.md
+experiments/w04_master_recount.py,--vachon $O/rsos211737_si_002.xlsx --cases experiments/w04-transfer-cases.csv --masters $O/S63M --manifest experiments/w04-master-recount.sha256 --cache $O/peaks --clips $O/clips --key $O/SEALED_KEY.json,no seed set,2,0,experiments/README.md
+experiments/w04_recent_lengths.py,$D/S01/sperm-whale-dialogues.csv --cases,no crossing,2,2,experiments/README.md
+experiments/w04_recent_lengths_posthoc.py,$D/S01/sperm-whale-dialogues.csv,no seed set,2,0,experiments/README.md
+experiments/w04_tail_repeat.py,$D/S01/sperm-whale-dialogues.csv,number,2,2,experiments/README.md
+experiments/w04_tail_repeat.py,$D/S01/sperm-whale-dialogues.csv --calibrate,number,2,2,experiments/README.md
+experiments/w04_tail_repeat_check.py,$D/S01/sperm-whale-dialogues.csv,no crossing,2,2,experiments/README.md
+experiments/w04_tail_transfer.py,--dialogues $D/S01/sperm-whale-dialogues.csv --calibrate,number,2,2,experiments/README.md
+experiments/wait-count/test_score.py,,no seed set,0,0,experiments/wait-count/README.md
+experiments/watkins/within_coda.py,$D/S01/sperm-whale-dialogues.csv --train-only,no seed set,0,0,experiments/README.md
+experiments/way-down/by_whale.py,$D/S19A.csv S06 S06_NEW,same,2,0,experiments/way-down/README.md
+experiments/way-down/fast_opening.py,$D/S19A.csv S06 S06_NEW,same,2,0,experiments/way-down/README.md
+experiments/way-down/opener.py,$D/S19A.csv S06 S06_NEW,same,2,0,experiments/way-down/README.md
+experiments/way-down/score.py,$D/S19A.csv S06 S06_NEW,same,2,0,experiments/way-down/README.md
+experiments/way-down/steep.py,$D/S19A.csv S06 S06_NEW,same,2,0,experiments/way-down/README.md
+experiments/wearer_heard_type.py,$D/retagged.csv,no crossing,2,2,experiments/README.md
+experiments/wearer_heard_type.py,$D/retagged.csv --posthoc,no crossing,2,2,experiments/README.md
+experiments/wearer_heard_type.py,$D/retagged.csv --power --runs 400,too slow,2,0,experiments/README.md
+experiments/wearer_join.py,$D --posthoc,no seed set,0,0,experiments/README.md
+experiments/wearer_join.py,$D --procs 2 --cases scorer.tsv,too slow,0,0,experiments/README.md
+experiments/wearer_join.py,--test,too slow,0,0,experiments/README.md
+experiments/wearer_join_check.py,$D --procs 3 --cases check.tsv,too slow,0,0,experiments/README.md
+experiments/wearer_join_coverage.py,$D --procs 12,too slow,0,0,experiments/README.md
+experiments/wearer_join_interval.py,$D --procs 8,too slow,0,0,experiments/README.md
+experiments/wearer_join_interval.py,$D --recheck 5000 --procs 6,too slow,0,0,experiments/README.md
+experiments/wearer_join_interval_check.py,$D --coverage --studies 300 --procs 5,too slow,0,0,experiments/README.md
+experiments/wearer_join_interval_check.py,$D --ranges,no seed set,0,0,experiments/README.md
+experiments/wearer_join_interval_check.py,$D --selftest,no seed set,0,0,experiments/README.md
+experiments/wearer_join_interval_check.py,$D --wearers --studies 240 --procs 12,too slow,0,0,experiments/README.md
+experiments/wearer_physics_check.py,--tsv experiments/wearer-physics-rows.tsv --raw-sample 0,no crossing,4,4,experiments/README.md
+experiments/wearer_physics_check.py,--tsv experiments/wearer-physics-rows.tsv --s19a $D/dswp-2014-2016-retagged-maor-2025.csv --work-dir $D --raw-sample 12,no crossing,4,4,experiments/README.md
+experiments/wearer_physics_replay_table.py,--tsv experiments/wearer-physics-rows.tsv --sha experiments/wearer-physics-archives.sha256,too slow,4,0,experiments/README.md
+experiments/weber-openwhale/score.py,,number,2,2,experiments/README.md
+experiments/whalers_checks.py,$D after,same,2,0,experiments/README.md
+experiments/whalers_checks.py,$D artefact,same,2,0,experiments/README.md
+experiments/whalers_checks.py,$D fits,same,2,0,experiments/README.md
+experiments/whalers_checks.py,$D models,same,2,0,experiments/README.md
+experiments/whalers_checks.py,$D models-all,same,2,0,experiments/README.md
+experiments/whalers_checks.py,$D rest,same,2,0,experiments/README.md
+experiments/whalers_limits.py,$D,same,2,0,experiments/README.md
+experiments/whalers_second.py,$D,no seed set,2,0,experiments/README.md
+experiments/which-ear/check.py,$D/retagged/codas.csv $D/S06,no crossing,2,2,experiments/which-ear/README.md
+experiments/which-ear/moment.py,$D/retagged/codas.csv $D/S06,p,2,2,experiments/which-ear/README.md
+experiments/which-ear/score.py,$D/retagged/codas.csv $D/S06 --planted,too slow,2,0,experiments/which-ear/README.md
+experiments/which-ear/score.py,$D/retagged/codas.csv $D/S06 --real,p,2,2,experiments/which-ear/README.md
+experiments/which-ear/under.py,$D/retagged/codas.csv $D/S06,no crossing,2,2,experiments/which-ear/README.md
+experiments/who-bends-first/after.py,$D/S06,no seed set,2,0,experiments/README.md
+experiments/who-bends-first/checks.py,$D/S06,near,2,2,experiments/README.md
+experiments/who-bends-first/corrected.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/who-bends-first/corrected.py,$D/S06 --plan,no seed set,2,0,experiments/README.md
+experiments/who-bends-first/review.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/who-bends-first/table_061.py,--check experiments/who-bends-first/departures-061.csv,no seed set,2,0,experiments/README.md
+experiments/who-bends-first/who_bends_first.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/who-bends-first/who_bends_first.py,$D/S06 --plan,no seed set,2,0,experiments/README.md
+experiments/who-waits/after.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/who-waits/checks.py,$D/S06,near,2,2,experiments/README.md
+experiments/who-waits/recount.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/who-waits/who_waits.py,$D/S06,no crossing,2,2,experiments/README.md
+experiments/who-waits/who_waits.py,$D/S06 --plan,no crossing,2,2,experiments/README.md
+experiments/who_adjusts_check.py,$D --test,same,2,0,experiments/README.md
+experiments/whose-warning/score.py,$D/clall.txt $O/warnings.csv,too slow,0,0,experiments/README.md
+experiments/width-library.py,$D --misses,no crossing,2,2,experiments/README.md
+experiments/without_091.py,$D,near,2,2,experiments/README.md
+experiments/woken/course.py,$D/retagged/codas.csv $D/S06,no seed set,2,0,experiments/woken/README.md
+experiments/woken/score.py,$D/retagged/codas.csv $D/S06 --planted,number,2,2,experiments/woken/README.md
+experiments/woken/score.py,$D/retagged/codas.csv $D/S06 --real,near,2,2,experiments/woken/README.md
+tools/null_bench.py,,too slow,0,0,experiments/README.md
+tools/run_checks.py,,too slow,0,0,tools/offline-checks.md
+tools/test_cutoff_check.py,,stops,2,0,tools/cutoff-check.md
+tools/test_run_checks.py,,no seed set,0,0,tools/offline-checks.md

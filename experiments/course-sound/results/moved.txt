@@ -1,0 +1,9 @@
+  FORK    NALGENE  as they were -0.134. Moved: 268 of 302 moves leave 30 minutes, mean -0.290, at or above the real one 16%
+  FORK    TWEAK    as they were +0.368. Moved: 302 of 302 moves leave 30 minutes, mean +0.124, at or above the real one 0%
+  NALGENE TWEAK    as they were +0.401. Moved: 265 of 302 moves leave 30 minutes, mean -0.109, at or above the real one 0%
+  PINCHY  FORK     as they were +0.611. Moved: 302 of 302 moves leave 30 minutes, mean +0.586, at or above the real one 44%
+  TBB     SAM      as they were +0.495. Moved: 302 of 302 moves leave 30 minutes, mean +0.394, at or above the real one 8%
+  LAIUS   SOPH     as they were +0.600. Moved: 231 of 302 moves leave 30 minutes, mean +0.027, at or above the real one 14%
+average of 4 dates +0.479. Moved, one move for a date: +0.232, 95% below +0.415, p 0.0014
+next two minutes, given own last five minutes: +0.141. Moved: +0.065, 95% below +0.110, p 0.0010
+next two minutes, given also own older course: +0.103. Moved: +0.035, 95% below +0.077, p 0.0025

@@ -1,0 +1,81 @@
+T-1752. Whose row of codas is cut between two conversations?
+  nobody's, as published     3164 pairs, 2390 on 2 March 2015; correlation -0.023, p 0.7521; by date sw061 -0.06, sw078 +0.12, sw085 +0.11, sw090 +0.04, sw091 +0.21, sw100 -0.02, sw106 +0.32, sw133 +0.15
+  only the other whales'     1897 pairs, 1133 on 2 March 2015; correlation +0.013, p 0.2954; by date sw061 -0.05, sw078 +0.13, sw085 +0.12, sw090 +0.05, sw091 +0.22, sw100 -0.03, sw106 +0.35, sw133 +0.16
+  only the wearer's          2768 pairs, 1995 on 2 March 2015; correlation -0.016, p 0.6962; by date sw061 -0.06, sw078 +0.12, sw085 +0.11, sw090 +0.05, sw091 +0.23, sw100 -0.02, sw106 +0.34, sw133 +0.16
+  everybody's, as T-2595     1590 pairs, 826 on 2 March 2015; correlation +0.049, p 0.0425; by date sw061 -0.01, sw078 +0.14, sw085 +0.13, sw090 +0.05, sw091 +0.23, sw100 -0.03, sw106 +0.39, sw133 +0.17
+
+T-1935. The widened range of T-548 (Student t over dates and over wearers), with the numbers renamed
+ as published
+   T-548: 1617 starts, 14 dates, 15 wearers, hazard ratio 1.9233, coefficient 0.654034
+     dates, 1.96    SE 0.3192  1.0288 to 3.5954
+     dates, t       SE 0.3192  0.9651 to 3.8329
+     wearers, 1.96  SE 0.3114  1.0446 to 3.5412
+     wearers, t     SE 0.3114  0.9862 to 3.7509
+     02-03-2015: 791 starts, 112 with the cue, alone 1.52, without it 2.65, share of the squared error 86%
+     26-03-2015: 201 starts,  62 with the cue, alone 2.92, without it 1.79, share of the squared error 6%
+     31-03-2015: 138 starts,  10 with the cue, alone 1.33, without it 1.94, share of the squared error 0%
+     10-04-2015: 111 starts,  23 with the cue, alone 3.27, without it 1.86, share of the squared error 2%
+     19-03-2015:  73 starts,   6 with the cue, alone 0.79, without it 1.98, share of the squared error 0%
+     12-04-2016:  72 starts,  13 with the cue, alone 2.96, without it 1.88, share of the squared error 1%
+     16-04-2014:  71 starts,  24 with the cue, alone 3.36, without it 1.84, share of the squared error 3%
+     01-04-2015:  40 starts,   4 with the cue, alone 1.90, without it 1.91, share of the squared error 0%
+     24-04-2016:  34 starts,   2 with the cue, alone 1.74, without it 1.92, share of the squared error 0%
+     07-04-2015:  25 starts,   4 with the cue, alone 1.57, without it 1.92, share of the squared error 0%
+     13-05-2016:  19 starts,   3 with the cue, alone 2.33, without it 1.91, share of the squared error 0%
+     24-04-2014:  19 starts,   5 with the cue, alone 1.08, without it 1.96, share of the squared error 0%
+     12-05-2016:  17 starts,   7 with the cue, alone 3.71, without it 1.89, share of the squared error 1%
+     29-04-2014:   6 starts,   0 with the cue, alone 1.00, without it 1.92, share of the squared error 0%
+   no effect, dates differ, spread 0.6: published rule wrong in 8.90%, dates t 7.10%, wearers t 8.40%; calibrated p by date 0.0780, by wearer 0.0850
+   no effect, wearers differ, spread 0.6: published rule wrong in 9.20%, dates t 8.00%, wearers t 7.40%; calibrated p by date 0.0870, by wearer 0.0760
+ by conversation
+   T-548: 1585 starts, 14 dates, 15 wearers, hazard ratio 2.0065, coefficient 0.696377
+     dates, 1.96    SE 0.2855  1.1466 to 3.5111
+     dates, t       SE 0.2855  1.0829 to 3.7178
+     wearers, 1.96  SE 0.2732  1.1745 to 3.4279
+     wearers, t     SE 0.2732  1.1166 to 3.6054
+     02-03-2015: 759 starts, 110 with the cue, alone 1.55, without it 2.65, share of the squared error 81%
+     26-03-2015: 201 starts,  62 with the cue, alone 2.92, without it 1.85, share of the squared error 9%
+     31-03-2015: 138 starts,  10 with the cue, alone 1.33, without it 2.03, share of the squared error 0%
+     10-04-2015: 111 starts,  23 with the cue, alone 3.27, without it 1.94, share of the squared error 2%
+     19-03-2015:  73 starts,   6 with the cue, alone 0.79, without it 2.08, share of the squared error 1%
+     12-04-2016:  72 starts,  13 with the cue, alone 2.96, without it 1.97, share of the squared error 1%
+     16-04-2014:  71 starts,  24 with the cue, alone 3.36, without it 1.91, share of the squared error 4%
+     01-04-2015:  40 starts,   4 with the cue, alone 1.90, without it 2.00, share of the squared error 0%
+     24-04-2016:  34 starts,   2 with the cue, alone 1.74, without it 2.00, share of the squared error 0%
+     07-04-2015:  25 starts,   4 with the cue, alone 1.57, without it 2.00, share of the squared error 0%
+     13-05-2016:  19 starts,   3 with the cue, alone 2.33, without it 1.99, share of the squared error 0%
+     24-04-2014:  19 starts,   5 with the cue, alone 1.08, without it 2.05, share of the squared error 0%
+     12-05-2016:  17 starts,   7 with the cue, alone 3.71, without it 1.97, share of the squared error 1%
+     29-04-2014:   6 starts,   0 with the cue, alone 1.00, without it 2.01, share of the squared error 0%
+   no effect, dates differ, spread 0.6: published rule wrong in 10.50%, dates t 8.10%, wearers t 9.50%; calibrated p by date 0.0590, by wearer 0.0630
+   no effect, wearers differ, spread 0.6: published rule wrong in 10.30%, dates t 8.10%, wearers t 8.60%; calibrated p by date 0.0640, by wearer 0.0530
+ wrong cuts, lower end of the wider range: 0.826 to 1.265, middle 0.991, above 1 in 16 of 40
+
+Numbers trusted only until the next pause in the file of more than 10 s or 4 s, wherever the annotators drew their conversations
+  10 s, T-1752: 279 voices, 1957 pairs, correlation +0.0223, after rotation -0.0032, p 0.1749 [own verdict holds: True]
+  10 s, T-129: 663 starts against 404.0, ratio 1.641, without one date 1.37 to 1.70; 2 March 372/191.877 [own verdict holds: True]
+  10 s, T-548: hazard ratio 1.9241 (0.9521 to 3.8883), 1575 starts, 89 alone in their risk set, 2 March 1.418 [own verdict holds: False]
+  10 s, T-1027: score +8.301, 44/47 exchanges positive, p 0.0001; 2 March +9.038 in 12; structure beyond the co-onset count — fine: also present against twins displaced by 0.5-2 s [own verdict holds: True]
+  10 s, T-1389: 53 cases on 10 dates: longer 0.7358, last 0.5531, middle 0.3742; worst date left out +0.092; first screen ('160', '145', '124', '114', '91', '104') [own verdict holds: True]
+  10 s, tempo windows: W_0_5 +0.0406 ([0.01975, 0.09237]), W_5_15 +0.0388 ([0.01485, 0.07246]) [own verdict holds: True]
+  10 s, T-765 idle time: 1474 cases on 14 dates: 0.6335 against 0.3139, worst date left out +0.2915 [own verdict holds: True]
+  10 s, T-765 own rhythm: 172 cases on 11 dates: 0.9370 against 0.5000, worst date left out +0.4307 [own verdict holds: True]
+  4 s, T-1752: 280 voices, 1450 pairs, correlation -0.0011, after rotation -0.0096, p 0.3913 [own verdict holds: True]
+  4 s, T-129: 663 starts against 448.0, ratio 1.480, without one date 1.20 to 1.54; 2 March 372/205.267 [own verdict holds: True]
+  4 s, T-548: hazard ratio 1.7631 (0.8128 to 3.8245), 1280 starts, 55 alone in their risk set, 2 March 1.345 [own verdict holds: False]
+  4 s, T-1027: score +8.613, 37/40 exchanges positive, p 0.0001; 2 March +9.546 in 11; structure beyond the co-onset count — fine: also present against twins displaced by 0.5-2 s [own verdict holds: True]
+  4 s, T-1389: 42 cases on 9 dates: longer 0.6970, last 0.5040, middle 0.5059; worst date left out +0.092; first screen ('143', '132', '93', '89', '74', '81') [own verdict holds: True]
+  4 s, tempo windows: W_0_5 +0.0340 ([0.01198, 0.09496]), W_5_15 +0.0304 ([0.03271, 0.09043]) [own verdict holds: True]
+  4 s, T-765 idle time: 1571 cases on 14 dates: 0.4935 against 0.2922, worst date left out +0.1641 [own verdict holds: True]
+  4 s, T-765 own rhythm: 121 cases on 10 dates: 0.9429 against 0.5000, worst date left out +0.4365 [own verdict holds: True]
+
+T-1560 and T-1866, which T-2595 read with a conversation in place of a file. Here only the numbers are renamed
+ T-1560 published: agreement, mean of dates: moment 0.516, episode 0.510, day 0.405, other days 0.391 | moment over episode: +0.006 [-0.036, +0.048], 5/11 dates | share of the excess that belongs to the moment: 0.05 [-1.08, 0.27] | VERDICT MOSTLY SETTING
+ T-1866 published: S01_cross_tag_dedup:kind_centered step_moment=+0.05228 [+0.01667, +0.09352] (p_perm=0.001, 9/13 days, call_eq=+0.05490, LODO=[+0.03680, +0.05953])
+ T-1866 published: S19A:kind_centered step_moment=+0.06869 [+0.01306, +0.15084] (p_perm=0.001, 10/14 days, call_eq=+0.03924, LODO=[+0.03399, +0.07675])
+ T-1560 talk: agreement, mean of dates: moment 0.516, episode 0.510, day 0.405, other days 0.391 | moment over episode: +0.006 [-0.036, +0.047], 5/11 dates | share of the excess that belongs to the moment: 0.05 [-1.09, 0.27] | VERDICT MOSTLY SETTING
+ T-1866 talk: S01_cross_tag_dedup:kind_centered step_moment=+0.05248 [+0.01644, +0.09391] (p_perm=0.001, 9/13 days, call_eq=+0.05438, LODO=[+0.03701, +0.05974])
+ T-1866 talk: S19A:kind_centered step_moment=+0.06869 [+0.01306, +0.15084] (p_perm=0.001, 10/14 days, call_eq=+0.03924, LODO=[+0.03399, +0.07675])
+ T-1560 split: agreement, mean of dates: moment 0.515, episode 0.512, day 0.414, other days 0.391 | moment over episode: +0.004 [-0.038, +0.045], 5/11 dates | share of the excess that belongs to the moment: 0.03 [-1.18, 0.25] | VERDICT MOSTLY SETTING
+ T-1866 split: S01_cross_tag_dedup:kind_centered step_moment=+0.04399 [+0.01061, +0.08676] (p_perm=0.001, 9/13 days, call_eq=+0.03897, LODO=[+0.02782, +0.05055])
+ T-1866 split: S19A:kind_centered step_moment=+0.06869 [+0.01306, +0.15084] (p_perm=0.001, 10/14 days, call_eq=+0.03924, LODO=[+0.03399, +0.07675])

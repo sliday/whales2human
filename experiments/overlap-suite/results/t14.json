@@ -1,0 +1,33 @@
+{
+  "task_id": "T14",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 121,
+  "n_cue0": 306,
+  "mixed_dates": 5,
+  "dev_base": 31.223069,
+  "dev_cue": 31.398058,
+  "dev_gain": -0.174989,
+  "dev_rel_pct": -0.56,
+  "full_beta": 0.578795,
+  "sign_folds": "7/7",
+  "jk_min": -0.300765,
+  "jk_max": -0.08892,
+  "p_rot": 0.3966,
+  "placebo_gain": 1.031472,
+  "placebo_beta": -1.456705,
+  "later_n": 93,
+  "later_c1": 28,
+  "later_mixed": 6,
+  "later_gain": -0.08115,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": false
+  },
+  "name": "signed_pitch_5s"
+}

@@ -1,0 +1,13 @@
+  dates of the test on which the plan had a recorder at the same place: ble20191028, ble20191030, ble20191031, ble20191101, ble20191102, ble20191104, ble20191105, ble20191106
+  165 whales and 99 pairs of the test
+  without them: 837 whales, 280 pairs
+    habit 0%: score +0.1, interval above 0 in 2%, upper end in the middle +3.0
+    habit 5%: score +1.9, interval above 0 in 20%, upper end in the middle +5.2
+    habit 10%: score +3.4, interval above 0 in 52%, upper end in the middle +6.7
+    habit 15%: score +5.3, interval above 0 in 81%, upper end in the middle +8.9
+    habit 20%: score +6.7, interval above 0 in 92%, upper end in the middle +10.3
+    habit 30%: score +9.5, interval above 0 in 100%, upper end in the middle +13.5
+  without the shared dates                       -2.6 (-7.2 to +3.3), 97 pairs against 118.6, 837 whales, 158 days. Upper end +3.1 to +3.4 over 20 seeds
+      5% open (+1.9) · 10% open (+3.4) · 15% excluded (+5.3) · 20% excluded (+6.7) · 30% excluded (+9.5)
+  test                                           -2.4 (-6.6 to +2.6), 136 pairs against 160.0, 1002 whales, 166 days
+  test and development, a date is one day        -2.0 (-5.7 to +2.0), 193 pairs against 221.9, 1426 whales, 212 days

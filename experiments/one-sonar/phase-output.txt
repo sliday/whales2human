@@ -1,0 +1,12 @@
+dive in step, no reaction                    median ratio 1.00, called low 2%, called high 1%
+not in step, no reaction                     median ratio 0.99, called low 3%, called high 3%
+in step, a fifth of meeting silences moved   median ratio 0.91, called low 35%, called high 0%
+in step, two fifths                          median ratio 0.82, called low 94%, called high 0%
+same time from the start        86 stretches on 9 dates | both silent  3711 s vs  3275 s | ratio 1.11 (1.00-1.22), p low 0.977, high 0.023 | without one date 1.02 to 1.14
+    {'sw02_254': 1.01, 'sw14_119': 0.94, 'sw15_061': 1.01, 'sw15_078': 0.88, 'sw15_090': 1.09, 'sw15_091': 1.0, 'sw18_140': 1.07, 'sw19_241': 1.19, 'sw21_215': 2.13}
+   dates with buzzes            36 stretches on 3 dates | both silent  2201 s vs  1755 s | ratio 1.39 (1.13-1.71), p low 0.994, high 0.006 | without one date 1.13 to 1.59
+   the other dates              50 stretches on 6 dates | both silent  1510 s vs  1520 s | ratio 0.99 (0.89-1.09), p low 0.439, high 0.561 | without one date 0.97 to 1.01
+same time from the end          86 stretches on 9 dates | both silent  3711 s vs  3481 s | ratio 1.07 (0.97-1.18), p low 0.938, high 0.062 | without one date 1.00 to 1.09
+    {'sw02_254': 1.13, 'sw14_119': 0.96, 'sw15_061': 0.9, 'sw15_078': 0.9, 'sw15_090': 1.05, 'sw15_091': 0.98, 'sw18_140': 1.06, 'sw19_241': 1.04, 'sw21_215': 1.81}
+   dates with buzzes            36 stretches on 3 dates | both silent  2201 s vs  2008 s | ratio 1.26 (1.03-1.54), p low 0.975, high 0.026 | without one date 1.05 to 1.39
+   the other dates              50 stretches on 6 dates | both silent  1510 s vs  1473 s | ratio 0.98 (0.89-1.09), p low 0.433, high 0.567 | without one date 0.96 to 1.00

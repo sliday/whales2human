@@ -1,0 +1,22 @@
+size-escarpment.csv: 2336 whales, spacing clear in 1003 on 75 days, 2.2, 2.9, 6.2 ms (5%, middle, 95%)
+  spacing 10% longer, all: depth -0.075 of its spread (-0.102 to -0.043), 1003 whales on 75 days
+  spacing 10% longer, within one recording: depth -0.010 of its spread (-0.049 to +0.012), 764 whales on 55 days
+  two whales alike in depth, both sizes known         +0.57 (+0.42 to +0.69), 607 pairs on 43 days
+  two whales alike in depth, sizes within 10%         +0.58 (+0.37 to +0.73), 276 pairs on 32 days
+  two whales alike in depth, sizes 10% or more apart  +0.56 (+0.39 to +0.69), 331 pairs on 35 days
+  two whales alike in depth, sizes 25% or more apart  +0.48 (+0.19 to +0.68), 161 pairs on 26 days
+  squared error of the depth, its own size against nothing: 4% less (-3% to 10%)
+  squared error of the depth, the depth of the other whale against nothing: 30% less (14% to 44%)
+  squared error of the depth, both against nothing: 31% less (15% to 44%)
+  squared error of the depth, both against the depth of the other whale: 1% less (-1% to 3%)
+size-elsewhere.csv: 510 whales, spacing clear in 150 on 47 days, 2.1, 3.7, 5.6 ms (5%, middle, 95%)
+  spacing 10% longer, all: depth +0.030 of its spread (-0.029 to +0.090), 150 whales on 47 days
+  spacing 10% longer, within one recording: depth -0.063 of its spread (-0.118 to -0.018), 89 whales on 18 days
+  two whales alike in depth, both sizes known         +0.52 (-0.01 to +0.86), 17 pairs on 7 days
+  two whales alike in depth, sizes within 10%         +0.65 (-0.01 to +0.90), 11 pairs on 5 days
+  two whales alike in depth, sizes 10% or more apart  +0.11 (-0.18 to +0.60), 6 pairs on 3 days
+  two whales alike in depth, sizes 25% or more apart  +0.11 (-1.00 to +0.60), 4 pairs on 3 days
+  squared error of the depth, its own size against nothing: -13% less (-38% to 11%)
+  squared error of the depth, the depth of the other whale against nothing: 7% less (-54% to 39%)
+  squared error of the depth, both against nothing: -3% less (-77% to 48%)
+  squared error of the depth, both against the depth of the other whale: -11% less (-28% to 21%)

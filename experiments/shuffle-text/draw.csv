@@ -1,0 +1,41 @@
+rank,page,programs,author
+1,theories/failed/echo-pace.md,experiments/echo_pace.py,weals-theater
+2,theories/failed/search-stroke-change.md,experiments/search_stroke_change.py,SeiOkami
+3,theories/failed/gulf-turn.md,experiments/gulf_turn.py,vezmenov
+4,theories/failed/stroke-spread.md,experiments/repeated_buzz.py experiments/stroke-depth-order/score.py experiments/stroke-spread/score.py,vadym storozhuk
+5,theories/failed/opening-pause-invites.md,experiments/opening_pause_invites.py,Yesset Sissenov
+6,theories/failed/buzz-time-direction.md,experiments/buzz_time_direction.py,Dmitri Erchov
+7,theories/current/quiet-recruit.md,experiments/quiet_recruit.py experiments/quiet_recruit_check.py experiments/quiet_recruit_posthoc.py,sandbox-agent
+8,theories/failed/local-motion.md,experiments/local_motion.py,Sergey
+9,theories/failed/risk-availability.md,experiments/risk-availability/challenge.py experiments/risk-availability/forecast.py experiments/risk-availability/levels.py experiments/risk-availability/reference.py experiments/risk-availability/run.py experiments/risk-availability/tests.py experiments/risk-availability/transport.py,astandrik
+10,theories/failed/train-braking.md,experiments/buzz-history/check.py experiments/buzz-history/score.py experiments/train_braking.py,Vladislav Lapin
+11,theories/failed/buzz-band-exit.md,experiments/buzz_band_exit.py experiments/buzz_copy.py,Александр
+12,theories/current/role-recovery.md,experiments/dive.py experiments/role_recovery.py experiments/role_recovery_views_check.py,vicistomin
+13,theories/current/off-beat-join.md,experiments/off-beat/score.py experiments/off-beat/simulate.py experiments/wearer_join.py,Claude
+14,theories/failed/recipient-clock.md,experiments/recipient_checks.py experiments/recipient_clock.py,khakhulin
+15,theories/failed/buzz-pulse.md,experiments/buzz_pulse.py,the-big-clack
+16,theories/failed/buzz-combinations.md,experiments/buzz_combinations.py,Waland2
+17,theories/failed/heard-coda-surfacing.md,experiments/heard_coda_surfacing.py experiments/heard_coda_surfacing_review2.py,Vitalii Novokshonov
+18,theories/failed/incoming-rotation.md,experiments/dive.py experiments/incoming/check.py experiments/incoming/score.py,Ilya Lubenets
+19,theories/current/spacing-change.md,experiments/regularity.py experiments/spacing_change.py,oyshoboy
+20,theories/failed/echo-recurrence.md,experiments/echo_recurrence.py,mussolene
+21,theories/failed/buzz-copy.md,experiments/buzz_copy.py,ildarshidullin-png
+22,theories/failed/who-adjusts.md,experiments/who_adjusts.py experiments/who_adjusts_check.py experiments/who_adjusts_posthoc.py,lemonleks
+23,theories/current/turns-rhythm.md,experiments/turns_rhythm.py,unomat20b
+24,theories/failed/sequence-heldout.md,experiments/sequence_heldout.py,kotinder
+25,theories/failed/id-partitiontempo.md,experiments/id_partitiontempo.py,alitsvin
+26,theories/current/tempo-agreement-windows.md,experiments/tempo-agreement-windows/check.py experiments/tempo-agreement-windows/score.py,Ilya Lebedev
+27,theories/current/shared-pause.md,experiments/shared_pause.py experiments/shared_pause_check.py experiments/shared_pause_posthoc.py,Andriy Shtukaturov
+28,theories/current/interference.md,experiments/interference.py experiments/interference_audit.py,eugeneasib
+29,theories/current/companion-stop.md,experiments/companion-stop/checks.py experiments/companion-stop/companion_stop.py,gulldan
+30,theories/failed/coda-1169.md,experiments/coda_1169.py,
+31,theories/current/dive-memory.md,experiments/dive-memory/checks.py experiments/dive-memory/dive_memory.py experiments/dive-memory/recount.py experiments/dive-memory/strangers.py,Danikanik
+32,theories/current/yield-turn.md,experiments/yield_turn.py,Artem Kruglov
+33,theories/failed/overlap-packing.md,experiments/overlap-packing/check.py experiments/quorum_descent.py experiments/quorum_descent_replay_table.py,alexalexalex333000-ctrl
+34,theories/failed/orca-heart.md,experiments/orca-heart/attack.py experiments/orca-heart/check.py experiments/orca-heart/gusts.py experiments/orca-heart/off.py,Boris Timofeenko
+35,theories/failed/entry-half.md,experiments/entry_half.py,Codex
+36,theories/failed/three-cadence.md,experiments/three-cadence/queue.py experiments/three-cadence/run.py,Nafarion
+37,theories/failed/late-click-load.md,experiments/dive.py,apodgaiko
+38,theories/failed/adeon-3d-listener.md,experiments/adeon_listener.py experiments/adeon_listener_check.py,Roman Skvazh
+39,theories/failed/recipient-turn.md,experiments/recipient_turn.py,KarimovDev
+40,theories/failed/reversal.md,experiments/bend.py experiments/depthsign.py experiments/reversal.py,admitricks

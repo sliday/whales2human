@@ -1,0 +1,306 @@
+purge 0 clips 190
+scope policy known hits wrong withheld lost gained absent false withheld
+all base 393 139 4 250 0 0 190 18 172
+all base_one 393 136 4 253 3 0 190 17 173
+all fixed 393 132 78 183 45 38 190 87 103
+all one 393 96 47 250 76 33 190 53 137
+all matched 393 104 30 259 44 9 190 27 163
+label_5560 base 133 5 3 125 0 0 66 8 58
+label_5560 base_one 133 5 3 125 0 0 66 8 58
+label_5560 fixed 133 5 47 81 4 4 66 43 23
+label_5560 one 133 4 35 94 5 4 66 26 40
+label_5560 matched 133 0 19 114 5 0 66 14 52
+label_5561 base 105 17 1 87 0 0 45 8 37
+label_5561 base_one 105 15 1 89 2 0 45 7 38
+label_5561 fixed 105 31 23 51 12 26 45 33 12
+label_5561 one 105 25 11 69 14 22 45 19 26
+label_5561 matched 105 8 8 89 14 5 45 8 37
+label_5703 base 91 80 0 11 0 0 49 1 48
+label_5703 base_one 91 80 0 11 0 0 49 1 48
+label_5703 fixed 91 58 1 32 23 1 49 5 44
+label_5703 one 91 57 0 34 23 0 49 2 47
+label_5703 matched 91 62 0 29 18 0 49 1 48
+label_5727 base 64 37 0 27 0 0 30 1 29
+label_5727 base_one 64 36 0 28 1 0 30 1 29
+label_5727 fixed 64 38 7 19 6 7 30 6 24
+label_5727 one 64 10 1 53 34 7 30 6 24
+label_5727 matched 64 34 3 27 7 4 30 4 26
+date_2005-01-23 base 234 88 0 146 0 0 78 7 71
+date_2005-01-23 base_one 234 88 0 146 0 0 78 7 71
+date_2005-01-23 fixed 234 104 29 101 13 29 78 33 45
+date_2005-01-23 one 234 70 16 148 42 24 78 20 58
+date_2005-01-23 matched 234 70 13 151 23 5 78 12 66
+drop_2005-01-23 base 159 51 4 104 0 0 112 11 101
+drop_2005-01-23 base_one 159 48 4 107 3 0 112 10 102
+drop_2005-01-23 fixed 159 28 49 82 32 9 112 54 58
+drop_2005-01-23 one 159 26 31 102 34 9 112 33 79
+drop_2005-01-23 matched 159 34 17 108 21 4 112 15 97
+date_2005-01-26 base 9 3 0 6 0 0 9 1 8
+date_2005-01-26 base_one 9 2 0 7 1 0 9 1 8
+date_2005-01-26 fixed 9 3 0 6 2 2 9 3 6
+date_2005-01-26 one 9 3 0 6 2 2 9 3 6
+date_2005-01-26 matched 9 3 0 6 2 2 9 1 8
+drop_2005-01-26 base 384 136 4 244 0 0 181 17 164
+drop_2005-01-26 base_one 384 134 4 246 2 0 181 16 165
+drop_2005-01-26 fixed 384 129 78 177 43 36 181 84 97
+drop_2005-01-26 one 384 93 47 244 74 31 181 50 131
+drop_2005-01-26 matched 384 101 30 253 42 7 181 26 155
+date_2005-02-03 base 94 15 1 78 0 0 47 6 41
+date_2005-02-03 base_one 94 13 1 80 2 0 47 5 42
+date_2005-02-03 fixed 94 12 34 48 10 7 47 38 9
+date_2005-02-03 one 94 10 23 61 12 7 47 24 23
+date_2005-02-03 matched 94 5 8 81 12 2 47 9 38
+drop_2005-02-03 base 299 124 3 172 0 0 143 12 131
+drop_2005-02-03 base_one 299 123 3 173 1 0 143 12 131
+drop_2005-02-03 fixed 299 120 44 135 35 31 143 49 94
+drop_2005-02-03 one 299 86 24 189 64 26 143 29 114
+drop_2005-02-03 matched 299 99 22 178 32 7 143 18 125
+date_2005-02-07 base 12 3 0 9 0 0 12 0 12
+date_2005-02-07 base_one 12 3 0 9 0 0 12 0 12
+date_2005-02-07 fixed 12 0 6 6 3 0 12 3 9
+date_2005-02-07 one 12 0 3 9 3 0 12 1 11
+date_2005-02-07 matched 12 0 2 10 3 0 12 1 11
+drop_2005-02-07 base 381 136 4 241 0 0 178 18 160
+drop_2005-02-07 base_one 381 133 4 244 3 0 178 17 161
+drop_2005-02-07 fixed 381 132 72 177 42 38 178 84 94
+drop_2005-02-07 one 381 96 44 241 73 33 178 52 126
+drop_2005-02-07 matched 381 104 28 249 41 9 178 26 152
+date_2005-02-17 base 16 3 3 10 0 0 16 4 12
+date_2005-02-17 base_one 16 3 3 10 0 0 16 4 12
+date_2005-02-17 fixed 16 0 9 7 3 0 16 7 9
+date_2005-02-17 one 16 0 5 11 3 0 16 4 12
+date_2005-02-17 matched 16 0 7 9 3 0 16 3 13
+drop_2005-02-17 base 377 136 1 240 0 0 174 14 160
+drop_2005-02-17 base_one 377 133 1 243 3 0 174 13 161
+drop_2005-02-17 fixed 377 132 69 176 42 38 174 80 94
+drop_2005-02-17 one 377 96 42 239 73 33 174 49 125
+drop_2005-02-17 matched 377 104 23 250 41 9 174 24 150
+date_2005-02-18 base 28 27 0 1 0 0 28 0 28
+date_2005-02-18 base_one 28 27 0 1 0 0 28 0 28
+date_2005-02-18 fixed 28 13 0 15 14 0 28 3 25
+date_2005-02-18 one 28 13 0 15 14 0 28 1 27
+date_2005-02-18 matched 28 26 0 2 1 0 28 1 27
+drop_2005-02-18 base 365 112 4 249 0 0 162 18 144
+drop_2005-02-18 base_one 365 109 4 252 3 0 162 17 145
+drop_2005-02-18 fixed 365 119 78 168 31 38 162 84 78
+drop_2005-02-18 one 365 83 47 235 62 33 162 52 110
+drop_2005-02-18 matched 365 78 30 257 43 9 162 26 136
+omit_5560 base 87 49 0 38 0 0 66 8 58
+omit_5560 base_one 87 48 0 39 1 0 66 8 58
+omit_5560 fixed 87 44 26 17 17 12 66 43 23
+omit_5560 one 87 30 10 47 30 11 66 26 40
+omit_5560 matched 87 32 11 44 19 2 66 14 52
+omit_5561 base 96 39 3 54 0 0 45 8 37
+omit_5561 base_one 96 39 3 54 0 0 45 7 38
+omit_5561 fixed 96 40 32 24 5 6 45 33 12
+omit_5561 one 96 22 19 55 22 5 45 19 26
+omit_5561 matched 96 31 11 54 8 0 45 8 37
+omit_5703 base 66 3 0 63 0 0 49 1 48
+omit_5703 base_one 66 2 0 64 1 0 49 1 48
+omit_5703 fixed 66 6 5 55 2 5 49 5 44
+omit_5703 one 66 5 4 57 2 4 49 2 47
+omit_5703 matched 66 3 0 63 2 2 49 1 48
+omit_5727 base 144 48 1 95 0 0 30 1 29
+omit_5727 base_one 144 47 1 96 1 0 30 1 29
+omit_5727 fixed 144 42 15 87 21 15 30 6 24
+omit_5727 one 144 39 14 91 22 13 30 6 24
+omit_5727 matched 144 38 8 98 15 5 30 4 26
+passes known base_n 250 140 3 0 0
+passes known own_n 183 143 64 3 0
+passes missing base_n 172 17 1 0 0
+passes missing own_n 103 53 25 9 0
+probe count mean_spread median_spread p90_spread straddles
+probe 2332 0.311006 0.258449 0.645086 580
+candidate 5130 nonmatch base own 583 7 143 fit_probe_n_mean 2332 0.423992
+destination 5130 base correct known_wrong absent 0 1 4
+destination 5130 fixed correct known_wrong absent 0 49 54
+destination 5130 one correct known_wrong absent 0 26 29
+destination 5130 matched correct known_wrong absent 0 14 17
+candidate 5560 nonmatch base own 297 7 13 fit_probe_n_mean 1720 0.378639
+destination 5560 base correct known_wrong absent 5 0 5
+destination 5560 fixed correct known_wrong absent 5 0 3
+destination 5560 one correct known_wrong absent 4 0 1
+destination 5560 matched correct known_wrong absent 0 0 0
+candidate 5561 nonmatch base own 337 7 40 fit_probe_n_mean 1768 0.424752
+destination 5561 base correct known_wrong absent 17 0 7
+destination 5561 fixed correct known_wrong absent 31 16 16
+destination 5561 one correct known_wrong absent 25 15 15
+destination 5561 matched correct known_wrong absent 8 8 6
+candidate 5703 nonmatch base own 377 5 12 fit_probe_n_mean 1872 0.363578
+destination 5703 base correct known_wrong absent 80 3 2
+destination 5703 fixed correct known_wrong absent 58 7 4
+destination 5703 one correct known_wrong absent 57 4 4
+destination 5703 matched correct known_wrong absent 62 5 1
+candidate 5727 nonmatch base own 345 0 49 fit_probe_n_mean 1636 0.450719
+destination 5727 base correct known_wrong absent 37 0 0
+destination 5727 fixed correct known_wrong absent 38 6 10
+destination 5727 one correct known_wrong absent 10 2 4
+destination 5727 matched correct known_wrong absent 34 3 3
+common_means 2005-01-23 5560 5130=0.367712 5561=0.405093 5703=0.299097 5727=0.407192
+common_means 2005-01-23 5561 5130=0.433276 5560=0.392170 5703=0.355409 5727=0.454586
+common_means 2005-01-23 5703 5130=0.432821 5560=0.332609 5561=0.387232 5727=0.456542
+common_means 2005-01-23 5727 5130=0.384688 5560=0.393875 5561=0.446654 5703=0.408793
+common_means 2005-01-26 5703 5130=0.424233 5560=0.308757 5561=0.525733 5727=0.706314
+common_means 2005-01-26 5727 5130=0.276964 5560=0.534051 5561=0.565277 5703=0.706698
+common_means 2005-02-03 5560 5130=0.514699 5561=0.495213 5703=0.293886 5727=0.512996
+common_means 2005-02-03 5561 5130=0.522798 5560=0.483889 5703=0.349200 5727=0.487372
+common_means 2005-02-03 5727 5130=0.495324 5560=0.492399 5561=0.522120 5703=0.411224
+common_means 2005-02-07 5560 5130=0.393453 5561=0.381339 5703=0.378226 5727=0.435866
+common_means 2005-02-07 5727 5130=0.474010 5560=0.420843 5561=0.570429 5703=0.583515
+common_means 2005-02-17 5560 5130=0.436521 5561=0.411971 5703=0.231088 5727=0.338411
+common_means 2005-02-17 5561 5130=0.508984 5560=0.417268 5703=0.307184 5727=0.502422
+common_means 2005-02-18 5703 5130=0.283924 5560=0.084613 5561=0.214100 5727=0.337761
+common_means 2005-02-18 5727 5130=0.325122 5560=0.285475 5561=0.337819 5703=0.398262
+purge 1 clips 113
+scope policy known hits wrong withheld lost gained absent false withheld
+all base 208 60 4 144 0 0 113 11 102
+all base_one 208 60 3 145 0 0 113 11 102
+all fixed 208 27 52 129 41 8 113 42 71
+all one 208 18 33 157 45 3 113 36 77
+all matched 208 44 14 150 22 6 113 17 96
+label_5560 base 69 1 2 66 0 0 37 3 34
+label_5560 base_one 69 1 2 66 0 0 37 3 34
+label_5560 fixed 69 0 17 52 1 0 37 14 23
+label_5560 one 69 0 14 55 1 0 37 11 26
+label_5560 matched 69 0 5 64 1 0 37 6 31
+label_5561 base 38 1 2 35 0 0 17 3 14
+label_5561 base_one 38 1 1 36 0 0 17 3 14
+label_5561 fixed 38 1 13 24 1 1 17 9 8
+label_5561 one 38 1 10 27 1 1 17 8 9
+label_5561 matched 38 1 3 34 1 1 17 2 15
+label_5703 base 55 48 0 7 0 0 37 2 35
+label_5703 base_one 55 48 0 7 0 0 37 2 35
+label_5703 fixed 55 15 1 39 33 0 37 11 26
+label_5703 one 55 14 0 41 34 0 37 9 28
+label_5703 matched 55 35 0 20 13 0 37 2 35
+label_5727 base 46 10 0 36 0 0 22 3 19
+label_5727 base_one 46 10 0 36 0 0 22 3 19
+label_5727 fixed 46 11 21 14 6 7 22 8 14
+label_5727 one 46 3 9 34 9 2 22 8 14
+label_5727 matched 46 8 6 32 7 5 22 7 15
+date_2005-01-23 base 123 30 0 93 0 0 41 8 33
+date_2005-01-23 base_one 123 30 0 93 0 0 41 8 33
+date_2005-01-23 fixed 123 23 30 70 15 8 41 18 23
+date_2005-01-23 one 123 14 16 93 19 3 41 15 26
+date_2005-01-23 matched 123 18 8 97 18 6 41 12 29
+drop_2005-01-23 base 85 30 4 51 0 0 72 3 69
+drop_2005-01-23 base_one 85 30 3 52 0 0 72 3 69
+drop_2005-01-23 fixed 85 4 22 59 26 0 72 24 48
+drop_2005-01-23 one 85 4 17 64 26 0 72 21 51
+drop_2005-01-23 matched 85 26 6 53 4 0 72 5 67
+date_2005-01-26 base 9 2 0 7 0 0 9 0 9
+date_2005-01-26 base_one 9 2 0 7 0 0 9 0 9
+date_2005-01-26 fixed 9 1 1 7 1 0 9 0 9
+date_2005-01-26 one 9 1 1 7 1 0 9 0 9
+date_2005-01-26 matched 9 1 1 7 1 0 9 0 9
+drop_2005-01-26 base 199 58 4 137 0 0 104 11 93
+drop_2005-01-26 base_one 199 58 3 138 0 0 104 11 93
+drop_2005-01-26 fixed 199 26 51 122 40 8 104 42 62
+drop_2005-01-26 one 199 17 32 150 44 3 104 36 68
+drop_2005-01-26 matched 199 43 13 143 21 6 104 17 87
+date_2005-02-03 base 26 1 0 25 0 0 13 1 12
+date_2005-02-03 base_one 26 1 0 25 0 0 13 1 12
+date_2005-02-03 fixed 26 0 11 15 1 0 13 8 5
+date_2005-02-03 one 26 0 11 15 1 0 13 8 5
+date_2005-02-03 matched 26 0 1 25 1 0 13 1 12
+drop_2005-02-03 base 182 59 4 119 0 0 100 10 90
+drop_2005-02-03 base_one 182 59 3 120 0 0 100 10 90
+drop_2005-02-03 fixed 182 27 41 114 40 8 100 34 66
+drop_2005-02-03 one 182 18 22 142 44 3 100 28 72
+drop_2005-02-03 matched 182 44 13 125 21 6 100 16 84
+date_2005-02-07 base 8 1 0 7 0 0 8 0 8
+date_2005-02-07 base_one 8 1 0 7 0 0 8 0 8
+date_2005-02-07 fixed 8 0 1 7 1 0 8 1 7
+date_2005-02-07 one 8 0 1 7 1 0 8 1 7
+date_2005-02-07 matched 8 0 0 8 1 0 8 1 7
+drop_2005-02-07 base 200 59 4 137 0 0 105 11 94
+drop_2005-02-07 base_one 200 59 3 138 0 0 105 11 94
+drop_2005-02-07 fixed 200 27 51 122 40 8 105 41 64
+drop_2005-02-07 one 200 18 32 150 44 3 105 35 70
+drop_2005-02-07 matched 200 44 14 142 21 6 105 16 89
+date_2005-02-17 base 14 0 4 10 0 0 14 1 13
+date_2005-02-17 base_one 14 0 3 11 0 0 14 1 13
+date_2005-02-17 fixed 14 0 8 6 0 0 14 6 8
+date_2005-02-17 one 14 0 3 11 0 0 14 5 9
+date_2005-02-17 matched 14 0 4 10 0 0 14 1 13
+drop_2005-02-17 base 194 60 0 134 0 0 99 10 89
+drop_2005-02-17 base_one 194 60 0 134 0 0 99 10 89
+drop_2005-02-17 fixed 194 27 44 123 41 8 99 36 63
+drop_2005-02-17 one 194 18 30 146 45 3 99 31 68
+drop_2005-02-17 matched 194 44 10 140 22 6 99 16 83
+date_2005-02-18 base 28 26 0 2 0 0 28 1 27
+date_2005-02-18 base_one 28 26 0 2 0 0 28 1 27
+date_2005-02-18 fixed 28 3 1 24 23 0 28 9 19
+date_2005-02-18 one 28 3 1 24 23 0 28 7 21
+date_2005-02-18 matched 28 25 0 3 1 0 28 2 26
+drop_2005-02-18 base 180 34 4 142 0 0 85 10 75
+drop_2005-02-18 base_one 180 34 3 143 0 0 85 10 75
+drop_2005-02-18 fixed 180 24 51 105 18 8 85 33 52
+drop_2005-02-18 one 180 15 32 133 22 3 85 29 56
+drop_2005-02-18 matched 180 19 14 147 21 6 85 15 70
+omit_5560 base 39 13 2 24 0 0 37 3 34
+omit_5560 base_one 39 13 1 25 0 0 37 3 34
+omit_5560 fixed 39 11 14 14 9 7 37 14 23
+omit_5560 one 39 3 10 26 12 2 37 11 26
+omit_5560 matched 39 8 4 27 10 5 37 6 31
+omit_5561 base 51 12 2 37 0 0 17 3 14
+omit_5561 base_one 51 12 2 37 0 0 17 3 14
+omit_5561 fixed 51 8 28 15 4 0 17 9 8
+omit_5561 one 51 7 13 31 5 0 17 8 9
+omit_5561 matched 51 7 8 36 5 0 17 2 15
+omit_5703 base 41 2 0 39 0 0 37 2 35
+omit_5703 base_one 41 2 0 39 0 0 37 2 35
+omit_5703 fixed 41 1 8 32 1 0 37 11 26
+omit_5703 one 41 1 8 32 1 0 37 9 28
+omit_5703 matched 41 1 1 39 1 0 37 2 35
+omit_5727 base 77 33 0 44 0 0 22 3 19
+omit_5727 base_one 77 33 0 44 0 0 22 3 19
+omit_5727 fixed 77 7 2 68 27 1 22 8 14
+omit_5727 one 77 7 2 68 27 1 22 8 14
+omit_5727 matched 77 28 1 48 6 1 22 7 15
+passes known base_n 144 63 1 0 0
+passes known own_n 129 51 22 6 0
+passes missing base_n 102 11 0 0 0
+passes missing own_n 71 36 6 0 0
+probe count mean_spread median_spread p90_spread straddles
+probe 1284 0.325152 0.275443 0.655777 322
+candidate 5130 nonmatch base own 321 5 90 fit_probe_n_mean 1284 0.420589
+destination 5130 base correct known_wrong absent 0 1 4
+destination 5130 fixed correct known_wrong absent 0 42 37
+destination 5130 one correct known_wrong absent 0 28 31
+destination 5130 matched correct known_wrong absent 0 9 16
+candidate 5560 nonmatch base own 176 3 2 fit_probe_n_mean 980 0.313520
+destination 5560 base correct known_wrong absent 1 0 3
+destination 5560 fixed correct known_wrong absent 0 1 0
+destination 5560 one correct known_wrong absent 0 1 0
+destination 5560 matched correct known_wrong absent 0 0 0
+candidate 5561 nonmatch base own 215 3 1 fit_probe_n_mean 1012 0.357099
+destination 5561 base correct known_wrong absent 1 0 3
+destination 5561 fixed correct known_wrong absent 1 1 0
+destination 5561 one correct known_wrong absent 1 1 0
+destination 5561 matched correct known_wrong absent 1 1 0
+candidate 5703 nonmatch base own 188 3 14 fit_probe_n_mean 972 0.383585
+destination 5703 base correct known_wrong absent 48 3 0
+destination 5703 fixed correct known_wrong absent 15 6 1
+destination 5703 one correct known_wrong absent 14 3 1
+destination 5703 matched correct known_wrong absent 35 2 1
+candidate 5727 nonmatch base own 176 1 14 fit_probe_n_mean 888 0.401978
+destination 5727 base correct known_wrong absent 10 0 1
+destination 5727 fixed correct known_wrong absent 11 2 4
+destination 5727 one correct known_wrong absent 3 0 4
+destination 5727 matched correct known_wrong absent 8 2 0
+common_means 2005-01-23 5560 5130=0.390513 5561=0.282898 5703=0.280154 5727=0.427801
+common_means 2005-01-23 5561 5130=0.480867 5560=0.271390 5703=0.427733 5727=0.367434
+common_means 2005-01-23 5703 5130=0.448034 5560=0.313986 5561=0.425747 5727=0.445588
+common_means 2005-01-23 5727 5130=0.393871 5560=0.390874 5561=0.372704 5703=0.432355
+common_means 2005-01-26 5703 5130=0.429418 5560=0.263023 5561=0.366617 5727=0.431858
+common_means 2005-01-26 5727 5130=0.193931 5560=0.257145 5561=0.165186 5703=0.428669
+common_means 2005-02-03 5560 5130=0.527292 5561=0.369691 5703=0.298422 5727=0.438017
+common_means 2005-02-03 5561 5130=0.481029 5560=0.370217 5703=0.287981 5727=0.330537
+common_means 2005-02-03 5727 5130=0.492191 5560=0.432583 5561=0.423677 5703=0.372971
+common_means 2005-02-07 5560 5130=0.328682 5561=0.222345 5703=0.489744 5727=0.269450
+common_means 2005-02-07 5727 5130=0.484736 5560=0.301319 5561=0.457533 5703=0.567052
+common_means 2005-02-17 5560 5130=0.411637 5561=0.246894 5703=0.224437 5727=0.395127
+common_means 2005-02-17 5561 5130=0.466060 5560=0.249136 5703=0.440082 5727=0.440057
+common_means 2005-02-18 5703 5130=0.379573 5560=0.294416 5561=0.434215 5727=0.379975
+common_means 2005-02-18 5727 5130=0.365155 5560=0.268794 5561=0.352045 5703=0.441914

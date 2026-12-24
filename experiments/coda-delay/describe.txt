@@ -1,0 +1,28 @@
+kinds     [340, 412, 316, 440]  ok
+ci        2801  ok
+both      1145  ok
+r_both    0.2277  ok
+S         623  ok
+r_S       0.25252  ok
+clusters  [400, 223]  ok
+r1        0.93764  ok
+rho1      0.91732  ok
+late      354  ok
+lengths   [381, 283, 218, 170]  ok
+var       0.825  ok
+future    1145  ok
+largest gap in cluster 1 1.2733  smallest in cluster 0 1.0748  S' rows 632
+
+error in cluster 1, least squares, shuffled folds; printed transformer .128 .115 .067 .058 .145
+  length 2  rows 381  CI alone 0.0934  all gaps 0.0934  CI minus a constant 0.0923  spread of CB 0.753
+  length 3  rows 283  CI alone 0.0911  all gaps 0.0924  CI minus a constant 0.0903  spread of CB 0.703
+  length 4  rows 218  CI alone 0.0908  all gaps 0.0953  CI minus a constant 0.0900  spread of CB 0.690
+  length 5  rows 170  CI alone 0.1020  all gaps 0.1044  CI minus a constant 0.0998  spread of CB 0.688
+  length 6  rows 130  CI alone 0.1087  all gaps 0.1213  CI minus a constant 0.1052  spread of CB 0.660
+  fixed rows of length 5+: 170  inputs 1..4 gaps: [np.float64(0.102), np.float64(0.1026), np.float64(0.1032), np.float64(0.1044)]
+
+forecast of CB, 454 rows, mean absolute error (s), rows and dates equal
+  median of other dates          1.072  1.087  (454)
+  A's previous gap - .5          0.992  0.957  (454)
+  B's own beat                   0.705  0.627  (454)
+  A's next gap - .5 (hindsight)  0.874  0.846  (347)

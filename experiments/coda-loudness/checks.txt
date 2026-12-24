@@ -1,0 +1,7 @@
+as planned, 299 moves: 132 codas, 375 listeners; signed +0.28 (-0.34 to +0.89) p 0.36; size +0.14 (-0.31 to +0.60) p 0.40
+   encounters counted equally: [0.09, -0.01]
+   clicks found 0.6 ms beside the listener: 29% of those due
+5 s after: 132 codas, 375 listeners; signed +0.13 (-0.56 to +0.83) p 0.68; size +0.06 (-0.40 to +0.52) p 0.76
+30 s after: 132 codas, 375 listeners; signed +0.02 (-0.58 to +0.61) p 0.93; size +0.27 (-0.11 to +0.65) p 0.10
+30 s without a coda before: 99 codas, 287 listeners; signed +0.07 (-0.63 to +0.76) p 0.83; size -0.10 (-0.56 to +0.35) p 0.57
+listener at least 3 ms (about 7 degrees) away: 118 codas, 299 listeners; signed +0.25 (-0.46 to +0.95) p 0.51; size +0.11 (-0.39 to +0.61) p 0.56

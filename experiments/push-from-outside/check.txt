@@ -1,0 +1,67 @@
+A. PLANNED TEST
+left out: {'2019_10': 45, '2021_11': 0, '2021_05': 26}
+seconds learned from 17763, natural slope 0.4200
+planned: pings 191, burst +0.338 (t +2.92), promised +0.1419, came +0.0708, share +0.499 (-3.34 to +1.94): undecided
+   2019_01: burst +0.776, promised +0.326, came +0.614
+   2019_07: burst +0.343, promised +0.144, came +0.020
+   2019_08: burst +0.076, promised +0.032, came -0.077
+   2021_08: burst +0.722, promised +0.303, came +0.279
+   2021_09: burst +0.123, promised +0.052, came +0.068
+   2021_10: burst +0.622, promised +0.261, came -0.242
+   2021_12: burst +0.096, promised +0.040, came +0.031
+   2021_13: burst -0.055, promised -0.023, came -0.127
+no sound, same schedule: pings 192, burst +0.040 (t +0.62), promised +0.0169, came +0.1241, no push (t +0.62, 2.365 needed)
+B. ONE GROUP LEFT OUT
+   without 2019_01: pings 167, burst +0.275 (t +2.45), promised +0.1156, came -0.0068, share -0.059 (-5.00 to +1.99): undecided
+   without 2019_07: pings 168, burst +0.337 (t +2.53), promised +0.1416, came +0.0780, share +0.551 (-5.00 to +2.71): undecided
+   without 2019_08: pings 167, burst +0.375 (t +2.97), promised +0.1576, came +0.0919, share +0.583 (-3.29 to +2.25): undecided
+   without 2021_08: pings 167, burst +0.283 (t +2.41), promised +0.1188, came +0.0410, no push (t +2.41, 2.447 needed)
+   without 2021_09: pings 167, burst +0.368 (t +2.86), promised +0.1547, came +0.0712, share +0.460 (-5.00 to +1.99): undecided
+   without 2021_10: pings 167, burst +0.297 (t +2.38), promised +0.1248, came +0.1155, no push (t +2.38, 2.447 needed)
+   without 2021_12: pings 167, burst +0.372 (t +2.92), promised +0.1563, came +0.0764, share +0.489 (-4.41 to +2.03): undecided
+   without 2021_13: pings 167, burst +0.394 (t +3.38), promised +0.1654, came +0.0990, share +0.599 (-2.03 to +2.09): undecided
+C. FIRST PING AGAINST THE REST
+first ping: pings 8, burst +2.229 (t +4.96), promised +0.9362, came +0.7847, share +0.838 (-0.37 to +1.88): undecided
+pings 2-24: pings 183, burst +0.255 (t +2.35), promised +0.1070, came +0.0396, no push (t +2.35, 2.365 needed)
+first ping without 2019_01: pings 7, burst +2.069 (t +4.27), promised +0.8688, came +0.3552, share +0.409 (+0.09 to +0.79): part
+   pings 2-6: burst +0.380 (t +2.72)
+   pings 7-12: burst +0.167 (t +1.31)
+   pings 13-18: burst +0.336 (t +2.25)
+   pings 19-24: burst +0.146 (t +0.62)
+   8 groups: came +0.78, after natural bursts as large +0.95 (95% +0.17 to +1.87), sets as low 0.361
+   7 groups: came +0.36, after natural bursts as large +0.89 (95% +0.11 to +1.86), sets as low 0.102
+D. CLOCK: start of each trial in Southall et al. 2024, Table 1, doi:10.1098/rsos.240650, against second 600 here
+   table minus file, seconds: {'2019_01': 0, '2019_07': 0, '2019_08': 0, '2021_08': 0, '2021_09': 0, '2021_10': -3, '2021_12': 0, '2021_13': 0}
+   schedule moved to the table: pings 191, burst +0.325 (t +2.91), promised +0.1365, came +0.0826, share +0.605 (-3.53 to +1.70): undecided
+   2021_10, whistles in seconds 595-612: [28, 18, 14, 13, 10, 11, 25, 33, 41, 35, 31, 27, 21, 22, 25, 28, 30, 8]
+E. RECORDER CHANGES inside the trial (second: from > to)
+   2019_01: 840: 1>3
+   2019_07: 780: 3>1
+   2019_08: 900: 2>3
+   2021_08: 1020: 2>3
+   2021_09: none
+   2021_10: 660: 1>2, 1020: 2>3
+   2021_12: none
+   2021_13: 1080: 2>3
+F. FIRST SECONDS AFTER THE FIRST PING, mean over groups, SD units above the five seconds before
+   0:+0.34(4/8) 1:+2.19(7/8) 2:+4.09(8/8) 3:+2.48(6/8) 4:+1.90(7/8) 5:+2.11(7/8) 6:+2.32(7/8) 7:+2.03(8/8)
+G. IS THE PING ITSELF COUNTED? Second 0 of each ping, whistles per second against the five seconds before
+   2019_01: before 5.67, 0:7.29 1:8.42 2:11.38 3:10.08 4:9.12 | second 0 louder in 17 of 24
+   2019_07: before 1.83, 0:3.13 1:2.96 2:5.43 3:5.87 4:4.00 | second 0 louder in 18 of 23
+   2019_08: before 0.88, 0:1.00 1:2.08 2:4.29 3:2.83 4:1.38 | second 0 louder in 5 of 24
+   2021_08: before 15.44, 0:15.96 1:18.21 2:21.54 3:20.96 4:18.62 | second 0 louder in 14 of 24
+   2021_09: before 2.08, 0:4.58 1:1.92 2:2.29 3:1.71 4:1.54 | second 0 louder in 21 of 24
+   2021_10: before 15.24, 0:13.88 1:21.25 2:26.00 3:22.42 4:21.62 | second 0 louder in 7 of 24
+   2021_12: before 4.34, 0:4.17 1:4.71 2:4.08 3:3.79 4:4.25 | second 0 louder in 8 of 24
+   2021_13: before 0.23, 0:0.38 1:0.08 2:0.17 3:0.17 4:0.29 | second 0 louder in 4 of 24
+   2019_02 (no sound): before 4.32, 0:4.96 1:5.21 2:6.04 3:5.21 4:4.46 | second 0 louder in 13 of 24
+   2019_04 (no sound): before 0.13, 0:0.17 1:0.08 2:0.42 3:0.12 4:0.08 | second 0 louder in 4 of 24
+   2019_06 (no sound): before 0.01, 0:0.00 1:0.04 2:0.00 3:0.04 4:0.04 | second 0 louder in 0 of 24
+   2019_09 (no sound): before 6.72, 0:6.58 1:8.83 2:8.50 3:9.08 4:8.46 | second 0 louder in 10 of 24
+   2021_01 (no sound): before 5.71, 0:6.83 1:5.08 2:5.29 3:4.04 4:5.54 | second 0 louder in 10 of 24
+   2021_02 (no sound): before 5.01, 0:5.42 1:4.79 2:5.21 3:4.17 4:4.62 | second 0 louder in 13 of 24
+   2021_03 (no sound): before 0.56, 0:0.79 1:0.75 2:0.29 3:0.54 4:0.54 | second 0 louder in 7 of 24
+   2021_04 (no sound): before 5.48, 0:5.00 1:5.54 2:4.62 3:5.54 4:5.46 | second 0 louder in 9 of 24
+   all 8, seconds 0, 1, 2 above the five before, SD: +0.34 +0.32 +0.73
+   without 2021_09, seconds 0, 1, 2 above the five before, SD: +0.10 +0.39 +0.81
+   2021_09, second 0 of pings 1 to 24: [7, 7, 6, 7, 5, 5, 4, 3, 1, 3, 3, 4, 4, 2, 0, 5, 9, 4, 5, 9, 4, 5, 5, 3]

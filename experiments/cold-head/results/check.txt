@@ -1,0 +1,27 @@
+sw061b: codas 292, exchanges 17, depth -1.03% per 100 m, after a deep dive +0.34% (spread 0.27), up +0.43%
+sw085a: codas 156, exchanges 10, depth +0.27% per 100 m, after a deep dive -0.16% (spread 0.18), up +0.57%
+sw090b: codas 26, exchanges 2, depth +0.60% per 100 m, after a deep dive +2.64% (spread 1.18), up -0.29%
+sw091b: codas 36, exchanges 4, depth +0.70% per 100 m, after a deep dive -0.49% (spread 1.73), up +0.46%
+sw106a: codas 33, exchanges 5, depth -0.41% per 100 m, after a deep dive -0.24% (spread 0.84), up +0.60%
+depth, per 100 m     dates 5: +0.03% (-0.88 to +0.94), below zero on 2
+after a deep dive    dates 5: +0.42% (-1.17 to +2.00), below zero on 3
+going up at 1 m/s    dates 5: +0.36% (-0.10 to +0.81), below zero on 1
+ranks inside the tag
+  sw061b: IPI and depth, rested -0.63 (n 193); IPI and minutes since the dive +0.24 (n 151)
+  sw078a: IPI and depth, rested +0.13 (n 70); 
+  sw085a: IPI and depth, rested +0.13 (n 172); IPI and minutes since the dive -0.14 (n 13)
+  sw090a: IPI and depth, rested -0.03 (n 52); IPI and minutes since the dive +0.14 (n 66)
+  sw090b: IPI and depth, rested +0.23 (n 13); IPI and minutes since the dive +0.39 (n 13)
+  sw091a: IPI and minutes since the dive +0.31 (n 20)
+  sw091b: IPI and depth, rested +0.50 (n 14); IPI and minutes since the dive -0.06 (n 22)
+  sw097a: IPI and depth, rested -0.05 (n 15); 
+  sw100a: IPI and minutes since the dive +0.13 (n 25)
+  sw100b: IPI and depth, rested -0.22 (n 29); 
+  sw103a: IPI and minutes since the dive +0.42 (n 15)
+  sw106a: IPI and depth, rested -0.60 (n 22); IPI and minutes since the dive +0.13 (n 25)
+  sw106b: IPI and minutes since the dive -0.13 (n 25)
+  sw114b: IPI and minutes since the dive +0.08 (n 26)
+  sw119a: IPI and depth, rested -0.54 (n 59); 
+  sw119b: IPI and depth, rested -0.05 (n 54); 
+  sw133a: IPI and minutes since the dive -0.54 (n 15)
+  sw134a: IPI and minutes since the dive +0.43 (n 17)

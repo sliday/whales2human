@@ -1,0 +1,29 @@
+status type query trials
+lost_name 1+1+3 known 174
+lost_name 1+1+3 missing 81
+noise 5-NOISE known 61
+noise 5-NOISE missing 31
+noise 6-NOISE known 1
+noise 6-NOISE missing 1
+ok 5R1 known 29
+ok 5R2 known 23
+ok 5R2 missing 1
+ok 6i known 22
+ok 7i known 44
+ok 7i missing 22
+ok 8i known 18
+ok 8i missing 10
+ok 9i known 12
+ok 9i missing 4
+unseen 10i known 6
+unseen 10i missing 2
+unseen 5R1 missing 13
+unseen 5R2 known 1
+unseen 5R2 missing 11
+unseen 6i missing 12
+unseen 9i known 2
+unseen 9i missing 2
+lost_name 81 174
+noise 32 62
+ok 37 148
+unseen 40 9

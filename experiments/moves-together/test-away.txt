@@ -1,0 +1,3 @@
+1024 recordings with a whale, 593 with two or more
+turn      second whale [0.2, 1.5], planted 0.00: mean -0.028, sd 0.072, 95% below +0.081, interval above 0 in 2% of 100 runs
+vertical  second whale [0.2, 1.5], planted 0.00: mean +0.242, sd 0.040, 95% below +0.306, interval above 0 in 98% of 100 runs

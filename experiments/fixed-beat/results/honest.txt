@@ -1,0 +1,24 @@
+whales at rest
+sw15_078a: 153 and 154 beats, gaps 4.6 and 6.1 s | later part alike r +0.93 (random moments -0.09) | exponent +0.03 (95% +0.00 to +0.03) | planted .5 and 1 read as +0.52 and +1.04
+sw14_114a: 68 and 70 beats, gaps 3.2 and 4.8 s | later part alike r +0.72 (random moments -0.01) | exponent +0.02 (95% -0.02 to +0.09) | planted .5 and 1 read as +0.53 and +0.90
+sw15_078b: 138 and 139 beats, gaps 4.4 and 6.5 s | later part alike r +0.99 (random moments +0.03) | exponent +0.00 (95% +0.00 to +0.00) | planted .5 and 1 read as +0.50 and +0.96
+sw15_085a: 167 and 164 beats, gaps 4.0 and 5.1 s | later part alike r +0.93 (random moments -0.01) | exponent +0.00 (95% -0.05 to +0.04) | planted .5 and 1 read as +0.51 and +1.04
+sw15_090a: 327 and 325 beats, gaps 3.4 and 4.9 s | later part alike r +0.90 (random moments -0.17) | exponent +0.00 (95% -0.03 to +0.03) | planted .5 and 1 read as +0.51 and +1.01
+sw15_090b: 253 and 249 beats, gaps 3.9 and 6.2 s | later part alike r +0.26 (random moments +0.12) | exponent -0.11 (95% -0.41 to +0.49) | planted .5 and 1 read as +0.43 and +0.78
+sw15_100a: 523 and 516 beats, gaps 3.5 and 4.4 s | later part alike r +0.99 (random moments +0.11) | exponent +0.00 (95% +0.00 to +0.04) | planted .5 and 1 read as +0.49 and +1.01
+sw15_100b: 291 and 290 beats, gaps 3.5 and 5.5 s | later part alike r +0.58 (random moments +0.00) | exponent -0.12 (95% -0.23 to +0.01) | planted .5 and 1 read as +0.41 and +0.82
+tags that float up without a whale
+sw14_106a: 20 and 20 beats, gaps 6.9 and 11.4 s | later part alike r +0.60 (random moments +0.30) | exponent +0.11 (95% -0.02 to +0.35) | planted .5 and 1 read as +0.62 and -0.57
+sw14_106b: 95 and 91 beats, gaps 4.2 and 7.1 s | later part alike r +0.92 (random moments -0.05) | exponent +0.02 (95% -0.09 to +0.09) | planted .5 and 1 read as +0.52 and +0.71
+sw14_114b: 53 and 52 beats, gaps 8.2 and 13.8 s | later part alike r +0.88 (random moments -0.34) | exponent +0.02 (95% -0.04 to +0.09) | planted .5 and 1 read as +0.50 and -0.45
+sw14_119a: 88 and 87 beats, gaps 3.2 and 5.3 s | later part alike r +0.96 (random moments -0.29) | exponent +0.04 (95% +0.02 to +0.09) | planted .5 and 1 read as +0.53 and -0.40
+sw14_119b: 86 and 88 beats, gaps 3.5 and 6.0 s | later part alike r +0.96 (random moments +0.05) | exponent +0.02 (95% -0.06 to +0.05) | planted .5 and 1 read as +0.50 and +0.67
+sw15_078a: 123 and 125 beats, gaps 3.9 and 6.7 s | later part alike r +0.99 (random moments -0.24) | exponent +0.00 (95% -0.03 to +0.03) | planted .5 and 1 read as +0.49 and -0.47
+sw15_090b: 83 and 85 beats, gaps 3.0 and 4.7 s | later part alike r +0.96 (random moments -0.35) | exponent +0.02 (95% -0.03 to +0.09) | planted .5 and 1 read as +0.52 and +0.77
+sw15_090c: 82 and 82 beats, gaps 4.4 and 7.3 s | later part alike r +0.96 (random moments +0.13) | exponent +0.02 (95% -0.03 to +0.05) | planted .5 and 1 read as +0.52 and +0.72
+sw15_091a: 70 and 71 beats, gaps 5.6 and 8.7 s | later part alike r +0.88 (random moments -0.61) | exponent -0.05 (95% -0.11 to +0.04) | planted .5 and 1 read as +0.50 and +0.82
+sw15_091b: 113 and 116 beats, gaps 3.3 and 5.5 s | later part alike r +0.97 (random moments +0.25) | exponent -0.02 (95% -0.04 to +0.04) | planted .5 and 1 read as +0.49 and +0.70
+sw15_097a: 107 and 107 beats, gaps 2.6 and 4.5 s | later part alike r +0.88 (random moments -0.68) | exponent +0.03 (95% -0.04 to +0.10) | planted .5 and 1 read as +0.54 and +0.64
+sw15_100b: 134 and 133 beats, gaps 2.8 and 4.8 s | later part alike r +0.95 (random moments +0.37) | exponent +0.04 (95% -0.02 to +0.09) | planted .5 and 1 read as +0.52 and -0.57
+sw16_133a: 50 and 49 beats, gaps 5.4 and 9.4 s | later part alike r +0.95 (random moments +0.16) | exponent +0.00 (95% -0.05 to +0.09) | planted .5 and 1 read as +0.50 and +0.65
+bare tags: later part alike r +0.95 in the median, from +0.60 to +0.99

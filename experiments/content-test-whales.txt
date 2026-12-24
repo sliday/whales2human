@@ -1,0 +1,24 @@
+S19A pairs 897 p 0.2220 statistic 28.2 | not decisive: {'pearson': 0.0445, 'no copy': 0.228, 'no habit': 0.3055, 'frequent': 0.153, 'half': 0.0525, 'same': 0.0185, 'one axis': 0.05, 'across dates': 0.0705, 'held-out bits': 0.0115}
+S19A without its largest date pairs 518 p 0.7760 statistic 19.9 | not decisive: {'pearson': 0.2485, 'no copy': 0.6675, 'no habit': 0.6775, 'frequent': 0.2585, 'half': 0.105, 'same': 0.078, 'one axis': 0.503, 'across dates': 0.03, 'held-out bits': 0.0285}
+   heard 5R2, next 5R2: 14 times, +4.1
+   heard 6i, next other: 5 times, +2.4
+   heard other, next 6i: 4 times, +1.8
+   heard 10i, next other: 4 times, +1.8
+   heard other, next 8R: 2 times, +1.6
+   heard 10i, next 10i: 4 times, +1.5
+   heard other, next 5R2: 0 times, -1.5
+   heard 5R3, next 3D: 0 times, -1.4
+   heard 5R3, next 4R2: 8 times, +1.4
+   heard 8R, next 6i: 0 times, -1.1
+S04 pairs 157 p 0.1135 statistic 20.9 | not decisive: {'pearson': 0.0525, 'no copy': 0.048, 'no habit': 0.0615, 'frequent': 0.193, 'half': 0.1165, 'same': 0.3215, 'one axis': 0.1555, 'across dates': 0.23, 'held-out bits': 0.8185}
+S04 without its largest date pairs 50 p 0.6115 statistic 3.6 | not decisive: {'pearson': 0.3765, 'no copy': 0.375, 'no habit': 0.3495, 'frequent': 0.594, 'half': 0.4735, 'same': 0.792, 'one axis': 0.338, 'across dates': 1.0, 'held-out bits': 1.0}
+   heard 6R, next 8D: 1 times, +2.2
+   heard 6i, next 5R2: 7 times, +1.9
+   heard 4R2, next 8D: 0 times, -1.7
+   heard 7D1, next 7D1: 4 times, -1.5
+   heard 5R2, next 6i: 7 times, +1.5
+   heard 4R2, next 6R: 3 times, +1.4
+   heard other, next 6i: 1 times, -1.4
+   heard 6R, next 6R: 0 times, -1.1
+   heard other, next 5R2: 3 times, +1.1
+   heard 5R2, next other: 1 times, -1.1

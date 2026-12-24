@@ -1,0 +1,20 @@
+all dates rows positive matched-days matched-rows movable
+80 4479 1623 72 4060 3880
+matched losses 0.0921085 0.0900397 0.0890283
+relative gain percent 2.246
+omit 2005 0.0022111
+omit 2007 0.0003298
+omit 2008 0.0005636
+omit 2009 -0.0003092
+omit 2010 -0.0026091
+omit 2011 0.0002858
+plain dates rows positive matched-days matched-rows movable
+80 4463 1623 72 4044 3864
+matched losses 0.0937028 0.0914811 0.0905068
+relative gain percent 2.371
+omit 2005 0.0024155
+omit 2007 0.000446
+omit 2008 0.0006769
+omit 2009 -0.0002081
+omit 2010 -0.0026325
+omit 2011 0.0004028

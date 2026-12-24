@@ -1,0 +1,14 @@
+pairs 10, days 8, hunts 61: sw14_119a/b 6, sw15_061b/c 5, sw15_078a/b 4, sw15_078a/c 7, sw15_078c/d 8, sw15_090a/b 6, sw15_091a/b 7, sw18_140a/b 8, sw21_215a/b 6, sw02_254a/c 4
+THE VOTE, hunts that share five minutes, pace of the whole hunt: r +0.35, one-sided p 0.0294, strangers +0.06 with 95% below +0.31; 10 pairs, 8 days, 61 hunts
+    pair by pair: sw14_119a/b -0.28 (6), sw15_061b/c +0.36 (5), sw15_078a/b -0.43 (4), sw15_078a/c +0.76 (7), sw15_078c/d +0.92 (8), sw15_090a/b -0.17 (6), sw15_091a/b +0.93 (7), sw18_140a/b +0.03 (8), sw21_215a/b +0.07 (6), sw02_254a/c +0.91 (4)
+Beside it, no decision
+    without sw02_254: r +0.31, one-sided p 0.0592, strangers +0.06 with 95% below +0.33; 9 pairs, 7 days, 57 hunts
+    without sw14_119: r +0.42, one-sided p 0.0142, strangers +0.06 with 95% below +0.33; 9 pairs, 7 days, 55 hunts
+    without sw15_061: r +0.35, one-sided p 0.0404, strangers +0.06 with 95% below +0.33; 9 pairs, 7 days, 56 hunts
+    without sw15_078: r +0.23, one-sided p 0.1432, strangers +0.04 with 95% below +0.33; 7 pairs, 7 days, 42 hunts
+    without sw15_090: r +0.41, one-sided p 0.0206, strangers +0.07 with 95% below +0.34; 9 pairs, 7 days, 55 hunts
+    without sw15_091: r +0.27, one-sided p 0.1356, strangers +0.08 with 95% below +0.36; 9 pairs, 7 days, 54 hunts
+    without sw18_140: r +0.40, one-sided p 0.0198, strangers +0.06 with 95% below +0.34; 9 pairs, 7 days, 53 hunts
+    without sw21_215: r +0.38, one-sided p 0.0238, strangers +0.06 with 95% below +0.33; 9 pairs, 7 days, 55 hunts
+    ten minutes shared, pace of the shared part, as in same_hunt.py: r +0.50, one-sided p 0.0068, strangers +0.06 with 95% below +0.36; 8 pairs, 7 days, 46 hunts
+    one hunt apart: r +0.15

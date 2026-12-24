@@ -1,0 +1,37 @@
+left out, fewer than 100 detections before: ['2019_10', '2021_11', '2021_05']
+forecast learned on 17763 seconds without sonar, slope of the later level on the burst 0.420
+PLANNED: groups 8, pings 191, burst +0.338 SD (t +2.92), promised +0.142, came +0.071 (t +0.75), share +0.50 (-3.34 to +1.94): undecided
+   2019_01: pings 24, burst +0.776, promised +0.326, came +0.614, SD 3.78 whistles/s
+   2019_07: pings 23, burst +0.343, promised +0.144, came +0.020, SD 4.06 whistles/s
+   2019_08: pings 24, burst +0.076, promised +0.032, came -0.077, SD 5.14 whistles/s
+   2021_08: pings 24, burst +0.722, promised +0.303, came +0.279, SD 6.50 whistles/s
+   2021_09: pings 24, burst +0.123, promised +0.052, came +0.068, SD 1.24 whistles/s
+   2021_10: pings 24, burst +0.622, promised +0.261, came -0.242, SD 5.89 whistles/s
+   2021_12: pings 24, burst +0.096, promised +0.040, came +0.031, SD 2.53 whistles/s
+   2021_13: pings 24, burst -0.055, promised -0.023, came -0.127, SD 1.16 whistles/s
+without 2019_01: groups 7, pings 167, burst +0.275 SD (t +2.45), promised +0.116, came -0.007 (t -0.11), share -0.06 (-5.00 to +1.99): undecided
+without 2019_07: groups 7, pings 168, burst +0.337 SD (t +2.53), promised +0.142, came +0.078 (t +0.72), share +0.55 (-5.00 to +2.71): undecided
+without 2019_08: groups 7, pings 167, burst +0.375 SD (t +2.97), promised +0.158, came +0.092 (t +0.86), share +0.58 (-3.29 to +2.25): undecided
+without 2021_08: groups 7, pings 167, burst +0.283 SD (t +2.41), promised +0.119, came +0.041 (t +0.39), share +nan (+nan to +nan): undecided: no push
+without 2021_09: groups 7, pings 167, burst +0.368 SD (t +2.86), promised +0.155, came +0.071 (t +0.65), share +0.46 (-5.00 to +1.99): undecided
+without 2021_10: groups 7, pings 167, burst +0.297 SD (t +2.38), promised +0.125, came +0.115 (t +1.20), share +nan (+nan to +nan): undecided: no push
+without 2021_12: groups 7, pings 167, burst +0.372 SD (t +2.92), promised +0.156, came +0.076 (t +0.70), share +0.49 (-4.41 to +2.03): undecided
+without 2021_13: groups 7, pings 167, burst +0.394 SD (t +3.38), promised +0.165, came +0.099 (t +0.95), share +0.60 (-2.03 to +2.09): undecided
+first ping only: groups 8, pings 8, burst +2.229 SD (t +4.96), promised +0.936, came +0.785 (t +1.77), share +0.84 (-0.37 to +1.88): undecided
+pings 2 to 24: groups 8, pings 183, burst +0.255 SD (t +2.35), promised +0.107, came +0.040 (t +0.48), share +nan (+nan to +nan): undecided: no push
+burst (0, 6), later (7, 14): groups 8, pings 191, burst +0.396 SD (t +3.57), promised +0.198, came +0.071 (t +0.75), share +0.36 (-1.61 to +1.26): undecided
+burst (3, 6), later (10, 17): groups 8, pings 191, burst +0.337 SD (t +2.92), promised +0.119, came +0.026 (t +0.28), share +0.22 (-4.92 to +1.92): undecided
+burst (3, 6), later (7, 10): groups 8, pings 191, burst +0.338 SD (t +2.94), promised +0.160, came +0.143 (t +1.48), share +0.89 (-1.41 to +2.49): undecided
+burst (2, 5), later (6, 13): groups 8, pings 191, burst +0.469 SD (t +3.15), promised +0.192, came +0.099 (t +1.02), share +0.52 (-1.45 to +1.83): undecided
+experiments with no sound, same schedule: groups 8, pings 192, burst +0.040 SD (t +0.62), promised +0.017, came +0.124 (t +1.57), share +nan (+nan to +nan): undecided: no push
+mirror, schedule moved 12 s earlier: groups 8, pings 191, burst -0.075 SD (t -1.44), promised -0.032, came +0.123 (t +1.08), share +nan (+nan to +nan): undecided: no push
+mirror, schedule moved 12 s later: groups 8, pings 183, burst -0.079 SD (t -1.73), promised -0.033, came -0.001 (t -0.01), share +nan (+nan to +nan): undecided: no push
+burst at every shift of the schedule, 0 is the true one:
+   [ 0.359  0.284  0.194  0.068 -0.011 -0.105 -0.14  -0.165 -0.185 -0.151
+ -0.11  -0.102 -0.079 -0.081 -0.092 -0.026 -0.027 -0.053 -0.03   0.021
+  0.085  0.289  0.388  0.374  0.372] rank of the true one 4
+second by second, level minus the five seconds before the ping, SD units, t over groups:
+   first second clearly above the level before the ping: sonar none
+   sonar 0:+0.34(+1.3) 1:+0.32(+2.3) 2:+0.73(+2.9) 3:+0.50(+2.2) 4:+0.34(+1.9) 5:+0.25(+2.6) 6:+0.20(+1.6) 7:+0.31(+2.5) 8:+0.06(+0.5) 9:+0.01(+0.1) 10:+0.11(+1.1) 11:+0.07(+0.4) 12:-0.06(-0.5) 13:-0.07(-0.7) 14:-0.03(-0.3) 15:+0.07(+0.6) 16:+0.02(+0.2) 17:-0.08(-1.1) 18:+0.00(+0.0) 19:-0.02(-0.2) 20:-0.06(-0.6) 21:+0.14(+2.4) 22:+0.00(+0.1) 23:-0.12(-1.9) 24:+0.01(+0.2)
+   first second clearly above the level before the ping: no sound none
+   no sound 0:+0.10(+1.3) 1:+0.03(+0.4) 2:+0.05(+0.7) 3:-0.07(-0.5) 4:+0.02(+0.3) 5:+0.02(+0.3) 6:-0.08(-0.7) 7:+0.07(+0.7) 8:+0.12(+1.0) 9:-0.03(-0.2) 10:+0.06(+0.3) 11:-0.04(-0.3) 12:-0.04(-1.4) 13:+0.02(+0.3) 14:+0.03(+0.2) 15:+0.01(+0.1) 16:+0.19(+2.5) 17:+0.13(+1.4) 18:+0.04(+0.4) 19:+0.07(+0.5) 20:+0.07(+0.9) 21:+0.05(+0.5) 22:-0.04(-1.2) 23:-0.08(-1.0) 24:+0.12(+2.3)

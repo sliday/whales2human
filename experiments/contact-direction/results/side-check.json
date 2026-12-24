@@ -1,0 +1,186 @@
+{
+  "bounds": {
+    "chunk": {
+      "best_gain_by_number_changed": [
+        -40.72082357094584,
+        -19.367570546421177,
+        -19.367570546421177,
+        -22.152890202885686
+      ],
+      "better_than_both": 0,
+      "fewest": null,
+      "vectors": 8
+    },
+    "row": {
+      "best_gain_by_number_changed": [
+        -40.72082357094584,
+        -20.590537703234048,
+        -6.088984132941732,
+        0.7627153212905853,
+        1.8122588341605876,
+        1.8122588341605876,
+        1.8122588341605876,
+        0.0,
+        -22.152890202885686
+      ],
+      "better_than_both": 8,
+      "fewest": 3,
+      "vectors": 256
+    },
+    "step": {
+      "active_fraction": 0.625,
+      "all_positive_lose": true,
+      "linear": -5.019164714189166,
+      "no_wrap": true
+    }
+  },
+  "fixed": {
+    "chunks": {
+      "124": {
+        "other": {
+          "measured": 21,
+          "pass": 4
+        },
+        "wearer": {
+          "measured": 29,
+          "pass": 8
+        }
+      },
+      "3872": {
+        "other": {
+          "measured": 17,
+          "pass": 7
+        },
+        "wearer": {
+          "measured": 23,
+          "pass": 1
+        }
+      },
+      "7071": {
+        "other": {
+          "measured": 7,
+          "pass": 1
+        },
+        "wearer": {
+          "measured": 5,
+          "pass": 0
+        }
+      },
+      "7223": {
+        "other": {
+          "measured": 9,
+          "pass": 0
+        },
+        "wearer": {
+          "measured": 5,
+          "pass": 0
+        }
+      }
+    },
+    "higher_pass_rate": {
+      "other": 2,
+      "tie": 1,
+      "wearer": 1
+    },
+    "total": {
+      "other": {
+        "cone": 35,
+        "few_clean": 3,
+        "few_marks": 3,
+        "measured": 54,
+        "motion": 44,
+        "near_wearer": 1,
+        "ok": 12,
+        "physical": 6,
+        "starts": 110,
+        "unstable": 6
+      },
+      "wearer": {
+        "cone": 53,
+        "few_clean": 2,
+        "few_marks": 1,
+        "measured": 62,
+        "motion": 43,
+        "ok": 9,
+        "starts": 108
+      }
+    }
+  },
+  "omit_chunk": {
+    "chunks": {
+      "124": {
+        "other": {
+          "measured": 21,
+          "pass": 5
+        },
+        "wearer": {
+          "measured": 29,
+          "pass": 9
+        }
+      },
+      "3872": {
+        "other": {
+          "measured": 17,
+          "pass": 9
+        },
+        "wearer": {
+          "measured": 23,
+          "pass": 1
+        }
+      },
+      "7071": {
+        "other": {
+          "measured": 7,
+          "pass": 0
+        },
+        "wearer": {
+          "measured": 5,
+          "pass": 0
+        }
+      },
+      "7223": {
+        "other": {
+          "measured": 9,
+          "pass": 0
+        },
+        "wearer": {
+          "measured": 5,
+          "pass": 0
+        }
+      }
+    },
+    "higher_pass_rate": {
+      "other": 1,
+      "tie": 2,
+      "wearer": 1
+    },
+    "total": {
+      "other": {
+        "cone": 36,
+        "few_clean": 3,
+        "few_marks": 3,
+        "measured": 54,
+        "motion": 44,
+        "near_wearer": 1,
+        "ok": 14,
+        "physical": 3,
+        "starts": 110,
+        "unstable": 6
+      },
+      "wearer": {
+        "cone": 52,
+        "few_clean": 2,
+        "few_marks": 1,
+        "measured": 62,
+        "motion": 43,
+        "ok": 10,
+        "starts": 108
+      }
+    }
+  },
+  "retained": {
+    "reversed": 0,
+    "same": 7,
+    "uncertain": 1
+  }
+}

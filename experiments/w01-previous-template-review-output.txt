@@ -1,0 +1,43 @@
+== 1. Which codas carry the average (post hoc)
+  Split A: gain +0.11355 (sum of date-weighted coda shares)
+    1987-03-09 S02 line 6: 12 clicks, previous 6 clicks, 1 codas on date, template features all zero; coda gain +2.42 bits, share +0.0433
+    2007-03-31 S02 line 23688: 21 clicks, previous 21 clicks, 2 codas on date, rhythm-matched at some click; coda gain +4.58 bits, share +0.0409
+    1989-05-03 S02 line 109: 12 clicks, previous 12 clicks, 3 codas on date, rhythm-matched at some click; coda gain +5.79 bits, share +0.0345
+    1989-05-03 S02 line 108: 12 clicks, previous 12 clicks, 3 codas on date, rhythm-matched at some click; coda gain +5.67 bits, share +0.0338
+    2014-05-16 S02 line 19324: 13 clicks, previous 13 clicks, 6 codas on date, rhythm-matched at some click; coda gain +3.70 bits, share +0.0110
+    largest 1 set to zero: +0.07027; dropped (date means re-taken, 55 dates): +0.07154
+    largest 2 set to zero: +0.02936; dropped (date means re-taken, 55 dates): +0.03195
+    largest 3 set to zero: -0.00512; dropped (date means re-taken, 55 dates): +0.01716
+    largest 4 set to zero: -0.03889; dropped (date means re-taken, 55 dates): -0.02507
+    largest 5 set to zero: -0.04990; dropped (date means re-taken, 55 dates): -0.03609
+    codas with a positive share: 152 of 354; the largest 3 already sum past the total
+  Split B: gain +0.14282 (sum of date-weighted coda shares)
+    2007-03-31 S02 line 23688: 21 clicks, previous 21 clicks, 2 codas on date, rhythm-matched at some click; coda gain +8.66 bits, share +0.0773
+    1989-05-03 S02 line 109: 12 clicks, previous 12 clicks, 3 codas on date, rhythm-matched at some click; coda gain +5.46 bits, share +0.0325
+    1989-05-03 S02 line 108: 12 clicks, previous 12 clicks, 3 codas on date, rhythm-matched at some click; coda gain +5.40 bits, share +0.0321
+    2007-10-15 S02 line 20638: 28 clicks, previous 4 clicks, 7 codas on date, template features all zero; coda gain +9.07 bits, share +0.0231
+    2007-05-07 S02 line 21336: 9 clicks, previous 4 clicks, 1 codas on date, template features all zero; coda gain +0.68 bits, share +0.0122
+    largest 1 set to zero: +0.06553; dropped (date means re-taken, 56 dates): +0.06777
+    largest 2 set to zero: +0.03305; dropped (date means re-taken, 56 dates): +0.05190
+    largest 3 set to zero: +0.00092; dropped (date means re-taken, 56 dates): +0.00537
+    largest 4 set to zero: -0.02222; dropped (date means re-taken, 56 dates): -0.02617
+    largest 5 set to zero: -0.03440; dropped (date means re-taken, 55 dates): -0.03905
+    codas with a positive share: 159 of 354; the largest 4 already sum past the total
+
+== 2. Is the S01 previous coda complete at the forecast click? (post hoc)
+  Dominica codas with a previous coda: 103; previous ends after the current one starts: 19
+  current start minus previous end, s: median 2.223, min -0.991
+  forecast clicks with a previous coda: 804; previous still running at click j: 151; of the 230 rhythm-matched clicks: 0
+  Split A, latest earlier coda that ended before the current one started: gain +0.11264, year 95% -0.18419 to +0.55100, omit one year -0.02115 to +0.24419, dates won/lost 26/30
+  Split A, no previous coda when the latest one had not ended: gain +0.11355, year 95% -0.17102 to +0.53163, omit one year -0.02347 to +0.23811, dates won/lost 26/30
+  (S02 has no times, so the same check cannot be made in the test data or in split B.)
+
+== 3. Recount of the pre-plan S02 file-order probe (post hoc)
+  24237 rows on 257 date strings; within-date steps 23980, coda_number +1 at 23284
+  coda_type runs within dates 16323 for 4162 date-type pairs; same type next 7914, random order within date 4459
+  dates not increasing in coda_number 75, not one contiguous block 75, failing at least one 83
+  98 of 101 coda_type values have a single nclicks value
+  next coda in file order has at least as many clicks: 17872, random order within date 16496; the same number of clicks: 11796, random order 9012
+
+== 4. Eligible Pacific codas per date (post hoc)
+  56 dates; codas per date min 1, max 34; 1 coda: 18, 2 codas: 6, 1-2 codas: 24

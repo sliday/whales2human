@@ -1,0 +1,61 @@
+1. Leave one group out, all calls
+  without A  134 heard of  852, chance   99.7, ratio 1.34, p 0.002
+  without B  128 heard of  946, chance   95.6, ratio 1.34, p 0.004
+  without C  110 heard of  656, chance   83.7, ratio 1.31, p 0.009
+  without D  113 heard of  891, chance   82.9, ratio 1.36, p 0.008
+  without E   79 heard of  651, chance   69.2, ratio 1.14, p 0.047
+
+2. Is it only that fewer calls are left? B and C, as many calls kept at random as are clear, 200 draws
+  all calls       44 heard of  396, chance   36.2, ratio 1.21, p 0.050
+  clear calls     13 heard of  279, chance   15.4, ratio 0.84, p 0.876
+  random calls  ratio 1.26 (95% of draws 1.00 to 1.54), at or below the clear one: 0.000
+
+3. Other settings: all calls A-E | clear calls B and C
+  reply within 3 s                   ratio 1.44 p 0.001 |  12 to  11.8 ratio 1.02 p 0.524
+  reply within 10 s, moved 13-26 s   ratio 1.22 p 0.008 |  17 to  22.1 ratio 0.77 p 0.949
+  reply within 20 s, moved 25-45 s   ratio 1.33 p 0.000 |  32 to  30.1 ratio 1.06 p 0.376
+  moved 6-12 s                       ratio 1.23 p 0.023 |  13 to  14.1 ratio 0.92 p 0.743
+  moved 15-45 s                      ratio 1.59 p 0.000 |  13 to  12.6 ratio 1.03 p 0.486
+  quiet for 5 s before               ratio 1.39 p 0.000 |  22 to  20.2 ratio 1.09 p 0.333
+  quiet for 20 s before              ratio 1.44 p 0.001 |  10 to  12.1 ratio 0.83 p 0.886
+  clear = 3 dB                                      |  27 to  24.1 ratio 1.12 p 0.350
+  clear = 10 dB                                     |   7 to   9.4 ratio 0.75 p 0.967
+  clear calls of all five groups                    |  17 to  18.3 ratio 0.93 p 0.723
+  clear, heard on both tags                         |   8 to   8.6 ratio 0.93 p 0.692
+
+4. Only one side has to be clear, B and C
+  clear start after any call          23 to  22.0 ratio 1.05
+  any start after clear call          29 to  24.8 ratio 1.17
+  start or call before it unclear     31 to  20.8 ratio 1.49
+
+5. Does X stop when Y starts? Fast starts, all calls A-E
+  X silent for 5 s after   88, chance  60.2, ratio 1.46
+  X goes on within 5 s     53, chance  47.5, ratio 1.12
+
+6. The published number by group, share of changes of caller within 100 s: real, moved anywhere (p)
+  A all    changes  0.88  0.71 (p 0.068)  A all    calls    0.13  0.11 (p 0.333)
+  A clear  changes  0.50  0.42 (p 0.581)  A clear  calls    0.01  0.01 (p 0.581)
+  B all    changes  0.95  0.32 (p 0.006)  B all    calls    0.71  0.07 (p 0.002)
+  B clear  changes  0.90  0.31 (p 0.008)  B clear  calls    0.67  0.08 (p 0.002)
+  C all    changes  0.78  0.71 (p 0.024)  C all    calls    0.40  0.28 (p 0.004)
+  C clear  changes  0.65  0.62 (p 0.287)  C clear  calls    0.22  0.20 (p 0.250)
+  D all    changes  0.87  0.67 (p 0.010)  D all    calls    0.80  0.25 (p 0.002)
+  D clear  changes  0.59  0.40 (p 0.078)  D clear  calls    0.54  0.14 (p 0.004)
+  E all    changes  0.82  0.64 (p 0.002)  E all    calls    0.49  0.24 (p 0.002)
+  E clear  changes  0.46  0.20 (p 0.004)  E clear  calls    0.19  0.07 (p 0.014)
+
+7. ONE whale whose place drifts: level difference = slow part (4 dB, memory tau) + noise (3 dB). 200 trials
+  tau  10 s: ratio 1.77, p<=.05 in 1.00 of trials, changes real/dealt 0.85, clear calls ratio 0.92
+  tau  30 s: ratio 1.83, p<=.05 in 1.00 of trials, changes real/dealt 0.91, clear calls ratio 1.00
+  tau  60 s: ratio 1.85, p<=.05 in 1.00 of trials, changes real/dealt 0.94, clear calls ratio 1.10
+  tau 120 s: ratio 1.87, p<=.05 in 1.00 of trials, changes real/dealt 0.97, clear calls ratio 1.50
+
+8. TWO strangers who never answer, with a share of the calls given to the wrong one. 200 trials
+    0% wrong: ratio 0.98 (95% of trials 0.78 to 1.19), p<=.05 in 0.01, changes real/dealt 0.66
+    2% wrong: ratio 1.46 (95% of trials 1.29 to 1.66), p<=.05 in 1.00, changes real/dealt 0.83
+    5% wrong: ratio 1.60 (95% of trials 1.47 to 1.78), p<=.05 in 1.00, changes real/dealt 0.92
+   10% wrong: ratio 1.67 (95% of trials 1.52 to 1.82), p<=.05 in 1.00, changes real/dealt 0.96
+
+9. Without starts that follow a call of unknown caller on the same tag within 10 s
+  all calls A-E      starts  791  heard  99  chance  69.0  ratio 1.43
+  clear calls B, C   starts  236  heard  11  chance  11.7  ratio 0.94

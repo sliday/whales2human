@@ -1,0 +1,6 @@
+tags 21, gaps in strokes 67281 (from 394 to 5601 a tag)
+97.5% of shifted sets below 0.25% once and 0.18% twice a stroke
+planted wave of 0.00%: found once 0.02, twice 0.03
+planted wave of 0.25%: found once 0.53, twice 0.78
+planted wave of 0.50%: found once 1.00, twice 1.00
+planted wave of 1.00%: found once 1.00, twice 1.00

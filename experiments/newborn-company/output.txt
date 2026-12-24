@@ -1,0 +1,76 @@
+MAIN
+  A mother 5586 calf 55861 2010: -0.12  (7 days in the first season, 26 in other years)
+  A mother 5723 calf 57232 2010: -0.02  (8 days in the first season, 8 in other years)
+  A mother 5712 calf 57123 2016: +0.19  (15 days in the first season, 19 in other years)
+  J mother 5987 calf 59871 2010: +0.04  (11 days in the first season, 35 in other years)
+  J mother 5979 calf 59791 2016: +0.28  (5 days in the first season, 28 in other years)
+  N mother 5739 calf 57391 2010: +0.02  (6 days in the first season, 9 in other years)
+  R mother 5732 calf 57321 2015: +0.03  (12 days in the first season, 13 in other years)
+  R mother 5733 calf 57332 2015: +0.25  (10 days in the first season, 13 in other years)
+  T mother 5698 calf 56981 2010: -0.11  (14 days in the first season, 8 in other years)
+  families {'A': 0.021, 'J': 0.162, 'N': 0.02, 'R': 0.14, 'T': -0.109}
+  mean +0.047, 90% range -0.058 to +0.151: NOT AS IN F
+share of clusters with another adult, mean over days: first season / other years
+  A 5586 2010: 0.45 / 0.61
+  A 5723 2010: 0.43 / 0.20
+  A 5712 2016: 0.57 / 0.48
+  J 5987 2010: 0.38 / 0.36
+  J 5979 2016: 0.15 / 0.30
+  N 5739 2010: 0.27 / 0.54
+  R 5732 2015: 0.31 / 0.44
+  R 5733 2015: 0.44 / 0.36
+  T 5698 2010: 0.40 / 0.44
+  F 5561 2006: 0.46 / 0.50
+  F 5560 2008: 0.05 / 0.48
+PLANNED CHECK 1, only clusters where the whale was photographed diving
+  A mother 5586 calf 55861 2010: -0.03  (7 days in the first season, 26 in other years)
+  A mother 5723 calf 57232 2010: +0.01  (8 days in the first season, 8 in other years)
+  A mother 5712 calf 57123 2016: +0.16  (15 days in the first season, 19 in other years)
+  J mother 5987 calf 59871 2010: +0.00  (11 days in the first season, 34 in other years)
+  J mother 5979 calf 59791 2016: too few days
+  N mother 5739 calf 57391 2010: +0.01  (6 days in the first season, 9 in other years)
+  R mother 5732 calf 57321 2015: +0.06  (11 days in the first season, 13 in other years)
+  R mother 5733 calf 57332 2015: +0.22  (10 days in the first season, 13 in other years)
+  T mother 5698 calf 56981 2010: -0.15  (14 days in the first season, 6 in other years)
+  families {'A': 0.047, 'J': 0.002, 'N': 0.01, 'R': 0.141, 'T': -0.149}
+  mean +0.010, 90% range -0.090 to +0.110: NOT AS IN F
+PLANNED CHECK 2, the last season with 2 days or more before the birth, against all other years
+  (the season of the birth is left out of both sides)
+  A 5586 2010: season 2009 -0.63 (2 and 24 days)
+  A 5723 2010: season 2009 +0.37 (3 and 5 days)
+  A 5712 2016: season 2015 +0.11 (8 and 11 days)
+  J 5987 2010: season 2009 +0.39 (3 and 32 days)
+  J 5979 2016: season 2015 +0.26 (6 and 22 days)
+  N 5739 2010: season 2009 +0.50 (2 and 7 days)
+  R 5732 2015: season 2011 -0.34 (4 and 9 days)
+  R 5733 2015: season 2012 -0.34 (2 and 11 days)
+  T 5698 2010: none
+  families {'A': -0.051, 'J': 0.329, 'N': 0.502, 'R': -0.343}
+  mean +0.109, 90% range -0.338 to +0.556: UNDECIDED
+PLANNED CHECK 3, number of other adults, at most 5
+  families {'A': 0.096, 'J': 0.273, 'N': -0.104, 'R': 0.154, 'T': -0.152}
+  mean +0.054, 90% range -0.117 to +0.224: NOT AS IN F
+PLANNED CHECK 4, clusters without a mature male
+  families {'A': 0.022, 'J': 0.162, 'N': 0.094, 'R': 0.164, 'T': -0.086}
+  mean +0.071, 90% range -0.029 to +0.172: NOT AS IN F
+PLANNED CHECK 5, clusters without a calf, and share of the mother's clusters with a calf in the first season
+  A mother 5586 calf 55861 2010: too few days
+  A mother 5723 calf 57232 2010: too few days
+  A mother 5712 calf 57123 2016: -0.24  (5 days in the first season, 13 in other years)
+  J mother 5987 calf 59871 2010: +0.20  (5 days in the first season, 27 in other years)
+  J mother 5979 calf 59791 2016: too few days
+  N mother 5739 calf 57391 2010: too few days
+  R mother 5732 calf 57321 2015: -0.14  (9 days in the first season, 8 in other years)
+  R mother 5733 calf 57332 2015: +0.20  (5 days in the first season, 8 in other years)
+  T mother 5698 calf 56981 2010: -0.12  (8 days in the first season, 5 in other years)
+  families {'A': -0.239, 'J': 0.205, 'R': 0.032, 'T': -0.123}
+  mean -0.031, 90% range -0.258 to +0.195: UNDECIDED
+PLANNED CHECK 6, without one family
+  without A: +0.053 (-0.094 to +0.201) NOT AS IN F
+  without J: +0.018 (-0.102 to +0.138) NOT AS IN F
+  without N: +0.053 (-0.094 to +0.201) NOT AS IN F
+  without R: +0.023 (-0.107 to +0.154) NOT AS IN F
+  without T: +0.086 (-0.004 to +0.175) NOT AS IN F
+PUBLISHED FAMILY, not part of the test
+  F mother 5561 calf 6068 2006: -0.17  (5 days in the first season, 68 in other years)
+  F mother 5560 calf 6070 2008: -0.45  (11 days in the first season, 76 in other years)

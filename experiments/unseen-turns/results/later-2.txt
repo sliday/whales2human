@@ -1,0 +1,28 @@
+1. the real value against the planted ones: share of 400 scrambled worlds with a value as low, and with an upper end as low
+  copied 0, turns x1: average +0.007, value <= +0.026: 57.0%, upper end <= +0.182: 45.5%
+  copied 0.3, turns x1: average +0.183, value <= +0.026: 10.2%, upper end <= +0.182: 3.2%
+  copied 0.5, turns x1: average +0.290, value <= +0.026: 2.2%, upper end <= +0.182: 0.8%
+  copied 0.8, turns x1: average +0.329, value <= +0.026: 0.5%, upper end <= +0.182: 0.2%
+  copied together, turns x1: average +0.326, value <= +0.026: 1.8%, upper end <= +0.182: 0.2%
+  copied 0.5, turns x0.5: average +0.143, value <= +0.026: 14.2%, upper end <= +0.182: 7.8%
+  copied 0.8, turns x0.5: average +0.175, value <= +0.026: 8.2%, upper end <= +0.182: 5.8%
+2. can the test see a real turn? Each whale cut into two halves of alternating minutes, which share all their turning
+  real whales with themselves        +0.900 (+0.530 to +1.324), 709 whales, 308 recordings
+    2017-2018 alone                   +0.871 (-0.313 to +1.406)
+    2018-2019 alone                   +0.882 (+0.214 to +1.610)
+    2019-2020 alone                   +1.566 (+0.153 to +2.304)
+  made-up whales, turns x0.0         -0.070, 95% of 100 runs -0.197 to +0.058
+  made-up whales, turns x0.5         +0.298, 95% of 100 runs +0.118 to +0.530
+  made-up whales, turns x1.0         +0.619, 95% of 100 runs +0.375 to +0.886
+  made-up whales, turns x2.0         +1.200, 95% of 100 runs +0.801 to +1.657
+3. weight of the encounters
+  ble20190826: 28% of the weight, value -0.03
+  ble20180909: 14% of the weight, value +0.15
+  ble20191003: 9% of the weight, value +0.11
+  ble20181004: 7% of the weight, value -0.44
+  ble20191028: 7% of the weight, value -0.08
+  ble20181218: 7% of the weight, value +0.04
+4. each season against its own tracks mirrored by a coin, 1,000 times
+  2017-2018: 25% of the weight, value -0.066, 95% of scrambled -0.409 to +0.378, 60.3% as high
+  2018-2019: 63% of the weight, value -0.026, 95% of scrambled -0.180 to +0.161, 58.6% as high
+  2019-2020: 12% of the weight, value +0.504, 95% of scrambled -0.566 to +0.603, 5.7% as high

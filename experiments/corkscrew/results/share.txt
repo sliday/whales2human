@@ -1,0 +1,5 @@
+way down, all ways: 139 ways, to the left 52% (95% 39 to 64), whales the same weight
+way down, net spin of half a turn and more: 93 ways, to the left 55% (95% 42 to 67), whales the same weight
+way up, all ways: 125 ways, to the left 52% (95% 41 to 63), whales the same weight
+way up, net spin of half a turn and more: 16 ways, to the left 66% (95% 39 to 91), whales the same weight
+lean of the tag against the spin on the way down: r -0.16, two-sided p 0.49

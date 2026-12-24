@@ -1,0 +1,25 @@
+# T-692 · Reciprocal spectral gaps in complete codas
+
+@SeiOkami with OpenAI Codex · 2026-12-24 · Exploratory follow-up
+
+## Question and comparison
+
+In a mixed coda that returns to its starting spectral code, is the a→i gap longer than the i→a gap after accounting for ordinary rhythm by position? [T-692](../../theories/current/hinge.md) hints at this sign by comparing long- and short-gap guesses in first-four prefixes with exactly one switch. Here both directions occur equally often **inside each full coda**, and we compare their measured gaps. The rival is direction-independent timing conditioned on coda length, tempo, gap slot and boundary code. Fixed-rhythm label reversal also preserves endpoints, total counts of each code, run lengths as a multiset, switch count and all acoustic summaries. No whole-coda category or peak summary is used as evidence for the labels.
+
+## Inputs and eligibility
+
+Use only Gašper Beguš's [S03](../../SOURCES.md#s03-galapagos-codas) 2026 OSF release of 2023 Galápagos codas ([deposit](https://osf.io/xbaur/), [CSV](https://osf.io/download/tgn2u/)). Require SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`. All 23 dates from 2023-02-15 to 2023-05-04 were reused. There are no reserved or independent groups. The license is unclear. Publish code and small aggregate results, and link to the original for inputs.
+
+Read `date`, `codanum`, `autovpkcodastr` and `ICI1`–`ICI25`. Require unique keys (valid YYYYMMDD date, nonempty coda ID), abort on invalid keys or duplicates. Trim surrounding whitespace. Require 4–9 lowercase a/i marks, with exactly the first n−1 gap fields as finite decimal seconds ≥0.015 and all following fields blank, NA or NaN. Also exclude exact repeated (date, ordered gap vector, code string) rows as ambiguous, regardless of different IDs. Retain mixed rows with equal endpoints as targets; all-one-letter rows are possible controls. Missing marks do not establish silence. The clock is annotated mark order, with gap j between marks j and j+1. The readout is retrospective after the final annotation. Caller, receiver, channel, recording bout and access to each code in real time are unknown.
+
+## Scoring
+
+Center natural log gaps by the coda's mean log gap. For each target date D, length n, common boundary letter b and gap index j, estimate the reference using uniform b codas of length n outside D. Require at least five such codas across at least three dates. Average centered log gaps by donor date and then across donor dates. Subtract that slot reference to get residual r_j. A target contributes one score regardless of the number of transitions. Within it compute L as mean r_j for a→i minus mean r_j for i→a. Compute L_rev with the code string reversed and the same gaps and references. Primary contrast C = (L − L_rev)/2. This removes antisymmetric residual rhythm by using the average of corresponding positions from both ends. Report raw log-gap difference, L, L_rev and C on the same supported targets. Palindromic strings contribute C=0. Round each per-coda C to 12 decimal places, ties to even, and retain zeros. Report both boundary-letter strata descriptively.
+
+Average scores within date, then equally across dates. For C use a one-sided exact sign reference across date means (including zero dates), counting values ≥ observed. Use an integer grid of 10^−12 log-seconds after rounding date means to 12 places, ties to even. Signs flip whole dates together. Report a 95% descriptive percentile interval from 10,000 whole-date resamples (sorted dates, Python Random(692), sampling with replacement, nearest ranks 250 and 9750, frozen slot references). Report each date's contribution, largest date by support, and the range of all leave-one-date-out averages about those fixed scores. Ties for largest support use earliest date.
+
+## Decision and replay
+
+Require ≥60 supported codas on ≥12 dates and ≥40 nonpalindromic supported codas on ≥10 dates. Coverage-only screening found 88 supported and 71 nonpalindromic before writing the plan. Positive exploratory support requires mean C ≥ ln(1.05), exact sign tail ≤0.05, mean L >0 and every fixed-score date omission mean C >0. Insufficient support yields a coverage stop. Other gate failures leave the prediction unsupported here; they do not establish symmetry. Reused dates, shared animals and recording practices limit uncertainty. Order-sensitive extraction, propagation and boundary annotation could still explain a positive result. [T-560](../../theories/failed/prefix-mix.md) already showed the whole-coda label is derived from the same code string.
+
+From repository root with Python 3.11+ standard library, run `python -I -X utf8 experiments/reciprocal-spectral-gaps/score.py <S03-csv>` and independently `python -I -X utf8 experiments/reciprocal-spectral-gaps/check.py <S03-csv>`. Require agreement on inclusion, date means, exact sign count and omission extremes. Keep row locators for exclusions, ties and C≤0 in the local `--details` output.

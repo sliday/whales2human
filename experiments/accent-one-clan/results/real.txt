@@ -1,0 +1,8 @@
+any two halves of the dates: 7 families (15, 16, 4, 5, K, P, X), 5040 orders
+   speed  r +0.51 (band +0.03 to +0.99, renamed -0.00)  one-sided p 0.0286  | same length r +0.70
+   last   r +0.24 (band +0.00 to +0.48, renamed -0.00)  one-sided p 0.0153  | same length r +0.31
+   first  r +0.29 (band -0.00 to +0.59, renamed -0.00)  one-sided p 0.0246  | same length r +0.77
+first year against later years: 4 families (4, K, P, X), 24 orders
+   speed  r +0.09 (band -0.11 to +0.28, renamed +0.00)  one-sided p 0.3333  | same length r +0.03
+   last   r -0.16 (band -0.35 to +0.03, renamed -0.00)  one-sided p 1.0000  | same length r +0.25
+   first  r -0.07 (band -0.18 to +0.04, renamed -0.00)  one-sided p 0.9167  | same length r -0.05

@@ -24,7 +24,9 @@ The two tag dates of May 2018 ([S04](../../SOURCES.md#s04-may-recordings)) have 
 ## Reason 2: the test would pass for the wrong reason
 
 Two tags show that many calls are missing from the table of a tag at the surface: in 6 of 8 exchanges of three calls or more none was listed ([#1487](https://github.com/DenisSergeevitch/whales2human/pull/1487), open).
-We also counted it in the unit of this test ([code](../../experiments/calls-after-leaving/cover.py)). In 20 windows of two minutes with a tag above 5 m, a companion's table lists a coda. The tag's own table shows one in 6 of them (30%, 95% range 12 to 54%), and in 2 of 15 above 2 m. So 25% is a fair middle and 10% to 50% the range to read.
+We also counted it in the unit of this test ([code](../../experiments/calls-after-leaving/cover.py)). In 15 windows of two minutes with a tag above 5 m, a companion's table lists a coda. The tag's own table shows one in 6 of them (40%, 95% range 16 to 68%), and in 2 of 10 above 2 m (20%, 3 to 56%). We planted 10%, 25% and 50%.
+
+*Corrected on 23 December 2026 ([#1992](https://github.com/DenisSergeevitch/whales2human/pull/1992)): first published as 6 of 20 (30%) and 2 of 15. Five windows of 133b fell outside its dives: four after the tag had left its whale and one before its first real dive. A [sensor fault](../../experiments/listing-share/README.md#correction-of-23-december), found by @sergey-nechaev, had passed for a dive. The planted worlds and the count of dives do not change.*
 
 We planted whales that call **equally often** before and after leaving, and let the table keep surface calls in only some of the windows.
 
@@ -79,8 +81,8 @@ T-1502 found only 3 departures with an ear at 2 to 200 m before leaving, on spen
 
 - The planted share of dives with calls comes from the five dates of T-1502, where it runs from 0 of 8 to 6 of 6. Other populations may differ.
 - Windows before and after are drawn independently within a date. If one exchange spans both, fewer dives count and more dates are needed.
-- The share shown rests on 20 windows of a few pairs, and tags differ: 0 of 5 on 133b, 2 of 2 on 090b. [#1487](https://github.com/DenisSergeevitch/whales2human/pull/1487) cannot say whether the empty minutes were unheard or never annotated. Counting its exchanges of one or two calls too, 7 of 13 are shown at least in part.
-- **Equal calling at 25% does not fit the old dives well.** It expects 4 of the 38 dives of T-1502 with a coda in the last two minutes before leaving. There were none (chance 1.5%, or 20% if the table shows 10%). So the table shows less than we planted there, or whales do call less before leaving. We cannot tell which.
+- The share shown rests on 15 windows of a few pairs, and tags differ: 0 of 4 on 078c, 2 of 2 on 090b. [#1487](https://github.com/DenisSergeevitch/whales2human/pull/1487) cannot say whether the empty minutes were unheard or never annotated. Counting its exchanges of one or two calls too, 7 of 13 are shown at least in part.
+- **Equal calling at 25% does not fit the old dives well.** It expects 4 of the 38 dives of T-1502 with a coda in the last two minutes before leaving. There were none (chance 1.5%, or 20% if the table shows 10%). At the 40% counted above it fits worse still. So the table shows less than we planted there, or whales do call less before leaving. We cannot tell which.
 - The listing shares by depth come from six pairs of tags and pool them. Single pairs differ (3 of 24 for 078b hearing 078a). A new pair needs its own count.
 - We planted only the comparison of before with after. T-1442 also compares "after" with random times, 7 dives against 1.8. That is not tested here.
 - **This does not refute T-1442.** Whales may well fall silent before they leave. The tables cannot show it.

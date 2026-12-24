@@ -1,0 +1,69 @@
+$ python3 -I experiments/unanswered_turn_latency.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
+
+POST HOC 13 (after independent review): first reply after the wearer's coda, n 74, unanswered 36, episodes 9
+Latency = start of the first non-wearer coda on the wearer's tag that begins after the wearer's coda
+began, minus the end of the wearer's coda. The frozen cue is latency > 3 s.
+
+Moments by first-reply latency (intervals include their upper end)
+cue               answered  unanswered
+bin
+overlap (<= 0 s)        16           0
+0-1 s                    5           0
+1-2 s                    1           0
+2-3 s                   16           0
+3-4 s                    0           9
+4-5 s                    0           0
+5-10 s                   0           9
+10-30 s                  0           2
+30-60 s                  0           5
+> 60 s or none           0          11
+
+Unanswered (n 36): first reply within 10 s of the coda end 18, of them at 3-4 s 9; none within 30 s 16
+Answered (n 38): reply began during the wearer's coda 16, first reply at 2-3 s 16
+Unanswered among these 74 at other cut-offs (no reply within W s of the coda end):
+  W 1 s: 53; W 2 s: 52; W 3 s: 36; W 4 s: 27; W 5 s: 27; W 10 s: 18; W 30 s: 16
+
+Raw 30-s heading change by first-reply latency (deg; descriptive, no rival)
+                     count  mean  median
+grp
+overlap                 16  14.6    14.5
+reply 0-3 s             22  13.6     7.6
+first reply 3-10 s      18  14.6     7.7
+first reply 10-30 s      2   5.1     5.1
+none within 30 s        16  19.2    11.9
+
+Same, by date (count, mean deg)
+                                count  mean
+date       grp
+2014-04-29 overlap                  2   1.8
+           reply 0-3 s              6   5.0
+           first reply 3-10 s       2  10.7
+           none within 30 s         6  40.2
+2015-03-19 overlap                  6  15.2
+           reply 0-3 s              8  17.4
+           first reply 3-10 s       8   9.6
+           first reply 10-30 s      1   8.1
+2015-03-31 overlap                  8  17.3
+           reply 0-3 s              8  16.3
+           first reply 3-10 s       8  20.6
+           first reply 10-30 s      1   2.1
+           none within 30 s        10   6.6
+
+Descriptive only (the cue below uses information after the prediction time): the frozen and
+leak-free rivals with the cue redefined as no non-wearer coda within W s of the coda end;
+episode bootstrap stratified by date, 2,000 resamples, seed 7
+  W  3 s, frozen   : unanswered 36; F +2.12 CI [-2.70, +9.84]; without 2014-04-29 -0.36, without 2015-03-19 +5.87, without 2015-03-31 +1.09
+  W  3 s, leak-free: unanswered 36; F +2.12 CI [-2.82, +9.90]; without 2014-04-29 -1.22, without 2015-03-19 +6.99, without 2015-03-31 -0.36
+      2014-04-29: unanswered 8 mean 32.8 vs answered 8 mean 4.2
+      2015-03-19: unanswered 9 mean 9.4 vs answered 14 mean 16.4
+      2015-03-31: unanswered 19 mean 12.2 vs answered 16 mean 16.8
+  W 10 s, frozen   : unanswered 18; F +7.09 CI [-6.34, +19.69]; without 2014-04-29 +2.96, without 2015-03-19 +10.72, without 2015-03-31 +0.68
+  W 10 s, leak-free: unanswered 18; F +6.35 CI [-6.29, +19.94]; without 2014-04-29 +2.42, without 2015-03-19 +10.91, without 2015-03-31 +2.01
+      2014-04-29: unanswered 6 mean 40.2 vs answered 10 mean 5.5
+      2015-03-19: unanswered 1 mean 8.1 vs answered 22 mean 13.9
+      2015-03-31: unanswered 11 mean 6.2 vs answered 24 mean 18.1
+  W 30 s, frozen   : unanswered 16; F +9.61 CI [-24.66, +64.76]; without 2014-04-29 +6.61, without 2015-03-19 +16.44, without 2015-03-31 -26.34
+  W 30 s, leak-free: unanswered 16; F +8.94 CI [-24.94, +75.16]; without 2014-04-29 +6.22, without 2015-03-19 +16.54, without 2015-03-31 +1.28
+      2014-04-29: unanswered 6 mean 40.2 vs answered 10 mean 5.5
+      2015-03-19: unanswered 0 mean nan vs answered 23 mean 13.7
+      2015-03-31: unanswered 10 mean 6.6 vs answered 25 mean 17.4

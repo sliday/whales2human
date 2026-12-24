@@ -1,0 +1,30 @@
+Test 3, Savannah Deep and Wilmington
+869 whales in 630 recordings, 137 station-days. Middle pace 0.68 s, with company 0.66 s
+  whales that hunt at the same time        +0.59  95% [+0.36, +0.76]  160 pairs, 30 station-days, 26 of them above 0
+  whales of other days                     -0.21  95% below +0.01, p 0.0005
+  forecast, neighbours against the season's middle   +32.7% squared error less  95% [+13.3%, +47.8%]  134 whales, 23 station-days
+  forecast, neighbours beyond the own pace           +1.7% squared error less  95% [-9.2%, +11.7%]  134 whales, 23 station-days
+  sav                                      +0.40  95% [+0.14, +0.69]  125 pairs, 19 station-days, 17 of them above 0
+  wil                                      +0.76  95% [+0.53, +0.89]  35 pairs, 11 station-days, 9 of them above 0
+  every pair counted once                  +0.38
+  without the two fullest days             +0.59  95% [+0.36, +0.77]  83 pairs, 28 station-days, 24 of them above 0
+  noise, loudness, gaps, clock taken out   +0.41  95% [+0.18, +0.58]  160 pairs, 30 station-days, 23 of them above 0
+  12 to 45 degrees apart                   +0.65  95% [+0.42, +0.80]  99 pairs, 24 station-days, 20 of them above 0
+  45 to 180 degrees apart                  +0.33  95% [-0.10, +0.74]  61 pairs, 11 station-days, 9 of them above 0
+All unread recorders together, no vote
+3257 whales in 1635 recordings, 273 station-days. Middle pace 0.57 s, with company 0.56 s
+  whales that hunt at the same time        +0.49  95% [+0.28, +0.65]  1907 pairs, 76 station-days, 58 of them above 0
+  whales of other days                     -0.19  95% below -0.05, p 0.0005
+  forecast, neighbours against the season's middle   +9.4% squared error less  95% [-14.0%, +27.1%]  860 whales, 64 station-days
+  forecast, neighbours beyond the own pace           +3.2% squared error less  95% [-5.5%, +10.0%]  860 whales, 64 station-days
+  ble                                      +0.24  95% [-0.17, +0.60]  1693 pairs, 31 station-days, 20 of them above 0
+  chb                                      0 pairs
+  hat                                      +0.63  95% [+0.20, +0.89]  48 pairs, 13 station-days, 10 of them above 0
+  jax                                      +0.48  95% [+0.39, +0.60]  6 pairs, 2 station-days, 2 of them above 0
+  sav                                      +0.40  95% [+0.14, +0.69]  125 pairs, 19 station-days, 17 of them above 0
+  wil                                      +0.76  95% [+0.53, +0.89]  35 pairs, 11 station-days, 9 of them above 0
+  every pair counted once                  +0.28
+  without the two fullest days             +0.49  95% [+0.30, +0.66]  833 pairs, 74 station-days, 56 of them above 0
+  noise, loudness, gaps, clock taken out   +0.31  95% [+0.11, +0.47]  1907 pairs, 76 station-days, 49 of them above 0
+  12 to 45 degrees apart                   +0.58  95% [+0.41, +0.71]  1112 pairs, 66 station-days, 48 of them above 0
+  45 to 180 degrees apart                  +0.25  95% [-0.06, +0.54]  795 pairs, 34 station-days, 24 of them above 0

@@ -1,0 +1,33 @@
+{
+  "task_id": "T24",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 164,
+  "n_cue1": 45,
+  "n_cue0": 119,
+  "mixed_dates": 4,
+  "dev_base": 0.652282,
+  "dev_cue": 0.659265,
+  "dev_gain": -0.006983,
+  "dev_rel_pct": -1.071,
+  "full_beta": 0.043541,
+  "sign_folds": "4/5",
+  "jk_min": -0.034486,
+  "jk_max": -0.007913,
+  "p_rot": 0.4925,
+  "placebo_gain": 0.006425,
+  "placebo_beta": -0.162367,
+  "later_n": 18,
+  "later_c1": 1,
+  "later_mixed": 1,
+  "later_gain": 0.00434,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": true
+  },
+  "task_name": "surface_turn_5s"
+}

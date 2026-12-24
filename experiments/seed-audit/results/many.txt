@@ -1,0 +1,8 @@
+true timing, largest difference from listener_map.py: 5.4e-13
+tables ready
+the published 999 slides: began to click, 5 min / leaves the surface, |z| 3.5344, needed 3.4495, p of the whole map 0.03900, 95% 0.02699 to 0.05101
+one set of 2,000,000 slides: began to click, 5 min / leaves the surface, |z| 3.4114, needed 3.4337, p of the whole map 0.05287, 95% 0.05256 to 0.05318
+   quarter 1 of it: began to click, 5 min / leaves the surface, |z| 3.4125, needed 3.4349, p of the whole map 0.05296, 95% 0.05234 to 0.05358
+   quarter 2 of it: began to click, 5 min / leaves the surface, |z| 3.4138, needed 3.4314, p of the whole map 0.05233, 95% 0.05171 to 0.05295
+   quarter 3 of it: began to click, 5 min / leaves the surface, |z| 3.4124, needed 3.4358, p of the whole map 0.05303, 95% 0.05241 to 0.05365
+   quarter 4 of it: began to click, 5 min / leaves the surface, |z| 3.4072, needed 3.4323, p of the whole map 0.05320, 95% 0.05257 to 0.05382

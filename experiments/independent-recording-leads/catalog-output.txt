@@ -1,0 +1,12 @@
+sha256 d2399a2a9738d9a4161112aff15e9c2f1a25ed2ba4867e7c43919f41f73f5e1e
+all records 15254 distinct record numbers 15254
+sperm rows 1422 unknown/unparseable observation dates 86
+1991-10-16..30 inclusive: 91 cuts; 2 tape prefixes; 2 dates
+by date [('1991-10-21', 76), ('1991-10-27', 15)]
+tape-prefix counts [('91003', 76), ('91012', 15)]
+retrieval keyword matches 76 in 1 tape prefixes
+keyword tape-prefix counts [('91003', 76)]
+nonempty vocal animal lists 0
+tutorial cut matches 1
+tutorial recorded date 1991-10-21 sperm True in window True retrieval keyword present True
+catalogue has no independent motion file or clock-alignment field

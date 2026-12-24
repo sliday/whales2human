@@ -1,0 +1,51 @@
+S pairs with one coda marked twice: 19 of 623
+S2  one tag per date               n  544  share 0.599  decoupled 0.257  excess +0.342  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.359 [+0.261, +0.445]  excess
+S3  one tag per date               n  547  share 0.594  decoupled 0.392  excess +0.202  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.206 [+0.149, +0.263]  excess
+S2  one tag per date, no double marks n  530  share 0.591  decoupled 0.257  excess +0.333  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.353 [+0.253, +0.446]  excess
+S3  one tag per date, no double marks n  534  share 0.590  decoupled 0.393  excess +0.197  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.195 [+0.142, +0.248]  excess
+S2  shifts of 8 to 40 s            n  623  share 0.607  decoupled 0.247  excess +0.360  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.354 [+0.258, +0.439]  excess
+S3  shifts of 8 to 40 s            n  632  share 0.595  decoupled 0.381  excess +0.214  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.209 [+0.155, +0.263]  excess
+S2  the wearer shifted instead     n  623  share 0.607  decoupled 0.257  excess +0.350  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.343 [+0.248, +0.429]  excess
+S3  the wearer shifted instead     n  632  share 0.595  decoupled 0.391  excess +0.204  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.198 [+0.149, +0.249]  excess
+S2  a shift for each bout          n  623  share 0.607  decoupled 0.257  excess +0.350  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.340 [+0.244, +0.428]  excess
+S3  a shift for each bout          n  632  share 0.595  decoupled 0.391  excess +0.204  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.199 [+0.149, +0.249]  excess
+S2  bouts swapped                  n  623  share 0.607  decoupled 0.237  excess +0.370  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.386 [+0.286, +0.478]  excess
+S3  bouts swapped                  n  632  share 0.595  decoupled 0.343  excess +0.252  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.284 [+0.212, +0.369]  excess
+S2  A = wearer only                n  316  share 0.604  decoupled 0.257  excess +0.347  p 0.001  without 2 March 0.001  dates up 6/6  mean +0.365 [+0.309, +0.432]  excess
+S3  A = wearer only                n  315  share 0.590  decoupled 0.395  excess +0.195  p 0.001  without 2 March 0.002  dates up 6/6  mean +0.240 [+0.181, +0.303]  excess
+S2  A = other only                 n  307  share 0.609  decoupled 0.252  excess +0.357  p 0.001  without 2 March 0.001  dates up 8/8  mean +0.343 [+0.233, +0.446]  excess
+S3  A = other only                 n  317  share 0.599  decoupled 0.384  excess +0.216  p 0.001  without 2 March 0.001  dates up 7/8  mean +0.237 [+0.142, +0.330]  excess
+S2  windows .5 s and 0 to 1 s      n  623  share 0.356  decoupled 0.116  excess +0.240  p 0.001  without 2 March 0.001  dates up 11/12  mean +0.260 [+0.176, +0.345]  excess
+S3  windows .5 s and 0 to 1 s      n  632  share 0.391  decoupled 0.213  excess +0.178  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.177 [+0.129, +0.227]  excess
+S2  window 1.2733 s                n  623  share 0.653  decoupled 0.337  excess +0.317  p 0.001  without 2 March 0.001  dates up 11/12  mean +0.308 [+0.218, +0.393]  excess
+S3  window 1.2733 s                n  632  share 0.595  decoupled 0.391  excess +0.204  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.197 [+0.146, +0.249]  excess
+S2  without 2014-106               n  600  share 0.605  decoupled 0.257  excess +0.348  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.338 [+0.234, +0.432]  excess
+S3  without 2014-106               n  611  share 0.599  decoupled 0.392  excess +0.207  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.208 [+0.155, +0.259]  excess
+S2  without 2014-114               n  608  share 0.613  decoupled 0.255  excess +0.358  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.373 [+0.289, +0.447]  excess
+S3  without 2014-114               n  619  share 0.596  decoupled 0.389  excess +0.207  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.215 [+0.171, +0.261]  excess
+S2  without 2014-119               n  610  share 0.611  decoupled 0.256  excess +0.356  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.366 [+0.271, +0.446]  excess
+S3  without 2014-119               n  621  share 0.596  decoupled 0.390  excess +0.206  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.207 [+0.153, +0.259]  excess
+S2  without 2015-061               n  400  share 0.625  decoupled 0.252  excess +0.373  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.345 [+0.240, +0.438]  excess
+S3  without 2015-061               n  399  share 0.599  decoupled 0.382  excess +0.217  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.200 [+0.146, +0.253]  excess
+S2  without 2015-078               n  586  share 0.618  decoupled 0.258  excess +0.360  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.355 [+0.253, +0.441]  excess
+S3  without 2015-078               n  592  share 0.598  decoupled 0.392  excess +0.206  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.201 [+0.147, +0.254]  excess
+S2  without 2015-085               n  538  share 0.589  decoupled 0.256  excess +0.333  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.332 [+0.230, +0.424]  excess
+S3  without 2015-085               n  553  share 0.591  decoupled 0.392  excess +0.199  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.196 [+0.144, +0.249]  excess
+S2  without 2015-090               n  560  share 0.595  decoupled 0.257  excess +0.338  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.333 [+0.231, +0.426]  excess
+S3  without 2015-090               n  564  share 0.582  decoupled 0.392  excess +0.190  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.189 [+0.138, +0.240]  excess
+S2  without 2015-091               n  548  share 0.609  decoupled 0.259  excess +0.350  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.342 [+0.237, +0.438]  excess
+S3  without 2015-091               n  558  share 0.608  decoupled 0.395  excess +0.212  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.204 [+0.148, +0.259]  excess
+S2  without 2015-097               n  608  share 0.607  decoupled 0.259  excess +0.348  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.337 [+0.234, +0.432]  excess
+S3  without 2015-097               n  619  share 0.595  decoupled 0.394  excess +0.200  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.188 [+0.139, +0.237]  excess
+S2  without 2015-100               n  584  share 0.604  decoupled 0.255  excess +0.349  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.341 [+0.236, +0.437]  excess
+S3  without 2015-100               n  591  share 0.585  decoupled 0.390  excess +0.196  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.189 [+0.138, +0.239]  excess
+S2  without 2016-103               n  611  share 0.602  decoupled 0.258  excess +0.344  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.319 [+0.227, +0.402]  excess
+S3  without 2016-103               n  618  share 0.595  decoupled 0.393  excess +0.202  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.199 [+0.145, +0.251]  excess
+S2  without 2016-115               n  615  share 0.610  decoupled 0.258  excess +0.351  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.343 [+0.249, +0.429]  excess
+S3  without 2016-115               n  623  share 0.600  decoupled 0.394  excess +0.207  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.199 [+0.151, +0.249]  excess
+S2  without 2016-133               n  619  share 0.604  decoupled 0.258  excess +0.346  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.343 [+0.249, +0.429]  excess
+S3  without 2016-133               n  627  share 0.592  decoupled 0.393  excess +0.199  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.200 [+0.151, +0.249]  excess
+S2  without 2016-134               n  612  share 0.605  decoupled 0.258  excess +0.346  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.331 [+0.233, +0.425]  excess
+S3  without 2016-134               n  621  share 0.594  decoupled 0.393  excess +0.202  p 0.001  without 2 March 0.001  dates up 11/11  mean +0.197 [+0.145, +0.249]  excess
+band pairs 378 in 87 bouts, five largest hold 0.20
+S3 with a1 shuffled inside bouts: real 0.595, shuffled 0.566, p 0.005

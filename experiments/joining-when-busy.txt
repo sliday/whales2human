@@ -1,0 +1,75 @@
+### power
+gate: T-548 1.9233, without 2015-03-02 2.65, starts with a comparison 1540 and 756
+mean b after a wearer start: 1.470 on 2015-03-02, 0.419 on the other days, slope that explains it -0.53
+dates that speak 9, wearers 12; 2000 studies per world
+days differ, slope SD 0.0: no slope, spread 0.175, range below 0 in 1.2%, excludes -0.53 in 58.2%
+    slope -0.53 planted: mean -0.502, range below 0 in 52.1%, and p at most .025 in 41.2%, wrongly excluded in 1.6%
+days differ, slope SD 0.3: no slope, spread 0.235, range below 0 in 2.1%, excludes -0.53 in 47.4%
+    slope -0.53 planted: mean -0.510, range below 0 in 40.6%, and p at most .025 in 28.7%, wrongly excluded in 3.5%
+wearers differ, slope SD 0.0: no slope, spread 0.175, range below 0 in 0.9%, excludes -0.53 in 58.8%
+    slope -0.53 planted: mean -0.510, range below 0 in 52.8%, and p at most .025 in 47.6%, wrongly excluded in 1.5%
+wearers differ, slope SD 0.3: no slope, spread 0.244, range below 0 in 2.9%, excludes -0.53 in 45.9%
+    slope -0.53 planted: mean -0.514, range below 0 in 41.3%, and p at most .025 in 25.4%, wrongly excluded in 3.5%
+
+### score
+gate: T-548 1.9233, without 2015-03-02 2.65, starts with a comparison 1540 and 756
+mean b after a wearer start: 1.470 on 2015-03-02, 0.419 on the other days, slope that explains it -0.53
+13 days: slope -0.1327, widest range -0.765 to +0.500 (wearer jackknife, t)
+  coefficients -0.1327 +0.9671 -0.5091 -0.2007 +0.0310 +0.7402
+  errors: starts 0.1712, date sandwich 0.1904, date jackknife 0.2547, wearer jackknife 0.2875
+  dates that speak 9 of 13, wearers 12 of 14
+  profile              -0.4712 to +0.2014
+  date sandwich, t     -0.5718 to +0.3064
+  date jackknife, t    -0.7201 to +0.4547
+  wearer jackknife, t  -0.7655 to +0.5001
+mean date-jackknife error by slope SD: 0.0 0.193, 0.1 0.210, 0.2 0.201, 0.3 0.241, 0.4 0.288, 0.5 0.302, 0.6 0.337, 0.7 0.357, 0.8 0.396, 0.9 0.414, 1.0 0.465, 1.1 0.514, 1.2 0.542, 1.3 0.601, 1.4 0.597, 1.5 0.624
+slope SD used: 0.3
+no slope, days differ: spread 0.241, range below 0 in 2.5%, calibrated p by date 0.3275, by wearer 0.3390
+no slope, wearers differ: spread 0.244, range below 0 in 2.1%, calibrated p by date 0.3205, by wearer 0.3260
+
+ANSWER 1, joining falls when others are busy: NOT SHOWN
+ANSWER 2, this can explain 2 March: NOT EXCLUDED
+
+### checks
+gate: T-548 1.9233, without 2015-03-02 2.65, starts with a comparison 1540 and 756
+mean b after a wearer start: 1.470 on 2015-03-02, 0.419 on the other days, slope that explains it -0.53
+main: slope -0.1327, widest range -0.765 to +0.500 (wearer jackknife, t)
+1. without the suspicious calls: slope -0.5900, widest range -1.372 to +0.141 (profile)
+2. with the slopes for own and wearer's rate: slope -0.1600, widest range -1.014 to +0.694 (wearer jackknife, t)
+     own rate -0.0995, wearer's rate +0.2366
+3. busy measured as voices: slope +0.0026, widest range -0.766 to +0.771 (wearer jackknife, t)
+3. busy measured as all: slope -0.0017, widest range -0.542 to +0.538 (wearer jackknife, t)
+4. one cue coefficient per day: slope -0.1348, widest range -0.747 to +0.477 (wearer jackknife, t)
+4. centred by voice: slope -0.0380, widest range -0.903 to +0.827 (wearer jackknife, t)
+5. without 2015-03-26: slope +0.0861, widest range -0.612 to +0.784 (date jackknife, t)
+6. penalty 0.01: slope -0.1349, widest range -0.790 to +0.520 (wearer jackknife, t)
+7. wearer start 3 to 4 s before: slope -0.1620, widest range -0.647 to +0.296 (profile)
+8. 13 days, no other call : joins 115, expected   70.72, ratio 1.63; all starts 333
+8. 13 days, one or two    : joins  18, expected   10.36, ratio 1.74; all starts 109
+8. 13 days, three or more : joins  25, expected   17.19, ratio 1.45; all starts 314
+8. 2015-03-02, no other call : joins  47, expected   26.60, ratio 1.77; all starts 236
+8. 2015-03-02, one or two    : joins   3, expected    3.42, ratio 0.88; all starts 73
+8. 2015-03-02, three or more : joins  61, expected   49.25, ratio 1.24; all starts 475
+9. inside 2015-03-02, one wearer: slope -0.1796, widest range -0.540 to +0.181 (voice jackknife, t)
+
+### pooled
+gate: T-548 1.9233, without 2015-03-02 2.65, starts with a comparison 1540 and 756
+mean b after a wearer start: 1.470 on 2015-03-02, 0.419 on the other days, slope that explains it -0.53
+all 14 days: slope -0.1621, widest range -0.319 to -0.006 (profile)
+  coefficients -0.1621 +0.6448 -0.3248 -0.0803 -0.0656 +0.4412
+  errors: starts 0.0800, date sandwich 0.0496, date jackknife 0.0547, wearer jackknife 0.0615
+  dates that speak 10 of 14, wearers 13 of 15
+  profile              -0.3192 to -0.0055
+  date sandwich, t     -0.2743 to -0.0498
+  date jackknife, t    -0.2857 to -0.0384
+  wearer jackknife, t  -0.2961 to -0.0280
+without the suspicious calls: slope -0.1334, widest range -1.087 to +0.820 (date jackknife, t)
+busy measured as voices: slope -0.1541, widest range -0.493 to +0.185 (date jackknife, t)
+busy measured as all: slope -0.1849, widest range -0.580 to +0.210 (date jackknife, t)
+centred by voice: slope -0.1246, widest range -0.352 to +0.106 (profile)
+wearer start 3 to 4 s before: slope -0.0823, widest range -0.264 to +0.099 (wearer jackknife, t)
+no slope, days differ, slope SD 0.0: a slope this low in 2.0%, range below 0 in 1.0%
+no slope, days differ, slope SD 0.3: a slope this low in 22.3%, range below 0 in 6.7%
+no slope, wearers differ, slope SD 0.0: a slope this low in 2.7%, range below 0 in 0.3%
+no slope, wearers differ, slope SD 0.3: a slope this low in 25.7%, range below 0 in 7.0%
+

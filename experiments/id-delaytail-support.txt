@@ -1,0 +1,6 @@
+day eligible_tails any_neighbor same_group both_peaks similar_lags within_3dB selected both_late_edges both_selected one_dB_selected
+20181209 1 3 1 1 1 1 1 0 0 0
+20190415 15 29 16 16 16 15 8 6 5 8
+20200620 8 138 125 93 93 29 8 1 1 8
+20200703 3 20 8 6 6 6 2 0 0 2
+20200704 19 178 82 75 74 29 10 2 2 8

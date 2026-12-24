@@ -1,0 +1,33 @@
+{
+  "task_id": "T07",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 29,
+  "n_cue0": 398,
+  "mixed_dates": 4,
+  "dev_base": 0.38522,
+  "dev_cue": 0.387374,
+  "dev_gain": -0.002155,
+  "dev_rel_pct": -0.559,
+  "full_beta": 0.051101,
+  "sign_folds": "7/7",
+  "jk_min": -0.0075,
+  "jk_max": -0.002377,
+  "p_rot": 0.4006,
+  "placebo_gain": 0.019094,
+  "placebo_beta": -0.368848,
+  "later_n": 93,
+  "later_c1": 16,
+  "later_mixed": 5,
+  "later_gain": -0.001844,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": false
+  },
+  "task_name": "a_regular_prefix"
+}

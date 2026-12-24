@@ -1,0 +1,13 @@
+published test on the real table: +0.0007 (-0.0073 to +0.0133), 18575 rows
+400 runs each. 'Seen': interval above 0. Sharper: nearest neighbour first, both seasons, weights by range
+size of real turns   copied        published test: mean, sd, seen      sharper test: mean, sd, seen
+as fitted            0%          +0.0002 0.0071   4%           +0.0008 0.0081   4%        
+as fitted            30%         +0.0027 0.0073   9%           +0.0063 0.0080  14%        
+as fitted            50%         +0.0034 0.0067  10%           +0.0089 0.0079  21%        
+as fitted            80%         +0.0037 0.0067  11%           +0.0107 0.0082  28%        
+as fitted            together    +0.0047 0.0075  12%           +0.0029 0.0079   6%        
+upper limit          0%          -0.0001 0.0071   4%           +0.0007 0.0077   3%        
+upper limit          30%         +0.0070 0.0081  23%           +0.0149 0.0094  44%        
+upper limit          50%         +0.0108 0.0078  32%           +0.0229 0.0088  74%        
+upper limit          80%         +0.0125 0.0080  44%           +0.0244 0.0087  80%        
+upper limit          together    +0.0157 0.0091  42%           +0.0101 0.0095  18%        

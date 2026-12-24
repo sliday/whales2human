@@ -1,0 +1,10 @@
+Savannah Deep and Wilmington
+  all pairs: +0.43 (+0.27 to +0.58), 344 pairs on 45 days; less strangers at the spot +0.36 (+0.17 to +0.53), 318 pairs on 43 days
+  could be one whale heard twice, 3 m/s and 300 m: +0.44 (+0.09 to +0.69), 92 pairs on 28 days; less strangers at the spot +0.39 (-0.02 to +0.67), 89 pairs on 28 days
+  all others: +0.43 (+0.28 to +0.58), 252 pairs on 35 days; less strangers at the spot +0.36 (+0.20 to +0.51), 229 pairs on 33 days
+  both click at the same time for 30 s: +0.43 (+0.25 to +0.60), 123 pairs on 29 days; less strangers at the spot +0.35 (+0.15 to +0.52), 109 pairs on 28 days
+Blake Escarpment
+  all pairs: +0.44 (+0.38 to +0.52), 4621 pairs on 88 days; less strangers at the spot +0.44 (+0.38 to +0.51), 4621 pairs on 88 days
+  could be one whale heard twice, 3 m/s and 300 m: +0.51 (+0.37 to +0.72), 271 pairs on 38 days; less strangers at the spot +0.50 (+0.35 to +0.72), 271 pairs on 38 days
+  all others: +0.44 (+0.37 to +0.52), 4350 pairs on 85 days; less strangers at the spot +0.43 (+0.37 to +0.51), 4350 pairs on 85 days
+  both click at the same time for 30 s: +0.46 (+0.39 to +0.54), 2792 pairs on 76 days; less strangers at the spot +0.45 (+0.39 to +0.53), 2792 pairs on 76 days

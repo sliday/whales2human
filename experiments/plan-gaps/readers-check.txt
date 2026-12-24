@@ -1,0 +1,13 @@
+#1354  2 ms screen on              issues  turns  context error  with cue
+  A, history, target (program)       91    56       0.1123     0.1146
+  A and target (T-1509)             107    59       0.1099     0.1121
+  A only                            107    65       0.1022     0.1043
+#1369  next hunt had not started                      dives  latest    next
+  left the surface, one companion is enough (program)    90  -0.009  +0.471
+  left the surface, every companion                      75  +0.036  +0.473
+  first click, one companion is enough (T-1509)         103  +0.127  +0.489
+  first click, every companion                           86  +0.180  +0.476
+#1445  record starts at   companion's hunts      hunts by date          all   slope
+  second 0               all (program)        [15, 11, 16, 4]         46  +0.331
+  second 0               with a seen start    [14, 11, 16, 4]         45  +0.153
+  first listed click     all (T-1509)         [14, 10, 16, 3]         43  +0.087

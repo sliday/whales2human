@@ -1,0 +1,6 @@
+first 0 min left out, below 30 m: 71% on the right, 16 of 18 tags, two-sided p 0.0013
+first 0 min left out, below 100 m: 83% on the right, 14 of 14 tags, two-sided p 0.0001
+first 10 min left out, below 30 m: 70% on the right, 16 of 17 tags, two-sided p 0.0022
+first 10 min left out, below 100 m: 85% on the right, 14 of 14 tags, two-sided p 0.0001
+first 30 min left out, below 30 m: 75% on the right, 14 of 15 tags, two-sided p 0.0001
+first 30 min left out, below 100 m: 84% on the right, 13 of 13 tags, two-sided p 0.0002

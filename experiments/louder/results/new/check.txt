@@ -1,0 +1,4 @@
+tail, all company    : louder 55, fainter 43, equal 0  p 0.4257  sw140b 55:43
+tail, without overlaps: louder 25, fainter 15, equal 0  p 0.3155  sw140b 25:15
+peak, all company    : louder 56, fainter 33, equal 9  p 0.0955  sw140b 56:33
+peak, without overlaps: louder 22, fainter 15, equal 3  p 0.4140  sw140b 22:15

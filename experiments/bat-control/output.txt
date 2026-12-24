@@ -1,0 +1,16 @@
+open: 9283 cases on 125 days, the addressee leaves in 636
+held out: 9991 cases on 125 days, the addressee leaves in 811
+all eight signs, model A: penalty 1, loss a case 0.1991
+all eight signs, model B: penalty 1, loss a case 0.1996
+all eight signs, model C: penalty 3, loss a case 0.1996
+  Q1 average effect, A to B: saves -0.23% of the loss, days better 50%, p 0.7933
+  Q2 depends on the situation, B to C: saves +0.02% of the loss, days better 47%, p 0.4588
+  both together, A to C: saves -0.21% of the loss, days better 50%, p 0.7081
+first two segments only, model A: penalty 1, loss a case 0.1991
+first two segments only, model B: penalty 1, loss a case 0.1995
+first two segments only, model C: penalty 3, loss a case 0.1998
+  Q1 average effect, A to B: saves -0.20% of the loss, days better 46%, p 0.8826
+  Q2 depends on the situation, B to C: saves -0.11% of the loss, days better 39%, p 0.7111
+  both together, A to C: saves -0.31% of the loss, days better 42%, p 0.8913
+Q4 situation from rhythm alone: 60.6% of pairs ranked right, chance 50.1%, p 0.01
+  isolation/mating protest 92%, fighting/isolation 87%, isolation/threat 85%, isolation/general 83%, isolation/sleeping 82%, feeding/fighting 80%, mating protest/threat 76%, biting/fighting 76%, fighting/sleeping 73%, feeding/threat 73%, feeding/mating protest 73%, fighting/general 72%, mating protest/general 70%, fighting/mating protest 69%, biting/threat 68%, threat/general 65%, threat/sleeping 64%, fighting/threat 63%, mating protest/sleeping 63%, biting/mating protest 58%, biting/sleeping 56%, feeding/general 56%, biting/feeding 55%, biting/general 54%, feeding/sleeping 52%, grooming/sleeping 50%, general/sleeping 49%, grooming/general 49%, grooming/mating protest 48%

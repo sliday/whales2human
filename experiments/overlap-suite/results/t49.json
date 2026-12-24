@@ -1,0 +1,88 @@
+{
+  "task_id": "T49",
+  "name": "mde_dz_10s",
+  "verdict": "POWER_BOUND",
+  "n_dev": 293,
+  "mde_80_m": 1.2333,
+  "power_curve": [
+    {
+      "delta_m": 0.25,
+      "power": 0.0,
+      "n_pass": 0,
+      "n_draws": 40,
+      "g1_pass": 9,
+      "g2_pass": 39,
+      "g3_pass": 1,
+      "g4_pass": 5,
+      "mean_rel_pct": -0.714
+    },
+    {
+      "delta_m": 0.5,
+      "power": 0.15,
+      "n_pass": 6,
+      "n_draws": 40,
+      "g1_pass": 27,
+      "g2_pass": 40,
+      "g3_pass": 7,
+      "g4_pass": 20,
+      "mean_rel_pct": 3.344
+    },
+    {
+      "delta_m": 1.0,
+      "power": 0.625,
+      "n_pass": 25,
+      "n_draws": 40,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g3_pass": 25,
+      "g4_pass": 40,
+      "mean_rel_pct": 17.085
+    },
+    {
+      "delta_m": 1.5,
+      "power": 1.0,
+      "n_pass": 40,
+      "n_draws": 40,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g3_pass": 40,
+      "g4_pass": 40,
+      "mean_rel_pct": 33.197
+    },
+    {
+      "delta_m": 2.0,
+      "power": 1.0,
+      "n_pass": 40,
+      "n_draws": 40,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g3_pass": 40,
+      "g4_pass": 40,
+      "mean_rel_pct": 47.607
+    },
+    {
+      "delta_m": 3.0,
+      "power": 1.0,
+      "n_pass": 40,
+      "n_draws": 40,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g3_pass": 40,
+      "g4_pass": 40,
+      "mean_rel_pct": 67.68
+    },
+    {
+      "delta_m": 4.0,
+      "power": 1.0,
+      "n_pass": 40,
+      "n_draws": 40,
+      "g1_pass": 40,
+      "g2_pass": 40,
+      "g3_pass": 40,
+      "g4_pass": 40,
+      "mean_rel_pct": 78.974
+    }
+  ],
+  "p_rot": null,
+  "dev_gain": null
+}

@@ -1,0 +1,6 @@
+A. pauses after a late click 3553 of 147 tags; B. tag on the nose 99 pauses in 25 dives
+beat kept in 0% of pauses: found A 0.00, B 0.04
+beat kept in 5% of pauses: found A 0.13, B 0.07
+beat kept in 10% of pauses: found A 0.47, B 0.05
+beat kept in 20% of pauses: found A 0.99, B 0.12
+beat kept in 50% of pauses: found A 1.00, B 0.30

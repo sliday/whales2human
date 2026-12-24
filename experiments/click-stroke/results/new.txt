@@ -1,0 +1,8 @@
+A. Norway, one whale: records 27, gaps in strokes 17747, chance limit 97.5% once 0.54%, twice 0.36%
+   once: wave 6.98% longest at 15 degrees, along the prediction 0.83% (records drawn anew -0.17 to 1.99), p 0.0040
+   twice: wave 1.71% longest at 173 degrees, along the prediction -1.18% (records drawn anew -2.01 to -0.35), p 1.0000
+   gaps with a floor distance 17528: wave once 7.03%, with the floor in the model 7.01%, twice 1.71% and 1.72%, slope of the gap on the floor 3.986, wave of the floor distance itself 0.00%
+   usual gap 0.34 s, stroke 6.5 s, wave 24.0 ms, a delay swinging by 8 ms would give 2.6 ms
+B. Dominica, four tags: records 4, gaps in strokes 3959, chance limit 97.5% once 1.11%, twice 0.85%
+   once: wave 0.76% longest at 278 degrees, along the prediction -0.76% (records drawn anew -2.73 to 1.22), p 0.9221
+   twice: wave 0.80% longest at 35 degrees, along the prediction -0.64% (records drawn anew -1.68 to 0.25), p 0.9361

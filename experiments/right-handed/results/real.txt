@@ -1,0 +1,5 @@
+tags 25, whales 18, rolls over 1769, dives 164, by tag 106a 66, 106b 72, 114a 66, 114b 80, 119a 89, 119b 85, 061a 64, 061b 64, 061c 72, 078a 115, 078b 42, 078c 104, 085a 88, 090a 90, 090b 66, 090c 68, 091a 63, 091b 82, 097a 60, 100a 25, 100b 71, 103a 66, 115a 13, 133a 106, 134a 52
+1. all whales: 62.3% by the positive side, whales over half 16 of 18, two-sided p 0.0001
+2. own side: spread of the tags 9.5 points, dives dealt at random 6.8, p 0.0010
+   by tag, % positive: 106a FRUIT 70 (66), 106b SOURSOP 49 (72), 114a SOPH 65 (66), 114b JOCASTA 40 (80), 119a SALLY 64 (89), 119b TBB 46 (85), 061a ? 62 (64), 061b ATWOOD 62 (64), 061c ? 65 (72), 078a FORK 57 (115), 078b NALGENE 67 (42), 078c TWEAK 50 (104), 085a FORK 60 (88), 090a PINCHY 63 (90), 090b FORK 70 (66), 090c ? 74 (68), 091a TBB 65 (63), 091b SAM 74 (82), 097a TBB 50 (60), 100a LAIUS 60 (25), 100b SOPH 80 (71), 103a UNID 59 (66), 115a ? 62 (13), 133a JOCASTA 67 (106), 134a LAIUS 58 (52)
+   the same whale on two tags (9 pairs): differ by 12.1 points, any two tags 10.5, p 0.7290

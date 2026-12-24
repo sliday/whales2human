@@ -1,0 +1,63 @@
+cases 200 without local history 18 {'development': 153, 'later': 29}
+
+===== LOCAL SURPRISE =====
+
+development: cases 153, dates 7 (6 with at least 5), B next 73, changes 18, supported True
+date n B_next changes change&B base full
+106a 6 2 4 1 0.35125 0.32251
+114b 4 2 0 0 0.16542 0.18312
+119a 5 2 0 0 0.24083 0.23961
+061b 92 45 10 5 0.25259 0.25996
+078a 15 8 3 0 0.30052 0.28402
+085a 20 8 1 1 0.20705 0.20308
+090a 11 6 0 0 0.28729 0.30646
+gain: dates of 5+ +1.458%  all dates +0.344%  per case -1.162%  positive dates 4/6
+shift control, 147 movable cases: actual 0.267189 shifted 0.267615
+
+later: cases 29, dates 7 (2 with at least 5), B next 21, changes 5, supported False
+date n B_next changes change&B base full
+091a 10 10 1 1 0.11755 0.10748
+097a 4 2 0 0 0.19612 0.23394
+100b 5 4 1 1 0.22442 0.22621
+103a 3 1 1 1 0.19604 0.21351
+115b 3 3 0 0 0.03596 0.02112
+133a 1 0 0 0 0.26555 0.32519
+134a 3 1 2 1 0.26627 0.28162
+gain: dates of 5+ +2.423%  all dates -8.231%  per case -3.574%  positive dates 1/2
+shift control, 23 movable cases: actual 0.167509 shifted 0.165729
+slope on all development rows -0.042149
+VERDICT FAIL
+one voice only, development: 97 cases, 9 changes, gain dates of 5+ -3.446%, per case -3.779%
+one voice only, later: 29 cases, 5 changes, gain dates of 5+ +0.083%, per case -1.490%
+
+===== TYPE CHANGE =====
+
+development: cases 153, dates 7 (6 with at least 5), B next 73, changes 18, supported True
+date n B_next changes change&B base full
+106a 6 2 4 1 0.35125 0.33383
+114b 4 2 0 0 0.16542 0.16533
+119a 5 2 0 0 0.24083 0.23940
+061b 92 45 10 5 0.25259 0.25102
+078a 15 8 3 0 0.30052 0.29312
+085a 20 8 1 1 0.20705 0.21794
+090a 11 6 0 0 0.28729 0.29268
+gain: dates of 5+ +0.704%  all dates +0.644%  per case +0.232%  positive dates 4/6
+shift control, 91 movable cases: actual 0.271330 shifted 0.252580
+
+later: cases 29, dates 7 (2 with at least 5), B next 21, changes 5, supported False
+date n B_next changes change&B base full
+091a 10 10 1 1 0.11755 0.11580
+097a 4 2 0 0 0.19612 0.21226
+100b 5 4 1 1 0.22442 0.21862
+103a 3 1 1 1 0.19604 0.28188
+115b 3 3 0 0 0.03596 0.02481
+133a 1 0 0 0 0.26555 0.29187
+134a 3 1 2 1 0.26627 0.29059
+gain: dates of 5+ +2.208%  all dates -10.287%  per case -7.050%  positive dates 2/2
+shift control, 15 movable cases: actual 0.204863 shifted 0.186862
+slope on all development rows -0.170841
+same rule, second cue: FAIL
+one voice only, development: 97 cases, 9 changes, gain dates of 5+ -0.248%, per case -1.023%
+one voice only, later: 29 cases, 5 changes, gain dates of 5+ +4.505%, per case -6.021%
+
+mean local bits: changes 3.90 repeats 0.84

@@ -1,0 +1,737 @@
+page,place,links_from_other_pages,own_program,class,first_own_program,first_class
+discoveries/paired-starts.md,README table,126,experiments/source_replay.py,follow,experiments/source_replay.py,follow
+discoveries/dive.md,README table,96,experiments/source_replay.py,follow,experiments/source_replay.py,follow
+discoveries/closing.md,README table,79,experiments/moved_boundary.py,follow,experiments/moved_boundary.py,follow
+discoveries/fourth-click.md,README table,69,experiments/from-words/trace.py,wearer,,no such program
+discoveries/pulse-views.md,README table,27,experiments/pulse_views.py,follow,experiments/pulse_views.py,follow
+discoveries/shared-depth.md,README table,19,,no such program,,no such program
+theories/current/audio-ipi.md,README table,19,experiments/audio_ipi.py,group,experiments/audio_ipi.py,group
+discoveries/shared-course.md,README table,18,,no such program,,no such program
+discoveries/compass-repair.md,README table,17,,no such program,,no such program
+discoveries/group-keeps-course.md,README table,13,,no such program,,no such program
+theories/current/stillness.md,README table,9,experiments/stillness_check.py,wearer,experiments/stillness_check.py,wearer
+discoveries/side-by-side.md,README table,6,experiments/adeon/others.py,follow,experiments/adeon/others.py,follow
+discoveries/closing-clan-ceiling.md,README table,5,,no such program,,no such program
+discoveries/fourth-click-new-encounters.md,README table,5,,no such program,,no such program
+discoveries/fourth-click-birth-robust.md,README table,2,,no such program,,no such program
+discoveries/shared-course-leverage.md,README table,2,,no such program,,no such program
+discoveries/slow-click-hunt-over.md,README table,2,,no such program,,no such program
+theories/current/pivot-stress.md,README table,2,,no such program,,no such program
+discoveries/closing-ceiling.md,README table,1,,no such program,,no such program
+discoveries/paired-starts-robustness.md,README table,1,,no such program,,no such program
+theories/current/tagged-course.md,README table,1,,no such program,,no such program
+discoveries/ending-2005-2012.md,README table,0,,no such program,,no such program
+discoveries/slow-click-listeners.md,README table,0,,no such program,,no such program
+discoveries/published.md,discoveries,10,,no such program,,no such program
+discoveries/fourth-click-fifth.md,discoveries,7,experiments/w04_fifth_click_check.py,follow,,no such program
+discoveries/closing-gap-order.md,discoveries,5,,no such program,,no such program
+discoveries/watkins-pace.md,discoveries,5,,no such program,,no such program
+discoveries/fourth-click-dominica.md,discoveries,4,experiments/fourth_return.py,follow,experiments/fourth_return.py,follow
+discoveries/galapagos-clan-mixture.md,discoveries,3,,no such program,,no such program
+discoveries/balearic-pace.md,discoveries,2,,no such program,,no such program
+discoveries/dive-measurement.md,discoveries,2,experiments/recipient/spectra.py,follow,experiments/recipient/spectra.py,follow
+discoveries/dive-overlap.md,discoveries,2,experiments/recipient/wham.py,follow,experiments/recipient/wham.py,follow
+discoveries/dive-right-edge.md,discoveries,2,experiments/w02_overlap.py,follow,experiments/w02_overlap.py,follow
+discoveries/fourth-click-idcall.md,discoveries,2,,no such program,,no such program
+discoveries/fourth-click-pacific-repertoire.md,discoveries,2,,no such program,,no such program
+discoveries/fourth-click-tail-opening.md,discoveries,2,experiments/w04_tail_opening.py,group,experiments/w04_tail_opening.py,group
+discoveries/fourth-click-tails.md,discoveries,2,experiments/w04_tail_repeat.py,follow,experiments/w04_tail_repeat.py,unused
+discoveries/closing-retagged.md,discoveries,1,,no such program,,no such program
+discoveries/dive-equal-date.md,discoveries,1,experiments/dive.py,wearer,experiments/dive.py,wearer
+discoveries/dive-phase-session.md,discoveries,1,,no such program,,no such program
+discoveries/dive-redundancy.md,discoveries,1,experiments/dive.py,wearer,experiments/dive.py,wearer
+discoveries/fourth-click-birth-context.md,discoveries,1,,no such program,,no such program
+discoveries/fourth-click-caribbean-repertoire.md,discoveries,1,,no such program,,no such program
+discoveries/fourth-click-may20.md,discoveries,1,,no such program,,no such program
+discoveries/fourth-click-tail-transfer.md,discoveries,1,experiments/discovery-numbers/smooth_starts.py,follow,experiments/discovery-numbers/smooth_starts.py,follow
+discoveries/other-whales.md,discoveries,1,,no such program,,no such program
+discoveries/t01-deeper-endpoint.md,discoveries,1,experiments/listener_dive.py,group,experiments/listener_dive.py,group
+discoveries/galapagos-cross-era.md,discoveries,0,,no such program,,no such program
+discoveries/s03-misfit-diagnosis.md,discoveries,0,,no such program,,no such program
+discoveries/smooth-cut.md,discoveries,0,,no such program,,no such program
+theories/current/shared-rhythm.md,current,716,experiments/category_age.py,group,experiments/category_age.py,group
+theories/current/dive-intention.md,current,226,,no such program,,no such program
+theories/current/endings.md,current,91,experiments/endings_followup.py,follow,experiments/endings_followup.py,follow
+theories/current/pair-range.md,current,63,experiments/pair_range.py,wearer,experiments/pair_range.py,wearer
+theories/current/voice-marker.md,current,51,experiments/ipi_roles.py,group,experiments/ipi_roles.py,group
+theories/current/array-pace.md,current,30,,no such program,,no such program
+theories/current/entry-motion.md,current,29,experiments/entry_motion.py,wearer,experiments/entry_motion.py,wearer
+theories/current/companion-stop.md,current,26,experiments/companion-stop/checks.py,unused,,no such program
+theories/current/wearer-join.md,current,26,,no such program,,no such program
+theories/current/coda-clock.md,current,25,experiments/paired_clock.py,group,experiments/paired_clock.py,group
+theories/current/side-by-side.md,current,25,,no such program,,no such program
+theories/current/two-tag-order.md,current,25,experiments/two_tag_order.py,follow,experiments/two_tag_order.py,follow
+theories/current/return-clock.md,current,24,experiments/return_clock.py,wearer,experiments/return_clock.py,wearer
+theories/current/convergence.md,current,22,experiments/convergence.py,wearer,experiments/convergence.py,wearer
+theories/current/deaf-surface.md,current,22,,no such program,,no such program
+theories/current/paired-descent.md,current,22,experiments/paired_descent.py,wearer,experiments/paired_descent.py,wearer
+theories/current/stereo-caller-label.md,current,22,experiments/stereo_caller_label.py,follow,experiments/stereo_caller_label.py,follow
+theories/current/role-free.md,current,20,experiments/role_free.py,follow,experiments/role_free.py,follow
+theories/current/buzz-history.md,current,19,,no such program,,no such program
+theories/current/buzz-within.md,current,19,,no such program,,no such program
+theories/current/alternating-voices.md,current,18,experiments/alternating_voices.py,follow,experiments/alternating_voices.py,follow
+theories/current/pause-summary.md,current,18,,no such program,,no such program
+theories/current/ship-noise-vowel-audit.md,current,17,experiments/ship_noise_vowel_audit.py,unused,,no such program
+theories/current/caller-audio.md,current,16,experiments/caller_audio.py,group,experiments/caller_audio.py,group
+theories/current/remote-shortage.md,current,16,,no such program,,no such program
+theories/current/join-cycle.md,current,14,experiments/join_cycle.py,follow,experiments/join_cycle.py,follow
+theories/current/lead-placebo.md,current,14,experiments/opening_memory.py,follow,experiments/opening_memory.py,follow
+theories/current/partner-switch.md,current,14,experiments/partner_switch.py,follow,experiments/partner_switch.py,follow
+theories/current/buzz-placement.md,current,13,,no such program,,no such program
+theories/current/caller-by-type.md,current,13,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/caller-depth.md,current,13,,no such program,,no such program
+theories/current/reply-gap.md,current,13,experiments/reply_direction.py,group,experiments/reply_direction.py,group
+theories/current/silence-or-schedule.md,current,13,experiments/silence-or-schedule/silence_or_schedule.py,unused,,no such program
+theories/current/bottom-pressure.md,current,12,,no such program,,no such program
+theories/current/buzz-ends.md,current,12,,no such program,,no such program
+theories/current/depth-credit.md,current,12,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/dive-phase.md,current,12,,no such program,,no such program
+theories/current/heard-call.md,current,12,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/pair-voice.md,current,12,experiments/pair_voice_check.py,group,experiments/pair_voice_check.py,group
+theories/current/paired-opening.md,current,12,experiments/paired_opening.py,wearer,,no such program
+theories/current/shared-layer.md,current,12,,no such program,,no such program
+theories/current/two-tag-labels.md,current,12,experiments/caller_audio.py,group,experiments/caller_audio.py,group
+theories/current/annotation-coverage.md,current,11,experiments/recipient/omissions.py,follow,experiments/recipient/omissions.py,follow
+theories/current/click-maker.md,current,11,experiments/click-maker/apply.py,unused,,no such program
+theories/current/joining-summary.md,current,11,,no such program,,no such program
+theories/current/off-beat-join.md,current,11,experiments/off-beat/score.py,group,experiments/off-beat/score.py,group
+theories/current/own-cycle.md,current,11,,no such program,,no such program
+theories/current/spectral-entry.md,current,11,experiments/spectral_entry.py,wearer,experiments/spectral_entry.py,wearer
+theories/current/wrong-labels.md,current,11,experiments/miscredit_direction.py,follow,experiments/miscredit_direction.py,follow
+theories/current/adeon-onsets.md,current,10,,no such program,,no such program
+theories/current/audience-identity.md,current,10,experiments/audience_identity.py,follow,experiments/audience_identity.py,follow
+theories/current/coda-sonar.md,current,10,,no such program,,no such program
+theories/current/last-gap.md,current,10,experiments/last-gap/score.py,follow,,no such program
+theories/current/longer-faster.md,current,10,,no such program,,no such program
+theories/current/one-minute-departure.md,current,10,experiments/listener_dive.py,group,experiments/listener_dive.py,group
+theories/current/quietjoin.md,current,10,experiments/quietjoin_march.py,follow,experiments/quietjoin_march.py,follow
+theories/current/catch-up.md,current,9,,no such program,,no such program
+theories/current/click-avoidance.md,current,9,,no such program,,no such program
+theories/current/injected-response.md,current,9,experiments/injected_response.py,follow,experiments/injected_response.py,follow
+theories/current/missing-codas.md,current,9,,no such program,,no such program
+theories/current/remote-join.md,current,9,,no such program,,no such program
+theories/current/surface-chorus.md,current,9,experiments/reinforcement_data.py,unused,experiments/reinforcement_data.py,unused
+theories/current/adeon-click-attribution.md,current,8,,no such program,,no such program
+theories/current/agreement-scale.md,current,8,experiments/agreement_scale.py,follow,experiments/agreement_scale.py,follow
+theories/current/close-lead.md,current,8,,no such program,,no such program
+theories/current/hawaii-pace.md,current,8,,no such program,,no such program
+theories/current/human-control.md,current,8,,no such program,,no such program
+theories/current/listener-map.md,current,8,experiments/listener-map/gap.py,unused,,no such program
+theories/current/shared-pause.md,current,8,experiments/shared_pause.py,follow,experiments/shared_pause.py,follow
+theories/current/split-switch.md,current,8,experiments/split_switch.py,follow,experiments/split_switch.py,follow
+theories/current/tempo-agreement-scale.md,current,8,experiments/tempo-agreement-scale/score.py,follow,experiments/tempo-agreement-scale/score.py,follow
+theories/current/tempo-pause.md,current,8,,no such program,,no such program
+theories/current/coda-1120.md,current,7,,no such program,,no such program
+theories/current/hunt-together.md,current,7,,no such program,,no such program
+theories/current/may-own-cycle.md,current,7,experiments/third_click_transfer.py,follow,experiments/third_click_transfer.py,follow
+theories/current/moved-boundary.md,current,7,experiments/moved_boundary.py,follow,experiments/moved_boundary.py,follow
+theories/current/own-tag-reply.md,current,7,,no such program,,no such program
+theories/current/pacific-arrival.md,current,7,,no such program,,no such program
+theories/current/paired-records.md,current,7,,no such program,,no such program
+theories/current/wearer-join-interval.md,current,7,,no such program,,no such program
+theories/current/companion-regular.md,current,6,experiments/w02_companions.py,wearer,experiments/w02_companions.py,wearer
+theories/current/count-surprise.md,current,6,experiments/count-surprise/transfer_audio.py,group,experiments/count-surprise/transfer_audio.py,group
+theories/current/deep-rise.md,current,6,experiments/deep_rise.py,wearer,experiments/deep_rise.py,wearer
+theories/current/dive-memory.md,current,6,experiments/dive-memory/dive_memory.py,unused,,no such program
+theories/current/fourth-remote.md,current,6,,no such program,,no such program
+theories/current/joint-quiet.md,current,6,experiments/joint_quiet_thirdparty.py,group,experiments/joint_quiet_thirdparty.py,group
+theories/current/listener-rule.md,current,6,experiments/listener_rule_addendum.py,follow,experiments/listener_rule_addendum.py,unused
+theories/current/longer-faster-caribbean.md,current,6,,no such program,,no such program
+theories/current/may-join.md,current,6,experiments/third_click_transfer.py,follow,experiments/third_click_transfer.py,follow
+theories/current/may-wearer-join.md,current,6,,no such program,,no such program
+theories/current/next-move.md,current,6,experiments/next-move/gap.py,unused,,no such program
+theories/current/pressure-time.md,current,6,,no such program,,no such program
+theories/current/quiet-recruit.md,current,6,experiments/local_turn.py,wearer,experiments/local_turn.py,wearer
+theories/current/remote-sevens.md,current,6,,no such program,,no such program
+theories/current/same-depth-again.md,current,6,,no such program,,no such program
+theories/current/scan-step.md,current,6,,no such program,,no such program
+theories/current/tempo-following.md,current,6,experiments/tempo_following.py,follow,experiments/tempo_following.py,follow
+theories/current/weber.md,current,6,,no such program,,no such program
+theories/current/anonymous-rhythm.md,current,5,,no such program,,no such program
+theories/current/buzz-dive-swap.md,current,5,,no such program,,no such program
+theories/current/buzz-order.md,current,5,,no such program,,no such program
+theories/current/calf-stay.md,current,5,experiments/calf_stay.py,wearer,experiments/calf_posture.py,wearer
+theories/current/chorus-dive.md,current,5,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/coda-1196.md,current,5,,no such program,,no such program
+theories/current/coda-order.md,current,5,experiments/coda_order.py,wearer,experiments/coda_order.py,wearer
+theories/current/count-repeat-transfer.md,current,5,experiments/count-surprise/transfer_audio.py,group,experiments/count-surprise/transfer_audio.py,group
+theories/current/echo-assignments.md,current,5,,no such program,,no such program
+theories/current/encounter-gap.md,current,5,,no such program,,no such program
+theories/current/fair-chance.md,current,5,,no such program,,no such program
+theories/current/fifth-stream.md,current,5,,no such program,,no such program
+theories/current/individual-repeat.md,current,5,,no such program,,no such program
+theories/current/inner-clock.md,current,5,,no such program,,no such program
+theories/current/ipiclock.md,current,5,,no such program,,no such program
+theories/current/joiner-tempo.md,current,5,experiments/joiner_tempo.py,follow,experiments/joiner_tempo.py,follow
+theories/current/late-click.md,current,5,,no such program,,no such program
+theories/current/may-boundaries.md,current,5,,no such program,,no such program
+theories/current/offset.md,current,5,experiments/offset.py,follow,experiments/offset.py,follow
+theories/current/onset-direction.md,current,5,,no such program,,no such program
+theories/current/paired-data.md,current,5,,no such program,,no such program
+theories/current/pause-floor.md,current,5,experiments/pause_floor.py,follow,experiments/pause_floor.py,follow
+theories/current/recipient-sex.md,current,5,experiments/recipient_sex.py,wearer,experiments/recipient_sex.py,wearer
+theories/current/stroke-pause.md,current,5,,no such program,,no such program
+theories/current/buzz-cross-time.md,current,4,,no such program,,no such program
+theories/current/catch-up-forecast.md,current,4,,no such program,,no such program
+theories/current/chorus-join.md,current,4,experiments/chorus_join.py,unused,experiments/chorus_join.py,unused
+theories/current/cold-head.md,current,4,,no such program,,no such program
+theories/current/dive-depth.md,current,4,,no such program,,no such program
+theories/current/dive-windows.md,current,4,experiments/recipient/related.py,follow,experiments/recipient/related.py,follow
+theories/current/first-beat.md,current,4,experiments/first_beat.py,follow,experiments/first_beat.py,follow
+theories/current/fourth-turn.md,current,4,experiments/bend.py,follow,experiments/bend.py,follow
+theories/current/half-second.md,current,4,experiments/half-second/score.py,wearer,experiments/half-second/score.py,wearer
+theories/current/hidden-beat.md,current,4,experiments/hidden_beat_check.py,group,experiments/hidden_beat_check.py,group
+theories/current/own-cycle-2018.md,current,4,,no such program,,no such program
+theories/current/own-cycle-recount.md,current,4,,no such program,,no such program
+theories/current/pacific-form-tempo.md,current,4,,no such program,,no such program
+theories/current/paired-snr.md,current,4,,no such program,,no such program
+theories/current/post-ending-audio.md,current,4,,no such program,,no such program
+theories/current/pulse-partition.md,current,4,,no such program,,no such program
+theories/current/pulse-portability.md,current,4,,no such program,,no such program
+theories/current/rhythm-return.md,current,4,experiments/rhythm_return.py,follow,experiments/rhythm_return.py,follow
+theories/current/role-from-voice.md,current,4,,no such program,,no such program
+theories/current/seven-ceiling.md,current,4,,no such program,,no such program
+theories/current/skipped-turns.md,current,4,experiments/skipped.py,follow,experiments/skipped.py,follow
+theories/current/spectrum-depth.md,current,4,experiments/spectrum_depth.py,follow,experiments/spectrum_depth.py,follow
+theories/current/stroke-high.md,current,4,,no such program,,no such program
+theories/current/tempo-decades.md,current,4,,no such program,,no such program
+theories/current/third-pulse.md,current,4,experiments/pace_following.py,group,experiments/pace_following.py,group
+theories/current/typical-pace.md,current,4,experiments/typical-pace/check.py,follow,experiments/typical-pace/check.py,follow
+theories/current/vertical-line.md,current,4,,no such program,,no such program
+theories/current/voice-dependence.md,current,4,experiments/voice_dependence.py,group,experiments/voice_dependence.py,group
+theories/current/woken.md,current,4,,no such program,,no such program
+theories/current/yield-turn.md,current,4,experiments/yield_turn.py,follow,experiments/yield_turn.py,follow
+theories/current/after-overlap.md,current,3,experiments/after-overlap/check.py,follow,experiments/after-overlap/check.py,follow
+theories/current/age-direction.md,current,3,,no such program,,no such program
+theories/current/approach-click.md,current,3,,no such program,,no such program
+theories/current/array-identity.md,current,3,,no such program,,no such program
+theories/current/asleep.md,current,3,,no such program,,no such program
+theories/current/atwood-return-level.md,current,3,experiments/atwood-return-level/clock_shift.py,group,experiments/atwood-return-level/gain_guard.py,follow
+theories/current/borrowed-rhythm.md,current,3,,no such program,,no such program
+theories/current/call-entropy.md,current,3,experiments/call-entropy/score.py,follow,,no such program
+theories/current/coda-1141.md,current,3,,no such program,,no such program
+theories/current/coda-1261.md,current,3,,no such program,,no such program
+theories/current/coda-1389.md,current,3,experiments/coda_1389.py,follow,experiments/coda_1389.py,follow
+theories/current/coda-815.md,current,3,,no such program,,no such program
+theories/current/content-match.md,current,3,,no such program,,no such program
+theories/current/dialogue-return.md,current,3,experiments/listener.py,group,experiments/listener.py,group
+theories/current/dive-memory-again.md,current,3,,no such program,,no such program
+theories/current/fourth-cross.md,current,3,experiments/fourth_cross_alternate.py,group,experiments/fourth_cross_alternate.py,group
+theories/current/hawaii-coda-effect.md,current,3,,no such program,,no such program
+theories/current/hush-then-call.md,current,3,,no such program,,no such program
+theories/current/interclick-floor.md,current,3,,no such program,,no such program
+theories/current/last-ascent.md,current,3,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/lead-placebo-interval.md,current,3,,no such program,,no such program
+theories/current/may-arrival-order.md,current,3,,no such program,,no such program
+theories/current/missed-click-slope.md,current,3,experiments/missed_click_slope.py,follow,experiments/missed_click_slope.py,follow
+theories/current/ornament-change.md,current,3,experiments/ornament_change.py,follow,experiments/ornament_change.py,follow
+theories/current/overlap-repeat.md,current,3,experiments/overlap_repeat.py,wearer,experiments/overlap_repeat.py,wearer
+theories/current/own-cycle-2018-robust.md,current,3,,no such program,,no such program
+theories/current/partner-fluke.md,current,3,experiments/reply_direction.py,group,experiments/reply_direction.py,group
+theories/current/pressure-tempo.md,current,3,,no such program,,no such program
+theories/current/previous-cue.md,current,3,experiments/previous_cue.py,follow,experiments/previous_cue.py,follow
+theories/current/quorum-descent.md,current,3,,no such program,,no such program
+theories/current/role-arrival.md,current,3,experiments/role_arrival.py,follow,experiments/role_arrival.py,follow
+theories/current/role-recovery.md,current,3,experiments/role_recovery.py,follow,experiments/role_recovery.py,follow
+theories/current/search-posture.md,current,3,,no such program,,no such program
+theories/current/second-table.md,current,3,,no such program,,no such program
+theories/current/sixth-code.md,current,3,experiments/sixth_alignment.py,wearer,experiments/sixth_alignment.py,wearer
+theories/current/slow-ending-caller.md,current,3,,no such program,,no such program
+theories/current/spectral-rank.md,current,3,,no such program,,no such program
+theories/current/spectral-selection.md,current,3,experiments/runs/2026-12-20-spectral-selection/audit.py,wearer,experiments/runs/2026-12-20-spectral-selection/audit.py,wearer
+theories/current/stereo-bands.md,current,3,experiments/stereo_bands.py,follow,experiments/stereo_bands.py,follow
+theories/current/switch-flag.md,current,3,experiments/switch_flag.py,follow,experiments/switch_flag.py,follow
+theories/current/ten-second-total.md,current,3,,no such program,,no such program
+theories/current/third-contour.md,current,3,experiments/third_contour.py,follow,experiments/third_contour.py,follow
+theories/current/topic-words.md,current,3,,no such program,,no such program
+theories/current/two-tags-one-lag.md,current,3,,no such program,,no such program
+theories/current/unit-drift.md,current,3,,no such program,,no such program
+theories/current/unseen-turns.md,current,3,,no such program,,no such program
+theories/current/vowel-match.md,current,3,,no such program,,no such program
+theories/current/adult-coda-approach.md,current,2,,no such program,,no such program
+theories/current/after-tagging.md,current,2,,no such program,,no such program
+theories/current/arrival-level.md,current,2,,no such program,,no such program
+theories/current/bahamas-echo.md,current,2,,no such program,,no such program
+theories/current/braided-paths.md,current,2,,no such program,,no such program
+theories/current/buzz-roll.md,current,2,,no such program,,no such program
+theories/current/buzz-start-or-carry.md,current,2,,no such program,,no such program
+theories/current/buzz-tempo-transfer.md,current,2,,no such program,,no such program
+theories/current/buzz-vertical-retreat.md,current,2,experiments/pair_range.py,wearer,experiments/pair_range.py,wearer
+theories/current/clan-pairs.md,current,2,,no such program,,no such program
+theories/current/click-stroke.md,current,2,,no such program,,no such program
+theories/current/closing-voice.md,current,2,experiments/tail_voice.py,follow,experiments/tail_voice.py,follow
+theories/current/coda-1143.md,current,2,,no such program,,no such program
+theories/current/coda-1440.md,current,2,experiments/coda_1440.py,follow,experiments/coda_1440.py,follow
+theories/current/coda-823.md,current,2,,no such program,,no such program
+theories/current/contact-calls.md,current,2,experiments/contact_duet.py,follow,experiments/contact_duet.py,follow
+theories/current/date-weights.md,current,2,experiments/date-weights/after.py,wearer,experiments/date-weights/after.py,wearer
+theories/current/depth-refresh.md,current,2,,no such program,,no such program
+theories/current/dive-in-step.md,current,2,,no such program,,no such program
+theories/current/donorpairs.md,current,2,,no such program,,no such program
+theories/current/end-warning.md,current,2,,no such program,,no such program
+theories/current/entry-phase.md,current,2,experiments/entry_phase.py,follow,experiments/entry_phase.py,follow
+theories/current/extra-click.md,current,2,experiments/extra-click/score.py,follow,experiments/extra-click/score.py,follow
+theories/current/file-split.md,current,2,experiments/cue-timing/clock_audit.py,follow,experiments/cue-timing/clock_audit.py,follow
+theories/current/first-mark-history.md,current,2,,no such program,,no such program
+theories/current/floor-dip.md,current,2,,no such program,,no such program
+theories/current/frame-qc.md,current,2,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/gap-transfer.md,current,2,experiments/gap_transfer.py,wearer,experiments/gap_transfer.py,wearer
+theories/current/heard-coda.md,current,2,experiments/heard_coda.py,follow,experiments/heard_coda.py,follow
+theories/current/id-adeonline.md,current,2,,no such program,,no such program
+theories/current/intervening-call.md,current,2,experiments/intervening-call/check.py,group,experiments/intervening-call/check.py,group
+theories/current/ipibudget.md,current,2,,no such program,,no such program
+theories/current/layer-stay.md,current,2,,no such program,,no such program
+theories/current/left-before-click.md,current,2,,no such program,,no such program
+theories/current/left-roll.md,current,2,,no such program,,no such program
+theories/current/matched-join-witness.md,current,2,,no such program,,no such program
+theories/current/minimal-vowels.md,current,2,experiments/category_age.py,group,experiments/category_age.py,group
+theories/current/missed-click.md,current,2,,no such program,,no such program
+theories/current/near-join.md,current,2,,no such program,,no such program
+theories/current/neighbour-style.md,current,2,,no such program,,no such program
+theories/current/one-body.md,current,2,,no such program,,no such program
+theories/current/one-whale-ranges.md,current,2,experiments/one_whale_ranges_check.py,follow,experiments/one_whale_ranges_check.py,follow
+theories/current/orca-side.md,current,2,,no such program,,no such program
+theories/current/other-shortage.md,current,2,experiments/other_shortage.py,follow,experiments/other_shortage.py,follow
+theories/current/pace-before-tilt.md,current,2,,no such program,,no such program
+theories/current/paired-descent-sources.md,current,2,experiments/paired_descent_sources.py,follow,experiments/paired_descent_sources.py,group
+theories/current/paired-turn-cue.md,current,2,experiments/paired-turn-cue/turn.py,wearer,experiments/paired-turn-cue/turn.py,wearer
+theories/current/pause-and-role.md,current,2,experiments/pause-and-role.py,follow,experiments/pause-and-role.py,follow
+theories/current/phase-clock.md,current,2,experiments/phase_clock_roster.py,group,experiments/phase_clock_roster.py,group
+theories/current/prefix-tracks.md,current,2,,no such program,,no such program
+theories/current/prolong.md,current,2,experiments/prolong.py,follow,experiments/prolong.py,follow
+theories/current/reciprocity.md,current,2,experiments/reciprocity.py,follow,experiments/reciprocity.py,follow
+theories/current/reply-tempo.md,current,2,experiments/reply-tempo/score.py,follow,experiments/reply-tempo/score.py,follow
+theories/current/rhythm-evidence.md,current,2,experiments/rhythm_evidence.py,wearer,experiments/rhythm_evidence.py,wearer
+theories/current/role-clocks.md,current,2,experiments/role_clocks.py,follow,experiments/role_clocks.py,follow
+theories/current/search-pitch.md,current,2,,no such program,,no such program
+theories/current/shallow-search.md,current,2,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/six-deletions.md,current,2,,no such program,,no such program
+theories/current/stay-resolution.md,current,2,,no such program,,no such program
+theories/current/turns-long.md,current,2,experiments/turns_long.py,follow,experiments/turns_long.py,follow
+theories/current/turns-onset.md,current,2,experiments/turns_onset.py,follow,experiments/turns_onset.py,follow
+theories/current/turns-rhythm.md,current,2,experiments/turns_rhythm.py,follow,experiments/turns_rhythm.py,follow
+theories/current/type-flags.md,current,2,,no such program,,no such program
+theories/current/vertical-retrace.md,current,2,,no such program,,no such program
+theories/current/w01-both-ends.md,current,2,,no such program,,no such program
+theories/current/w03-shared-marks.md,current,2,experiments/w03_shared_marks.py,group,experiments/w03_shared_marks.py,group
+theories/current/w04-recent-lengths.md,current,2,experiments/w04_recent_lengths.py,follow,experiments/w04_recent_lengths.py,follow
+theories/current/w04-recount.md,current,2,,no such program,,no such program
+theories/current/warning-deadlines.md,current,2,,no such program,,no such program
+theories/current/within-rhythm.md,current,2,experiments/within_rhythm.py,wearer,experiments/within_rhythm.py,wearer
+theories/current/young-tilt.md,current,2,experiments/young_tilt.py,follow,experiments/dive.py,wearer
+theories/current/adult-practice.md,current,1,experiments/adult_practice.py,wearer,experiments/adult_practice.py,wearer
+theories/current/age-spectrum.md,current,1,experiments/age_spectrum.py,follow,experiments/age_spectrum.py,follow
+theories/current/answer-order.md,current,1,,no such program,,no such program
+theories/current/azores-beat.md,current,1,,no such program,,no such program
+theories/current/birth-layers.md,current,1,,no such program,,no such program
+theories/current/birth-listeners.md,current,1,,no such program,,no such program
+theories/current/bout-opening-repeat.md,current,1,experiments/bout_opening_repeat_check.py,follow,experiments/bout_opening_repeat.py,talk
+theories/current/buzz-leads.md,current,1,,no such program,,no such program
+theories/current/calf-path.md,current,1,experiments/calf_path.py,group,experiments/calf_path.py,group
+theories/current/clarification-repeat.md,current,1,experiments/clarification-repeat/repair.py,follow,experiments/clarification-repeat/repair.py,follow
+theories/current/clip-provenance.md,current,1,,no such program,,no such program
+theories/current/coarticulation-depth-audit.md,current,1,,no such program,,no such program
+theories/current/coda-1121.md,current,1,,no such program,,no such program
+theories/current/coda-1125.md,current,1,,no such program,,no such program
+theories/current/coda-817.md,current,1,,no such program,,no such program
+theories/current/coda-order-reversibility.md,current,1,experiments/coda_order_reversibility.py,group,experiments/coda_order_reversibility.py,group
+theories/current/companion-addressee.md,current,1,,no such program,,no such program
+theories/current/contact-split.md,current,1,,no such program,,no such program
+theories/current/contrast.md,current,1,,no such program,,no such program
+theories/current/copy-verdict.md,current,1,experiments/copy_verdict.py,follow,experiments/copy_verdict.py,follow
+theories/current/course-error.md,current,1,experiments/caller_audio.py,group,experiments/caller_audio.py,group
+theories/current/covered-calls.md,current,1,,no such program,,no such program
+theories/current/depth-device.md,current,1,,no such program,,no such program
+theories/current/divergent-clock.md,current,1,experiments/divergent_clock.py,follow,experiments/divergent_clock.py,group
+theories/current/doublets.md,current,1,experiments/opening_memory.py,follow,experiments/opening_memory.py,follow
+theories/current/expected-turn.md,current,1,experiments/expected_turn.py,follow,experiments/expected_turn.py,follow
+theories/current/far-drift.md,current,1,,no such program,,no such program
+theories/current/fast-call-deeper.md,current,1,experiments/fast-call-deeper/rehearse.py,group,experiments/dive.py,wearer
+theories/current/field-season.md,current,1,,no such program,,no such program
+theories/current/first-under.md,current,1,,no such program,,no such program
+theories/current/fourth-return.md,current,1,experiments/fourth-return/run.py,group,experiments/fourth-return/run.py,group
+theories/current/glider.md,current,1,,no such program,,no such program
+theories/current/grid-trace.md,current,1,,no such program,,no such program
+theories/current/guadeloupe.md,current,1,,no such program,,no such program
+theories/current/gulf-clocks.md,current,1,,no such program,,no such program
+theories/current/hawaii-crowding.md,current,1,,no such program,,no such program
+theories/current/id-clip-index-control.md,current,1,,no such program,,no such program
+theories/current/identity-near.md,current,1,,no such program,,no such program
+theories/current/ipi-reference-date.md,current,1,experiments/ipi-reference-date/score.py,group,experiments/ipi-reference-date/score.py,group
+theories/current/island-returns.md,current,1,,no such program,,no such program
+theories/current/join-cycle-opportunity-cap.md,current,1,experiments/join_cycle_opportunity_cap.py,follow,experiments/join_cycle_opportunity_cap.py,follow
+theories/current/join-order.md,current,1,experiments/join_order.py,follow,experiments/join_order_check.py,follow
+theories/current/joining-when-busy.md,current,1,experiments/joining_when_busy_check.py,follow,experiments/joining_when_busy_check.py,follow
+theories/current/juvenile-support.md,current,1,,no such program,,no such program
+theories/current/layer-clocks.md,current,1,,no such program,,no such program
+theories/current/layer-follow.md,current,1,,no such program,,no such program
+theories/current/lead-window-bounds.md,current,1,,no such program,,no such program
+theories/current/linked-answers.md,current,1,experiments/linked-answers/count_history.py,follow,experiments/missed_beat.py,follow
+theories/current/louder.md,current,1,experiments/louder/measure.py,unused,experiments/louder/stereo_level_sensitivity.py,unused
+theories/current/motion-transfer-test.md,current,1,experiments/motion_transfer_test.py,wearer,experiments/motion_transfer_test.py,wearer
+theories/current/nursery-mew.md,current,1,,no such program,,no such program
+theories/current/odd-calls.md,current,1,,no such program,,no such program
+theories/current/overdue.md,current,1,experiments/overdue.py,follow,experiments/overdue.py,follow
+theories/current/overlap-reversal.md,current,1,experiments/overlap_reversal.py,follow,experiments/overlap_reversal.py,follow
+theories/current/paired-clocks.md,current,1,experiments/paired_clocks.py,follow,experiments/paired_clocks.py,follow
+theories/current/paired-interruption.md,current,1,experiments/paired_interruption.py,follow,experiments/paired_interruption.py,follow
+theories/current/paired-pull.md,current,1,,no such program,,no such program
+theories/current/past-phase.md,current,1,,no such program,,no such program
+theories/current/path-profile.md,current,1,,no such program,,no such program
+theories/current/pause-across-tags.md,current,1,experiments/pause_across_tags.py,follow,experiments/pause_across_tags.py,unused
+theories/current/phasehunter-coda-benchmark.md,current,1,,no such program,,no such program
+theories/current/prey-profiles.md,current,1,,no such program,,no such program
+theories/current/projected-clash.md,current,1,experiments/paired_posture.py,group,experiments/paired_posture.py,group
+theories/current/remote-peaks.md,current,1,,no such program,,no such program
+theories/current/repeat-bounds.md,current,1,experiments/repeat_bounds.py,wearer,experiments/repeat_bounds.py,wearer
+theories/current/reply-gap-anchor.md,current,1,experiments/reply_gap_anchor.py,follow,experiments/reply_gap_anchor.py,follow
+theories/current/restart-dose.md,current,1,experiments/listener-map/gap.py,unused,,no such program
+theories/current/round-order.md,current,1,,no such program,,no such program
+theories/current/s06-depth-carryover.md,current,1,,no such program,,no such program
+theories/current/search-stop.md,current,1,,no such program,,no such program
+theories/current/sensor-loss.md,current,1,,no such program,,no such program
+theories/current/shared-order.md,current,1,,no such program,,no such program
+theories/current/shared-turn.md,current,1,experiments/tempo-agreement-scale/score.py,follow,experiments/tempo-agreement-scale/score.py,follow
+theories/current/ship-noise.md,current,1,experiments/ship_noise.py,follow,experiments/ship_noise.py,group
+theories/current/side-roll.md,current,1,experiments/side_roll.py,follow,experiments/side_roll.py,follow
+theories/current/sign-ceiling.md,current,1,experiments/w02_overlap.py,follow,experiments/w02_overlap.py,follow
+theories/current/silent-repeat.md,current,1,experiments/silent_repeat.py,follow,experiments/silent_repeat.py,follow
+theories/current/sleeping-heart.md,current,1,,no such program,,no such program
+theories/current/sonar-restart.md,current,1,,no such program,,no such program
+theories/current/sparring-clock.md,current,1,,no such program,,no such program
+theories/current/sparring-sign.md,current,1,,no such program,,no such program
+theories/current/stereo-spacing.md,current,1,,no such program,,no such program
+theories/current/strangers.md,current,1,experiments/strangers/strangers.py,unused,,no such program
+theories/current/surface-opening.md,current,1,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/three-role-order.md,current,1,experiments/three-order/coordination.py,follow,experiments/three-order/coordination.py,group
+theories/current/turn-path.md,current,1,experiments/ipi_roles.py,group,experiments/ipi_roles.py,group
+theories/current/two-animals-tempo.md,current,1,experiments/two-animals-tempo/score.py,follow,experiments/two-animals-tempo/score.py,group
+theories/current/two-kinds.md,current,1,,no such program,,no such program
+theories/current/two-listeners.md,current,1,experiments/two_listeners.py,wearer,experiments/two_listeners.py,wearer
+theories/current/two-tag-pause.md,current,1,experiments/two_tag_pause.py,wearer,experiments/two_tag_pause.py,wearer
+theories/current/unit-memory.md,current,1,,no such program,,no such program
+theories/current/unit-pairs.md,current,1,,no such program,,no such program
+theories/current/vertical-path.md,current,1,experiments/vertical_path.py,wearer,experiments/vertical_path.py,wearer
+theories/current/vowel-length.md,current,1,,no such program,,no such program
+theories/current/vowel-switch.md,current,1,,no such program,,no such program
+theories/current/w01-previous-template.md,current,1,,no such program,,no such program
+theories/current/w01-tail-omission.md,current,1,,no such program,,no such program
+theories/current/w03-delayed-pick.md,current,1,experiments/w03_delayed_pick.py,follow,experiments/w03_delayed_pick.py,follow
+theories/current/watkins-reunion.md,current,1,,no such program,,no such program
+theories/current/wearer-pace-persistence.md,current,1,experiments/wearer-pace-persistence.py,follow,experiments/wearer-pace-persistence.py,unused
+theories/current/whalers.md,current,1,experiments/whalers_limits.py,unused,,no such program
+theories/current/who-bends-first.md,current,1,,no such program,,no such program
+theories/current/width-library.md,current,1,experiments/width-library.py,follow,experiments/width-library.py,follow
+theories/current/accent.md,current,0,,no such program,,no such program
+theories/current/adeon-codas.md,current,0,,no such program,,no such program
+theories/current/adeon-species-disagreement-transfer.md,current,0,,no such program,,no such program
+theories/current/adeon-timescale-decay.md,current,0,,no such program,,no such program
+theories/current/adeon-wideband-ipi.md,current,0,,no such program,,no such program
+theories/current/ais-quiet-windows-and-openwhale.md,current,0,,no such program,,no such program
+theories/current/alternating-cadence.md,current,0,experiments/alternating-cadence/score.py,group,experiments/alternating-cadence/score.py,group
+theories/current/array-pace-coupling.md,current,0,,no such program,,no such program
+theories/current/arrival-bank.md,current,0,experiments/arrival_bank.py,wearer,experiments/arrival_bank.py,wearer
+theories/current/arrival-rebound.md,current,0,,no such program,,no such program
+theories/current/arrows.md,current,0,experiments/arrows.py,follow,experiments/arrows.py,follow
+theories/current/azores-decoys.md,current,0,,no such program,,no such program
+theories/current/backchannel.md,current,0,experiments/backchannel.py,wearer,experiments/backchannel.py,wearer
+theories/current/bat-control.md,current,0,,no such program,,no such program
+theories/current/beam-pace.md,current,0,,no such program,,no such program
+theories/current/before-answer.md,current,0,experiments/before-answer/score.py,group,experiments/before-answer/score.py,group
+theories/current/before-pulse.md,current,0,,no such program,,no such program
+theories/current/birth-endings.md,current,0,,no such program,,no such program
+theories/current/blind-audio-w01.md,current,0,,no such program,,no such program
+theories/current/blind-view.md,current,0,,no such program,,no such program
+theories/current/bridgesound.md,current,0,,no such program,,no such program
+theories/current/buzz-bin.md,current,0,,no such program,,no such program
+theories/current/buzz-five.md,current,0,,no such program,,no such program
+theories/current/buzz-gap.md,current,0,,no such program,,no such program
+theories/current/buzz-lead-lag.md,current,0,,no such program,,no such program
+theories/current/buzz-pause.md,current,0,,no such program,,no such program
+theories/current/calf-ascent.md,current,0,,no such program,,no such program
+theories/current/calf-practice.md,current,0,experiments/calf_practice.py,wearer,experiments/calf_practice.py,wearer
+theories/current/california-codas.md,current,0,experiments/california_second_look.py,group,experiments/california_second_look.py,group
+theories/current/caller-anchor.md,current,0,,no such program,,no such program
+theories/current/caller-own-turn.md,current,0,,no such program,,no such program
+theories/current/caribbean-orders.md,current,0,,no such program,,no such program
+theories/current/chorus-views.md,current,0,,no such program,,no such program
+theories/current/click-rounding.md,current,0,,no such program,,no such program
+theories/current/closing-support.md,current,0,experiments/closing-support/field.py,wearer,,no such program
+theories/current/coda-1095.md,current,0,experiments/coda_1095.py,follow,experiments/coda_1095.py,follow
+theories/current/coda-1102.md,current,0,,no such program,,no such program
+theories/current/coda-1106.md,current,0,experiments/quietjoin_calibration.py,follow,experiments/quietjoin_calibration.py,follow
+theories/current/coda-1118.md,current,0,,no such program,,no such program
+theories/current/coda-1128.md,current,0,,no such program,,no such program
+theories/current/coda-1130.md,current,0,,no such program,,no such program
+theories/current/coda-1135.md,current,0,,no such program,,no such program
+theories/current/coda-1142.md,current,0,,no such program,,no such program
+theories/current/coda-1145.md,current,0,,no such program,,no such program
+theories/current/coda-1150.md,current,0,,no such program,,no such program
+theories/current/coda-1162.md,current,0,,no such program,,no such program
+theories/current/coda-1237.md,current,0,,no such program,,no such program
+theories/current/coda-1251.md,current,0,,no such program,,no such program
+theories/current/coda-1380.md,current,0,,no such program,,no such program
+theories/current/coda-1381.md,current,0,,no such program,,no such program
+theories/current/coda-806.md,current,0,,no such program,,no such program
+theories/current/coda-808.md,current,0,,no such program,,no such program
+theories/current/coda-811.md,current,0,,no such program,,no such program
+theories/current/coda-820.md,current,0,,no such program,,no such program
+theories/current/coda-exit-contour.md,current,0,experiments/coda_exit_contour.py,wearer,experiments/coda_exit_contour.py,wearer
+theories/current/coda-profile-transfer.md,current,0,,no such program,,no such program
+theories/current/coherent-surface-alias.md,current,0,,no such program,,no such program
+theories/current/companion-links.md,current,0,experiments/companion_links.py,wearer,experiments/companion_links.py,wearer
+theories/current/companion-lists.md,current,0,,no such program,,no such program
+theories/current/competing-voices.md,current,0,experiments/competing_voices.py,follow,experiments/competing_voices.py,follow
+theories/current/conductor.md,current,0,experiments/conductor.py,follow,experiments/conductor.py,wearer
+theories/current/count-rhythm.md,current,0,,no such program,,no such program
+theories/current/coverage-risk.md,current,0,,no such program,,no such program
+theories/current/cross-view-callers.md,current,0,,no such program,,no such program
+theories/current/crossclan.md,current,0,experiments/s07_pulse_shape.py,group,experiments/s07_pulse_shape.py,unused
+theories/current/cue-envelope.md,current,0,experiments/cue_envelope.py,wearer,experiments/cue_envelope.py,wearer
+theories/current/day-pace.md,current,0,,no such program,,no such program
+theories/current/dayvoice.md,current,0,,no such program,,no such program
+theories/current/dclde15-pace-coupling.md,current,0,,no such program,,no such program
+theories/current/depth-yield.md,current,0,,no such program,,no such program
+theories/current/descent-reinforcement.md,current,0,experiments/reinforcement.py,wearer,experiments/reinforcement.py,wearer
+theories/current/dip-lag.md,current,0,,no such program,,no such program
+theories/current/disjoint-peers.md,current,0,,no such program,,no such program
+theories/current/dive-floor.md,current,0,,no such program,,no such program
+theories/current/dive-order.md,current,0,,no such program,,no such program
+theories/current/dominica-tempo.md,current,0,,no such program,,no such program
+theories/current/donor-timing.md,current,0,,no such program,,no such program
+theories/current/double-jolt.md,current,0,,no such program,,no such program
+theories/current/edge-budget.md,current,0,,no such program,,no such program
+theories/current/exchange-state.md,current,0,,no such program,,no such program
+theories/current/fair-chance-replay.md,current,0,experiments/fair-chance-replay/replay.py,follow,experiments/fair-chance-replay/reach.py,follow
+theories/current/fifth-arrival.md,current,0,,no such program,,no such program
+theories/current/file-tempo.md,current,0,,no such program,,no such program
+theories/current/first-burst.md,current,0,,no such program,,no such program
+theories/current/first-click-cue.md,current,0,,no such program,,no such program
+theories/current/five-distances.md,current,0,,no such program,,no such program
+theories/current/fixed-code-budget.md,current,0,,no such program,,no such program
+theories/current/follower-age.md,current,0,experiments/follower_age.py,follow,experiments/follower_age.py,follow
+theories/current/footprint.md,current,0,,no such program,,no such program
+theories/current/foreign-accent.md,current,0,,no such program,,no such program
+theories/current/foreign-endings.md,current,0,,no such program,,no such program
+theories/current/front-rear.md,current,0,,no such program,,no such program
+theories/current/gap-budget.md,current,0,,no such program,,no such program
+theories/current/gulf-codas.md,current,0,,no such program,,no such program
+theories/current/gulf-layer.md,current,0,,no such program,,no such program
+theories/current/halving.md,current,0,,no such program,,no such program
+theories/current/head-hold.md,current,0,experiments/head_hold.py,follow,experiments/head_hold.py,follow
+theories/current/heart-turn.md,current,0,,no such program,,no such program
+theories/current/held-marks.md,current,0,,no such program,,no such program
+theories/current/hellenic-budget.md,current,0,,no such program,,no such program
+theories/current/hellenic-files.md,current,0,,no such program,,no such program
+theories/current/hidden-dates.md,current,0,,no such program,,no such program
+theories/current/hidden-position.md,current,0,,no such program,,no such program
+theories/current/hidden-third.md,current,0,,no such program,,no such program
+theories/current/hidden-time.md,current,0,,no such program,,no such program
+theories/current/hinge.md,current,0,,no such program,,no such program
+theories/current/hunt-weber.md,current,0,,no such program,,no such program
+theories/current/id-activitymemory.md,current,0,,no such program,,no such program
+theories/current/id-alertruns.md,current,0,,no such program,,no such program
+theories/current/id-arraycontrol.md,current,0,,no such program,,no such program
+theories/current/id-blindpartition.md,current,0,,no such program,,no such program
+theories/current/id-block.md,current,0,experiments/id_block.py,wearer,experiments/id_block.py,wearer
+theories/current/id-bootstrap.md,current,0,,no such program,,no such program
+theories/current/id-cepstrum.md,current,0,experiments/id_cepstrum_march.py,follow,experiments/id_cepstrum_march.py,follow
+theories/current/id-coincident.md,current,0,,no such program,,no such program
+theories/current/id-competitionload.md,current,0,,no such program,,no such program
+theories/current/id-crossedmark.md,current,0,,no such program,,no such program
+theories/current/id-crosspulse.md,current,0,,no such program,,no such program
+theories/current/id-donortransfer.md,current,0,,no such program,,no such program
+theories/current/id-driftvoice.md,current,0,,no such program,,no such program
+theories/current/id-echoretrieve.md,current,0,,no such program,,no such program
+theories/current/id-eighthpeak.md,current,0,,no such program,,no such program
+theories/current/id-externalpanel.md,current,0,,no such program,,no such program
+theories/current/id-filepool.md,current,0,,no such program,,no such program
+theories/current/id-gapempty.md,current,0,,no such program,,no such program
+theories/current/id-gapplacebo.md,current,0,,no such program,,no such program
+theories/current/id-grid.md,current,0,,no such program,,no such program
+theories/current/id-gridbalance.md,current,0,,no such program,,no such program
+theories/current/id-hydroweak.md,current,0,,no such program,,no such program
+theories/current/id-interleaveaudit.md,current,0,,no such program,,no such program
+theories/current/id-ipilink.md,current,0,,no such program,,no such program
+theories/current/id-labelswap.md,current,0,,no such program,,no such program
+theories/current/id-markambiguity.md,current,0,,no such program,,no such program
+theories/current/id-markdistractor.md,current,0,,no such program,,no such program
+theories/current/id-namebias.md,current,0,,no such program,,no such program
+theories/current/id-negative.md,current,0,,no such program,,no such program
+theories/current/id-overlap.md,current,0,,no such program,,no such program
+theories/current/id-pairaudit.md,current,0,,no such program,,no such program
+theories/current/id-partitiontag.md,current,0,experiments/id_partitiontag.py,follow,experiments/id_partitiontag.py,follow
+theories/current/id-plantedrisk.md,current,0,,no such program,,no such program
+theories/current/id-positivehold.md,current,0,,no such program,,no such program
+theories/current/id-pulse.md,current,0,experiments/id_pulse_nonlinear.py,wearer,experiments/id_pulse_nonlinear.py,wearer
+theories/current/id-pulseassign.md,current,0,,no such program,,no such program
+theories/current/id-pulsebackground.md,current,0,,no such program,,no such program
+theories/current/id-refine.md,current,0,,no such program,,no such program
+theories/current/id-relink.md,current,0,,no such program,,no such program
+theories/current/id-reversaltest.md,current,0,,no such program,,no such program
+theories/current/id-reviewtime.md,current,0,,no such program,,no such program
+theories/current/id-sharedmarks.md,current,0,,no such program,,no such program
+theories/current/id-stitch.md,current,0,,no such program,,no such program
+theories/current/id-stream.md,current,0,experiments/id_stream.py,follow,experiments/id_stream.py,follow
+theories/current/id-trackoverlap.md,current,0,,no such program,,no such program
+theories/current/id-tracks.md,current,0,,no such program,,no such program
+theories/current/id-transfer.md,current,0,experiments/id_transfer.py,follow,experiments/id_transfer.py,follow
+theories/current/id-twoarrays.md,current,0,,no such program,,no such program
+theories/current/id-weakarray.md,current,0,,no such program,,no such program
+theories/current/id-weakreverse.md,current,0,,no such program,,no such program
+theories/current/idle-roles.md,current,0,experiments/idle_roles.py,follow,experiments/idle_roles.py,follow
+theories/current/interference.md,current,0,experiments/interference.py,follow,experiments/interference.py,follow
+theories/current/interleaved.md,current,0,experiments/interleaved.py,follow,experiments/interleaved.py,wearer
+theories/current/join-witness.md,current,0,,no such program,,no such program
+theories/current/joint-switch.md,current,0,experiments/joint_switch.py,follow,experiments/joint_switch.py,follow
+theories/current/keep-five.md,current,0,experiments/keep-five/score.py,follow,experiments/keep-five/score.py,follow
+theories/current/level-switch.md,current,0,,no such program,,no such program
+theories/current/local-contrasts.md,current,0,experiments/local_contrasts.py,wearer,experiments/local_contrasts.py,wearer
+theories/current/local-echo.md,current,0,,no such program,,no such program
+theories/current/long-gap-support.md,current,0,experiments/long_gap_support.py,wearer,experiments/long_gap_support.py,wearer
+theories/current/long-hello.md,current,0,experiments/long-hello/join_check.py,follow,,no such program
+theories/current/male-slow-clicks.md,current,0,,no such program,,no such program
+theories/current/margin-count.md,current,0,,no such program,,no such program
+theories/current/mariana.md,current,0,,no such program,,no such program
+theories/current/matched-distractor.md,current,0,,no such program,,no such program
+theories/current/matched-endings.md,current,0,,no such program,,no such program
+theories/current/matched-phase.md,current,0,experiments/matched_phase.py,follow,experiments/matched_phase.py,follow
+theories/current/maternal-rhythm.md,current,0,,no such program,,no such program
+theories/current/may-five.md,current,0,,no such program,,no such program
+theories/current/midpoint.md,current,0,experiments/midpoint_check.py,follow,experiments/midpoint_check.py,follow
+theories/current/monterey-overlap.md,current,0,,no such program,,no such program
+theories/current/monterey-pace.md,current,0,,no such program,,no such program
+theories/current/motion-context.md,current,0,experiments/motion_context.py,wearer,experiments/motion_context.py,wearer
+theories/current/near-strangers.md,current,0,,no such program,,no such program
+theories/current/newcomer.md,current,0,,no such program,,no such program
+theories/current/next-approach.md,current,0,,no such program,,no such program
+theories/current/next-buzz.md,current,0,,no such program,,no such program
+theories/current/noise-repeats.md,current,0,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/noise-runs.md,current,0,experiments/noise_runs.py,wearer,experiments/noise_runs.py,wearer
+theories/current/northeast-dip.md,current,0,,no such program,,no such program
+theories/current/ntp-rangefinder-controls.md,current,0,experiments/ntp_rangefinder_controls.py,group,experiments/ntp_rangefinder_controls.py,group
+theories/current/offset-effort.md,current,0,experiments/offset-effort/geometry.py,follow,experiments/offset-effort/geometry.py,follow
+theories/current/older-templates.md,current,0,,no such program,,no such program
+theories/current/one-click-edit.md,current,0,experiments/one_click_edit.py,follow,experiments/one_click_edit.py,follow
+theories/current/one-sided-range.md,current,0,experiments/dive.py,wearer,experiments/dive.py,wearer
+theories/current/ongoing-rhythm.md,current,0,experiments/ongoing_rhythm.py,wearer,experiments/ongoing_rhythm.py,wearer
+theories/current/onset-race.md,current,0,,no such program,,no such program
+theories/current/onset-selection.md,current,0,,no such program,,no such program
+theories/current/opening-credit.md,current,0,experiments/off-beat/score.py,group,experiments/off-beat/score.py,group
+theories/current/opening-effort.md,current,0,experiments/opening-effort/copies.py,wearer,experiments/opening-effort/copies.py,wearer
+theories/current/orca-right.md,current,0,,no such program,,no such program
+theories/current/order-cost.md,current,0,,no such program,,no such program
+theories/current/other-role.md,current,0,experiments/other_role.py,wearer,experiments/other_role.py,wearer
+theories/current/overlap-boundaries.md,current,0,experiments/overlap_boundaries.py,follow,experiments/overlap_boundaries.py,follow
+theories/current/pace-reset.md,current,0,experiments/pace-reset/run.py,wearer,experiments/pace-reset/run.py,wearer
+theories/current/pace-stability.md,current,0,experiments/pace-stability/run.py,wearer,experiments/pace-stability/run.py,wearer
+theories/current/pacific-campaign-measurement.md,current,0,,no such program,,no such program
+theories/current/pair-motion.md,current,0,experiments/pair_motion.py,wearer,experiments/pair_motion.py,wearer
+theories/current/pair-span.md,current,0,,no such program,,no such program
+theories/current/paired-bearing.md,current,0,experiments/paired_bearing.py,group,experiments/paired_bearing.py,group
+theories/current/paired-beat.md,current,0,,no such program,,no such program
+theories/current/paired-cut.md,current,0,,no such program,,no such program
+theories/current/paired-dive.md,current,0,,no such program,,no such program
+theories/current/paired-ending.md,current,0,experiments/paired_ending.py,wearer,experiments/paired_ending.py,wearer
+theories/current/paired-evenness.md,current,0,experiments/paired_evenness.py,group,experiments/paired_evenness.py,group
+theories/current/paired-gates.md,current,0,experiments/gate_brier.py,follow,experiments/gate_brier.py,follow
+theories/current/paired-lull.md,current,0,,no such program,,no such program
+theories/current/paired-smooth.md,current,0,experiments/paired_smooth.py,group,experiments/paired_smooth.py,group
+theories/current/paired-turns.md,current,0,experiments/paired_turns.py,wearer,experiments/paired_turns.py,wearer
+theories/current/past-context-links.md,current,0,experiments/risk-availability/reference.py,follow,experiments/risk-availability/reference.py,follow
+theories/current/pause-alignment.md,current,0,experiments/lead-runs/context.py,follow,experiments/two_tag_pause.py,wearer
+theories/current/peak-position.md,current,0,,no such program,,no such program
+theories/current/peak-returns.md,current,0,experiments/peak_returns_check.py,group,experiments/peak_returns_check.py,group
+theories/current/phase-history.md,current,0,,no such program,,no such program
+theories/current/pre-pair-onset-grid.md,current,0,experiments/w03_onset_grid.py,group,experiments/co_onset.py,follow
+theories/current/prefix-order.md,current,0,experiments/prefix-order/analyze.py,follow,experiments/prefix-order/analyze.py,follow
+theories/current/prior-delay.md,current,0,experiments/prior_delay.py,wearer,experiments/prior_delay.py,wearer
+theories/current/pulse-direction.md,current,0,,no such program,,no such program
+theories/current/pulse-guard.md,current,0,,no such program,,no such program
+theories/current/pulse-rivals.md,current,0,,no such program,,no such program
+theories/current/pursuit-gap.md,current,0,,no such program,,no such program
+theories/current/receiver-overlap.md,current,0,,no such program,,no such program
+theories/current/receiver-sample.md,current,0,experiments/receiver_sample.py,wearer,experiments/receiver_sample.py,wearer
+theories/current/recipient-contrast.md,current,0,,no such program,,no such program
+theories/current/recipient-side.md,current,0,,no such program,,no such program
+theories/current/remote-endings.md,current,0,,no such program,,no such program
+theories/current/renew.md,current,0,,no such program,,no such program
+theories/current/reply-bend.md,current,0,,no such program,,no such program
+theories/current/reply-power.md,current,0,experiments/reply_power_check.py,group,experiments/reply_power_check.py,group
+theories/current/reply-source.md,current,0,,no such program,,no such program
+theories/current/restart-wait.md,current,0,experiments/restart_wait.py,wearer,experiments/restart_wait.py,wearer
+theories/current/return-bounds.md,current,0,experiments/return_bounds_check.py,group,experiments/return_bounds_check.py,group
+theories/current/rhythm-maturation.md,current,0,,no such program,,no such program
+theories/current/rhythm-stability.md,current,0,experiments/rhythm_stability.py,wearer,experiments/rhythm_stability.py,wearer
+theories/current/rhythm-universals.md,current,0,,no such program,,no such program
+theories/current/role-history.md,current,0,experiments/role_history.py,wearer,experiments/role_history.py,wearer
+theories/current/role-holdout.md,current,0,experiments/role_holdout.py,group,experiments/role_holdout.py,group
+theories/current/role-horizon.md,current,0,experiments/role_horizon.py,wearer,experiments/role_horizon.py,wearer
+theories/current/role-neighbours.md,current,0,experiments/role_neighbours.py,wearer,experiments/role_neighbours.py,wearer
+theories/current/role-renaming.md,current,0,experiments/role_renaming.py,follow,experiments/role_renaming.py,follow
+theories/current/role-transfer.md,current,0,experiments/role_transfer.py,follow,experiments/role_transfer.py,follow
+theories/current/roll-to-look.md,current,0,,no such program,,no such program
+theories/current/s02-collision.md,current,0,,no such program,,no such program
+theories/current/s09-3of4-pace.md,current,0,,no such program,,no such program
+theories/current/scan-or-gaze.md,current,0,,no such program,,no such program
+theories/current/second-return.md,current,0,experiments/second_return.py,group,experiments/second_return.py,group
+theories/current/shared-drift.md,current,0,,no such program,,no such program
+theories/current/shared-search.md,current,0,experiments/recipient_turn.py,group,experiments/recipient_turn.py,group
+theories/current/single-mark.md,current,0,,no such program,,no such program
+theories/current/skipped-turn.md,current,0,experiments/skipped_turn.py,follow,experiments/skipped_turn.py,wearer
+theories/current/slower-retries.md,current,0,experiments/slower_retries.py,follow,experiments/slower_retries.py,follow
+theories/current/sound-grid.md,current,0,,no such program,,no such program
+theories/current/spacing-change.md,current,0,experiments/spacing_change.py,follow,experiments/spacing_change.py,follow
+theories/current/spacing-transfer.md,current,0,,no such program,,no such program
+theories/current/spectral-forecast.md,current,0,,no such program,,no such program
+theories/current/spectral-imitation.md,current,0,experiments/spectral_imitation.py,follow,experiments/spectral_imitation.py,follow
+theories/current/spectral-step.md,current,0,,no such program,,no such program
+theories/current/spliced.md,current,0,,no such program,,no such program
+theories/current/split-budget.md,current,0,,no such program,,no such program
+theories/current/step-norway.md,current,0,,no such program,,no such program
+theories/current/step-radius.md,current,0,experiments/step_radius.py,wearer,experiments/step_radius.py,wearer
+theories/current/stereo-lead.md,current,0,experiments/stereo-lead.py,follow,experiments/stereo-lead.py,follow
+theories/current/stereo-tail-steering.md,current,0,experiments/stereo-tail-steering/run.py,group,experiments/stereo-tail-steering/run.py,unused
+theories/current/still-time.md,current,0,,no such program,,no such program
+theories/current/streak.md,current,0,,no such program,,no such program
+theories/current/stretch.md,current,0,experiments/stretch.py,follow,experiments/stretch.py,follow
+theories/current/stroke-restart.md,current,0,,no such program,,no such program
+theories/current/superposed-lead.md,current,0,,no such program,,no such program
+theories/current/surface-pairs.md,current,0,experiments/recipient_pace.py,follow,experiments/recipient_pace.py,follow
+theories/current/swing.md,current,0,experiments/swing.py,unused,experiments/swing.py,unused
+theories/current/switch-keys.md,current,0,,no such program,,no such program
+theories/current/switch-transfer.md,current,0,experiments/switch_transfer.py,wearer,experiments/switch_transfer.py,wearer
+theories/current/tempo-agreement-windows.md,current,0,experiments/tempo-agreement-windows/score.py,follow,experiments/tempo-agreement-windows/score.py,follow
+theories/current/tempo-loop.md,current,0,experiments/tempo_loop.py,follow,experiments/tempo_loop.py,wearer
+theories/current/tempo-roles.md,current,0,experiments/tempo-roles/run.py,group,experiments/tempo-roles/run.py,group
+theories/current/tempo-view-agreement.md,current,0,experiments/tempo_view_agreement.py,follow,experiments/tempo_view_agreement.py,group
+theories/current/tempo-weights.md,current,0,,no such program,,no such program
+theories/current/tempoalias.md,current,0,experiments/tempoalias.py,follow,experiments/tempoalias.py,follow
+theories/current/terminal-censoring.md,current,0,experiments/w02_overlap.py,follow,experiments/w02_overlap.py,follow
+theories/current/terminal-ornament.md,current,0,experiments/ornament_audit.py,follow,experiments/ornament_audit.py,follow
+theories/current/third-path.md,current,0,,no such program,,no such program
+theories/current/threshold-transfer.md,current,0,experiments/threshold_transfer_check.py,group,experiments/threshold_transfer_check.py,group
+theories/current/tide-depth.md,current,0,,no such program,,no such program
+theories/current/track-rejection.md,current,0,,no such program,,no such program
+theories/current/turn-continuity.md,current,0,experiments/turn-continuity/check.py,wearer,experiments/turn-continuity/check.py,wearer
+theories/current/turns-boundaries.md,current,0,experiments/turns_boundaries.py,follow,experiments/turns_boundaries.py,follow
+theories/current/twin-start.md,current,0,experiments/twin_start.py,wearer,experiments/twin_start.py,wearer
+theories/current/type-budget.md,current,0,,no such program,,no such program
+theories/current/typed-long-tempo.md,current,0,,no such program,,no such program
+theories/current/typeexpiry.md,current,0,,no such program,,no such program
+theories/current/uneven-return.md,current,0,experiments/uneven-return/run.py,group,experiments/uneven-return/run.py,group
+theories/current/unit-arrival.md,current,0,,no such program,,no such program
+theories/current/unit-convergence.md,current,0,,no such program,,no such program
+theories/current/variety-next.md,current,0,experiments/variety_next.py,follow,experiments/variety_next.py,follow
+theories/current/w01-prefix-rise.md,current,0,,no such program,,no such program
+theories/current/w01-rhythm-template.md,current,0,,no such program,,no such program
+theories/current/w02-before-crossing.md,current,0,experiments/ending-change/score.py,follow,experiments/dive.py,wearer
+theories/current/w03-short-gap.md,current,0,experiments/w03_short_gap.py,group,experiments/w03_short_gap.py,group
+theories/current/wait-count-power.md,current,0,experiments/wait-count-power/check_power.py,follow,experiments/wait-count-power/power.py,follow
+theories/current/warning-expiry.md,current,0,experiments/first_beat.py,follow,experiments/first_beat.py,follow
+theories/current/wave-arrow.md,current,0,,no such program,,no such program
+theories/current/way-down.md,current,0,,no such program,,no such program
+theories/current/weber-openwhale-audit.md,current,0,,no such program,,no such program
+theories/current/week-apart.md,current,0,,no such program,,no such program
+theories/current/when-known.md,current,0,experiments/when_known.py,wearer,experiments/when_known.py,wearer
+theories/current/window-padding.md,current,0,experiments/s07_window_edge.py,follow,experiments/s07_window_edge.py,unused

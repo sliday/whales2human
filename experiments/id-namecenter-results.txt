@@ -1,0 +1,54 @@
+marks boundary=0 edge=1 tie=0 valid=80 same=54
+offset range and median absolute -88 69 7.0
+lag Counter({(1.0, 1.0): 14, (0.5, 0.5): 5, (0.5, 0.0): 1})
+higher Counter({(1.0, 1.0): 13, (0.0, 0.0): 7})
+all 20 20 18
+original_lag 14 6 0 0.85 0.8472222222222222
+refined_lag 14 5 1 0.825 0.8194444444444444
+original_higher 13 0 7 0.65 0.6111111111111112
+refined_higher 13 0 7 0.65 0.6111111111111112
+0 10 10 10
+original_lag 8 2 0 0.9 0.9
+refined_lag 8 2 0 0.9 0.9
+original_higher 5 0 5 0.5 0.5
+refined_higher 5 0 5 0.5 0.5
+1 10 10 8
+original_lag 6 4 0 0.8 0.78125
+refined_lag 6 3 1 0.75 0.71875
+original_higher 8 0 2 0.8 0.75
+refined_higher 8 0 2 0.8 0.75
+2005-02-02 2 2 2
+original_lag 2 0 0 1.0 1.0
+refined_lag 2 0 0 1.0 1.0
+original_higher 2 0 0 1.0 1.0
+refined_higher 2 0 0 1.0 1.0
+2005-02-03 14 14 13
+original_lag 9 5 0 0.8214285714285714 0.8269230769230769
+refined_lag 9 4 1 0.7857142857142857 0.7884615384615384
+original_higher 8 0 6 0.5714285714285714 0.5384615384615384
+refined_higher 8 0 6 0.5714285714285714 0.5384615384615384
+2005-02-07 3 3 2
+original_lag 3 0 0 1.0 1.0
+refined_lag 3 0 0 1.0 1.0
+original_higher 2 0 1 0.6666666666666666 0.5
+refined_higher 2 0 1 0.6666666666666666 0.5
+2005-02-17 1 1 1
+original_lag 0 1 0 0.5 0.5
+refined_lag 0 1 0 0.5 0.5
+original_higher 1 0 0 1.0 1.0
+refined_higher 1 0 0 1.0 1.0
+5130 5561 2 2 2
+original_lag 2 0 0 1.0 1.0
+refined_lag 2 0 0 1.0 1.0
+original_higher 2 0 0 1.0 1.0
+refined_higher 2 0 0 1.0 1.0
+5560 5561 14 14 13
+original_lag 8 6 0 0.7857142857142857 0.7884615384615384
+refined_lag 8 5 1 0.75 0.75
+original_higher 8 0 6 0.5714285714285714 0.5384615384615384
+refined_higher 8 0 6 0.5714285714285714 0.5384615384615384
+5560 5727 4 4 3
+original_lag 4 0 0 1.0 1.0
+refined_lag 4 0 0 1.0 1.0
+original_higher 3 0 1 0.75 0.6666666666666666
+refined_higher 3 0 1 0.75 0.6666666666666666

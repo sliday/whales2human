@@ -1,0 +1,17 @@
+Turn of the body in 2 seconds. Median miss against the tag itself, degrees
+tag        seconds  turn by the tag  published angles  new pitch and heading, old roll  whole=True
+sw14_106b    10650            11.49              0.00                             1.08        0.00
+sw14_114b     7955            10.66              0.00                             0.63        0.00
+sw15_061b     8793             9.13              0.00                             0.98        0.00
+sw15_061c     5738             8.93              0.01                             0.52        0.00
+sw15_090a    12240             9.55              0.00                             0.52        0.00
+sw15_090b     3425            11.10              0.00                             1.46        0.00
+sw15_090c     5574             9.73              0.00                             1.42        0.00
+sw15_091a     4383            10.62              0.00                             0.36        0.00
+sw15_100a     2871             8.12              0.00                             0.30        0.00
+sw16_103a     4921            10.09              0.00                             0.32        0.00
+sw16_115a     6338            14.29              0.00                             2.10        0.00
+sw16_133a     2767            10.49              0.02                             2.45        0.00
+sw16_133b      483            28.12              0.00                             8.56        0.00
+sw16_134a     2841             9.95              0.00                             0.21        0.00
+the middle of 14 tags                           0.00                             0.80        0.00

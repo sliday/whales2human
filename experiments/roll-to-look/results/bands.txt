@@ -1,0 +1,5 @@
+roll   0 to  30: 26% of the time | toward back or belly 49.1%, above half on 10 of 22 tags, one-sided p over dates 0.57971 | toward back or belly 0.91, toward a flank 0.95 degrees a second
+roll  30 to  60: 17% of the time | toward back or belly 56.7%, above half on 20 of 22 tags, one-sided p over dates 0.00018 | toward back or belly 1.08, toward a flank 0.82 degrees a second
+roll  60 to 120: 29% of the time | toward back or belly 64.1%, above half on 22 of 22 tags, one-sided p over dates 0.00006 | toward back or belly 1.28, toward a flank 0.71 degrees a second
+roll 120 to 150: 14% of the time | toward back or belly 61.8%, above half on 21 of 21 tags, one-sided p over dates 0.00006 | toward back or belly 1.26, toward a flank 0.78 degrees a second
+roll 150 to 180: 15% of the time | toward back or belly 61.0%, above half on 22 of 22 tags, one-sided p over dates 0.00006 | toward back or belly 1.24, toward a flank 0.79 degrees a second

@@ -1,0 +1,11 @@
+no mark                              share right 0.30 error 0.087 | p<=.05 0.033 p<=.02 0.005 HOLDS 0.007 DRIFTS 0.485 OPEN 0.507
+no mark, recorder differs by year    share right 0.30 error 0.059 | p<=.05 0.107 p<=.02 0.037 HOLDS 0.040 DRIFTS 0.128 OPEN 0.833
+no mark, a family's day alike        share right 0.32 error 0.169 | p<=.05 0.030 p<=.02 0.010 HOLDS 0.000 DRIFTS 0.880 OPEN 0.120
+no mark, each whale's day alike      share right 0.30 error 0.171 | p<=.05 0.040 p<=.02 0.020 HOLDS 0.000 DRIFTS 0.882 OPEN 0.117
+tight mark, clean                    share right 0.89 error 0.019 | p<=.05 1.000 p<=.02 1.000 HOLDS 0.993 DRIFTS 0.000 OPEN 0.007
+tight mark, 10% bad                  share right 0.74 error 0.040 | p<=.05 0.953 p<=.02 0.940 HOLDS 0.233 DRIFTS 0.007 OPEN 0.760
+tight mark, sizes twice as alike     share right 0.63 error 0.040 | p<=.05 0.840 p<=.02 0.713 HOLDS 0.233 DRIFTS 0.013 OPEN 0.753
+drift at the limit (0.055)           share right 0.66 error 0.071 | p<=.05 0.887 p<=.02 0.767 HOLDS 0.047 DRIFTS 0.313 OPEN 0.640
+loose mark (0.10)                    share right 0.58 error 0.117 | p<=.05 0.693 p<=.02 0.580 HOLDS 0.007 DRIFTS 0.687 OPEN 0.307
+loose mark (0.15)                    share right 0.51 error 0.167 | p<=.05 0.487 p<=.02 0.327 HOLDS 0.000 DRIFTS 0.900 OPEN 0.100
+artefact: 30% hold another whale     share right 0.50 error 0.089 | p<=.05 0.487 p<=.02 0.340 HOLDS 0.000 DRIFTS 0.307 OPEN 0.693

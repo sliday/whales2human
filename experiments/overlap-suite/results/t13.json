@@ -1,0 +1,33 @@
+{
+  "task_id": "T13",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 293,
+  "n_cue1": 83,
+  "n_cue0": 210,
+  "mixed_dates": 4,
+  "dev_base": 0.165831,
+  "dev_cue": 0.169827,
+  "dev_gain": -0.003996,
+  "dev_rel_pct": -2.41,
+  "full_beta": 0.062051,
+  "sign_folds": "7/7",
+  "jk_min": -0.008658,
+  "jk_max": -0.00163,
+  "p_rot": 0.8641,
+  "placebo_gain": -0.002633,
+  "placebo_beta": 0.043341,
+  "later_n": 65,
+  "later_c1": 19,
+  "later_mixed": 6,
+  "later_gain": 0.001376,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": true
+  },
+  "name": "arc_10s"
+}

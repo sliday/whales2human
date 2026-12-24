@@ -1,0 +1,5 @@
+Planted in the test years
+  2% of the starts are followed by another whale's within a minute: +1.4 in 100, interval above 0 in 100%, called independent in 100%
+  4% of the starts are followed by another whale's within a minute: +2.5 in 100, interval above 0 in 100%, called independent in 2%
+  6% of the starts are followed by another whale's within a minute: +3.6 in 100, interval above 0 in 100%, called independent in 0%
+  10% of the starts are followed by another whale's within a minute: +5.7 in 100, interval above 0 in 100%, called independent in 0%

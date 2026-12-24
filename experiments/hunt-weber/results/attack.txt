@@ -1,0 +1,4 @@
+best law by tag, 135 tags: {'weber': 100, 'counter': 30, 'fixed': 5}; Weber fit: fixed error 4.1 ms, 1.8% of the gap in the median tag (quartiles 1.2 to 2.4)
+beta for gaps above 0.5 s: 0.69 (95% 0.54 to 0.85), 115 tags
+neighbouring gaps against the usual one: correlation +0.66 in the median tag (0: free errors of a timer, above 0: the tempo itself moves)
+beta in the steadiest 30% of places, judged by the gaps around: 0.62 (95% 0.50 to 0.74), 125 tags

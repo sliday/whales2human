@@ -92,3 +92,50 @@ $ own_clock.py D
 4405963:  9.6 days, 453 fixes. Surfacing before the fix, s: -6.0, -5.5, -3.7, -4.2, -3.8, -4.4. Drift -0.02 s a day (error 0.06). At second 0 to 4 of a minute 41% of fixes, evenly it would be 8%
 4700837:  9.5 days, 281 fixes. Surfacing before the fix, s: -2.7, -2.6, -1.8, -2.8, -2.9, -2.6. Drift -0.04 s a day (error 0.05). At second 0 to 4 of a minute 17% of fixes, evenly it would be 8%
 4810843: 26.7 days, 849 fixes. Surfacing before the fix, s: -3.5, -4.4, -4.1, -3.1, -3.0, -2.4. Drift +0.06 s a day (error 0.01). At second 0 to 4 of a minute 33% of fixes, evenly it would be 8%
+
+$ early.py D
+without the pair 4405841 and 4405963
+  departures, hour  0 to 50: 37 of 323, by chance 22.4, p 0.0066
+  departures, hour  0 to  6: 16 of 52, by chance 6.3, p 0.0022
+  departures, hour  6 to 50: 21 of 271, by chance 16.1, p 0.1372
+  departures, hour  0 to 12: 22 of 108, by chance 11.6, p 0.0052
+  departures, hour 12 to 50: 15 of 215, by chance 10.8, p 0.1198
+  departures, hour  0 to 25: 29 of 193, by chance 15.9, p 0.0048
+  departures, hour 25 to 50: 8 of 130, by chance 6.5, p 0.3428
+  arrivals, hour  0 to 50: 37 of 327, by chance 22.8, p 0.0058
+  arrivals, hour  0 to  6: 16 of 52, by chance 6.3, p 0.0022
+  arrivals, hour  6 to 50: 21 of 275, by chance 16.5, p 0.1340
+  arrivals, hour  0 to 12: 22 of 109, by chance 12.0, p 0.0074
+  arrivals, hour 12 to 50: 15 of 218, by chance 10.8, p 0.0996
+  arrivals, hour  0 to 25: 31 of 194, by chance 16.3, p 0.0028
+  arrivals, hour 25 to 50: 6 of 133, by chance 6.5, p 0.6352
+all six pairs
+  departures, hour  0 to 50: 54 of 400, by chance 28.7, p 0.0010
+  departures, hour  0 to  6: 19 of 62, by chance 7.3, p 0.0024
+  departures, hour  6 to 50: 35 of 338, by chance 21.4, p 0.0084
+  departures, hour  0 to 12: 27 of 129, by chance 13.5, p 0.0032
+  departures, hour 12 to 50: 27 of 271, by chance 15.2, p 0.0062
+  departures, hour  0 to 25: 42 of 236, by chance 19.5, p 0.0012
+  departures, hour 25 to 50: 12 of 164, by chance 9.1, p 0.2092
+  arrivals, hour  0 to 50: 50 of 404, by chance 29.0, p 0.0020
+  arrivals, hour  0 to  6: 19 of 62, by chance 7.3, p 0.0020
+  arrivals, hour  6 to 50: 31 of 342, by chance 21.7, p 0.0266
+  arrivals, hour  0 to 12: 26 of 130, by chance 13.9, p 0.0044
+  arrivals, hour 12 to 50: 24 of 274, by chance 15.1, p 0.0186
+  arrivals, hour  0 to 25: 39 of 237, by chance 19.9, p 0.0022
+  arrivals, hour 25 to 50: 11 of 167, by chance 9.1, p 0.2896
+that pair alone
+  departures, hour  0 to 50: 17 of 77, by chance 6.2, p 0.0118
+  departures, hour  0 to  6: 3 of 10, by chance 1.0, p 0.1152
+  departures, hour  6 to 50: 14 of 67, by chance 5.2, p 0.0100
+  departures, hour  0 to 12: 5 of 21, by chance 1.9, p 0.0836
+  departures, hour 12 to 50: 12 of 56, by chance 4.4, p 0.0094
+  departures, hour  0 to 25: 13 of 43, by chance 3.6, p 0.0118
+  departures, hour 25 to 50: 4 of 34, by chance 2.6, p 0.2446
+  arrivals, hour  0 to 50: 13 of 77, by chance 6.2, p 0.0476
+  arrivals, hour  0 to  6: 3 of 10, by chance 1.0, p 0.1302
+  arrivals, hour  6 to 50: 10 of 67, by chance 5.2, p 0.0490
+  arrivals, hour  0 to 12: 4 of 21, by chance 1.9, p 0.1330
+  arrivals, hour 12 to 50: 9 of 56, by chance 4.4, p 0.0518
+  arrivals, hour  0 to 25: 8 of 43, by chance 3.6, p 0.0786
+  arrivals, hour 25 to 50: 5 of 34, by chance 2.6, p 0.1256

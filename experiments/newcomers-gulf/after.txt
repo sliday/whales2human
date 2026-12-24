@@ -1,0 +1,11 @@
+                                                          every newcomer alike | every pair alike | every day alike
+as scored                                                 -0.013 (-0.062 to +0.022) | -0.013 (-0.056 to +0.007) | -0.085 (-0.181 to +0.003) | 655 newcomers, 32 days
+half a minute to one minute later                         +0.016 (-0.018 to +0.042) | +0.014 (-0.014 to +0.034) | -0.064 (-0.133 to +0.007) | 677 newcomers, 32 days
+4 to 6 minutes later                                      +0.049 (-0.010 to +0.127) | +0.008 (-0.036 to +0.089) | -0.006 (-0.114 to +0.098) | 647 newcomers, 32 days
+the first 10 minutes of the newcomer                      +0.032 (-0.009 to +0.068) | +0.014 (-0.023 to +0.037) | -0.028 (-0.130 to +0.077) | 629 newcomers, 32 days
+the first 40 minutes                                      -0.012 (-0.062 to +0.022) | -0.010 (-0.057 to +0.011) | -0.084 (-0.180 to +0.005) | 655 newcomers, 32 days
+one first whale only                                      -0.027 (-0.108 to +0.059) | -0.027 (-0.108 to +0.059) | -0.056 (-0.168 to +0.052) | 192 newcomers, 31 days
+three first whales or more                                -0.041 (-0.108 to -0.009) | -0.028 (-0.089 to -0.010) | -0.041 (-0.120 to +0.049) | 317 newcomers, 20 days
+the first whale heard for 10 minutes or more before       -0.031 (-0.104 to +0.016) | -0.023 (-0.077 to +0.003) | -0.133 (-0.291 to +0.017) | 448 newcomers, 27 days
+the last whale to start before the newcomer               -0.004 (-0.079 to +0.043) | -0.005 (-0.079 to +0.040) | -0.090 (-0.184 to -0.006) | 609 newcomers, 32 days
+nobody else heard in the two hours before                 -0.071 (-0.192 to +0.023) | -0.085 (-0.177 to +0.026) | -0.104 (-0.262 to +0.041) | 57 newcomers, 22 days

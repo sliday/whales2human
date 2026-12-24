@@ -1,0 +1,34 @@
+# T-2691 · Does a known caller's coda predict a listener's next dive?
+
+**Status: proposed and untested.** No candidate-source data have been accessed or scored. The new-data leads in [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) remain pending.
+
+## Hypothesis
+
+At matched times near the surface, does a verified coda arrival from a known caller predict a lower chance of sustained dive onset within 120 s? Adding the cue must improve held-out forecasts beyond recent movement, time since ascent and earlier coda counts. Divide the matched risk ratio by the mean of the eight shifted ratios. Use this contrast Q for the size threshold (≤0.67), direction and power target (0.50). Even a successful forecast cannot establish hearing or a response.
+
+## Why this test follows the existing work
+
+The prior studies by @Danikanik (#1577, #1593, #1667) and @kateryna-che (#1606) draw on the Dominica Sperm Whale Project records, with depth from Jacobs et al. [S06](../../SOURCES.md#s06-depth-and-posture) and coda annotations from Assayag et al. [S19A](../../SOURCES.md#s19a-retagged-deployment). We cite their published comparisons only.
+
+- [T-2642 / #2642](https://github.com/DenisSergeevitch/whales2human/pull/2642) tested movement after another whale's coda on S19A/S06, but the caller was not independently known and the Dominica encounters are spent.
+- [T-1667 / #1667](https://github.com/DenisSergeevitch/whales2human/pull/1667) is the closest prior cue test: another whale's coda in the previous minute and departure within 10 seconds, on six reused Dominica dates. Its own sensitivity estimate needed 48 comparable dates for a doubled departure rate. [#2693](https://github.com/DenisSergeevitch/whales2human/pull/2693) stresses estimating detectability for the exact endpoint before scoring. T-2691 is a new-encounter transfer and attribution follow-up, not a first test of any coda cue.
+- [T-1577 / #1577](https://github.com/DenisSergeevitch/whales2human/pull/1577) pooled own and other calls on reused recordings. For other calls alone with the wearer silent, the [result](next-move.md) was unclear (p = .15–.27). [T-1593 / #1593](https://github.com/DenisSergeevitch/whales2human/pull/1593) did not repeat it on nine other tags and had about 1% power. In [T-1606 / #1606](https://github.com/DenisSergeevitch/whales2human/pull/1606), the corrected unique-rest count was 0/15 in the last minute against 3.7 expected by chance, while coda silence also extended one to five minutes before departure. That does not isolate a last-minute holding effect.
+- [#2692](https://github.com/DenisSergeevitch/whales2human/pull/2692) tests station-level whale presence around a survey ship. It has no known caller, received-coda arrival, or continuous recipient movement, so it does not supply eligible events for this test.
+- [#2627](https://github.com/DenisSergeevitch/whales2human/pull/2627), [#2637](https://github.com/DenisSergeevitch/whales2human/pull/2637), and [#2655](https://github.com/DenisSergeevitch/whales2human/pull/2655) cover call timing, repetition, and a planned next-click shift. They do not test a recipient's sustained movement after a verified arrival from a known caller.
+- [#2595](https://github.com/DenisSergeevitch/whales2human/pull/2595) shows why local role numbers cannot establish persistent identity. [#2681](https://github.com/DenisSergeevitch/whales2human/pull/2681), [#2657](https://github.com/DenisSergeevitch/whales2human/pull/2657), and [#2578](https://github.com/DenisSergeevitch/whales2human/pull/2578) motivate controls that keep timing patterns from standing in for caller identity or coupling.
+
+## Planned test
+
+[@DenisSergeevitch's review](https://github.com/DenisSergeevitch/whales2human/pull/2691#pullrequestreview-6499985887) gives a counterexample. Calls gradually fading over five minutes before departure predicted fewer dives even though calls never changed movement. The reported two-minute risk ratio was 0.49–0.56 and forecasts beat shifted calls. A one-minute hold looked similar. The review simulations have not been independently replayed here. **Gradual fade remains an unresolved explanation even if every gate passes.**
+
+The [revised plan](../../experiments/known-caller-dive/plan.md) freezes probabilities at the first tick when completion, direct arrival and identity are verified or at a quiet control tick. Both use only information available then. Pairing later selects from saved controls on earlier ascents. Later calls stay in both arms. Score whether the recipient crosses 30 m within 120 s, stays at least that deep for 30 s and deepens by at least 10 m over those 30 s. Accuracy applies to the matched roster.
+
+The [matching review](https://github.com/DenisSergeevitch/whales2human/pull/2691#pullrequestreview-6500237295) showed that spacing and age tolerance alone could push the raw ratio to 0.61–0.78. Keep the same components across actual calls and shifts and resample them together for Q. This adjustment does not guarantee removal of selection bias. Require better forecasts than the baseline and an advantage over shifted cues. The cue risk must be lower than the control risk in seconds 1–60, with a greater relative deficit in seconds 1–60 than 61–300, with the later risk-ratio lower bound above 0.67. The [timing review](https://github.com/DenisSergeevitch/whales2human/pull/2691#pullrequestreview-6500453817) found that matching alone can produce that shape. Also require the lower interval limit for the actual early–late cross-product difference minus its mean under the eight shifts to exceed zero. Resample all requirements together. The [constructed example](../../experiments/known-caller-dive/plan.md#scores-and-timing-of-the-forecast) shows why this cross-product can differ even at identical early and late ratios. They cannot distinguish why it works.
+
+Keep shared encounters, dates and identified animals together. Fit only on development components. Before opening held-out outcomes, require the upper bound on false support to be ≤5% when cues add no predictive information before matching and the lower bound on power to be ≥80% for the planted Q = 0.50 forecast. Report fade and illustrative hold scenarios separately with no pass-rate requirement. The previous rule counting passes under thinning as errors is withdrawn.
+
+## Evidence and next step
+
+No independent encounter, event count or score is available. The Alaska and Saya de Malha leads in [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) remain unconfirmed. This is an open theory. Scoring awaits a data partner, source and rights checks, a frozen simulation implementation and independent calibration. Exclude previously studied S19A/S06 encounters. No discovery or progress check changes.
+
+Owner: @weals-theater · [#2691](https://github.com/DenisSergeevitch/whales2human/pull/2691)

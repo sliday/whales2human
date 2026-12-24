@@ -1,0 +1,104 @@
+
+clip                calls>=5  states / first readable
+sw140a_2 12 slower not deeper: 9; slower few calls: 3 | contrast 1.38-1.49, copies 0.82-0.97
+sw140a_3 5 slower no echo: 3; slower few calls: 2 | contrast 0.91-0.91, copies 0.96-0.96
+sw140a_15 9 slower few calls: 3; slower no echo: 4; slower no later call: 2 | contrast 0.69-0.69, copies 0.58-0.58
+sw140a_16 8 fast deeper: 5; slower deeper: 1; slower no later call: 2 | contrast 1.37-1.44, copies 1.24-1.32
+sw140b_11 18 slower not deeper: 16; slower no later call: 2 | contrast 1.20-1.47, copies 0.82-0.91
+sw140b_12 0  
+sw140b_13 11 slower not deeper: 8; slower no later call: 3 | contrast 1.11-1.15, copies 0.73-0.77
+sw140b_14 0  
+sw140b_19 8 slower few calls: 3; slower no echo: 3; slower no later call: 2 | contrast 0.92-0.92, copies 0.99-0.99
+sw140b_21 1 slower deeper: 1 | contrast 1.35-1.35, copies 0.95-0.95
+sw140b_25 35 slower no echo: 33; slower no later call: 2 | contrast 0.29-0.50, copies 0.38-0.59
+sw140b_26 32 slower no echo: 24; slower not deeper: 5; slower no later call: 3 | contrast 0.21-0.79, copies 0.23-0.62
+sw140b_27 26 slower no echo: 20; slower no later call: 6 | contrast 0.16-0.27, copies 0.16-0.37
+sw143a_1 8 fast deeper: 2; slower deeper: 3; slower no later call: 3 | contrast 1.02-1.02, copies 0.74-0.74
+sw143a_2 16 slower few calls: 3; slower not deeper: 12; slower no echo: 1 | contrast 1.25-1.54, copies 0.88-1.27
+sw143a_3 19 fast deeper: 8; slower deeper: 1; slower not deeper: 2; fast no echo: 5; fast no later call: 3 | contrast 0.56-1.32, copies 0.56-1.02
+sw143a_4 4 fast no echo: 2; slower no later call: 2 | contrast 0.26-0.26, copies 0.31-0.31
+sw143a_5 10 fast deeper: 8; fast no later call: 2 | contrast 1.13-1.20, copies 0.90-0.99
+sw143a_6 7 fast deeper: 1; fast no later call: 3; fast no echo: 2; slower no later call: 1 | contrast 0.65-1.66, copies 0.63-1.44
+sw143a_7 24 slower no echo: 21; slower no later call: 3 | contrast 0.18-0.27, copies 0.20-0.29
+sw143a_8 19 slower no echo: 17; slower no later call: 2 | contrast 0.21-0.38, copies 0.23-0.39
+sw143a_9 5 slower few calls: 5 
+
+== MAIN: trips
+   sw140a_2 | slower | not deeper | depth 210.2 | rate -1.18
+   sw140a_16 | fast | deeper | depth 55.4 | rate +1.59
+   sw140b_11 | slower | not deeper | depth 166.7 | rate -1.24
+   sw140b_13 | slower | not deeper | depth 88.2 | rate -1.27
+   sw140b_21 | slower | deeper | depth 188.7 | rate +1.14
+   sw140b_26 | slower | not deeper | depth 16.9 | rate +0.05
+   sw143a_1 | fast | deeper | depth 157.5 | rate +1.14
+   sw143a_2 | slower | not deeper | depth 156.7 | rate -1.16
+   sw143a_3 | fast | deeper | depth 30.4 | rate +0.79
+   sw143a_5 | fast | deeper | depth 81.2 | rate +1.08
+   sw143a_6 | fast | deeper | depth 50.8 | rate +1.86
+by trip: fast 5/5 deeper, slower 1/6 deeper, one-sided p=0.01299
+  20 May: fast 1/1 deeper, slower 1/5 deeper, one-sided p=0.3333
+  23 May: fast 4/4 deeper, slower 0/1 deeper, one-sided p=0.2
+  tag sw140a: fast 1/1 deeper, slower 0/1 deeper, one-sided p=0.5
+  tag sw140b: fast 0/0 deeper, slower 1/4 deeper, one-sided p=1
+  tag sw143a: fast 4/4 deeper, slower 0/1 deeper, one-sided p=0.2
+perfect split would give p=0.002165
+decision: HELD
+by clip: fast 5/5 deeper, slower 1/6 deeper, one-sided p=0.01299
+by call: fast 24/24 deeper, slower 6/58 deeper, one-sided p=1.822e-15
+
+== WITH THE TWO UNCERTAIN CLIPS: trips
+   sw140a_2 | slower | not deeper | depth 210.2 | rate -1.18
+   sw140a_16 | fast | deeper | depth 55.4 | rate +1.59
+   sw140b_11 | slower | not deeper | depth 166.7 | rate -1.24
+   sw140b_13 | slower | not deeper | depth 88.2 | rate -1.27
+   sw140b_21 | slower | deeper | depth 188.7 | rate +1.14
+   sw140b_26 | slower | not deeper | depth 16.9 | rate +0.05
+   sw143a_1 | fast | deeper | depth 157.5 | rate +1.14
+   sw143a_2 | slower | not deeper | depth 156.7 | rate -1.16
+   sw143a_3 | fast | deeper | depth 30.4 | rate +0.79
+   sw143a_5 | fast | deeper | depth 81.2 | rate +1.08
+   sw143a_6 | fast | deeper | depth 50.8 | rate +1.86
+by trip: fast 5/5 deeper, slower 1/6 deeper, one-sided p=0.01299
+  20 May: fast 1/1 deeper, slower 1/5 deeper, one-sided p=0.3333
+  23 May: fast 4/4 deeper, slower 0/1 deeper, one-sided p=0.2
+  tag sw140a: fast 1/1 deeper, slower 0/1 deeper, one-sided p=0.5
+  tag sw140b: fast 0/0 deeper, slower 1/4 deeper, one-sided p=1
+  tag sw143a: fast 4/4 deeper, slower 0/1 deeper, one-sided p=0.2
+perfect split would give p=0.002165
+decision: HELD
+by clip: fast 5/5 deeper, slower 1/6 deeper, one-sided p=0.01299
+by call: fast 24/24 deeper, slower 6/58 deeper, one-sided p=1.822e-15
+
+fast calls not read:
+   sw143a_Coda_3 no echo calls 13 contrast 0.6734511826311361 copies 0.6250509070227808
+   sw143a_Coda_3 no echo calls 12 contrast 0.6255068495579701 copies 0.6206658170380737
+   sw143a_Coda_3 no echo calls 11 contrast 0.6364485432363333 copies 0.5588972509068275
+   sw143a_Coda_3 no echo calls 8 contrast 0.5643172890279543 copies 0.5932839543402071
+   sw143a_Coda_3 no echo calls 8 contrast 0.5643172890279543 copies 0.5932839543402071
+   sw143a_Coda_3 no later call calls 7 contrast None copies None
+   sw143a_Coda_3 no later call calls 7 contrast None copies None
+   sw143a_Coda_3 no later call calls 5 contrast None copies None
+   sw143a_Coda_4 no echo calls 4 contrast 0.26331862090624564 copies 0.3067207020461277
+   sw143a_Coda_4 no echo calls 4 contrast 0.26331862090624564 copies 0.3067207020461277
+   sw143a_Coda_5 no later call calls 7 contrast None copies None
+   sw143a_Coda_5 no later call calls 5 contrast None copies None
+   sw143a_Coda_6 no later call calls 4 contrast None copies None
+   sw143a_Coda_6 no later call calls 4 contrast None copies None
+   sw143a_Coda_6 no echo calls 5 contrast 0.6476837259728034 copies 0.6311098847961184
+   sw143a_Coda_6 no echo calls 5 contrast 0.6476837259728034 copies 0.6311098847961184
+   sw143a_Coda_6 no later call calls 5 contrast None copies None
+
+movement before the call (cases):
+   ('sw140a', 2) slower not deeper before None
+   ('sw140a', 16) fast deeper before None
+   ('sw140b', 11) slower not deeper before None
+   ('sw140b', 13) slower not deeper before None
+   ('sw140b', 21) slower deeper before 1.15
+   ('sw140b', 26) slower not deeper before None
+   ('sw143a', 1) fast deeper before None
+   ('sw143a', 2) slower not deeper before None
+   ('sw143a', 3) fast deeper before None
+   ('sw143a', 5) fast deeper before None
+   ('sw143a', 6) fast deeper before None
+cases movement forecast right 1 of 1 ; start right on the same 0
+calls movement forecast right 52 of 56 ; start right on the same 52

@@ -1,0 +1,2 @@
+just after another: louder 24, fainter 25, minutes 17, one-sided p 0.5856
+just before another: louder 6, fainter 13, minutes 16, one-sided p 0.9673

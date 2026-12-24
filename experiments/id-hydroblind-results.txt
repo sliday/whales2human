@@ -1,0 +1,81 @@
+calibration 9 anchors targets candidates 80 9 11
+calibration 11 anchors targets candidates 50 9 16
+calibration 15 anchors targets candidates 26 14 26
+frozen thresholds {'profile': 0.393966163751699, 'lag': 1.0, 'level': 0.4889603935050152, 'spectrum': 0.20457400070136805}
+top_one correct_rate issue_rate masked_rate precision
+calibration profile 9 9 0.22222 0.0 0.0 0.0 nan
+calibration profile 11 9 0.0 0.0 0.0 0.0 nan
+calibration profile 15 14 0.5 0.14286 0.14286 0.07143 1.0
+May mean profile 0.11111 0.0 0.0 0.0 nan
+calibration lag 9 9 0.16667 0.0 0.0 0.0 nan
+calibration lag 11 9 0.0 0.0 0.0 0.0 nan
+calibration lag 15 14 0.17857 0.0 0.0 0.0 nan
+May mean lag 0.08333 0.0 0.0 0.0 nan
+calibration level 9 9 0.11111 0.0 0.0 0.0 nan
+calibration level 11 9 0.0 0.0 0.0 0.0 nan
+calibration level 15 14 0.07143 0.0 0.07143 0.07143 0.0
+May mean level 0.05556 0.0 0.0 0.0 nan
+calibration spectrum 9 9 0.11111 0.0 0.0 0.0 nan
+calibration spectrum 11 9 0.22222 0.0 0.0 0.0 nan
+calibration spectrum 15 14 1.0 0.85714 0.85714 0.07143 1.0
+May mean spectrum 0.16667 0.0 0.0 0.0 nan
+replay 9 anchors targets candidates 178 34 50
+replay 11 anchors targets candidates 124 34 53
+replay 15 anchors targets candidates 80 33 56
+top_one correct_rate issue_rate masked_rate precision
+replay profile 9 34 0.02941 0.0 0.14706 0.14706 0.0
+replay profile 11 34 0.05882 0.0 0.11765 0.11765 0.0
+replay profile 15 33 0.36364 0.15152 0.15152 0.0303 1.0
+May mean profile 0.04412 0.0 0.13235 0.13235 0.0
+replay lag 9 34 0.07353 0.0 0.0 0.0 nan
+replay lag 11 34 0.10662 0.0 0.0 0.0 nan
+replay lag 15 33 0.16667 0.0 0.0 0.0 nan
+May mean lag 0.09007 0.0 0.0 0.0 nan
+replay level 9 34 0.02941 0.0 0.05882 0.05882 0.0
+replay level 11 34 0.0 0.0 0.05882 0.05882 0.0
+replay level 15 33 0.0 0.0 0.48485 0.48485 0.0
+May mean level 0.01471 0.0 0.05882 0.05882 0.0
+replay spectrum 9 34 0.08824 0.02941 0.02941 0.0 1.0
+replay spectrum 11 34 0.26471 0.02941 0.02941 0.0 1.0
+replay spectrum 15 33 0.90909 0.84848 0.84848 0.06061 1.0
+May mean spectrum 0.17647 0.02941 0.02941 0.0 1.0
+next 9 anchors targets candidates 173 44 55
+next 11 anchors targets candidates 49 19 23
+next 15 anchors targets candidates 89 30 51
+top_one correct_rate issue_rate masked_rate precision
+next profile 9 44 0.06818 0.0 0.04545 0.04545 0.0
+next profile 11 19 0.0 0.0 0.05263 0.05263 0.0
+next profile 15 30 0.6 0.03333 0.06667 0.06667 0.5
+May mean profile 0.03409 0.0 0.04904 0.04904 0.0
+next lag 9 44 0.0823 0.0 0.0 0.0 nan
+next lag 11 19 0.12281 0.0 0.0 0.0 nan
+next lag 15 30 0.15 0.0 0.0 0.0 nan
+May mean lag 0.10255 0.0 0.0 0.0 nan
+next level 9 44 0.02273 0.0 0.0 0.0 nan
+next level 11 19 0.05263 0.0 0.21053 0.21053 0.0
+next level 15 30 0.03333 0.0 0.53333 0.53333 0.0
+May mean level 0.03768 0.0 0.10526 0.10526 nan
+next spectrum 9 44 0.15909 0.0 0.0 0.0 nan
+next spectrum 11 19 0.15789 0.0 0.0 0.0 nan
+next spectrum 15 30 1.0 0.93333 0.93333 0.03333 1.0
+May mean spectrum 0.15849 0.0 0.0 0.0 nan
+background 9 anchors targets candidates 173 44 55
+background 11 anchors targets candidates 49 19 23
+background 15 anchors targets candidates 89 30 51
+top_one correct_rate issue_rate masked_rate precision
+background profile 9 44 0.02273 0.0 0.0 0.0 nan
+background profile 11 19 0.0 0.0 0.05263 0.05263 0.0
+background profile 15 30 0.03333 0.0 0.0 0.0 nan
+May mean profile 0.01136 0.0 0.02632 0.02632 nan
+background lag 9 44 0.0 0.0 0.0 0.0 nan
+background lag 11 19 0.0 0.0 0.0 0.0 nan
+background lag 15 30 0.0 0.0 0.0 0.0 nan
+May mean lag 0.0 0.0 0.0 0.0 nan
+background level 9 44 0.0 0.0 0.31818 0.31818 0.0
+background level 11 19 0.05263 0.0 0.0 0.0 nan
+background level 15 30 0.06667 0.0 0.16667 0.16667 0.0
+May mean level 0.02632 0.0 0.15909 0.15909 nan
+background spectrum 9 44 0.02273 0.0 0.0 0.0 nan
+background spectrum 11 19 0.05263 0.0 0.0 0.0 nan
+background spectrum 15 30 0.1 0.0 0.0 0.0 nan
+May mean spectrum 0.03768 0.0 0.0 0.0 nan

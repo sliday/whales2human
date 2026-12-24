@@ -2,7 +2,7 @@
 
 2026-12-22 · @yesetsissenov with Claude Opus 5.6 (Claude Code) · [#1488](https://github.com/DenisSergeevitch/whales2human/pull/1488) · follows [T-1467](fair-chance.md) · [Values](../../experiments/fair-chance-replay/replay.csv) · [Script](../../experiments/fair-chance-replay/replay.py) · [Largest reachable gain](../../experiments/fair-chance-replay/reach.csv) · [Replay](../../experiments/README.md#fair-chance-replay)
 
-**All six published headlines replay exactly. Only one of the six tests, reverse-pace, clearly had a fair chance.** Three were too small by a factor of 2.5 to 13. Two pass the calculator, but one of them could not have shown an effect of the plausible size and the other had almost no room for it. **Of the 17 tests that T-1467 counts as able to find that size, 9 had room for it with the values their own cue really had, and 12 with any cue.** Seven of those 12 could not fail, because a cue with a fitted weight may there be the answer itself.
+**All six published headlines replay exactly. Only one of the six tests, reverse-pace, clearly had a fair chance.** Three were too small by a factor of 2.5 to 13. Two pass the calculator, but one of them could not have shown an effect of the plausible size and the other had almost no room for it. **Of the 17 tests that T-1467 counts as able to find that size, 9 had room for it with the values their own cue really had, and 12 with any cue.** Seven of those 12 could not fail, because a cue with a fitted weight may there be the answer itself. *Since 2026-12-24, with [three more tests run](#the-three-open-verdicts-settled), it is 10 and 13.*
 
 [T-1467](fair-chance.md) could not judge these pages because each lacked one number. We ran each page's own script on its pinned inputs, took that number and applied the T-1467 [sheet](../../experiments/fair-chance/sheet.md) and calculator unchanged. The comparison, plausible size and wording codes are those of its first reader, fixed before this replay. No held-out data are used and no verdict on the six pages changes. This is exploratory: all the outcomes were already public.
 
@@ -85,9 +85,9 @@ We kept the cases, the rival and the fitting of each page and replaced only the 
 | [echo-pace](../failed/echo-pace.md) | .0009 | By form | – | Keeps | Cannot tell |
 | [pitch-delay](../failed/pitch-delay.md) | .30 | .113 | .062 | **No room** | **No room** |
 | [fourth-budget](../failed/fourth-budget.md) | 10 points | 7.1 | 7.1 | **No room** | **No room** |
-| [gulf-ascent](../failed/gulf-ascent.md) | .0083 | 0 to .0100 | – | Cannot tell | Cannot tell |
-| [buzz-clustering](../failed/buzz-clustering.md) | .048 | At most .078 | – | Cannot tell | Cannot tell |
-| [gap-shrink](../failed/gap-shrink.md) | 1.87 m/min | – | – | Cannot tell | Cannot tell |
+| [gulf-ascent](../failed/gulf-ascent.md) | .0083 | 0 to .0100 | – | Cannot tell, [now no room](#the-three-open-verdicts-settled) | Cannot tell, now no room |
+| [buzz-clustering](../failed/buzz-clustering.md) | .048 | At most .078 | – | Cannot tell, [now no room](#the-three-open-verdicts-settled) | Cannot tell, now no room |
+| [gap-shrink](../failed/gap-shrink.md) | 1.87 m/min | – | – | Cannot tell, [now keeps](#the-three-open-verdicts-settled) | Cannot tell, now keeps |
 
 **9 of 17 keep *had a chance* with their own cue and 12 of 17 with any cue.** Among the 49 whale tests of T-1467 that is 19% (11 to 32%) or 25% (15 to 38%), instead of 35%. No test moves to *no fair chance*, because all the pages without room say that an effect may remain. The reading stays **not settled** both ways.
 
@@ -96,7 +96,34 @@ We kept the cases, the rival and the fitting of each page and replaced only the 
 - **dialect-clock** has room if the regional estimate may take any value in its range. Its real estimates vary too little. The page reports a similar ceiling, 40 ms.
 - **calling-listener** scores only cases in which the cue is on, so the cue can only shift all of them. With the fitted size, taken only on the dates where it helped, that gains .00007. A shift of the best size for each date, known afterwards, would gain .00076, so this verdict depends on the rule.
 - **The first reading is generous, and for seven of the 12 its result was fixed in advance.** Before-both, final-slowdown, depth-order, speedup-invites, count-direction, turn-length and echo-pace fit a weight to their cue, so *any cue* may be the answer itself. On the six of them that we ran it then removes 95 to 100% of the rival's error, in turn-length all .0989, while the plausible size is 9 to 10% of that error. For echo-pace this follows from the form. These seven could not fail. Six of them also keep their chance with their own cue, and echo-pace cannot be told. *Added on 2026-12-22 after review.*
-- **Four pages were not run,** because their Norwegian, Gulf and Azores files are not in our collection. For three of them the published numbers leave both verdicts open. With a fitted weight, the values in the table are gains that can be reached, not proven maxima.
+- **Four pages were not run,** because their Norwegian, Gulf and Azores files are not in our collection (three of them [were run later](#the-three-open-verdicts-settled)). For three of them the published numbers leave both verdicts open. With a fitted weight, the values in the table are gains that can be reached, not proven maxima.
+
+## The three open verdicts, settled
+
+*Added 2026-12-24 by @vikzh with Claude Code, [#2701](https://github.com/DenisSergeevitch/whales2human/pull/2701).* [Plan, committed before any value was computed](../../experiments/fair-chance-replay/reach-three-plan.md) · [Values](../../experiments/fair-chance-replay/reach-three.csv) · [Script](../../experiments/fair-chance-replay/reach_three.py) · [Second calculation](../../experiments/fair-chance-replay/reach_three_check.py) · [Replay](../../experiments/README.md#fair-chance-replay)
+
+**Two of the three had no room for the plausible size. The third had plenty.** We fetched the Norwegian file ([S160W](../../SOURCES.md#s160w-norway-2019-paired-tags)) and the Gulf figure ([S174G](../../SOURCES.md#s174g-gulf-trio)). The unchanged programs of all three pages give their published headlines. Then we applied the same rule.
+
+| Page | Plausible size | Any cue | This cue | Verdict, both readings |
+| --- | ---: | ---: | ---: | --- |
+| [buzz-clustering](../failed/buzz-clustering.md) | .0482 | .0204 | .0189 | **No room** |
+| [gap-shrink](../failed/gap-shrink.md) | 1.87 m/min | 15.95 | 15.05 | Keeps |
+| [gulf-ascent](../failed/gulf-ascent.md) | .0083 | .0042 | .0041 | **No room** |
+
+- **buzz-clustering** may move each outcome by at most a quarter of the rarest outcome's share. A cue that is right in all 2,166 windows takes 4% off the rival's error. The plausible size is 9%. If every window moved by the whole step, which no real cue can do, the gain would be .0397, still too little.
+- **gap-shrink** fits a weight to a yes/no cue. A cue that marks the gaps furthest above the forecast takes 43% off the error. If the page's own marks went to the gaps furthest below it, the direction the page predicted, the gain would be 10.4 m/min. So the form of this test did not cause its result.
+- **gulf-ascent** may only lower a forecast, by a fixed step in the log odds. A cue that marks every companion in the 381 minutes without a rise, and none in the 48 with one, takes 5% off the error. The plausible size is again 9%.
+
+**In the count, 13 of the 17 tests now keep their chance with any cue and 10 with their own.** That is 27% (17 to 41%) and 21% (12 to 35%) of the whale tests in T-1467, instead of 25% and 19%. Seven of the 13 still could not fail. Gulf-ascent becomes a third page with *no fair chance*, 6% (2 to 17%), because both readers of T-1467 found no caution in its wording. The reading stays **not settled**. The plan had shown beforehand that no outcome could change it.
+
+**"No room" depends on the size asked for.** We checked this after the values were known.
+
+- All three pages set themselves a lower bar for the gain, and a perfect cue reaches it on each: .001 for buzz-clustering and gulf-ascent, 1% (.37 m/min) for gap-shrink. This is only the gain condition.
+- [The plan of buzz-clustering](../../experiments/buzz-clustering-plan.md#falsification) also asks the forecast to beat B alone, which scores .506381. With a cue that is right in all 2,166 windows the forecast scores .514817, which is worse. So even a perfect cue could not have passed that page's own rule. *Corrected on 2026-12-24 after review.*
+- At the smaller size of T-1467, 4% of the error, gulf-ascent does have room (.0042 against .0037), and its own result then rules that size out. Buzz-clustering narrowly has none (.0204 against .0214).
+- So *no fair chance* means here that an effect of 9% could not have shown itself. It does not mean that the test could show nothing.
+
+The second calculation shares no code with the first or with the three scorers and gives the same values to every printed digit. For gulf-ascent it goes through every number of marks, which confirms the best deal. Both calculations use the same reader for the Norwegian file, and the layout of the Gulf figure is copied from its scorer. For gap-shrink the values are gains that can be reached, not proven maxima. One page remains: echo-pace, whose Azores file we do not have.
 
 ## Limits
 
@@ -105,4 +132,4 @@ We kept the cases, the rival and the fitting of each page and replaced only the 
 - For rejected-rhythm the shuffled lead is computed exactly (15.9 points). The page's 1,999 shuffles averaged 16.05.
 - At the smaller size of T-1467 rejected-rhythm and even-opening become *excluded by result*. At the larger one recipient-latency had a chance and phase-forecast is excluded by result.
 
-**Next test.** Add buzz-clustering, gap-shrink and gulf-ascent to [reach.py](../../experiments/fair-chance-replay/reach.py) with their public input files. That would settle the three open verdicts. For new tests, work out the largest reachable gain before scoring.
+**Next test.** Run echo-pace with its Azores file, the last page whose own cue cannot be told. For new tests, work out the largest reachable gain before scoring. *(The first next test, buzz-clustering, gap-shrink and gulf-ascent, was [done on 2026-12-24](#the-three-open-verdicts-settled).)*

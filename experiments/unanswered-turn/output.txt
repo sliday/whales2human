@@ -1,0 +1,60 @@
+$ python3 -I experiments/unanswered_turn.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
+(first run of the committed scorer stopped on a tag-ID bug before any outcome: S19A writes
+sw119a, prh files are sw14_119a. Fixed in the mapping only; the run below is the first scored run.)
+
+S19A sha256 17b37605e56a
+prh files: hashes OK for 8 tags
+offset sw14_119a->sw14_119b (2014-04-29): estimated -1870.161 s from 73 shared codas, published -1870.161
+offset sw15_078a->sw15_078c (2015-03-19): estimated -2466.838 s from 9 shared codas, published -2466.838
+offset sw15_090a->sw15_090b (2015-03-31): estimated -1449.715 s from 176 shared codas, published -1449.715
+offset sw15_091a->sw15_091b (2015-04-01): estimated -2000.202 s from 60 shared codas, published -2000.202
+
+Eligibility (planned rule):
+  wearer codas: 497
+  x credited to both wearers: 102
+  x no other voice in prior 60 s: 70
+  x heading undefined (|pitch| > 70): 75
+  used: 74
+  x shallower than depth gate: 63
+  x outside tag or annotated span: 113
+
+Moments by date and tag (unanswered / all):
+  2014-04-29 sw14_119a: 1 / 5
+  2014-04-29 sw14_119b: 7 / 11
+  2015-03-19 sw15_078a: 9 / 23
+  2015-03-31 sw15_090a: 19 / 35
+
+Raw mean heading change over 30 s (deg):
+  answered: 14.01 (n 38)
+  unanswered: 16.10 (n 36)
+
+PRIMARY (answer window 3 s, horizon 30 s, depth gate 5 m):
+  all dates: n 74 (36 unanswered), episodes 9; F +2.12 deg [-2.72, +10.13]; P -2.82 [-23.81, +4.08]; D +4.93 [-4.62, +29.34]
+
+Per date (rival fitted within the date, no date effects):
+  2014-04-29: n 16 (8 unanswered) F +nan  (not counted)
+  2015-03-19: n 23 (9 unanswered) F +0.19
+  2015-03-31: n 35 (19 unanswered) F -0.51
+
+Leaving out one date (with date effects):
+  without 2014-04-29: F -0.36
+  without 2015-03-19: F +5.87
+  without 2015-03-31: F +1.09
+
+Held-out squared error, leave one date out (rival vs rival + cue):
+  2014-04-29: n 16 MSE 575.3 -> 586.1
+  2015-03-19: n 23 MSE 608.6 -> 729.1
+  2015-03-31: n 35 MSE 3883982.9 -> 4006429.3
+  pooled: 1837332.48 -> 1895286.11
+
+Pass rule: {'a': False, 'b': False, 'c': False, 'd': False} (positive dates 1/2)
+VERDICT: NOT SUPPORTED
+
+Planned sensitivities (verdict unchanged by these):
+  answer window 2 s: n 76 (54 unanswered), episodes 9; F -0.77 deg [-6.96, +15.40]; P -0.31 [-11.65, +9.63]; D -0.46 [-9.98, +21.01]
+  answer window 5 s: n 76 (30 unanswered), episodes 9; F -8.03 deg [-12.57, +1.93]; P -0.65 [-33.97, +5.91]; D -7.39 [-11.35, +29.48]
+  horizon 15 s: n 75 (36 unanswered), episodes 9; F -2.66 deg [-6.69, +2.75]; P -3.92 [-22.32, +4.14]; D +1.26 [-7.87, +21.70]
+  horizon 60 s: n 73 (35 unanswered), episodes 9; F +5.39 deg [-9.38, +6.09]; P -4.18 [-25.01, +3.34]; D +9.57 [-3.62, +19.95]
+  depth gate 10 m: n 42 (26 unanswered), episodes 6; F -1.42 deg [-3.94, +4.01]; P -4.51 [-15.73, +2.19]; D +3.09 [-4.56, +14.78]
+  drop last row of REC: n 72 (34 unanswered), episodes 9; F +2.47 deg [-2.45, +10.56]; P -3.15 [-24.11, +4.35]; D +5.63 [-4.57, +26.92]
+  answers by co-tagged A only: n 40 (36 unanswered), episodes 9; F +4.06 deg [-7.06, +79.71]; P -149.19 [-329.68, +39.12]; D +153.25 [-35.33, +339.69]

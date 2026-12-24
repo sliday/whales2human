@@ -1,0 +1,60 @@
+
+G
+people, with the model             p <= .05 in  65/100, notices  58, full rule  48; on top [58  5  0  2]; median points [13.   0.1 -0.6 -1.5]; median silences 11 of 460; median gain +0.0017
+people, without the model          p <= .05 in  99/100, notices  95, full rule  94; on top [95  4  0  0]; median points [43.5  1.9 -2.1 -4.8]; median silences 11 of 460; median gain +0.0386
+people, model without own kind     p <= .05 in 100/100, notices  96, full rule  93; on top [96  4  0  0]; median points [42.9  1.8 -2.4 -4.6]; median silences 11 of 460; median gain +0.0380
+people, model of own kind only     p <= .05 in  73/100, notices  66, full rule  49; on top [66  5  0  2]; median points [14.2  0.2 -0.5 -1.7]; median silences 11 of 460; median gain +0.0022
+people, whale share of silence, with p <= .05 in  36/100, notices  33, full rule  25; on top [33  1  0  2]; median points [11.1 -1.  -0.3 -1.6]; median silences 28 of 460; median gain -0.0022
+people, whale share of silence, no own kind p <= .05 in  95/100, notices  92, full rule  87; on top [92  2  0  1]; median points [39.1  1.3 -2.1 -4.7]; median silences 28 of 460; median gain +0.0149
+people, whale share of silence, without p <= .05 in  95/100, notices  92, full rule  86; on top [92  2  0  1]; median points [39.8  1.7 -2.  -4.8]; median silences 28 of 460; median gain +0.0161
+strangers, with the model          p <= .05 in   2/100, notices   0, full rule   1; on top [1 1 0 0]; median points [-0.1 -0.2  0.2 -0.1]; median silences 4 of 460; median gain -0.0011
+strangers, without the model       p <= .05 in   0/100, notices   0, full rule   0; on top [0 0 0 0]; median points [-0.3 -0.4  0.2 -0.1]; median silences 4 of 460; median gain -0.0007
+strangers, model without own kind  p <= .05 in   1/100, notices   0, full rule   0; on top [0 1 0 0]; median points [-0.1 -0.4  0.2 -0.1]; median silences 4 of 460; median gain -0.0014
+strangers, model of own kind only  p <= .05 in   2/100, notices   0, full rule   2; on top [1 0 0 1]; median points [-0.1 -0.1  0.3 -0.2]; median silences 4 of 460; median gain -0.0005
+strangers, whale share of silence, with p <= .05 in   7/100, notices   5, full rule   4; on top [5 2 0 0]; median points [-4.2 -1.7  0.2 -0.1]; median silences 27 of 460; median gain -0.0041
+strangers, whale share of silence, no own kind p <= .05 in   6/100, notices   4, full rule   3; on top [4 2 0 0]; median points [-4.1 -1.7  0.2  0. ]; median silences 27 of 460; median gain -0.0047
+strangers, whale share of silence, without p <= .05 in   7/100, notices   4, full rule   3; on top [4 2 1 0]; median points [-4.2 -1.5  0.2 -0.2]; median silences 27 of 460; median gain -0.0045
++20% planted after leave-taking             found 24/40 with the model, 24/40 without own kind, 20/40 without the model
++20% planted after thanks                   found 27/40 with the model, 30/40 without own kind, 29/40 without the model
++20% planted after other, up to 5 words     found 40/40 with the model, 39/40 without own kind, 39/40 without the model
++20% planted after other, 6 words or more   found 39/40 with the model, 39/40 without own kind, 39/40 without the model
+
+F
+people, with the model             p <= .05 in  71/100, notices  71, full rule  61; on top [ 0  0 71  0]; median points [-1.7 -1.6  6.3 -2.1]; median silences 11 of 460; median gain +0.0050
+people, without the model          p <= .05 in  69/100, notices  69, full rule  61; on top [ 0  0 69  0]; median points [-1.8 -1.6  6.8 -2.3]; median silences 11 of 460; median gain +0.0046
+people, model without own kind     p <= .05 in  71/100, notices  71, full rule  62; on top [ 0  0 71  0]; median points [-1.7 -1.7  6.6 -2.1]; median silences 11 of 460; median gain +0.0048
+people, model of own kind only     p <= .05 in  73/100, notices  73, full rule  61; on top [ 0  0 73  0]; median points [-1.8 -1.6  6.8 -2.3]; median silences 11 of 460; median gain +0.0047
+people, whale share of silence, with p <= .05 in  38/100, notices  36, full rule  32; on top [ 2  0 34  2]; median points [-1.6 -2.   6.2 -2.1]; median silences 28 of 460; median gain -0.0006
+people, whale share of silence, no own kind p <= .05 in  41/100, notices  39, full rule  33; on top [ 2  0 37  2]; median points [-1.4 -2.2  6.  -2.2]; median silences 28 of 460; median gain -0.0011
+people, whale share of silence, without p <= .05 in  44/100, notices  43, full rule  36; on top [ 1  0 39  4]; median points [-1.8 -2.   6.4 -2. ]; median silences 28 of 460; median gain -0.0000
+strangers, with the model          p <= .05 in   3/100, notices   2, full rule   1; on top [0 1 2 0]; median points [-0.2 -0.3  0.   0. ]; median silences 4 of 460; median gain -0.0022
+strangers, without the model       p <= .05 in   2/100, notices   2, full rule   2; on top [0 0 2 0]; median points [-0.2 -0.3  0.  -0.1]; median silences 4 of 460; median gain -0.0020
+strangers, model without own kind  p <= .05 in   6/100, notices   3, full rule   3; on top [0 3 3 0]; median points [-0.2 -0.3  0.  -0. ]; median silences 4 of 460; median gain -0.0023
+strangers, model of own kind only  p <= .05 in   5/100, notices   3, full rule   4; on top [1 1 3 0]; median points [-0.2 -0.3  0.  -0.1]; median silences 4 of 460; median gain -0.0020
+strangers, whale share of silence, with p <= .05 in   2/100, notices   1, full rule   2; on top [1 0 0 1]; median points [ 0.6 -0.2  0.2 -0.1]; median silences 27 of 460; median gain -0.0057
+strangers, whale share of silence, no own kind p <= .05 in   4/100, notices   1, full rule   4; on top [1 1 1 1]; median points [ 0.7 -0.2  0.1 -0.1]; median silences 27 of 460; median gain -0.0052
+strangers, whale share of silence, without p <= .05 in   2/100, notices   1, full rule   2; on top [0 0 1 1]; median points [ 0.7 -0.3 -0.1 -0.1]; median silences 27 of 460; median gain -0.0051
++20% planted after yes-word first           found 40/40 with the model, 40/40 without own kind, 40/40 without the model
++20% planted after linking word first       found 40/40 with the model, 40/40 without own kind, 40/40 without the model
++20% planted after other, up to 5 words     found 40/40 with the model, 40/40 without own kind, 40/40 without the model
++20% planted after other, 6 words or more   found 40/40 with the model, 40/40 without own kind, 40/40 without the model
+
+S
+people, with the model             p <= .05 in  51/100, notices  50, full rule  43; on top [29  7  1 14]; median points [ 3.5  2.  -1.3 -3.1]; median silences 11 of 460; median gain +0.0018
+people, without the model          p <= .05 in  55/100, notices  54, full rule  45; on top [31  9  1 14]; median points [ 3.5  2.5 -1.3 -3.5]; median silences 11 of 460; median gain +0.0021
+people, model without own kind     p <= .05 in  52/100, notices  51, full rule  42; on top [31  7  1 13]; median points [ 3.5  2.2 -1.3 -3.2]; median silences 11 of 460; median gain +0.0022
+people, model of own kind only     p <= .05 in  55/100, notices  54, full rule  43; on top [31  8  1 15]; median points [ 3.6  2.2 -1.3 -3.5]; median silences 11 of 460; median gain +0.0022
+people, whale share of silence, with p <= .05 in  22/100, notices  22, full rule  15; on top [16  4  0  2]; median points [ 3.5  2.8 -1.5 -3.2]; median silences 28 of 460; median gain -0.0031
+people, whale share of silence, no own kind p <= .05 in  23/100, notices  23, full rule  15; on top [17  5  0  1]; median points [ 3.5  2.6 -1.5 -3.2]; median silences 28 of 460; median gain -0.0030
+people, whale share of silence, without p <= .05 in  25/100, notices  25, full rule  18; on top [20  3  0  2]; median points [ 3.6  2.9 -1.6 -3.4]; median silences 28 of 460; median gain -0.0022
+strangers, with the model          p <= .05 in   7/100, notices   4, full rule   1; on top [1 3 3 0]; median points [-0.  -0.1  0.  -0.2]; median silences 4 of 460; median gain -0.0022
+strangers, without the model       p <= .05 in   4/100, notices   3, full rule   2; on top [0 3 1 0]; median points [ 0.  -0.1 -0.  -0.2]; median silences 4 of 460; median gain -0.0019
+strangers, model without own kind  p <= .05 in   4/100, notices   2, full rule   2; on top [0 2 2 0]; median points [-0.  -0.1  0.  -0.2]; median silences 4 of 460; median gain -0.0018
+strangers, model of own kind only  p <= .05 in   7/100, notices   4, full rule   3; on top [1 3 3 0]; median points [ 0.  -0.1 -0.1 -0.2]; median silences 4 of 460; median gain -0.0024
+strangers, whale share of silence, with p <= .05 in   6/100, notices   4, full rule   5; on top [3 0 0 3]; median points [ 0.1  0.2 -0.   0.2]; median silences 27 of 460; median gain -0.0048
+strangers, whale share of silence, no own kind p <= .05 in   6/100, notices   4, full rule   5; on top [3 0 0 3]; median points [ 0.1  0.  -0.2  0.1]; median silences 27 of 460; median gain -0.0048
+strangers, whale share of silence, without p <= .05 in   5/100, notices   4, full rule   4; on top [3 0 0 2]; median points [ 0.3 -0.1 -0.1  0.2]; median silences 27 of 460; median gain -0.0051
++20% planted after 1 or 2 words             found 40/40 with the model, 40/40 without own kind, 40/40 without the model
++20% planted after 3 to 5                   found 40/40 with the model, 40/40 without own kind, 40/40 without the model
++20% planted after 6 to 13                  found 40/40 with the model, 40/40 without own kind, 40/40 without the model
++20% planted after 14 or more               found 40/40 with the model, 40/40 without own kind, 40/40 without the model

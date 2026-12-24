@@ -1,0 +1,28 @@
+calls of 4 s and more, share of 2 s windows with a movement of the listener
+  any movement, all calls, listeners: 5110 calls; before 0.137, first 2 s 0.090, last 2 s 0.135, after 0.151; last 2 s above before in 7 of 15 groups
+  any movement, all calls, strangers: 4712 calls; before 0.126, first 2 s 0.128, last 2 s 0.129, after 0.131; last 2 s above before in 6 of 15 groups
+  any movement, nobody else spoke in the 4 s before, listeners: 1115 calls; before 0.163, first 2 s 0.095, last 2 s 0.158, after 0.163; last 2 s above before in 8 of 15 groups
+  any movement, nobody else spoke in the 4 s before, strangers: 454 calls; before 0.112, first 2 s 0.106, last 2 s 0.104, after 0.123; last 2 s above before in 4 of 15 groups
+  nods of agreement, all calls, listeners: 5110 calls; before 0.074, first 2 s 0.059, last 2 s 0.107, after 0.097; last 2 s above before in 14 of 15 groups
+  nods of agreement, all calls, strangers: 4712 calls; before 0.068, first 2 s 0.070, last 2 s 0.074, after 0.072; last 2 s above before in 6 of 15 groups
+  nods of agreement, nobody else spoke in the 4 s before, listeners: 1115 calls; before 0.018, first 2 s 0.048, last 2 s 0.122, after 0.099; last 2 s above before in 14 of 15 groups
+  nods of agreement, nobody else spoke in the 4 s before, strangers: 454 calls; before 0.066, first 2 s 0.057, last 2 s 0.073, after 0.075; last 2 s above before in 5 of 15 groups
+another look: movements WHILE another calls, against the calls moved by 60 to 600 s, 391 calls, 200 samples
+  any movement, listeners: found in 3%, ratio 0.93
+  any movement, strangers: found in 19%, ratio 1.07
+  any movement, whale-like noise, listeners: found in 6%, ratio 0.98
+  any movement, whale-like noise, strangers: found in 11%, ratio 1.02
+  nods of agreement, listeners: found in 70%, ratio 1.36
+  nods of agreement, strangers: found in 14%, ratio 1.08
+  nods of agreement, whale-like noise, listeners: found in 33%, ratio 1.05
+  nods of agreement, whale-like noise, strangers: found in 9%, ratio 1.01
+the planned test itself, if only nods of agreement count as movements:
+  no noise, listeners: yes in 1.0%, D +0.006, own calls -0.021
+  no noise, strangers: yes in 0.0%, D -0.001, own calls -0.022
+  whale-like noise, listeners: yes in 2.5%, D -0.001, own calls -0.019
+  whale-like noise, strangers: yes in 2.0%, D -0.001, own calls -0.016
+the same with nods of agreement, only calls with nobody else speaking in the 4 s before:
+  no noise, listeners: yes in 31.0%, D +0.040, calls 369
+  no noise, strangers: yes in 1.0%, D +0.004, calls 243
+  whale-like noise, listeners: yes in 8.5%, D +0.030, calls 371
+  whale-like noise, strangers: yes in 1.5%, D -0.001, calls 241

@@ -2,6 +2,12 @@
 
 **Other whales' codas near a descending tag wearer were regular four times as often.** Within 60 s of the wearer's calls in steep descent, 136 of 332 companion codas were regular (0.41), against 70 of 645 near its level calls (0.11). The planned within-tag difference was **+0.39 over 8 tags, p = 0.0001** (threshold ≥ 0.2 and p < 0.05). It is not a listener result. The contrast is between recordings, not within one, and on the tag pairs available the companions' own descent cannot be separated from the wearer's.
 
+**Coverage qualification · 2026-12-23.** [T01 #2021](../failed/who-is-missing.md)
+checked a related question on separate and joint descents. No matched
+pair had both blocks within the first and last labelled onsets of
+their respective files. The regularity estimate here still applies
+to listed calls. How often companions call remains open.
+
 Owner @AnvarBakiyev · [#539](https://github.com/DenisSergeevitch/whales2human/pull/539) · [W02 parent](../../discoveries/dive.md) · [F04](../failed/dive-state.md) (wearer's own type vs dive state).
 Agents: Claude Code (Claude Opus 5.5) proposed H8, froze the plan, wrote the [standalone script](../../experiments/w02_companions.py) and this page. Separately, a dictionary agent on the small open model Phi-4, running in Extella with a fixed test language, found the same pattern on its own (5R codas from companions, wearer descent vs rest, +0.43 over 9 tags) and it survived 19,999 permutations with a Holm correction over its 118 tests. That agent used a different contrast and is not the evidence here. Every number on this page comes from the standalone script. The test reuses the dialogues annotated by Sharma et al., Project CETI and the Dominica Sperm Whale Project ([S01](../../SOURCES.md#s01-dominica-dialogues)) and the tag records of Jacobs et al. ([S06](../../SOURCES.md#s06-depth-and-posture)).
 

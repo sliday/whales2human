@@ -1,0 +1,30 @@
+1. Main counts and planned score
+   phase 1: 9 matches of 14
+   phase 2: 2 matches of 13
+   planned, all 27                                   n 27  r -0.17  upper p 0.7760  lower p 0.2240  mirror +0.47
+   phase 1                                           n 14  r +0.45  upper p 0.0566  lower p 0.9434  mirror +0.57
+   phase 2                                           n 13  r -0.45  upper p 0.9297  lower p 0.0703  mirror +0.39
+   without pairs 1, 15, 21                           n 24  r -0.77  upper p 0.9999  lower p 0.0001  mirror +0.49
+2. The odds ratio, and the paper's second measure (Fig. 4B, no cutoff), when her delays are shuffled in each phase
+   odds ratio 9.9; shuffled at least as high 0.042
+   mean gap between the two shares: phase 1 19.3, phase 2 43.6, log of the ratio 0.81 (Fig. 4B prints 0.77, p .001)
+   shuffled: phase 1 21.5 (as low 0.196), phase 2 34.4 (as high 0.001), log ratio middle 0.46 (as high 0.028)
+   from the percentages printed in Fig. 4C: phase 1 20.0, phase 2 43.5, log of the ratio 0.78
+3. How far 'followed throughout is excluded' depends on the assumed closeness (real waits, 4,000 made-up whales each)
+   slope 1.0, scatter 0.4: matches 0.66, 5% point +0.49, middle +0.70, at or below -0.17: 0.000
+   slope 1.0, scatter 0.5: matches 0.55, 5% point +0.36, middle +0.61, at or below -0.17: 0.000
+   slope 1.0, scatter 0.6: matches 0.47, 5% point +0.26, middle +0.54, at or below -0.17: 0.000
+   slope 1.0, scatter 0.8: matches 0.37, 5% point +0.12, middle +0.44, at or below -0.17: 0.003
+   slope 0.5, scatter 0.4: matches 0.61, 5% point +0.10, middle +0.44, at or below -0.17: 0.002
+   slope 0.5, scatter 0.5: matches 0.52, 5% point +0.02, middle +0.36, at or below -0.17: 0.004
+   slope 0.5, scatter 0.6: matches 0.45, 5% point -0.04, middle +0.31, at or below -0.17: 0.013
+   slope 0.5, scatter 0.8: matches 0.36, 5% point -0.12, middle +0.24, at or below -0.17: 0.033
+4. She follows every answer AND the people copy her last delay (own version, 27 pairs, 2,000 sessions)
+   'matched' 0.077; r 5% point +0.22, middle +0.54, at or below -0.17: 0.001; mirror middle +0.77
+5. The timeline
+   SHA-256 5b7462f2e146
+   calls with seconds: 38 played, 35 of Twain (T33 has no seconds)
+   every answered call, 0 s set to 1 s               n 30  r -0.11  upper p 0.7367  lower p 0.2634  mirror +0.33
+   the same without the calls in the same second     n 28  r +0.11  upper p 0.2979  lower p 0.7021  mirror +0.53
+   unanswered calls kept, delay at least to next call n 35  r -0.09  upper p 0.7087  lower p 0.2914  mirror +0.38
+   her delay against the last PLAYED-to-PLAYED interval n 28  r -0.15  upper p 0.7796  lower p 0.2204  mirror +0.78

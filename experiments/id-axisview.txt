@@ -1,0 +1,54 @@
+main
+n lag angle 131 -0.03561 0.100903
+sizes [(('0', 'O'), 17), (('0', 'W'), 21), (('1', 'O'), 4), (('1', 'W'), 12), (('2', 'O'), 9), (('2', 'W'), 15), (('3', 'O'), 2), (('3', 'W'), 9), (('5', 'O'), 27), (('5', 'W'), 15)]
+rotation p95 0.139872 at least observed 73 of 99
+W n lag angle 72 0.215171 -0.072763
+O n lag angle 59 -0.117508 0.14465
+omit 0 n lag angle 93 0.079401 0.111541
+omit 1 n lag angle 115 -0.039393 0.095914
+omit 2 n lag angle 107 -0.010833 0.093361
+omit 3 n lag angle 120 -0.035242 0.10245
+omit 5 n lag angle 89 -0.203201 0.071804
+reverse
+n lag angle 131 -0.04815 0.118255
+sizes [(('0', 'O'), 17), (('0', 'W'), 21), (('1', 'O'), 4), (('1', 'W'), 12), (('2', 'O'), 9), (('2', 'W'), 15), (('3', 'O'), 2), (('3', 'W'), 9), (('5', 'O'), 27), (('5', 'W'), 15)]
+rotation p95 0.181812 at least observed 66 of 99
+W n lag angle 72 0.206113 -0.059967
+O n lag angle 59 -0.131751 0.174659
+omit 0 n lag angle 93 0.052364 0.148958
+omit 1 n lag angle 115 -0.050319 0.115513
+omit 2 n lag angle 107 -0.021601 0.106158
+omit 3 n lag angle 120 -0.04758 0.11941
+omit 5 n lag angle 89 -0.201007 0.080147
+wide
+n lag angle 131 -0.03561 0.100903
+sizes [(('0', 'O'), 17), (('0', 'W'), 21), (('1', 'O'), 4), (('1', 'W'), 12), (('2', 'O'), 9), (('2', 'W'), 15), (('3', 'O'), 2), (('3', 'W'), 9), (('5', 'O'), 27), (('5', 'W'), 15)]
+rotation p95 0.139872 at least observed 73 of 99
+W n lag angle 72 0.215171 -0.072763
+O n lag angle 59 -0.117508 0.14465
+omit 0 n lag angle 93 0.079401 0.111541
+omit 1 n lag angle 115 -0.039393 0.095914
+omit 2 n lag angle 107 -0.010833 0.093361
+omit 3 n lag angle 120 -0.035242 0.10245
+omit 5 n lag angle 89 -0.203201 0.071804
+post-score by role
+W
+n lag angle 72 0.215171 -0.072763
+sizes [(('0', 'W'), 21), (('1', 'W'), 12), (('2', 'W'), 15), (('3', 'W'), 9), (('5', 'W'), 15)]
+rotation p95 0.626433 at least observed 13 of 99
+largest lag pair 179 180 12.369792 change 0.225789 median 0.026216
+omit 0 n lag angle 51 0.252291 -0.120861
+omit 1 n lag angle 60 0.229789 -0.08686
+omit 2 n lag angle 57 0.202895 -0.095764
+omit 3 n lag angle 63 0.208907 -0.07782
+omit 5 n lag angle 57 0.294279 0.032333
+O
+n lag angle 59 -0.117508 0.14465
+sizes [(('0', 'O'), 17), (('1', 'O'), 4), (('2', 'O'), 9), (('3', 'O'), 2), (('5', 'O'), 27)]
+rotation p95 0.211762 at least observed 84 of 99
+largest lag pair 16 19 24.479167 change 0.138308 median 0.410085
+omit 0 n lag angle 42 0.022141 0.140055
+omit 1 n lag angle 55 -0.120327 0.138609
+omit 2 n lag angle 50 -0.053517 0.150291
+omit 3 n lag angle 57 -0.11735 0.144725
+omit 5 n lag angle 32 -0.287559 0.120696

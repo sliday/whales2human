@@ -1,0 +1,11 @@
+172 listeners, 46 meetings, 15 groups, 17782 movements
+movements: during another's call 55%, neither 27%, within 2 s after one 18%
+whale-like noise, people who listen: yes in 1.0%; before 0.390, after 0.382, D -0.008 (-0.069 to +0.064), own calls -0.023, calls 391, gain -0.00053
+   parts passed: gain 18%, D and interval 2%, chance 4%, without the largest 42%, own calls smaller 61%
+whale-like noise, strangers: yes in 4.0%; before 0.364, after 0.366, D +0.002 (-0.064 to +0.069), own calls -0.023, calls 391, gain -0.00037
+   parts passed: gain 17%, D and interval 4%, chance 5%, without the largest 46%, own calls smaller 66%
+no noise, people who listen: yes in 0.5%; before 0.163, after 0.152, D -0.011 (-0.054 to +0.046), own calls -0.033, calls 391, gain -0.00032
+   parts passed: gain 21%, D and interval 2%, chance 5%, without the largest 42%, own calls smaller 64%
+no noise, strangers: yes in 0.5%; before 0.117, after 0.116, D -0.000 (-0.041 to +0.046), own calls -0.034, calls 391, gain -0.00023
+   parts passed: gain 14%, D and interval 2%, chance 4%, without the largest 35%, own calls smaller 70%
+VERDICT: blind

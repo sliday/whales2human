@@ -1,0 +1,20 @@
+Off the coast, 2017-2018 and 2019-2020, another station at most 3 hours apart
+  pairs of one recording 6557, never heard at the same time 1752, of these less than 12 degrees apart 799
+  every two rows, as published         root n, as planned  +0.41 (+0.30 to +0.54)   another station +0.05 (-0.12 to +0.18)   difference +0.36 (+0.20 to +0.56)   6557 pairs, 142 blocks worth 52
+  every two rows, as published         every pair alike    +0.26 (+0.19 to +0.39)   another station +0.21 (-0.05 to +0.33)   difference +0.04 (-0.10 to +0.34)   6557 pairs, 142 blocks worth 8
+  every two rows, as published         every block alike   +0.58 (+0.41 to +0.77)   another station -0.08 (-0.26 to +0.10)   difference +0.66 (+0.43 to +0.91)   6557 pairs, 142 blocks worth 142
+  two whales for certain               root n, as planned  +0.33 (+0.23 to +0.45)   another station +0.05 (-0.12 to +0.18)   difference +0.28 (+0.12 to +0.48)   3527 pairs, 109 blocks worth 43
+  two whales for certain               every pair alike    +0.21 (+0.14 to +0.33)   another station +0.21 (-0.05 to +0.33)   difference -0.00 (-0.15 to +0.30)   3527 pairs, 109 blocks worth 8
+  two whales for certain               every block alike   +0.50 (+0.31 to +0.74)   another station -0.08 (-0.26 to +0.10)   difference +0.59 (+0.34 to +0.87)   3527 pairs, 109 blocks worth 109
+  the pairs left out                   root n, as planned  +0.45 (+0.33 to +0.61)   another station +0.05 (-0.12 to +0.18)   difference +0.40 (+0.24 to +0.62)   3030 pairs, 124 blocks worth 50
+  never at once, less than 12 degrees  root n, as planned  +0.70 (+0.48 to +0.95)   another station +0.05 (-0.12 to +0.18)   difference +0.65 (+0.42 to +0.95)   799 pairs, 82 blocks worth 41
+Inside the Gulf of Maine, 2022 to 2025, another station at most 12 hours apart
+  pairs of one recording 452, never heard at the same time 127, of these less than 12 degrees apart 84
+  every two rows, as published         root n, as planned  +0.41 (+0.21 to +0.63)   another station +0.03 (-0.03 to +0.10)   difference +0.38 (+0.18 to +0.58)   452 pairs, 63 blocks worth 43
+  every two rows, as published         every pair alike    +0.42 (+0.14 to +0.77)   another station +0.06 (-0.01 to +0.12)   difference +0.37 (+0.10 to +0.68)   452 pairs, 63 blocks worth 17
+  every two rows, as published         every block alike   +0.45 (+0.24 to +0.68)   another station +0.04 (-0.08 to +0.16)   difference +0.41 (+0.17 to +0.66)   452 pairs, 63 blocks worth 63
+  two whales for certain               root n, as planned  +0.22 (-0.15 to +0.58)   another station +0.03 (-0.03 to +0.10)   difference +0.18 (-0.17 to +0.53)   208 pairs, 33 blocks worth 22
+  two whales for certain               every pair alike    +0.39 (-0.05 to +0.91)   another station +0.06 (-0.01 to +0.12)   difference +0.34 (-0.10 to +0.83)   208 pairs, 33 blocks worth 8
+  two whales for certain               every block alike   +0.03 (-0.36 to +0.37)   another station +0.04 (-0.08 to +0.16)   difference -0.01 (-0.41 to +0.35)   208 pairs, 33 blocks worth 33
+  the pairs left out                   root n, as planned  +0.49 (+0.30 to +0.69)   another station +0.03 (-0.03 to +0.10)   difference +0.45 (+0.28 to +0.64)   244 pairs, 57 blocks worth 46
+  never at once, less than 12 degrees  root n, as planned  +0.80 (+0.57 to +1.07)   another station +0.03 (-0.03 to +0.10)   difference +0.76 (+0.54 to +1.02)   84 pairs, 45 blocks worth 41

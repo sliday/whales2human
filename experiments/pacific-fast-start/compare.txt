@@ -1,0 +1,22 @@
+The second program finds 6108 of the 6401 listed calls again.
+Votes: 60 calls in the first program, 55 in the second, 50 of them the same call.
+On these the change of the delay differs by at most 0.70 ms/s, by 0.1 or less on 49, and the answer (going down or not) is the same on 50.
+  fast start   going down: first program 1 of 18, second program 1 of 17
+  slower start going down: first program 5 of 42, second program 4 of 38
+Calls that vote in one program only, or whose change of delay differs by more than 0.1 ms/s:
+  Hawaii_K_28_180515_094000_df20 62241 s: first no vote (best line +0.0 ms/s, score 0.0); second votes, -0.1 ms/s
+  Hawaii_K_28_181025_102845_df20 37415 s: first votes, +0.0 ms/s; second no vote (best line +0.0 ms/s, score 0.0)
+  Hawaii_K_28_181025_102845_df20 37417 s: first no vote (best line +0.0 ms/s, score 13.0); second votes, +0.0 ms/s
+  Hawaii_K_30_200_190924_175615_df20 69258 s: first votes, +1.1 ms/s; second no vote (best line +1.1 ms/s, score 5.6)
+  Kauai_A_02_100729_113345 33661 s: first votes, +0.2 ms/s; second no vote (best line +0.1 ms/s, score 4.9)
+  PHR_A_04_110613_204730 53280 s: first votes, -1.4 ms/s; second votes, -0.7 ms/s
+  PHR_B_08_150428_064230 1903 s: first votes, -0.1 ms/s; second no vote (best line -0.1 ms/s, score 8.7)
+  PHR_B_08_150618_102000 1025 s: first votes, -0.1 ms/s; second no vote (best line -0.1 ms/s, score 4.8)
+  Saipan_A_02_110629_080000 20820 s: first votes, +0.1 ms/s; second no vote (best line +0.0 ms/s, score 0.0)
+  Saipan_A_05_141111_034315 10504 s: first votes, -0.4 ms/s; second no vote (best line +0.0 ms/s, score 0.0)
+  Saipan_A_07_160924_012700 547 s: first votes, +0.3 ms/s; second no vote (best line +0.0 ms/s, score 0.0)
+  Saipan_A_07_160924_012700 570 s: first no vote (best line +0.3 ms/s, score 16.6); second votes, +0.3 ms/s
+  Saipan_A_09_180727_145215_df20 44255 s: first votes, +0.6 ms/s; second no vote (best line +0.0 ms/s, score 0.0)
+  Saipan_A_09_180727_145215_df20 44259 s: first no vote (best line +0.7 ms/s, score 8.2); second votes, +0.7 ms/s
+  Saipan_A_09_181001_080320_df20 19771 s: first no vote (best line +0.0 ms/s, score 9.4); second votes, +0.2 ms/s
+  Saipan_A_09_181001_080320_df20 19851 s: first votes, +0.0 ms/s; second no vote (best line +0.0 ms/s, score 6.5)

@@ -1,0 +1,65 @@
+sw140a_Coda_2 fast {}
+sw140a_Coda_2 slower {'not deeper': 9, 'few codas': 1, 'no later coda': 2}
+sw140a_Coda_3 fast {}
+sw140a_Coda_3 slower {'no echo': 3, 'no later coda': 2}
+sw140a_Coda_15 fast {}
+sw140a_Coda_15 slower {'no later coda': 5, 'no echo': 4}
+sw140a_Coda_16 fast {'not deeper': 2, 'deeper': 3}
+sw140a_Coda_16 slower {'deeper': 1, 'no later coda': 2}
+sw140b_Coda_11 fast {}
+sw140b_Coda_11 slower {'not deeper': 16, 'no later coda': 2}
+sw140b_Coda_12 fast {}
+sw140b_Coda_12 slower {}
+sw140b_Coda_13 fast {}
+sw140b_Coda_13 slower {'not deeper': 8, 'no later coda': 3}
+sw140b_Coda_14 fast {}
+sw140b_Coda_14 slower {}
+sw140b_Coda_19 fast {}
+sw140b_Coda_19 slower {'no later coda': 5, 'no echo': 3}
+sw140b_Coda_21 fast {}
+sw140b_Coda_21 slower {'deeper': 1}
+sw140b_Coda_25 fast {}
+sw140b_Coda_25 slower {'no echo': 33, 'no later coda': 2}
+sw140b_Coda_26 fast {}
+sw140b_Coda_26 slower {'no echo': 24, 'not deeper': 5, 'no later coda': 3}
+sw140b_Coda_27 fast {}
+sw140b_Coda_27 slower {'no echo': 20, 'no later coda': 6}
+sw143a_Coda_1 fast {'deeper': 2}
+sw143a_Coda_1 slower {'deeper': 3, 'no later coda': 3}
+sw143a_Coda_2 fast {}
+sw143a_Coda_2 slower {'no later coda': 2, 'few codas': 1, 'not deeper': 12, 'no echo': 1}
+sw143a_Coda_3 fast {'deeper': 8, 'no echo': 5, 'no later coda': 3}
+sw143a_Coda_3 slower {'deeper': 1, 'not deeper': 2}
+sw143a_Coda_4 fast {'no echo': 2}
+sw143a_Coda_4 slower {'no later coda': 2}
+sw143a_Coda_5 fast {'deeper': 8, 'no later coda': 2}
+sw143a_Coda_5 slower {}
+sw143a_Coda_6 fast {'deeper': 1, 'no later coda': 3, 'no echo': 2}
+sw143a_Coda_6 slower {'no later coda': 1}
+sw143a_Coda_7 fast {}
+sw143a_Coda_7 slower {'no echo': 21, 'no later coda': 3}
+sw143a_Coda_8 fast {}
+sw143a_Coda_8 slower {'no echo': 17, 'no later coda': 2}
+sw143a_Coda_9 fast {}
+sw143a_Coda_9 slower {'no later coda': 5}
+trip sw140a_Coda_2 slower not deeper from 210 m earlier rate unknown
+trip sw140a_Coda_16 fast not deeper from 55 m earlier rate unknown
+trip sw140b_Coda_11 slower not deeper from 167 m earlier rate unknown
+trip sw140b_Coda_13 slower not deeper from 88 m earlier rate unknown
+trip sw140b_Coda_21 slower deeper from 189 m earlier rate +1.15 m/s
+trip sw140b_Coda_26 slower not deeper from 17 m earlier rate unknown
+trip sw143a_Coda_1 fast deeper from 157 m earlier rate unknown
+trip sw143a_Coda_2 slower not deeper from 157 m earlier rate unknown
+trip sw143a_Coda_3 fast deeper from 30 m earlier rate unknown
+trip sw143a_Coda_5 fast deeper from 81 m earlier rate unknown
+trip sw143a_Coda_6 fast deeper from 51 m earlier rate unknown
+PRIMARY, trips     : fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671
+20 May             : fast 0 of 1 deeper, slower 1 of 5, one-sided Fisher p 1.0000
+23 May             : fast 4 of 4 deeper, slower 0 of 1, one-sided Fisher p 0.2000
+tag sw140a         : fast 0 of 1 deeper, slower 0 of 1, one-sided Fisher p 1.0000
+tag sw140b         : fast 0 of 0 deeper, slower 1 of 4, one-sided Fisher p nan
+tag sw143a         : fast 4 of 4 deeper, slower 0 of 1, one-sided Fisher p 0.2000
+clips              : fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671
+codas              : fast 22 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000
+trips, all clips   : fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671
+earlier movement   : sinking at 0.5 m/s or more forecasts 1 of 1 trips; the start 0 of them

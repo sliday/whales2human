@@ -1,0 +1,58 @@
+                                                           calls  cases  came expected ratio (95% range, dates redrawn)
+MAIN same movement before and during, after the call         248    894   124   122.6   1.01 (0.92 to 1.11)  p 0.4079
+MIRROR the 120 s that end when the call begins               198    685    73    77.5   0.94 (0.77 to 1.11)  p 0.7456
+left out for fewer than 50 silent moments: 0 and 0
+after against before: ratio 1.01 and 0.94, p 0.2262
+without L2019: ratio 1.07, p 0.0952
+PLANNED ANSWER: no 
+
+no vote
+caller matched only on movement before the call              248    894   124   109.0   1.14 (0.98 to 1.29)  p 0.0390
+the same, mirror                                             198    685    73    81.1   0.90 (0.70 to 1.13)  p 0.8035
+forecast from other dates alone, movement before only        248    894   124   105.2   1.18 (0.97 to 1.42)  p 0.0590
+the same, silent moments                                    1065   3867   392   441.8   0.89 (0.68 to 1.11)  p 0.8435
+act: 15 m in any direction, as in T-2406                     248    894   163   149.8   1.09 (0.99 to 1.18)  p 0.0577
+the same, mirror                                             198    685    97    92.2   1.05 (0.90 to 1.24)  p 0.2722
+companion 5 to 15 m away                                     169    329    52    50.1   1.04 (0.80 to 1.27)  p 0.3789
+companion 15 to 30 m away                                    164    355    47    45.7   1.03 (0.81 to 1.21)  p 0.3949
+companion 30 to 50 m away                                    104    210    25    26.8   0.93 (0.61 to 1.23)  p 0.6661
+only HM2017                                                   52    109    24    20.0   1.20 (0.95 to 1.47)  p 0.1145
+only HM2019                                                  100    365    56    54.5   1.03 (0.94 to 1.12)  p 0.2837
+only L2019                                                    96    420    44    48.1   0.91 (0.76 to 1.05)  p 0.8478
+lead calls instead of move calls                             154    504    73    72.8   1.00 (0.81 to 1.18)  p 0.4944
+lead calls, mirror                                           136    447    60    51.7   1.16 (0.96 to 1.40)  p 0.0855
+alarm calls instead of move calls                            168    569   111    81.6   1.36 (1.11 to 1.61)  p 0.0097
+alarm calls, mirror                                          162    570    66    64.0   1.03 (0.84 to 1.20)  p 0.3767
+social calls instead of move calls                           328   1066   160   154.8   1.03 (0.94 to 1.14)  p 0.2544
+social calls, mirror                                         288   1041   156   122.7   1.27 (1.02 to 1.50)  p 0.0340
+aggressive calls instead of move calls                       307   1105   128   128.4   1.00 (0.85 to 1.14)  p 0.5044
+aggressive calls, mirror                                     260    982   158   115.3   1.37 (1.13 to 1.65)  p 0.0040
+short notes instead of move calls                            621   2092   298   273.8   1.09 (0.97 to 1.23)  p 0.0945
+short notes, mirror                                          463   1678   208   182.7   1.14 (1.02 to 1.29)  p 0.0170
+close calls instead of move calls                            824   3219   354   330.9   1.07 (0.96 to 1.19)  p 0.1120
+close calls, mirror                                          376   1579   163   144.6   1.13 (0.97 to 1.30)  p 0.0640
+
+date      group   cases came expected | mirror cases came expected
+20170806  HM2017    26   12     9.3  |     20        7     5.5
+20170823  HM2017     6    1     0.5  |      7        0     0.4
+20170824  HM2017    22    2     0.9  |     23        0     0.6
+20170825  HM2017    20    2     2.7  |     23        1     0.8
+20170903  HM2017    23    4     4.4  |     15        0     2.2
+20170905  HM2017    12    3     2.2  |      7        2     1.6
+20190623  HM2019    28    7     7.4  |     21        1     4.1
+20190624  HM2019    53   11    10.6  |     43        5     5.0
+20190625  HM2019    20    9     7.7  |     18        7     7.0
+20190626  HM2019    22    4     3.3  |     20        3     3.5
+20190627  HM2019    34    5     4.2  |     34        1     3.0
+20190628  HM2019     1    0     0.3  |      4        0     0.1
+20190713  HM2019    78    8     7.1  |     67        5     4.4
+20190714  HM2019    61    8     9.5  |     36        3     6.5
+20190715  HM2019    61    2     2.8  |     41        3     2.5
+20190718  HM2019     7    2     1.7  |     10        2     2.4
+20190805  L2019    117   10     8.0  |     82        5     3.5
+20190806  L2019     54   10     9.8  |     26        4     3.3
+20190807  L2019     46    6     6.3  |     43        6     7.1
+20190808  L2019     55    5     6.2  |     45        5     4.0
+20190809  L2019     56    6     8.5  |     39        3     3.2
+20190811  L2019     49    5     5.2  |     31        7     4.8
+20190812  L2019     43    2     4.0  |     30        3     2.0

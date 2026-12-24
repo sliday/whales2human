@@ -1,0 +1,11 @@
+# Can a pulse interval at one Gulf buoy forecast the next one at its neighbour?
+
+@vezmenov with OpenAI Codex · [Pulse views](../discoveries/pulse-views.md) and [#397](https://github.com/DenisSergeevitch/whales2human/pull/397)
+
+A shared animal could make an apparent reply predictable. At every buoy 3 mark, predict the interval between pulses inside the next selected buoy 4 click. If the two buoys sample a common source, copying buoy 3 should beat buoy 4's own last interval. A slow change of group size or selection of similar files could do this too. No named caller, listener, guaranteed direct arrival or complete click list. Test the measurement prerequisite only.
+
+Use Drouant & Ioup's [GRIIDC 4054](https://data.griidc.org/download/dataset/4054), June 27 to July 24, 2015. The 2010–11 dates tested in #397 differ. Keep both buoys, possible common files and coeval LADC studies together. Inspected headers and first examples through Excel rows 9 and 14. Develop through day 184, report days 185 onward separately. No fitting. Use printed day, hour, minute and seconds on one nominal clock. Exclude missing or nonpositive intervals, duplicate times and ambiguous matches. Check sample counts divided by 192 against milliseconds within .00001. Use each buoy 4 target only once, keeping the earliest eligible decision.
+
+Require a previous buoy 4 selection in the preceding hour and a next one over 2 and at most 120 s later, all on the same day. Reject a case with any intervening or simultaneous buoy 4 selection within two seconds. The guard exceeds the nominal direct delay between sites about 600 m apart at 1500 m/s, but cannot date the underlying clicks or bound file-clock errors. Show counts at ≤0.5 s too. A missing row says nothing about silence.
+
+Mean absolute error in ms, averaging days equally. Compare all nonzero rotations of eligible A intervals within day, holding singleton days fixed. Candidate only with ≥15 later targets over ≥4 days, ≥.05 ms gain over B history and mean rotation and positive gain against both after dropping any one day. Less support is inconclusive. Repeat with ±2 s offset of buoy 3. Print every locator and error. Check count and absolute errors by independent enumeration. Use Python 3.14 and openpyxl 3.1.5, run `python -I experiments/buoy_pulses.py gulf20.zip`. Verify original workbooks by digest before scoring.

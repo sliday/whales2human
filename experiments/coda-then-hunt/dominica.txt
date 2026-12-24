@@ -1,0 +1,45 @@
+tag, middle difference between the two depth records in metres:
+  sw14_106a 1.4  sw14_106b 0.3  sw14_114a 0.8  sw14_114b 0.2  sw14_119a 0.8  sw14_119b 0.8  sw15_061b 0.4  sw15_078a 0.9  sw15_078b 0.4  sw15_078c 0.3  sw15_085a 0.2  sw15_090a 0.2  sw15_090b 0.2  sw15_091a 0.2  sw15_091b 0.2  sw15_097a 0.2  sw15_100a 0.1  sw15_100b 0.2  sw16_103a 0.7  sw16_115b 8.2  sw16_133a 0.2  sw16_134a 308.5 left out
+
+134 descents, 36 with a coda below the surface, 21 tags
+
+                                                              n  seen  expected    chance
+One second, one metre                                       129    25      8.07     7e-08
+Grid 0                                                      128    24      7.94   1.9e-07
+Grid 1                                                      128    24      7.94   1.9e-07
+Grid 2                                                      128    24      7.94   1.9e-07
+Grid 3                                                      128    24      7.94   1.9e-07
+Grid 4                                                      128    24      7.94   1.9e-07
+Grid 5                                                      128    24      7.94   1.9e-07
+Grid 6                                                      128    24      7.94   1.9e-07
+Grid 7                                                      128    24      7.94   1.9e-07
+Grid 8                                                      129    24      7.95     2e-07
+Grid 9                                                      128    24      7.94   1.9e-07
+Grid 10                                                     128    24      7.94   1.9e-07
+Grid 11                                                     128    24      7.94   1.9e-07
+Grid 0, same tag only                                       110    24     10.95   1.6e-06
+Grid 0, without 6 starts listed on two tags                 122    18      6.09   1.4e-05
+Grid 0, without them, same tag only                         104    18      8.76   0.00012
+Grid 0, coda -7.5 to 37.5 m above                           128    23      8.24   2.1e-06
+Grid 0, coda -7.5 to 52.5 m above                           128    25      8.89   5.4e-07
+Grid 0, coda 7.5 to 37.5 m above                            128    21      6.90   1.4e-06
+Grid 0, coda 7.5 to 67.5 m above                            128    24      8.73   1.3e-06
+Grid 0, coda 7.5 to 82.5 m above                            128    25      9.72   2.8e-06
+Grid 0, coda 7.5 to 112.5 m above                           128    27     11.80   1.4e-05
+Grid 0, older codas only, none in the last 52.5 m           128    10     11.34      0.71
+Grid 0, own coda, none heard                                128     6      2.73     0.054
+Grid 0, coda heard, none of its own                         128     4      2.90      0.33
+Grid 0, both                                                128    18      5.21   1.4e-06
+Grid 0, without 14_106                                      115    22      6.92     2e-07
+Grid 0, without 14_114                                      115    23      7.48     2e-07
+Grid 0, without 14_119                                      112    22      8.00     3e-06
+Grid 0, without 15_061                                      121    20      6.30   1.2e-06
+Grid 0, without 15_078                                      114    23      7.99   6.5e-07
+Grid 0, without 15_085                                      121    23      7.05   6.7e-08
+Grid 0, without 15_090                                      114    20      6.61   2.5e-06
+Grid 0, without 15_091                                      112    19      6.49     8e-06
+Grid 0, without 15_097                                      121    23      8.06     1e-06
+Grid 0, without 15_100                                      118    24      7.91   1.6e-07
+Grid 0, without 16_103                                      123    23      7.05   7.8e-08
+Grid 0, without 16_115                                      127    24      7.73   1.1e-07
+Grid 0, without 16_133                                      121    22      7.91   2.9e-06

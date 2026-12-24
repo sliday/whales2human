@@ -1,0 +1,9 @@
+1. pauses cut into the click tables, 24 trials each
+   0% of listeners silenced: excess +0.005 (SD 0.021); p <= .05 upwards in 0 of 24; interval above zero in 0
+   5% of listeners silenced: excess +0.022 (SD 0.018); p <= .05 upwards in 5 of 24; interval above zero in 0
+   10% of listeners silenced: excess +0.058 (SD 0.027); p <= .05 upwards in 19 of 24; interval above zero in 13
+   20% of listeners silenced: excess +0.101 (SD 0.016); p <= .05 upwards in 24 of 24; interval above zero in 19
+2. without comparison moments near a real coda: 398 pairs per move, expected 0.1688, excess -0.0113 ± 0.0631, p 0.580
+3. pause: a coda from the listener's own direction (0.5 ms) within 12 s in 0 of 71
+3. loss: a coda from the listener's own direction (0.5 ms) within 12 s in 1 of 61
+3. none: a coda from the listener's own direction (0.5 ms) within 12 s in 0 of 319

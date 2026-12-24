@@ -1,0 +1,20 @@
+2017-2018: windows of 60 s, m2/s2
+  lag, s         0    60   120   180   240   300   360   420
+  covariance  1.41  0.38  0.50  0.40  0.46  0.46  0.43  0.34
+  lasting course 0.400, slow turning 0.233 (upper 95% limit 0.407), scatter 0.773
+    range   785 m: mean square speed 0.84, half square step 0.40, square of the listed error 0.008
+    range  1427 m: mean square speed 1.16, half square step 0.66, square of the listed error 0.010
+    range  2050 m: mean square speed 1.42, half square step 1.00, square of the listed error 0.034
+    range  2572 m: mean square speed 1.59, half square step 1.33, square of the listed error 0.048
+    range  2980 m: mean square speed 1.53, half square step 1.21, square of the listed error 0.045
+    range  3320 m: mean square speed 1.89, half square step 1.69, square of the listed error 0.058
+2019-2020: windows of 30 s, m2/s2
+  lag, s         0    30    60    90   120   150   180   210   240   270   300   330   360   390   420
+  covariance  1.46  0.05  0.24  0.26  0.26  0.19  0.21  0.21  0.29  0.27  0.27  0.11  0.18  0.14  0.26
+  lasting course 0.210, slow turning 0.070 (upper 95% limit 0.230), scatter 1.182
+    range   925 m: mean square speed 0.80, half square step 0.34, square of the listed error 0.007
+    range  1770 m: mean square speed 1.28, half square step 0.98, square of the listed error 0.026
+    range  2386 m: mean square speed 1.40, half square step 1.26, square of the listed error 0.057
+    range  2803 m: mean square speed 1.85, half square step 1.79, square of the listed error 0.064
+    range  3067 m: mean square speed 1.73, half square step 2.01, square of the listed error 0.077
+    range  3331 m: mean square speed 1.69, half square step 2.21, square of the listed error 0.135

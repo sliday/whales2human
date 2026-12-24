@@ -1,0 +1,98 @@
+# Chosen after the frozen score. posthoc.py depth
+{"row": "quiet", "codas": 922, "median_depth": 15.9, "median_speed": 0.19, "share_in_deep_bouts": 0.425}
+{"row": "noise", "codas": 476, "median_depth": 82.7, "median_speed": 1.1, "share_in_deep_bouts": 0.718}
+{"row": "codas in a tag and depth class with both marks", "codas": 1172, "missing_depth": 0}
+{"row": "depth and speed only, marks moved in the record", "codas": 1398, "random": 68.3, "random_moved": [53.3, 58.9, 65.7], "p_random": 0.005, "share": 0.49, "stretch": 59.0, "stretch_moved": [44.0, 49.9, 57.1], "p_stretch": 0.012, "by_rule": "YES"}
+{"row": "six coda features, marks moved in the record (the main row again)", "codas": 1398, "random": 71.5, "random_moved": [58.7, 63.1, 69.7], "p_random": 0.005, "share": 0.61, "stretch": 60.2, "stretch_moved": [46.7, 52.0, 59.2], "p_stretch": 0.018, "by_rule": "YES"}
+{"row": "six coda features, marks moved between bouts of like depth", "codas": 1398, "random": 71.5, "random_moved": [59.8, 65.3, 71.7], "p_random": 0.031, "share": 0.71, "stretch": 60.2, "stretch_moved": [48.5, 54.0, 61.8], "p_stretch": 0.064, "by_rule": "UNDECIDED"}
+{"row": "depth and speed only, marks moved between bouts of like depth", "codas": 1398, "random": 68.3, "random_moved": [56.0, 62.3, 69.2], "p_random": 0.058, "share": 0.67, "stretch": 59.0, "stretch_moved": [45.5, 52.7, 60.6], "p_stretch": 0.06, "by_rule": "NO"}
+{"row": "codas in a tag, depth and speed class with both marks", "codas": 1080}
+{"row": "six coda features, marks moved between bouts of like depth and like speed", "codas": 1398, "random": 71.5, "random_moved": [63.0, 68.7, 73.9], "p_random": 0.149, "share": 0.87, "stretch": 60.2, "stretch_moved": [48.6, 56.8, 64.5], "p_stretch": 0.206, "by_rule": "NO"}
+{"row": "shallow bouts, quiet", "codas": 530, "clicks 5": 0.83, "under 0.6 s": 0.036, "mean duration": 1.087}
+{"row": "shallow bouts, noise", "codas": 134, "clicks 5": 0.799, "under 0.6 s": 0.045, "mean duration": 1.096}
+{"row": "deep bouts, quiet", "codas": 392, "clicks 5": 0.798, "under 0.6 s": 0.383, "mean duration": 0.843}
+{"row": "deep bouts, noise", "codas": 342, "clicks 5": 0.772, "under 0.6 s": 0.564, "mean duration": 0.694}
+{"row": "six coda features, shallow bouts only", "codas": 664, "random": 64.9, "random_moved": [56.4, 61.9, 67.3], "p_random": 0.135, "share": 0.8, "stretch": 53.8, "stretch_moved": [47.4, 50.6, 55.3], "p_stretch": 0.09, "by_rule": "NO"}
+{"row": "six coda features, deep bouts only", "codas": 734, "random": 70.5, "random_moved": [58.5, 64.7, 71.5], "p_random": 0.041, "share": 0.71, "stretch": 59.0, "stretch_moved": [35.5, 45.4, 57.6], "p_stretch": 0.014, "by_rule": "YES"}
+# posthoc.py robust, 499 draws
+{"row": "only records with both marks", "codas": 1281, "random": 70.1, "random_moved": [55.6, 60.8, 67.8], "p_random": 0.012, "share": 0.54, "stretch": 58.3, "stretch_moved": [45.9, 51.6, 58.1], "p_stretch": 0.026, "by_rule": "YES"}
+{"row": "one record per date, the largest with both marks", "codas": 1085, "random": 67.9, "random_moved": [57.4, 62.4, 69.3], "p_random": 0.062, "share": 0.69, "stretch": 53.6, "stretch_moved": [45.3, 51.9, 58.3], "p_stretch": 0.304, "by_rule": "NO"}
+{"row": "without sw061b", "codas": 991, "random": 74.8, "random_moved": [62.3, 67.0, 74.3], "p_random": 0.022, "share": 0.69, "stretch": 61.3, "stretch_moved": [46.8, 52.5, 61.4], "p_stretch": 0.03, "by_rule": "YES"}
+{"row": "without sw078a", "codas": 1328, "random": 72.1, "random_moved": [59.2, 63.4, 70.0], "p_random": 0.008, "share": 0.61, "stretch": 59.2, "stretch_moved": [46.1, 51.8, 58.9], "p_stretch": 0.024, "by_rule": "YES"}
+{"row": "without sw078c", "codas": 1376, "random": 72.6, "random_moved": [58.6, 63.3, 69.8], "p_random": 0.01, "share": 0.59, "stretch": 60.1, "stretch_moved": [46.6, 52.1, 58.6], "p_stretch": 0.016, "by_rule": "YES"}
+{"row": "without sw085a", "codas": 1199, "random": 71.3, "random_moved": [59.1, 63.8, 70.2], "p_random": 0.02, "share": 0.65, "stretch": 58.7, "stretch_moved": [45.2, 51.3, 58.4], "p_stretch": 0.024, "by_rule": "YES"}
+{"row": "without sw090a", "codas": 1256, "random": 73.0, "random_moved": [59.3, 64.4, 71.2], "p_random": 0.016, "share": 0.63, "stretch": 62.8, "stretch_moved": [45.9, 51.9, 60.0], "p_stretch": 0.014, "by_rule": "YES"}
+{"row": "without sw090b", "codas": 1357, "random": 71.9, "random_moved": [58.7, 63.5, 70.3], "p_random": 0.016, "share": 0.62, "stretch": 60.9, "stretch_moved": [46.2, 51.5, 58.4], "p_stretch": 0.006, "by_rule": "YES"}
+{"row": "without sw091a", "codas": 1342, "random": 70.9, "random_moved": [59.1, 64.1, 70.8], "p_random": 0.028, "share": 0.68, "stretch": 60.5, "stretch_moved": [47.2, 52.1, 60.2], "p_stretch": 0.022, "by_rule": "YES"}
+{"row": "without sw091b", "codas": 1344, "random": 69.7, "random_moved": [58.7, 63.2, 69.9], "p_random": 0.028, "share": 0.67, "stretch": 59.5, "stretch_moved": [47.1, 52.1, 58.5], "p_stretch": 0.024, "by_rule": "YES"}
+{"row": "without sw100a", "codas": 1373, "random": 71.7, "random_moved": [58.6, 62.9, 70.1], "p_random": 0.01, "share": 0.6, "stretch": 60.8, "stretch_moved": [46.1, 52.1, 58.9], "p_stretch": 0.016, "by_rule": "YES"}
+{"row": "without sw100b", "codas": 1343, "random": 71.2, "random_moved": [59.2, 63.4, 70.1], "p_random": 0.012, "share": 0.63, "stretch": 59.1, "stretch_moved": [47.7, 52.9, 59.5], "p_stretch": 0.036, "by_rule": "YES"}
+{"row": "without sw103a", "codas": 1351, "random": 72.1, "random_moved": [57.5, 62.1, 69.0], "p_random": 0.002, "share": 0.55, "stretch": 62.6, "stretch_moved": [46.3, 52.0, 58.8], "p_stretch": 0.002, "by_rule": "YES"}
+{"row": "without sw106a", "codas": 1348, "random": 72.1, "random_moved": [58.4, 62.8, 68.9], "p_random": 0.006, "share": 0.58, "stretch": 60.4, "stretch_moved": [46.9, 51.7, 58.9], "p_stretch": 0.016, "by_rule": "YES"}
+{"row": "without sw119a", "codas": 1339, "random": 70.8, "random_moved": [59.1, 63.5, 69.8], "p_random": 0.012, "share": 0.65, "stretch": 60.6, "stretch_moved": [47.0, 52.2, 57.8], "p_stretch": 0.01, "by_rule": "YES"}
+{"row": "without sw119b", "codas": 1344, "random": 70.6, "random_moved": [59.8, 63.9, 69.8], "p_random": 0.014, "share": 0.67, "stretch": 57.1, "stretch_moved": [47.2, 52.6, 58.7], "p_stretch": 0.068, "by_rule": "UNDECIDED"}
+{"row": "click count only", "codas": 1398, "random": 52.2, "random_moved": [50.2, 52.8, 54.5], "p_random": 0.716, "share": 1.27, "stretch": 49.5, "stretch_moved": [48.4, 50.3, 53.7], "p_stretch": 0.696, "by_rule": "NO"}
+{"row": "duration only", "codas": 1398, "random": 62.7, "random_moved": [49.7, 51.0, 61.4], "p_random": 0.018, "share": 0.08, "stretch": 61.9, "stretch_moved": [45.8, 49.4, 58.5], "p_stretch": 0.012, "by_rule": "YES"}
+{"row": "second score: whole dates kept out instead of stretches", "codas": 1398, "random": 71.7, "random_moved": [58.3, 63.1, 69.5], "p_random": 0.004, "share": 0.6, "stretch": 63.0, "stretch_moved": [44.5, 50.1, 58.3], "p_stretch": 0.004, "by_rule": "YES"}
+# posthoc.py records (whole stretches kept out)
+{"date": "2014-04-16", "record": "sw106a", "noise": 25, "right_noise": 46.0, "quiet": 25, "right_quiet": 44.0}
+{"date": "2014-04-16", "record": "sw106b", "noise": 35, "right_noise": 35.7, "quiet": 0, "right_quiet": null}
+{"date": "2014-04-24", "record": "sw114a", "noise": 0, "right_noise": null, "quiet": 1, "right_quiet": 100.0}
+{"date": "2014-04-24", "record": "sw114b", "noise": 28, "right_noise": 44.6, "quiet": 0, "right_quiet": null}
+{"date": "2014-04-29", "record": "sw119a", "noise": 40, "right_noise": 40.0, "quiet": 19, "right_quiet": 44.7}
+{"date": "2014-04-29", "record": "sw119b", "noise": 18, "right_noise": 86.1, "quiet": 36, "right_quiet": 83.3}
+{"date": "2015-03-02", "record": "sw061b", "noise": 111, "right_noise": 31.5, "quiet": 296, "right_quiet": 80.7}
+{"date": "2015-03-19", "record": "sw078a", "noise": 11, "right_noise": 0.0, "quiet": 59, "right_quiet": 95.8}
+{"date": "2015-03-19", "record": "sw078b", "noise": 0, "right_noise": null, "quiet": 14, "right_quiet": 67.9}
+{"date": "2015-03-19", "record": "sw078c", "noise": 3, "right_noise": 33.3, "quiet": 19, "right_quiet": 26.3}
+{"date": "2015-03-26", "record": "sw085a", "noise": 21, "right_noise": 0.0, "quiet": 178, "right_quiet": 96.9}
+{"date": "2015-03-31", "record": "sw090a", "noise": 29, "right_noise": 19.0, "quiet": 113, "right_quiet": 81.9}
+{"date": "2015-03-31", "record": "sw090b", "noise": 9, "right_noise": 27.8, "quiet": 32, "right_quiet": 90.6}
+{"date": "2015-04-01", "record": "sw091a", "noise": 19, "right_noise": 68.4, "quiet": 37, "right_quiet": 60.8}
+{"date": "2015-04-01", "record": "sw091b", "noise": 38, "right_noise": 77.6, "quiet": 16, "right_quiet": 31.2}
+{"date": "2015-04-07", "record": "sw097a", "noise": 15, "right_noise": 93.3, "quiet": 0, "right_quiet": null}
+{"date": "2015-04-10", "record": "sw100a", "noise": 13, "right_noise": 46.2, "quiet": 12, "right_quiet": 58.3}
+{"date": "2015-04-10", "record": "sw100b", "noise": 29, "right_noise": 74.1, "quiet": 26, "right_quiet": 73.1}
+{"date": "2016-04-12", "record": "sw103a", "noise": 25, "right_noise": 28.0, "quiet": 22, "right_quiet": 18.2}
+{"date": "2016-04-24", "record": "sw115b", "noise": 7, "right_noise": 100.0, "quiet": 0, "right_quiet": null}
+{"date": "2016-05-13", "record": "sw134a", "noise": 0, "right_noise": null, "quiet": 17, "right_quiet": 58.8}
+# posthoc.py recipes (random test codas, 30 splits)
+{"row": "nearest coda, six features", "noise_quiet_mean": [57.3, 79.0, 68.2], "best_of_30_splits": 75.6}
+{"row": "random forest, six features", "noise_quiet_mean": [54.4, 85.7, 70.1], "best_of_30_splits": 76.5}
+{"row": "random forest, classes weighted, six features", "noise_quiet_mean": [59.9, 82.3, 71.1], "best_of_30_splits": 77.6}
+{"row": "support vector machine, cost 100, gamma 10, weights None, six features", "noise_quiet_mean": [59.0, 79.3, 69.1], "best_of_30_splits": 77.9}
+{"row": "support vector machine, cost 100, gamma 10, weights balanced, six features", "noise_quiet_mean": [62.6, 75.8, 69.2], "best_of_30_splits": 77.2}
+{"row": "support vector machine, cost 100, gamma 100, weights None, six features", "noise_quiet_mean": [40.4, 88.2, 64.3], "best_of_30_splits": 71.3}
+{"row": "support vector machine, cost 100, gamma 100, weights balanced, six features", "noise_quiet_mean": [41.6, 88.2, 64.9], "best_of_30_splits": 72.7}
+{"row": "support vector machine, cost 100, gamma 1000, weights None, six features", "noise_quiet_mean": [19.5, 96.7, 58.1], "best_of_30_splits": 63.8}
+{"row": "support vector machine, cost 100, gamma 1000, weights balanced, six features", "noise_quiet_mean": [19.6, 96.7, 58.2], "best_of_30_splits": 63.8}
+{"row": "nearest coda, ten features", "noise_quiet_mean": [67.6, 83.7, 75.7], "best_of_30_splits": 86.2}
+{"row": "random forest, ten features", "noise_quiet_mean": [64.8, 91.1, 78.0], "best_of_30_splits": 85.8}
+{"row": "random forest, classes weighted, ten features", "noise_quiet_mean": [68.5, 87.3, 77.9], "best_of_30_splits": 87.0}
+{"row": "support vector machine, cost 100, gamma 10, weights None, ten features", "noise_quiet_mean": [63.1, 86.8, 74.9], "best_of_30_splits": 81.3}
+{"row": "support vector machine, cost 100, gamma 10, weights balanced, ten features", "noise_quiet_mean": [63.4, 86.9, 75.2], "best_of_30_splits": 81.3}
+{"row": "support vector machine, cost 100, gamma 100, weights None, ten features", "noise_quiet_mean": [28.7, 97.0, 62.8], "best_of_30_splits": 69.9}
+{"row": "support vector machine, cost 100, gamma 100, weights balanced, ten features", "noise_quiet_mean": [28.7, 97.0, 62.8], "best_of_30_splits": 69.9}
+{"row": "support vector machine, cost 100, gamma 1000, weights None, ten features", "noise_quiet_mean": [2.6, 100.0, 51.3], "best_of_30_splits": 53.8}
+{"row": "support vector machine, cost 100, gamma 1000, weights balanced, ten features", "noise_quiet_mean": [2.6, 100.0, 51.3], "best_of_30_splits": 53.8}
+# posthoc.py power, invented codas, 100 data sets each
+# Fresh run after the review of 24 December 2026. The first eight lines have the same numbers as before under one key name.
+# The last three settings are new.
+{"deep_fast_codas_of_one_form": 0, "noise_codas_changed": 0, "data_sets": 100, "planned_rule_yes": 0.02, "like_depth_yes": 0.03, "like_depth_and_speed_yes": 0.02, "its_random_part": 0.02, "its_stretch_part": 0.05}
+{"deep_fast_codas_of_one_form": 0.6, "noise_codas_changed": 0, "data_sets": 100, "planned_rule_yes": 0.03, "like_depth_yes": 0.05, "like_depth_and_speed_yes": 0.02, "its_random_part": 0.09, "its_stretch_part": 0.05}
+{"deep_fast_codas_of_one_form": 0.6, "noise_codas_changed": 0.3, "data_sets": 100, "planned_rule_yes": 0.9, "like_depth_yes": 0.97, "like_depth_and_speed_yes": 0.92, "its_random_part": 0.96, "its_stretch_part": 0.95}
+{"deep_fast_codas_of_one_form": 0.6, "noise_codas_changed": 0.5, "data_sets": 100, "planned_rule_yes": 1.0, "like_depth_yes": 1.0, "like_depth_and_speed_yes": 1.0, "its_random_part": 1.0, "its_stretch_part": 1.0}
+{"deep_fast_codas_of_one_form": 0.6, "noise_codas_changed": 0.7, "data_sets": 100, "planned_rule_yes": 1.0, "like_depth_yes": 1.0, "like_depth_and_speed_yes": 1.0, "its_random_part": 1.0, "its_stretch_part": 1.0}
+{"deep_fast_codas_of_one_form": 0.8, "noise_codas_changed": 0, "data_sets": 100, "planned_rule_yes": 0.11, "like_depth_yes": 0.16, "like_depth_and_speed_yes": 0.03, "its_random_part": 0.05, "its_stretch_part": 0.06}
+{"deep_fast_codas_of_one_form": 1, "noise_codas_changed": 0, "data_sets": 100, "planned_rule_yes": 0.12, "like_depth_yes": 0.17, "like_depth_and_speed_yes": 0.01, "its_random_part": 0.02, "its_stretch_part": 0.02}
+{"deep_fast_codas_of_one_form": 0.6, "noise_codas_changed": 0.15, "data_sets": 100, "planned_rule_yes": 0.21, "like_depth_yes": 0.35, "like_depth_and_speed_yes": 0.23, "its_random_part": 0.47, "its_stretch_part": 0.32}
+{"deep_fast_codas_of_one_form": 0, "noise_codas_changed": 0.15, "data_sets": 100, "planned_rule_yes": 0.09, "like_depth_yes": 0.12, "like_depth_and_speed_yes": 0.13, "its_random_part": 0.29, "its_stretch_part": 0.16}
+{"deep_fast_codas_of_one_form": 0, "noise_codas_changed": 0.3, "data_sets": 100, "planned_rule_yes": 0.56, "like_depth_yes": 0.59, "like_depth_and_speed_yes": 0.41, "its_random_part": 0.55, "its_stretch_part": 0.57}
+{"deep_fast_codas_of_one_form": 0, "noise_codas_changed": 0.5, "data_sets": 100, "planned_rule_yes": 0.95, "like_depth_yes": 0.96, "like_depth_and_speed_yes": 0.93, "its_random_part": 0.95, "its_stretch_part": 0.95}
+# posthoc.py published, 30 splits (new after the review)
+{"row": "as the program describes, 6 features", "splits": 30, "noise_quiet_mean": [52.5, 86.1, 69.3], "best_split": 78.0, "splits_at_83_or_more": 0}
+{"row": "as the program describes, 10 features", "splits": 30, "noise_quiet_mean": [54.4, 89.6, 72.0], "best_split": 79.6, "splits_at_83_or_more": 0}
+{"row": "as the paper describes, 6 features", "splits": 30, "noise_quiet_mean": [54.8, 85.8, 70.3], "best_split": 76.4, "splits_at_83_or_more": 0}
+{"row": "as the paper describes, 10 features", "splits": 30, "noise_quiet_mean": [60.1, 88.1, 74.1], "best_split": 79.5, "splits_at_83_or_more": 0}
+{"row": "as the paper describes, 6 features, training codas thinned to 1 noise for 3 quiet", "splits": 30, "noise_quiet_mean": [39.5, 91.8, 65.7], "best_split": 72.8, "splits_at_83_or_more": 0}
+{"row": "as the paper describes, 10 features, training codas thinned to 1 noise for 3 quiet", "splits": 30, "noise_quiet_mean": [45.6, 93.2, 69.4], "best_split": 74.6, "splits_at_83_or_more": 0}

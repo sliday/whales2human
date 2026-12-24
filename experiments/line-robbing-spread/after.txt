@@ -1,0 +1,48 @@
+A. p with many more shuffles
+  main: 87.2 km, p = 0.0131 (20000 of 491579)
+  supplement for 1998-2010: 98.6 km, p = 0.0024 (20000 of 492814)
+B. one year left out at a time: later minus early, km
+  smallest [(67, 2002), (78, 1999), (78, 2000), (78, 2022)] largest [(95, 2019), (96, 2014), (119, 2003)]
+C. where: hits per surveyed year by side of the 1998 centre (common stations)
+  1999-2004: damage {'west': 0.3, 'near': 6.3, 'east': 2.3}; whales present {'west': 0.7, 'near': 7.5, 'east': 3.7}
+  2005-2010: damage {'west': 0.5, 'near': 6.0, 'east': 5.3}; whales present {'west': 3.8, 'near': 9.2, 'east': 8.2}
+  2011-2016: damage {'west': 0.7, 'near': 7.0, 'east': 5.2}; whales present {'west': 2.2, 'near': 8.5, 'east': 7.3}
+  2017-2023: damage {'west': 2.0, 'near': 6.7, 'east': 5.4}; whales present {'west': 2.3, 'near': 8.4, 'east': 6.3}
+  stations beyond 400 km: west 23 east 16 near 28
+D. stations 1-61: year, stations with whales, with damage
+   [(1998, 0, 0), (1999, 0, 0), (2000, 0, 0), (2001, 0, 0), (2002, 1, 0), (2003, 0, 0), (2004, 0, 0), (2005, 0, 0), (2006, 3, 0), (2007, 0, 0), (2008, 1, 0), (2009, 0, 0), (2010, 0, 0), (2011, 0, 0), (2012, 2, 1), (2013, 0, 0), (2014, 1, 1), (2015, 0, 0), (2016, 1, 1), (2017, 2, 2), (2018, 1, 1), (2019, 0, 0), (2020, 3, 2), (2021, 0, 0), (2022, 2, 0), (2023, 0, 0)]
+E. one year to the next (correlation of yearly mean distances, 1999-2023)
+  0.19; shuffled years mean -0.04
+F. how often each made-up map gives a shift within 15 km of the real one, if it passes the 2014 test
+  fixed map: 0.098; at least as large 0.080; passes the 2014 test 0.035
+  wandering, keeps 0.6: 0.158; at least as large 0.326; passes the 2014 test 0.050
+  wandering, keeps 0.85: 0.152; at least as large 0.364; passes the 2014 test 0.052
+  spread 60: 0.014; at least as large 0.992; passes the 2014 test 0.797
+  spread 81.3: 0.066; at least as large 0.974; passes the 2014 test 0.770
+  spread 81.3, soft edge: 0.178; at least as large 0.834; passes the 2014 test 0.395
+  spread 120: 0.172; at least as large 0.852; passes the 2014 test 0.678
+G. all stations with whales present, same shuffle rule as the main test
+  the 2014 test on presence, own 1998 centre: [69.65, 0.3, 0]
+  yearly mean distance from the damage centre [316, 274, 353, 303, 264, 468, 401, 434, 478, 493, 389, 545, 472, 565, 504, 409, 371, 387, 368, 466, 322, 373, 409, 448, 477, 399]
+  slope 1999-2010 20.0 p 0.0018
+H. other readings of the published distance (paper: 81.3, r2 0.55)
+  straight, farthest of the year: 44.4, r2 0.61
+  straight, farthest so far: 52.7, r2 0.85
+  straight, width in the year: 57.7, r2 0.59
+  straight, width so far: 83.0, r2 0.76
+  along the slope, farthest of the year: 50.2, r2 0.56
+  along the slope, farthest so far: 65.0, r2 0.82
+  along the slope, width in the year: 69.9, r2 0.54
+  along the slope, width so far: 100.6, r2 0.74
+I. did the sablefish move? survey catch of sablefish, common stations, 1999-2017
+  catch-weighted mean distance by year [582, 600, 639, 678, 560, 579, 582, 603, 584, 548, 592, 570, 554, 567, 621, 565, 621, 519, 649, 594]
+  1999-2004 606, 2005-2010 575, 2011-2017 591 km; hits 2011-2017 384 km
+  year by year, catch against hits: r = -0.18
+   sablefish a station, near: 1999-2004 1071, 2005-2010 1027, 2011-2017 900
+   sablefish a station, west: 1999-2004 1313, 2005-2010 1137, 2011-2017 1094
+   sablefish a station, east: 1999-2004 1157, 2005-2010 1139, 2011-2017 972
+J. were the far stations robbed later because whales came more, or because whales there did damage more often?
+  1998: 39 visits to far stations, whales at 4 (10%), damage at 0 of those (0%)
+  1999-2004: 234 visits to far stations, whales at 26 (11%), damage at 16 of those (62%)
+  2005-2010: 234 visits to far stations, whales at 72 (31%), damage at 35 of those (49%)
+  2011-2023: 507 visits to far stations, whales at 117 (23%), damage at 87 of those (74%)

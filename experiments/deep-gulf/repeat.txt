@@ -1,0 +1,66 @@
+1. The two halves of a train, each measured on its own
+   all trains with a spacing: 4180; the halves differ by more than 0.02 ms in 78%, 0.05 in 58%, 0.15 in 34%
+   clear ones, peak 8 or more and twice the next: 1660; the halves differ by more than 0.02 ms in 68%, 0.05 in 42%, 0.15 in 18%
+2. Only trains whose halves both show the spacing of the train within 0.05 ms
+   1858 trains
+   sure spacing
+      A                                                          +0.13 (+0.02 to +0.24), 631 pairs, 775 trains, 137 weeks
+      B                                                          +0.08 (-0.03 to +0.19), 631 pairs, 775 trains, 137 weeks
+      A, size taken out                                          +0.10 (+0.02 to +0.19), 631 pairs, 775 trains, 137 weeks
+      B, size taken out                                          +0.06 (-0.03 to +0.16), 631 pairs, 775 trains, 137 weeks
+      A, everything taken out                                    +0.11 (+0.03 to +0.20), 631 pairs, 775 trains, 137 weeks
+      B, everything taken out                                    +0.07 (-0.03 to +0.17), 631 pairs, 775 trains, 137 weeks
+   sure spacing, 0.10 ms
+      A                                                          +0.14 (+0.06 to +0.23), 1004 pairs, 1132 trains, 153 weeks
+      B                                                          +0.09 (-0.01 to +0.19), 1004 pairs, 1132 trains, 153 weeks
+      A, size taken out                                          +0.11 (+0.05 to +0.17), 1004 pairs, 1132 trains, 153 weeks
+      B, size taken out                                          +0.06 (-0.01 to +0.14), 1004 pairs, 1132 trains, 153 weeks
+      A, everything taken out                                    +0.10 (+0.04 to +0.17), 1004 pairs, 1132 trains, 153 weeks
+      B, everything taken out                                    +0.04 (-0.04 to +0.12), 1004 pairs, 1132 trains, 153 weeks
+   at least one of the two not sure
+      A                                                          +0.13 (+0.06 to +0.21), 2619 pairs, 2366 trains, 178 weeks
+      B                                                          +0.12 (+0.04 to +0.19), 2619 pairs, 2366 trains, 178 weeks
+      A, size taken out                                          +0.06 (+0.00 to +0.11), 2619 pairs, 2366 trains, 178 weeks
+      B, size taken out                                          +0.04 (-0.02 to +0.10), 2619 pairs, 2366 trains, 178 weeks
+      A, everything taken out                                    +0.03 (-0.03 to +0.08), 2619 pairs, 2366 trains, 178 weeks
+      B, everything taken out                                    -0.01 (-0.06 to +0.05), 2619 pairs, 2366 trains, 178 weeks
+   clear spacing
+      A                                                          +0.24 (+0.12 to +0.35), 510 pairs, 621 trains, 113 weeks
+      B                                                          +0.20 (+0.06 to +0.33), 510 pairs, 621 trains, 113 weeks
+      A, size taken out                                          +0.18 (+0.08 to +0.27), 510 pairs, 621 trains, 113 weeks
+      B, size taken out                                          +0.14 (+0.03 to +0.25), 510 pairs, 621 trains, 113 weeks
+      A, everything taken out                                    +0.12 (+0.03 to +0.21), 510 pairs, 621 trains, 113 weeks
+      B, everything taken out                                    +0.07 (-0.03 to +0.18), 510 pairs, 621 trains, 113 weeks
+3. Likeness by the difference of the spacings
+   clear spacing
+      0.00 to 0.02 ms: 10.1% of the pairs, 6.0% of those days apart, likeness +0.46 (+0.25 to +0.66), 121 pairs
+      0.02 to 0.05 ms: 17.6% of the pairs, 9.7% of those days apart, likeness +0.17 (-0.00 to +0.37), 211 pairs
+      0.05 to 0.15 ms: 29.8% of the pairs, 23.1% of those days apart, likeness +0.27 (+0.13 to +0.43), 358 pairs
+      0.15 to 0.50 ms: 24.3% of the pairs, 28.3% of those days apart, likeness +0.29 (+0.16 to +0.42), 292 pairs
+      0.50 to 5.00 ms: 18.2% of the pairs, 32.9% of those days apart, likeness +0.18 (-0.01 to +0.36), 218 pairs
+   sure spacing
+      0.00 to 0.02 ms: 11.2% of the pairs, 5.1% of those days apart, likeness +0.09 (-0.08 to +0.30), 146 pairs
+      0.02 to 0.05 ms: 15.6% of the pairs, 8.7% of those days apart, likeness +0.21 (+0.05 to +0.37), 203 pairs
+      0.05 to 0.15 ms: 24.6% of the pairs, 20.0% of those days apart, likeness +0.21 (+0.07 to +0.36), 320 pairs
+      0.15 to 0.50 ms: 24.8% of the pairs, 27.2% of those days apart, likeness +0.17 (+0.07 to +0.29), 322 pairs
+      0.50 to 5.00 ms: 23.8% of the pairs, 39.1% of those days apart, likeness +0.07 (-0.08 to +0.24), 309 pairs
+4. Lone whales followed for twenty minutes: how far is the spacing of a later slice from that of the first?
+   61 files, 55 later slices with one train only, from 36 files
+   within 0.02 ms: 16%; with the whales of other files 2%
+   within 0.05 ms: 35%; with the whales of other files 4%
+   within 0.15 ms: 62%; with the whales of other files 11%
+   clear spacing in both, the loudest such train of a slice: 39 slices, within 0.05 ms 44%, within 0.15 ms 32
+5. Two choices that decide the summer of 2018
+   test: A with size taken out                                   +0.08 (+0.03 to +0.13), 3250 pairs, 2654 trains, 193 weeks
+   test: C as planned, all clicks in the recording               +0.06 (+0.01 to +0.10), 3250 pairs, 2654 trains, 193 weeks
+   test: C with the clicks of the train in their place           +0.08 (+0.03 to +0.13), 3250 pairs, 2654 trains, 193 weeks
+   test: D, a pair in the week of the recorder listed first      +0.01 (-0.02 to +0.05), 6110 pairs, 4799 trains, 177 weeks
+   test: D, a pair in the week of the earlier train              +0.01 (-0.02 to +0.05), 6110 pairs, 4799 trains, 197 weeks
+   summer: A with size taken out                                 +0.11 (-0.04 to +0.23), 437 pairs, 346 trains, 28 weeks
+   summer: C as planned, all clicks in the recording             +0.09 (-0.01 to +0.18), 437 pairs, 346 trains, 28 weeks
+   summer: C with the clicks of the train in their place         +0.12 (+0.02 to +0.21), 437 pairs, 346 trains, 28 weeks
+   summer: D, a pair in the week of the recorder listed first    +0.14 (+0.01 to +0.28), 537 pairs, 453 trains, 28 weeks
+   summer: D, a pair in the week of the earlier train            +0.14 (-0.01 to +0.30), 537 pairs, 453 trains, 30 weeks
+6. The forecast, more strictly
+   usual pace from the whole deployment, one slope: 2.1% (-1.0 to 4.9) of the squared error, 1742 trains
+   usual pace from the trains before only, 20 or more, one slope: 3.1% (-0.9 to 6.7) of the squared error, 1662 trains

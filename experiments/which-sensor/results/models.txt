@@ -1,0 +1,26 @@
+19 sound tags of 14 whales, mean 66.6, spread 8.0; between tags of one whale 7.9 (4 whales); beta-binomial a 54.3 b 27.6
+
+14_106b: 49.1% of 57, accelerometer against magnetometer
+   Student's t (planned) 1.42 | normal 1.54 | beta-binomial 1.48 | kernel of 5 points 1.26 | of 8 points 1.22
+   halves by number of stretches, each against the same halves of the sound tags: 67% of 15: 1/73.1 | 43% of 42: 4.24
+   halves by hunting time, each against the same halves of the sound tags: 62% of 16: 1/20.4 | 44% of 41: 2.37
+   turns of 200 degrees: 53% of 121: 0.245
+   stretches drawn anew: below 20 to 1 in 75%, middle 1.44, nine in ten from 0.0034 to 337
+
+14_114b: 27.3% of 55, accelerometer against magnetometer
+   Student's t (planned) 896 | normal 6.72e+04 | beta-binomial 2.36e+04 | kernel of 5 points 2.68e+05 | of 8 points 483
+   against the 1 other tags of JOCASTA (72), spread within whales: 1.23e+07
+   against the 1 other tags of JOCASTA (72), the same for a new tag: 3.5e+03
+   halves by number of stretches, each against the same halves of the sound tags: 26% of 27: 270 | 29% of 28: 36.6
+   halves by hunting time, each against the same halves of the sound tags: 27% of 26: 127 | 28% of 29: 15.8
+   turns of 200 degrees: 36% of 129: 289
+   stretches drawn anew: below 20 to 1 in 2%, middle 926, nine in ten from 85 to 1.68e+03
+
+14_119b: 39.4% of 66, accelerometer against magnetometer
+   Student's t (planned) 53.7 | normal 179 | beta-binomial 174 | kernel of 5 points 50.2 | of 8 points 12.6
+   against the 2 other tags of TBB (60, 50), spread within whales: 5.95
+   against the 2 other tags of TBB (60, 50), the same for a new tag: 3.28
+   halves by number of stretches, each against the same halves of the sound tags: 40% of 42: 13.7 | 38% of 24: 11
+   halves by hunting time, each against the same halves of the sound tags: 39% of 36: 15.1 | 40% of 30: 4.02
+   turns of 200 degrees: 41% of 147: 65.2
+   stretches drawn anew: below 20 to 1 in 33%, middle 55.6, nine in ten from 0.75 to 682

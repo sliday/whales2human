@@ -1,0 +1,51 @@
+panel direction day class n was_hit post_timing post_keep minimum_keep prototype_timing prototype_keep lost_cutoff added_cutoff
+transfer forward natural n known offers kept hits 408 286 244 120 120
+transfer forward trials 40 quota_changed 40 same_n=593 same_hit_lost=95 same_hit_added=9 same_wrong_lost=0 same_wrong_added=0 other_n=4062 other_hit_lost=35 other_hit_added=36 other_wrong_lost=0 other_wrong_added=2
+transfer forward all all 286 120 33 0 0 10 0 0 0
+transfer forward all single 220 94 23 0 0 0 0 0 0
+transfer forward all multi 66 26 10 0 0 10 0 0 0
+transfer forward 20191030 all 56 20 9 0 0 0 0 0 0
+transfer forward 20191030 single 56 20 9 0 0 0 0 0 0
+transfer forward 20191030 multi 0 0 0 0 0 0 0 0 0
+transfer forward 20191031 all 103 45 15 0 0 6 0 0 0
+transfer forward 20191031 single 78 38 9 0 0 0 0 0 0
+transfer forward 20191031 multi 25 7 6 0 0 6 0 0 0
+transfer forward 20191105 all 127 55 9 0 0 4 0 0 0
+transfer forward 20191105 single 86 36 5 0 0 0 0 0 0
+transfer forward 20191105 multi 41 19 4 0 0 4 0 0 0
+transfer reverse natural n known offers kept hits 624 295 302 150 150
+transfer reverse trials 43 quota_changed 40 same_n=938 same_hit_lost=97 same_hit_added=5 same_wrong_lost=0 same_wrong_added=0 other_n=6968 other_hit_lost=31 other_hit_added=32 other_wrong_lost=0 other_wrong_added=0
+transfer reverse all all 295 150 30 2 0 9 0 0 0
+transfer reverse all single 227 118 21 2 0 0 0 0 0
+transfer reverse all multi 68 32 9 0 0 9 0 0 0
+transfer reverse 20191030 all 98 53 13 2 0 0 0 0 0
+transfer reverse 20191030 single 98 53 13 2 0 0 0 0 0
+transfer reverse 20191030 multi 0 0 0 0 0 0 0 0 0
+transfer reverse 20191031 all 74 41 4 0 0 0 0 0 0
+transfer reverse 20191031 single 74 41 4 0 0 0 0 0 0
+transfer reverse 20191031 multi 0 0 0 0 0 0 0 0 0
+transfer reverse 20191105 all 123 56 13 0 0 9 0 0 0
+transfer reverse 20191105 single 55 24 4 0 0 0 0 0 0
+transfer reverse 20191105 multi 68 32 9 0 0 9 0 0 0
+interior forward natural n known offers kept hits 124 99 78 38 38
+interior forward trials 14 quota_changed 13 same_n=146 same_hit_lost=22 same_hit_added=3 same_wrong_lost=0 same_wrong_added=0 other_n=175 other_hit_lost=4 other_hit_added=3 other_wrong_lost=0 other_wrong_added=0
+interior forward all all 99 38 6 1 0 4 0 0 0
+interior forward all single 74 32 2 1 0 0 0 0 0
+interior forward all multi 25 6 4 0 0 4 0 0 0
+interior forward 20191101 all 78 29 6 1 0 4 0 0 0
+interior forward 20191101 single 53 23 2 1 0 0 0 0 0
+interior forward 20191101 multi 25 6 4 0 0 4 0 0 0
+interior forward 20191104 all 6 2 0 0 0 0 0 0 0
+interior forward 20191104 single 6 2 0 0 0 0 0 0 0
+interior forward 20191104 multi 0 0 0 0 0 0 0 0 0
+interior forward 20191111 all 15 7 0 0 0 0 0 0 0
+interior forward 20191111 single 15 7 0 0 0 0 0 0 0
+interior forward 20191111 multi 0 0 0 0 0 0 0 0 0
+interior reverse natural n known offers kept hits 195 128 120 59 55
+interior reverse trials 17 quota_changed 17 same_n=218 same_hit_lost=41 same_hit_added=0 same_wrong_lost=6 same_wrong_added=0 other_n=646 other_hit_lost=10 other_hit_added=6 other_wrong_lost=0 other_wrong_added=2
+interior reverse all all 128 55 10 1 0 0 0 0 0
+interior reverse all single 128 55 10 1 0 0 0 0 0
+interior reverse all multi 0 0 0 0 0 0 0 0 0
+interior reverse 20191101 all 128 55 10 1 0 0 0 0 0
+interior reverse 20191101 single 128 55 10 1 0 0 0 0 0
+interior reverse 20191101 multi 0 0 0 0 0 0 0 0 0

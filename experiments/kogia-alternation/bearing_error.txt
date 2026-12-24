@@ -1,0 +1,7 @@
+23 recordings
+                                   elsewhere   at 90
+clicks                                 11718    9221
+error exactly 0                            0     183
+error missing or negative                  0       0
+recordings with an error of exactly 0: 10
+median error at 90 over median error elsewhere: 1.483 to 1.529, middle 1.510

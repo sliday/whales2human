@@ -1,0 +1,33 @@
+{
+  "task_id": "T37",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 387,
+  "n_cue1": 73,
+  "n_cue0": 314,
+  "mixed_dates": 4,
+  "dev_base": 0.179669,
+  "dev_cue": 0.182956,
+  "dev_gain": -0.003287,
+  "dev_rel_pct": -1.829,
+  "full_beta": -0.251247,
+  "sign_folds": "6/7",
+  "jk_min": -0.004646,
+  "jk_max": -0.000289,
+  "p_rot": 0.762238,
+  "n_rot": 1000,
+  "placebo_gain": null,
+  "placebo_beta": null,
+  "later_n": 76,
+  "later_c1": 12,
+  "later_mixed": 5,
+  "later_gain": -0.000849,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5b": false
+  },
+  "name": "next_b_type_switch"
+}

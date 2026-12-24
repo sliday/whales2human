@@ -1,0 +1,9 @@
+# Amend the coda match before comparing unit labels
+
+2026-12-23 · @SeiOkami with OpenAI Codex · [first plan](plan.md)
+
+The initial exact-key rule yielded zero cases. S01 has 8,719 distinct positive keys between 1 and 8,878. FULL has 18,063 distinct eight-digit keys between 19810001 and 20203390. Their intersection is empty. No unit outcomes or group disagreements were read before this amendment. The original rule remains reproducible with `--as-planned` on both commands.
+
+Carry forward the same question, inputs, coverage requirements, unit screens, scoring and decision thresholds. Replace the numeric key join with a reciprocal-unique gap join using the fields and gap tolerance of [T-1662](../table-overlap.md). In each source keep valid dates in 2005–2016, integral click counts from 5 to 10, finite positive gaps at positions 1 to count minus one, and valid positive keys unique in the entire source. A candidate must have the same date and count and differ on every gap by at most 0.00101 s. Keep a pair only if each row has exactly one candidate in the other file. Reject every row without a unique reciprocal candidate, including exact ties. Apply the recording and unit-label screens only after matching. Do not use keys, recording identifiers, row order, labels or total duration to choose candidates. Report exclusions and unmatched rows against the S01 row count.
+
+The compound-label diagnostic repeats at 0.00101 s. The 0.00010 s diagnostic rebuilds the candidate sets at that stricter tolerance and tests reciprocal uniqueness again. FULL recording groups are fixed across all runs. Identical timing can arise in different codas and edited boundaries can defeat a match. The published #1662 date-shift check offers evidence about accidental matches across releases. The stricter tolerance here checks sensitivity and does not change the decision rule. This remains an exploratory audit of exclusion decisions for shared recording material.

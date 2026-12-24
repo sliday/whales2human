@@ -1,0 +1,28 @@
+sw02_254: pairs ['sw02_254ab', 'sw02_254ac', 'sw02_254bc'], 11 stretches, 6.4 h counted, 1% left out beside shared clicks, silent 16%
+sw14_119: pairs ['sw14_119ab'], 6 stretches, 2.1 h counted, 6% left out beside shared clicks, silent 9%
+sw15_061: pairs ['sw15_061bc'], 5 stretches, 2.8 h counted, 5% left out beside shared clicks, silent 12%
+sw15_078: pairs ['sw15_078ab', 'sw15_078ac', 'sw15_078bc', 'sw15_078cd'], 15 stretches, 5.3 h counted, 1% left out beside shared clicks, silent 11%
+sw15_090: pairs ['sw15_090ab'], 6 stretches, 3.6 h counted, 3% left out beside shared clicks, silent 13%
+sw15_091: pairs ['sw15_091ab'], 7 stretches, 2.9 h counted, 6% left out beside shared clicks, silent 14%
+sw17_182: pairs ['sw17_182ab'], 1 stretches, 0.5 h counted, 1% left out beside shared clicks, silent 25%
+sw17_186: pairs ['sw17_186ab'], 12 stretches, 5.1 h counted, 0% left out beside shared clicks, silent 27%
+sw18_140: pairs ['sw18_140ab'], 8 stretches, 3.6 h counted, 3% left out beside shared clicks, silent 7%
+sw19_241: pairs ['sw19_241ab'], 22 stretches, 10.4 h counted, 10% left out beside shared clicks, silent 21%
+sw21_215: pairs ['sw21_215ab'], 6 stretches, 1.9 h counted, 1% left out beside shared clicks, silent 8%
+NEAR PAIRS                                39.0 h in  86 stretches on 9 dates | both silent   3711 s vs   3258 s | ratio 1.09 (1.00-1.18), p low 0.9839, high 0.0161
+   without one date: {'sw02_254': 1.09, 'sw14_119': 1.11, 'sw15_061': 1.11, 'sw15_078': 1.12, 'sw15_090': 1.1, 'sw15_091': 1.1, 'sw18_140': 1.1, 'sw19_241': 1.08, 'sw21_215': 1.01}
+READING: SILENT TOGETHER
+
+Reported. Only the first row takes part in a reading, by its side of 1
+dates whose lists hold buzzes             16.0 h in  36 stretches on 3 dates | both silent   2201 s vs   1760 s | ratio 1.35 (1.14-1.59), p low 0.9999, high 0.0001
+the other dates                           23.0 h in  50 stretches on 6 dates | both silent   1510 s vs   1497 s | ratio 0.98 (0.89-1.08), p low 0.3866, high 0.6134
+pairs 5 to 54 km apart                     5.6 h in  13 stretches on 2 dates | both silent    960 s vs   1007 s | ratio 0.80 (0.64-0.98), p low 0.0037, high 0.9963
+   sw02_254                                6.4 h in  11 stretches on 1 dates | both silent    682 s vs    618 s | ratio 1.10 (0.95-1.27), p low 0.8999, high 0.1002
+   sw14_119                                2.1 h in   6 stretches on 1 dates | both silent     60 s vs     65 s | ratio 0.96 (0.73-1.27), p low 0.4084, high 0.5919
+   sw15_061                                2.8 h in   5 stretches on 1 dates | both silent    152 s vs    161 s | ratio 0.96 (0.74-1.24), p low 0.3917, high 0.6083
+   sw15_078                                5.3 h in  15 stretches on 1 dates | both silent    205 s vs    240 s | ratio 0.88 (0.72-1.08), p low 0.1249, high 0.8752
+   sw15_090                                3.6 h in   6 stretches on 1 dates | both silent    215 s vs    221 s | ratio 0.98 (0.77-1.25), p low 0.4519, high 0.5482
+   sw15_091                                2.9 h in   7 stretches on 1 dates | both silent    196 s vs    193 s | ratio 1.01 (0.80-1.29), p low 0.5373, high 0.4627
+   sw18_140                                3.6 h in   8 stretches on 1 dates | both silent     58 s vs     54 s | ratio 1.04 (0.77-1.39), p low 0.6239, high 0.3762
+   sw19_241                               10.4 h in  22 stretches on 1 dates | both silent   1979 s vs   1653 s | ratio 1.19 (1.04-1.36), p low 0.9988, high 0.0013
+   sw21_215                                1.9 h in   6 stretches on 1 dates | both silent    164 s vs     53 s | ratio 1.98 (1.36-2.90), p low 1.0000, high 0.0001

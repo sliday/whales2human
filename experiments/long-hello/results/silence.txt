@@ -1,0 +1,6 @@
+tags of 2014 to 2016: 72 exchanges, 14 groups, 3075 calls after the first; silence before a call 3.4 s in the median, over 10 s before 137
+   THE VOTE: +0.051 clicks for each doubling of the silence (95% over groups -0.018 to +0.108), above zero on 9 of 14; one-sided p 0.0160 with calls dealt anew, 0.0967 by sign flips
+   clicks against the mean of the exchange, by the silence before the call: under 2 s -0.04 (1090), 2 to 5 -0.05 (1534), 5 to 10 +0.23 (314), 10 to 20 +0.38 (96), 20 to 60 +0.28 (41)
+boats of 2022 and 2023: 22 exchanges, 13 groups, 1084 calls after the first; silence before a call 2.4 s in the median, over 10 s before 26
+   THE VOTE: +0.016 clicks for each doubling of the silence (95% over groups -0.079 to +0.077), above zero on 8 of 13; one-sided p 0.3012 with calls dealt anew, 0.3645 by sign flips
+   clicks against the mean of the exchange, by the silence before the call: under 2 s -0.06 (490), 2 to 5 +0.07 (477), 5 to 10 -0.02 (91), 10 to 20 -0.03 (21), 20 to 60 +0.48 (5)

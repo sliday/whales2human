@@ -1,0 +1,12 @@
+   0.0 to  0.5 min apart:   281 laid in, 80% found
+   0.5 to  1.0 min apart:   292 laid in, 82% found
+   1.0 to  2.0 min apart:   597 laid in, 82% found
+   2.0 to  3.0 min apart:   527 laid in, 88% found
+   3.0 to  5.0 min apart:   905 laid in, 85% found
+   5.0 to  8.0 min apart:   785 laid in, 83% found
+   8.0 to 20.0 min apart:   613 laid in, 83% found
+   0.0 to  3.0 min apart:  1697 laid in, 83% found
+   3.0 to 20.0 min apart:  2303 laid in, 84% found
+
+real	3m33.726s
+user	14m1.443s

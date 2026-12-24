@@ -1,0 +1,32 @@
+A 3462 S01 3368 mean opening ms 0.0005 99.78855 identical remaining intervals 4
+S19A rows (short_marks counts intervals) {'complete': 3919, 'flagged': 39, 'short_marks': 47, 'in_opening': 11, 'unique_on_both': 37, 'full_on_both': 37, 'identical_after': 31, 'incomplete': 14}
+Observed target opening 167.64800 ms, M 162.80850 ms, training cue range 37.35830 to 495.04580 ms
+original MA 52.67615 ms, RMSE 0.4257085, gain -10.7099%
+test_only MA 156.50853 ms, RMSE 0.3844983, gain +0.0072%
+train_only MA 52.67615 ms, RMSE 0.4214000, gain -9.5894%
+both MA 156.50853 ms, RMSE 0.3797225, gain +1.2492%
+bound_test MA 143.37206 ms, RMSE 0.3851399, gain -0.1596%
+Clean rows touching short openings (flags may overlap) {'recent': 3, 'A': 1} excluded 4
+screen n=157 groups=10 positive_slopes=10 gain_MA=+1.360% gain_HA=+1.271% gain_M=-1.256%
+  log_RMSE/ms_MAE P=0.397995/33.33 H=0.381780/46.04 HA=0.376929/44.97 M=0.386575/48.64 MA=0.381319/46.51
+screen_older n=145 groups=10 positive_slopes=10 gain_MA=+1.451% gain_HA=+1.547% gain_M=-1.806%
+  log_RMSE/ms_MAE P=0.455312/38.87 H=0.433802/51.21 HA=0.427092/50.00 M=0.441636/53.12 MA=0.435227/52.01 MS=0.423434/50.10
+rotations movable=137/157 median=+1.2886% p95=+2.3628% at_least_observed 448 of 999
+omit and refit, % 106a=+1.389 114b=+1.181 119a=+0.623 061b=+0.782 078a=+0.775 085a=+2.339 090a=+1.384 097a=+1.282 103a=+1.599 115b=+1.595
+tag clean other_tag A three offsets roles
+106a 2 2 0 0 0 0
+114b 4 4 0 0 0 0
+119a 5 5 4 1 1 1
+061b 74 0 0 0 0 0
+078a 11 11 0 0 0 0
+085a 20 0 0 0 0 0
+090a 10 10 3 0 0 0
+091b 13 13 8 5 4 4
+097a 3 0 0 0 0 0
+100b 10 10 0 0 0 0
+103a 5 0 0 0 0 0
+115b 4 0 0 0 0 0
+134a 0 0 0 0 0 0
+sum 161 55 15 6 5 5
+March 2 parts 3 blocks 37 mixed 0
+March 2 unchanged inputs, returns, rotation sets, rotation order True True True True

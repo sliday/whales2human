@@ -1,0 +1,7 @@
+1077 hunts of 100 tags, 77 dates; hunt 36 min, 4239 clicks; spread within a tag: time 16%, count 33%, gap 9.9%
+THE VOTE, all tags: 1077 hunts, 100 tags, slope of time on gap -0.05 (95% -0.27 to +0.10); 0 = ends by time, 1 = ends by count
+   Azores: 260 hunts, 23 tags, slope of time on gap -0.07 (95% -0.67 to +0.28); 0 = ends by time, 1 = ends by count
+   Dominica: 143 hunts, 22 tags, slope of time on gap +0.40 (95% +0.19 to +0.72); 0 = ends by time, 1 = ends by count
+   GoM: 84 hunts, 10 tags, slope of time on gap +0.69 (95% -0.32 to +1.28); 0 = ends by time, 1 = ends by count
+   Norway: 99 hunts, 9 tags, slope of time on gap +0.01 (95% -0.70 to +0.42); 0 = ends by time, 1 = ends by count
+   not named: 452 hunts, 30 tags, slope of time on gap -0.14 (95% -0.52 to +0.10); 0 = ends by time, 1 = ends by count

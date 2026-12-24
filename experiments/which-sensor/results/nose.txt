@@ -1,0 +1,4 @@
+152 dives, the nose explains at least half of the vertical speed in 152, median share 0.97
+full turns, share the positive way: 14_106a 72 (60), 14_106b 47 (68), 14_114a 69 (55), 14_114b 27 (56), 14_119a 66 (58), 14_119b 36 (69), 15_061b 68 (65), 15_061c 59 (63), 15_078a 56 (95), 15_078b 70 (40), 15_078c 53 (83), 15_085a 64 (76), 15_090a 64 (69), 15_090b 75 (56), 15_091a 64 (44), 15_091b 76 (62), 15_097a 51 (45), 15_100a 68 (19), 15_100b 84 (74), 16_103a 69 (61), 16_133a 75 (104), 16_134a 64 (42)
+19 sound tags: mean 66.6, from 51 to 84
+accelerometer against magnetometer: 14_106b 3.13, 14_114b 818, 14_119b 123 to 1, together 3.16e+05 to 1

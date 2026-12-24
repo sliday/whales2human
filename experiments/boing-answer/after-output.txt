@@ -1,0 +1,67 @@
+1. calls 10 to 30 s after arrival, observed / due
+slow listener, slow neighbour
+   5-10 km: 215 / 307 = 0.70 (0.53 to 0.84), 146 days
+   10-20 km: 1537 / 2945 = 0.52 (0.47 to 0.57), 245 days
+   20-30 km: 3697 / 6351 = 0.58 (0.54 to 0.62), 288 days
+   30-45 km: 6409 / 8588 = 0.75 (0.72 to 0.77), 304 days
+   45-60 km: 4504 / 5224 = 0.86 (0.83 to 0.89), 278 days
+   60-90 km: 1457 / 1629 = 0.89 (0.84 to 0.94), 213 days
+slow listener, fast neighbour
+   5-10 km: 207 / 240 = 0.86 (0.74 to 0.99), 48 days
+   10-20 km: 1659 / 1809 = 0.92 (0.88 to 0.95), 111 days
+   20-30 km: 2641 / 2801 = 0.94 (0.91 to 0.98), 121 days
+   30-45 km: 3334 / 3418 = 0.98 (0.95 to 1.00), 124 days
+   45-60 km: 1580 / 1599 = 0.99 (0.95 to 1.03), 101 days
+   60-90 km: 302 / 317 = 0.95 (0.85 to 1.05), 59 days
+fast listener, slow neighbour
+   5-10 km: 271 / 280 = 0.97 (0.88 to 1.07), 47 days
+   10-20 km: 2011 / 2033 = 0.99 (0.95 to 1.02), 109 days
+   20-30 km: 3074 / 3004 = 1.02 (1.00 to 1.05), 117 days
+   30-45 km: 3662 / 3666 = 1.00 (0.97 to 1.03), 125 days
+   45-60 km: 1808 / 1730 = 1.05 (1.01 to 1.08), 99 days
+   60-90 km: 407 / 386 = 1.05 (0.99 to 1.11), 57 days
+fast listener, fast neighbour
+   5-10 km: 1542 / 1478 = 1.04 (1.00 to 1.07), 19 days
+   10-20 km: 2542 / 2521 = 1.01 (0.97 to 1.05), 31 days
+   20-30 km: 4276 / 4250 = 1.01 (0.98 to 1.02), 30 days
+   30-45 km: 2786 / 2789 = 1.00 (0.96 to 1.02), 25 days
+   45-60 km: 1718 / 1690 = 1.02 (0.99 to 1.06), 20 days
+   60-90 km: 44 / 39 = 1.14 (0.80 to 1.48), 8 days
+2. does it follow the arrival? slow with slow, 10 to 60 km, same 20 s window, arrival worked out with other speeds
+   0.75 km/s: 0.886
+   1 km/s: 0.776
+   1.25 km/s: 0.711
+   1.4 km/s: 0.700
+   1.5 km/s: 0.699
+   1.6 km/s: 0.703
+   1.75 km/s: 0.716
+   2 km/s: 0.737
+   3 km/s: 0.814
+   6 km/s: 0.865
+   at once km/s: 0.879
+   best window start for each distance, seconds after the neighbour CALLED (steps of 1 s)
+   10-15 km (mean 12.9, travel 9 s): lowest from 23 s, ratio 0.48
+   15-20 km (mean 17.7, travel 12 s): lowest from 26 s, ratio 0.53
+   20-25 km (mean 22.6, travel 15 s): lowest from 26 s, ratio 0.54
+   25-30 km (mean 27.5, travel 18 s): lowest from 31 s, ratio 0.61
+   30-35 km (mean 32.5, travel 22 s): lowest from 32 s, ratio 0.69
+   35-40 km (mean 37.4, travel 25 s): lowest from 35 s, ratio 0.76
+   40-45 km (mean 42.4, travel 28 s): lowest from 40 s, ratio 0.79
+   45-55 km (mean 49.8, travel 33 s): lowest from 47 s, ratio 0.85
+3. slow with slow, 10 to 45 km
+   all: 11643 / 17884 = 0.65 (0.62 to 0.68), 321 days
+   season ending 2013: 337 / 503 = 0.67 (0.39 to 0.84), 16 days
+   season ending 2014: 750 / 1277 = 0.59 (0.51 to 0.68), 31 days
+   season ending 2015: 2912 / 4768 = 0.61 (0.56 to 0.66), 116 days
+   season ending 2016: 3161 / 4328 = 0.73 (0.67 to 0.78), 81 days
+   season ending 2017: 4483 / 7008 = 0.64 (0.60 to 0.67), 77 days
+   days with at least 10 calls due: 221, fewer than due on 211
+   without the day that carries most: 11170 / 17262 = 0.65 (0.62 to 0.67), 320 days
+   listeners: 1975
+4. lost by the finder or put off by the whale? slow with slow, 10 to 45 km. A call was due (last call + usual gap)
+   10 to 30 s after arrival; how long was the gap, in usual gaps? Compared with calls due 120 to 300 s from an arrival
+   usual gaps          0    0.5    0.8   0.95   1.05    1.2    1.5    1.8    2.2 and over
+   call due after a heard one 14678  0.036  0.127  0.230  0.199  0.202  0.091  0.030  0.045  0.042 median 1.000
+   call due elsewhere         94606  0.033  0.110  0.248  0.246  0.174  0.078  0.027  0.045  0.039 median 0.991
+5. the same number on tracks moved in time (no link), 10 to 45 km, slow with slow, 40 runs
+   mean 0.996, lowest 0.977, highest 1.017

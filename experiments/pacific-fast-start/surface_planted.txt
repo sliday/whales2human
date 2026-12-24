@@ -1,0 +1,12 @@
+2569 calls with a made-up echo in the sound of 224 real ones
+echo against click   made to sink: read as sinking, rising      made to rise: read as sinking, rising
+fast     -6 dB      n  73    99%   1%      n  69     4%  90%
+fast    -10 dB      n  73    92%   0%      n  69     0%  83%
+fast    -14 dB      n  98    67%   0%      n  90     2%  64%
+fast    -18 dB      n  93    34%   3%      n  87     6%  31%
+fast    -22 dB      n  92    10%   2%      n  96     6%   3%
+slower   -6 dB      n 159   100%   0%      n 172     0% 100%
+slower  -10 dB      n 175    99%   0%      n 184     0%  97%
+slower  -14 dB      n 163    72%   2%      n 180     2%  87%
+slower  -18 dB      n 189    35%   5%      n 167     4%  40%
+slower  -22 dB      n 164    11%   8%      n 176     5%  19%

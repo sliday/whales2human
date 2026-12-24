@@ -1,0 +1,51 @@
+9 10 offset_ms r 5 0.38631 other 12 -1021 0.04992 anchors 178 counts {'aligned': 34, 'utc': 8, 'minus1000': 2, 'minus500': 3, 'plus500': 0, 'plus1000': 2, 'other': 3}
+calibration peaks median_samples 15 115.0
+peak rotate median profile rotate 0.17647 0.02941 0.05882 0.84089 0.76265 pass True
+11 12 offset_ms r 6 0.50806 other 16 -57 0.06562 anchors 124 counts {'aligned': 34, 'utc': 0, 'minus1000': 2, 'minus500': 0, 'plus500': 2, 'plus1000': 1, 'other': 1}
+calibration peaks median_samples 18 130.5
+peak rotate median profile rotate 0.32353 0.17647 0.02941 0.86301 0.83483 pass True
+15 16 offset_ms r -304 0.87306 other 10 1537 0.04203 anchors 80 counts {'aligned': 33, 'utc': 0, 'minus1000': 0, 'minus500': 0, 'plus500': 3, 'plus1000': 2, 'other': 1}
+calibration peaks median_samples 33 212.0
+peak rotate median profile rotate 0.33333 0.09091 0.09091 0.92355 0.85741 pass True
+date coverage peak rotate median profile rotate
+May 12 0.2326 0.25 0.10294 0.04412 0.85195 0.79874
+Jun 13 0.4125 0.33333 0.09091 0.09091 0.92355 0.85741
+diagnostic: full PCM rail counts / samples
+B_D09_20240512_092600.WAV 0 2640000
+B_D10_20240512_092600.WAV 0 10560000
+B_D11_20240512_095500.WAV 0 2640000
+B_D12_20240512_095500.WAV 0 10560000
+B_D15_20240613_125600.WAV 0 2640000
+B_D16_20240613_125600.WAV 0 10560000
+shift_samples metric observed mean_rotation difference rotations_ge_observed
+9 0 rotations 33
+peak 0.176471 0.107843 0.068627 10
+profile 0.840891 0.751087 0.089804 0
+9 1440 rotations 33
+peak 0.176471 0.083779 0.092692 3
+profile 0.887001 0.889602 -0.002601 25
+11 0 rotations 33
+peak 0.323529 0.142602 0.180927 0
+profile 0.863011 0.821834 0.041178 0
+11 1440 rotations 33
+peak 0.088235 0.078431 0.009804 15
+profile 0.883696 0.885818 -0.002122 20
+15 0 rotations 32
+peak 0.333333 0.063447 0.269886 0
+profile 0.923549 0.842926 0.080623 0
+15 1440 rotations 32
+peak 0.0 0.068182 -0.068182 32
+profile 0.882279 0.880066 0.002214 7
+sensitivity after removing loudest matched 48 kHz peak
+9 group sizes [2, 2, 6, 8, 1, 4, 1, 4, 6] median_gap_s 0.57337
+9 removed sample 1227735
+peak 0.181818 0.107008 0.074811 9
+profile 0.841869 0.756606 0.085264 0
+11 group sizes [5, 1, 1, 1, 3, 3, 11, 6, 2, 1] median_gap_s 0.57552
+11 removed sample 2173348
+peak 0.30303 0.147727 0.155303 0
+profile 0.861466 0.822247 0.039219 0
+15 group sizes [3, 19, 3, 8] median_gap_s 0.81086
+15 removed sample 1615865
+peak 0.3125 0.063508 0.248992 0
+profile 0.92286 0.844048 0.078812 0

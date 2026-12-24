@@ -1,0 +1,45 @@
+Second look at the nine leads, 22 December 2026. Counts only: no sound, and nothing of the single S07 codas.
+Parts B and E corrected on 23 December 2026: a train that the finder's correlation cut hid now fails them.
+
+kind | items | fresh reader: coda, unsure, no | all clicks found | measured rule passes | A B C D E
+leads | 9 | 5, 3, 1 | 9 | 4 | 9 8 9 8 4
+real codas put in (S07) | 18 | 10, 4, 4 | 10 | 6 | 10 16 13 17 16
+rejected, wrong rhythm | 9 | 0, 2, 7 | 9 | 0 | 9 4 4 8 4
+rejected by both readers | 9 | 0, 0, 9 | 9 | 3 | 9 6 7 8 4
+empty places | 9 | 0, 0, 9 | 1 | 0 | 1 0 1 1 1
+
+counted afterwards, real codas found whole: 10, reader says coda 9, measured rule passes 6
+
+The leads. Letters as in the rule, - where a part fails; clicks going on = part E's count with the finder's clicks;
+carried on = clicks that carry the row on without its correlation cut, and the 95th percentile of that at other delays
+clip | reader | measures | level dB | clicks going on | carried on | 95%
+68 | coda | A-CD- | 30.3 | 2 | 24 | 4.5
+99 | unsure | ABCDE | 12.2 | 0 | 1 | 15.0
+132 | coda | ABCDE | 13.6 | 0 | 2 | 2.0
+181 | coda | ABCDE | 9.4 | 0 | 0 | 2.0
+223 | no | ABCD- | 15.8 | 3 | 1 | 3.0
+232 | unsure | ABCDE | 12.0 | 1 | 9 | 25.0
+249 | coda | ABC-- | 19.1 | 4 | 0 | 0.0
+328 | coda | ABCD- | 20.5 | 4 | 2 | 0.0
+379 | unsure | ABCD- | 15.9 | 3 | 2 | 0.0
+
+The rule for a second voice, counted after the review: rows of 3 or more clicks within 3 s at another delay
+kind | items | with such a row | with one alike | with one alike and not a copy (meets the rule)
+leads | 9 | 8 | 7 | 7
+real codas put in (S07) | 18 | 16 | 15 | 13
+rejected, wrong rhythm | 9 | 8 | 8 | 8
+rejected by both readers | 9 | 9 | 9 | 9
+empty places | 9 | 7 | 5 | 5
+
+clip | rows | alike | alike and not a copy: clicks at delay ms
+68 | 23 | 2 | 11 at 0.73, 25 at -5.51
+99 | 10 | 7 | 4 at 1.53, 18 at -0.66, 3 at 1.99, 5 at -0.51
+132 | 1 | 0 | none
+181 | 5 | 2 | 3 at -0.64, 8 at 5.69
+223 | 32 | 6 | 27 at 0.01, 6 at -3.62, 15 at -3.02, 33 at -0.62, 12 at -2.84
+232 | 15 | 6 | 12 at 0.38, 17 at -0.74, 9 at 5.28, 5 at -1.00, 8 at 1.40, 3 at -0.58
+249 | 16 | 1 | 11 at 0.17
+328 | 18 | 5 | 8 at 1.32, 12 at -2.17, 9 at -1.42, 7 at -0.14, 4 at -1.17
+379 | 0 | 0 | none
+
+clip 330 against clip 181: 1 of 4 clicks within 3 s, delay 1.21 ms, correlation 0.855 (chance 0.516), not a copy: does not meet the rule

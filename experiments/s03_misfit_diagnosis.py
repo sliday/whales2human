@@ -15,7 +15,6 @@ Usage (inputs outside the checkout, stdlib only):
 """
 import argparse
 import csv
-import hashlib
 import os
 import random
 import sys
@@ -24,7 +23,7 @@ from pathlib import Path
 from statistics import median
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import closing  # hashes only
+import closing  # input check only
 
 CLANS = ["REG", "PO", "PALI", "SH", "SI", "FP", "RI"]
 K = 30
@@ -37,9 +36,8 @@ def length(row):
     return len(g) + 1, (g[0] if g else None)
 
 
-def parse(path, sha, gal_only):
-    if hashlib.sha256(path.read_bytes()).hexdigest() != sha:
-        raise ValueError("SHA-256 mismatch")
+def parse(path, source, gal_only):
+    closing.verify(closing.CSV_FILES[source], path)
     out = []
     with path.open(encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
@@ -112,8 +110,8 @@ def main():
     ap.add_argument("--boot", type=int, default=300)
     ap.add_argument("--seed", type=int, default=229)
     args = ap.parse_args()
-    s02 = parse(args.pacific, closing.HASHES["pacific"], True)
-    s03 = parse(args.galapagos, closing.HASHES["galapagos"], False)
+    s02 = parse(args.pacific, "pacific", True)
+    s03 = parse(args.galapagos, "galapagos", False)
 
     cc = {c: [0] * K for c in CLANS}
     for clan, vowel, date, n, g1 in s02:

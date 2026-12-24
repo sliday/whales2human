@@ -1,0 +1,6 @@
+upright: 26 hours, turning -0.9 degrees a minute (95% -3.6 to +1.8), to the right in 8 of 18 whales, two-sided p 0.550; single tags beyond chance (p < .05) 1 of 25
+   against the share of rolls by the left side: rank r +0.15, two-sided p 0.461
+upside down: 17 hours, turning -3.2 degrees a minute (95% -12.0 to +3.9), to the right in 8 of 18 whales, two-sided p 0.522; single tags beyond chance (p < .05) 3 of 25
+   against the share of rolls by the left side: rank r -0.37, two-sided p 0.069
+by tag, degrees a minute upright: 106a +3, 106b -5, 114a +5, 114b +3, 119a -2, 119b +8, 061b -9, 078a +6, 078b -9, 078c -6, 085a -11, 090a +6, 090b +1, 090c +4, 091a +2, 091b +7, 097a -5, 100a +10, 100b +14, 103a +6, 133a -6, 134a -12, 061a -11, 061c +1, 115a -6
+mean roll while upright -1.2 degrees, from -5 to +3

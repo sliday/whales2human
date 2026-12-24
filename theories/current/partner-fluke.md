@@ -1,5 +1,7 @@
 # T01 · Does the other tagged whale's call start the listener swimming?
 
+> **Update.** A [matched-rate design](../failed/partner-strokes.md), checked first on a documented response, scored 32 of these calls and found no excess stroking (p = 0.70). This question is retired for these tags.
+
 **Short answer: inconclusive.** We could test only **5** calls whose pulse interval was consistent with the partner's while the listener rested near the surface. The plan required 15, and all three threshold crossings came from one listener on one day. In all 5, the caller was already swimming. The test cannot separate a cue from a departure both whales had already begun.
 
 ## Why this test

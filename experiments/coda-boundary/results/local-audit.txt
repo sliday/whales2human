@@ -1,0 +1,17 @@
+1. What the published flag marks
+   development: flagged 46, repeats of the previous type 28, changes 18 {('061b', '4R2', '4R2'): 24, ('061b', '4R1', '4R1'): 1, ('085a', '2+3', '2+3'): 3}
+   development: changes of type 19, of which flagged 18
+   later: flagged 11, repeats of the previous type 5, changes 6 {('100b', '8R', '8R'): 3, ('103a', '5R3', '5R3'): 2}
+   later: changes of type 6, of which flagged 6
+2. Nested coding of training cases
+   development: gain over all dates -0.048%
+   later: gain over all dates -7.891%
+3. Later panel of the published cue under other averages
+   all dates -14.973%  per case -11.373%  dates of 5+ -5.806% (3 dates)
+4. Cases with more than one non-wearer role in the 10 s before the call
+   58 of 200 {'development': 58}
+   all A calls have IDN 0: not readable from the case list; see local_check.py
+5. Planted effect on the flags that were scored (published pass rule for development)
+   lift 0.0: 2% gain with positive slope 5/200, fail condition 184/200
+   lift 0.2: 2% gain with positive slope 47/200, fail condition 117/200
+   lift 0.4: 2% gain with positive slope 124/200, fail condition 52/200

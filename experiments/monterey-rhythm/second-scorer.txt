@@ -1,0 +1,11 @@
+tables 1443 trains that count 6844
+hours 1458 with sound 1458
+trains 6844 machines out 5 dates 400
+hours 1597 visits 155
+share slow                   visits 59 mean -0.035475 (-0.1094 to +0.0357) p 0.34918 lower 21 higher 21 median +0.0000
+noise within 2 dB            visits 47 mean -0.024012 (-0.1100 to +0.0575) p 0.58202 lower 16 higher 17 median +0.0000
+without 1% trains            visits 60 mean -0.027074 (-0.1016 to +0.0435) p 0.47108 lower 21 higher 23 median +0.0000
+border 0.7                   visits 59 mean -0.033705 (-0.0961 to +0.0278) p 0.28939 lower 20 higher 21 median +0.0000
+border 0.9                   visits 59 mean -0.017599 (-0.0977 to +0.0624) p 0.66427 lower 21 higher 23 median +0.0000
+main visits 59 largest difference of any visit, and which draw: (np.float64(0.0), 0)
+noise guard visits 47 largest difference of any visit, and which draw: (np.float64(0.0), 1)

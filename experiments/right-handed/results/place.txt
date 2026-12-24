@@ -1,0 +1,6 @@
+tag leans, degrees (positive: to the right flank): 106a +22, 106b -22, 114a -24, 114b +39, 119a -37, 119b +47, 061b +14, 078a +43, 078b -17, 078c +23, 085a -21, 090a +30, 090b -94, 090c +43, 091a -27, 091b +44, 097a -28, 100a -20, 100b -59, 103a -64, 133a -38, 134a -24, 061a +19, 061c -58, 115a -70
+largest misfit of the rotation 0.072; tags leaning right 10, left 15, median -21
+lean of the tag against the share of rolls to the positive side: r -0.27, two-sided p 0.200
+tags on the left flank: 15 tags, 62.7% positive, 13 of 15, p 0.0001
+tags on the right flank: 10 tags, 59.8% positive, 7 of 10, p 0.0340
+share expected for a tag on the midline: 60.9%

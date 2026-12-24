@@ -1,0 +1,36 @@
+first whales of other days give +0.005 (sd 0.029) every newcomer alike, +0.005 (sd 0.025) every pair alike, +0.007 (sd 0.065) every day alike
+1752 pairs, 650 newcomers, 32 days
+1. The newcomer takes up the pace of the first whale, less chance
+  every newcomer alike   -0.004 (-0.052 to +0.031)
+  every pair alike       -0.006 (-0.042 to +0.013)
+  every day alike        -0.083 (-0.186 to +0.008)
+   without the heaviest day, 20180917
+  every newcomer alike   -0.008 (-0.062 to +0.035)
+  every pair alike       -0.010 (-0.052 to +0.017)
+  every day alike        -0.086 (-0.186 to +0.007)
+2. The same newcomers and whales that had fallen silent up to two hours before, less chance
+  every newcomer alike   -0.014 (-0.044 to +0.012)
+  every pair alike       -0.008 (-0.031 to +0.010)
+  every day alike        -0.036 (-0.085 to +0.014)
+   the whale heard now less the silent one, newcomers that have both
+  every newcomer alike   +0.014 (-0.040 to +0.061)
+  every pair alike       +0.007 (-0.029 to +0.034)
+  every day alike        -0.057 (-0.185 to +0.073)
+1: NOT SHOWN, taking over 10% excluded | 2: NOT SHOWN
+Without a vote
+  2018: 1706 pairs
+  every newcomer alike   +0.001 (-0.050 to +0.038)
+  every pair alike       -0.005 (-0.041 to +0.014)
+  every day alike        -0.095 (-0.207 to +0.010)
+  2018, files drawn first: 546 pairs
+  every newcomer alike   +0.057 (-0.010 to +0.139)
+  every pair alike       +0.044 (+0.001 to +0.096)
+  every day alike        +0.028 (-0.205 to +0.247)
+  2018, the others: 1160 pairs
+  every newcomer alike   -0.027 (-0.081 to +0.022)
+  every pair alike       -0.030 (-0.070 to -0.005)
+  every day alike        -0.156 (-0.259 to -0.060)
+  2019: 46 pairs
+  every newcomer alike   -0.051 (-0.206 to +0.082)
+  every pair alike       -0.020 (-0.169 to +0.123)
+  every day alike        -0.020 (-0.164 to +0.124)

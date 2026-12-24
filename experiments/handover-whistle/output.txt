@@ -1,0 +1,21 @@
+whistles 8354, recordings 261, days 72; with a next whistle inside 5.94 s 5049; with both windows recorded and no other name within 0.25 s 7684
+
+PUBLISHED PICTURE: share of next whistles with another name, per form (whistles followed)
+SW_Neo     all 0.19 | above .5: 0 of 15 | 9:0.50(6) 8:0.31(13) 10:0.25(32) 12:0.25(8) 11:0.23(39) 13:0.22(27) 1:0.22(161) 2:0.21(263) 6:0.20(15) 15:0.18(11) 3:0.18(430) 4:0.18(241) 5:0.15(33) 7:0.13(78) 14:0.00(23)
+SW_Luna    all 0.16 | above .5: 1 of 14 | 45:0.56(25) 49:0.41(27) 51:0.39(23) 43:0.27(150) 52:0.20(30) 44:0.19(32) 46:0.19(48) 41:0.18(284) 47:0.14(22) 40:0.13(1078) 42:0.11(187) 53:0.11(18) 48:0.10(29) 50:0.10(39)
+SW_Yosefa  all 0.65 | above .5: 8 of 8 | 61:0.73(11) 55:0.71(7) 59:0.69(55) 58:0.65(101) 54:0.64(14) 57:0.62(24) 56:0.57(42) 60:0.57(14)
+SW_Nikita  all 0.40 | above .5: 5 of 15 | 33:0.81(26) 38:0.67(6) 39:0.60(25) 28:0.55(11) 30:0.55(11) 26:0.50(10) 35:0.50(12) 36:0.43(30) 29:0.41(39) 37:0.40(5) 34:0.39(74) 32:0.39(106) 31:0.32(31) 27:0.20(10) 25:0.14(73)
+SW_Nana    all 0.40 | above .5: 3 of 9 | 23:1.00(4) 22:0.83(18) 24:0.56(18) 20:0.50(22) 18:0.44(32) 16:0.39(108) 19:0.36(14) 17:0.24(74) 21:0.23(13)
+SW_Dana    all 0.80 | above .5: 5 of 5 | 66:0.83(117) 70:0.82(11) 69:0.81(16) 67:0.75(8) 68:0.70(27)
+SW_Shy     all 0.71 | above .5: 2 of 3 | 62:0.86(14) 63:0.62(8) 64:0.50(10)
+NSW_1      all 0.26 | above .5: 0 of 8 | 78:0.38(13) 75:0.34(29) 74:0.29(78) 76:0.24(46) 71:0.23(169) 72:0.23(26) 73:0.18(11) 79:0.00(7)
+NSW_2      all 0.73 | above .5: 1 of 1 | 90:0.73(11)
+NSW_3      all 1.00 | above .5: 1 of 1 | 85:1.00(2)
+picture present: False  mean range within a name 0.511
+same with borrowed forms, 1000 times: picture in 0.751; range 0.340 (95% 0.259 to 0.440); as wide as real in 0.001
+
+FROZEN RULE
+A next whistle has another name        n 5049 effect +0.038 (95% +0.007 to +0.069) p 0.0006 | without day 17_Dec_2019 p 0.0013 | without SW_Luna p 0.0898 | days + 45 - 22
+B another name starts within 5.94 s    n 7684 effect +0.002 (95% -0.019 to +0.023) p 0.5332 | without day 17_Feb_2020 p 0.6281 | without SW_Luna p 0.8653 | days + 39 - 29
+M B minus its mirror in time           n 7684 effect -0.001 (95% -0.030 to +0.029) p 0.7576 | without day 08_Jan_2020 p 0.8445 | without SW_Neo p 0.9232 | days + 34 - 35
+VERDICT NOT BEYOND THE NAME

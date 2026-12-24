@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "bad_date_count": 36,
+    "context": 1408,
+    "input": 24237,
+    "kept": 22068,
+    "repeat": 725
+  },
+  "score": {
+    "clans": 7,
+    "count_only_mean_form_cells_per_context_sensitivity": 0.20711032043826616,
+    "count_only_pooled_unique_vectors_sensitivity": 0.21227355297564202,
+    "count_pair_wins": {
+      "exact_losses": 870,
+      "exact_wins": 2434,
+      "ties": 0
+    },
+    "dates": 195,
+    "eligible_cells": 3304,
+    "exact_sign_agreement": 0.8126513317191283,
+    "gain_ci95_year_resampling_equal_date_weight": {
+      "count_only_minus_exact": [
+        0.08638158340039435,
+        0.10827434846304652
+      ],
+      "zero_minus_exact": [
+        0.06535436891852102,
+        0.11531658808540692
+      ]
+    },
+    "gain_ci95_year_resampling_equal_year_sensitivity": {
+      "count_only_minus_exact": [
+        0.08383660505829778,
+        0.11372193048201358
+      ],
+      "zero_minus_exact": [
+        0.08565691573942366,
+        0.12027402922645138
+      ]
+    },
+    "loss_mae_equal_date": {
+      "count_only": 0.20543979390394468,
+      "exact_form": 0.10974685295035908,
+      "zero": 0.1985270436334413
+    },
+    "years": 21
+  }
+}

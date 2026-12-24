@@ -1,0 +1,6 @@
+other seas: sonar tags left out: sw17_184a, sw19_245a
+other seas: 33 tags, 31 dates, slope -0.000 spreads (95% -0.030 to +0.032), plus on 17, gaps moved round -0.001, one-sided p 0.4611
+Dominica: sonar tags left out: sw16_136a
+Dominica: 14 tags, 12 dates, slope +0.065 spreads (95% +0.019 to +0.104), plus on 10, gaps moved round -0.017, one-sided p 0.0020
+Dominica: 20 tags, 1531 pairs, the one with the longer gap goes deeper in 55.2%, over half on 15, one-sided p 0.0085
+other seas: 39 tags, 11014 pairs, the one with the longer gap goes deeper in 50.4%, over half on 17, one-sided p 0.3915

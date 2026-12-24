@@ -1,0 +1,33 @@
+{
+  "task_id": "T10",
+  "verdict": "INCONCLUSIVE (underpowered)",
+  "support_ok": false,
+  "n_dev": 427,
+  "n_cue1": 4,
+  "n_cue0": 423,
+  "mixed_dates": 1,
+  "dev_base": 0.38522,
+  "dev_cue": 0.386262,
+  "dev_gain": -0.001042,
+  "dev_rel_pct": -0.271,
+  "full_beta": 0.215678,
+  "sign_folds": "6/7",
+  "jk_min": -0.002312,
+  "jk_max": -0.00039,
+  "p_rot": 0.5534,
+  "placebo_gain": -0.002028,
+  "placebo_beta": 0.007603,
+  "later_n": 93,
+  "later_c1": 0,
+  "later_mixed": 0,
+  "later_gain": -0.001187,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": true,
+    "g5b": true
+  },
+  "task_name": "multi_voice_chorus"
+}

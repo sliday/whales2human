@@ -1,0 +1,8 @@
+days 376, follows 484, steps of 20 min 5618
+steps with a gathering 398 on 135 days, in 141 follows
+start     10% 6.8  median 10.2  90% 15.7
+clock     10% 8.8  median 12.7  90% 16.6
+followed  10% 0.3  median 2.7  90% 7.3
+correlation of clock and time followed 0.56
+unbroken stretches of gathering 228, mean 1.7 steps
+gathering by year {2005: 31, 2006: 9, 2007: 5, 2008: 30, 2009: 6, 2010: 114, 2011: 43, 2012: 43, 2014: 6, 2015: 57, 2016: 54}

@@ -1,0 +1,105 @@
+47 stays of 26 tags, 160 readable dives in them
+where the published nose is within 5 degrees of the typical one (54 dives) the whole turn differs by 4 degrees in the middle, 90% below 5
+dives where the two turns differ by 10 degrees or more: 80 of 19 tags
+  side axis by the tail beats: 61 dives of 15 tags, misses by 17 degrees as published and 17 with the new turn, new nearer in 28 (46%)
+  middle roll of the dive: 80 dives of 19 tags, misses by 15 degrees as published and 11 with the new turn, new nearer in 44 (55%)
+the speed of ascent left unexplained by the slope of the nose
+  rule 16, the nose taken from the other dives of the stay
+    noses 10 degrees or more apart: 56 dives of 17 tags, 7.4% as published and 3.2% with the new nose, new better in 56 (100%)
+    nearer: 89 dives of 21 tags, 3.1% as published and 2.7% with the new nose, new better in 75 (84%)
+  rule 19, the stays cut without the scored dive, the nose of the stay before it
+    inside the stay, noses 10 degrees or more apart: 29 dives of 12 tags, 6.8% as published and 2.7% with the new nose, new better in 29 (100%)
+    inside the stay, nearer: 54 dives of 17 tags, 2.7% as published and 2.4% with the new nose, new better in 43 (80%)
+    at its end, noses 10 degrees or more apart: 28 dives of 15 tags, 11.7% as published and 8.5% with the new nose, new better in 15 (54%)
+    at its end, nearer: 23 dives of 17 tags, 4.6% as published and 4.4% with the new nose, new better in 16 (70%)
+    both, noses 10 degrees or more apart: 57 dives of 18 tags, 7.6% as published and 3.6% with the new nose, new better in 44 (77%)
+    both, nearer: 77 dives of 20 tags, 2.9% as published and 2.6% with the new nose, new better in 59 (77%)
+  rule 20, dives at the end of a stay or first of a tag, the nose of one half in the other half
+    noses 10 degrees or more apart: 76 halves of 23 tags, 13.2% as published and 4.4% with the new nose, new better in 72 (95%)
+    nearer: 80 halves of 23 tags, 4.9% as published and 4.0% with the new nose, new better in 66 (82%)
+  rule 16, worst as published: sw15_090c 21433 52% against 4%, sw14_106b 27561 45% against 4%, sw15_090c 25397 40% against 5%, sw14_106b 19904 39% against 8%, sw14_106b 30549 36% against 8%, sw14_106b 24320 33% against 5%
+published first axis 0 degrees or more from the new one, 100% of the time: pitch differs by 4 (10% by 13 or more), roll differs by 4 (10% by 27 or more), head differs by 6 (10% by 31 or more)
+published first axis 15 degrees or more from the new one, 16% of the time: pitch differs by 14 (10% by 35 or more), roll differs by 11 (10% by 70 or more), head differs by 21 (10% by 67 or more)
+published first axis 30 degrees or more from the new one, 7% of the time: pitch differs by 24 (10% by 45 or more), roll differs by 20 (10% by 76 or more), head differs by 31 (10% by 78 or more)
+
+tag        start_s  turns apart  nose off | beats old new (clear) | middle roll old new
+sw14_106b    14239       21         19  |    86   74 (2.8)     |   -17    -5
+sw14_106b    19904       42         36  |    64   43 (1.4)     |    +0   -43
+sw14_106b    24320       31         33  |    34   16 (3.2)     |    +9   +11
+sw14_106b    27561       34         32  |    32   28 (3.2)     |   +60   +75
+sw14_106b    30549       36         30  |    29   33 (3.1)     |   +25   -40
+sw14_114a     3071       16         17  |    11    3 (1.8)     |    -4    -2
+sw14_114a     7873       16         16  |     1   11 (1.7)     |   -12    -0
+sw14_114a    14662       16         16  |    15   17 (1.4)     |    +2    +6
+sw14_114a    18186       16         14  |     2   11 (1.3)     |   -12    +1
+sw14_114a    21711       16         12  |     4   15 (1.5)     |   +20   +19
+sw14_114a    25006       16         15  |     9   15 (1.5)     |   +14   +13
+sw14_114b      111       13         13  |    55   55 (3.0)     |   -81    +4
+sw14_114b    18844       31         28  |    61   33 (1.9)     |    +3   -17
+sw14_114b    22396       45         45  |    58   67 (2.2)     |   +18   -80
+sw14_119a     4402       14         15  |    55   47 (1.4)     |    -2    +4
+sw14_119a     7836       14         15  |    37   28 (2.4)     |   -16   -12
+sw14_119a    11341       14         16  |    36   28 (2.0)     |   +12    +7
+sw14_119a    14869       14         16  |    39   31 (2.2)     |    -1    +2
+sw14_119a    18257       14         14  |    34   26 (2.1)     |    +1    -1
+sw14_119a    21717       14         14  |    34   26 (2.0)     |    -1    +1
+sw14_119a    25121       14         14  |    40   32 (1.5)     |   -25   -12
+sw14_119a    28100       14         10  |    42   34 (1.9)     |    +9   +18
+sw14_119a    31207       14         10  |    45   37 (1.9)     |  +145  +122
+sw14_119b     2541       11         13  |    12    7 (3.6)     |    -5   -15
+sw14_119b     6699       11          8  |    19   15 (2.8)     |    -2    -2
+sw14_119b     9644       15         13  |     6    9 (4.4)     |   -10    -4
+sw14_119b    13642       15         15  |    11    4 (4.8)     |   -15    -2
+sw14_119b    17822       15         14  |     8    7 (4.4)     |   -14    +5
+sw14_119b    21793       15         16  |    19   17 (3.1)     |    +7    -8
+sw14_119b    25534       15         16  |    16   18 (5.7)     |    +9   +17
+sw14_119b    29190       15         16  |    20   19 (3.9)     |   +24   -12
+sw15_061b     4265       27         22  |    28    7 (2.0)     |   -27   -63
+sw15_061b     7972       11         11  |     9   19 (2.4)     |    +9   -11
+sw15_061b    18783       24         24  |    35   12 (1.6)     |    -8    -0
+sw15_061c      428       12         11  |    15   15 (1.6)     |   +41   +71
+sw15_061c    11550       22         21  |     9   16 (2.0)     |   -30   -12
+sw15_061c    18274       11         12  |     3   13 (2.5)     |   -24   +10
+sw15_078a     9411       11         10  |    12   20 (1.7)     |    +3   -24
+sw15_078a    12638       11          8  |    15   23 (2.2)     |   +21   -24
+sw15_078a    16040       11          7  |     9   18 (1.8)     |   +36    -8
+sw15_078a    19629       11          9  |    11   16 (1.6)     |   +48    +6
+sw15_078a    23213       11         10  |    25   33 (1.5)     |   -21   -62
+sw15_078a    26447       11          7  |    15   24 (1.4)     |    -5   -25
+sw15_078a    29873       11          6  |    10   18 (2.3)     |   -10   -28
+sw15_078b     9560       11          9  |    27   22 (1.7)     |   +38   +26
+sw15_078b    13101       11         10  |    28   23 (1.5)     |   +35   +22
+sw15_078b    16331       11         14  |    26   21 (1.4)     |   -17    -4
+sw15_090a     5765       15          9  |     5   17 (2.0)     |    +7   -11
+sw15_090a     9750       15          7  |    24   25 (2.2)     |   +38   +15
+sw15_090a    21311       13         15  |    14   26 (2.2)     |    +1    +5
+sw15_090a    29779       26         26  |     9   21 (2.1)     |    -8   -13
+sw15_090a    33596       12         12  |    26   27 (1.1)     |   -29   -17
+sw15_090b      173       20         13  |    28   20 (3.3)     |   -34   -22
+sw15_090b     4311       20         11  |    21    3 (3.8)     |   -16   -19
+sw15_090b     7750       20         11  |    20    3 (3.4)     |   -18    -9
+sw15_090b    19861       20          8  |    17    6 (2.3)     |   -14    +4
+sw15_090b    23300       20         16  |    25   41 (5.1)     |   +27   +41
+sw15_090b    28329       53         49  |    12   13 (3.1)     |   +21    +4
+sw15_090c     2082       12          4  |    12   22 (3.1)     |   +18   +15
+sw15_090c    12985       12          5  |    12   21 (2.9)     |   +16   +10
+sw15_090c    17260       12         10  |    19   27 (2.0)     |   +24   +11
+sw15_090c    21433       40         40  |    14   17 (2.5)     |   +13    +4
+sw15_090c    25397       40         36  |    16   16 (2.1)     |   -43   -53
+sw15_090c    28816       16         12  |    17   27 (1.6)     |   +99   +98
+sw15_091a     7803       32         15  |    29    5 (3.0)     |   +20   -82
+sw15_091b     5810       17         17  |    20    6 (4.1)     |    +5   -28
+sw15_091b     9526       17         17  |    20    6 (4.8)     |   +10    -5
+sw15_100a     6826       13         13  |    14   11 (1.7)     |   +27    +2
+sw15_100b    19010       14         14  |    11   16 (3.6)     |    +2    +4
+sw15_100b    22156       14         14  |     8   12 (4.3)     |   +19   +10
+sw15_100b    25616       14         13  |    10   12 (3.5)     |    +7    -2
+sw15_100b    28895       14         11  |    10   13 (3.2)     |    +6    -5
+sw15_100b    32031       14         13  |     8   12 (3.4)     |    -2    +6
+sw16_103a      243       15         11  |    31   19 (2.1)     |   -72   +92
+sw16_103a    15419       12         12  |     8    8 (1.7)     |   -25   +25
+sw16_115a     1462       83         39  |    28   68 (1.7)     |   -13   +67
+sw16_115a     7168       61         55  |    49   11 (2.6)     |    +9    -1
+sw16_115a    10794       52         35  |    65   17 (1.5)     |  +109   +81
+sw16_115a    14210       52         30  |    59   12 (2.1)     |   +53   +10
+sw16_133b     2433       26         26  |    86   89 (4.4)     |   +14   +74

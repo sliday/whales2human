@@ -1,0 +1,64 @@
+1. The plan, counted again
+  21901 rows, 3514 clusters, left out {'no adult': 368, 'two days': 5}
+  A 5586 2010: -0.115  7 days, 26 days
+  A 5723 2010: -0.018  8 days, 8 days
+  A 5712 2016: +0.195  15 days, 19 days
+  J 5987 2010: +0.041  11 days, 35 days
+  J 5979 2016: +0.283  5 days, 28 days
+  N 5739 2010: +0.020  6 days, 9 days
+  R 5732 2015: +0.032  12 days, 13 days
+  R 5733 2015: +0.249  10 days, 13 days
+  T 5698 2010: -0.109  14 days, 8 days
+  F 5561 2006: -0.167  5 days, 68 days
+  F 5560 2008: -0.446  11 days, 76 days
+  main row: +0.047 (-0.058 to +0.151) NOT AS IN F, 9 births, 5 families
+2. What the 'other years' are made of
+  A 5586 2010: 2005: 1 days, 2008: 3 days, 2009: 2 days, 2015: 8 days, 2016: 12 days
+  A 5723 2010: 2005: 1 days (calf 6196), 2008: 4 days (calf 6196), 2009: 3 days (calf 6196)
+  A 5712 2016: 2005: 2 days (calf 5714), 2008: 1 days (calf 6088), 2010: 8 days (calf 6088), 2015: 8 days
+  J 5987 2010: 2007: 6 days (calf 5978), 2008: 4 days, 2009: 3 days, 2011: 9 days (calf 59871), 2014: 3 days, 2015: 6 days, 2016: 4 days
+  J 5979 2016: 2007: 3 days, 2008: 4 days, 2009: 3 days, 2010: 3 days, 2011: 6 days, 2014: 3 days, 2015: 6 days
+  N 5739 2010: 2005: 1 days, 2009: 2 days, 2012: 6 days (calf 57391)
+  R 5732 2015: 2005: 1 days, 2008: 7 days (calf 6033), 2011: 4 days, 2012: 1 days
+  R 5733 2015: 2005: 1 days (calf 57331), 2008: 7 days (calf 57331), 2011: 3 days, 2012: 2 days
+  T 5698 2010: 2005: 1 days, 2007: 1 days, 2008: 1 days, 2009: 1 days, 2011: 4 days (calf 56981)
+  days in all: {'before': 107, 'after': 52, 'with a calf': 59, 'before, with a calf': 40}
+  only years before: -0.087 (-0.326 to +0.152) UNDECIDED, 9 births, 5 families
+  only years before, 5 days or more as in the plan: +0.094 (+0.019 to +0.169) MORE, 7 births, 3 families
+  only years after: +0.080 (-0.104 to +0.264) NOT AS IN F, 4 births, 4 families
+  without years in which another calf was photographed with her as its nearest adult: -0.053 (-0.333 to +0.227) UNDECIDED, 8 births, 5 families
+  without the first seasons of calves of open age: Raucous 2008, Jocasta 2007, Lady Oracle 2008: +0.073 (-0.065 to +0.212) NOT AS IN F, 9 births, 5 families
+3. How well 'not there before' is known: days on which the family, and the mother, were photographed
+  A 5586 2010: 2008: 10 and 3, 2009: 6 and 2
+  A 5723 2010: 2008: 10 and 6, 2009: 6 and 3
+  A 5712 2016: 2014: 3 and 0, 2015: 13 and 8
+  J 5987 2010: 2008: 4 and 4, 2009: 4 and 3
+  J 5979 2016: 2014: 4 and 3, 2015: 11 and 8
+  N 5739 2010: 2008: 0 and 0, 2009: 2 and 2
+  R 5732 2015: 2013: 0 and 0, 2014: 3 and 1
+  R 5733 2015: 2013: 0 and 0, 2014: 3 and 0
+  T 5698 2010: 2008: 2 and 2, 2009: 1 and 1
+  F 5561 2006: 2004: 0 and 0, 2005: 40 and 36
+  F 5560 2008: 2006: 9 and 4, 2007: 7 and 6
+4. If the mother really left the others, how much would the measure show?
+  nine births, she leaves 50% of her shared groups: her own share -0.180, the plan's measure -0.141
+  nine births, she leaves 100% of her shared groups: her own share -0.358, the plan's measure -0.278
+  family F, she leaves 50% of her shared groups: her own share -0.114, the plan's measure -0.126
+  family F, she leaves 100% of her shared groups: her own share -0.252, the plan's measure -0.281
+  the main row itself, if every mother had been alone in every group of her first season:
+  all company gone: -0.235 (-0.373 to -0.097) LESS, 9 births, 5 families
+  she leaves 30% of the shared groups she really had: main row -0.037 {'NOT AS IN F': 94, 'UNDECIDED': 5, 'LESS': 1}
+  she leaves 50% of the shared groups she really had: main row -0.093 {'UNDECIDED': 54, 'NOT AS IN F': 26, 'LESS': 20}
+  she leaves 70% of the shared groups she really had: main row -0.152 {'LESS': 83, 'UNDECIDED': 17}
+  she leaves 90% of the shared groups she really had: main row -0.208 {'LESS': 100}
+  family F, own share then / other years: 0.46 / 0.50, 0.05 / 0.48 = 48% of company lost
+  her own share only, against all other years: -0.069 (-0.185 to +0.047) NOT AS IN F, 9 births, 5 families
+  her own share only, against the years before: -0.089 (-0.241 to +0.063) UNDECIDED, 9 births, 5 families
+5. The other adults in the same seasons, with and without the groups that hold the mother
+  all groups: -0.203 (-0.360 to -0.046) LESS, 9 births, 5 families
+  groups without the mother: -0.176 (-0.292 to -0.060) LESS, 9 births, 5 families
+6. Figure 2a: does the two-hour reading depend on where the periods start? Sum of half-weight indices, all qualities
+  Mysterio by day: 1.87 -> 1.05; by two hours, periods starting 0, 0.5, 1, 1.5 h after midnight: 1.06 -> 1.14, 1.07 -> 1.15, 1.05 -> 1.23, 1.06 -> 1.26
+    only the five adults there in both seasons: 0.65 -> 0.89, 0.67 -> 0.90, 0.64 -> 0.83, 0.64 -> 0.86
+  Pinchy by day: 1.75 -> 0.64; by two hours, periods starting 0, 0.5, 1, 1.5 h after midnight: 1.24 -> 0.67, 1.31 -> 0.67, 0.99 -> 0.65, 1.11 -> 0.62
+    only the five adults there in both seasons: 0.99 -> 0.00, 1.01 -> 0.00, 0.78 -> 0.00, 0.87 -> 0.00

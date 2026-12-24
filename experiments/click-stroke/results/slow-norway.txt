@@ -1,0 +1,9 @@
+norway    0.005 to 0.015 Hz: gap changes by  3.51% for 10 degrees (moved 97.5% 0.73), longest at 339
+norway    0.015 to 0.03 Hz: gap changes by  1.92% for 10 degrees (moved 97.5% 0.98), longest at 12
+norway    0.03 to 0.05 Hz: gap changes by  2.79% for 10 degrees (moved 97.5% 0.93), longest at 355
+norway    0.05 to 0.08 Hz: gap changes by  3.67% for 10 degrees (moved 97.5% 0.73), longest at 342
+norway    0.08 to 0.12 Hz: gap changes by  5.82% for 10 degrees (moved 97.5% 0.71), longest at 9
+norway    0.12 to 0.16 Hz: gap changes by  7.56% for 10 degrees (moved 97.5% 0.91), longest at 17
+norway    0.16 to 0.2 Hz: gap changes by  8.52% for 10 degrees (moved 97.5% 0.93), longest at 17
+norway    0.2 to 0.3 Hz: gap changes by  8.66% for 10 degrees (moved 97.5% 0.97), longest at 17
+norway    0.3 to 0.5 Hz: gap changes by  7.77% for 10 degrees (moved 97.5% 1.25), longest at 10

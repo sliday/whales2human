@@ -1,0 +1,54 @@
+--- first whale: the earlier name; a day before by the clock
+whales {2002: 18, 2003: 15, 2004: 6, 2005: 12, 2011: 11, 2013: 6}
+near steps 563 {'no past': 50, 'companions': 402, 'strangers': 65, 'between': 44, 'tied': 2} dropped for speed 3
+strangers: steps 65, pairs 29, meetings 13, days 21, bands [5, 16, 44]
+companions: steps 402, pairs 48, meetings 39, days 130, bands [243, 94, 65]
+days     strangers +0.591 (+0.31 to +0.80) of 21  companions +0.854 (+0.79 to +0.90) of 130  difference +0.263 (+0.04 to +0.54)  strangers less half +0.164 (-0.11 to +0.38)
+meetings strangers +0.591 (+0.14 to +0.80) of 13  companions +0.854 (+0.76 to +0.90) of 39  difference +0.263 (+0.04 to +0.72)  strangers less half +0.164 (-0.29 to +0.38)
+strangers without the longest meeting (6 days) +0.431
+--- first whale: the later name; a day before by the clock
+near steps 558 {'no past': 49, 'companions': 396, 'strangers': 62, 'between': 48, 'tied': 3} dropped for speed 0
+strangers: steps 62, pairs 29, meetings 14, days 23, bands [5, 17, 40]
+companions: steps 396, pairs 48, meetings 39, days 130, bands [265, 70, 61]
+days     strangers +0.565 (+0.31 to +0.77) of 23  companions +0.841 (+0.77 to +0.89) of 130  difference +0.276 (+0.06 to +0.55)  strangers less half +0.145 (-0.12 to +0.35)
+meetings strangers +0.565 (+0.12 to +0.76) of 14  companions +0.841 (+0.76 to +0.89) of 39  difference +0.276 (+0.06 to +0.72)  strangers less half +0.145 (-0.29 to +0.34)
+strangers without the longest meeting (7 days) +0.415
+--- first whale: the earlier name; a day before by the calendar
+near steps 563 {'no past': 33, 'companions': 418, 'strangers': 62, 'between': 48, 'tied': 2} dropped for speed 3
+strangers: steps 62, pairs 29, meetings 13, days 20, bands [5, 16, 41]
+companions: steps 418, pairs 49, meetings 39, days 132, bands [252, 99, 67]
+days     strangers +0.574 (+0.29 to +0.79) of 20  companions +0.852 (+0.79 to +0.90) of 132  difference +0.279 (+0.05 to +0.57)  strangers less half +0.148 (-0.14 to +0.37)
+meetings strangers +0.574 (+0.13 to +0.79) of 13  companions +0.852 (+0.76 to +0.90) of 39  difference +0.279 (+0.05 to +0.72)  strangers less half +0.148 (-0.29 to +0.37)
+strangers without the longest meeting (5 days) +0.423
+--- first whale: the later name; a day before by the calendar
+near steps 558 {'no past': 30, 'companions': 412, 'strangers': 58, 'between': 55, 'tied': 3} dropped for speed 0
+strangers: steps 58, pairs 29, meetings 14, days 22, bands [5, 17, 36]
+companions: steps 412, pairs 47, meetings 39, days 134, bands [274, 75, 63]
+days     strangers +0.552 (+0.28 to +0.77) of 22  companions +0.845 (+0.78 to +0.89) of 134  difference +0.293 (+0.07 to +0.57)  strangers less half +0.130 (-0.14 to +0.35)
+meetings strangers +0.552 (+0.12 to +0.75) of 14  companions +0.845 (+0.76 to +0.90) of 39  difference +0.293 (+0.08 to +0.73)  strangers less half +0.130 (-0.31 to +0.33)
+strangers without the longest meeting (6 days) +0.412
+
+=== A. The planned variant 'direction only', with interval and the plan's decision rule
+  strangers +0.377 (+0.08 to +0.66) of 21  companions +0.794 (+0.69 to +0.88) of 130  difference +0.417 (+0.11 to +0.73)  strangers less half -0.020 (-0.32 to +0.27)
+  strangers +0.377, half of companions +0.397, strangers without the longest meeting +0.156
+  strangers, direction only                             65 steps  +0.38  by day (+0.09 to +0.67) p 0.0032 (21)  by meeting (-0.04 to +0.69) p 0.0226 (13)
+  the same without the longest meeting (2011)           28 steps  +0.16  by day (-0.19 to +0.51) p 0.1791 (15)  by meeting (-0.13 to +0.46) p 0.1303 (12)
+  speed and direction, without 2011 (as on the page)    28 steps  +0.43  by day (+0.02 to +0.75) p 0.0132 (15)  by meeting (+0.03 to +0.72) p 0.0136 (12)
+
+=== B. Is a shared course no sign of a tie? Share of steps with courses at most 30 / 90 degrees apart
+  strangers                    52% 66%
+  companions, same distances   78% 92%
+
+=== C. Were the strangers strangers? Any day within 20 km before the step
+  within 20 km on a day of the past month: 42 of 65 steps
+  pairs already within 20 km on a day before their first step as strangers, at any time: 15 of 29
+  steps between whales the SWSS report puts together for 46 days in 2002 (unit A and 2505655): 6 of 65 [('2505655', '2505669'), ('2505655', '2505701'), ('2505655', '2505709'), ('2505655', '2505719')]
+  strangers without those                               59 steps  +0.56  by day (+0.26 to +0.79) p 0.0003 (18)  by meeting (+0.04 to +0.80) p 0.0070 (12)
+  pairs not seen near before, without those             24 steps  +0.67  by day (+0.32 to +0.87) p 0.0001 (14)  by meeting (+0.31 to +0.86) p 0.0007 (8)
+  the same without 2011                                 15 steps  +0.66  by day (+0.16 to +0.89) p 0.0051 (8)  by meeting (+0.18 to +0.89) p 0.0034 (7)
+
+=== D. 20 to 40 km apart: who are 'whales that are not companions'?
+  all, as on the page                                  122 steps  +0.47  by day (+0.30 to +0.63) p 0.0001 (50)  by meeting (+0.26 to +0.62) p 0.0001 (24)
+  strangers by the plan                                 50 steps  +0.31  by day (+0.04 to +0.55) p 0.0152 (26)  by meeting (-0.00 to +0.55) p 0.0301 (19)
+  strangers without 2011                                24 steps  +0.16  by day (-0.17 to +0.48) p 0.2027 (17)  by meeting (-0.10 to +0.47) p 0.1815 (14)
+  in between: near on 25 to 50% of the past days        63 steps  +0.62  by day (+0.46 to +0.74) p 0.0001 (25)  by meeting (+0.46 to +0.75) p 0.0002 (10)

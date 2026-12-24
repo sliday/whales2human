@@ -99,7 +99,9 @@ quiet) and enter only the pooled score.
   partly diving against surface bouts. Whales that are descending may
   time codas differently for reasons that have nothing to do with
   hearing. I did not know this when I wrote the plan, and this test does
-  not separate the two.
+  not separate the two. *Later:* [T-2495](ship-noise-classifier.md) finds
+  that depth and speed together may also explain how a classifier tells
+  the marked codas.
 - **Coverage.** The share of non-focal codas is the same, 0.560 in both.
   But noise bouts hold fewer labels (2.23 against 2.86) and fewer codas
   (15.6 against 25.0). If noise hides distant callers from the annotator,

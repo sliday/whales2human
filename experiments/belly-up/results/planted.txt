@@ -1,0 +1,6 @@
+22 tags, 7748 windows of 10 s; belly up (back below the horizon) 35%, gap 0.50 s
+gap 0% longer from belly up to back up, and from side to side: found in 2% and 0% of 200 sets
+gap 2% longer from belly up to back up, and from side to side: found in 23% and 55% of 200 sets
+gap 4% longer from belly up to back up, and from side to side: found in 90% and 100% of 200 sets
+gap 6% longer from belly up to back up, and from side to side: found in 100% and 100% of 200 sets
+gap 10% longer from belly up to back up, and from side to side: found in 100% and 100% of 200 sets

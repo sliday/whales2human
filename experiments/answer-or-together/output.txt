@@ -1,0 +1,70 @@
+02-03-2015 sw061b: 1270 codas, 45 screened out, 17 clusters, 405 wearer and 801 other codas
+19-03-2015 sw078a: 182 codas, 16 screened out, 3 clusters, 66 wearer and 78 other codas
+26-03-2015 sw085a: 427 codas, 20 screened out, 9 clusters, 185 wearer and 146 other codas
+31-03-2015 sw090a: 333 codas, 16 screened out, 12 clusters, 138 wearer and 121 other codas
+01-04-2015 sw091a: 119 codas, 15 screened out, 4 clusters, 53 wearer and 42 other codas
+07-04-2015 sw097a: 44 codas, 5 screened out, 1 clusters, 12 wearer and 20 other codas
+10-04-2015 sw100b: 173 codas, 17 screened out, 3 clusters, 55 wearer and 46 other codas
+12-04-2016 sw103a: 134 codas, 4 screened out, 5 clusters, 44 wearer and 61 other codas
+16-04-2014 sw106a: 105 codas, 2 screened out, 4 clusters, 49 wearer and 49 other codas
+24-04-2014 sw114b: 50 codas, 0 screened out, 1 clusters, 13 wearer and 15 other codas
+24-04-2016 sw115b: 45 codas, 0 screened out, 1 clusters, 7 wearer and 38 other codas
+29-04-2014 sw119a: 95 codas, 0 screened out, 2 clusters, 16 wearer and 36 other codas
+12-05-2016 sw133a: 52 codas, 3 screened out, 1 clusters, 16 wearer and 17 other codas
+13-05-2016 sw134a: 42 codas, 3 screened out, 2 clusters, 17 wearer and 13 other codas
+in all 14 dates, 65 clusters, 2559 codas
+
+OBSERVED
+all L 0.05: near 30 / 16.1 = 1.86; before 222 / 151.3 = 1.47; after 237 / 154.7 = 1.53
+all L 0.10: near 74 / 32.2 = 2.30; before 202 / 143.4 = 1.41; after 213 / 146.5 = 1.45
+all L 0.15: near 116 / 48.4 = 2.40; before 181 / 135.4 = 1.34; after 192 / 138.3 = 1.39
+all L 0.20: near 145 / 64.5 = 2.25; before 169 / 127.4 = 1.33; after 175 / 130.2 = 1.34
+small L 0.05: near 16 / 7.8 = 2.04; before 108 / 73.2 = 1.47; after 134 / 76.2 = 1.76
+small L 0.10: near 39 / 15.7 = 2.49; before 98 / 69.4 = 1.41; after 121 / 72.2 = 1.68
+small L 0.15: near 65 / 23.6 = 2.76; before 87 / 65.5 = 1.33; after 106 / 68.2 = 1.55
+small L 0.20: near 76 / 31.4 = 2.42; before 80 / 61.7 = 1.30; after 102 / 64.2 = 1.59
+  02-03-2015 sw061b L 0.15: near 51 / 24.8 = 2.06; before 94 / 69.9 = 1.35; after 86 / 70.2 = 1.23
+  19-03-2015 sw078a L 0.15: near 4 / 3.1 = 1.28; before 10 / 8.8 = 1.14; after 9 / 8.9 = 1.01
+  26-03-2015 sw085a L 0.15: near 16 / 6.5 = 2.45; before 24 / 18.5 = 1.30; after 41 / 19.0 = 2.15
+  31-03-2015 sw090a L 0.15: near 11 / 3.7 = 2.98; before 13 / 10.5 = 1.24; after 14 / 10.8 = 1.30
+  01-04-2015 sw091a L 0.15: near 4 / 1.9 = 2.15; before 13 / 5.1 = 2.57; after 4 / 5.1 = 0.78
+  07-04-2015 sw097a L 0.15: near 2 / 0.4 = 4.54; before 2 / 1.1 = 1.77; after 2 / 1.3 = 1.57
+  10-04-2015 sw100b L 0.15: near 7 / 1.7 = 4.21; before 3 / 4.7 = 0.64; after 8 / 4.8 = 1.66
+  12-04-2016 sw103a L 0.15: near 8 / 1.6 = 5.05; before 6 / 4.3 = 1.39; after 7 / 4.5 = 1.55
+  16-04-2014 sw106a L 0.15: near 2 / 1.3 = 1.52; before 5 / 3.5 = 1.45; after 10 / 3.8 = 2.63
+  24-04-2014 sw114b L 0.15: near 0 / 0.9 = 0.00; before 0 / 2.4 = 0.00; after 5 / 2.6 = 1.93
+  24-04-2016 sw115b L 0.15: near 1 / 0.4 = 2.47; before 0 / 1.0 = 0.00; after 2 / 1.1 = 1.74
+  29-04-2014 sw119a L 0.15: near 2 / 0.7 = 2.84; before 4 / 1.9 = 2.13; after 2 / 2.1 = 0.95
+  12-05-2016 sw133a L 0.15: near 7 / 0.7 = 9.57; before 1 / 2.0 = 0.50; after 2 / 2.1 = 0.96
+  13-05-2016 sw134a L 0.15: near 1 / 0.7 = 1.52; before 6 / 1.8 = 3.40; after 0 / 2.0 = 0.00
+near pairs 116: 98 with both codas in S01, 98 of them two voices there too; 109 with no start in the 1.5 s before
+
+ANSWERING ONLY
+  tuned primary: g 1.247 p_w 0.059 p_o 0.069 | codas 2595 of 2559, before 1.36, after 1.41 (targets 1.34, 1.39)
+primary: R near 2.40; planted median 1.06, 95% 0.81 to 1.33; p 0.0010
+  tuned without sw061b: g 1.073 p_w 0.072 p_o 0.110 | codas 1358 of 1353, before 1.33, after 1.58 (targets 1.33, 1.55)
+without sw061b: R near 2.76; planted median 1.08, 95% 0.71 to 1.49; p 0.0010
+  tuned 5% first clicks lost: g 1.262 p_w 0.053 p_o 0.072 | codas 2574 of 2559, before 1.30, after 1.43 (targets 1.34, 1.39)
+5% first clicks lost: R near 2.40; planted median 1.12, 95% 0.85 to 1.40; p 0.0010
+  tuned 10% first clicks lost: g 1.269 p_w 0.060 p_o 0.060 | codas 2535 of 2559, before 1.34, after 1.37 (targets 1.34, 1.39)
+10% first clicks lost: R near 2.40; planted median 1.15, 95% 0.87 to 1.45; p 0.0010
+  tuned uniform answer times: g 1.260 p_w 0.058 p_o 0.059 | codas 2551 of 2559, before 1.34, after 1.37 (targets 1.34, 1.39)
+uniform answer times: R near 2.40; planted median 1.04, 95% 0.79 to 1.31; p 0.0010
+  tuned L 0.05: g 1.304 p_w 0.084 p_o 0.091 | codas 2555 of 2559, before 1.46, after 1.51 (targets 1.47, 1.53)
+L 0.05: R near 1.86; planted median 1.19, 95% 0.74 to 1.71; p 0.0080
+  tuned L 0.10: g 1.284 p_w 0.073 p_o 0.077 | codas 2554 of 2559, before 1.41, after 1.45 (targets 1.41, 1.45)
+L 0.10: R near 2.30; planted median 1.10, 95% 0.79 to 1.46; p 0.0010
+  tuned L 0.20: g 1.243 p_w 0.055 p_o 0.052 | codas 2568 of 2559, before 1.35, after 1.33 (targets 1.33, 1.34)
+L 0.20: R near 2.25; planted median 1.05, 95% 0.81 to 1.31; p 0.0010
+
+TOGETHER
+  tuned together: g 1.294 p_w 0.081 p_o 0.095 | codas 2573 of 2559, before 1.32, after 1.41 (targets 1.34, 1.39)
+together: planted median 2.05, 95% 1.69 to 2.39; above the answering-only 97.5% point in 100.0%
+
+T-865's MODEL
+real clusters: heard 2.05, not yet heard 1.43, ratio 1.44
+answer: heard 1.42 (1.22 to 1.67), not yet heard 1.33 (1.12 to 1.57), ratio 1.07 (0.85 to 1.37)
+together: heard 1.67 (1.37 to 1.93), not yet heard 1.46 (1.20 to 1.69), ratio 1.14 (0.91 to 1.38)
+
+VERDICT, answering alone: rejected (p 0.0010, 0.0010 without sw061b, 0.0010 with lost clicks, power 100.0%)
+VERDICT, coda not yet heard: not shown to fail as a placebo (median 1.33, limit 1.5)

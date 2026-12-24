@@ -1,0 +1,267 @@
+1. Same whale, same cluster, two series of tail photographs that start 20 to 240 s apart: seconds between them
+  2009-03-18  19 dives,  5 whales within 3 s of one spacing: 33 79 102 102 102 102 103
+  2010-02-03  27 dives,  1 whales within 3 s of one spacing: 35 53
+  2010-02-04  37 dives,  1 whales within 3 s of one spacing: 52
+  2010-02-05  61 dives, 12 whales within 3 s of one spacing: 52 52 52 52 52 52 53 53 53 53 53 53 53 53 53 53 53 53 54 54 54 54 54 54 54 72
+  2010-02-06  29 dives,  3 whales within 3 s of one spacing: 50 53 53
+  2010-02-07  23 dives,  2 whales within 3 s of one spacing: 53 54 65
+  2010-02-08  33 dives,  2 whales within 3 s of one spacing: 53 56
+  2010-02-09  11 dives,  0 whales within 3 s of one spacing: 
+  2010-02-11  28 dives,  3 whales within 3 s of one spacing: 53 53 53
+  2015-02-20  15 dives,  4 whales within 3 s of one spacing: 145 145 145 145
+  2015-03-02  38 dives,  4 whales within 3 s of one spacing: 145 145 149 149 149 149
+  2015-03-09   8 dives,  2 whales within 3 s of one spacing: 151 151
+  all other days together, outside February and March 2015: 25 26 28 28 31 36 43 46 52 61 62 63 67 72 75 78 79 103 110 111 117 124 164 173 176 181 197 211 230
+
+2. As scored, all days
+  joint dives 690 on 219 days, 222 pairs
+  main test, within 90 minutes                              49 of  83 =  59.0%  ( 48.8 to  69.3)  p 0.1092  46 days
+    verdict by the frozen rule: NEITHER
+  more than 90 minutes                                      39 of  54 =  72.2%  ( 59.3 to  85.2)  p 0.0022  38 days
+  all repeats of the day                                    88 of 137 =  64.2%  ( 55.7 to  72.7)  p 0.0007  65 days
+  within 90 minutes         75 cases on 41 days: same day 57.3%, other days 56.9%, difference +0.5 points (-11.8 to +12.7)
+  over 90 minutes           52 cases on 36 days: same day 71.2%, other days 53.3%, difference +17.9 points (+5.8 to +29.9)
+  all repeats of the day   127 cases on 62 days: same day 63.0%, other days 55.4%, difference +7.6 points (-2.1 to +17.3)
+  second test, joint dives T-2023 did not read                64.1% of 327  ( 58.3 to  69.8)  p 0.0010  153 days
+  all joint dives                                             61.3% of 690  ( 57.6 to  65.0)  p 0.0015  219 days
+  record from what T-2023 had read, scored on the rest        57.3% of 327  ( 51.8 to  62.9)  p 0.0150  153 days
+  gaps of 5 s or more, record too                             63.2% of 450  ( 58.3 to  68.1)  p 0.0020  170 days
+    of these not read by T-2023                               63.4% of 220  ( 56.7 to  70.2)  p 0.0135  111 days
+  gaps of 10 s or more, record too                            61.9% of 244  ( 55.1 to  68.6)  p 0.0175  103 days
+    of these not read by T-2023                               68.6% of 118  ( 59.4 to  77.9)  p 0.0080  64 days
+  not read, without 5978                                      62.3% of 309  ( 56.3 to  68.3)  p 0.0080  144 days
+  not read, without 5978 5722                                 60.8% of 265  ( 53.6 to  68.0)  p 0.0290  129 days
+  not read, without 5978 5722 6058                            57.1% of 259  ( 50.4 to  63.9)  p 0.1389  126 days
+  not read, without 5978 5722 6058 5714                       54.3% of 211  ( 47.2 to  61.3)  p 0.3746  114 days
+
+3. WITHOUT 3 to 11 February 2010 and 18 March 2009
+  joint dives 608 on 210 days, 204 pairs
+  main test, within 90 minutes                              37 of  63 =  58.7%  ( 46.0 to  71.5)  p 0.1867  44 days
+    verdict by the frozen rule: UNDECIDED
+  more than 90 minutes                                      38 of  49 =  77.6%  ( 66.3 to  88.8)  p 0.0003  36 days
+  all repeats of the day                                    75 of 112 =  67.0%  ( 57.5 to  76.4)  p 0.0002  63 days
+  within 90 minutes         57 cases on 39 days: same day 57.9%, other days 56.5%, difference +1.4 points (-14.1 to +16.8)
+  over 90 minutes           47 cases on 34 days: same day 76.6%, other days 56.3%, difference +20.3 points (+7.4 to +33.1)
+  all repeats of the day   104 cases on 60 days: same day 66.3%, other days 56.4%, difference +9.9 points (-1.3 to +21.1)
+  second test, joint dives T-2023 did not read                61.7% of 303  ( 55.7 to  67.7)  p 0.0110  148 days
+  all joint dives                                             59.9% of 608  ( 55.9 to  63.9)  p 0.0020  210 days
+  record from what T-2023 had read, scored on the rest        63.4% of 303  ( 57.9 to  68.8)  p 0.0005  148 days
+  gaps of 5 s or more, record too                             62.2% of 378  ( 57.0 to  67.4)  p 0.0045  163 days
+    of these not read by T-2023                               64.9% of 198  ( 58.1 to  71.7)  p 0.0100  107 days
+  gaps of 10 s or more, record too                            58.6% of 191  ( 50.6 to  66.6)  p 0.1224  97 days
+    of these not read by T-2023                               67.0% of  97  ( 57.1 to  77.0)  p 0.0360  61 days
+  not read, without 5714                                      60.2% of 255  ( 54.1 to  66.3)  p 0.0210  136 days
+  not read, without 5714 5560                                 58.4% of 179  ( 50.7 to  66.1)  p 0.1099  109 days
+  not read, without 5714 5560 5732                            56.1% of 172  ( 48.3 to  63.9)  p 0.2338  106 days
+  not read, without 5714 5560 5732 5698                       53.8% of 159  ( 45.7 to  61.9)  p 0.5165  101 days
+
+4. Without all of February 2010 and March 2009
+  joint dives 574 on 201 days, 201 pairs
+  main test, within 90 minutes                              34 of  57 =  59.6%  ( 46.1 to  73.2)  p 0.1637  40 days
+    verdict by the frozen rule: UNDECIDED
+  more than 90 minutes                                      34 of  44 =  77.3%  ( 64.9 to  89.6)  p 0.0008  33 days
+  all repeats of the day                                    68 of 101 =  67.3%  ( 57.2 to  77.5)  p 0.0005  58 days
+  within 90 minutes         51 cases on 35 days: same day 58.8%, other days 57.3%, difference +1.6 points (-15.2 to +18.4)
+  over 90 minutes           42 cases on 31 days: same day 76.2%, other days 56.3%, difference +19.9 points (+6.3 to +33.5)
+  all repeats of the day    93 cases on 55 days: same day 66.7%, other days 56.8%, difference +9.8 points (-1.9 to +21.6)
+  second test, joint dives T-2023 did not read                66.2% of 277  ( 60.6 to  71.9)  p 0.0020  140 days
+  all joint dives                                             62.4% of 574  ( 58.3 to  66.4)  p 0.0005  201 days
+  record from what T-2023 had read, scored on the rest        65.5% of 277  ( 60.0 to  71.0)  p 0.0005  140 days
+  gaps of 5 s or more, record too                             64.0% of 358  ( 58.8 to  69.2)  p 0.0015  158 days
+    of these not read by T-2023                               67.1% of 181  ( 60.2 to  74.1)  p 0.0040  102 days
+  gaps of 10 s or more, record too                            61.6% of 176  ( 53.7 to  69.6)  p 0.0465  93 days
+    of these not read by T-2023                               69.6% of  84  ( 59.2 to  80.0)  p 0.0180  57 days
+  not read, without 5130                                      63.3% of 266  ( 57.4 to  69.3)  p 0.0060  137 days
+  not read, without 5130 5712                                 61.0% of 246  ( 54.7 to  67.3)  p 0.0150  132 days
+  not read, without 5130 5712 5722                            59.1% of 208  ( 52.1 to  66.2)  p 0.0699  117 days
+  not read, without 5130 5712 5722 5732                       57.2% of 201  ( 50.1 to  64.3)  p 0.1638  114 days
+
+5. Which joint dives had T-2023 read? The plan did not say. Used: its codes and exclusions, gaps of 1 to 300 s,
+   also pairs seen on one day only. With gaps from 3 s, as in its main test:
+  not read, all days                                          62.6% of 386  ( 57.3 to  67.8)  p 0.0020  174 days
+  not read, without the bad days                              61.2% of 357  ( 55.8 to  66.6)  p 0.0030  167 days
+
+6. The young go second: two ways to say who is young
+  rows as calf over 2% of rows as adult                              the other whale first in 64.2% of 159 (55.4 to 72.9)  p 0.0052  76 days, 17 young whales
+    and no row as calf after the first year with 4 rows as adult     the other whale first in 66.7% of 60 (53.4 to 80.0)  p 0.0140  27 days, 7 young whales
+
+7. Four pairs picked by eye. Parent and child share a variant at every marker, so a clash speaks against it
+  5560 Pinchy and 5727 Scar: the former first in 24 of 31, without the bad days 22 of 27; clashes 0 at 18 markers; notes as calf: 5560 1 in 2010; 5727 7 in 2005
+  5712 Lady Oracle and 5714 Rounder: the former first in 13 of 18, without the bad days 13 of 18; clashes 0 at 18 markers; notes as calf: 5712 none; 5714 5 in 2005
+  5163 Tooth and 5701 Tusk: the former first in 12 of 17, without the bad days 11 of 16; clashes 0 at 18 markers; notes as calf: 5163 none; 5701 20 in 2005
+  5978 Oedipus and 5987 Jocasta: the former first in 7 of 10, without the bad days 6 of 9; clashes 0 at 18 markers; notes as calf: 5978 43 in 2007, 4 in 2010; 5987 none
+  no clash among all pairs of one family with 12 or more markers: 33 of 197
+  no clash among all pairs of two families with 12 or more markers: 0 of 1883
+
+
+EVERY ROW OF output.txt WITHOUT THE BAD DAYS
+
+THE TEST: same whale first again, within 90 minutes         37 of  63 =  58.7%  ( 46.0 to  71.5)  p 0.1867  44 days
+VERDICT: UNDECIDED
+
+Planned rows
+same day less other days, same pairs: +0.014 (-0.141 to +0.168), 57 cases, 39 days; agreement with other days 0.565
+both gaps 5 s or more                                       16 of  27 =  59.3%  ( 38.6 to  80.0)  p 0.4448  18 days
+one gap under 5 s                                           21 of  36 =  58.3%  ( 39.8 to  76.9)  p 0.3908  29 days
+both gaps 3 s or more                                       25 of  45 =  55.6%  ( 39.4 to  71.7)  p 0.5537  32 days
+last gap 10 s or more                                        8 of  14 =  57.1%  ( 31.1 to  83.2)  p 0.7762  12 days
+last gap under 10 s                                         29 of  49 =  59.2%  ( 44.6 to  73.8)  p 0.2357  36 days
+30 to 90 minutes since the last                             36 of  59 =  61.0%  ( 48.5 to  73.5)  p 0.1053  44 days
+more than 90 minutes since the last                         38 of  49 =  77.6%  ( 66.3 to  88.8)  p 0.0002  36 days
+clusters of two divers, both times                          23 of  36 =  63.9%  ( 47.2 to  80.6)  p 0.1368  29 days
+a calf beside them this time                                22 of  33 =  66.7%  ( 50.1 to  83.2)  p 0.0618  22 days
+no calf beside them                                         15 of  30 =  50.0%  ( 30.5 to  69.5)  p 1.0000  25 days
+without 5 February 2010                                     37 of  63 =  58.7%  ( 46.0 to  71.5)  p 0.1890  44 days
+with Knife                                                  37 of  64 =  57.8%  ( 45.2 to  70.4)  p 0.2346  45 days
+with February and March 2015, gaps to 60 s                  37 of  66 =  56.1%  ( 43.0 to  69.1)  p 0.3654  46 days
+code F only                                                 15 of  27 =  55.6%  ( 35.0 to  76.1)  p 0.6904  21 days
+without each whale in turn: 0.544 (without 5586) to 0.674 (without 5561)
+
+Second planned test: does the whale with the better record on other days go first?
+joint dives T-2023 did not read, THE SECOND TEST      61.7% of 303  ( 55.7 to  67.7)  p 0.0086  148 days
+all of the main set                                   59.9% of 608  ( 55.9 to  63.9)  p 0.0028  210 days
+the same with Knife                                   61.5% of 629  ( 57.6 to  65.5)  p 0.0006  215 days
+
+Every case of the test: day, last and this cluster, whales, who went first then and now, gaps, minutes between
+2005-01-15 200501008 200501009 5163 5698 5698 5163 1 11 55
+2005-01-23 200506015 200506017 5561 5563 5563 5561 9 5 59
+2005-01-23 200506020 200506021 5560 5727 5727 5560 3 19 21
+2005-01-23 200506020 200506021 5560 5561 5561 5560 15 7 21
+2005-01-23 200506020 200506021 5561 5727 5561 5561 12 12 21
+2005-01-24 200506037 200506038 5561 5727 5561 5727 2 1 77
+2005-01-24 200506038 200506039 5560 5561 5560 5560 6 6 56
+2005-01-24 200506038 200506039 5560 5727 5560 5560 5 11 56
+2005-01-24 200506038 200506039 5561 5727 5727 5561 1 5 56
+2005-01-24 200506039 200506042 5560 5561 5560 5560 6 5 44
+2005-01-26 200506076 200506078 5560 5727 5560 5560 1 2 57
+2005-02-01 200507023 200507025 5130 5560 5130 5130 2 4 63
+2005-02-03 200507060 200507061 5560 5727 5727 5560 16 6 54
+2005-02-26 200515017 200515020 5138 5710 5138 5138 147 9 60
+2005-02-27 200516004 200516005 5561 5722 5561 5561 10 7 64
+2005-02-27 200516017 200516018 5130 5561 5130 5561 7 6 57
+2006-02-09 200661705 200661708 5560 5561 5560 5561 2 31 58
+2006-02-09 200661705 200661708 5561 5722 5722 5561 1 58 58
+2006-02-09 200661705 200661708 5560 5722 5560 5560 1 27 58
+2007-02-22 200722005 200722006 5560 5722 5560 5722 15 6 33
+2007-02-24 200724001 200724003 5561 5722 5561 5561 9 14 63
+2008-02-17 200810003 200810006 5561 5722 5722 5561 3 11 62
+2008-03-06 200826001 200826002 5574 6032 5574 5574 2 7 52
+2008-03-20 200832006 200832009 5973 6059 5973 6059 5 3 55
+2008-03-23 200836002 200836005 5722 5727 5727 5727 1 5 64
+2008-04-19 200853017 200853019 5732 5733 5732 5732 5 3 55
+2008-04-20 200854024 200854025 5729 5730 5729 5729 3 3 62
+2008-04-28 200859006 200859007 5561 5722 5722 5722 4 4 63
+2008-04-28 200859007 200859008 5561 5722 5722 5561 4 9 61
+2008-04-29 200860008 200860011 5979 5981 5979 5979 5 2 63
+2008-05-02 200861001 200861003 5561 6058 5561 5561 1 1 58
+2008-05-03 200861022 200861024 5979 5981 5979 5979 1 4 71
+2009-02-09 200921007 200921010 5560 5561 5561 5560 10 6 86
+2010-01-21 20102008 20102010 5946 6084 5946 5946 142 10 57
+2010-01-21 20102010 20102012 5946 6084 5946 6084 10 8 57
+2010-01-24 20105004 20105005 5588 5701 5588 5588 4 5 55
+2010-02-02 201011007 201011011 5560 5561 5560 5560 8 18 56
+2010-02-02 201011011 201011014 5561 5727 5727 5561 28 8 48
+2010-02-02 201011014 201011016 5561 5727 5561 5727 8 32 27
+2010-02-12 201017042 201017046 5722 5727 5727 5727 43 16 39
+2010-02-19 201021009 201021012 5978 5981 5981 5981 4 4 59
+2010-02-28 201024153 201024157 5712 5714 5714 5712 5 26 52
+2010-03-17 201036009 201036011 5586 5723 5723 5723 12 25 62
+2010-04-15 201054035 201054037 5163 5701 5701 5163 6 4 56
+2011-03-07 201102006 201102007 5978 5981 5978 5981 1 5 62
+2011-03-14 201109007 201109010 5163 5701 5701 5163 4 7 61
+2011-03-16 201111011 201111013 5163 5701 5701 5163 6 5 58
+2011-04-08 201130001 201130003 5979 5981 5979 5979 2 8 59
+2011-04-08 201130002 201130004 5978 5987 5978 5978 11 18 54
+2011-04-08 201130003 201130005 5979 5981 5979 5979 8 4 56
+2012-05-28 201216006 201216009 5726 6052 5726 6052 3 6 79
+2014-04-16 201403008 201403011 5719 5720 5719 5720 4 9 56
+2014-04-29 201410007 201410008 5726 5759 5759 5759 8 7 66
+2015-04-02 201546002 201546003 5133 5726 5133 5133 11 117 58
+2015-04-11 201554002 201554004 5981 6052 5981 6052 6 4 59
+2016-04-04 201608002 201608007 5712 5714 5712 5712 8 5 68
+2016-04-04 201608007 201608010 5712 5714 5712 5712 5 6 58
+2016-04-26 201626006 201626008 5586 5714 5714 5714 4 4 54
+2016-04-30 201627007 201627009 5586 5714 5586 5586 2 4 52
+2016-04-30 201627009 201627011 5586 5714 5586 5586 4 5 47
+2016-04-30 201627011 201627012 5586 5714 5586 5586 5 4 53
+2016-05-01 201628002 201628004 5586 5714 5586 5586 2 7 51
+2016-05-12 201634005 201634007 5979 5981 5979 5979 3 1 58
+
+
+EVERY ROW OF after.txt WITHOUT THE BAD DAYS
+
+1. Why did T-2023 not see it? Forecast by whale (ours) and by pair (T-2023), Knife and early 2015 out
+  by whale, joint dives T-2023 read                           58.0% of 305  ( 52.2 to  63.9)  p 0.0729  127 days
+  by whale, joint dives it did not read                       61.7% of 303  ( 55.7 to  67.7)  p 0.0080  148 days
+  by pair, read                                               52.2% of 206  ( 46.3 to  58.1)  98 days
+  by pair, not read                                           69.6% of 263  ( 63.4 to  75.7)  132 days
+  by pair, all                                                61.9% of 469  ( 57.4 to  66.5)  177 days
+  record taken only from the read, scored on the not read:     63.4% of 303  ( 57.9 to  68.8)
+  record of earlier days only:                                 59.8% of 546  ( 55.3 to  64.3)
+
+2. Is it the camera? Scored by gap, record from all
+  gap 1 to 2 s                                                61.1% of 108  ( 51.6 to  70.6)  p 0.0370  76 days
+  gap 3 to 4 s                                                58.2% of 122  ( 48.7 to  67.7)  p 0.1359  86 days
+  gap 5 to 9 s                                                60.4% of 187  ( 53.7 to  67.2)  p 0.0220  114 days
+  gap 10 to 29 s                                              57.3% of 116  ( 46.8 to  67.9)  p 0.2208  77 days
+  gap 30 to 300 s                                             63.3% of  75  ( 50.7 to  76.0)  p 0.0400  45 days
+  only gaps of 5 s or more, record too                        62.2% of 378  ( 57.0 to  67.4)  p 0.0040  163 days
+  only gaps of 10 s or more, record too                       58.6% of 191  ( 50.6 to  66.6)  p 0.1239  97 days
+
+3. Is it calves or the codes?
+  a calf beside them, record too                              61.8% of 296  ( 55.3 to  68.4)  p 0.0150  127 days
+  no calf beside them, record too                             53.4% of 312  ( 47.7 to  59.0)  p 0.4336  137 days
+  code F only, record too                                     55.1% of 369  ( 49.7 to  60.6)  p 0.2028  151 days
+  without whales with over 2% of rows as calf (19)            61.9% of 443  ( 57.2 to  66.6)  p 0.0030  178 days
+  clusters of two divers only                                 63.7% of 371  ( 58.9 to  68.6)  p 0.0020  196 days
+
+4. Is it one whale, one year, one day?
+  without each whale in turn: 0.588 (5732), 0.588 (5979) ... 0.624 (5987)
+  without the 1 whales that carry most: 5732                  58.8% of 594  ( 54.8 to  62.7)  p 0.0110  209 days
+  without the 2 whales that carry most: 5732 5714             57.6% of 546  ( 53.5 to  61.7)  p 0.0300  202 days
+  without the 3 whales that carry most: 5732 5714 5979        56.3% of 524  ( 52.1 to  60.5)  p 0.0629  199 days
+  without the 4 whales that carry most: 5732 5714 5979 5701   55.0% of 483  ( 50.5 to  59.4)  p 0.1578  197 days
+  without Pinchy, Rounder and Jocasta                         61.4% of 451  ( 56.8 to  66.1)  p 0.0050  179 days
+  2005:  63.6% of 125    without it  58.2%
+  2006:  57.7% of  13    without it  60.3%
+  2007:  63.0% of  23    without it  59.7%
+  2008:  59.3% of  75    without it  62.5%
+  2009:  60.0% of  20    without it  61.3%
+  2010:  56.9% of 137    without it  64.1%
+  2011:  60.1% of  69    without it  59.2%
+  2012:  48.6% of  37    without it  60.3%
+  2014:  64.6% of  24    without it  60.8%
+  2015:  68.5% of  27    without it  59.8%
+  2016:  59.5% of  58    without it  58.4%
+  record of other YEARS only:                                  57.9% of 576  ( 53.0 to  62.8)
+
+5. How often each whale with 25 or more joint dives goes first (Knife and early 2015 out)
+  5561 Mysterio F Female             60 of  94 =  64%  45 days
+  5712 Lady Oracle A Female          19 of  30 =  63%  13 days
+  5163 Tooth T Female                19 of  31 =  61%  11 days
+  5560 Pinchy F Female               45 of  76 =  59%  42 days
+  5586 Atwood A Female               21 of  37 =  57%  18 days
+  5130 Puzzle Piece F Female         14 of  25 =  56%  11 days
+  5978 Oedipus J Female              16 of  32 =  50%  18 days
+  6052 Sally S Female                14 of  29 =  48%  15 days
+  5981 Laius J Female                26 of  56 =  46%  25 days
+  5987 Jocasta J Female              15 of  33 =  45%  20 days
+  5722 Fingers F Female              20 of  55 =  36%  33 days
+  5701 Tusk T Female                 14 of  41 =  34%  13 days
+  5714 Rounder A Female              16 of  48 =  33%  20 days
+  5727 Scar F Male                   17 of  60 =  28%  31 days
+  5726 Sam S Female                   7 of  25 =  28%  13 days
+
+6. Do the young go second? Young = more than 2% of the rows of its life here as a calf
+  the whale never seen as a calf goes first                   64.2% of 159  ( 55.4 to  72.9)  p 0.0032  76 days
+    gaps of 5 s or more                                       61.6% of  99  ( 49.5 to  73.8)  p 0.0710  55 days
+    without 5701 Tusk T Female                                64.5% of 121  ( 53.8 to  75.2)  p 0.0120  69 days
+    without 5978 Oedipus J Female                             67.7% of 127  ( 58.6 to  76.8)  p 0.0014  58 days
+    without 6058 Canopener U Female                           64.0% of 150  ( 55.1 to  72.9)  p 0.0034  70 days
+    without 5698 Tina T Female                                63.4% of 142  ( 53.8 to  72.9)  p 0.0098  71 days
+  the forecast by record among whales never seen as calves    61.9% of 443  ( 57.2 to  66.6)  p 0.0060  178 days
+
+7. A tie the plan did not settle: on 26 March 2011 whale 5548 has two rows in one second, clusters 201121003 and 201112003
+  first row counts (the score): 37 of 63. Other row counts, one more case:
+  38 of 64 = 59.4%  (46.8 to 72.0)  p 0.1494
+  the second test then                                        61.8% of 304  ( 55.9 to  67.8)  p 0.0100  149 days

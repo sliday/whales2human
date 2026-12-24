@@ -1,0 +1,9 @@
+tags 21, dates 12, pauses 4278
+2 s before the last click, planned                      turn: +3.3% (-0.6 to +7.5), above zero in 14 of 21 tags
+2 s before the last click, planned                      jerk: +7.9% (+4.5 to +12.4), above zero in 21 of 21 tags
+3 s after the last click                                turn: -3.2% (-9.7 to +4.8), above zero in 8 of 21 tags
+3 s after the last click                                jerk: -8.0% (-14.5 to -1.0), above zero in 6 of 21 tags
+late click without a pause against an even one          turn: +0.3% (-1.1 to +2.2), above zero in 10 of 21 tags
+late click without a pause against an even one          jerk: -1.2% (-2.7 to +0.5), above zero in 9 of 21 tags
+pause after a late click against pause after an even one turn: -11.0% (-15.7 to -4.6), above zero in 3 of 21 tags
+pause after a late click against pause after an even one jerk: -11.7% (-17.0 to -4.5), above zero in 5 of 21 tags

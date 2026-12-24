@@ -1,0 +1,8 @@
+localised trains 21 pairs 96 | lone trains 279
+published r: +0.913, strangers median +0.831, share as far out 0.041
+following: +0.415, strangers median +0.210, share as far out 0.102
+distance of mean tempo: +0.051, strangers median +0.110, share as far out 0.001
+RR: r +0.91, p as released 0.0000, p rows in step 0.0000
+KS: r +0.72, p as released 0.0016, p rows in step 0.1634
+PB: r +0.72, p as released 0.0058, p rows in step 0.2602
+SB: r +0.62, p as released 0.0000, p rows in step 0.0296

@@ -1,0 +1,51 @@
+DECIDES
+  all                                            -0.024 (-0.131 to +0.152)  p 0.3779  without the largest group +0.047  7 groups, 38 days, 559 moments
+  verdict: NOT AS AT THE LANDER
+  moments nearer to abeam than to ahead or behind: 57.1% of 592, mean of moments -0.110
+EACH GROUP
+  2007 4405921                     -0.159  days 6 (below 0: 5)  moments 100  each day +0.12 -0.20 -0.12 -0.40 -0.32 -0.03
+  2007 4405963                     -0.025  days 4 (below 0: 2)  moments 155  each day +0.03 -0.09 +0.06 -0.10
+  2008 4710828                     +0.321  days 1 (below 0: 0)  moments 4  each day +0.32
+  2008 4710835                     +0.047  days 6 (below 0: 3)  moments 72  each day -0.00 +0.02 -0.04 -0.19 +0.09 +0.41
+  2008 4823042                     +0.399  days 1 (below 0: 0)  moments 12  each day +0.40
+  2013 2013GoM-Pma-00840           -0.206  days 17 (below 0: 13)  moments 207  each day -0.67 -0.36 -0.44 +0.20 -0.60 -0.19 +0.45 -0.12 -0.47 -0.48 -0.76 -0.02 -0.01 -0.08 +0.46 +0.00 -0.43
+  2013 2013GoM-Pma-05640           +0.060  days 3 (below 0: 1)  moments 9  each day +0.01 -0.56 +0.73
+  2011 2011GoM-Pma-05921           no day of 3 moments, 7 moments, mean -0.462
+PLANNED ROWS, NO VOTE
+  without 2007 4405921                           +0.003 (-0.123 to +0.203)  p 0.5284  without the largest group +0.109  6 groups, 32 days, 459 moments
+  without 2007 4405963                           -0.024 (-0.143 to +0.193)  p 0.3949  without the largest group +0.064  6 groups, 34 days, 404 moments
+  without 2008 4710828                           -0.049 (-0.149 to +0.107)  p 0.2527  without the largest group +0.019  6 groups, 37 days, 555 moments
+  without 2008 4710835                           -0.038 (-0.150 to +0.184)  p 0.3384  without the largest group +0.047  6 groups, 32 days, 487 moments
+  without 2008 4823042                           -0.054 (-0.150 to +0.092)  p 0.2299  without the largest group +0.010  6 groups, 37 days, 547 moments
+  without 2011 2011GoM-Pma-05921                 -0.024 (-0.131 to +0.152)  p 0.3779  without the largest group +0.047  7 groups, 38 days, 559 moments
+  without 2013 2013GoM-Pma-00840                 +0.047 (-0.061 to +0.203)  p 0.7423  without the largest group +0.109  6 groups, 21 days, 352 moments
+  without 2013 2013GoM-Pma-05640                 -0.035 (-0.149 to +0.177)  p 0.3287  without the largest group +0.045  6 groups, 35 days, 550 moments
+  California                                     +0.045 (-0.079 to +0.245)  p 0.6891  without the largest group +0.122  5 groups, 18 days, 343 moments
+  Mexico                                         -0.127 (-0.206 to +0.060)  p 0.2022  without the largest group +0.060  2 groups, 20 days, 216 moments
+  weighted by squared speed, as published        -0.045 (-0.156 to +0.112)  p 0.2872  without the largest group +0.034  7 groups, 38 days, 559 moments
+  0.5 to 1.5 km apart                            -0.034 (-0.186 to +0.187)  p 0.3959  without the largest group +0.035  7 groups, 26 days, 243 moments
+  1.5 to 3 km apart                              -0.069 (-0.201 to +0.143)  p 0.1902  without the largest group -0.016  5 groups, 27 days, 177 moments
+  3 to 5 km apart                                +0.094 (-0.083 to +0.380)  p 0.7931  without the largest group +0.182  5 groups, 13 days, 107 moments
+  faster than 0.8 m/s                            -0.134 (-0.230 to +0.007)  p 0.0880  without the largest group -0.058  5 groups, 31 days, 337 moments
+  slower than 0.8 m/s                            +0.079 (-0.035 to +0.314)  p 0.8565  without the largest group +0.121  7 groups, 29 days, 205 moments
+  velocity of one whale seen from the other: median 0.19 m/s
+  axis of that velocity, not of the whales       -0.091 (-0.239 to +0.058)  p 0.1047  without the largest group -0.066  6 groups, 36 days, 436 moments
+  whales that hold together, it is below 0.3 m/s -0.057 (-0.204 to +0.152)  p 0.2769  without the largest group +0.005  7 groups, 33 days, 389 moments
+  whales that do not                             -0.017 (-0.152 to +0.191)  p 0.4299  without the largest group +0.071  5 groups, 19 days, 152 moments
+  course of the two hours before                 -0.012 (-0.120 to +0.160)  p 0.4381  without the largest group +0.057  7 groups, 36 days, 520 moments
+  course of the two hours after                  -0.015 (-0.115 to +0.159)  p 0.4229  without the largest group +0.043  6 groups, 35 days, 523 moments
+  course of the pair -24 h away                  -0.002 (-0.032 to +0.073)  p 0.4806  without the largest group +0.022  4 groups, 25 days, 319 moments
+  course of the pair -12 h away                  -0.058 (-0.155 to +0.095)  p 0.2139  without the largest group -0.044  4 groups, 27 days, 344 moments
+  course of the pair -6 h away                   +0.090 (-0.066 to +0.335)  p 0.8645  without the largest group +0.216  5 groups, 32 days, 416 moments
+  course of the pair +6 h away                   -0.143 (-0.237 to -0.059)  p 0.0137  without the largest group -0.203  5 groups, 32 days, 419 moments
+  course of the pair +12 h away                  +0.027 (-0.115 to +0.134)  p 0.6371  without the largest group -0.011  5 groups, 29 days, 363 moments
+  course of the pair +24 h away                  -0.028 (-0.112 to +0.069)  p 0.3159  without the largest group +0.044  4 groups, 27 days, 330 moments
+  later than 24 h after the group's first moment -0.053 (-0.147 to +0.104)  p 0.2439  without the largest group +0.005  6 groups, 32 days, 389 moments
+  fixes of six satellites or more                -0.035 (-0.133 to +0.145)  p 0.3424  without the largest group +0.033  5 groups, 29 days, 275 moments
+  both fixes within 10 minutes                   -0.066 (-0.185 to +0.110)  p 0.2302  without the largest group +0.024  6 groups, 32 days, 361 moments
+  0.2 to 0.5 km apart                            -0.028 (-0.353 to +0.186)  p 0.3872  without the largest group -0.031  5 groups, 18 days, 130 moments
+  5 to 10 km apart                               +0.049 (-0.375 to +0.563)  p 0.6023  without the largest group +0.045  4 groups, 12 days, 158 moments
+  course of other tagged whales only             +0.150 (-0.037 to +0.500)  p 0.8088  without the largest group +0.249  4 groups, 7 days, 185 moments
+  depth is known for 337 moments; in 322 every whale with a depth went below 200 m within half an hour
+  hunting by the depth tag                       -0.008 (-0.121 to +0.215)  p 0.4586  without the largest group +0.064  4 groups, 17 days, 320 moments
+  depth known, not hunting                       +0.528 (+0.318 to +0.676)  p 0.8790  without the largest group +0.318  2 groups, 3 days, 14 moments

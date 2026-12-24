@@ -1,0 +1,3 @@
+2017-2018: 1494 pair-minutes, 21 station-days | real pairs +0.24 (+0.16 to +0.64) | strangers at the same places -0.00 (-0.02 to +0.05) | real less strangers +0.25 (+0.14 to +0.66)
+2018-2019: 1823 pair-minutes, 30 station-days | real pairs +0.39 (+0.21 to +0.58) | strangers at the same places +0.02 (-0.02 to +0.06) | real less strangers +0.38 (+0.19 to +0.57)
+2019-2020: 1571 pair-minutes, 23 station-days | real pairs +0.23 (+0.10 to +0.56) | strangers at the same places +0.20 (+0.13 to +0.29) | real less strangers +0.03 (-0.16 to +0.34)

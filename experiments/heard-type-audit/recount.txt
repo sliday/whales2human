@@ -1,0 +1,6 @@
+all 155 X=H 81 X=P 123 X=H but not P 10 of 72 with H not P
+   shuffled inside tag and P: expected 77.18, excess +3.82, p 0.102
+   shuffled inside tag: expected 68.18, excess +12.82, p 0.001
+kept 145 X=H 79 X=P 114 X=H but not P 10 of 65 with H not P
+   shuffled inside tag and P: expected 74.70, excess +4.30, p 0.066
+   shuffled inside tag: expected 65.62, excess +13.38, p 0.000

@@ -1,0 +1,34 @@
+$ silence_course.py S06 clall.txt --old
+old dates: 24887 moments, the companion falls silent 58 times. stopped clicking, 1 min -12.3 degrees (-19.4 to -5.3), one-sided p 0.0020; clicking now +7.8 degrees (+3.1 to +12.6), one-sided p 0.0010
+
+$ silence_course.py S06 clall.txt --plan
+acc: about 11307 moments, 24 silences, records slid; error 5.4 and 3.6 degrees
+   a change of -4 degrees after the companion falls silent is found in 18%, of +2.6 while it clicks in 18%
+   a change of -8 degrees after the companion falls silent is found in 41%, of +5.2 while it clicks in 40%
+   a change of -12 degrees after the companion falls silent is found in 70%, of +7.8 while it clicks in 68%
+   a change of -16 degrees after the companion falls silent is found in 90%, of +10.4 while it clicks in 89%
+mag: about 11307 moments, 24 silences, records slid; error 5.5 and 3.8 degrees
+   a change of -4 degrees after the companion falls silent is found in 19%, of +2.6 while it clicks in 15%
+   a change of -8 degrees after the companion falls silent is found in 43%, of +5.2 while it clicks in 34%
+   a change of -12 degrees after the companion falls silent is found in 72%, of +7.8 while it clicks in 60%
+   a change of -16 degrees after the companion falls silent is found in 91%, of +10.4 while it clicks in 84%
+
+$ silence_course.py S06 clall.txt
+three new dates: 11274 moments, the companion falls silent 24 times. stopped clicking, 1 min -3.7 degrees (-14.2 to +6.9), one-sided p 0.2414; clicking now -3.3 degrees (-10.2 to +3.7), one-sided p 0.8250
+-> not repeated
+  sw14_106 alone: 3389 moments, the companion falls silent 8 times. stopped clicking, 1 min -8.9 degrees (-23.5 to +5.6), one-sided p 0.1210; clicking now -9.7 degrees (-19.4 to +0.0), one-sided p 0.9765
+  sw14_114 alone: 4317 moments, the companion falls silent 9 times. stopped clicking, 1 min -6.2 degrees (-24.5 to +12.2), one-sided p 0.2610; clicking now +7.4 degrees (-4.5 to +19.3), one-sided p 0.1125
+  sw15_100 alone: 3568 moments, the companion falls silent 7 times. stopped clicking, 1 min +1.6 degrees (-21.7 to +25.0), one-sided p 0.5465; clicking now -6.7 degrees (-24.5 to +11.0), one-sided p 0.7765
+  while the listener itself clicks: 5246 moments, the companion falls silent 13 times. stopped clicking, 1 min -2.9 degrees (-18.9 to +13.1), one-sided p 0.3625; clicking now -4.2 degrees (-14.7 to +6.4), one-sided p 0.7710
+  the magnetometer blamed for 106b and 114b: 11274 moments, the companion falls silent 24 times. stopped clicking, 1 min +3.6 degrees (-7.1 to +14.4), one-sided p 0.7480; clicking now -0.3 degrees (-8.0 to +7.3), one-sided p 0.5220
+
+$ recount.py S06 clall.txt
+14_106a: north and east by hand against the published heading: same sense 1.000, mirrored 0.244
+14_114a: north and east by hand against the published heading: same sense 1.000, mirrored 0.076
+15_100a: north and east by hand against the published heading: same sense 1.000, mirrored 0.254
+15_100b: north and east by hand against the published heading: same sense 1.000, mirrored 0.147
+25 silences: -3.4 degrees nearer, moved silences +2.2 (5% below -8.8), one-sided p for moving away 0.200
+by pair (listener, silent one): 106a 106b +15 (3), 106b 106a -28 (4), 114a 114b +5 (6), 114b 114a -10 (5), 100a 100b +9 (4), 100b 100a -11 (3)
+106a/106b: courses alike minute by minute, both below 100 m +0.65 (106 min), else +0.73
+114a/114b: courses alike minute by minute, both below 100 m +0.47 (187 min), else +0.46
+100a/100b: courses alike minute by minute, both below 100 m +0.56 (70 min), else +0.36

@@ -1,0 +1,10 @@
+sheet,source_row,tag,gap1,gap2,gap3,nclicks,reached7,ordinary_peers,ordinary_outcomes,ordinary_expected_numerator,ordinary_expected_denominator,tag_peers,tag_outcomes,tag_expected_numerator,tag_expected_denominator
+sw140a_Coda_15.xls,16,sw140a,0.4655653,0.3889,0.12065,9,1,sw140b_Coda_13.xls:19;sw140a_Coda_2.xls:29;sw140b_Coda_33.xls:14,0;0;0,0,1,sw140a_Coda_2.xls:29;sw140a_Coda_2.xls:27;sw140a_Coda_15.xls:18,0;0;1,1,3
+sw140b_Coda_11.xls,29,sw140b,0.4491333,0.4131167,0.14335,5,0,sw140b_Coda_13.xls:13;sw140b_Coda_33.xls:6;sw140a_Coda_15.xls:18,0;0;1,1,3,sw140b_Coda_13.xls:13;sw140b_Coda_33.xls:6;sw140b_Coda_25.xls:62,0;0;0,0,1
+sw140b_Coda_11.xls,32,sw140b,0.46665,0.39525,0.1003333,7,1,sw140b_Coda_13.xls:19;sw140b_Coda_33.xls:14;sw140b_Coda_25.xls:68,0;0;0,0,1,sw140b_Coda_13.xls:19;sw140b_Coda_33.xls:14;sw140b_Coda_25.xls:68,0;0;0,0,1
+sw140b_Coda_11.xls,35,sw140b,0.4633737,0.3928091,0.1270161,9,1,sw140b_Coda_13.xls:19;sw140b_Coda_33.xls:14;sw140b_Coda_25.xls:68,0;0;0,0,1,sw140b_Coda_13.xls:19;sw140b_Coda_33.xls:14;sw140b_Coda_25.xls:68,0;0;0,0,1
+sw140b_Coda_33.xls,7,sw140b,0.4414333,0.3910667,0.1374833,5,0,sw140b_Coda_31.xls:10;sw140b_Coda_25.xls:68;sw140b_Coda_33.xls:14,0;0;0,0,1,sw140b_Coda_31.xls:10;sw140b_Coda_25.xls:68;sw140b_Coda_33.xls:14,0;0;0,0,1
+sw140b_Coda_33.xls,9,sw140b,0.4305667,0.4011667,0.1375833,5,0,sw140b_Coda_25.xls:62;sw140b_Coda_25.xls:65;sw140b_Coda_31.xls:10,0;0;0,0,1,sw140b_Coda_25.xls:62;sw140b_Coda_25.xls:65;sw140b_Coda_31.xls:10,0;0;0,0,1
+sw140b_Coda_33.xls,16,sw140b,0.4342667,0.4137167,0.1321333,5,0,sw140b_Coda_25.xls:62;sw140b_Coda_33.xls:6;sw140b_Coda_25.xls:65,0;0;0,0,1,sw140b_Coda_25.xls:62;sw140b_Coda_33.xls:6;sw140b_Coda_25.xls:65,0;0;0,0,1
+sw140b_Coda_33.xls,17,sw140b,0.4395161,0.3608871,0.0826613,6,0,sw140a_Coda_2.xls:27;sw140a_Coda_2.xls:29;sw140b_Coda_31.xls:10,0;0;0,0,1,sw140b_Coda_31.xls:10;sw140b_Coda_25.xls:68;sw140b_Coda_33.xls:14,0;0;0,0,1
+sw140b_Coda_33.xls,20,sw140b,0.4274194,0.358871,0.0866935,6,0,sw140a_Coda_2.xls:27;sw140b_Coda_33.xls:2;sw140a_Coda_2.xls:29,0;0;0,0,1,sw140b_Coda_33.xls:2;sw140b_Coda_31.xls:10;sw140b_Coda_25.xls:68,0;0;0,0,1

@@ -1,0 +1,11 @@
+17 cases, first slow click within 90 s 9, away from midnight 9 on 7 dates
+echoes in both 2 on 1 dates, matches 1, mean of dates 0.5000
+2018-03-03 11:22:16 | 10 | 62ms/5.6dB | 66ms/13.1dB | 1
+2018-03-03 13:18:48 | 8 | 38ms/1.4dB | 158ms/5.3dB | 0
+2018-03-05 17:20:03 | 14 | 464ms/3.0dB | none | left out
+2019-11-13 04:49:46 | 12 | none | 76ms/2.0dB | left out
+2021-03-05 23:47:31 | 10 | none | none | left out
+2022-01-28 03:11:54 | 10 | none | none | left out
+2022-01-28 05:18:57 | 8 | none | none | left out
+2023-01-30 23:08:46 | 31 | 214ms/3.0dB | none | left out
+2023-02-01 16:28:26 | 17 | none | 124ms/4.0dB | left out

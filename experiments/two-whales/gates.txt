@@ -1,0 +1,12 @@
+2000 worlds each. Share of worlds with p<=.05 and p<=.01
+world                          mean S   p.05   p.01  year.05 year.01  S>=.90  stands
+1 nothing                      0.486  0.0410  0.0070  0.0420  0.0100  0.0000  0.0000
+  codas split at random: share right 0.713, whole dates left out 0.486
+2 nothing, strong day          0.489  0.0445  0.0115  0.0435  0.0090  0.0000  0.0000
+3 nothing, near dates alike    0.482  0.0440  0.0065  0.0590  0.0115  0.0000  0.0000
+4 voice .15                    0.830  0.9645  0.8825  0.9600  0.8500  0.2355  0.2355
+5 voice .12                    0.761  0.8695  0.6885  0.8560  0.6475  0.0775  0.0775
+6 other mix                    0.733  0.9355  0.7465  0.9280  0.7185  0.0035  0.0035
+7 voice .30 and other mix      0.983  1.0000  1.0000  1.0000  1.0000  0.9950  0.9950
+8 nothing, years differ        0.475  0.0465  0.0090  0.0440  0.0095  0.0000  0.0000
+gates PASS

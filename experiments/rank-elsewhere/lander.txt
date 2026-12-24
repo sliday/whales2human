@@ -1,0 +1,4 @@
+rebuilt from the table: 588 pair-minutes, 26 station-days, score -0.444, fast recordings unweighted -0.416, each day once -0.155, the weights equal 6.0 full days
+no rank, shape recording: score -0.029 sd 0.062, as low as the real one in 0.0%; fast unweighted -0.021 sd 0.054, 0.0%
+no rank, shape day      : score -0.035 sd 0.085, as low as the real one in 0.0%; fast unweighted -0.025 sd 0.078, 0.0%
+no rank, shape real     : score -0.030 sd 0.151, as low as the real one in 0.0%; fast unweighted -0.024 sd 0.138, 0.0%

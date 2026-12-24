@@ -1,0 +1,79 @@
+cutoffs four two 0.181830431 0.105144566
+switch counts: both yes, left only, right only, neither. Loss: early id, other id, window, aa ab ba bb
+jan absolute-peak run 1
+four single alarms 2 48
+two single alarms 1 48
+single switches 1 1 0 46
+raw four hits/misses 14 34 alarms/total 1 24 rectangles 9 24
+first loss 0 1 2 0.069710 0.087441 0.149492 0.105449
+raw two hits/misses 7 41 alarms/total 1 24 rectangles 5 24
+first loss 0 1 0 0.060019 0.042629 0.054626 0.048632
+raw same four vs two 1 0 0 23
+raw cross four vs two 7 7 0 34
+equal four hits/misses 41 7 alarms/total 1 24 rectangles 24 24
+equal two hits/misses 32 16 alarms/total 1 24 rectangles 21 24
+first loss 0 1 0 0.060064 0.057192 0.069344 0.048603
+equal same four vs two 1 0 0 23
+equal vs raw four same 1 0 0 23
+equal vs raw two same 1 0 0 23
+equal cross four vs two 27 14 5 2
+equal vs raw four cross 14 27 0 7
+equal vs raw two cross 7 25 0 16
+weak four hits/misses 10 38 alarms/total 1 24 rectangles 0 24
+first loss 0 1 0 0.048886 0.070967 0.128821 0.100587
+weak two hits/misses 14 34 alarms/total 1 24 rectangles 0 24
+first loss 0 1 0 0.031500 0.029734 0.050636 0.044676
+weak same four vs two 1 0 0 23
+weak cross four vs two 8 2 6 32
+nov26 absolute-peak run 1
+four single alarms 19 80
+two single alarms 23 80
+single switches 18 1 5 56
+raw four hits/misses 88 72 alarms/total 14 40 rectangles 29 80
+first loss 0 1 1 0.218223 0.229679 0.183875 0.105425
+raw two hits/misses 97 63 alarms/total 19 40 rectangles 31 80
+first loss 0 2 2 0.128614 0.139964 0.128492 0.097040
+raw same four vs two 13 1 6 20
+raw cross four vs two 86 2 11 61
+equal four hits/misses 157 3 alarms/total 16 40 rectangles 55 80
+first loss 0 2 4 0.147682 0.173424 0.183505 0.173586
+equal two hits/misses 159 1 alarms/total 21 40 rectangles 53 80
+first loss 0 2 3 0.125190 0.125611 0.120738 0.102319
+equal same four vs two 14 2 7 17
+equal vs raw four same 14 2 0 24
+equal vs raw two same 19 2 0 19
+equal cross four vs two 156 1 3 0
+equal vs raw four cross 88 69 0 3
+equal vs raw two cross 97 62 0 1
+weak four hits/misses 54 106 alarms/total 12 40 rectangles 13 80
+first loss 0 1 0 0.147550 0.163055 0.113059 0.081367
+weak two hits/misses 64 96 alarms/total 15 40 rectangles 11 80
+first loss 0 1 1 0.115176 0.130140 0.099707 0.066488
+weak same four vs two 12 0 3 25
+weak cross four vs two 54 0 10 96
+nov27 absolute-peak run 1
+four single alarms 2 64
+two single alarms 3 64
+single switches 2 0 1 61
+raw four hits/misses 33 63 alarms/total 5 32 rectangles 31 48
+first loss 0 1 0 0.032797 0.193785 0.164692 0.176361
+raw two hits/misses 37 59 alarms/total 10 32 rectangles 14 48
+first loss 0 1 0 0.037305 0.111014 0.121900 0.122399
+raw same four vs two 5 0 5 22
+raw cross four vs two 29 4 8 55
+equal four hits/misses 46 50 alarms/total 6 32 rectangles 40 48
+first loss 0 1 0 0.032912 0.181558 0.146995 0.180199
+equal two hits/misses 57 39 alarms/total 12 32 rectangles 25 48
+first loss 0 1 0 0.037497 0.101991 0.108318 0.124369
+equal same four vs two 6 0 6 20
+equal vs raw four same 5 1 0 26
+equal vs raw two same 10 2 0 20
+equal cross four vs two 45 1 12 38
+equal vs raw four cross 27 19 6 44
+equal vs raw two cross 33 24 4 35
+weak four hits/misses 9 87 alarms/total 2 32 rectangles 9 48
+first loss 0 1 0 0.017292 0.046390 0.159414 0.145932
+weak two hits/misses 21 75 alarms/total 5 32 rectangles 6 48
+first loss 0 1 0 0.018760 0.031027 0.117775 0.103249
+weak same four vs two 2 0 3 27
+weak cross four vs two 8 1 13 74

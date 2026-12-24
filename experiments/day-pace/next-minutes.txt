@@ -1,0 +1,7 @@
+start times of 2010 moved by up to a minute, 625 ways: {'43 hunts, r +0.3863': 300, '42 hunts, r +0.3746': 325}
+the four days of the vote, 280 cases on 4 days: the other's pace changes the error of own history by -1.7%, better on 4 days, one-sided p 0.062
+the four days of the vote, 280 cases on 4 days: the other's pace changes the error of own history and the other's depth by -1.5%, better on 4 days, one-sided p 0.062
+first set, 587 cases on 8 days: the other's pace changes the error of own history by +0.1%, better on 6 days, one-sided p 0.508
+first set, 587 cases on 8 days: the other's pace changes the error of own history and the other's depth by +0.2%, better on 6 days, one-sided p 0.512
+both, 897 cases on 14 days: the other's pace changes the error of own history by -1.2%, better on 10 days, one-sided p 0.090
+both, 897 cases on 14 days: the other's pace changes the error of own history and the other's depth by -1.0%, better on 10 days, one-sided p 0.126

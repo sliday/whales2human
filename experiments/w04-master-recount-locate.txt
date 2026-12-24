@@ -1,0 +1,126 @@
+Master files: tape: channel file (rate Hz, minutes, peaks)
+  81031: 81031CH1.wav (60600, 29.00, 8112); 81031CH2.wav (60600, 29.00, 6607)
+  81032: 81032CH1.wav (60600, 29.00, 5900); 81032CH2.wav (60600, 29.00, 16628)
+  84015: 84015hi1.wav (192000, 26.00, 13025); 84015hi2.wav (192000, 26.00, 11158); 84015hi3.wav (192000, 26.00, 11272); 84015hi4.wav (192000, 26.00, 9231)
+  90007: 90007hi1.wav (192000, 29.96, 9050); 90007hi2.wav (192000, 29.96, 9203); 90007hi3.wav (192000, 29.96, 10146); 90007hi4.wav (192000, 29.96, 10213)
+  90008: 90008hi1.wav (192000, 30.47, 12264); 90008hi2.wav (192000, 30.47, 12900); 90008hi3.wav (192000, 30.47, 10488); 90008hi4.wav (192000, 30.47, 5715)
+  90009: 90009ch1.wav (192000, 25.48, 10545); 90009ch2.wav (192000, 25.48, 9979); 90009ch3.wav (192000, 25.48, 9851); 90009ch4.wav (192000, 25.48, 5317)
+  90011: 90011ch1.wav (192000, 28.87, 13199); 90011ch2.wav (192000, 28.87, 12950); 90011ch3.wav (192000, 28.87, 10982); 90011ch4.wav (192000, 28.87, 4922)
+  90033: 90033ch1.wav (192000, 29.55, 8379); 90033ch2.wav (192000, 29.55, 8275); 90033ch3.wav (192000, 29.55, 7693)
+  90036: 90036CH1.wav (60600, 28.00, 13812); 90036CH2.wav (60600, 28.00, 12792); 90036CH3.wav (60600, 28.00, 11600); 90036CH4.wav (60600, 28.00, 16993)
+  90039: 90039CH1.wav (60600, 28.00, 10712); 90039CH2.wav (60600, 28.00, 11326); 90039CH3.wav (60600, 28.00, 6165); 90039CH4.wav (60600, 28.00, 11756)
+  90040: 90040CH1.wav (60600, 28.00, 14898); 90040CH2.wav (60600, 28.00, 14825); 90040CH3.wav (60600, 28.00, 7050); 90040CH4.wav (60600, 28.00, 15816)
+
+Time-base calibration on ordinary own codas (not a case or peer, no W04 opening)
+  tape: scale chosen | own codas with any fit | foreign 5-click with any fit | at scale 1 | used
+  81031: 1.0000 | 46/47 | 286/400 | 46/47, 286/400 | yes
+  81032: 1.0050 | 46/46 | 376/400 | 45/46, 369/400 | yes
+  84015: 1.0000 | 102/102 | 390/400 | 102/102, 390/400 | yes
+  90007: 1.0450 | 66/66 | 399/400 | 66/66, 400/400 | yes
+  90008: 1.1000 | 52/53 | 383/400 | 53/53, 394/400 | yes
+  90009: 0.9225 | 28/28 | 375/400 | 28/28, 389/400 | yes
+  90011: 1.1125 | 67/73 | 340/400 | 68/73, 357/400 | yes
+  90033: 1.1175 | 69/70 | 396/400 | 67/70, 398/400 | yes
+  90036: 1.0100 | 14/14 | 399/400 | 14/14, 400/400 | yes
+  90039: 0.9875 | 24/24 | 378/400 | 24/24, 386/400 | yes
+  90040: 1.0925 | 91/91 | 396/400 | 91/91, 399/400 | yes
+
+Reading A: decoy gate (foreign codas located / searched, by click count; 9 = 9-12)
+  81031 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 92/1361, 5c 4692/12304, 6c 342/1240, 7c 102/878, 8c 30/603, 9c 22/1027
+    own codas: LOCATED 1, LOCATED, UNRELIABLE 26, NOT LOCATED 30
+  81032 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1361, 5c 1954/12304, 6c 375/1240, 7c 75/878, 8c 16/603, 9c 7/1027
+    own codas: LOCATED 6, LOCATED, UNRELIABLE 15, NOT LOCATED 52
+  84015 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/254, 4c 0/1351, 5c 1371/12342, 6c 451/1298, 7c 123/902, 8c 33/629, 9c 4/1052
+    own codas: LOCATED, UNRELIABLE 7, NOT LOCATED 103
+  90007 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 7/11915, 6c 221/1289, 7c 313/893, 8c 140/627, 9c 56/1033
+    own codas: NOT LOCATED 80
+  90008 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 674/11915, 6c 399/1289, 7c 212/893, 8c 53/627, 9c 21/1033
+    own codas: LOCATED, UNRELIABLE 7, NOT LOCATED 77
+  90009 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 1266/11915, 6c 420/1289, 7c 142/893, 8c 44/627, 9c 7/1033
+    own codas: LOCATED, UNRELIABLE 4, NOT LOCATED 44
+  90011 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 2003/11915, 6c 343/1289, 7c 100/893, 8c 23/627, 9c 5/1033
+    own codas: LOCATED, UNRELIABLE 12, NOT LOCATED 71
+  90033 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 262/11915, 6c 391/1289, 7c 258/893, 8c 74/627, 9c 33/1033
+    own codas: LOCATED, UNRELIABLE 3, NOT LOCATED 77
+  90036 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 5/11915, 6c 186/1289, 7c 304/893, 8c 150/627, 9c 75/1033
+    own codas: LOCATED, UNRELIABLE 1, NOT LOCATED 23
+  90039 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 1239/11915, 6c 395/1289, 7c 181/893, 8c 59/627, 9c 14/1033
+    own codas: NOT LOCATED 33
+  90040 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 169/11915, 6c 278/1289, 7c 203/893, 8c 82/627, 9c 46/1033
+    own codas: NOT LOCATED 116
+
+Reading B: decoy gate (foreign codas located / searched, by click count; 9 = 9-12)
+  81031 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 92/1361, 5c 4692/12304, 6c 342/1240, 7c 102/878, 8c 30/603, 9c 22/1027
+    own codas: LOCATED 1, LOCATED, UNRELIABLE 26, NOT LOCATED 30
+  81032 (scale 1.0050): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1361, 5c 1959/12304, 6c 365/1240, 7c 80/878, 8c 14/603, 9c 8/1027
+    own codas: LOCATED 6, LOCATED, UNRELIABLE 18, NOT LOCATED 49
+  84015 (scale 1.0000): 1c 0/3, 2c 0/2, 3c 0/254, 4c 0/1351, 5c 1371/12342, 6c 451/1298, 7c 123/902, 8c 33/629, 9c 4/1052
+    own codas: LOCATED, UNRELIABLE 7, NOT LOCATED 103
+  90007 (scale 1.0450): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 2/11915, 6c 214/1289, 7c 318/893, 8c 111/627, 9c 48/1033
+    own codas: NOT LOCATED 80
+  90008 (scale 1.1000): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 800/11915, 6c 403/1289, 7c 164/893, 8c 53/627, 9c 18/1033
+    own codas: LOCATED, UNRELIABLE 6, NOT LOCATED 78
+  90009 (scale 0.9225): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 994/11915, 6c 424/1289, 7c 143/893, 8c 51/627, 9c 12/1033
+    own codas: LOCATED, UNRELIABLE 2, NOT LOCATED 46
+  90011 (scale 1.1125): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 2310/11915, 6c 305/1289, 7c 74/893, 8c 28/627, 9c 7/1033
+    own codas: LOCATED, UNRELIABLE 21, NOT LOCATED 62
+  90033 (scale 1.1175): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 356/11915, 6c 393/1289, 7c 274/893, 8c 72/627, 9c 26/1033
+    own codas: LOCATED 1, LOCATED, UNRELIABLE 4, NOT LOCATED 75
+  90036 (scale 1.0100): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 4/11915, 6c 169/1289, 7c 287/893, 8c 148/627, 9c 58/1033
+    own codas: LOCATED, UNRELIABLE 1, NOT LOCATED 23
+  90039 (scale 0.9875): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 1280/11915, 6c 427/1289, 7c 188/893, 8c 49/627, 9c 13/1033
+    own codas: LOCATED, UNRELIABLE 7, NOT LOCATED 26
+  90040 (scale 1.0925): 1c 0/3, 2c 0/2, 3c 0/255, 4c 0/1343, 5c 173/11915, 6c 296/1289, 7c 201/893, 8c 77/627, 9c 41/1033
+    own codas: LOCATED 3, LOCATED, UNRELIABLE 1, NOT LOCATED 112
+
+19 matched cases (hits marked *): reading A | reading B
+    19810260 81031                              NOT LOCATED (ambiguous, 2 events) | NOT LOCATED (ambiguous, 2 events)
+    19810335 81032                              LOCATED, UNRELIABLE | NOT LOCATED (ambiguous, 2 events)
+    19810343 81032                              LOCATED, UNRELIABLE | LOCATED, UNRELIABLE
+  * 19810347 81032                              LOCATED, UNRELIABLE | LOCATED, UNRELIABLE
+    19840161 84015                              NOT LOCATED (ambiguous, 3 events) | NOT LOCATED (ambiguous, 3 events)
+    19900296 90007                              NOT LOCATED (ambiguous, 12 events) | NOT LOCATED (ambiguous, 11 events)
+  * 19900339 90009                              NOT LOCATED (no fit) | LOCATED, UNRELIABLE
+    19900153 90033                              NOT LOCATED (ambiguous, 2 events) | LOCATED, UNRELIABLE
+  * 19900668 90040                              NOT LOCATED (ambiguous, 2 events) | NOT LOCATED (ambiguous, 3 events)
+  * 19900686 90033                              NOT LOCATED (no fit) | NOT LOCATED (no fit)
+    20180868 DSWP18_20180321_175626_478_ds48kHz NO MASTER | NO MASTER
+  * 20180873 DSWP18_20180321_175626_478_ds48kHz NO MASTER | NO MASTER
+    20180400 ST_180513203926                    NO MASTER | NO MASTER
+    20180403 ST_180513203926                    NO MASTER | NO MASTER
+    20181030 DSWP18_20180516_193406_652_ds48kHz NO MASTER | NO MASTER
+  * 20181060 DSWP18_20180516_193406_652_ds48kHz NO MASTER | NO MASTER
+  * 20181071 DSWP18_20180516_194325_671_ds48kHz NO MASTER | NO MASTER
+    20200025 20200117_1026_codas                NO MASTER | NO MASTER
+    20202044 20200221_1303_codas                NO MASTER | NO MASTER
+Reading A: hits located 0/7 (frozen guard: 5), matched cases located 0/19
+Reading B: hits located 0/7 (frozen guard: 5), matched cases located 0/19
+    19900660 unmatched sharp 90040: NOT LOCATED (ambiguous, 12 events) | NOT LOCATED (ambiguous, 3 events)
+    20180921 unmatched sharp DSWP18_20180321_180811_332_ds48kHz: NO MASTER | NO MASTER
+    20190899 unmatched sharp 20190210_2029_codas: NO MASTER | NO MASTER
+    20190161 unmatched sharp DSWP19_20190413_202225_556: NO MASTER | NO MASTER
+    20200664 unmatched sharp 20200123_1148_codas: NO MASTER | NO MASTER
+    19810258 peer 81031: NOT LOCATED (ambiguous, 2 events) | NOT LOCATED (ambiguous, 2 events)
+    19810259 peer 81031: NOT LOCATED (ambiguous, 2 events) | NOT LOCATED (ambiguous, 2 events)
+    19810265 peer 81031: LOCATED, UNRELIABLE | LOCATED, UNRELIABLE
+    19810308 peer 81032: NOT LOCATED (ambiguous, 2 events) | NOT LOCATED (ambiguous, 4 events)
+    19810334 peer 81032: NOT LOCATED (ambiguous, 5 events) | NOT LOCATED (ambiguous, 5 events)
+    19810338 peer 81032: NOT LOCATED (ambiguous, 4 events) | NOT LOCATED (ambiguous, 5 events)
+    19840170 peer 84015: NOT LOCATED (ambiguous, 5 events) | NOT LOCATED (ambiguous, 5 events)
+    19900036 peer 90008: NOT LOCATED (ambiguous, 3 events) | NOT LOCATED (ambiguous, 4 events)
+    19900041 peer 90008: NOT LOCATED (ambiguous, 2 events) | NOT LOCATED (ambiguous, 6 events)
+    19900074 peer 90008: NOT LOCATED (ambiguous, 6 events) | NOT LOCATED (ambiguous, 2 events)
+    19900103 peer 90033: NOT LOCATED (no fit) | NOT LOCATED (no fit)
+    19900284 peer 90007: NOT LOCATED (ambiguous, 8 events) | NOT LOCATED (ambiguous, 8 events)
+    19900356 peer 90009: NOT LOCATED (ambiguous, 6 events) | NOT LOCATED (ambiguous, 8 events)
+    19900431 peer 90036: NOT LOCATED (ambiguous, 7 events) | NOT LOCATED (ambiguous, 14 events)
+    19900467 peer 90039: NOT LOCATED (ambiguous, 6 events) | LOCATED, UNRELIABLE
+    19900472 peer 90039: NOT LOCATED (ambiguous, 3 events) | LOCATED, UNRELIABLE
+    19900482 peer 90039: NOT LOCATED (ambiguous, 4 events) | LOCATED, UNRELIABLE
+    19900531 peer 90011: LOCATED, UNRELIABLE | NOT LOCATED (ambiguous, 5 events)
+    19900594 peer 90040: NOT LOCATED (ambiguous, 9 events) | NOT LOCATED (ambiguous, 7 events)
+    19900657 peer 90040: NOT LOCATED (ambiguous, 23 events) | NOT LOCATED (ambiguous, 8 events)
+
+Clip plan: 0 codas from 0 recordings
+
+Wrote 0 clips and a sealed key. Clip IDs are not printed.

@@ -1,0 +1,10 @@
+as scored, length: 87 tags, 875 rests, slope -0.07 (95% -0.30 to +0.18), one-sided p 0.7606
+as scored, depth, km: 87 tags, 875 rests, slope +0.15 (95% +0.01 to +0.34), one-sided p 0.0125
+rests up to 20 min, length: 74 tags, 747 rests, slope -0.11 (95% -0.44 to +0.23), one-sided p 0.7691
+rests up to 20 min, depth, km: 74 tags, 747 rests, slope +0.22 (95% -0.01 to +0.48), one-sided p 0.0065
+no hunt shorter than half the usual, length: 87 tags, 859 rests, slope -0.20 (95% -0.39 to +0.00), one-sided p 0.9875
+no hunt shorter than half the usual, depth, km: 87 tags, 859 rests, slope +0.10 (95% -0.03 to +0.26), one-sided p 0.0585
+tags with 8 rests or more, length: 44 tags, 629 rests, slope -0.11 (95% -0.36 to +0.23), one-sided p 0.8126
+tags with 8 rests or more, depth, km: 44 tags, 629 rests, slope +0.11 (95% -0.06 to +0.37), one-sided p 0.0715
+without the rest just before the next hunt, one earlier, length: 80 tags, 767 rests, slope -0.02 (95% -0.15 to +0.11), one-sided p 0.6057
+without the rest just before the next hunt, one earlier, depth, km: 80 tags, 767 rests, slope +0.08 (95% -0.06 to +0.24), one-sided p 0.1019

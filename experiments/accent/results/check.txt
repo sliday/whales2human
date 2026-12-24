@@ -1,0 +1,2 @@
+Pacific: group guessed from other lengths right in 74% of tries, chance 14% | FP 62%, PALI 65%, PO 75%, REG 87%, RI 89%, SH 55%, SI 84%
+Dominica: group guessed from other lengths right in 24% of tries, chance 12% | A 15%, D 23%, F 7%, J 61%, N 19%, T 52%, U 21%, V 6%

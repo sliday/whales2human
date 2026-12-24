@@ -1,0 +1,37 @@
+aeon1-nec: 1418 recordings with whales, 514 with two or more, 152 station-days
+  1. shared course                               +0.01  95% [-0.14, +0.24]  396 pairs, 73 station-days, 24 weeks
+    whales of other days                         -0.00  95% below +0.12, p 0.4623
+    -> not confirmed
+      drifts alone, no angle                     -0.05  95% [-0.13, +0.10]  396 pairs, 73 station-days, 24 weeks
+      same side                                  -0.04  95% [-0.21, +0.24]  239 pairs, 62 station-days, 23 weeks
+      opposite sides                             +0.07  95% [-0.09, +0.36]  157 pairs, 46 station-days, 13 weeks
+      without the two fullest days               +0.01  95% [-0.18, +0.24]  339 pairs, 71 station-days, 24 weeks
+    vertical wrong by 10 degrees, six ways: -0.03 -0.01 -0.03 -0.01 +0.03 -0.03
+  2. shared pace, number of whales taken out     +0.26  95% [+0.15, +0.40]  316 pairs, 67 station-days, 22 weeks
+    whales of other days                         -0.00  95% below +0.10, p 0.0005
+    -> HELD
+      as it is                                   +0.26  95% [+0.15, +0.41]  316 pairs, 67 station-days, 22 weeks
+      number, noise, loudness, clock taken out   +0.16  95% [+0.04, +0.30]  316 pairs, 67 station-days, 22 weeks
+      both slower than 0.45 s                    +0.26  95% [+0.17, +0.40]  224 pairs, 57 station-days, 19 weeks
+      12 to 45 degrees apart                     +0.36  95% [+0.24, +0.51]  146 pairs, 51 station-days, 19 weeks
+      45 to 180 degrees apart                    +0.14  95% [-0.00, +0.39]  170 pairs, 53 station-days, 16 weeks
+  3. forecast: neighbours beyond the own pace    -11.1% squared error less  95% [-20.1%, +0.7%]  250 whales, 52 station-days, 17 weeks
+    -> not confirmed
+      neighbours alone against the middle        +1.1% squared error less  95% [-12.3%, +17.9%]  250 whales, 52 station-days, 17 weeks
+wil: 63 recordings with whales, 14 with two or more, 30 station-days
+  1. shared course                               +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+    whales of other days                         +0.78  95% below +1.00, p 0.3663
+    -> no verdict
+      drifts alone, no angle                     +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+      same side                                  +1.00  95% [+1.00, +1.00]  5 pairs, 3 station-days, 3 weeks
+      without the two fullest days               +1.00  95% [+1.00, +1.00]  1 pairs, 1 station-days, 1 weeks
+    vertical wrong by 10 degrees, six ways: +1.00 +0.94 +0.94 +1.00 +1.00 +0.95
+  2. shared pace, number of whales taken out     +0.45  95% [+0.29, +0.94]  6 pairs, 4 station-days, 4 weeks
+    whales of other days                         -0.06  95% below +0.48, p 0.0615
+    -> no verdict
+      as it is                                   +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+      number, noise, loudness, clock taken out   -0.98  95% [-1.00, -0.84]  6 pairs, 4 station-days, 4 weeks
+      both slower than 0.45 s                    +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+      12 to 45 degrees apart                     +0.49  95% [+0.25, +0.95]  6 pairs, 4 station-days, 4 weeks
+      45 to 180 degrees apart: 0 pairs
+  3. forecast: 6 whales

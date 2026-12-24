@@ -1,0 +1,55 @@
+Stations 14 and 16. TABLES is the folder development/ of the branch data/air-gun-pause.
+Public logs: https://github.com/lemonleks/whales2human/actions/workflows/studies.yml
+
+$ python3 development.py TABLES counts
+24190 recordings: 5687 with shots, 15178 without, 3325 unclear. 11128 with a whale
+2993 with both, in 490 the shots are heard in the click band. Enough of both in 1778 of the others, on 164 station days
+In these 1267904 clicks, 0.60 s apart in the middle, and 102506 shots, in 40 calendar weeks
+2694 with shots and no whale, on 208 station days
+4571 without shots, a whale over four minutes, on 285 station days
+
+$ python3 development.py TABLES pauses
+T-2184: 11% of 1139 planted pauses found again, 0.24 other pauses in a piece
+T-2184, echoes silent too: 23% of 1139 planted pauses found again, 0.24 other pauses in a piece
+ours, echoes silent too: 31% of 1211 planted pauses found again, 0.38 other pauses in a piece
+
+$ python3 development.py TABLES delays
+8 parts, all intervals: 5 ms stand out by 2.0 errors (6462 whales)
+8 parts, outliers limited: 5 ms stand out by 2.5 errors (6462 whales)
+12 parts, all intervals: 5 ms stand out by 4.5 errors (6462 whales)
+12 parts, outliers limited: 5 ms stand out by 5.2 errors (6462 whales)
+24 parts, all intervals: 5 ms stand out by 5.1 errors (6462 whales)
+24 parts, outliers limited: 5 ms stand out by 6.1 errors (6462 whales)
+
+$ python3 development.py TABLES kept
+a delay of 8 ms adds 0.095 in the click times as found and 0.091 after a new search (575 whales near ships). As much as 7.8 ms
+
+$ python3 development.py TABLES sizes
+4 ms: excluded by 1.0 errors on average, 10% of 20 studies say no
+a pause after 1 shot in 50: excluded by 0.4 errors on average, 0% of 20 studies say no
+5 ms: excluded by 1.8 errors on average, 40% of 20 studies say no
+a pause after 1 shot in 40: excluded by 0.9 errors on average, 0% of 20 studies say no
+6 ms: excluded by 2.7 errors on average, 70% of 20 studies say no
+a pause after 1 shot in 33: excluded by 1.5 errors on average, 20% of 20 studies say no
+8 ms: excluded by 4.6 errors on average, 95% of 20 studies say no
+a pause after 1 shot in 25: excluded by 2.7 errors on average, 65% of 20 studies say no
+10 ms: excluded by 6.3 errors on average, 100% of 20 studies say no
+a pause after 1 shot in 20: excluded by 4.1 errors on average, 100% of 20 studies say no
+
+$ python3 development.py TABLES check
+no whale: over 0.1 dB at 0.4% of made-up shot times (60 recordings, 12 each)
+clicks under 12 dB: over 0.1 dB at 0.0% of made-up shot times (60 recordings, 12 each)
+12 to 16 dB: over 0.1 dB at 0.6% of made-up shot times (60 recordings, 12 each)
+16 to 22 dB: over 0.1 dB at 1.5% of made-up shot times (60 recordings, 12 each)
+over 22 dB: over 0.1 dB at 2.4% of made-up shot times (60 recordings, 12 each)
+
+$ python3 development.py TABLES two
+a second whale in 23% of 3269 pieces with one. In the middle its clicks are 3 dB lower
+16 ms: two equally loud whales that both react add 0.75 times what we plant (239 pairs, 95%: 0.36 to 1.16)
+a pause after 1 shot in 8: two equally loud whales that both react add 0.63 times what we plant (239 pairs, 95%: 0.30 to 1.21)
+
+$ python3 development.py TABLES drift
+ship 5 to 20 km away: the moment moves by 0.4 s in the middle, 1.4 s in one case of 20, over 1.2 s in 9% of cases, root mean square 0.68 s
+ship 20 to 50 km away: the moment moves by 0.4 s in the middle, 1.3 s in one case of 20, over 1.2 s in 6% of cases, root mean square 0.62 s
+ship 50 to 150 km away: the moment moves by 0.4 s in the middle, 1.3 s in one case of 20, over 1.2 s in 6% of cases, root mean square 0.61 s
+planted: evenly up to 1.2 s up or down, root mean square 0.69 s

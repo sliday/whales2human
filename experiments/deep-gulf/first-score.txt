@@ -1,0 +1,31 @@
+A  different whales, 0.5 to 3.1 h apart                          +0.15 (+0.08 to +0.21), 3251 pairs, 2656 trains, 194 weeks
+B  that less different whales 1 to 3 days apart                  +0.11 (+0.04 to +0.19), 3251 pairs, 2656 trains, 194 weeks
+C  A with size, crowd, noise, loudness and purity taken out      +0.06 (+0.02 to +0.11), 3251 pairs, 2656 trains, 194 weeks
+A HELD | B HELD | C HELD
+D  places 30 km apart or more in the same hour, any size         +0.01 (-0.02 to +0.05), 6140 pairs, 4835 trains, 180 weeks
+D HELD
+   for comparison one place, 0.5 to 3.1 h apart, any size        +0.19 (+0.15 to +0.22), 45797 pairs, 11276 trains, 292 weeks
+Without a vote
+  whales of like size (0.04 ms), 0.5 to 3.1 h apart              +0.19 (+0.12 to +0.27), 1428 pairs, 1612 trains, 175 weeks
+  whales that differ by 0.25 ms                                  +0.13 (+0.05 to +0.21), 2143 pairs, 1954 trains, 168 weeks
+  loud trains only                                               +0.16 (+0.06 to +0.26), 1497 pairs, 1352 trains, 147 weeks
+  spacing 2.6 to 3.6 ms only                                     +0.10 (+0.04 to +0.16), 1819 pairs, 1770 trains, 162 weeks
+  different whales 0.5 to 1.6 h apart                            +0.17 (+0.10 to +0.25), 1317 pairs, 1676 trains, 170 weeks
+  different whales 1.6 to 3.1 h apart                            +0.15 (+0.07 to +0.23), 1934 pairs, 2006 trains, 174 weeks
+  different whales 3.1 to 6.1 h apart                            +0.12 (+0.05 to +0.20), 2049 pairs, 1926 trains, 155 weeks
+  different whales 6.1 to 12 h apart                             +0.09 (+0.01 to +0.17), 2796 pairs, 2023 trains, 142 weeks
+  different whales 12 to 24 h apart                              +0.06 (-0.00 to +0.12), 6053 pairs, 2639 trains, 149 weeks
+  different whales 24 to 72 h apart                              +0.03 (-0.01 to +0.07), 20373 pairs, 3675 trains, 183 weeks
+  different whales 72 to 240 h apart                             -0.01 (-0.04 to +0.02), 59945 pairs, 4048 trains, 211 weeks
+  dep02_s1                                                       +0.07 (-0.17 to +0.32), 62 pairs, 66 trains, 11 weeks
+  dep02_s3                                                       +0.26 (+0.07 to +0.48), 155 pairs, 172 trains, 22 weeks
+  dep02_s6                                                       +0.15 (+0.07 to +0.23), 409 pairs, 320 trains, 13 weeks
+  dep02_s9_2                                                     +0.18 (+0.02 to +0.31), 674 pairs, 536 trains, 27 weeks
+  dep03_s1                                                       +0.19 (-0.01 to +0.40), 287 pairs, 239 trains, 18 weeks
+  dep03_s3                                                       +0.32 (+0.09 to +0.47), 216 pairs, 206 trains, 19 weeks
+  dep03_s6                                                       +0.03 (-0.12 to +0.15), 578 pairs, 416 trains, 14 weeks
+  dep03_s9                                                       +0.38 (+0.13 to +0.57), 187 pairs, 177 trains, 21 weeks
+  dep04_s3                                                       +0.01 (-0.12 to +0.17), 415 pairs, 295 trains, 20 weeks
+  dep04_s6                                                       -0.03 (-0.17 to +0.17), 163 pairs, 124 trains, 15 weeks
+  dep04_s9                                                       +0.03 (-0.13 to +0.57), 102 pairs, 99 trains, 11 weeks
+  intervals of whales with spacing 4.4 ms or more: 0.642 s (249 trains), 2.6 to 3.4 ms: 0.501 s (3140)

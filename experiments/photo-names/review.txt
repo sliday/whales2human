@@ -1,0 +1,34 @@
+1. Family of each named whale (Social Unit column), by sheet of the interval table
+A {'5586': 'A', '5712': 'A', '5714': 'A', '6088': 'A'}
+F&U {'5151': 'U', '5560': 'F', '5562': 'U', '5722': 'F', '6058': 'U'}
+J {'5979': 'J', '5981': 'J', '5987': 'J'}
+R {'5731': 'R', '5732': 'R', '5733': 'R', '5759': 'S'}
+2. The planned score and its gates: candidates of the whole sheet, then of the whale's own family only
+as planned, gate 0.4, sheet                    dives 32 right 0.478 shuffled 0.298 p 0.0814 {'refused': 28, 'right': 1, 'wrong': 3}
+as planned, gate 0.4, own family               dives 29 right 0.476 shuffled 0.435 p 0.3509 {'refused': 25, 'wrong': 4}
+gate 0.3, sheet                                dives 44 right 0.539 shuffled 0.272 p 0.0023 {'refused': 36, 'right': 6, 'wrong': 2}
+gate 0.3, own family                           dives 41 right 0.625 shuffled 0.382 p 0.0055 {'refused': 33, 'right': 6, 'wrong': 2}
+gate 0.5, sheet                                dives 21 right 0.547 shuffled 0.348 p 0.0912 {'refused': 20, 'right': 1}
+gate 0.5, own family                           dives 19 right 0.536 shuffled 0.453 p 0.3183 {'refused': 18, 'wrong': 1}
+no gate, sheet                                 dives 56 right 0.421 shuffled 0.281 p 0.0460 {'refused': 43, 'right': 8, 'wrong': 5}
+no gate, own family                            dives 53 right 0.443 shuffled 0.356 p 0.1886 {'refused': 40, 'right': 8, 'wrong': 5}
+3. One sheet left out as test cases
+gate 0.4, without sheet A                      dives 25 right 0.500 shuffled 0.288 p 0.0842 {'refused': 21, 'right': 1, 'wrong': 3}
+gate 0.4, without sheet F&U                    dives 22 right 0.471 shuffled 0.319 p 0.1762 {'refused': 18, 'right': 1, 'wrong': 3}
+gate 0.4, without sheet J                      dives 22 right 0.600 shuffled 0.286 p 0.0165 {'refused': 21, 'right': 1}
+gate 0.4, without sheet R                      dives 27 right 0.368 shuffled 0.293 p 0.2927 {'refused': 24, 'wrong': 3}
+gate 0.3, without sheet A                      dives 35 right 0.623 shuffled 0.271 p 0.0004 {'refused': 27, 'right': 6, 'wrong': 2}
+gate 0.3, without sheet F&U                    dives 30 right 0.625 shuffled 0.298 p 0.0034 {'refused': 24, 'right': 5, 'wrong': 1}
+gate 0.3, without sheet J                      dives 28 right 0.421 shuffled 0.236 p 0.0546 {'refused': 25, 'right': 2, 'wrong': 1}
+gate 0.3, without sheet R                      dives 39 right 0.478 shuffled 0.274 p 0.0194 {'refused': 32, 'right': 5, 'wrong': 2}
+4. How the name is joined to the recording (asked for by @siriusfreak in #2547)
+values of Part that hold an F: {'F': 10145, 'NNF': 2375, 'FCRD': 1815, 'FCLD': 1541, 'SF': 1092, 'ESCF': 487, 'FCF': 477, 'FF': 125, 'SLOWF': 110, 'ESF': 69, 'RSF': 54, 'NNSF': 54}
+named 62, other whale than planned 0, middle error 0.055 | as planned                                     dives 32 right 0.478 shuffled 0.296 p 0.0824 {'refused': 28, 'right': 1, 'wrong': 3}
+named 60, other whale than planned 0, middle error 0.055 | 2015 recorder -178 min                         dives 32 right 0.478 shuffled 0.296 p 0.0788 {'refused': 28, 'right': 1, 'wrong': 3}
+named 63, other whale than planned 0, middle error 0.055 | 2015 recorder -179 min                         dives 32 right 0.478 shuffled 0.297 p 0.0744 {'refused': 28, 'right': 1, 'wrong': 3}
+named 61, other whale than planned 0, middle error 0.055 | 2015 recorder -181 min                         dives 31 right 0.478 shuffled 0.297 p 0.0794 {'refused': 27, 'right': 1, 'wrong': 3}
+named 58, other whale than planned 0, middle error 0.095 | 2015 recorder -182 min                         dives 27 right 0.400 shuffled 0.299 p 0.2404 {'refused': 25, 'right': 1, 'wrong': 1}
+named 54, other whale than planned 0, middle error 0.100 | 2015 recorder -183 min                         dives 22 right 0.389 shuffled 0.249 p 0.1484 {'refused': 16, 'right': 3, 'wrong': 3}
+named 56, other whale than planned 0, middle error 0.047 | photographs of Feb and March 2015 -150 s       dives 27 right 0.579 shuffled 0.325 p 0.0376 {'refused': 26, 'right': 1}
+named 59, other whale than planned 0, middle error 0.100 | photographs of Feb and March 2015 +150 s       dives 26 right 0.300 shuffled 0.233 p 0.2909 {'refused': 24, 'right': 1, 'wrong': 1}
+named 51, other whale than planned 0, middle error 0.051 | only photographs marked exactly F              dives 30 right 0.583 shuffled 0.309 p 0.0192 {'refused': 24, 'right': 1, 'wrong': 5}

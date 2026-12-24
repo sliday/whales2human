@@ -1,0 +1,221 @@
+{
+ "counts": {
+  "development": {
+   "non_wearer_rows": 1507,
+   "outside_gap_range": 12,
+   "shared_click": 65,
+   "near_copy": 2,
+   "clean_openings": 1428,
+   "no_earlier_clean_triple": 118,
+   "no_wearer_start_in_10s": 640,
+   "wearer_click_in_opening": 344,
+   "eligible": 326,
+   "first_forecasts": 229,
+   "no_return_in_5s": 70,
+   "ties": 0,
+   "too_early": 13,
+   "disputed": 1,
+   "scored": 145,
+   "dates": 7,
+   "movable": 131,
+   "scored_per_date": {
+    "sw106a": 5,
+    "sw114b": 4,
+    "sw119a": 3,
+    "sw061b": 90,
+    "sw078a": 13,
+    "sw085a": 23,
+    "sw090a": 7
+   }
+  },
+  "later": {
+   "non_wearer_rows": 381,
+   "outside_gap_range": 4,
+   "shared_click": 23,
+   "near_copy": 0,
+   "clean_openings": 354,
+   "no_earlier_clean_triple": 56,
+   "no_wearer_start_in_10s": 175,
+   "wearer_click_in_opening": 60,
+   "eligible": 63,
+   "first_forecasts": 57,
+   "no_return_in_5s": 12,
+   "ties": 0,
+   "too_early": 2,
+   "disputed": 2,
+   "scored": 41,
+   "dates": 7,
+   "movable": 33,
+   "scored_per_date": {
+    "sw091a": 19,
+    "sw097a": 4,
+    "sw100b": 7,
+    "sw103a": 3,
+    "sw115b": 3,
+    "sw133a": 1,
+    "sw134a": 4
+   }
+  },
+  "source_rows": 3933,
+  "rows_with_broken_gaps": 14
+ },
+ "scores": {
+  "development": {
+   "mse_pace": 0.8557828892963061,
+   "mae_s_pace": 1.2158833369604254,
+   "mse_raw": 0.8137394107815007,
+   "mae_s_raw": 1.1520885187372774,
+   "mse_marginal": 0.8041030075243489,
+   "mae_s_marginal": 1.158092629927314,
+   "mse_full": 0.8131379810082827,
+   "mae_s_full": 1.1601722661010194,
+   "gain": -0.00903497348393357,
+   "gain_share": -0.011236089654421525,
+   "gain_per_date": {
+    "sw106a": 0.011092860388431358,
+    "sw114b": 0.003634215372116995,
+    "sw119a": 0.004477948543723326,
+    "sw061b": -0.0026265612857164296,
+    "sw078a": -0.003043600622664814,
+    "sw085a": -0.0782377123243139,
+    "sw090a": 0.0014580355408884693
+   },
+   "dates_positive": 4,
+   "gain_date_deletion_range": [
+    -0.012389612462661058,
+    0.002498816322796484
+   ],
+   "mse_full_movable": 0.6980486560647586,
+   "mse_full_rotated": 0.7110953967521985,
+   "logloss_conditional": 1.3486064533600788,
+   "logloss_marginal": 1.838315090193099,
+   "logloss_conditional_rowmean": 1.5953016182619622,
+   "logloss_marginal_rowmean": 2.1479247483509165
+  },
+  "later": {
+   "mse_pace": 0.8810178796838478,
+   "mae_s_pace": 1.172637264612493,
+   "mse_raw": 0.8406109986886597,
+   "mae_s_raw": 1.079298003510238,
+   "mse_marginal": 0.8322486194532235,
+   "mae_s_marginal": 1.0659450357187614,
+   "mse_full": 0.832825144456266,
+   "mae_s_full": 1.0669508944542538,
+   "gain": -0.0005765250030426427,
+   "gain_share": -0.0006927317024826213,
+   "gain_per_date": {
+    "sw091a": -0.006187686945423776,
+    "sw097a": 0.004420792039056595,
+    "sw100b": 0.004100259650232601,
+    "sw103a": 0.0012190789455949296,
+    "sw115b": -0.006384085788619954,
+    "sw133a": 0.0022202585066097846,
+    "sw134a": -0.0034242914287486784
+   },
+   "dates_positive": 4,
+   "gain_date_deletion_range": [
+    -0.0014094111767258492,
+    0.00039140179455357597
+   ],
+   "mse_full_movable": 0.6279482463169789,
+   "mse_full_rotated": 0.6354568610976558,
+   "logloss_conditional": 1.1453826631761126,
+   "logloss_marginal": 1.4869851718518914,
+   "logloss_conditional_rowmean": 1.3250015508360482,
+   "logloss_marginal_rowmean": 1.6050801068046823
+  },
+  "slope_full_training": 0.038295726689330796,
+  "largest_development_date": "sw061b",
+  "gain_without_largest_date_development": -0.027595029671019077,
+  "gain_without_largest_date_later": -0.0015598631618266687,
+  "slope_without_largest_date": -0.037905368113347805,
+  "checks": {
+   "development": {
+    "gain >= 2%": false,
+    "below pace": true,
+    "below raw": true,
+    "majority of dates": true,
+    "better than rotations": true,
+    "positive without largest date": false,
+    "lower acoustic log loss": true
+   },
+   "later": {
+    "gain >= 2%": false,
+    "below pace": true,
+    "below raw": true,
+    "majority of dates": true,
+    "better than rotations": true,
+    "positive without largest date": false,
+    "lower acoustic log loss": true
+   }
+  },
+  "sensitivity_not_for_verdict": {
+   "recent window 30 s": {
+    "development": [
+     145,
+     -0.009712773348623192,
+     -0.011884166461004693
+    ],
+    "later": [
+     41,
+     -0.003764763994508226,
+     -0.004400381768507344
+    ],
+    "slope": -0.033498943420748106,
+    "verdict": "fails"
+   },
+   "recent window 60 s": {
+    "development": [
+     145,
+     -0.007979727681304012,
+     -0.010271112634737489
+    ],
+    "later": [
+     41,
+     -0.003527311445494466,
+     -0.00401844895464429
+    ],
+    "slope": -0.03416016759160624,
+    "verdict": "fails"
+   },
+   "any row on another tag disputes": {
+    "development": [
+     137,
+     -0.010052851854927334,
+     -0.007815188961541228
+    ],
+    "later": [
+     29,
+     -0.001100121786637843,
+     -0.0013081676766522566
+    ],
+    "slope": 0.03627201179004778,
+    "verdict": "fails"
+   },
+   "no dispute rule": {
+    "development": [
+     146,
+     -0.009260261279776338,
+     -0.011818097706664935
+    ],
+    "later": [
+     43,
+     -0.0005368637609130214,
+     -0.0006540113087279372
+    ],
+    "slope": 0.03793694630092311,
+    "verdict": "fails"
+   }
+  }
+ },
+ "verdict": "fails the proposed rule",
+ "verdict_reason": "Both panels have adequate support (145 and 41 scored, 7 dates each, 131 and 33 movable). The primary gain is nonpositive in both (-0.009035 = -1.12 % and -0.000577 = -0.07 %) and the full-training slope of conditional surprise is positive (+0.038296, wrong sign). The plan: \"A nonpositive gain or wrong slope on adequate support fails the proposed rule.\"",
+ "linked_used": [],
+ "blocked": null,
+ "saw_published_result": false,
+ "not_done": [
+  "S01 recount",
+  "S01 role concordance",
+  "frozen-prefix and planted tests"
+ ]
+}

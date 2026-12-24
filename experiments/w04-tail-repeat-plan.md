@@ -66,3 +66,11 @@ python3 -I experiments/w04_tail_repeat.py "$D/S01/sperm-whale-dialogues.csv"
 ```
 
 A second script written separately will recompute S, the baseline and the rescore.
+
+## Added 24 December, after the result
+
+Rules of the program that this plan left open ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)). No result changes.
+
+- **Material for the merges:** all calls of two clicks or more with positive gaps on the seven dates, in every tag view, except W04 sevens. The second call starts less than 300 ms after the end of the first.
+- Two natural merges of one date count once if all gaps that both have agree within 2 ms. That leaves 66.
+- The program also names a tag `sw119c` to leave out. The table has no such tag, so nothing is left out.

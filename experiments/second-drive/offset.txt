@@ -1,0 +1,29 @@
+nov26 rows pressure; columns voltage; n=16 each. Offset ticks from predicted start.
+0 support 16 0 0 0 0 maxima 0.39650 0.05656 0.05860 0.05569 0.05550
+listed votes 64 min/median/max (-142, -119.0, 58)
+early shift -114 last 8 own/first 8 8
+1 support 0 16 0 0 0 maxima 0.05577 0.51147 0.05717 0.05497 0.05550
+listed votes 64 min/median/max (-91, -71.0, -45)
+early shift -73 last 8 own/first 8 8
+2 support 0 0 16 0 0 maxima 0.06233 0.05608 0.51150 0.05728 0.06361
+listed votes 64 min/median/max (-138, 49.0, 82)
+early shift -28 last 8 own/first 8 8
+3 support 0 0 0 16 0 maxima 0.05479 0.05748 0.05590 0.60953 0.05988
+listed votes 64 min/median/max (-65, -37.0, 348)
+early shift -42 last 8 own/first 8 8
+4 support 0 0 0 0 16 maxima 0.05635 0.05588 0.06114 0.05383 0.43496
+listed votes 64 min/median/max (-82, -56.0, 96)
+early shift -69 last 8 own/first 8 8
+nov27 rows pressure; columns voltage; n=16 each. Offset ticks from predicted start.
+0 support 0 0 16 0 maxima 0.05961 0.05941 0.46653 0.05531
+listed votes 0 min/median/max NA
+early shift None last 8 own/first abstain abstain
+1 support 0 0 0 16 maxima 0.05703 0.05758 0.06603 0.43994
+listed votes 0 min/median/max NA
+early shift None last 8 own/first abstain abstain
+2 support 0 0 0 0 maxima 0.05781 0.05792 0.05631 0.05578
+listed votes 0 min/median/max NA
+early shift None last 8 own/first abstain abstain
+3 support 0 0 0 0 maxima 0.05656 0.05927 0.06126 0.05745
+listed votes 0 min/median/max NA
+early shift None last 8 own/first abstain abstain

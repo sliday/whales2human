@@ -1,0 +1,10 @@
+241a A marked 10 near Q 7 near Y 2 B near Y 6 / 7 min max first last central pair 372.88 874.08 626.63 372.88 802.81 813.71
+241b A marked 18 near Q 5 near Y 0 B near Y 15 / 15 min max first last central pair 714.46 1410.75 813.38 714.46 1230.44 1232.98
+259b A marked 25 near Q 7 near Y 6 B near Y 19 / 30 min max first last central pair 692.92 1732.42 692.92 1351.21 1520.98 1520.98
+2019 0 crossings 141 eligible 33 issued 6 scored 3 first scored 3 future 1
+2019 -20 crossings 141 eligible 33 issued 6 scored 3 first scored 3 future 1
+2019 20 crossings 141 eligible 33 issued 6 scored 3 first scored 3 future 1
+earlier 0 crossings 129 eligible 68 issued 9 scored 7 first scored 4 future 5
+earlier -20 crossings 129 eligible 68 issued 9 scored 7 first scored 4 future 5
+earlier 20 crossings 129 eligible 68 issued 9 scored 7 first scored 4 future 5
+Exact row and exclusion checks passed. Weighted scores and minima agree within 1e-8 m.

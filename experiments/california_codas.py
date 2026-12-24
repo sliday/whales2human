@@ -6,7 +6,9 @@ Searches the NOAA drifting-buoy files of california-codas-files.csv (S285P, S279
 hang one above the other, so a click has one delay: an elevation, never a bearing.
 
 --search streams each file, checks its MD5, and keeps DATA_DIR/<part>/<encounter>-<name>.npz: clicks, runs, planted codas
-found and missed, and 50 kHz clips around the candidates. No whole recording stays on disk. --test runs the self-tests.
+found and missed, and 50 kHz clips around the candidates. No whole recording stays on disk.
+If a file fails, the search ends with an error, and the review refuses the part until every listed file is there. Search
+again to fill the gaps. --test runs the self-tests.
 Uses the runs and planted codas of array_codas.py and the coda-likeness of california_clans.py. Needs numpy, scipy and the flac command.
 """
 
@@ -14,12 +16,16 @@ import argparse
 import base64
 import csv
 import hashlib
+import http.client
 import multiprocessing
 import subprocess
 import sys
+import tempfile
 import urllib.request
+import zipfile
 from math import gcd
 from pathlib import Path
+from unittest import mock
 
 import numpy as np
 from scipy.signal import find_peaks, resample_poly
@@ -44,6 +50,28 @@ DEEP = 9.1  # plant() delays within 0.567 x 9.1 = 5.2 ms
 def listed():
     with Path(__file__).with_name("california-codas-files.csv").open() as f:
         return list(csv.DictReader(f))
+
+
+def table(out, row):
+    return out / f"{int(row['encounter']):02d}-{row['object'].split('/')[3]}-{row['object'].split('/')[-1][:-5]}.npz"
+
+
+def intact(path, row):
+    """Whether the table of a file is there and was made from the recording in our list."""
+    try:
+        with np.load(path) as z:
+            return str(z["md5"]) == row["md5"]
+    except (OSError, EOFError, KeyError, ValueError, zipfile.BadZipFile):
+        return False
+
+
+def tables(data, part):
+    """The tables of a part in order, only if every listed file has one: a count from some of them is not the result."""
+    rows = [r for r in listed() if r["part"] == part]
+    bad = [r["object"].split("/")[-1] for r in rows if not intact(table(data / part, r), r)]
+    if bad or not rows:
+        raise SystemExit(f"{len(bad)} of {len(rows)} {part} files are missing (first: {(bad or ['no such part'])[0]}); run --search {part} again")
+    return sorted(table(data / part, r) for r in rows)
 
 
 def decode(raw):
@@ -164,17 +192,20 @@ def clip(x, start, end):
 def one_file(job):
     row, out, clans = job
     name = row["object"].split("/")[-1][:-5]
-    kept = out / f"{int(row['encounter']):02d}-{row['object'].split('/')[3]}-{name}.npz"
-    if kept.exists():
+    kept = table(out, row)
+    if intact(kept, row):
         return name, "kept"
-    raw = urllib.request.urlopen(BUCKET + urllib.request.quote(row["object"]), timeout=120).read()
+    try:
+        raw = urllib.request.urlopen(BUCKET + urllib.request.quote(row["object"]), timeout=120).read()
+    except (OSError, http.client.HTTPException) as e:
+        return name, f"FAILED {e!r}"
     if base64.b64encode(hashlib.md5(raw).digest()).decode() != row["md5"]:
-        return name, "MD5 mismatch"
+        return name, "FAILED MD5 mismatch"
     sha = hashlib.sha256(raw).hexdigest()
     try:
         x, rate, level = decode(raw)
     except ValueError as e:
-        return name, str(e)
+        return name, f"FAILED {e}"
     del raw
     c, noise = clicks(x)
     rows = ac.table(c)
@@ -196,6 +227,7 @@ def one_file(job):
         rate=rate,
         level=level,
         sha=sha,
+        md5=row["md5"],
         codas=np.array([q for q, _ in good], float).reshape(-1, 13),
         gaps=np.array([" ".join(f"{1000 * v:.1f}" for v in g) for _, g in good], "U400"),
         kinds=np.array([r[5] for r in rows], "U20"),
@@ -219,6 +251,35 @@ def search(data, part, procs):
     with multiprocessing.get_context("fork").Pool(procs, maxtasksperchild=20) as pool:
         for i, (name, what) in enumerate(pool.imap_unordered(one_file, jobs, chunksize=1)):
             print(i + 1, len(jobs), name, what, flush=True)
+    tables(data, part)
+
+
+def refusal(step, *args):
+    try:
+        step(*args)
+    except SystemExit as e:
+        return str(e.code)
+    raise AssertionError(f"{step.__name__} accepted a partial search")
+
+
+def broken_download_test(codas):
+    """Downloads that fail, no network: a missing folder, then a file that is not the listed one. Then a full folder."""
+    rows = [r for r in listed() if r["part"] == "development"][:2]
+    with tempfile.TemporaryDirectory() as folder:
+        data = Path(folder)
+        fake = {"BUCKET": data.as_uri() + "/source/", "listed": lambda: rows}
+        with mock.patch.dict(globals(), fake), mock.patch.object(cc, "published", lambda _: codas), mock.patch.object(ac, "RHYTHMS", []):
+            assert refusal(search, data, "development", 1).startswith("2 of 2 development files are missing")
+            other = data / "source" / rows[0]["object"]
+            other.parent.mkdir(parents=True)
+            other.write_bytes(b"not the recording")
+            assert refusal(search, data, "development", 1).startswith("2 of 2")
+            for r in rows:
+                np.savez(table(data / "development", r), md5=r["md5"])
+            assert len(tables(data, "development")) == 2
+            search(data, "development", 1)  # every table is there: it ends without an error
+            np.savez(table(data / "development", rows[1]), md5="another recording")
+            assert refusal(tables, data, "development").startswith("1 of 2")
 
 
 def self_test():
@@ -244,6 +305,7 @@ def self_test():
     b = (1.0, 1.5, 4, 3.0, 20.0, "coda", 0, np.array([0.101, 0.199, 0.2]))
     d = (2.0, 2.5, 4, 3.0, 20.0, "coda", 0, np.array([0.11, 0.2, 0.2]))
     assert echoes([a, b, d]) == [False, True, False]
+    broken_download_test(typical)
     print("self-tests passed")
 
 

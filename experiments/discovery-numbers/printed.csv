@@ -1,0 +1,943 @@
+page,line,kind,number
+closing,12,whole,100
+closing,19,fraction,71 / 74
+closing,19,whole,115
+closing,20,fraction,65 / 70
+closing,20,whole,109
+closing,21,fraction,4 / 4
+closing,22,fraction,79 / 84
+closing,23,fraction,268 / 285
+closing,23,whole,354
+closing,24,fraction,10 / 13
+closing,50,fraction,52 / 54
+closing,50,decimal,32.67
+closing,51,fraction,49 / 51
+closing,51,decimal,31.17
+closing,52,fraction,2 / 2
+closing,52,decimal,0.00
+closing,53,fraction,72 / 76
+closing,53,decimal,42.17
+closing,54,fraction,123 / 129
+closing,54,decimal,105.17
+closing,56,percent,86.3%
+closing,56,percent,70.8%
+closing,58,fraction,42/42
+closing,58,decimal,32.00
+closing,58,decimal,0.83
+closing,58,decimal,64.00
+closing,58,decimal,17.00
+closing,68,decimal,0.114
+closing,70,decimal,18.33
+closing,72,decimal,9.00
+closing,72,decimal,1.00
+closing,72,whole,129
+closing-ceiling,12,fraction,109/112
+closing-ceiling,12,decimal,95.83
+closing-ceiling,13,fraction,14/17
+closing-ceiling,13,decimal,9.33
+closing-ceiling,20,whole,100
+closing-ceiling,57,fraction,105/105
+closing-ceiling,57,decimal,89.83
+closing-ceiling,57,decimal,15.17
+closing-ceiling,58,fraction,18/24
+closing-ceiling,58,decimal,15.33
+closing-ceiling,58,decimal,2.67
+closing-ceiling,59,fraction,123/129
+closing-ceiling,59,decimal,105.17
+closing-ceiling,59,decimal,17.83
+closing-ceiling,60,fraction,3/3
+closing-ceiling,60,decimal,0.33
+closing-ceiling,61,fraction,49/51
+closing-ceiling,61,decimal,30.00
+closing-ceiling,61,decimal,19.00
+closing-ceiling,62,fraction,1/1
+closing-ceiling,62,decimal,0.00
+closing-ceiling,62,decimal,1.00
+closing-ceiling,63,fraction,71/75
+closing-ceiling,63,decimal,42.17
+closing-ceiling,63,decimal,28.83
+closing-ceiling,75,decimal,13.17
+closing-ceiling,75,whole,237
+closing-ceiling,76,decimal,4.67
+closing-ceiling,77,fraction,1/2
+closing-ceiling,78,fraction,71/74
+closing-ceiling,90,fraction,46/63
+closing-ceiling,90,fraction,18/22
+closing-ceiling,90,percent,68.5%
+closing-ceiling,90,percent,51.9%
+closing-ceiling,90,decimal,13.33
+closing-ceiling,91,fraction,68/71
+closing-ceiling,91,percent,93.1%
+closing-ceiling,91,percent,59.1%
+closing-ceiling,92,fraction,78/83
+closing-ceiling,98,decimal,5.50
+closing-ceiling,99,fraction,"79/84,"
+closing-ceiling,100,fraction,72/76
+closing-ceiling,106,fraction,0/17
+closing-ceiling,107,fraction,0/3
+closing-ceiling,107,fraction,0/5
+closing-ceiling,118,fraction,0/1
+closing-ceiling,137,whole,"10,000"
+closing-ceiling,140,fraction,222/222
+closing-ceiling,142,percent,95%
+closing-ceiling,142,decimal,0.67
+closing-ceiling,142,decimal,10.33
+closing-ceiling,143,decimal,5.67
+closing-ceiling,144,decimal,3.33
+closing-ceiling,144,decimal,34.00
+closing-ceiling,145,decimal,4.00
+closing-ceiling,145,decimal,9.67
+closing-ceiling,146,decimal,3.67
+closing-ceiling,146,decimal,42.00
+closing-ceiling,149,percent,110%
+closing-clan-ceiling,11,fraction,5/9
+closing-clan-ceiling,11,decimal,1.00
+closing-clan-ceiling,11,whole,129
+closing-clan-ceiling,12,fraction,9/9
+closing-clan-ceiling,12,decimal,9.00
+closing-clan-ceiling,20,decimal,74.00
+closing-clan-ceiling,20,decimal,5.83
+closing-clan-ceiling,21,decimal,17.00
+closing-clan-ceiling,31,whole,100
+closing-clan-ceiling,43,fraction,141/142
+closing-clan-ceiling,43,fraction,75/75
+closing-clan-ceiling,43,decimal,65.00
+closing-clan-ceiling,43,decimal,10.00
+closing-clan-ceiling,43,decimal,0.00
+closing-clan-ceiling,43,whole,152
+closing-clan-ceiling,44,fraction,42/51
+closing-clan-ceiling,44,fraction,8/8
+closing-clan-ceiling,44,decimal,4.83
+closing-clan-ceiling,44,decimal,3.17
+closing-clan-ceiling,44,decimal,4.00
+closing-clan-ceiling,45,fraction,46/51
+closing-clan-ceiling,45,fraction,17/17
+closing-clan-ceiling,45,fraction,0/1
+closing-clan-ceiling,45,decimal,16.00
+closing-clan-ceiling,46,fraction,4/4
+closing-clan-ceiling,46,fraction,0/0
+closing-clan-ceiling,46,fraction,2/2
+closing-clan-ceiling,46,decimal,1.33
+closing-clan-ceiling,46,decimal,0.67
+closing-clan-ceiling,47,fraction,14/15
+closing-clan-ceiling,48,fraction,21/22
+closing-clan-ceiling,48,fraction,3/3
+closing-clan-ceiling,48,decimal,3.00
+closing-clan-ceiling,48,decimal,2.00
+closing-clan-ceiling,52,fraction,123/129
+closing-clan-ceiling,52,decimal,105.17
+closing-clan-ceiling,52,decimal,15.17
+closing-clan-ceiling,52,decimal,2.67
+closing-clan-ceiling,57,fraction,1/1
+closing-clan-ceiling,57,decimal,8.00
+closing-clan-ceiling,58,percent,95%
+closing-clan-ceiling,73,whole,200
+closing-clan-ceiling,74,decimal,0.5
+closing-clan-ceiling,74,decimal,1.83
+closing-clan-ceiling,75,decimal,6.67
+closing-gap-order,7,whole,100
+closing-gap-order,17,decimal,11.96
+closing-gap-order,17,decimal,4.50
+closing-gap-order,17,whole,115
+closing-gap-order,18,decimal,13.85
+closing-gap-order,18,decimal,12.96
+closing-gap-order,18,whole,354
+closing-gap-order,18,whole,159
+closing-gap-order,21,percent,97.28%
+closing-gap-order,21,percent,16.72%
+closing-gap-order,21,percent,100.00%
+closing-gap-order,21,percent,45.61%
+closing-gap-order,21,decimal,4.64
+closing-retagged,3,fraction,49 of 51
+closing-retagged,3,decimal,31.17
+closing-retagged,11,fraction,65 / 70
+closing-retagged,12,fraction,49 / 51
+closing-retagged,12,decimal,31.1667
+closing-retagged,13,decimal,17.8333
+closing-retagged,14,percent,94.41%
+closing-retagged,14,percent,68.23%
+closing-retagged,18,fraction,5/5
+closing-retagged,18,decimal,4.6667
+closing-retagged,18,decimal,0.3333
+closing-retagged,18,decimal,17.5000
+closing-retagged,19,fraction,33/34
+closing-retagged,19,decimal,20.5000
+closing-retagged,19,decimal,12.5000
+closing-retagged,19,decimal,5.3333
+closing-retagged,20,fraction,1/1
+closing-retagged,20,decimal,1.0000
+closing-retagged,21,fraction,3/4
+closing-retagged,21,decimal,1.5000
+closing-retagged,21,decimal,16.3333
+closing-retagged,22,fraction,7/7
+closing-retagged,22,decimal,3.5000
+closing-retagged,22,decimal,14.3333
+closing-retagged,24,decimal,0.0625
+closing-retagged,24,decimal,2.1667
+closing-retagged,24,decimal,41.00
+closing-retagged,30,whole,208
+closing-retagged,30,whole,109
+closing-retagged,34,whole,3228
+closing-retagged,34,whole,471
+closing-retagged,34,whole,1347
+closing-retagged,34,whole,1734
+closing-retagged,55,fraction,65/70
+ending-2005-2012,5,whole,"8,719"
+ending-2005-2012,9,whole,100
+ending-2005-2012,13,fraction,71/74
+ending-2005-2012,13,fraction,52/54
+ending-2005-2012,13,fraction,34/54
+ending-2005-2012,13,decimal,32.67
+ending-2005-2012,13,decimal,7.83
+ending-2005-2012,13,whole,115
+ending-2005-2012,25,percent,100%
+ending-2005-2012,25,percent,95%
+ending-2005-2012,27,fraction,8/8
+ending-2005-2012,27,fraction,3/3
+ending-2005-2012,27,decimal,8.00
+ending-2005-2012,27,decimal,3.00
+ending-2005-2012,27,whole,"4,930"
+ending-2005-2012,27,whole,110
+ending-2005-2012,27,whole,153
+ending-2005-2012,55,fraction,110 / 6
+ending-2005-2012,55,fraction,43 / 5
+ending-2005-2012,55,fraction,153 / 11
+smooth-cut,33,whole,115
+smooth-cut,49,percent,97.28%
+smooth-cut,50,percent,16.72%
+smooth-cut,50,percent,91.67%
+smooth-cut,50,percent,18.73%
+smooth-cut,50,percent,100%
+smooth-cut,73,fraction,2/6
+smooth-cut,73,fraction,5/6
+smooth-cut,94,whole,"24,237"
+smooth-cut,94,whole,354
+smooth-cut,95,whole,159
+smooth-cut,104,percent,17.87%
+smooth-cut,104,percent,45.61%
+smooth-cut,108,percent,0%
+smooth-cut,120,whole,19288
+smooth-cut,120,whole,19343
+smooth-cut,121,whole,20314
+smooth-cut,121,whole,19318
+smooth-cut,121,whole,21910
+smooth-cut,124,percent,91.11%
+smooth-cut,124,percent,83.33%
+smooth-cut,124,decimal,0.61
+smooth-cut,154,whole,20437
+smooth-cut,186,fraction,190441/77040
+smooth-cut,186,fraction,42309/13132
+smooth-cut,186,fraction,55/6
+smooth-cut,187,fraction,77750/27703
+smooth-cut,187,fraction,1105469/281036
+smooth-cut,187,fraction,11/4
+paired-starts,11,decimal,139.0
+paired-starts,11,decimal,254.5
+paired-starts,11,decimal,115.5
+paired-starts,12,decimal,194.6
+paired-starts,12,decimal,271.6
+paired-starts,12,decimal,77.0
+paired-starts,13,fraction,1784/1785
+paired-starts,13,decimal,235.8
+paired-starts,13,decimal,284.5
+paired-starts,13,decimal,48.7
+paired-starts,22,decimal,115.49
+paired-starts,40,whole,320
+paired-starts,40,whole,100
+paired-starts,42,fraction,3 of 4
+paired-starts,42,fraction,0 of 15
+paired-starts,42,decimal,0.98
+paired-starts,42,whole,250
+paired-starts,42,whole,252
+paired-starts,44,fraction,1796/1797
+paired-starts,44,fraction,3 of 8
+paired-starts,44,fraction,3/4
+paired-starts,44,fraction,0/15
+paired-starts,44,fraction,1/1
+paired-starts,44,decimal,250.6
+paired-starts,44,whole,300
+paired-starts,44,whole,240
+paired-starts,48,whole,1753
+paired-starts,49,decimal,0.5
+paired-starts,49,decimal,0.7
+paired-starts,53,fraction,2/3
+paired-starts,53,fraction,0/10
+paired-starts,70,fraction,0 / 1
+paired-starts,74,decimal,131.5
+paired-starts,74,decimal,160.4
+paired-starts,75,fraction,1297/1298
+paired-starts,75,decimal,275.1
+paired-starts,75,decimal,864.2
+paired-starts,91,decimal,254.4916
+paired-starts,119,whole,"3,840"
+paired-starts,119,whole,219
+paired-starts,119,whole,907
+paired-starts,120,whole,867
+paired-starts,120,whole,"1,658"
+paired-starts,121,whole,107
+paired-starts,130,decimal,4.91
+paired-starts,130,decimal,2.77
+paired-starts,130,decimal,5.89
+paired-starts,131,decimal,3.97
+paired-starts,131,decimal,1.05
+paired-starts,131,decimal,4.96
+paired-starts,132,fraction,1/24
+paired-starts,132,decimal,6.46
+paired-starts,132,decimal,11.11
+paired-starts,132,decimal,2.50
+paired-starts,136,fraction,0/1
+paired-starts,142,whole,695
+paired-starts,142,whole,495
+paired-starts,142,whole,225
+paired-starts,142,whole,169
+paired-starts,143,whole,172
+paired-starts,147,decimal,504.1
+paired-starts,147,whole,331
+paired-starts,157,decimal,9.58
+paired-starts,170,decimal,2.96
+paired-starts,170,decimal,3.31
+paired-starts,170,decimal,0.35
+paired-starts,170,decimal,3.32
+paired-starts,170,decimal,7.83
+paired-starts,171,decimal,3.28
+paired-starts,171,decimal,3.38
+paired-starts,171,decimal,0.09
+paired-starts,171,decimal,0.10
+paired-starts,171,decimal,3.283
+paired-starts,171,decimal,3.292
+paired-starts,171,decimal,3.358
+paired-starts,171,decimal,3.417
+paired-starts,179,decimal,0.958
+paired-starts,180,decimal,0.016
+paired-starts,180,decimal,0.900
+paired-starts,180,decimal,1.000
+paired-starts,180,decimal,0.05
+paired-starts,180,decimal,0.75
+paired-starts,181,whole,254
+paired-starts,181,whole,284
+paired-starts,181,whole,105
+paired-starts,181,whole,138
+paired-starts,181,whole,275
+paired-starts,181,whole,864
+paired-starts,183,fraction,2/48
+paired-starts,183,fraction,31/33
+paired-starts,183,decimal,0.042
+paired-starts,195,fraction,0/11
+paired-starts,195,fraction,24/232
+paired-starts,195,fraction,"17/463,"
+paired-starts,195,fraction,5/80
+paired-starts,195,fraction,"4/92,"
+paired-starts,195,fraction,7/121
+paired-starts,195,fraction,3/212
+paired-starts,195,percent,84.3%
+paired-starts,195,decimal,0.0006
+paired-starts,195,decimal,0.41
+paired-starts,195,decimal,0.03
+paired-starts,195,decimal,0.358
+paired-starts-robustness,10,decimal,235.8
+paired-starts-robustness,11,fraction,3/4
+paired-starts-robustness,11,fraction,0/15
+paired-starts-robustness,11,fraction,3/5
+paired-starts-robustness,11,fraction,"0/14,"
+paired-starts-robustness,11,whole,240
+paired-starts-robustness,11,whole,250
+paired-starts-robustness,11,whole,260
+paired-starts-robustness,12,fraction,3/8
+paired-starts-robustness,12,fraction,0/11
+paired-starts-robustness,12,whole,300
+paired-starts-robustness,39,fraction,4/252
+paired-starts-robustness,39,decimal,0.976
+paired-starts-robustness,46,fraction,1/1
+paired-starts-robustness,46,fraction,2/18
+paired-starts-robustness,46,whole,150
+paired-starts-robustness,47,fraction,2/3
+paired-starts-robustness,47,fraction,1/16
+paired-starts-robustness,47,whole,200
+paired-starts-robustness,50,fraction,0/14
+paired-starts-robustness,52,fraction,3/10
+paired-starts-robustness,52,fraction,0/9
+paired-starts-robustness,52,whole,350
+paired-starts-robustness,53,whole,400
+paired-starts-robustness,54,fraction,3/13
+paired-starts-robustness,54,fraction,0/6
+paired-starts-robustness,54,whole,500
+paired-starts-robustness,65,fraction,2/2
+paired-starts-robustness,83,fraction,1796/1797
+paired-starts-robustness,83,decimal,48.7
+paired-starts-robustness,83,decimal,115.5
+paired-starts-robustness,83,decimal,77.0
+paired-starts-robustness,84,decimal,28.9
+fourth-click,3,whole,105
+fourth-click,11,fraction,30 / 63
+fourth-click,11,fraction,18 / 368
+fourth-click,11,decimal,7.67
+fourth-click,12,fraction,7 / 11
+fourth-click,12,fraction,3 / 47
+fourth-click,12,fraction,4 / 8
+fourth-click,12,decimal,1.67
+fourth-click,13,fraction,10 / 22
+fourth-click,13,fraction,7 / 607
+fourth-click,13,fraction,10 / 21
+fourth-click,14,fraction,4 / 11
+fourth-click,14,fraction,6 / 271
+fourth-click,14,fraction,4 / 7
+fourth-click,15,fraction,51 / 107
+fourth-click,15,fraction,"34 / 1,293"
+fourth-click,15,fraction,48 / 99
+fourth-click,16,fraction,9 / 24
+fourth-click,16,fraction,9 / 87
+fourth-click,16,fraction,5 / 19
+fourth-click,17,fraction,0 / 2
+fourth-click,17,fraction,0 / 5
+fourth-click,18,decimal,0.33
+fourth-click,24,decimal,10.33
+fourth-click,24,decimal,0.397
+fourth-click,33,fraction,7/16
+fourth-click,33,fraction,4/70
+fourth-click,33,fraction,4/13
+fourth-click,35,whole,609
+fourth-click,35,whole,607
+fourth-click,37,whole,110
+fourth-click,41,fraction,7/11
+fourth-click,41,fraction,3/4
+fourth-click-birth-robust,12,fraction,38/78
+fourth-click-birth-robust,13,decimal,10.33
+fourth-click-birth-robust,13,decimal,0.354
+fourth-click-birth-robust,14,decimal,0.397
+fourth-click-birth-robust,23,fraction,10/22
+fourth-click-birth-robust,23,fraction,10/21
+fourth-click-birth-robust,30,whole,160
+fourth-click-birth-robust,40,percent,95%
+fourth-click-birth-robust,42,fraction,51/107
+fourth-click-birth-robust,42,fraction,48/99
+fourth-click-birth-robust,42,decimal,12.00
+fourth-click-birth-robust,42,decimal,36.00
+fourth-click-birth-robust,42,decimal,0.364
+fourth-click-birth-robust,42,decimal,11.67
+fourth-click-birth-robust,42,decimal,67.67
+fourth-click-birth-robust,43,fraction,41/85
+fourth-click-birth-robust,43,decimal,27.67
+fourth-click-birth-robust,43,decimal,0.355
+fourth-click-birth-robust,43,decimal,7.83
+fourth-click-birth-robust,43,decimal,57.83
+fourth-click-birth-robust,44,fraction,30/63
+fourth-click-birth-robust,44,decimal,7.67
+fourth-click-birth-robust,44,decimal,22.33
+fourth-click-birth-robust,44,decimal,4.83
+fourth-click-birth-robust,44,decimal,48.67
+fourth-click-birth-robust,45,decimal,1.67
+fourth-click-birth-robust,45,decimal,8.33
+fourth-click-birth-robust,46,fraction,7/11
+fourth-click-birth-robust,46,fraction,4/8
+fourth-click-birth-robust,46,decimal,2.33
+fourth-click-birth-robust,46,decimal,0.292
+fourth-click-birth-robust,46,decimal,0.67
+fourth-click-birth-robust,46,decimal,5.33
+fourth-click-birth-robust,47,fraction,4/11
+fourth-click-birth-robust,47,fraction,4/7
+fourth-click-birth-robust,47,decimal,1.00
+fourth-click-birth-robust,47,decimal,3.00
+fourth-click-birth-robust,47,decimal,0.429
+fourth-click-birth-robust,47,decimal,0.00
+fourth-click-birth-robust,47,decimal,7.00
+fourth-click-birth-robust,48,fraction,9/24
+fourth-click-birth-robust,48,fraction,5/19
+fourth-click-birth-robust,48,decimal,4.00
+fourth-click-birth-robust,48,decimal,0.053
+fourth-click-birth-robust,48,decimal,2.00
+fourth-click-birth-robust,53,decimal,13.50
+fourth-click-birth-robust,70,fraction,7/607
+fourth-click-birth-robust,71,whole,609
+fourth-click-birth-robust,72,decimal,160.0
+fourth-click-birth-robust,73,whole,418
+fourth-click-birth-robust,73,whole,1581
+fourth-click-birth-robust,84,fraction,"51/107,"
+fourth-click-birth-robust,108,decimal,10.3333
+fourth-click-fifth,5,fraction,10 of 15
+fourth-click-fifth,5,fraction,2 of 20
+fourth-click-fifth,5,fraction,10 of 11
+fourth-click-fifth,5,fraction,0 of 11
+fourth-click-fifth,5,whole,130
+fourth-click-fifth,7,fraction,3 of 4
+fourth-click-fifth,7,fraction,1 of 7
+fourth-click-fifth,19,fraction,23 / 35
+fourth-click-fifth,19,fraction,7 / 28
+fourth-click-fifth,19,fraction,13 / 64
+fourth-click-fifth,19,fraction,5 / 302
+fourth-click-fifth,20,fraction,10 / 15
+fourth-click-fifth,20,fraction,2 / 20
+fourth-click-fifth,20,fraction,13 / 154
+fourth-click-fifth,20,fraction,4 / 825
+fourth-click-fifth,21,fraction,10 / 11
+fourth-click-fifth,21,fraction,0 / 11
+fourth-click-fifth,21,fraction,1 / 65
+fourth-click-fifth,21,fraction,6 / 520
+fourth-click-fifth,22,fraction,2 / 3
+fourth-click-fifth,22,fraction,7 / 8
+fourth-click-fifth,22,fraction,4 / 5
+fourth-click-fifth,22,fraction,5 / 12
+fourth-click-fifth,26,percent,95%
+fourth-click-fifth,26,decimal,11.9
+fourth-click-fifth,26,decimal,3.1
+fourth-click-fifth,26,decimal,9.3
+fourth-click-fifth,26,decimal,4.0
+fourth-click-fifth,26,decimal,2.9
+fourth-click-fifth,26,decimal,0.6
+fourth-click-fifth,30,decimal,29.3
+fourth-click-fifth,31,fraction,3 / 4
+fourth-click-fifth,31,fraction,1 / 7
+fourth-click-fifth,31,decimal,4.1
+fourth-click-fifth,33,decimal,12.6
+fourth-click-fifth,33,decimal,1.6
+fourth-click-fifth,35,fraction,3/4
+fourth-click-fifth,35,fraction,1/7
+fourth-click-fifth,39,fraction,0 / 6
+fourth-click-fifth,39,decimal,.015
+fourth-click-fifth,40,fraction,3 / 6
+fourth-click-fifth,40,decimal,.22
+fourth-click-fifth,41,decimal,.09
+fourth-click-fifth,43,fraction,6/10
+fourth-click-fifth,43,fraction,"2/14,"
+fourth-click-fifth,43,decimal,5.8
+fourth-click-fifth,43,decimal,1.3
+fourth-click-fifth,51,decimal,73.9
+fourth-click-fifth,51,decimal,3.5
+fourth-click-fifth,51,decimal,10.6
+fourth-click-fifth,51,whole,110
+fourth-click-fifth,51,whole,150
+fourth-click-fifth,52,decimal,36.6
+fourth-click-fifth,52,decimal,17.7
+fourth-click-fifth,52,whole,116
+fourth-click-fifth,52,whole,126
+fourth-click-fifth,52,whole,100
+fourth-click-fifth,53,fraction,27 of 66
+fourth-click-fifth,53,fraction,10 of 12
+fourth-click-fifth,53,fraction,23 of 30
+fourth-click-fifth,57,whole,825
+fourth-click-fifth,57,whole,154
+fourth-click-fifth,58,decimal,.036
+fourth-click-fifth,58,decimal,.109
+fourth-click-fifth,58,decimal,.012
+fourth-click-fifth,58,decimal,1.17
+fourth-click-idcall,3,decimal,0.333
+fourth-click-idcall,9,whole,"1,551"
+fourth-click-idcall,9,whole,"1,542"
+fourth-click-idcall,9,whole,253
+fourth-click-idcall,13,fraction,3 / 9
+fourth-click-idcall,13,decimal,0.3333
+fourth-click-idcall,13,decimal,2.6667
+fourth-click-idcall,14,fraction,3 / 10
+fourth-click-idcall,15,fraction,8 / 253
+fourth-click-idcall,19,decimal,1.0000
+fourth-click-idcall,19,decimal,1.6667
+fourth-click-idcall,22,decimal,0.6667
+fourth-click-idcall,22,decimal,2.0000
+fourth-click-idcall,24,decimal,1.00
+fourth-click-idcall,24,decimal,4.00
+fourth-click-idcall,28,whole,19785
+fourth-click-idcall,47,fraction,3/9
+fourth-click-idcall,47,fraction,"1/3,"
+fourth-click-idcall,59,decimal,0.1
+fourth-click-idcall,63,whole,18729
+fourth-click-idcall,63,whole,19810347
+fourth-click-idcall,63,whole,354
+fourth-click-idcall,64,whole,19464
+fourth-click-idcall,64,whole,19900339
+fourth-click-idcall,64,whole,894
+fourth-click-idcall,65,whole,19793
+fourth-click-idcall,65,whole,19900668
+fourth-click-idcall,65,whole,1300
+fourth-click-idcall,67,whole,19900686
+fourth-click-idcall,67,whole,1318
+fourth-click-idcall,69,fraction,1/3
+fourth-click-new-encounters,13,fraction,7 of 19
+fourth-click-new-encounters,13,fraction,7/19
+fourth-click-new-encounters,13,decimal,0.33
+fourth-click-new-encounters,18,decimal,6.67
+fourth-click-new-encounters,19,decimal,4.67
+fourth-click-new-encounters,22,fraction,1/3
+fourth-click-new-encounters,22,percent,95%
+fourth-click-new-encounters,22,decimal,2.67
+fourth-click-new-encounters,22,decimal,11.00
+fourth-click-new-encounters,22,whole,"10,000"
+fourth-click-new-encounters,22,whole,20261220
+fourth-click-new-encounters,24,fraction,8/24
+fourth-click-new-encounters,24,decimal,1.40
+fourth-click-new-encounters,26,fraction,11/712
+fourth-click-new-encounters,30,fraction,4 / 11
+fourth-click-new-encounters,30,fraction,8 / 253
+fourth-click-new-encounters,30,fraction,4 / 10
+fourth-click-new-encounters,31,fraction,4 / 13
+fourth-click-new-encounters,31,fraction,3 / 459
+fourth-click-new-encounters,31,fraction,3 / 9
+fourth-click-new-encounters,32,fraction,3 / 11
+fourth-click-new-encounters,32,fraction,5 / 411
+fourth-click-new-encounters,33,fraction,4 / 6
+fourth-click-new-encounters,33,fraction,0 / 23
+fourth-click-new-encounters,33,fraction,3 / 5
+fourth-click-new-encounters,34,fraction,1 / 4
+fourth-click-new-encounters,34,fraction,4 / 33
+fourth-click-new-encounters,35,fraction,0 / 1
+fourth-click-new-encounters,36,fraction,8 / 24
+fourth-click-new-encounters,36,fraction,11 / 712
+fourth-click-new-encounters,36,fraction,7 / 19
+fourth-click-new-encounters,44,fraction,0 / 7
+fourth-click-new-encounters,44,fraction,0 / 4
+fourth-click-new-encounters,48,decimal,4.0
+fourth-click-new-encounters,54,whole,"18,063"
+fourth-click-new-encounters,55,whole,"8,625"
+fourth-click-new-encounters,57,whole,"9,438"
+fourth-click-new-encounters,60,whole,"9,424"
+fourth-click-new-encounters,61,whole,"8,688"
+fourth-click-new-encounters,62,whole,712
+fourth-click-new-encounters,76,fraction,1 / 2
+fourth-click-new-encounters,77,fraction,2 / 3
+fourth-click-new-encounters,79,fraction,0 / 2
+fourth-click-new-encounters,89,fraction,0/1
+fourth-click-new-encounters,89,fraction,0/2
+fourth-click-new-encounters,90,decimal,0.30
+fourth-click-new-encounters,90,decimal,0.333
+fourth-click-new-encounters,91,decimal,0.231
+fourth-click-new-encounters,98,fraction,4/10
+fourth-click-new-encounters,98,fraction,3/9
+fourth-click-new-encounters,98,fraction,0/4
+fourth-click-new-encounters,98,fraction,0/7
+fourth-click-new-encounters,98,whole,81032
+fourth-click-new-encounters,98,whole,90009
+fourth-click-new-encounters,98,whole,90033
+fourth-click-new-encounters,98,whole,90040
+fourth-click-new-encounters,99,whole,116
+fourth-click-new-encounters,109,percent,28.7%
+fourth-click-new-encounters,109,percent,1.2%
+fourth-click-new-encounters,114,fraction,4/11
+fourth-click-new-encounters,114,fraction,6/271
+fourth-click-new-encounters,114,fraction,4/7
+fourth-click-new-encounters,114,decimal,1.00
+fourth-click-new-encounters,116,fraction,"4/11,"
+fourth-click-new-encounters,116,fraction,"6/271,"
+fourth-click-new-encounters,118,fraction,"1/3,"
+fourth-click-new-encounters,129,fraction,0 / 0
+fourth-click-new-encounters,153,fraction,1/19
+fourth-click-new-encounters,167,whole,136
+fourth-click-new-encounters,178,decimal,0.84
+fourth-click-tail-opening,5,decimal,.768
+fourth-click-tail-opening,5,decimal,.654
+fourth-click-tail-opening,5,decimal,.5
+fourth-click-tail-opening,9,decimal,.082
+fourth-click-tail-opening,9,decimal,.101
+fourth-click-tail-opening,18,decimal,.084
+fourth-click-tail-opening,18,decimal,.092
+fourth-click-tail-opening,18,decimal,.470
+fourth-click-tail-opening,18,decimal,.484
+fourth-click-tail-opening,19,percent,1%
+fourth-click-tail-opening,19,percent,5%
+fourth-click-tail-opening,19,decimal,.100
+fourth-click-tail-opening,19,decimal,.109
+fourth-click-tail-opening,19,decimal,.136
+fourth-click-tail-opening,19,decimal,.093
+fourth-click-tail-opening,19,decimal,.173
+fourth-click-tail-opening,20,decimal,.125
+fourth-click-tail-opening,20,decimal,.147
+fourth-click-tail-opening,20,decimal,.252
+fourth-click-tail-opening,20,decimal,.096
+fourth-click-tail-opening,20,decimal,.137
+fourth-click-tail-opening,20,decimal,.311
+fourth-click-tail-opening,21,decimal,.410
+fourth-click-tail-opening,21,decimal,.437
+fourth-click-tail-opening,21,decimal,.501
+fourth-click-tail-opening,21,decimal,.362
+fourth-click-tail-opening,21,decimal,.395
+fourth-click-tail-opening,21,decimal,.510
+fourth-click-tail-opening,22,decimal,.675
+fourth-click-tail-opening,22,decimal,.844
+fourth-click-tail-opening,22,decimal,.198
+fourth-click-tail-opening,22,decimal,.108
+fourth-click-tail-opening,22,decimal,.336
+fourth-click-tail-opening,23,decimal,1.25
+fourth-click-tail-opening,27,percent,95%
+fourth-click-tail-opening,29,fraction,"4,990 of 5,000"
+fourth-click-tail-opening,29,decimal,.129
+fourth-click-tail-opening,33,percent,10%
+fourth-click-tail-opening,33,decimal,.564
+fourth-click-tail-opening,33,decimal,.748
+fourth-click-tail-opening,33,decimal,.081
+fourth-click-tail-opening,33,decimal,.091
+fourth-click-tail-opening,33,whole,126
+fourth-click-tail-opening,33,whole,103
+fourth-click-tail-opening,34,decimal,.416
+fourth-click-tail-opening,34,decimal,.110
+fourth-click-tail-opening,35,fraction,11 of 18
+fourth-click-tail-opening,35,fraction,1 of 29
+fourth-click-tail-opening,35,fraction,3 of 30
+fourth-click-tail-opening,35,fraction,49 of 66
+fourth-click-tail-opening,40,fraction,9/24
+fourth-click-tail-opening,40,fraction,9/87
+fourth-click-tail-opening,42,decimal,.394
+fourth-click-tail-opening,48,fraction,12/35
+fourth-click-tail-opening,48,fraction,17/983
+fourth-click-tail-opening,52,decimal,4.0
+fourth-click-tail-transfer,5,decimal,.080
+fourth-click-tail-transfer,5,decimal,.057
+fourth-click-tail-transfer,13,percent,1%
+fourth-click-tail-transfer,15,decimal,.094
+fourth-click-tail-transfer,15,decimal,.340
+fourth-click-tail-transfer,15,decimal,.514
+fourth-click-tail-transfer,15,decimal,.316
+fourth-click-tail-transfer,15,decimal,.587
+fourth-click-tail-transfer,15,decimal,.122
+fourth-click-tail-transfer,15,decimal,.354
+fourth-click-tail-transfer,16,decimal,.304
+fourth-click-tail-transfer,16,decimal,.299
+fourth-click-tail-transfer,16,decimal,.130
+fourth-click-tail-transfer,16,decimal,.364
+fourth-click-tail-transfer,18,whole,"2,000"
+fourth-click-tail-transfer,20,fraction,6 of 66
+fourth-click-tail-transfer,20,fraction,25 of 70
+fourth-click-tail-transfer,20,decimal,1.25
+fourth-click-tail-transfer,24,decimal,.156
+fourth-click-tail-transfer,24,whole,19810347
+fourth-click-tail-transfer,24,whole,126
+fourth-click-tail-transfer,24,whole,138
+fourth-click-tail-transfer,24,whole,227
+fourth-click-tail-transfer,25,decimal,.082
+fourth-click-tail-transfer,25,whole,19900339
+fourth-click-tail-transfer,25,whole,102
+fourth-click-tail-transfer,25,whole,149
+fourth-click-tail-transfer,26,decimal,.075
+fourth-click-tail-transfer,26,whole,19900668
+fourth-click-tail-transfer,26,whole,117
+fourth-click-tail-transfer,26,whole,154
+fourth-click-tail-transfer,27,decimal,.078
+fourth-click-tail-transfer,27,whole,19900686
+fourth-click-tail-transfer,27,whole,104
+fourth-click-tail-transfer,28,decimal,.215
+fourth-click-tail-transfer,28,whole,3841
+fourth-click-tail-transfer,28,whole,219
+fourth-click-tail-transfer,29,decimal,.170
+fourth-click-tail-transfer,29,whole,1314
+fourth-click-tail-transfer,29,whole,152
+fourth-click-tail-transfer,29,whole,176
+fourth-click-tail-transfer,29,whole,276
+fourth-click-tail-transfer,30,whole,1609
+fourth-click-tail-transfer,30,whole,108
+fourth-click-tail-transfer,30,whole,122
+fourth-click-tail-transfer,30,whole,121
+fourth-click-tail-transfer,31,decimal,.036
+fourth-click-tail-transfer,31,whole,1610
+fourth-click-tail-transfer,31,whole,106
+fourth-click-tail-transfer,31,whole,132
+fourth-click-tail-transfer,32,decimal,.106
+fourth-click-tail-transfer,32,whole,20180873
+fourth-click-tail-transfer,32,whole,103
+fourth-click-tail-transfer,33,decimal,.062
+fourth-click-tail-transfer,33,whole,20180921
+fourth-click-tail-transfer,34,decimal,.045
+fourth-click-tail-transfer,34,whole,20181060
+fourth-click-tail-transfer,34,whole,105
+fourth-click-tail-transfer,34,whole,157
+fourth-click-tail-transfer,35,decimal,.153
+fourth-click-tail-transfer,35,whole,20181071
+fourth-click-tail-transfer,35,whole,161
+fourth-click-tail-transfer,35,whole,191
+fourth-click-tail-transfer,35,whole,237
+fourth-click-tail-transfer,41,percent,24%
+fourth-click-tail-transfer,41,percent,12%
+fourth-click-tail-transfer,41,decimal,.093
+fourth-click-tail-transfer,41,decimal,.100
+fourth-click-tail-transfer,41,whole,244
+fourth-click-tail-transfer,41,whole,542
+fourth-click-tail-transfer,47,decimal,.06
+fourth-click-tail-transfer,47,decimal,.37
+fourth-click-tail-transfer,47,decimal,.87
+fourth-click-tail-transfer,47,whole,1535
+fourth-click-tail-transfer,47,whole,3570
+fourth-click-tail-transfer,47,whole,3649
+fourth-click-tail-transfer,49,fraction,10/21
+fourth-click-tail-transfer,49,fraction,6/21
+fourth-click-tail-transfer,49,fraction,7/19
+fourth-click-tail-transfer,49,fraction,4/7
+fourth-click-tail-transfer,49,decimal,1.67
+fourth-click-tail-transfer,49,decimal,1.00
+fourth-click-tail-transfer,49,decimal,.33
+fourth-click-tail-transfer,53,decimal,.101
+fourth-click-tail-transfer,53,decimal,.228
+fourth-click-tail-transfer,57,fraction,"157 of 2,000"
+fourth-click-tail-transfer,57,fraction,"7 of 2,000"
+fourth-click-tail-transfer,66,fraction,8/24
+fourth-click-tail-transfer,66,fraction,"11/712,"
+fourth-click-tail-transfer,66,fraction,4/11
+fourth-click-tail-transfer,66,fraction,"6/271,"
+fourth-click-tail-transfer,66,fraction,10/22
+fourth-click-tail-transfer,66,fraction,7/607
+fourth-click-tail-transfer,70,decimal,4.0
+fourth-click-tails,19,decimal,.085
+fourth-click-tails,19,decimal,.097
+fourth-click-tails,20,decimal,.225
+fourth-click-tails,20,decimal,.136
+fourth-click-tails,20,decimal,.340
+fourth-click-tails,20,decimal,.175
+fourth-click-tails,21,decimal,.304
+fourth-click-tails,21,decimal,.203
+fourth-click-tails,21,decimal,.468
+fourth-click-tails,21,decimal,.215
+fourth-click-tails,22,decimal,.074
+fourth-click-tails,22,decimal,.111
+fourth-click-tails,22,decimal,.118
+fourth-click-tails,22,decimal,.259
+fourth-click-tails,26,whole,118
+fourth-click-tails,26,whole,145
+fourth-click-tails,26,whole,189
+fourth-click-tails,26,whole,219
+fourth-click-tails,26,whole,113
+fourth-click-tails,26,whole,144
+fourth-click-tails,26,whole,194
+fourth-click-tails,30,fraction,29/62
+fourth-click-tails,30,fraction,25/62
+fourth-click-tails,30,decimal,1.2
+fourth-click-tails,30,decimal,7.67
+fourth-click-tails,30,whole,191
+fourth-click-tails,30,whole,770
+fourth-click-tails,30,whole,1155
+fourth-click-tails,30,whole,1282
+fourth-click-tails,30,whole,169
+fourth-click-tails,30,whole,185
+fourth-click-tails,34,fraction,9 of 30
+fourth-click-tails,34,fraction,4 of 18
+fourth-click-tails,34,fraction,9/62
+fourth-click-tails,34,percent,4%
+fourth-click-tails,34,percent,32%
+fourth-click-tails,34,decimal,1.05
+fourth-click-tails,34,decimal,2.17
+fourth-click-tails,38,fraction,24 of 30
+fourth-click-tails,38,fraction,5 of 66
+fourth-click-tails,38,fraction,22 of 300
+fourth-click-tails,38,fraction,56 of 300
+fourth-click-tails,39,percent,82%
+fourth-click-tails,46,fraction,30/63
+fourth-click-tails,46,fraction,18/368
+fourth-click-tails,46,decimal,7.6667
+fourth-click-tails,46,whole,110
+galapagos-clan-mixture,11,decimal,0.141
+galapagos-clan-mixture,11,decimal,0.113
+galapagos-clan-mixture,11,decimal,0.10
+galapagos-clan-mixture,41,decimal,0.284
+galapagos-clan-mixture,42,decimal,0.249
+galapagos-clan-mixture,43,decimal,0.209
+galapagos-clan-mixture,44,decimal,0.149
+galapagos-clan-mixture,45,decimal,0.090
+galapagos-clan-mixture,46,decimal,0.018
+galapagos-clan-mixture,47,decimal,0.000
+galapagos-clan-mixture,49,decimal,0.14076
+galapagos-clan-mixture,49,decimal,67.73
+galapagos-clan-mixture,50,decimal,0.210
+galapagos-clan-mixture,50,decimal,0.246
+galapagos-clan-mixture,52,decimal,0.14071
+galapagos-clan-mixture,52,decimal,67.68
+galapagos-clan-mixture,53,decimal,0.11334
+galapagos-clan-mixture,58,decimal,0.01
+galapagos-clan-mixture,59,decimal,0.0033
+galapagos-clan-mixture,60,whole,300
+galapagos-clan-mixture,61,percent,95%
+galapagos-clan-mixture,61,decimal,0.083
+galapagos-clan-mixture,61,decimal,0.217
+galapagos-clan-mixture,82,whole,687
+galapagos-clan-mixture,88,decimal,0.144
+galapagos-clan-mixture,89,decimal,0.107
+galapagos-clan-mixture,93,fraction,1 of 6
+galapagos-clan-mixture,93,decimal,0.126
+galapagos-clan-mixture,100,decimal,0.085
+galapagos-clan-mixture,100,decimal,0.110
+galapagos-clan-mixture,103,decimal,0.103
+galapagos-clan-mixture,103,decimal,0.145
+s03-misfit-diagnosis,11,decimal,0.179
+s03-misfit-diagnosis,11,whole,374
+s03-misfit-diagnosis,12,decimal,0.110
+s03-misfit-diagnosis,12,whole,313
+s03-misfit-diagnosis,27,percent,95%
+s03-misfit-diagnosis,37,decimal,4.0
+s03-misfit-diagnosis,37,decimal,4.51
+s03-misfit-diagnosis,37,decimal,134.4
+s03-misfit-diagnosis,37,whole,136
+s03-misfit-diagnosis,38,decimal,4.5
+s03-misfit-diagnosis,38,decimal,4.79
+s03-misfit-diagnosis,38,decimal,120.2
+s03-misfit-diagnosis,38,whole,238
+s03-misfit-diagnosis,39,decimal,5.89
+s03-misfit-diagnosis,39,decimal,96.2
+s03-misfit-diagnosis,47,decimal,0.1408
+s03-misfit-diagnosis,47,decimal,0.087
+s03-misfit-diagnosis,47,decimal,0.220
+s03-misfit-diagnosis,47,decimal,.28
+s03-misfit-diagnosis,47,decimal,.25
+s03-misfit-diagnosis,47,decimal,.21
+s03-misfit-diagnosis,47,whole,687
+s03-misfit-diagnosis,48,decimal,0.1790
+s03-misfit-diagnosis,48,decimal,0.108
+s03-misfit-diagnosis,48,decimal,0.269
+s03-misfit-diagnosis,48,decimal,.55
+s03-misfit-diagnosis,48,decimal,.26
+s03-misfit-diagnosis,49,decimal,0.1103
+s03-misfit-diagnosis,49,decimal,0.060
+s03-misfit-diagnosis,49,decimal,0.206
+s03-misfit-diagnosis,49,decimal,.53
+s03-misfit-diagnosis,49,decimal,.27
+s03-misfit-diagnosis,50,decimal,0.2436
+s03-misfit-diagnosis,50,decimal,0.126
+s03-misfit-diagnosis,50,decimal,0.348
+s03-misfit-diagnosis,50,decimal,.33
+s03-misfit-diagnosis,50,decimal,.22
+s03-misfit-diagnosis,51,decimal,0.1479
+s03-misfit-diagnosis,51,decimal,0.102
+s03-misfit-diagnosis,51,decimal,0.247
+s03-misfit-diagnosis,51,decimal,.81
+s03-misfit-diagnosis,56,decimal,0.244
+s03-misfit-diagnosis,56,decimal,0.148
+s03-misfit-diagnosis,59,decimal,0.141
+watkins-pace,3,percent,4.44%
+watkins-pace,3,percent,5%
+watkins-pace,3,decimal,33.58
+watkins-pace,3,decimal,120.89
+watkins-pace,3,decimal,5.62
+watkins-pace,3,decimal,126.51
+watkins-pace,3,whole,"1,485"
+watkins-pace,9,decimal,1.5
+watkins-pace,11,whole,"1,551"
+watkins-pace,17,percent,95%
+watkins-pace,20,decimal,0.17
+watkins-pace,20,decimal,10.50
+watkins-pace,21,percent,9.93%
+watkins-pace,21,decimal,134.22
+watkins-pace,21,decimal,13.33
+watkins-pace,21,decimal,6.96
+watkins-pace,21,decimal,19.01
+watkins-pace,24,decimal,118.49
+watkins-pace,24,decimal,123.26
+watkins-pace,24,decimal,130.35
+balearic-pace,3,decimal,66.67
+balearic-pace,3,decimal,60.94
+balearic-pace,3,decimal,60.92
+balearic-pace,7,whole,"2,199"
+balearic-pace,9,whole,"1,749"
+balearic-pace,9,whole,136
+balearic-pace,9,whole,"1,613"
+balearic-pace,9,whole,121
+balearic-pace,9,whole,134
+balearic-pace,9,whole,148
+balearic-pace,9,whole,126
+balearic-pace,15,decimal,66.12
+balearic-pace,16,decimal,60.30
+balearic-pace,17,decimal,80.95
+balearic-pace,17,decimal,83.17
+balearic-pace,18,decimal,78.56
+balearic-pace,19,decimal,93.77
+balearic-pace,19,decimal,92.43
+balearic-pace,21,percent,15.83%
+balearic-pace,21,percent,95%
+balearic-pace,21,percent,9.4%
+balearic-pace,21,decimal,12.81
+balearic-pace,21,decimal,47.63
+balearic-pace,21,decimal,21.60
+balearic-pace,21,decimal,120.67
+balearic-pace,21,decimal,67.83
+balearic-pace,21,decimal,66.87
+balearic-pace,21,decimal,94.08

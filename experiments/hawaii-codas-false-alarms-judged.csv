@@ -1,0 +1,141 @@
+number,group,place,unit,start,end,delay_ms,likely,flags,other_species,hidden,judge_1,clicks_1,sure_1,judge_2,clicks_2,sure_2
+1,false alarm check: rule,7,2017-09-30-u1705181r,10009.3767,10009.8892,-6.084,0.72,turning edge,False killer whale / Melon-headed whale + Fraser's dolphin,,C,4,unsure,N,4,unsure
+2,hidden,,2017-11-09-u1705306,4585.5336,4586.5716,-1.518,,,,"6 clicks, 9.6 dB",N,7,unsure,C,6,unsure
+3,false alarm check: rule,11,2017-11-03-u1705264r,4741.5549,4741.8731,7.575,0.74,,False killer whale,,N,4,unsure,N,5,unsure
+4,empty,,2017-09-17-u1706271r,77376.8345,77377.9221,6.764,,,,,N,0,sure,N,2,sure
+5,false alarm check: rule,14,2017-11-17-u1705337r,73028.0836,73029.1710,15.188,0.63,loose,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,14,unsure,N,14,unsure
+6,false alarm check: rule,7,2017-09-29-u1705181r,64622.7145,64623.8581,18.191,0.74,turning,Striped dolphin + Fraser's dolphin,,N,6,unsure,N,6,unsure
+7,empty,,2017-09-18-u1706285r,19504.0666,19504.9427,-4.344,,,,,N,1,sure,N,2,sure
+8,false alarm check: likely endfire,16,2017-11-21-u1705352r,81238.8119,81239.7027,19.092,0.62,endfire,,,N,15,sure,N,15,sure
+9,false alarm check: rule,20,2017-07-11-u170635r,79353.3088,79354.4043,22.878,0.73,,Short-finned pilot whale,,N,6,sure,N,7,sure
+10,hidden,,2017-09-03-u170597r,3325.2098,3326.2478,-7.260,,,,"6 clicks, 21.0 dB",C,6,sure,C,6,unsure
+11,empty,,2017-11-17-u1705337r,69071.0600,69072.0505,4.413,,,,,N,1,sure,N,1,sure
+12,false alarm check: likely endfire,11,2017-11-03-u1705264r,3981.3811,3982.1888,-17.951,0.62,endfire turning,False killer whale,,C,4,unsure,N,4,unsure
+13,false alarm check: rule,27,2017-09-18-u1706285r,17139.0985,17140.0558,18.265,0.88,,False killer whale,,N,5,sure,N,5,sure
+14,empty,,2017-11-09-u1705306r,369.8039,371.2268,2.799,,,,,N,1,sure,N,1,sure
+15,false alarm check: likely endfire,16,2017-11-21-u1705352r,76732.1636,76732.9573,19.088,0.55,endfire,,,N,15,sure,N,15,sure
+16,false alarm check: rule,9,2017-10-10-u1705235r,5745.0676,5746.1863,-18.080,0.80,,Offshore spotted dolphin + Bottlenose dolphin + Rough-toothed dolphin,,N,16,sure,N,16,sure
+17,false alarm check: rule,13,2017-11-08-u1705306r,72939.8761,72940.6665,17.591,0.55,,Rough-toothed dolphin + Risso's dolphin,,N,5,unsure,N,5,unsure
+18,false alarm check: rule,12,2017-11-07-u1705306r,64887.9792,64889.0577,4.953,0.72,,False killer whale,,N,12,unsure,N,12,unsure
+19,false alarm check: rule,14,2017-11-17-u1705337r,69563.9980,69566.3810,12.187,0.81,,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,10,unsure,N,10,sure
+20,false alarm check: rule,20,2017-07-12-u170635r,522.6926,523.1754,23.705,0.70,loose,Melon-headed whale,,N,18,sure,N,16,sure
+21,false alarm check: likely endfire,15,2017-11-20-u1705352r,64413.3476,64414.0581,18.913,0.58,endfire,,,N,6,unsure,N,6,sure
+22,false alarm check: rule,11,2017-11-03-u1705264r,10923.2550,10925.6185,12.556,0.64,,False killer whale,,N,10,unsure,N,10,unsure
+23,empty,,2017-11-30-u1705420r,72063.4241,72064.5156,-0.605,,,,,N,0,sure,N,0,sure
+24,false alarm check: rule,7,2017-09-29-u1705181r,83293.8871,83294.2442,10.029,0.84,loose,False killer whale,,C,5,unsure,N,5,unsure
+25,hidden,,2017-11-25-u1705392r,1052.0154,1053.0534,9.140,,,,"6 clicks, 21.6 dB",C,6,sure,C,6,unsure
+26,empty,,2017-08-27-u170597,84958.6149,84959.2507,3.821,,,,,N,0,sure,N,0,sure
+27,false alarm check: rule,11,2017-11-03-u1705264r,6156.6167,6156.8439,8.669,0.98,,False killer whale,,C,4,unsure,N,4,unsure
+28,false alarm check: rule,25,2017-09-13-u1706271r,68496.4101,68497.6649,4.314,0.61,,False killer whale,,N,5,unsure,N,5,sure
+29,false alarm check: rule,12,2017-11-07-u1705306r,65651.8210,65652.2555,-18.521,0.52,,False killer whale,,N,5,sure,N,5,sure
+30,false alarm check: rule,25,2017-09-13-u1706271r,76792.6098,76792.8700,-27.332,1.00,turning,False killer whale,,N,4,unsure,N,4,unsure
+31,hidden,,2017-07-11-u170635r,84095.2618,84096.5278,18.653,,,,"7 clicks, 10.5 dB",C,7,sure,C,7,unsure
+32,false alarm check: rule,11,2017-11-03-u1705264r,4994.8624,4995.1136,6.789,0.61,,False killer whale,,C,4,unsure,N,4,unsure
+33,false alarm check: rule,12,2017-11-07-u1705306,63439.6669,63440.6235,17.447,0.57,,False killer whale,,N,4,unsure,N,4,unsure
+34,false alarm check: rule,9,2017-10-09-u1705235r,81681.3395,81682.5712,18.312,0.96,loose,Offshore spotted dolphin,,N,12,sure,N,11,sure
+35,hidden,,2017-09-02-u170597,72937.5785,72938.6165,5.233,,,,"6 clicks, 19.8 dB",C,6,sure,C,6,unsure
+36,false alarm check: rule,25,2017-09-13-u1706271r,71931.7539,71931.9928,27.999,0.78,loose,False killer whale,,C,5,unsure,N,5,unsure
+37,false alarm check: rule,25,2017-09-13-u1706271r,78067.5265,78068.7585,27.018,0.52,loose,False killer whale,,N,6,sure,N,7,sure
+38,hidden,,2017-11-09-u1705306r,2353.3490,2354.1150,16.574,,,,"5 clicks, 9.2 dB",U,6,unsure,C,5,unsure
+39,hidden,,2017-09-30-u1705196,13571.4162,13572.1822,2.558,,,,"5 clicks, 13.2 dB",C,5,sure,C,5,unsure
+40,hidden,,2017-08-27-u170597r,79805.6086,79806.3746,-5.781,,,,"5 clicks, 15.6 dB",C,5,sure,C,5,unsure
+41,false alarm check: likely endfire,8,2017-10-01-u1705196r,75084.8065,75085.6841,19.058,0.65,endfire,,,N,12,sure,N,10,sure
+42,false alarm check: rule,9,2017-10-10-u1705235r,5860.1873,5861.6788,-11.135,0.86,turning,Offshore spotted dolphin + Bottlenose dolphin + Rough-toothed dolphin,,N,12,sure,N,13,sure
+43,false alarm check: rule,7,2017-09-30-u1705181r,12775.7059,12776.5986,-5.002,0.75,loose turning,False killer whale,,C,5,unsure,C,5,unsure
+44,false alarm check: likely endfire,14,2017-11-17-u1705337r,77110.6143,77110.9264,19.001,0.54,endfire,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,5,unsure,N,5,sure
+45,false alarm check: rule,27,2017-09-18-u1706285r,17178.7650,17179.0032,12.308,0.76,loose echo,False killer whale,,N,6,sure,N,6,sure
+46,false alarm check: rule,7,2017-09-30-u1705196r,13783.8891,13784.5440,6.775,0.58,,False killer whale,,N,9,sure,N,9,sure
+47,false alarm check: likely endfire,16,2017-11-21-u1705352r,74334.9000,74335.3757,19.066,0.66,endfire,,,N,8,sure,N,8,sure
+48,false alarm check: rule,14,2017-11-17-u1705337r,76527.4771,76528.4448,-10.364,0.77,,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,5,unsure,N,5,unsure
+49,false alarm check: likely endfire,7,2017-09-30-u1705181r,7290.1950,7290.5047,19.035,0.75,endfire,False killer whale / Melon-headed whale + Fraser's dolphin,,N,5,sure,N,5,sure
+50,hidden,,2017-08-12-u1706140r,13062.2281,13063.2661,-1.857,,,,"6 clicks, 18.7 dB",C,6,sure,C,6,unsure
+51,false alarm check: rule,27,2017-09-17-u1706271r,74928.9600,74929.8162,-19.461,0.88,,,,U,6,unsure,N,6,unsure
+52,false alarm check: rule,11,2017-11-03-u1705264r,2957.2267,2958.3910,11.393,0.67,,False killer whale,,N,15,sure,N,14,sure
+53,false alarm check: rule,13,2017-11-08-u1705306r,73310.9806,73311.7515,-15.291,0.97,loose,Rough-toothed dolphin + Risso's dolphin,,N,9,sure,N,8,sure
+54,false alarm check: rule,14,2017-11-17-u1705337r,73317.5051,73317.6787,3.191,0.96,loose,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,7,sure,N,6,sure
+55,false alarm check: rule,27,2017-09-18-u1706285r,16488.6107,16489.1839,20.381,0.76,,False killer whale,,N,10,unsure,N,10,sure
+56,false alarm check: rule,13,2017-11-08-u1705306r,73286.1780,73286.6497,-15.640,0.96,loose,Rough-toothed dolphin + Risso's dolphin,,N,5,sure,N,5,sure
+57,hidden,,2017-09-13-u1706271,84763.5880,84764.5400,-18.138,,,,"7 clicks, 15.2 dB",C,7,sure,C,7,unsure
+58,hidden,,2017-09-01-u170597r,2536.8117,2537.7637,1.382,,,,"7 clicks, 19.7 dB",C,7,sure,C,7,unsure
+59,false alarm check: rule,7,2017-09-30-u1705196r,17595.5556,17596.2544,-12.895,0.66,,False killer whale,,N,8,unsure,N,8,unsure
+60,empty,,2017-09-02-u170597r,79237.7140,79238.1439,-8.253,,,,,N,0,sure,N,0,sure
+61,empty,,2017-11-25-u1705392,2537.8050,2539.1415,-9.846,,,,,N,1,sure,N,0,sure
+62,false alarm check: rule,27,2017-09-18-u1706285r,16258.9024,16259.2302,22.127,0.77,,False killer whale,,C,5,unsure,N,5,unsure
+63,false alarm check: rule,13,2017-11-08-u1705306r,71666.6885,71667.3117,-11.764,0.95,,Rough-toothed dolphin + Risso's dolphin,,N,4,sure,N,4,sure
+64,false alarm check: rule,27,2017-09-18-u1706285r,15426.9284,15428.3008,26.463,0.55,,False killer whale,,N,6,unsure,N,6,unsure
+65,false alarm check: rule,27,2017-09-18-u1706285r,17009.2071,17011.2600,24.858,0.55,loose,False killer whale,,N,20,sure,N,20,sure
+66,false alarm check: likely endfire,14,2017-11-17-u1705337r,77091.7540,77092.5991,19.004,0.54,endfire,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,5,unsure,N,4,sure
+67,false alarm check: rule,9,2017-10-09-u1705235r,84215.5283,84216.2513,18.218,0.59,loose,False killer whale,,C,9,unsure,C,9,unsure
+68,false alarm check: rule,7,2017-09-30-u1705181r,6450.7976,6451.3955,9.410,0.52,loose,False killer whale / Melon-headed whale + Fraser's dolphin,,N,7,unsure,N,7,sure
+69,hidden,,2017-09-13-u1706271r,68297.1982,68297.9212,-14.063,,,,"4 clicks, 10.8 dB",C,4,sure,C,4,unsure
+70,empty,,2017-09-01-u170597,58998.0224,58998.6855,-3.320,,,,,N,1,sure,N,0,sure
+71,false alarm check: rule,12,2017-11-07-u1705306r,61353.1615,61353.5229,2.606,0.89,edge,False killer whale,,C,5,unsure,N,5,unsure
+72,false alarm check: rule,7,2017-09-30-u1705196,17094.3332,17094.8905,-9.496,0.78,,False killer whale,,N,5,unsure,N,4,unsure
+73,false alarm check: rule,13,2017-11-08-u1705306r,73534.7273,73535.0683,-12.278,0.98,,Rough-toothed dolphin + Risso's dolphin,,N,18,sure,N,18,sure
+74,false alarm check: likely endfire,7,2017-09-29-u1705181r,72949.0564,72949.7141,18.977,0.86,endfire turning,,,N,4,sure,N,4,sure
+75,false alarm check: rule,13,2017-11-08-u1705306r,71717.8796,71718.3734,16.274,0.98,loose,Rough-toothed dolphin + Risso's dolphin,,N,5,sure,N,5,sure
+76,empty,,2017-08-31-u170597r,81119.3673,81120.3237,6.212,,,,,N,1,sure,N,1,sure
+77,false alarm check: likely endfire,17,2017-11-23-u1705352r,77121.0425,77121.7724,19.093,0.64,endfire,,,N,8,sure,N,8,sure
+78,false alarm check: rule,11,2017-11-03-u1705264r,1580.2252,1580.5513,-1.238,0.66,loose,False killer whale,,N,7,unsure,N,7,sure
+79,false alarm check: likely endfire,15,2017-11-20-u1705352r,71110.8729,71111.5051,18.905,0.69,endfire,,,N,12,sure,N,10,sure
+80,false alarm check: rule,25,2017-09-13-u1706271r,77870.2846,77871.4986,21.628,0.88,turning,False killer whale,,N,6,unsure,N,6,unsure
+81,hidden,,2017-09-03-u170597r,25409.7832,25410.5492,2.083,,,,"5 clicks, 15.6 dB",C,5,sure,C,5,unsure
+82,false alarm check: likely endfire,7,2017-09-30-u1705181r,701.9751,702.8065,19.044,0.81,endfire,False killer whale,,N,7,sure,N,7,sure
+83,false alarm check: rule,12,2017-11-07-u1705306r,66348.0215,66348.7347,17.148,0.83,loose,False killer whale,,N,4,sure,N,4,sure
+84,empty,,2017-08-31-u170597r,75135.5667,75136.8077,9.505,,,,,N,1,sure,N,1,sure
+85,hidden,,2017-11-21-u1705352r,82301.6378,82302.0298,16.492,,,,"4 clicks, 14.6 dB",C,4,sure,C,4,unsure
+86,false alarm check: rule,27,2017-09-18-u1706285r,17031.2999,17033.0734,23.563,0.79,,False killer whale,,N,18,sure,N,18,sure
+87,empty,,2017-11-09-u1705306,8695.2787,8695.8610,-14.540,,,,,N,1,sure,N,0,sure
+88,empty,,2017-11-22-u1705352r,4278.9712,4280.0505,-7.129,,,,,N,2,sure,N,1,sure
+89,false alarm check: rule,12,2017-11-07-u1705306r,66705.7383,66706.4723,17.517,0.77,,False killer whale,,N,4,unsure,N,4,unsure
+90,false alarm check: likely endfire,17,2017-11-23-u1705392r,80460.0061,80460.2915,19.132,0.71,endfire,,,N,6,unsure,N,6,unsure
+91,false alarm check: rule,9,2017-10-09-u1705235r,81782.0297,81782.3455,-17.721,0.52,,Offshore spotted dolphin,,N,6,sure,N,7,sure
+92,false alarm check: rule,11,2017-11-03-u1705264,5741.3259,5741.8289,-16.788,0.57,,False killer whale,,N,4,unsure,N,4,unsure
+93,hidden,,2017-07-11-u170635r,81990.4110,81991.4490,1.721,,,,"6 clicks, 16.4 dB",C,6,sure,C,6,unsure
+94,empty,,2017-09-13-u1706271,77337.4616,77338.0052,-15.779,,,,,N,0,sure,N,0,sure
+95,empty,,2017-09-26-u1705175r,67413.9468,67414.8811,-15.399,,,,,N,2,sure,N,0,sure
+96,empty,,2017-09-13-u1706271r,75551.3814,75552.8510,2.078,,,,,N,5,sure,N,3,sure
+97,false alarm check: likely endfire,16,2017-11-21-u1705352r,62368.1054,62368.5523,19.117,0.75,endfire,,,N,5,unsure,N,5,unsure
+98,false alarm check: likely endfire,12,2017-11-08-u1705306r,1022.0900,1022.4508,19.101,0.52,endfire,Striped dolphin,,N,15,sure,N,10,sure
+99,hidden,,2017-07-11-u170635r,77067.9611,77068.3531,-3.277,,,,"4 clicks, 21.9 dB",C,4,sure,C,4,unsure
+100,false alarm check: rule,11,2017-11-03-u1705264r,3751.1022,3751.9549,11.315,0.79,,False killer whale,,C,5,unsure,C,5,unsure
+101,false alarm check: rule,11,2017-11-03-u1705264,1884.0329,1884.2900,-7.832,0.92,,False killer whale,,C,4,unsure,N,4,unsure
+102,false alarm check: rule,12,2017-11-07-u1705306r,62382.1825,62382.5892,-11.836,0.70,,False killer whale,,C,6,unsure,N,6,sure
+103,false alarm check: rule,12,2017-11-07-u1705306r,63912.2231,63912.4695,-17.690,0.60,,False killer whale,,C,5,unsure,N,5,unsure
+104,false alarm check: rule,14,2017-11-17-u1705337,75115.8460,75117.0448,-14.040,0.89,turning,False killer whale + Melon-headed whale + Rough-toothed dolphin,,C,5,unsure,N,5,unsure
+105,false alarm check: likely endfire,17,2017-11-23-u1705352r,79155.2260,79156.8977,19.075,0.61,endfire,,,N,15,sure,N,12,sure
+106,empty,,2017-09-13-u1706271r,84043.1071,84044.4436,-21.338,,,,,N,3,sure,N,3,sure
+107,false alarm check: rule,9,2017-10-10-u1705235r,176.2202,177.6021,10.477,0.59,,False killer whale,,N,7,sure,N,7,sure
+108,false alarm check: rule,13,2017-11-08-u1705306r,71707.8541,71708.5235,-17.343,0.97,,Rough-toothed dolphin + Risso's dolphin,,N,6,sure,N,6,sure
+109,false alarm check: rule,16,2017-11-22-u1705352r,9768.2036,9769.9622,18.352,0.62,,Offshore spotted dolphin + Unidentified small dolphin,,N,12,sure,N,11,sure
+110,false alarm check: rule,25,2017-09-13-u1706271r,72314.4845,72315.5226,26.368,0.71,loose,False killer whale,,N,6,unsure,N,6,unsure
+111,false alarm check: rule,14,2017-11-17-u1705337r,72102.5022,72102.9670,17.749,0.79,,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,5,unsure,N,5,unsure
+112,hidden,,2017-09-03-u170597r,5315.1305,5316.0825,8.401,,,,"7 clicks, 13.0 dB",C,7,sure,C,7,unsure
+113,false alarm check: rule,27,2017-09-18-u1706285r,17101.3150,17101.6975,23.978,0.79,loose,False killer whale,,N,8,unsure,N,8,sure
+114,false alarm check: rule,9,2017-10-09-u1705235r,81811.1424,81811.4190,-5.427,0.63,,Offshore spotted dolphin,,N,6,sure,N,6,sure
+115,false alarm check: rule,9,2017-10-10-u1705235r,6025.8901,6026.8174,-16.858,0.98,,Offshore spotted dolphin + Bottlenose dolphin + Rough-toothed dolphin,,N,7,sure,N,7,sure
+116,hidden,,2017-09-02-u170597r,8771.7611,8773.0271,3.852,,,,"7 clicks, 17.3 dB",C,7,sure,C,7,unsure
+117,false alarm check: rule,16,2017-11-22-u1705352r,7404.2689,7404.5069,17.947,0.58,,,,N,6,unsure,N,6,unsure
+118,false alarm check: rule,14,2017-11-17-u1705337r,73208.7899,73209.6232,-5.156,0.55,,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,15,sure,N,14,sure
+119,false alarm check: rule,14,2017-11-17-u1705337r,72495.4652,72496.1430,0.936,0.51,,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,4,sure,N,4,sure
+120,false alarm check: likely endfire,7,2017-09-29-u1705181r,75387.1053,75388.1622,19.036,0.76,endfire,,,N,4,unsure,N,4,unsure
+121,false alarm check: rule,25,2017-09-13-u1706271r,72802.0200,72802.4036,20.861,0.76,turning,False killer whale,,N,4,unsure,N,4,sure
+122,false alarm check: rule,27,2017-09-18-u1706285r,17546.1531,17547.7628,-0.014,0.75,loose,False killer whale,,N,15,sure,N,12,sure
+123,empty,,2017-09-30-u1705181r,8291.7180,8292.4451,15.742,,,,,N,10,unsure,N,9,sure
+124,false alarm check: rule,25,2017-09-13-u1706271r,85522.2548,85522.6526,26.795,0.97,loose,False killer whale,,N,5,sure,N,5,sure
+125,false alarm check: rule,9,2017-10-10-u1705235r,5852.3434,5853.1654,-2.421,0.98,loose turning,Offshore spotted dolphin + Bottlenose dolphin + Rough-toothed dolphin,,N,5,sure,N,5,sure
+126,false alarm check: rule,14,2017-11-17-u1705337,74756.1185,74756.3995,10.687,0.67,,False killer whale + Melon-headed whale + Rough-toothed dolphin,,C,5,unsure,N,5,unsure
+127,false alarm check: rule,9,2017-10-09-u1705235,83853.4743,83855.2601,-7.997,0.76,,False killer whale,,N,8,sure,N,7,sure
+128,false alarm check: rule,7,2017-09-29-u1705181r,79099.4437,79100.1474,3.209,0.55,loose turning,Rough-toothed dolphin,,N,4,unsure,N,4,unsure
+129,hidden,,2017-08-31-u170597r,71983.3667,71984.3187,1.597,,,,"7 clicks, 16.4 dB",C,7,sure,C,7,unsure
+130,false alarm check: rule,7,2017-09-30-u1705196,17029.7704,17030.8906,-13.385,0.58,,False killer whale,,N,8,unsure,N,7,unsure
+131,false alarm check: likely endfire,5,2017-09-26-u1705175,68563.1817,68563.9886,-17.994,0.72,endfire turning,Unidentified dolphin,,N,6,unsure,N,6,unsure
+132,false alarm check: rule,12,2017-11-07-u1705306r,61371.0073,61371.7653,17.080,0.69,,False killer whale,,N,7,unsure,N,8,sure
+133,empty,,2017-11-30-u1705420r,72238.5675,72239.4607,-10.428,,,,,N,3,sure,N,2,sure
+134,false alarm check: rule,12,2017-11-07-u1705306r,65441.2601,65441.7394,10.637,0.66,,False killer whale,,N,8,unsure,N,8,sure
+135,false alarm check: rule,14,2017-11-17-u1705337r,78017.7819,78018.4975,-10.096,0.89,,False killer whale + Melon-headed whale + Rough-toothed dolphin,,N,5,sure,N,5,sure
+136,false alarm check: rule,11,2017-11-03-u1705264r,6065.5603,6065.8719,11.337,0.50,,,,N,5,unsure,N,4,unsure
+137,hidden,,2017-11-03-u1705264r,14529.6115,14530.6495,6.212,,,,"6 clicks, 16.2 dB",C,6,sure,C,6,unsure
+138,false alarm check: rule,13,2017-11-08-u1705306r,71777.7148,71778.1689,-18.242,0.98,loose,Rough-toothed dolphin + Risso's dolphin,,N,8,sure,N,8,sure
+139,false alarm check: likely endfire,17,2017-11-23-u1705392r,80779.6164,80780.2851,19.096,0.71,endfire,,,N,4,unsure,N,4,unsure
+140,empty,,2017-10-09-u1705235r,79604.9394,79606.3033,-0.174,,,,,N,0,sure,N,0,sure

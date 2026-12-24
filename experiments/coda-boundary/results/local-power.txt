@@ -1,0 +1,5 @@
+cases 200 without local history 18 {'development': 153, 'later': 29}
+development cases 153 changes 18
+planted lift 0.0: development pass conditions met 6/200, fail condition met 170/200
+planted lift 0.2: development pass conditions met 25/200, fail condition met 120/200
+planted lift 0.4: development pass conditions met 69/200, fail condition met 53/200

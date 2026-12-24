@@ -1,0 +1,36 @@
+hunts change places only within the same stretch, so slow changes of hunt length stay
+  24 h  -1.42 chance -0.13 effect -1.30 p 0.0105
+  12 h  -1.42 chance -0.27 effect -1.16 p 0.0165
+   6 h  -1.42 chance -0.48 effect -0.94 p 0.0330
+   4 h  -1.42 chance -0.58 effect -0.85 p 0.0530
+   3 h  -1.42 chance -0.66 effect -0.76 p 0.0655
+whole records slid against each other, order of each whale's hunts and rests kept
+  up to 40 min: -1.42, chance -0.23, p 0.0015
+  up to 120 min: -1.42, chance -0.28, p 0.0040
+  up to 360 min: -1.42, chance -0.15, p 0.0065
+ends of the listener's hunt by minutes from the companion's end: seen, expected from its own hunts (dealt 1,999 times), p more
+  listener began 3 to 15 min later (the mirror image is the earlier one)
+    -20 to -15:   4 against   2.1  p 0.147
+    -15 to -10:   5 against   4.4  p 0.460
+    -10 to  -5:   6 against   7.7  p 0.791
+     -5 to  -2:   3 against   6.5  p 0.966
+     -2 to  +0:   8 against   4.9  p 0.126
+     +0 to  +2:   8 against   5.4  p 0.175
+     +2 to  +5:  12 against   9.1  p 0.196
+     +5 to +10:  18 against  16.6  p 0.384
+    +10 to +15:  17 against  17.1  p 0.556
+    +15 to +20:  14 against  16.0  p 0.753
+do hunts under way together have like lengths? correlation over pairs of hunts begun 3 to 15 min apart, each length less its whale's mean
+  r +0.03, chance -0.00, two-sided p 0.7495
+  the same within 12 h: chance +0.02, p 0.4540
+  the same within 6 h: chance +0.07, p 0.6675
+leaving out near ends
+  without hunts ending within 1 min of each other  76 cases   -1.0 min  chance  +0.3  effect  -1.4  p 0.0125
+  without hunts ending within 3 min of each other  64 cases   -0.4 min  chance  +1.0  effect  -1.4  p 0.0070
+  without hunts ending within 5 min of each other  54 cases   +0.3 min  chance  +1.7  effect  -1.4  p 0.0130
+pairs, listener first: {'4400837<4405841': (4, -0.4), '4400837<4405843': (2, -2.3), '4400837<4405963': (3, -1.7), '4405841<4400837': (21, -2.1), '4405841<4405843': (3, -2.1), '4405841<4405963': (6, -0.2), '4405843<4400837': (3, -0.9), '4405843<4405841': (2, -1.3), '4405843<4405963': (1, -0.7), '4405963<4400837': (22, -0.9), '4405963<4405841': (12, -2.0), '4405963<4405843': (4, -1.6)}
+55 of 83 listeners stopped sooner than their other hunts, median -1.3 min; without the five most negative -0.72
+dives with other limits for the youngest hunt
+  at least 3 min old                              94 cases   -1.4 min  chance  +0.0  effect  -1.4  p 0.0035
+  at least 8 min old                              67 cases   -1.1 min  chance  +0.0  effect  -1.1  p 0.0360
+  at least 10 min old                             52 cases   -0.4 min  chance  +0.0  effect  -0.5  p 0.2645

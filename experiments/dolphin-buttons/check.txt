@@ -1,0 +1,10 @@
+trials 1021 pair-days 43
+females 478 days 20 success 301 whistled 120 {'success': 301, 'one press': 82, 'near miss': 54, 'far miss': 41}
+males 543 days 23 success 393 whistled 429 {'near miss': 101, 'success': 393, 'one press': 37, 'far miss': 12}
+Q1 CA blocks 49 usable 26 trials 364 days 17
+Q1 DR blocks 83 usable 25 trials 216 days 15
+Q1 both blocks 132 usable 51 trials 580 days 32
+Q3 CA blocks 47 usable 14 trials 192 days 10
+Q3 DR blocks 83 usable 20 trials 181 days 13
+Q3 both blocks 130 usable 34 trials 373 days 23
+Q2 trials with both neighbours 875

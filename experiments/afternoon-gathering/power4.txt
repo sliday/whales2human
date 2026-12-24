@@ -1,0 +1,4 @@
+trial before the plan        no clock   CLOCK   3.0%   steps 303, days 67, stretches 95
+trial before the plan        2.9 times  CLOCK  42.0%   steps 309, days 71, stretches 101
+tuned to 4 or more adults    no clock   CLOCK   2.3%   steps 177, days 60, stretches 92
+tuned to 4 or more adults    2.9 times  CLOCK  47.3%   steps 187, days 64, stretches 100

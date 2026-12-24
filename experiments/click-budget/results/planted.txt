@@ -1,0 +1,4 @@
+1077 hunts of 100 tags, 77 dates; hunt 36 min, 4239 clicks; spread within a tag: time 16%, count 33%, gap 9.9%
+true slope 0: interval leaves out 0 in 8%, leaves out 1 in 100%, width 0.19
+true slope 0.5: interval leaves out 0 in 100%, leaves out 1 in 100%, width 0.20
+true slope 1: interval leaves out 0 in 100%, leaves out 1 in 6%, width 0.20

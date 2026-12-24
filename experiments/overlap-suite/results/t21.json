@@ -1,0 +1,33 @@
+{
+  "task_id": "T21",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 183,
+  "n_cue1": 46,
+  "n_cue0": 137,
+  "mixed_dates": 4,
+  "dev_base": 1.754689,
+  "dev_cue": 1.613838,
+  "dev_gain": 0.140851,
+  "dev_rel_pct": 8.027,
+  "full_beta": 0.558155,
+  "sign_folds": "6/6",
+  "jk_min": 0.040678,
+  "jk_max": 0.348124,
+  "p_rot": 0.0949,
+  "placebo_gain": 0.2452,
+  "placebo_beta": 1.175066,
+  "later_n": 14,
+  "later_c1": 1,
+  "later_mixed": 1,
+  "later_gain": -0.076473,
+  "gates": {
+    "g1": true,
+    "g2": true,
+    "g3": true,
+    "g4": false,
+    "g5a": false,
+    "g5b": true
+  },
+  "name": "shallow_dz_10s"
+}

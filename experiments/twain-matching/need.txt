@@ -1,0 +1,15 @@
+Share of sessions in which the rule says 'matched' (phases: two halves).
+by lot, 5 to 40 s      12 exchanges  own delay: 0.05  follows, every answer: 0.88  follows, 1 answer in 3: 0.20
+by lot, 5 to 40 s      20 exchanges  own delay: 0.04  follows, every answer: 0.99  follows, 1 answer in 3: 0.27
+by lot, 5 to 40 s      30 exchanges  own delay: 0.03  follows, every answer: 1.00  follows, 1 answer in 3: 0.33
+by lot, 5 to 40 s      40 exchanges  own delay: 0.03  follows, every answer: 1.00  follows, 1 answer in 3: 0.43
+by lot, 5 to 40 s      60 exchanges  own delay: 0.02  follows, every answer: 1.00  follows, 1 answer in 3: 0.62
+by lot, 5 to 40 s     100 exchanges  own delay: 0.02  follows, every answer: 1.00  follows, 1 answer in 3: 0.83
+by lot, 5 to 40 s     150 exchanges  own delay: 0.02  follows, every answer: 1.00  follows, 1 answer in 3: 0.95
+steady, about 10 s     12 exchanges  own delay: 0.04  follows, every answer: 0.29  follows, 1 answer in 3: 0.10
+steady, about 10 s     20 exchanges  own delay: 0.03  follows, every answer: 0.47  follows, 1 answer in 3: 0.10
+steady, about 10 s     30 exchanges  own delay: 0.03  follows, every answer: 0.67  follows, 1 answer in 3: 0.10
+steady, about 10 s     40 exchanges  own delay: 0.03  follows, every answer: 0.78  follows, 1 answer in 3: 0.11
+steady, about 10 s     60 exchanges  own delay: 0.03  follows, every answer: 0.94  follows, 1 answer in 3: 0.14
+steady, about 10 s    100 exchanges  own delay: 0.02  follows, every answer: 0.99  follows, 1 answer in 3: 0.20
+steady, about 10 s    150 exchanges  own delay: 0.02  follows, every answer: 1.00  follows, 1 answer in 3: 0.29

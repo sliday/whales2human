@@ -1,0 +1,29 @@
+A. mornings 30, roosts 6; recordings whose last second is within a minute of the largest departure: 30
+B. departures 24, pairs 63, pairs dropped 4
+   same clock (planned)                   0.55 (-0.24 to 1.33), p 0.0755, likelihood-ratio one-sided p 0.070
+   own window                             1.04 (-0.15 to 2.23), p 0.0229, likelihood-ratio one-sided p 0.016
+   same clock, no weather                 0.07 (-0.36 to 0.50), p 0.3639, likelihood-ratio one-sided p 0.372
+   same clock, ridge 0.0005               0.57 (-0.24 to 1.38), p 0.0755, likelihood-ratio one-sided p 0.067
+   without Bissoe      0.55
+   without Bosvathick  1.02
+   without CR A        0.61
+   without CR2019      0.58
+   without Gweek       0.13
+   without Trevales    0.46
+   leaver rose more in 33 of 63 pairs
+   leavers whose calling FELL over the window: 15 of 24; all mornings read there: 47 of 87
+C. the published link, roost as fixed terms, cloud and rain allowed for
+   slope before LARGEST, largest departure        -17.1 min per unit, se 5.4, partial r -0.57
+   slope before LARGEST, first departure (page)   -12.7 min per unit, se 4.9, partial r -0.50
+   slope before FIRST, first departure            -14.3 min per unit, se 4.3, partial r -0.59
+   mornings where the first departure was not the largest: 11 of 30; the two slopes differ on 11
+D. weather in the chance model
+   stayers first left a middle 8 minutes after the leaver (longest 20); the authors' rain is for the 30 minutes before each morning's OWN departure
+   pairs that differ in rain: 23 of 63; same-clock effect with cloud only 0.41, with rain only 0.28
+E. playbacks, first departure, called mornings less wind-noise mornings (min)
+   raw        -6.57, se 2.54, t -2.58, df 13
+   less cloud -4.98, se 2.35, t -2.12, df 12
+F. size of the window effect (page table, chosen after the score), three ways of naming "the departure"
+   hour to LARGEST against first (page)   measured -8.9 (se 2.6), window alone -4.0 (se 2.7), share 45% +- 32
+   hour to LARGEST against largest        measured -6.5 (se 2.6), window alone -5.2 (se 3.9), share 80% +- 67
+   hour to FIRST against first            measured -9.3 (se 3.2), window alone -3.8 (se 1.0), share 41% +- 16

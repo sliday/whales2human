@@ -1,0 +1,57 @@
+1. Right / counting alone, skill with its 95% interval
+                                                     100 ms, fast opening                units of the pace
+   Dominica                                          91% / 52%, 0.81 (0.75 to 0.87)      58% / 37%, 0.34 (0.27 to 0.41)
+      pieces of 12 clicks or more                    88% / 61%, 0.69 (0.60 to 0.77)      41% / 39%, 0.03 (-0.04 to 0.13)
+      starts of the same buzzes read backwards       32% / 34%, -0.03 (-0.08 to 0.02)    21% / 25%, -0.05 (-0.07 to -0.02)
+   Dominica, the whale clicks on within 1 s (783)    91% / 51%, 0.81 (0.74 to 0.88)      53% / 33%, 0.30 (0.25 to 0.36)
+   Norway                                            66% / 44%, 0.39 (0.26 to 0.52)      58% / 36%, 0.33 (0.25 to 0.43)
+      starts read backwards                          64% / 45%, 0.35 (0.21 to 0.50)      60% / 40%, 0.33 (0.25 to 0.43)
+   Azores, one whale                                 78% / 49%                           62% / 39%
+      starts read backwards                          82% / 51%                           83% / 48%
+   calls of 12 clicks or more                        96% / 64%, 0.88
+   Norway, 100 ms, every forecast counted once: right 80%, starts read backwards 58%
+   Dominica, 100 ms: speaks in 81% of the pieces with a fast opening, right in 70% to 99% in single whales
+   Dominica, the limit of the main form in ms, quartiles: 48 54 69
+2. The rule with its own opening of 30 to 60 ms, Dominica
+   21% of the pieces qualify, right 97%, counting by the 115 calls 29%, counting on the whale's own pieces that qualify 90%, 90% of the forecasts cannot be wrong
+3. Whole buzzes from the first click, nothing cut, Dominica
+   silence follows: fires in 82%, right 87%, median length 154 clicks, a random click would be right in 2%
+   the whale clicks on: fires in 89%, right 84%, median length 162 clicks, a random click would be right in 2%
+4. The last nine gaps, ms: median within a date or whale, geometric mean over these
+   calls of 16 clicks or more, Dominica       41   42   44   48   56   69   89  127  188
+   buzzes, Dominica, silence follows          27   28   31   34   40   50   67   96  149
+   buzzes, Dominica, the whale clicks on      25   27   30   34   41   53   69  102  161
+5. Each of the last four gaps longer than the one before. In random order under 1%
+                                                     all together   average over dates (from 1 call on) or whales (from 5 buzzes on), 95% interval
+   calls of 16 clicks or more, Dominica               86% of 74      85% (75% to 94%), 5 of them from 70% to 100%
+   calls of 16 clicks or more, Pacific                65% of 34      76% (52% to 96%), 10 of them from 0% to 100%
+   buzzes, Dominica, silence follows                  40% of 2836    37% (29% to 45%), 20 of them from 14% to 82%
+   buzzes, Dominica, the whale clicks on              41% of 783     38% (30% to 46%), 20 of them from 15% to 75%
+   buzzes, Norway                                     34% of 1145    30% (23% to 36%), 22 of them from 0% to 58%
+   buzzes, Azores, one whale                          71% of 76    
+   Dominica by date: 2014-04-16 7 of 7, 2015-03-02 38 of 43, 2015-03-19 3 of 4, 2015-03-26 7 of 10, 2015-03-31 9 of 10
+   Pacific by date: 1989-05-02 6 of 13, 2007-03-31 0 of 1, 2007-10-11 1 of 4, 2007-10-15 6 of 7, 2008-09-20 1 of 1, 2008-09-23 3 of 3, 2008-09-24 1 of 1, 2008-09-25 2 of 2, 2013-02-11 1 of 1, 2013-02-12 1 of 1
+   calls of 9 to 15 clicks, Dominica: 9 of 41, and 38 of these have no gap of 100 ms from click nine on
+   the long Dominica calls with a random error on every gap: 2% error 86%, 5% error 82%, 10% error 68%, 15% error 49%, 20% error 36%
+   steps back inside the slowdown: long calls 2% of 201 steps, median 4 gaps | buzzes, Dominica 22% of 12682 steps, median 5 gaps | Norway 20% of 3907 steps, median 4 gaps | Azores 8% of 456 steps, median 7 gaps
+6. Does the slowdown tell that the whale will click on? Dominica, share of pairs of buzzes of one whale in which the one that goes on has the larger value, 50% = no information
+   last gap 55% (50% to 60%) | last gap over the median of the five before it 52% (48% to 57%) | last gap over the fifth last 54% (50% to 58%) | last four gaps growing 51% (48% to 53%)
+   for comparison the pace before the slowdown, median of the gaps 24 to 13 before the end: 34% (29% to 39%)
+7. Counts
+   Dominica: 3686 buzzes, 36 without a pause given, 31 of the others under 60 clicks, 783 go on within 1 s, 2836 used
+   Norway: 1145 of 4143 fast series of 60 clicks or more qualify
+   pace of a Dominica buzz in its middle third, median whale: 17.5 ms
+   Azores with a limit of 0.154 s in place of 0.2785 s: 27 buzzes, 17 of them with the last four gaps growing
+8. What ends a buzz: the cut of the release at the first gap of 0.2785 s, or a pause
+   all 3,619 Dominica buzzes with the end at a pause of 1 s. The release has no clicks after the cut, so this is the least: nobody of the 783 stops within two clicks
+      100 ms: 71% / 40%, 0.513 (0.435 to 0.581) | pieces of 12 clicks or more: 68% / 47%, 0.401 (0.327 to 0.469)
+      units of the pace: 46% / 29%, 0.236 (0.189 to 0.291) | pieces of 12 clicks or more: 33% / 31%, 0.021 (-0.032 to 0.085)
+   other limits, Dominica, end at the cut: 60 ms 65% / 40% | 80 ms 81% / 47% | 100 ms 91% / 52% | 120 ms 96% / 55% | 150 ms 99% / 57% | 200 ms 99% / 59%
+   other limits, the 115 calls: 60 ms 41% / 35%, 0.10 | 80 ms 85% / 50%, 0.70 | 100 ms 96% / 62%, 0.89 | 120 ms 100% / 70%, 1.00 | longest gap inside a call 289 ms
+   the first gap of 100 ms or more in the last 25 clicks: 125 ms at the median. Growth over the last three steps, median: 1.23 1.31 1.50
+   Norway, pieces of 12 clicks or more, counting by all calls | by the calls of that length
+      100 ms: 61% / 49%, 0.250 (0.130 to 0.384) | 61% / 47%, 0.268 (0.152 to 0.397)
+      units of the pace: 45% / 40%, 0.094 (0.012 to 0.193) | 45% / 38%, 0.116 (0.039 to 0.210)
+   Norway with its 22 days as units: 100 ms 69% / 46%, 0.425 (0.302 to 0.555) | units of the pace 59% / 37%, 0.342 (0.257 to 0.438)
+   Norway, skill averaged whale by whale: 100 ms 0.44, units of the pace 0.37 | 100 ms after an opening by the pace of W01: 66% / 44%, 0.382 (0.257 to 0.514)
+   Norway, 4140 series with one audited buzz: the audited end lies within 0.3 s of the cut in 2266, of which 1145 are followed by 1 s of silence, over 0.3 s later in 1873, by 0.8 s at the median of these, and earlier in 1

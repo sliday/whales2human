@@ -1,0 +1,24 @@
+fixed affected 14 {'n': 32, 'implicated': 30, 'min_pairs': 19, 'min_times': 19, 'drops': 15}
+minimizers unique blocks 14 product 1
+subsets unique blocks 0 product 32768
+solutions unique blocks 0 product 32768
+fixed unaffected 159 {'n': 199, 'implicated': 0, 'min_pairs': 0, 'min_times': 0, 'drops': 0}
+minimizers unique blocks 159 product 1
+subsets unique blocks 159 product 1
+solutions unique blocks 159 product 1
+drops by day Counter({'2005-02-03': 9, '2005-01-23': 2, '2005-02-01': 2, '2005-02-02': 2, '2005-01-26': 0, '2005-02-07': 0, '2005-02-17': 0, '2005-02-18': 0, '2005-03-02': 0})
+forced_drop 0 Counter() one timing if retained 0
+optional_drop 30 Counter({'5560': 13, '5561': 12, '5130': 4, '5727': 1}) one timing if retained 30
+kept 0 Counter() one timing if retained 0
+tied affected 16 {'n': 36, 'implicated': 34, 'min_pairs': 14, 'min_times': 14, 'drops': 13}
+minimizers unique blocks 8 product 576
+subsets unique blocks 4 product 8192
+solutions unique blocks 0 product 1658880
+tied unaffected 157 {'n': 195, 'implicated': 0, 'min_pairs': 0, 'min_times': 0, 'drops': 0}
+minimizers unique blocks 112 product 876488338465357824
+subsets unique blocks 157 product 1
+solutions unique blocks 112 product 876488338465357824
+drops by day Counter({'2005-02-03': 8, '2005-02-01': 2, '2005-02-02': 2, '2005-01-23': 1, '2005-01-26': 0, '2005-02-07': 0, '2005-02-17': 0, '2005-02-18': 0, '2005-03-02': 0})
+forced_drop 0 Counter() one timing if retained 0
+optional_drop 26 Counter({'5560': 11, '5561': 10, '5130': 4, '5727': 1}) one timing if retained 21
+kept 8 Counter({'5560': 4, '5561': 4}) one timing if retained 1

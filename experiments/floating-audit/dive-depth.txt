@@ -1,0 +1,52 @@
+$ dive_depth.py D --test --details   (as published)
+  retained                     104
+  G1 pooled LODO MSE gain -74.2202 m^2 -> fail
+  G2 cue coefficient > 0 in 7/7 folds (need 5); mean baseline residual on 7 cue dives +47.68 m -> pass
+  G3 without 2015-03-02 (train and test, refit): gain +1428.0755 m^2 -> pass
+  G4 gain > 0 on 2/3 test dates with cue dives -> pass
+  verdict: inconclusive
+  date bootstrap 95% of (cue - no-cue) residual: -1.57 to +185.58 m (50 draws skipped)
+  PRIMARY verdict: inconclusive
+$ dive_depth_check.py D
+development held-out: n 67, MSE base 24485.847574, cue 24560.067774, gain -74.220200
+later dates (spent secondary): n 37, cue dives 4, MSE base 7593.975336, cue 7254.134871, gain +339.840465
+
+$ dive_depth.py D --test --details   (sensor faults mended (#1927))
+  retained                     105
+  G1 pooled LODO MSE gain +44.2366 m^2 -> pass
+  G2 cue coefficient > 0 in 7/7 folds (need 5); mean baseline residual on 7 cue dives +50.97 m -> pass
+  G3 without 2015-03-02 (train and test, refit): gain +1108.7247 m^2 -> pass
+  G4 gain > 0 on 2/3 test dates with cue dives -> pass
+  verdict: supported
+  date bootstrap 95% of (cue - no-cue) residual: +4.85 to +167.21 m (50 draws skipped)
+  PRIMARY verdict: supported
+$ dive_depth_check.py D
+development held-out: n 68, MSE base 23374.186550, cue 23329.949914, gain +44.236636
+later dates (spent secondary): n 37, cue dives 4, MSE base 7391.328901, cue 7107.308633, gain +284.020268
+
+$ dive_depth.py D --test --details   (where the tag came off (#1953))
+  retained                     92
+  G1 pooled LODO MSE gain -338.4413 m^2 -> fail
+  G2 cue coefficient > 0 in 1/7 folds (need 5); mean baseline residual on 7 cue dives +33.14 m -> fail
+  G3 without 2015-03-02 (train and test, refit): gain +510.0642 m^2 -> pass
+  G4 gain > 0 on 1/3 test dates with cue dives -> fail
+  verdict: refuted
+  date bootstrap 95% of (cue - no-cue) residual: -18.80 to +129.32 m (50 draws skipped)
+  PRIMARY verdict: refuted
+$ dive_depth_check.py D
+development held-out: n 59, MSE base 21345.906178, cue 21684.347456, gain -338.441278
+later dates (spent secondary): n 33, cue dives 3, MSE base 5485.087133, cue 5572.637791, gain -87.550659
+
+$ dive_depth.py D --test --details   (cut and mended)
+  retained                     93
+  G1 pooled LODO MSE gain -296.5526 m^2 -> fail
+  G2 cue coefficient > 0 in 1/7 folds (need 5); mean baseline residual on 7 cue dives +36.30 m -> fail
+  G3 without 2015-03-02 (train and test, refit): gain +293.8742 m^2 -> pass
+  G4 gain > 0 on 1/3 test dates with cue dives -> fail
+  verdict: refuted
+  date bootstrap 95% of (cue - no-cue) residual: -12.10 to +117.30 m (50 draws skipped)
+  PRIMARY verdict: refuted
+$ dive_depth_check.py D
+development held-out: n 60, MSE base 20321.410505, cue 20617.963125, gain -296.552620
+later dates (spent secondary): n 33, cue dives 3, MSE base 5311.235356, cue 5377.901756, gain -66.666399
+

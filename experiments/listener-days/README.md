@@ -92,6 +92,8 @@ The second review found two faults in that addition. The advice paired 10 days w
 - The result does not transfer to males in Norway or the Azores.
 - All dates are spent. Nothing here tests a biological claim.
 
+**If the calls were played, not natural.** [T-2663](../../theories/current/playback-size.md) works out the same kind of numbers for codas played at chosen moments with a noise as control. Nothing was played.
+
 **Next decisive step.** Before accepting a recording, count the calls of other whales that follow 21 s without any coda. Freeze one test of Effort on those calls and reserve one of the two pairs above.
 
 ## Repeat it

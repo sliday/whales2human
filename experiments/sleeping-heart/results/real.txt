@@ -1,0 +1,76 @@
+sw14_114a rest at  6263 s: beat  14.7 a minute, height 0.33 (shuffled 99% 0.09), p 0.002, thirds 15.1 14.7 13.5, coherence with pressure 0.01
+sw15_078b rest at  4506 s: beat  10.8 a minute, height 0.26 (shuffled 99% 0.09), p 0.002, thirds 11.0 5.4 10.7, coherence with pressure 0.08
+sw15_078b rest at  6366 s: beat  10.9 a minute, height 0.23 (shuffled 99% 0.11), p 0.002, thirds 11.5 10.7 10.6, coherence with pressure 0.01
+sw15_078b rest at  8561 s: beat  10.9 a minute, height 0.36 (shuffled 99% 0.13), p 0.002, thirds 11.0 11.1 10.4, coherence with pressure 0.11
+sw15_085a rest at  5839 s: beat  14.1 a minute, height 0.49 (shuffled 99% 0.11), p 0.002, thirds 13.6 14.5 14.6, coherence with pressure 0.05
+sw15_085a rest at  7282 s: beat  13.6 a minute, height 0.55 (shuffled 99% 0.13), p 0.002, thirds 13.3 13.9 13.6, coherence with pressure 0.12
+sw15_085a rest at 15190 s: beat  12.8 a minute, height 0.46 (shuffled 99% 0.14), p 0.002, thirds 11.7 13.6 13.0, coherence with pressure 0.07
+sw15_085a rest at 16251 s: beat  13.0 a minute, height 0.36 (shuffled 99% 0.17), p 0.002, thirds 11.3 14.0 14.3, coherence with pressure 0.02
+sw15_090a rest at 13494 s: beat  14.9 a minute, height 0.44 (shuffled 99% 0.09), p 0.002, thirds 14.1 15.1 15.1, coherence with pressure 0.02
+sw15_090a rest at 15104 s: beat  14.7 a minute, height 0.45 (shuffled 99% 0.14), p 0.002, thirds 14.9 14.6 14.7, coherence with pressure 0.00
+sw15_090a rest at 16542 s: beat  14.3 a minute, height 0.37 (shuffled 99% 0.10), p 0.002, thirds 12.7 15.1 14.5, coherence with pressure 0.09
+sw15_090a rest at 18086 s: beat  14.4 a minute, height 0.45 (shuffled 99% 0.10), p 0.002, thirds 13.9 14.3 14.6, coherence with pressure 0.01
+sw15_090a rest at 19728 s: beat  13.9 a minute, height 0.36 (shuffled 99% 0.11), p 0.002, thirds 13.4 13.8 14.3, coherence with pressure 0.01
+sw15_090b rest at 12053 s: beat  12.4 a minute, height 0.24 (shuffled 99% 0.10), p 0.002, thirds 12.4 13.0 12.2, coherence with pressure 0.01
+sw15_090b rest at 13652 s: beat  11.4 a minute, height 0.22 (shuffled 99% 0.13), p 0.002, thirds 10.4 11.7 11.2, coherence with pressure 0.01
+sw15_090b rest at 15099 s: beat  11.6 a minute, height 0.15 (shuffled 99% 0.10), p 0.002, thirds 6.3 13.1 11.0, coherence with pressure 0.02
+sw15_090b rest at 16636 s: beat  11.3 a minute, height 0.24 (shuffled 99% 0.10), p 0.002, thirds 21.9 5.6 11.3, coherence with pressure 0.04
+sw15_090b rest at 18272 s: beat  12.0 a minute, height 0.42 (shuffled 99% 0.16), p 0.002, thirds 12.7 15.4 11.3, coherence with pressure 0.02
+sw15_100a rest at  4065 s: beat  16.3 a minute, height 0.53 (shuffled 99% 0.10), p 0.002, thirds 16.7 16.3 16.0, coherence with pressure 0.10
+sw15_100a rest at  5741 s: beat  16.0 a minute, height 0.51 (shuffled 99% 0.12), p 0.002, thirds 16.4 16.1 15.8, coherence with pressure 0.28
+sw15_100a rest at 13440 s: beat  16.0 a minute, height 0.43 (shuffled 99% 0.08), p 0.002, thirds 16.5 15.8 15.5, coherence with pressure 0.03
+sw15_100a rest at 15487 s: beat  14.9 a minute, height 0.43 (shuffled 99% 0.09), p 0.002, thirds 15.4 14.5 14.8, coherence with pressure 0.00
+sw15_100a rest at 17188 s: beat  14.5 a minute, height 0.49 (shuffled 99% 0.10), p 0.002, thirds 15.0 14.6 14.2, coherence with pressure 0.03
+sw15_100a rest at 19070 s: beat  15.3 a minute, height 0.51 (shuffled 99% 0.10), p 0.002, thirds 15.7 14.9 15.1, coherence with pressure 0.02
+sw15_100b rest at 10683 s: beat  13.4 a minute, height 0.28 (shuffled 99% 0.09), p 0.002, thirds 13.3 14.0 13.2, coherence with pressure 0.03
+sw15_100b rest at 12748 s: beat  13.0 a minute, height 0.20 (shuffled 99% 0.09), p 0.002, thirds 12.1 13.3 13.1, coherence with pressure 0.01
+sw15_100b rest at 14429 s: beat  13.9 a minute, height 0.17 (shuffled 99% 0.10), p 0.002, thirds 14.1 4.2 12.6, coherence with pressure 0.03
+sw15_100b rest at 16324 s: beat  12.8 a minute, height 0.26 (shuffled 99% 0.09), p 0.002, thirds 14.0 12.4 12.9, coherence with pressure 0.05
+1. a beat in 28 of 28 rests
+2. rate by tag: sw14_114a 14.7 (from 14.7 to 14.7), sw15_078b 10.9 (from 10.8 to 10.9), sw15_085a 13.4 (from 12.8 to 14.1), sw15_090a 14.4 (from 13.9 to 14.9), sw15_090b 11.7 (from 11.3 to 12.4), sw15_100a 15.5 (from 14.5 to 16.3), sw15_100b 13.3 (from 12.8 to 13.9) | tags dealt anew p 0.0001
+3. sw14_114a rest at  6263: a push is like the mean of the others r 0.61, random phases 0.43 (best of 100 0.46)
+3. sw15_078b rest at  4506: a push is like the mean of the others r 0.78, random phases 0.52 (best of 100 0.55)
+3. sw15_078b rest at  6366: a push is like the mean of the others r 0.81, random phases 0.59 (best of 100 0.62)
+3. sw15_078b rest at  8561: a push is like the mean of the others r 0.86, random phases 0.61 (best of 100 0.65)
+3. sw15_085a rest at  5839: a push is like the mean of the others r 0.71, random phases 0.46 (best of 100 0.49)
+3. sw15_085a rest at  7282: a push is like the mean of the others r 0.73, random phases 0.45 (best of 100 0.49)
+3. sw15_085a rest at 15190: a push is like the mean of the others r 0.72, random phases 0.49 (best of 100 0.53)
+3. sw15_085a rest at 16251: a push is like the mean of the others r 0.66, random phases 0.53 (best of 100 0.57)
+3. sw15_090a rest at 13494: a push is like the mean of the others r 0.60, random phases 0.45 (best of 100 0.47)
+3. sw15_090a rest at 15104: a push is like the mean of the others r 0.46, random phases 0.49 (best of 100 0.52)
+3. sw15_090a rest at 16542: a push is like the mean of the others r 0.61, random phases 0.42 (best of 100 0.45)
+3. sw15_090a rest at 18086: a push is like the mean of the others r 0.57, random phases 0.41 (best of 100 0.44)
+3. sw15_090a rest at 19728: a push is like the mean of the others r 0.54, random phases 0.40 (best of 100 0.43)
+3. sw15_090b rest at 12053: a push is like the mean of the others r 0.44, random phases 0.44 (best of 100 0.47)
+3. sw15_090b rest at 13652: a push is like the mean of the others r 0.45, random phases 0.49 (best of 100 0.53)
+3. sw15_090b rest at 15099: a push is like the mean of the others r 0.45, random phases 0.41 (best of 100 0.44)
+3. sw15_090b rest at 16636: a push is like the mean of the others r 0.44, random phases 0.41 (best of 100 0.44)
+3. sw15_090b rest at 18272: a push is like the mean of the others r 0.43, random phases 0.59 (best of 100 0.62)
+3. sw15_100a rest at  4065: a push is like the mean of the others r 0.77, random phases 0.50 (best of 100 0.53)
+3. sw15_100a rest at  5741: a push is like the mean of the others r 0.80, random phases 0.41 (best of 100 0.46)
+3. sw15_100a rest at 13440: a push is like the mean of the others r 0.76, random phases 0.44 (best of 100 0.47)
+3. sw15_100a rest at 15487: a push is like the mean of the others r 0.79, random phases 0.48 (best of 100 0.52)
+3. sw15_100a rest at 17188: a push is like the mean of the others r 0.78, random phases 0.49 (best of 100 0.53)
+3. sw15_100a rest at 19070: a push is like the mean of the others r 0.80, random phases 0.52 (best of 100 0.55)
+3. sw15_100b rest at 10683: a push is like the mean of the others r 0.46, random phases 0.40 (best of 100 0.43)
+3. sw15_100b rest at 12748: a push is like the mean of the others r 0.46, random phases 0.41 (best of 100 0.44)
+3. sw15_100b rest at 14429: a push is like the mean of the others r 0.51, random phases 0.43 (best of 100 0.45)
+3. sw15_100b rest at 16324: a push is like the mean of the others r 0.47, random phases 0.43 (best of 100 0.46)
+3. fixed shape in 24 of 28 rests
+   sw15_078b: mean pushes of two rests alike r 0.93
+   sw15_085a: mean pushes of two rests alike r 0.84
+   sw15_090a: mean pushes of two rests alike r 0.84
+   sw15_090b: mean pushes of two rests alike r 0.74
+   sw15_100a: mean pushes of two rests alike r 0.89
+   sw15_100b: mean pushes of two rests alike r 0.76
+4a. coherence with pressure below .2 in 27 of 28
+4b. sw15_090a and sw15_090b, common rest at 13494 s: 14.9 and 12.4 a minute, together r +0.09, at far lags 95% +0.15
+4b. sw15_090a and sw15_090b, common rest at 15104 s: 14.6 and 11.4 a minute, together r +0.09, at far lags 95% +0.22
+4b. sw15_090a and sw15_090b, common rest at 16542 s: 14.3 and 11.5 a minute, together r +0.10, at far lags 95% +0.15
+4b. sw15_090a and sw15_090b, common rest at 18086 s: 14.4 and 11.3 a minute, together r +0.14, at far lags 95% +0.18
+4b. sw15_090a and sw15_090b, common rest at 19728 s: 13.9 and 12.0 a minute, together r +0.10, at far lags 95% +0.14
+4b. sw15_100a and sw15_100b, common rest at 13440 s: 16.0 and 13.3 a minute, together r +0.03, at far lags 95% +0.07
+4b. sw15_100a and sw15_100b, common rest at 15487 s: 14.9 and 12.9 a minute, together r +0.07, at far lags 95% +0.10
+4b. sw15_100a and sw15_100b, common rest at 17188 s: 14.5 and 13.9 a minute, together r +0.05, at far lags 95% +0.08
+4b. sw15_100a and sw15_100b, common rest at 19070 s: 15.3 and 12.8 a minute, together r +0.03, at far lags 95% +0.09
+5. last third minus first +0.14 a minute, higher in 11 of 27 rests, one-sided p 0.3438 (tags whole)

@@ -1,0 +1,799 @@
+{
+  "generated_at_utc": "2026-12-21T04:25:13Z",
+  "status": "exploratory",
+  "split_protocol": "encounter_and_date_disjoint: train/val=sw140b (2018-05-20), test=sw143a (2018-05-23); sw140a (2018-05-20) reported separately as same-encounter diagnostic",
+  "matching_spec": {
+    "env_rate_hz": 1000.0,
+    "window_s": 3.0,
+    "window_frames": 3000,
+    "click_tol_ms": 15.0,
+    "coda_tol_ms": 45.0,
+    "click_min_sep_ms": 15,
+    "coda_min_sep_ms": 120,
+    "phasehunter_click_thr": 0.45,
+    "phasehunter_coda_thr": 0.5,
+    "phasehunter_coda_presence_thr": 0.5,
+    "bermant_click_thr": 0.65,
+    "bermant_coda_thr": 0.7,
+    "s09_tetra_tol_ms": 2.5
+  },
+  "stage_meta": {
+    "s04_train_files": 12,
+    "s04_train_codas": 464,
+    "s04_val_files": 2,
+    "s04_val_codas": 34,
+    "s04_test_disjoint_files": 9,
+    "s04_test_disjoint_codas": 172,
+    "s04_diagnostic_same_encounter_files": 4,
+    "s04_diagnostic_same_encounter_codas": 88,
+    "s07_real_test_windows": 46,
+    "mbari_real_noise_windows": 80,
+    "ooi_real_ping_windows": 60
+  },
+  "safetensors_weights": {
+    "seed42": {
+      "filename": "model_seed42.safetensors",
+      "sha256": "59e4875aad491941d81a142dbe3201a6bd55fd40c5017f24ab96c247c9bb5651",
+      "size_bytes": 10685364,
+      "max_abs_diff_vs_pt": 0.0,
+      "hf_url": "https://huggingface.co/crimeacs/PhaseHunter-Coda/blob/main/model_seed42.safetensors"
+    },
+    "seed137": {
+      "filename": "model_seed137.safetensors",
+      "sha256": "3613f3089eecbc678723a201add4bb26af315ddc4d266d4af8c486e3ecdd6208",
+      "size_bytes": 10685372,
+      "max_abs_diff_vs_pt": 0.0,
+      "hf_url": "https://huggingface.co/crimeacs/PhaseHunter-Coda/blob/main/model_seed137.safetensors"
+    },
+    "seed2026": {
+      "filename": "model_seed2026.safetensors",
+      "sha256": "860beeb481f544dfdc2661b77c857bb08c1512ff6da57b6238f6b3a8569ccc1f",
+      "size_bytes": 10685372,
+      "max_abs_diff_vs_pt": 0.0,
+      "hf_url": "https://huggingface.co/crimeacs/PhaseHunter-Coda/blob/main/model_seed2026.safetensors"
+    }
+  },
+  "phasehunter_seeds": [
+    {
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 1252,
+        "click_fp": 56,
+        "click_fn": 51,
+        "click_f1": 0.959,
+        "start_tp": 185,
+        "start_fp": 46,
+        "start_fn": 54,
+        "coda_start_f1": 0.7872,
+        "coda_start_mae_ms": 0.55,
+        "coda_all_clicks_capture": 0.9724,
+        "coda_ge80_capture": 0.9862,
+        "pos_bias_spread_ms": 0.43,
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 1.0,
+            "coda_start_f1": 1.0
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.9537,
+            "coda_start_f1": 0.7917
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.9628,
+            "coda_start_f1": 0.9333
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.9863,
+            "coda_start_f1": 0.7778
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 0.9732,
+            "coda_start_f1": 0.9048
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 0.9895,
+            "coda_start_f1": 0.9474
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.9234,
+            "coda_start_f1": 0.7248
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.9903,
+            "coda_start_f1": 0.7059
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.625
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 694,
+        "click_fp": 36,
+        "click_fn": 38,
+        "click_f1": 0.9494,
+        "start_tp": 87,
+        "start_fp": 10,
+        "start_fn": 47,
+        "coda_start_f1": 0.7532,
+        "coda_start_mae_ms": 0.46,
+        "coda_all_clicks_capture": 0.8846,
+        "coda_ge80_capture": 0.9538,
+        "pos_bias_spread_ms": 1.05,
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.9174,
+            "coda_start_f1": 0.7111
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.9429,
+            "coda_start_f1": 0.8621
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.9605,
+            "coda_start_f1": 0.7126
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.9804,
+            "coda_start_f1": 0.7317
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.7639,
+        "coda_start_f1": 0.0
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 1.0,
+        "overall_rejection": 1.0
+      },
+      "s09_physical": {
+        "total_a_clicks": 297,
+        "matched_top_a": 237,
+        "tetra_coherence_frac": 0.798,
+        "median_abs_dt_ms": 0.124
+      },
+      "seed": 42,
+      "weights_file": "model_seed42.safetensors"
+    },
+    {
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 1238,
+        "click_fp": 14,
+        "click_fn": 65,
+        "click_f1": 0.9691,
+        "start_tp": 177,
+        "start_fp": 33,
+        "start_fn": 62,
+        "coda_start_f1": 0.7884,
+        "coda_start_mae_ms": 0.69,
+        "coda_all_clicks_capture": 0.9355,
+        "coda_ge80_capture": 0.9447,
+        "pos_bias_spread_ms": 0.41,
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 1.0,
+            "coda_start_f1": 1.0
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.9763,
+            "coda_start_f1": 0.8
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.9862,
+            "coda_start_f1": 0.8276
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.9863,
+            "coda_start_f1": 0.8889
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.8571
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 1.0,
+            "coda_start_f1": 1.0
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.9303,
+            "coda_start_f1": 0.7534
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.9883,
+            "coda_start_f1": 0.6804
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.8889
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 671,
+        "click_fp": 5,
+        "click_fn": 61,
+        "click_f1": 0.9531,
+        "start_tp": 89,
+        "start_fp": 16,
+        "start_fn": 45,
+        "coda_start_f1": 0.7448,
+        "coda_start_mae_ms": 0.49,
+        "coda_all_clicks_capture": 0.8846,
+        "coda_ge80_capture": 0.9154,
+        "pos_bias_spread_ms": 0.83,
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.9254,
+            "coda_start_f1": 0.6667
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.988,
+            "coda_start_f1": 0.8333
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.9618,
+            "coda_start_f1": 0.764
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.9256,
+            "coda_start_f1": 0.6667
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.6969,
+        "coda_start_f1": 0.08
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 1.0,
+        "overall_rejection": 1.0
+      },
+      "s09_physical": {
+        "total_a_clicks": 106,
+        "matched_top_a": 84,
+        "tetra_coherence_frac": 0.7925,
+        "median_abs_dt_ms": 0.113
+      },
+      "seed": 137,
+      "weights_file": "model_seed137.safetensors"
+    },
+    {
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 1225,
+        "click_fp": 13,
+        "click_fn": 78,
+        "click_f1": 0.9642,
+        "start_tp": 199,
+        "start_fp": 78,
+        "start_fn": 40,
+        "coda_start_f1": 0.7713,
+        "coda_start_mae_ms": 0.57,
+        "coda_all_clicks_capture": 0.9355,
+        "coda_ge80_capture": 0.9447,
+        "pos_bias_spread_ms": 0.87,
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 1.0,
+            "coda_start_f1": 1.0
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.9856,
+            "coda_start_f1": 0.6296
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.9778,
+            "coda_start_f1": 0.918
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.9863,
+            "coda_start_f1": 0.9
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.8095
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.9474
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.933,
+            "coda_start_f1": 0.7528
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.9618,
+            "coda_start_f1": 0.7222
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.5556
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 643,
+        "click_fp": 10,
+        "click_fn": 89,
+        "click_f1": 0.9285,
+        "start_tp": 99,
+        "start_fp": 38,
+        "start_fn": 35,
+        "coda_start_f1": 0.7306,
+        "coda_start_mae_ms": 0.5,
+        "coda_all_clicks_capture": 0.8154,
+        "coda_ge80_capture": 0.8769,
+        "pos_bias_spread_ms": 0.72,
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.9199,
+            "coda_start_f1": 0.6923
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.9821,
+            "coda_start_f1": 0.8136
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.9095,
+            "coda_start_f1": 0.713
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.903,
+            "coda_start_f1": 0.7111
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.3386,
+        "coda_start_f1": 0.1053
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 1.0,
+        "overall_rejection": 1.0
+      },
+      "s09_physical": {
+        "total_a_clicks": 25,
+        "matched_top_a": 20,
+        "tetra_coherence_frac": 0.8,
+        "median_abs_dt_ms": 0.086
+      },
+      "seed": 2026,
+      "weights_file": "model_seed2026.safetensors"
+    }
+  ],
+  "competitors": {
+    "Bermant_CNN": {
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 1234,
+        "click_fp": 81,
+        "click_fn": 69,
+        "click_f1": 0.9427,
+        "start_tp": 160,
+        "start_fp": 362,
+        "start_fn": 79,
+        "coda_start_f1": 0.4205,
+        "coda_start_mae_ms": 8.39,
+        "coda_all_clicks_capture": 0.9677,
+        "coda_ge80_capture": 0.977,
+        "pos_bias_spread_ms": 1.11,
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 0.9524,
+            "coda_start_f1": 0.5
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.9406,
+            "coda_start_f1": 0.3232
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.9326,
+            "coda_start_f1": 0.6173
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.9863,
+            "coda_start_f1": 0.3125
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.7347
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 0.9895,
+            "coda_start_f1": 0.8182
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.8909,
+            "coda_start_f1": 0.3448
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.9884,
+            "coda_start_f1": 0.3704
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.32
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 670,
+        "click_fp": 23,
+        "click_fn": 62,
+        "click_f1": 0.9404,
+        "start_tp": 76,
+        "start_fp": 184,
+        "start_fn": 58,
+        "coda_start_f1": 0.3858,
+        "coda_start_mae_ms": 7.59,
+        "coda_all_clicks_capture": 0.8385,
+        "coda_ge80_capture": 0.8692,
+        "pos_bias_spread_ms": 0.76,
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.9368,
+            "coda_start_f1": 0.1441
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.9449,
+            "coda_start_f1": 0.5946
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.9426,
+            "coda_start_f1": 0.3896
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.9344,
+            "coda_start_f1": 0.5818
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.2055,
+        "coda_start_f1": 0.0
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 0.9667,
+        "overall_rejection": 0.9889
+      },
+      "s09_physical": {
+        "total_a_clicks": 9,
+        "matched_top_a": 1,
+        "tetra_coherence_frac": 0.1111,
+        "median_abs_dt_ms": 0.314
+      }
+    },
+    "TKEO_DSP": {
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 934,
+        "click_fp": 1666,
+        "click_fn": 369,
+        "click_f1": 0.4786,
+        "start_tp": 35,
+        "start_fp": 168,
+        "start_fn": 204,
+        "coda_start_f1": 0.1584,
+        "coda_start_mae_ms": 1.84,
+        "coda_all_clicks_capture": 0.5438,
+        "coda_ge80_capture": 0.6221,
+        "pos_bias_spread_ms": 2.05,
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 0.4667,
+            "coda_start_f1": 0.4
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.4087,
+            "coda_start_f1": 0.1818
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.3,
+            "coda_start_f1": 0.25
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.6667,
+            "coda_start_f1": 0.3529
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 0.1382,
+            "coda_start_f1": 0.0
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 0.1307,
+            "coda_start_f1": 0.0
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.6239,
+            "coda_start_f1": 0.1918
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.558,
+            "coda_start_f1": 0.0879
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 0.3709,
+            "coda_start_f1": 0.1667
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 303,
+        "click_fp": 1096,
+        "click_fn": 429,
+        "click_f1": 0.2844,
+        "start_tp": 6,
+        "start_fp": 114,
+        "start_fn": 128,
+        "coda_start_f1": 0.0472,
+        "coda_start_mae_ms": 0.98,
+        "coda_all_clicks_capture": 0.1231,
+        "coda_ge80_capture": 0.1692,
+        "pos_bias_spread_ms": 0.86,
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.4378,
+            "coda_start_f1": 0.0426
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.1841,
+            "coda_start_f1": 0.1091
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.2792,
+            "coda_start_f1": 0.0198
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.1783,
+            "coda_start_f1": 0.0392
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.7368,
+        "coda_start_f1": 0.3692
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 1.0,
+        "overall_rejection": 1.0
+      },
+      "s09_physical": {
+        "total_a_clicks": 506,
+        "matched_top_a": 429,
+        "tetra_coherence_frac": 0.8478,
+        "median_abs_dt_ms": 0.052
+      }
+    },
+    "PAMGuard_Energy": {
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 1287,
+        "click_fp": 2998,
+        "click_fn": 16,
+        "click_f1": 0.4606,
+        "start_tp": 60,
+        "start_fp": 362,
+        "start_fn": 179,
+        "coda_start_f1": 0.1815,
+        "coda_start_mae_ms": 18.47,
+        "coda_all_clicks_capture": 0.9862,
+        "coda_ge80_capture": 1.0,
+        "pos_bias_spread_ms": 4.14,
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 0.315,
+            "coda_start_f1": 0.1212
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.3411,
+            "coda_start_f1": 0.1892
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.4315,
+            "coda_start_f1": 0.0519
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.7869,
+            "coda_start_f1": 0.4444
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 0.346,
+            "coda_start_f1": 0.0
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 0.2901,
+            "coda_start_f1": 0.0588
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.6057,
+            "coda_start_f1": 0.2245
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.472,
+            "coda_start_f1": 0.2297
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 0.3128,
+            "coda_start_f1": 0.3333
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 727,
+        "click_fp": 2120,
+        "click_fn": 5,
+        "click_f1": 0.4063,
+        "start_tp": 29,
+        "start_fp": 229,
+        "start_fn": 105,
+        "coda_start_f1": 0.148,
+        "coda_start_mae_ms": 18.29,
+        "coda_all_clicks_capture": 0.9769,
+        "coda_ge80_capture": 1.0,
+        "pos_bias_spread_ms": 5.24,
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.482,
+            "coda_start_f1": 0.0357
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.3522,
+            "coda_start_f1": 0.0968
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.3647,
+            "coda_start_f1": 0.1935
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.5149,
+            "coda_start_f1": 0.1404
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.8486,
+        "coda_start_f1": 0.6118
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 1.0,
+        "overall_rejection": 1.0
+      },
+      "s09_physical": {
+        "total_a_clicks": 323,
+        "matched_top_a": 289,
+        "tetra_coherence_frac": 0.8947,
+        "median_abs_dt_ms": 0.073
+      }
+    }
+  },
+  "literature_reference": {
+    "CETI_Coda_Detector_Gubnitsky2025": {
+      "paper_doi": "10.1038/s41598-025-97009-z",
+      "s04_all_clicks_capture_reported": 0.7,
+      "s04_ge80_clicks_capture_reported": "0.80-0.90"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+T-138. Another number starts 0.25 to 2 s after the last click of a coda, against its own row turned within the file
+  as published     6810 pairs, 488 against 717.15, ratio 0.680 (counted from the first click 0.685); 2 March 4276 pairs, 336/301.70; last or first click: inconclusive
+  by conversation  46754 pairs, 489 against 764.78, ratio 0.639 (counted from the first click 0.642); 2 March 44074 pairs, 337/348.39; last or first click: inconclusive
+  2 March only     46608 pairs, 489 against 763.83, ratio 0.640 (counted from the first click 0.643); 2 March 44074 pairs, 337/348.39; last or first click: inconclusive
+  file split       5303 pairs, 485 against 927.47, ratio 0.523 (counted from the first click 0.525); 2 March 2860 pairs, 334/504.99; last or first click: inconclusive
+  wrong cuts       40 draws, ratio 0.639 to 0.649, middle 0.644, shortage no larger than with the real cuts in 39
+  effect +0.3195 -> +0.3606. READING: stands
+
+T-395. Lines of the output that change when the numbers are renamed, with 702 printed as 2
+  talk: 138 lines, 0 differ
+  split: 138 lines, 0 differ

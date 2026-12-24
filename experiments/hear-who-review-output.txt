@@ -1,0 +1,44 @@
+delta grid on 090a/b (contradiction rate): 0.025: 0.101, 0.050: 0.200, 0.075: 0.228, 0.100: 0.212, 0.150: 0.199, 0.200: 0.199, 0.300: 0.199
+frozen delta recomputed: 0.025 ms (no grid value <= 0.05, so the smallest)
+
+Q1 swap test (each pair's wearers get each other's signature: R2 always names the other whale)
+  dev 090a/b as frozen: decided 79 (A 56, B 15) contradictions 8 Wilson upper 0.187 dates 1 | arrival conc 15 disc 8 tie 13 over 6 excerpts, concordance 0.652 | frozen criteria -> FAIL
+  dev 090a/b swapped  : decided 79 (A 15, B 56) contradictions 8 Wilson upper 0.187 dates 1 | arrival conc 8 disc 15 tie 13 over 6 excerpts, concordance 0.348 | frozen criteria -> FAIL
+    swapped call is the mirror (A<->B) of the frozen call on 176 of 176 matched codas
+  held-out as frozen: decided 57 (A 28, B 29) contradictions 0 Wilson upper 0.063 dates 2 | arrival conc 73 disc 4 tie 2 over 4 excerpts, concordance 0.948 | frozen criteria -> PASS
+  held-out swapped  : decided 57 (A 29, B 28) contradictions 0 Wilson upper 0.063 dates 2 | arrival conc 4 disc 73 tie 2 over 4 excerpts, concordance 0.052 | frozen criteria -> FAIL
+    swapped call is the mirror (A<->B) of the frozen call on 148 of 148 matched codas
+
+Q2 random signature pairs on 091a/b, delta as frozen
+  view IPI |A-B| on 091a/b: n 60, median 0.0292 ms, max 1.6583 ms; view IPIs 1.4500-3.1750 ms
+  actual signature gap 0.1917 ms. A contradiction needs |ipiA - ipiB| >= gap - 2*delta = 0.1417 ms: 6 of 60 codas
+  any signature pair at least 0.19 ms apart needs |ipiA - ipiB| >= 0.14 ms: 6 of 60 codas
+  2000 draws (each signature uniform on 2.7-3.5 ms, gap >= 0.19 ms, seed 11): 1550 draws decide at least one coda; contradictions 4 in 21021 decisions (0.0002); draws with any contradiction 4
+
+Q3 the arrival gate, R2 held-out as frozen
+  73 concordant, 4 discordant, 2 ties; 38 codas in 4 excerpts; dates ['01-04-2015']
+    bout 1 sw091a002_7862~sw091b001_5849 tA 7865-7899 s, 18 comparisons, median B minus median A offset +0.35 ms (two-way path +0.53 m)
+    bout 1 sw091a002_7973~sw091b001_5967 tA 7983-8000 s, 8 comparisons, median B minus median A offset +0.55 ms (two-way path +0.83 m)
+    bout 2 sw091a003_15105~sw091b002_13101 tA 15107-15135 s, 20 comparisons, median B minus median A offset +0.55 ms (two-way path +0.82 m)
+    bout 2 sw091a003_15145~sw091b002_13142 tA 15154-15189 s, 33 comparisons, median B minus median A offset +4.30 ms (two-way path +6.45 m)
+  bouts (excerpts less than 300 s apart): 2
+  clearing the #81 allowance (2 ms + 6 ms per s, larger of the two tags' lags): concordant 1 of 73, discordant 0 of 4
+    rows 2684/2754 (A call) and 2685/2755 (B call), 0.06 s apart, gap +4.30 ms, allowance 2.39 ms
+  per-excerpt linear trend removed (label-free): conc 71 disc 6 tie 2 (38 codas)
+  only pairs <= 5 s apart: conc 22 disc 2 tie 0 (27 codas)
+  R1 held-out single credits: conc 149 disc 4, clearing the allowance 1 / 0; trend removed conc 144 disc 9
+
+Q4 clocks and double credits
+  excerpt pairs with >= 2 matches: 39; offset span > 2 ms in 10, max 10.2 ms
+    sw119a001_3559~sw119b001_1690 n 16 span 10.2 ms
+    sw078a001_3209~sw078c001_799 n 2 span 8.0 ms
+    sw090a002_12388~sw090b002_10922 n 23 span 5.7 ms
+    sw091a003_15145~sw091b002_13142 n 17 span 5.4 ms
+    sw090a004_29065~sw090b004_27614 n 27 span 4.2 ms
+    sw078b001_1935~sw078c001_695 n 4 span 2.9 ms
+    sw090a002_13069~sw090b002_11617 n 7 span 2.6 ms
+    sw090a003_21380~sw090b003_19929 n 7 span 2.4 ms
+    sw133a004_16361~sw133b003_16255 n 6 span 2.4 ms
+    sw090a005_32985~sw090b005_31535 n 13 span 2.1 ms
+  090a/b: offsets span 160 ms over 7.95 h; drift -5.647 ppm = 0.49 s per 24 h; sign: offset = TsTo(090a) - TsTo(090b), median +1449.7150 s
+  double credits 51: of all 334 matched codas 0.153; of 213 credited on the scored pairs 0.239; of 223 credited on all pairs 0.229

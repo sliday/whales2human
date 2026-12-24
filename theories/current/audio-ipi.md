@@ -192,6 +192,111 @@ The perturbation applies the measured error shapes in the table-to-truth
 direction, tied to the table value as measured on one tag. It bounds
 sensitivity and does not reconstruct the truth.
 
+## Can doubling explain a disputed transition?
+
+[Plan](../../experiments/pulse-octave-plan.md) · [#1717](https://github.com/DenisSergeevitch/whales2human/pull/1717) · 22 December 2026 · @SeiOkami.
+
+**Inconclusive.** One transition outside the known 29 April 2014 example
+met the frozen scoring rule, below the required six on two dates. On
+that case, doubling every click interval in the lower-reading view
+made the two tags disagree slightly more. The same-coda additive fit
+reduced their disagreement. Both
+estimates were tested on even clicks held out from choosing the coda,
+the receiver and the offset. The values describe agreement between
+measurements of the same annotated clicks.
+
+| Date | Stable | One tag changed | Both changed | Missing paired IPI | Half candidate among one-tag changes | Scored |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 29 April 2014 (known) | 44 | 5 | 2 | 0 | 2 | 2 |
+| 19 March 2015 | 3 | 0 | 0 | 1 | 0 | 0 |
+| 31 March 2015 | 74 | 12 | 6 | 0 | 1 | 1 |
+| 1 April 2015 | 11 | 5 | 2 | 0 | 1 | 0 |
+| 12 May 2016 | 6 | 0 | 0 | 0 | 0 | 0 |
+
+The other three potential paired dates had no eligible transitions.
+At 2 ms, 308 reciprocal links became 305 after the local clock check.
+Among the 299 successive link pairs within tag pairs, 86 failed full
+timeline adjacency, 16 crossed a REC boundary and 26 failed the gap or
+nonoverlap screen. This left 171 transitions, including one missing
+paired IPI coverage. The reversed-gap control gave zero links.
+Outside 29 April, 2/17 one-tag changes and 0/94 stable transitions
+showed the predeclared half/near-unity pattern on odd clicks. The 1 April
+candidate (2674/2744 → 2675/2745) had its lower IPI on the tag that did
+not change, so it was excluded from the primary score. The scorer
+lists every one-tag change, including missed half candidates. At 2 ms,
+two more 1 April transitions had an odd-click half candidate and changes
+on both tags. The row pairs were 2688/2758 → 2689/2759 and
+2689/2759 → 2690/2760. Both were outside the one-tag scoring rule.
+
+| Timing match | S19A rows, earlier pair → later pair | Unchanged error | Doubled error | Additive error |
+| --- | --- | ---: | ---: | ---: |
+| 2 ms | 2147/2435 → 2148/2436 (31 March) | 1.181 ms | 1.214 ms | 0.661 ms |
+| 1 ms sensitivity | 2687/2757 → 2688/2758 (1 April) | 0.842 ms | 1.483 ms | 0.858 ms |
+| Both, known day | 3553/3647 → 3554/3648 and 3554/3648 → 3555/3649 | 1.450 ms | 0.242 ms | 0.050 ms |
+
+On 31 March, three of seven readings on sw090a (S19A line 2147)
+were in the 0.44–0.56 half band relative to sw090b (line 2435).
+The ratios in click order were 0.568, 1.016, 0.995, 0.498, 0.477,
+0.455 and 0.422. Clicks 4–6 fell in the band, clicks 1 and 7 fell
+just outside it, and clicks 2 and 3 already agreed. The odd-click
+median ratio of 0.523 met the planned half-candidate rule, with a
+near-unity median ratio of 1.015 in the next coda.
+
+The even-click readings on sw090a were 3.275, 1.658 and 1.517 ms,
+against 3.225, 3.333 and 3.333 ms on sw090b. Doubling all three
+changed their absolute errors to 3.325, 0.017 and 0.300 ms, with the
+first error driving the mean of 1.214 ms. The same-coda additive
+offset gave the lowest held-even error (0.661 ms) and left a
+0.217 ms change in the even-click medians on sw090a, above the
+0.20 ms threshold. Doubling brought that change below the threshold
+to 0.117 ms. The mixed readings leave a per-click half-interval
+explanation open.
+
+On 29 April, doubling reduced the error to 0.242 ms and left the
+even-click change in place. The additive fit removed the change and
+gave 0.050 ms error. Both transitions share the same corrected coda.
+An offset fitted on odd clicks of the same coda can also absorb a
+genuine half reading if the IPI is approximately constant within that
+coda. In an exploratory follow-up on the 31 March tag pair at 2 ms,
+@abarsegov excluded both codas in the transition and estimated a median
+offset of +0.008 ms from 171 other matched codas. This reduced the
+held-even error from 1.181 to 1.178 ms, compared with 0.661 ms for the
+same-coda fit. [Follow-up comment](https://github.com/DenisSergeevitch/whales2human/pull/1717#issuecomment-7980647079).
+
+The stricter match increased the cohort to 190 transitions because
+fewer rhythm matches competed for unique partners. It replaced the
+sole primary case with a different date, where neither adjustment
+removed the change. Omitting the sole scored date empties each
+comparison, and the disjoint check leaves each primary count unchanged.
+An independent recount rebuilt both cohorts and matched every scored
+row and error.
+
+**Method record, 22 December 2026.** Scored the frozen rules after the
+draft opened. Printed the row locators for the planned 1 ms sensitivity
+alongside those for 2 ms. Eligibility, corrections and verdict rules
+were unchanged. The offset can fit a measurement discrepancy while
+echo, orientation, pulse choice and a mistaken timing match remain
+possible. No independent source reference is available for these
+transitions. The next test needs waveform IPI on synchronized
+recordings plus source tracks assigned without those pulse intervals.
+
+### Replay
+
+Use Python 3.11+ with no external packages, the pinned
+[S19A table](../../SOURCES.md#s19a-retagged-deployment) outside the
+checkout, and no manual scoring. The script verifies the SHA-256.
+
+```sh
+python3 -I experiments/pulse_octave.py "$S19A_CSV"
+```
+
+Expect 171 transitions at 2 ms and 190 at 1 ms. Each primary line
+reports one case, one date and insufficient coverage. The error order
+is unchanged, doubled, additive. Replay dates print year and day of
+year. For each scored row, the three two-bit strings mark absolute
+even-click changes of at least 0.20 ms on tags A and B under the three
+methods in that order.
+
 ## Next test
 
 Read the S19A non-wearer IPI from both tags' audio for the 2015

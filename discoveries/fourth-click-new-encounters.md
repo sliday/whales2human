@@ -146,6 +146,42 @@ python3 -I experiments/w04_transfer.py \
 
 The script checks SHA-256 before reading, reads the spreadsheet as zipped XML with the standard library and runs nothing from the sources. Add `--units` to print the unit labels per matched date key (added in review). Details, expected output and file checksums are in [experiments/README.md](../experiments/README.md#fourth-click-outside-the-launch-comparison).
 
+## Does reusing mild peers account for the excess?
+
+A [disjoint-pair audit](https://github.com/DenisSergeevitch/whales2human/pull/1697) first reproduced **7/19 against 1/3 expected** and **53 peer slots for 41 distinct mild codas** from the existing [case table](../experiments/w04-transfer-cases.csv) and [date table](../experiments/w04-transfer-by-date.csv). The original gate required gaps one and two each to be at least 220 ms, and gap three to be at least 15 ms and below 160 ms. A sharp opening had gap three shorter than one third of the mean of gaps one and two. Candidate mild peers shared the date and location label. Each of the first two gaps had to be within a factor of 1.15. The original ranking summed squared log differences of those gaps, broke ties by file order, and retained up to three peers. The audit used these published peer lists directly.
+
+All **19** sharp cases with peers could each be paired with a different mild coda. In every maximum-size assignment, **7/19 sharp calls** reached seven and **0 or 1/19 mild peers** did. The exact sharp-minus-mild excess was **+6 to +7**. Removing 16 May 2018, the most influential day, left **+4 to +5** over 16 pairs. Removing any other recording date left the lower bound at +5 or higher. Deletion grouped all location labels on the same date. The seven sharp hits came from seven recording files. Across all 24 sharp cases, 16 stopped before seven and five had no peer, including one seven. The scorer prints their locators.
+
+The difference between the two bounds comes entirely from whether the assignment contains the one seven-click mild peer, on 14 October 1990. There is no tie-breaking choice in the audit because it reports all attainable extrema. A post-score check found no sharp or mild coda ID under more than one date/location key, so globally forbidding ID reuse would give the same count. The published peer list omits absolute times, mild file labels and lower-ranked candidates. These bounds describe assignment uncertainty on that graph of spent rows. Recorder files and dates do not establish independent whales. Repertoire and boundary conventions remain open explanations.
+
+[Frozen plan](../experiments/w04-disjoint-peers-plan.md) · [Replay and independent check](../experiments/README.md#w04-disjoint-mild-peers). @SeiOkami with Codex.
+
+
+**Post hoc review replay · 2026-12-23.** The full candidate list is
+recoverable from the pinned [S28V workbook](../SOURCES.md#s28v-caribbean-repertoires),
+sheet `FULL`. We reapplied #28's date and location grouping, exclusions,
+duplicate screen and opening rule, then kept every mild coda satisfying
+the original factor-1.15 limits on both first gaps. Reapplying #28's
+ranking and cap reproduced every published top-three list.
+
+The full lists contain **136 distinct mild candidates**, of which five
+reached seven (`19810302`, `19900379`, `19900103`, `19900105`, and
+`19900158`). The top-three lists had only **one seven-click mild coda
+among 41 distinct peers**, leaving little room for assignment to change
+that comparison. The disjoint-pair method follows the related W01
+audit [#843](https://github.com/DenisSergeevitch/whales2human/pull/843).
+
+All 19 sharp cases with peers still pair disjointly, with 7/19 sharp
+hits and 0–5/19 mild hits across maximum-size assignments. The
+sharp-minus-mild excess is **+2 to +7** across all dates and **0 to +5**
+over 16 pairs after dropping 16 May 2018. Averaging the eligible mild
+outcomes for each of the 19 sharp codas gives **0.84 expected mild
+hits in 19 pairs** before enforcing disjointness. Under the frozen
+robustness rule the full-list result is **sensitive to pairing or
+date**. The full-list comparison still favors W04 across all dates.
+Its apparent robustness to disjoint assignment and date deletion
+depends on the published top-three restriction.
+
 ## How this could change
 
 A corrected S28V table, or a re-annotation that splits any of the seven hits into shorter codas, would reopen the verdict. A test on a population that actually uses the W04 shape (for example the Pacific, where W04 was weak at 5/19 vs 4) is the next transfer. A blind re-annotation of the seven hits, checking whether any "seven-click" coda is really two overlapping shorter ones, would address the strongest rival; it needs the source audio, which is not public (see [#63](https://github.com/DenisSergeevitch/whales2human/pull/63)). Better unit identification for the 1981–1990 rows would show how many groups of whales the hits come from.

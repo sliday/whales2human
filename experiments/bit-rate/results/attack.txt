@@ -1,0 +1,7 @@
+same   : bits EC1 3.39 EC2 2.09 FP 5.83 PALI 4.94 PO 3.20 REG 3.82 RI 6.96 SH 4.91 SI 3.53 | correlation with duration -0.58, two-sided p 0.100, without one clan -0.76 to -0.39, Pacific only -0.71; with mean clicks -0.24
+ms40   : bits EC1 2.92 EC2 2.19 FP 5.35 PALI 3.92 PO 3.17 REG 3.48 RI 4.38 SH 4.19 SI 3.57 | correlation with duration -0.31, two-sided p 0.412, without one clan -0.60 to -0.10, Pacific only -0.35; with mean clicks -0.24
+ms70   : bits EC1 2.44 EC2 1.62 FP 4.22 PALI 3.07 PO 2.76 REG 2.93 RI 3.23 SH 3.03 SI 3.23 | correlation with duration -0.16, two-sided p 0.704, without one clan -0.39 to +0.24, Pacific only +0.06; with mean clicks -0.13
+rhythm : bits EC1 2.14 EC2 1.19 FP 4.72 PALI 3.96 PO 2.71 REG 2.42 RI 5.39 SH 3.06 SI 3.28 | correlation with duration -0.44, two-sided p 0.240, without one clan -0.61 to -0.22, Pacific only -0.57; with mean clicks -0.21
+loose  : bits EC1 2.63 EC2 1.44 FP 4.37 PALI 3.53 PO 2.72 REG 3.04 RI 4.93 SH 3.30 SI 3.21 | correlation with duration -0.46, two-sided p 0.222, without one clan -0.62 to -0.25, Pacific only -0.56; with mean clicks -0.18
+strict : bits EC1 4.94 EC2 3.01 FP 7.64 PALI 6.72 PO 4.04 REG 4.90 RI 8.81 SH 6.43 SI 3.90 | correlation with duration -0.65, two-sided p 0.060, without one clan -0.85 to -0.50, Pacific only -0.70; with mean clicks -0.22
+counts : bits EC1 1.02 EC2 1.02 FP 2.26 PALI 2.49 PO 2.26 REG 2.31 RI 2.38 SH 1.96 SI 2.29 | correlation with duration -0.00, two-sided p 0.992, without one clan -0.31 to +0.32, Pacific only +0.05; with mean clicks +0.21

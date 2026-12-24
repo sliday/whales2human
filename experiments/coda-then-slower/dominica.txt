@@ -1,0 +1,38 @@
+tag, middle difference between the two depth records in metres:
+  sw14_106a 1.4  sw14_106b 0.3  sw14_114a 0.8  sw14_114b 0.2  sw14_119a 0.8  sw14_119b 0.8  sw15_061b 0.4  sw15_078a 0.9  sw15_078b 0.4  sw15_078c 0.3  sw15_085a 0.2  sw15_090a 0.2  sw15_090b 0.2  sw15_091a 0.2  sw15_091b 0.2  sw15_097a 0.2  sw15_100a 0.1  sw15_100b 0.2  sw16_103a 0.7  sw16_115b 8.2  sw16_133a 0.2  sw16_134a 308.5 left out
+
+126 descents, 32 with a coda above 200 m, 21 tags
+
+                                                             n slower  change expected    chance
+The rule, one second and one metre                          31     27   -13.2     -0.3   1.8e-05
+The rule, turning the list of each tag                      31     27   -13.2     -0.4   3.8e-05
+On the grid of the figure, 0                                31     27   -13.2     -0.3   1.8e-05
+On the grid of the figure, 3                                31     27   -13.2     -0.3   1.8e-05
+On the grid of the figure, 6                                31     27   -13.2     -0.3   1.8e-05
+On the grid of the figure, 9                                31     27   -13.2     -0.3   1.8e-05
+Speed from the pressure record                              32     29   -13.6     -0.5     3e-05
+Coda above 300 m, speed from 300 to 500 m                   32     27   -14.8     -0.3   6.3e-06
+Coda above 200 m, speed from 200 to 400 m                   30     22    -9.8     -0.7    0.0031
+Coda above 250 m, speed from 250 to 500 m                   31     25   -13.4     -0.3   2.2e-05
+Coda above 150 m, speed from 150 to 500 m                   26     23   -15.2     -0.5   1.7e-06
+Coda above 300 m, speed from 300 to 550 m                   31     24   -12.1     -0.4    0.0022
+Coda above 300 m, speed from 300 to 600 m                   30     17    -7.2     -0.4      0.14
+Own coda, none heard                                         6      4    -3.6     -0.5      0.25
+Coda heard, none of its own                                  1      1   -13.4      2.2      0.25
+Both, against neither                                       20     18   -13.5     -0.3   2.5e-05
+
+First coda at 40 m or deeper: 29. Slower than the silent neighbours down to that coda: 16. Slower below 200 m: 16 of 16 of these and 9 of 13 of the others.
+
+Without 14_106                                              30     26   -13.2     -0.2   3.2e-05
+Without 14_114                                              30     26   -13.6     -0.4   7.5e-06
+Without 14_119                                              29     26   -14.2     -0.2   5.4e-06
+Without 15_061                                              26     22   -11.2     -0.3   0.00011
+Without 15_078                                              29     26   -14.4     -0.1     6e-06
+Without 15_085                                              28     24   -13.5     -0.2   7.1e-05
+Without 15_090                                              25     22   -13.6     -0.3     6e-05
+Without 15_091                                              26     22   -12.1     -0.0   0.00053
+Without 15_097                                              30     26   -13.2     -0.3   3.4e-05
+Without 15_100                                              29     26   -13.8     -0.4     2e-05
+Without 16_103                                              29     25   -13.0     -0.4   6.8e-05
+Without 16_115                                              31     27   -13.2     -0.3   1.8e-05
+Without 16_133                                              30     26   -12.3     -0.2   7.8e-05

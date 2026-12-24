@@ -1,0 +1,6 @@
+as it is, 0%: 458 whales
+clicks left out, 5%: 418 whales, 1.8% fewer for each 1% of slower clicking
+clicks left out, 10%: 375 whales, 1.9% fewer for each 1% of slower clicking
+clicks left out, 20%: 336 whales, 1.4% fewer for each 1% of slower clicking
+time stretched, 10%: 436 whales, 0.5% fewer for each 1% of slower clicking
+time stretched, 20%: 404 whales, 0.7% fewer for each 1% of slower clicking

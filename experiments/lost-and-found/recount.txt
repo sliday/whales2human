@@ -1,0 +1,2 @@
+far days 2 over  0 days: losses 117, meetings 38, watched 719
+far days 4 over 14 days: losses 53, meetings 13, watched 341

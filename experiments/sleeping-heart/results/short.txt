@@ -1,0 +1,30 @@
+sw14_106b: 10.9 h, clicks listed 27494, off the whale from 32217 s
+   rest at  11064 s,   203 s,    7 m:  15.1 a minute, height 0.44 beat
+sw15_085a: 10.5 h, clicks listed 22510, off the whale not seen
+   rest at    551 s,   203 s,   12 m:  10.5 a minute, height 0.35 beat
+   rest at   5839 s,   929 s,   10 m:  14.1 a minute, height 0.49 beat
+   rest at   7282 s,   694 s,   12 m:  13.6 a minute, height 0.55 beat
+   rest at   8511 s,   215 s,   15 m:  13.6 a minute, height 0.46 beat
+   rest at  13462 s,   187 s,   12 m:  12.6 a minute, height 0.54 beat
+   rest at  15190 s,   579 s,   12 m:  12.8 a minute, height 0.46 beat
+   rest at  16251 s,   543 s,   13 m:  13.0 a minute, height 0.36 beat
+   rest at  21507 s,   184 s,   15 m:  11.2 a minute, height 0.36 beat
+   glide at   4591 s,  350 s,  255 m:  11.9 a minute, height 0.41 beat, upper third 12.9, lower 10.9
+   glide at  12357 s,  343 s,  240 m:  12.3 a minute, height 0.34 beat, upper third 13.3, lower 10.9
+   glide at  19613 s,  308 s,  279 m:  12.7 a minute, height 0.31 beat, upper third 13.9, lower 10.6
+   glide at  24638 s,  312 s,  243 m:  12.3 a minute, height 0.44 beat, upper third 13.4, lower 11.3
+   glide at  27899 s,  322 s,  261 m:  12.1 a minute, height 0.38 beat, upper third 14.0, lower 10.8
+   glide at  31044 s,  316 s,  245 m:  14.2 a minute, height 0.28 beat, upper third 15.7, lower 10.8
+   glide at  33984 s,  185 s,  328 m:  15.5 a minute, height 0.11
+sw15_090a: 11.1 h, clicks listed 28071, off the whale not seen
+   rest at    100 s,   264 s,   13 m:  10.9 a minute, height 0.30 beat
+   rest at  13494 s,  1130 s,   15 m:  14.9 a minute, height 0.44 beat
+   rest at  15104 s,   987 s,   17 m:  14.7 a minute, height 0.45 beat
+   rest at  16542 s,   964 s,   16 m:  14.3 a minute, height 0.37 beat
+   rest at  18086 s,  1127 s,   16 m:  14.4 a minute, height 0.45 beat
+   rest at  19728 s,   809 s,   17 m:  13.9 a minute, height 0.36 beat
+rest: a beat in 9 of 9, between 8 and 20 a minute 9
+short rest: a beat in 6 of 6, between 8 and 20 a minute 6
+glide: a beat in 6 of 7, between 8 and 20 a minute 6
+off: a beat in 2 of 7, between 8 and 20 a minute 2
+long glides faster near the surface: 6 of 6

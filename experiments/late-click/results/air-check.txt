@@ -1,0 +1,3 @@
+announced: median slope -0.93 (-1.15 to -0.79), tags 128, below zero 117
+abrupt: median slope -0.62 (-0.84 to -0.50), tags 100, below zero 83
+announced minus abrupt, tags with both: median slope -0.20 (-0.44 to -0.02), tags 98, below zero 61

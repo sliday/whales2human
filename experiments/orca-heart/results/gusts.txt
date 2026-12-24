@@ -1,0 +1,7 @@
+noise without a beat, 45 s, gusts of random length: mean height over chance in spreads, share with p < .05
+   gusts slower than 1 s: random phases +1.16, 28%; pieces dealt anew -0.38, 4%
+   gusts slower than 2 s: random phases +2.92, 65%; pieces dealt anew +0.13, 9%
+   gusts slower than 4 s: random phases +3.71, 61%; pieces dealt anew +0.19, 16%
+   gusts slower than 8 s: random phases -0.77, 8%; pieces dealt anew -1.85, 0%
+pieces of 1 to 2 s dealt anew, 23 stretches: mean +0.85, scatter 1.91, error 0.40, median +0.22
+by tag, 10: mean +0.70, error 0.50, exact one-sided p 0.12; 09_235a +0.28, 09_240a -0.75, 09_244a -0.44, 09_245b +0.02, 09_247a +0.47, 10_261a -0.57, 10_261m +4.28, 10_265m -0.09, 11_245a +2.54, 14_263m +1.28

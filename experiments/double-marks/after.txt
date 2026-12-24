@@ -1,0 +1,25 @@
+1. other limits for a double mark: codas, repaired, dropped, near misses (limit to 40 ms) dropped
+   (as many near misses as codas are wanted; where too few exist the last two are not comparable)
+   0.1 ms: 154, 2.41 (2.00 to 2.89), 1.99, 2.06 (154 of 348 near misses dropped)
+   1 ms: 154, 2.41 (2.00 to 2.89), 1.99, 2.06 (154 of 348 near misses dropped)
+   2 ms: 155, 2.41 (2.00 to 2.89), 1.99, 2.05 (155 of 347 near misses dropped)
+   5 ms: 185, 2.40 (2.00 to 2.87), 1.90, 1.94 (185 of 317 near misses dropped)
+   10 ms: 231, 2.35 (1.97 to 2.80), 1.80, 1.71 (231 of 271 near misses dropped)
+   20 ms: 337, 2.17 (1.85 to 2.55), 1.44, 1.92 (165 of 165 near misses dropped; NOT COMPARABLE with 337 codas)
+2. repaired in one side only, and codas with a doubled first click taken out
+   wearer's codas only 2.47 (2.02 to 3.02)
+   other codas only 2.46 (2.02 to 3.00)
+   30 other codas whose first click is doubled no longer a cue: 2.48
+3. repaired, without one date at a time
+   2014-04-16 2.36;   2014-04-24 2.44;   2014-04-29 2.41;   2015-03-02 2.39;   2015-03-19 2.44;   2015-03-26 2.50;   2015-03-31 2.45;   2015-04-01 2.37;   2015-04-07 2.38;   2015-04-10 2.39;   2016-04-12 2.38;   2016-04-24 2.40;   2016-05-12 2.39;   2016-05-13 2.39;
+4. codas begun in the second before (heard) and after (not yet heard) the wearer's start
+   doubles dropped 2.18 1.58 ratio 1.38 | near misses dropped, medians and 90%: 2.25 (2.18 to 2.33), 1.60 (1.54 to 1.67), 1.40 (1.33 to 1.49)
+5. how many other codas have a click close to one of the wearer's, by distance,
+   against the wearer's clicks moved by 60 to 400 ms either way (mean of 36 moves)
+   up to 1 ms: 154 against 25
+   up to 5 ms: 185 against 113
+   up to 10 ms: 231 against 201
+   up to 20 ms: 337 against 331
+   up to 40 ms: 502 against 491
+6. the published fit code of T-737 on the repaired table (exact arithmetic, own double-mark search)
+   clicks deleted 376, starts 961, ratio 2.4071, seen 255, expected 136.69

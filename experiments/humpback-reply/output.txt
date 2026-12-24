@@ -1,0 +1,67 @@
+Calls
+  A  calls  733  double  0  on one tag only 149  measured   0  median margin -  under 0 dB   0  clear 149
+  B  calls  356  double  4  on one tag only  29  measured 327  median margin 9.5  under 0 dB  29  clear 258
+  C  calls  833  double  1  on one tag only 136  measured 697  median margin 11.5  under 0 dB  27  clear 641
+  D  calls  885  double  4  on one tag only  29  measured 856  median margin 4.7  under 0 dB  88  clear 338
+  E  calls  861  double 14  on one tag only  18  measured 843  median margin 0.6  under 0 dB 360  clear  82
+
+1. The published number: a change of caller within 100 s
+  all calls, A-E         share of changes of caller  0.838   moved anywhere 0.679 (p 0.002)   moved 8-16 s 0.833 (p 0.281)
+  all calls, A-E         share of all calls          0.484   moved anywhere 0.220 (p 0.002)   moved 8-16 s 0.474 (p 0.158)
+  all calls, A-E         changes 605 of 4881 calls
+  clear calls, B and C   share of changes of caller  0.732   moved anywhere 0.598 (p 0.008)   moved 8-16 s 0.737 (p 0.563)
+  clear calls, B and C   share of all calls          0.314   moved anywhere 0.166 (p 0.006)   moved 8-16 s 0.314 (p 0.539)
+  clear calls, B and C   changes 127 of 1233 calls
+
+2. Main test: does a whale start within 5 s of the other's call? Chance: moved 8-16 s
+  all calls, A-E                     starts   999  heard  141  chance  107.8  ratio  1.31  p 0.0035
+  CLEAR calls, B and C               starts   279  heard   13  chance   15.4  ratio  0.84  p 0.8806
+  by group
+  A, all calls                       starts   147  heard    7  chance    8.1  ratio  0.87  p 0.8846
+  B, all calls                       starts    53  heard   13  chance   12.2  ratio  1.07  p 0.4933
+  B, clear calls                     starts    38  heard    4  chance    5.2  ratio  0.77  p 0.9220
+  C, all calls                       starts   343  heard   31  chance   24.1  ratio  1.29  p 0.0500
+  C, clear calls                     starts   241  heard    9  chance   10.3  ratio  0.88  p 0.8206
+  D, all calls                       starts   108  heard   28  chance   24.9  ratio  1.13  p 0.2139
+  D, clear calls                     starts    35  heard    2  chance    1.4  ratio  1.42  p 0.4868
+  E, all calls                       starts   348  heard   62  chance   38.6  ratio  1.61  p 0.0185
+  E, clear calls                     starts    45  heard    1  chance    1.2  ratio  0.81  p 0.8221
+  by pair, clear calls
+    mn25_176a/b    2nd after 1st  starts   1  heard   0  chance   0.2
+    mn25_176a/b    1st after 2nd  starts  43  heard   1  chance   0.0
+    mn24_202a/b    2nd after 1st  starts  10  heard   1  chance   3.1
+    mn24_202a/b    1st after 2nd  starts  28  heard   3  chance   2.1
+    mn25_174a/b    2nd after 1st  starts  72  heard   4  chance   1.7
+    mn25_174a/b    1st after 2nd  starts  15  heard   1  chance   2.6
+    mn25_174a/c    2nd after 1st  starts  26  heard   3  chance   2.6
+    mn25_174a/c    1st after 2nd  starts  64  heard   0  chance   2.6
+    mn25_174b/c    2nd after 1st  starts   6  heard   1  chance   0.1
+    mn25_174b/c    1st after 2nd  starts  58  heard   0  chance   0.6
+    mn23_204b/c    2nd after 1st  starts  14  heard   2  chance   1.2
+    mn23_204b/c    1st after 2nd  starts  21  heard   0  chance   0.2
+    mn23_201a/b    2nd after 1st  starts   4  heard   0  chance   0.0
+    mn23_201a/b    1st after 2nd  starts   7  heard   0  chance   0.0
+    mn23_201a/c    2nd after 1st  starts  12  heard   1  chance   0.3
+    mn23_201a/c    1st after 2nd  starts   6  heard   0  chance   0.6
+    mn23_201b/c    2nd after 1st  starts  12  heard   0  chance   0.3
+    mn23_201b/c    1st after 2nd  starts   4  heard   0  chance   0.0
+
+3. Do the labels hold from call to call? Changes of caller inside 30 s, real and dealt anew
+  A mn25_176a/b    all    real   12  dealt   25.4  ratio 0.47
+  A mn25_176a/b    clear  real    0  dealt    0.0  ratio -
+  B mn24_202a/b    all    real   63  dealt   77.9  ratio 0.81
+  B mn24_202a/b    clear  real   28  dealt   49.3  ratio 0.57
+  C mn25_174a/b    all    real   21  dealt   23.6  ratio 0.89
+  C mn25_174a/b    clear  real    9  dealt   12.2  ratio 0.74
+  C mn25_174a/c    all    real   33  dealt   48.7  ratio 0.68
+  C mn25_174a/c    clear  real   12  dealt   16.1  ratio 0.75
+  C mn25_174b/c    all    real    5  dealt    7.8  ratio 0.64
+  C mn25_174b/c    clear  real    2  dealt    3.3  ratio -
+  D mn23_204b/c    all    real   86  dealt  135.6  ratio 0.63
+  D mn23_204b/c    clear  real    6  dealt   11.2  ratio 0.54
+  E mn23_201a/b    all    real   29  dealt   88.7  ratio 0.33
+  E mn23_201a/b    clear  real    1  dealt    1.0  ratio -
+  E mn23_201a/c    all    real   21  dealt   38.8  ratio 0.54
+  E mn23_201a/c    clear  real    3  dealt    6.6  ratio 0.45
+  E mn23_201b/c    all    real   74  dealt  113.1  ratio 0.65
+  E mn23_201b/c    clear  real    2  dealt    2.3  ratio -

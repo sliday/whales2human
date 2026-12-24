@@ -1,0 +1,3 @@
+admissible 625 of 262144
+seconds observed 0.85 mean 0.66 at least 4 fraction 0.0064
+components observed 0.8472222222222222 mean 0.6461111111111111 at least 4 fraction 0.0064

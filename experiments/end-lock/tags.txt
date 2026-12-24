@@ -1,0 +1,19 @@
+B scored 182 both 181 full 181 previous extended 0
+tag 078b votes 1 mode_s None
+tag 078c votes 18 mode_s -2467 delta 0 links 13 delta -10 links 0 delta 10 links 0
+tag 090b votes 380 mode_s -1450 delta 0 links 206 delta -10 links 3 delta 10 links 1
+tag 091a votes 236 mode_s 2000 delta 0 links 63 delta -10 links 1 delta 10 links 1
+tag 100a votes 15 mode_s None
+tag 106b votes 10 mode_s None
+tag 114a votes 0 mode_s None
+tag 119b votes 108 mode_s -1870 delta 0 links 79 delta -10 links 2 delta 10 links 2
+tag 133a votes 31 mode_s 7556 delta 0 links 10 delta -10 links 0 delta 10 links 0
+delta_s 0 four 12 ordered 12 usable 12
+full 12 agree 12 dates [('090a', 11), ('091b', 1)] signs [((-1, -1), 5), ((1, 1), 7)]
+strict 1 agree 1 dates [('091b', 1)] signs [((1, 1), 1)]
+delta_s -10 four 0 ordered 0 usable 0
+full 0 agree 0 dates [] signs []
+strict 0 agree 0 dates [] signs []
+delta_s 10 four 0 ordered 0 usable 0
+full 0 agree 0 dates [] signs []
+strict 0 agree 0 dates [] signs []

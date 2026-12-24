@@ -1,0 +1,31 @@
+{
+ "both_seasons_60s": {
+  "events": 3577,
+  "high": 0.03955676891171848,
+  "low": -0.05344600000559072,
+  "resamples": 4000,
+  "slope": -0.011793801276560385,
+  "station_days": 35
+ },
+ "event_ids_sha256": "249bca99d0e9e3dd1e88902f0d128b5bd7a38383482ff134b45abd07daafb1f2",
+ "season_2017_2018_60s": {
+  "events": 1521,
+  "high": 0.15611738031233194,
+  "low": -0.0023634496114610616,
+  "resamples": 4000,
+  "slope": 0.036672247774052064,
+  "station_days": 13
+ },
+ "window_check": {
+  "2017-2018": {
+   "ratio": 1.7149458809751505,
+   "same_sign": 1684,
+   "window_pairs": 2046
+  },
+  "2019-2020": {
+   "ratio": 0.8852748013820873,
+   "same_sign": 2889,
+   "window_pairs": 3607
+  }
+ }
+}

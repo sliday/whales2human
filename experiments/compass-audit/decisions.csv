@@ -1,0 +1,216 @@
+study,page,program,quantity,limit,original_files,magnetometer_turned,accelerometer_turned,verdict,after_repair
+T-90,theories/failed/alignment.md,alignment.py --details,"error saved with the cue, degrees",at least 0.5,-0.47675,-0.58944,-0.02398,retired,same
+T-39,theories/current/fourth-turn.md,bend.py --transfer --events,"error saved with the cue, degrees",at least 0.5,+0.089137,+0.091124,+0.091124,inconclusive,same
+T-59,theories/failed/cumulative-turn.md,cumulative_turn.py --events --transfer,"error saved with the cue, degrees",at least 0.10,-0.003496,-0.003418,-0.003418,retired,same
+T-1134,theories/failed/coda-1134.md,coda_1134.py --cases,gain over the shared history,at least .002,-0.00448995,-0.00242545,-0.00259915,retired,same
+T-1145,theories/current/coda-1145.md,coda_1145.py --cases,gain over the shared history,at least .002,-0.00798895,-0.00783546,-0.00769639,inconclusive,same
+T-1146,theories/failed/coda-1146.md,coda_1146.py --cases,gain over the shared history,at least .002,-0.00104303,-0.00019197,-0.00063586,retired,same
+T-688,theories/failed/incoming-rotation.md,incoming/score.py --rows,"error saved with the caller label, %",at least 1,-0.75532,-0.88429,-0.89118,retired,same
+T-688,theories/failed/incoming-rotation.md,incoming/check.py --rows,"the same, counted again, %",at least 1,-0.75532,-0.88429,-0.89118,retired,same
+T-642,theories/current/expected-turn.md,expected_turn.py --details --check-roles,"error saved with the return, development, %",at least 1,1.8790,1.6770,1.6770,passes its average checks,same
+T-642,theories/current/expected-turn.md,expected_turn.py --details --check-roles,tail against shifted returns,at most .05,0.002,0.006,0.006,passes its average checks,same
+T-642,theories/current/expected-turn.md,expected_turn.py --later --details --check-roles,"error saved on later dates, %",above 0,0.1189,0.1131,0.1131,passes its average checks,same
+T-336,theories/failed/three-click-pitch.md,three_click_pitch.py --events,"error saved with the tempo, %",at least 2,-0.614,-0.573,-0.573,failed,same
+T-336,theories/failed/three-click-pitch.md,three_click_pitch.py --transfer --events,"the same on the separate date, %",at least 2,-2.609,-2.707,-2.707,failed,same
+T-103,theories/failed/turn-reversal.md,turn_reversal.py --details --transfer,"error saved with the third click, %",at least 2,+0.760,-5.706,-5.706,retired,same
+T-13,theories/failed/recipient-turn.md,recipient_turn.py --details,"error saved with the tempo, degrees",at least 1,-0.240531,-0.241465,-0.241465,failed,same
+T-1547,theories/failed/coda-1547.md,coda_1547.py,gain over the shared history,at least .002,-0.000616,+0.000723,+0.000112,retired,same
+T-1516,theories/failed/coda-1516.md,coda_1516.py,gain over the shared history,at least .002,+0.000605,+0.000806,+0.000653,retired,same
+T-1536,theories/failed/coda-1536.md,coda_1536.py,gain over the shared history,at least .002,-0.001114,-0.001043,-0.001050,retired,same
+T-1578,theories/failed/coda-1578.md,coda_1578.py,gain over the shared history,at least .002,-0.002520,-0.002168,-0.001812,retired,same
+T-1380,theories/current/coda-1380.md,coda_1380.py,gain over the shared history,at least .002,-0.007690,+0.001718,+0.001116,inconclusive,same
+T-1431,theories/failed/coda-1431.md,coda_1431.py,gain over the shared history,at least .002,+0.001993,+0.003232,+0.003823,retired,"same: passed after both repairs, but B's own history still wins on every date"
+T-1482,theories/failed/coda-1482.md,coda_1482.py,gain over the shared history,at least .002,-0.004750,-0.003350,-0.003551,retired,same
+T-1219,theories/failed/coda-1219.md,coda_1219.py --summary,gain over the shared history,at least .0001,-0.000347383,-0.000422177,-0.000447035,retired,same
+T-1235,theories/failed/coda-1235.md,coda_1235.py --summary,gain over the shared history,at least .002,-0.001795,+0.006796,+0.003672,retired,"same: passed after both repairs, but the rule also wants every date"
+T-566,theories/failed/gap-sweep.md,gap-sweep/score.py,error saved with the sweep,at least .0005,-0.000172,-0.000210,-0.000209,retired,same
+T-662,theories/failed/heading-audit.md,heading_audit.py --details --later,share of sharp heading switches,at least .10,0.083523,0.073935,0.073935,failed,same
+T-662,theories/failed/heading-audit.md,heading_audit.py --details --later,share of these switches at steep pitch,at least .5,0.138815,0.117612,0.117612,failed,same
+T-758,theories/failed/hydroaxis.md,hydroaxis.py --details,"error saved with the cue, H1, development, %",at least 2 in both,-1.59,-1.69,-1.69,failed,same
+T-758,theories/failed/hydroaxis.md,hydroaxis.py --details,"error saved with the cue, H1, later, %",at least 2 in both,-0.07,-0.12,-0.12,failed,same
+T-758,theories/failed/hydroaxis.md,hydroaxis.py --details,"error saved with the cue, H2, development, %",at least 2 in both,+0.01,-0.09,-0.09,failed,same
+T-758,theories/failed/hydroaxis.md,hydroaxis.py --details,"error saved with the cue, H2, later, %",at least 2 in both,-0.56,-0.67,-0.67,failed,same
+T-758,theories/failed/hydroaxis.md,hydroaxis.py --details,"error saved with the cue, H3, development, %",at least 2 in both,-0.10,-0.12,-0.12,failed,same
+T-758,theories/failed/hydroaxis.md,hydroaxis.py --details,"error saved with the cue, H3, later, %",at least 2 in both,+0.53,+0.29,+0.29,failed,same
+T-756,theories/failed/hydrocue.md,hydrocue.py --details,"error saved with the cue, H1, development, %",at least 2 in both,+0.61,+1.12,+1.12,failed,same
+T-756,theories/failed/hydrocue.md,hydrocue.py --details,"error saved with the cue, H1, later, %",at least 2 in both,+0.14,-0.36,-0.36,failed,same
+T-756,theories/failed/hydrocue.md,hydrocue.py --details,"error saved with the cue, H2, development, %",at least 2 in both,-0.34,-0.28,-0.28,failed,same
+T-756,theories/failed/hydrocue.md,hydrocue.py --details,"error saved with the cue, H2, later, %",at least 2 in both,-1.28,-1.30,-1.30,failed,same
+T-756,theories/failed/hydrocue.md,hydrocue.py --details,"error saved with the cue, H3, development, %",at least 2 in both,+2.02,+1.45,+1.45,failed,same: no longer passed in one of the two parts
+T-756,theories/failed/hydrocue.md,hydrocue.py --details,"error saved with the cue, H3, later, %",at least 2 in both,-5.20,-6.30,-6.30,failed,same
+T-800,theories/failed/intervening.md,intervening.py --panel --details,"error saved with the order, early, %",above 0 in both,-3.307,-7.011,-7.011,retired,same
+T-800,theories/failed/intervening.md,intervening.py --panel --details,"the same, later, %",above 0 in both,-2.877,-3.228,-3.228,retired,same
+T-232,theories/failed/matched-turn.md,matched_turn.py --development,"error saved with the cue, development, %",at least 2 in both,+7.589,+7.595,+7.517,retired,same
+T-232,theories/failed/matched-turn.md,matched_turn.py --details,"the same, separate date, %",at least 2 in both,-3.038,-2.956,-2.919,retired,same
+T-921,theories/current/motion-context.md,motion_context_check.py,"the same, counted again",above 0,+0.000266,-0.001706,+0.000225,open,magnetometer: retire
+T-921,theories/current/motion-context.md,motion_context.py,gain over the whale's own history,above 0,+0.000266,-0.001706,+0.000225,open,magnetometer: retire
+T-936,theories/current/motion-transfer-test.md,motion_transfer_test.py,gain of the first gap over: history,above 0 for all four,+0.001467,-0.000964,+0.001188,open,magnetometer: retire
+T-936,theories/current/motion-transfer-test.md,motion_transfer_test.py,gain of the first gap over: second,above 0 for all four,+0.001560,-0.001682,+0.000883,open,magnetometer: retire
+T-936,theories/current/motion-transfer-test.md,motion_transfer_test.py,gain of the first gap over: third,above 0 for all four,+0.002910,+0.002254,+0.003095,open,same
+T-936,theories/current/motion-transfer-test.md,motion_transfer_test.py,gain of the first gap over: ensemble,above 0 for all four,+0.001403,-0.000040,+0.000780,open,magnetometer: retire
+T-341,theories/current/paired-turn-cue.md,paired-turn-cue/turn.py --details,openings that qualify,at least 10,7,7,7,inconclusive,same
+T-429 (#436),theories/failed/paired-swing.md,paired_swing.py,gain with the pair,above 0,-0.0359948,-0.0103226,-0.0103226,retired,same
+T-429 (#436),theories/failed/paired-swing.md,paired_swing.py --later,"the same, later",above 0,-0.108402,-0.108402,-0.108402,retired,same
+T-85,theories/failed/pulse-turn-5s.md,pulse_turn_5s.py --audit --details,"error saved with the cue, development, %",at least 5 in both,-0.043,-0.017,-0.017,failed,same
+T-85,theories/failed/pulse-turn-5s.md,pulse_turn_5s.py --transfer --details,"the same, separate date, %",at least 5 in both,+2.583,+2.523,+2.523,failed,same
+T-85,theories/failed/pulse-turn-5s.md,pulse_turn_5s.py --paired,"two wearers of one call: error saved with their own cues, %","none, exploratory",+0.42,-2.08,-2.08,failed,same
+T-369,theories/failed/rare-turn.md,rare_turn.py --details,gain with rarity on later dates,above 0,-0.00815168,-0.00801939,-0.00801939,not supported,same
+T-369,theories/failed/rare-turn.md,rare_turn_check.py,"the same, counted again",above 0,-0.0081516781,-0.0080193943,-0.0080193943,not supported,same
+T-610,theories/current/shared-search.md,shared-search/score.py --rows,"smallest possible gain, degrees",at least 0.5 for a candidate,-1.530154,-1.393754,-1.049280,inconclusive,same
+T-610,theories/current/shared-search.md,shared-search/score.py --rows,"largest possible gain, degrees",below 0.5 to retire,0.733381,0.700184,0.611613,inconclusive,same
+T-212,theories/current/stretch.md,stretch.py --details,"error saved with the stretch, degrees",at least 0.5,0.0407170,0.0428661,0.0450735,inconclusive,same
+T-212,theories/current/stretch.md,stretch.py --details,tail against moved stretches,at most .05,0.5052,0.5546,0.6076,inconclusive,same
+T-940,theories/failed/tilt-side.md,tilt_side.py,gain over the whale's own history,above 0,-0.007064,-0.007465,-0.007986,retired,same
+T-940,theories/failed/tilt-side.md,tilt_side_check.py,"the same, counted again",above 0,-0.007064,-0.007465,-0.007986,retired,same
+T-309,theories/failed/turn-sign.md,turn_sign.py --details --check,"error saved against the repeat, degrees",above 0,-0.25038366,-0.13450802,-0.52846926,retired,same
+T-551,theories/failed/turn-timing.md,turn_timing.py --details,"share of pairs won, mean of dates",above .5,0.2714,0.2714,0.2714,retired,same
+T-429 (#454),theories/failed/turn-window.md,turn_window.py,gain for the listener,above 0,-0.084677,-0.063053,-0.063053,retired,same
+T-429 (#454),theories/failed/turn-window.md,turn_window.py,listener minus caller,above 0,-0.125086,-0.105704,-0.105704,retired,same
+T-1428,theories/current/who-bends-first.md,who-bends-first/corrected.py,"headings alike in the last minute, p",at most .05,0.1302,0.0369,0.0865,not shown,magnetometer: shown
+T-429,theories/current/heard-call.md,without_091.py,"after the call without 1 April, whole dates, p",at most .05,0.0932,0.1242,0.1242,inconclusive,same
+T-429,theories/current/stillness.md,without_091.py,"prediction 1 without 1 April, p",at most .025,0.0076,0.0287,0.0287,held,both: above .025
+T-429,theories/current/stillness.md,without_091.py,"prediction 3 without 1 April, p",at most .025,0.0063,0.0075,0.0075,held,same
+T-1431,theories/failed/coda-1431.md,coda_1431.py,"dates on which it beats shared, own history and the opposite",all 3,0 of 3,0 of 3,0 of 3,retired,same
+T-1235,theories/failed/coda-1235.md,coda_1235.py --summary,"dates on which it beats geometry, own history and the mirror",all 3,1 of 3,0 of 3,1 of 3,retired,same
+T-1380,theories/current/coda-1380.md,coda_1380.py,forecasts on 19 March,at least 10,4,4,4,inconclusive,same
+T-1145,theories/current/coda-1145.md,coda_1145.py --cases,target events,at least 5,3,3,3,inconclusive,same
+T-31,theories/failed/recipient-roll.md,roll.py --details,gain with the tempo,at least .01,-0.00505890,-0.00505890,-0.00505890,retired,same
+T-760,theories/failed/hydrotime.md,hydrotime.py --details,"gain with the other voice's start, development, nats",above 0 in both,-0.009299,-0.009299,-0.009299,failed,same
+T-760,theories/failed/hydrotime.md,hydrotime.py --details,"gain with the other voice's start, later, nats",above 0 in both,+0.036737,+0.036737,+0.036737,failed,same
+T-1578,theories/failed/coda-1578.md,axial_audit.py,"gain over the shared history, full windows only",at least .002,-0.001646,-0.001761,-0.001663,retired,same
+T-1189,theories/failed/coda-1189.md,coda_1189.py --summary,"gain over the shared history, sector",at least .002,-0.0030290,-0.0045451,-0.0053396,retired,same
+T-1189,theories/failed/coda-1189.md,coda_1189.py --summary,"gain over the shared history, pressure",at least .002,-0.0070116,-0.0070282,-0.0073235,retired,same
+T-1189,theories/failed/coda-1189.md,coda_1189.py --summary,"gain over the shared history, overshoot",at least .002,-0.0112453,-0.0142600,-0.0141456,inconclusive,same
+T-1189,theories/failed/coda-1189.md,coda_1189.py --summary,overshoots after a gap,at least 5,5,1,1,inconclusive,same: too few after both repairs
+T-1487,theories/current/deaf-surface.md,moved-first/score.py --real,"turning before another whale's call, p",below .0167,0.2860,0.4279,0.4279,not supported,same
+T-1487,theories/current/deaf-surface.md,moved-first/score.py --planted,"planted turns found, 40%",none,0.85,0.97,0.97,sensitivity,same
+T-1487,theories/current/deaf-surface.md,moved-first/check.py,"the same, second program, p",below .0167,0.0078,0.0361,0.0361,not used,both: above .0167
+T-1487,theories/current/deaf-surface.md,moved-first/surface.py,"the same without the surface, p",below .0167,0.0752,0.0440,0.0440,not supported,same
+T-904,theories/current/frame-qc.md,frame-qc/audit.py,"early panel, flags on sharp turns",at most .10,0.017300,0.008616,0.008616,target met,same
+T-1767,theories/current/late-click.md,late-click/move.py --real,"more turning before a pause, % (95% interval)",interval above 0,+3.3 (-0.6 to +7.5),+3.2 (-0.7 to +7.5),+3.2 (-0.7 to +7.5),not shown,same
+T-931,theories/failed/lull-timing.md,lull-timing/check.py --origins,"one whale's agreement of two sensors, planned order",none,0.848823,0.99963,0.99963,diagnostic,same
+T-835,theories/current/previous-cue.md,previous_cue_check.py,"largest error the previous cue can explain, degrees",the target of 1,0.291579,0.291655,0.291655,too few cases to tell,same
+T-936,theories/current/motion-transfer-test.md,motion_transfer_test_check.py,"gain of the first gap over: history, counted again",above 0,+0.001467,-0.000964,+0.001188,open,magnetometer: retire
+T-1428,theories/current/who-bends-first.md,who-bends-first/checks.py,"headings alike in the last 30 s, p",at most .05,0.2278,0.0968,0.1332,not shown,same
+T-1428,theories/current/who-bends-first.md,who-bends-first/checks.py,"headings alike in the last 120 s, p",at most .05,0.0729,0.0130,0.0517,not shown,magnetometer: below .05
+T-1428,theories/current/who-bends-first.md,who-bends-first/who_bends_first.py,"headings alike in the last minute, first program, p",at most .05,0.2902,0.1086,0.2120,not shown,same
+T-1134,theories/failed/coda-1134.md,coda_1134_check.py --cases,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1145,theories/current/coda-1145.md,coda_1145_check.py --cases,case lines that differ from the scorer,0,0,0,0,inconclusive,same
+T-1146,theories/failed/coda-1146.md,coda_1146_check.py --cases,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1189,theories/failed/coda-1189.md,coda_1189_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1219,theories/failed/coda-1219.md,coda_1219_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1235,theories/failed/coda-1235.md,coda_1235_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1380,theories/current/coda-1380.md,coda_1380_check.py,case lines that differ from the scorer,0,0,0,0,inconclusive,same
+T-1431,theories/failed/coda-1431.md,coda_1431_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1482,theories/failed/coda-1482.md,coda_1482_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1516,theories/failed/coda-1516.md,coda_1516_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1536,theories/failed/coda-1536.md,coda_1536_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1547,theories/failed/coda-1547.md,coda_1547_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1578,theories/failed/coda-1578.md,coda_1578_check.py,case lines that differ from the scorer,0,0,0,0,retired,same
+T-1614,theories/current/tagged-course.md,tagged-course/course.py,"same course below 100 m, four dates, and p","above +.278 / +.293 / +.309, 95% of re-paired strangers",+0.185 p 0.1705,+0.250 p 0.0897,+0.485 p 0.0008,inconclusive,"accelerometer: held, which it cannot claim"
+T-1614,theories/current/tagged-course.md,tagged-course/course.py,"forecast from the other whale's course, and p",+.081 / +.083 / +.087,+0.063 p 0.128,+0.059 p 0.156,+0.134 p 0.003,inconclusive,"accelerometer: held, which it cannot claim"
+T-1614,theories/current/tagged-course.md,tagged-course/course.py,"course changes within dives, and p",+.099 / +.106 / +.103,-0.026 p 0.6668,+0.000 p 0.5049,+0.065 p 0.1395,inconclusive,same
+T-498,theories/failed/steering.md,steering/score.py,"error saved with the rhythm, degrees",at least 0.5,-0.051323,-0.024035,-0.065913,retired,same
+T-498,theories/failed/steering.md,steering/check.py,"the same, counted again",at least 0.5,-0.051323,-0.024035,-0.065913,retired,same
+T-1406,theories/failed/which-ear.md,which-ear/score.py --real,"rolls to one side after a call, p",below .0167,0.6731,0.6731,0.6448,not supported,same
+T-1406,theories/failed/which-ear.md,which-ear/score.py --real,"turns to one side after a call, p",below .0167,0.2297,0.4506,0.1662,not supported,same
+T-1406,theories/failed/which-ear.md,which-ear/score.py --real,"each tag has a side of its own, p",below .0167,0.0105,0.0045,0.0045,not supported,same
+T-1406,theories/failed/which-ear.md,which-ear/check.py,"rolls to one side, second program, p",below .0167,0.1834,0.1834,0.1659,not supported,same
+T-1406,theories/failed/which-ear.md,which-ear/check.py,"turns to one side, second program, p",below .0167,0.4953,0.5110,0.3302,not supported,same
+T-1406,theories/failed/which-ear.md,which-ear/under.py,"each tag has a side of its own, without the surface, p",below .0167,0.9068,0.9218,0.9218,not supported,same
+T-536,theories/failed/roll-return.md,roll_return.py --details --s01,gain with the pulse shift,above 0,-0.033440,-0.033440,-0.030336,failed,same
+T-293,theories/current/paired-turns.md,paired_turns.py,reversals of the frequency order after turns of 30 degrees or more / of 10 or less,none,12 of 31 / 11 of 26,18 of 31 / 2 of 12,22 of 40 / 7 of 18,exploratory,same
+T-429,theories/current/heard-call.md,heard_call.py --details,leading measure further from 50% after the call than before (95% interval over dates),interval above 0,+0.0281 (-0.0734 to +0.1138),+0.0281 (-0.0734 to +0.1138),+0.0281 (-0.0734 to +0.1138),inconclusive,same
+T-429,theories/current/heard-call.md,heard_call.py --details,"anything unusual after the call, p",at most .05,0.0041,0.0044,0.0044,inconclusive,same
+T-429,theories/current/heard-call.md,heard_call.py --followup,"after minus before, whole dates, p",at most .05,0.0377,0.0548,0.0548,withdrawn before,"both: above .05, a claim that the page had withdrawn"
+T-1938,theories/current/caller-own-turn.md,caller_own_turn.py --retag --tags --held,"gain with the caller's own coda, later dates",above 0,+2.8292,+1.7883,+1.7883,inconclusive,same
+T-1938,theories/current/caller-own-turn.md,caller_own_turn.py --retag --tags --held,"the same against rotated codas, p","at most .05 to hold, above .20 to fail",0.126,0.137,0.137,inconclusive,same
+T-1938,theories/current/caller-own-turn.md,caller_own_turn.py --retag --tags --dev,gain of the chosen cue on the development dates,"above 0, or the plan has it reported",+0.1291,-0.5576,-0.5576,inconclusive,"same: below 0 after both repairs, which the plan asks to report"
+T-1938,theories/current/caller-own-turn.md,caller_own_turn_check.py,"gain on later dates, counted again",above 0,+2.8292,+1.7883,+1.7883,inconclusive,same
+T-1938,theories/current/caller-own-turn.md,caller_own_turn_check.py,"p, counted again","at most .05 to hold, above .20 to fail",0.120,0.140,0.140,inconclusive,same
+T-1938,theories/current/caller-own-turn.md,caller_own_turn_posthoc.py --retag --tags,p with 499 rotations,"at most .05 to hold, above .20 to fail",0.134,0.152,0.152,inconclusive,same
+T-1938,theories/current/caller-own-turn.md,caller_own_turn_review.py --retag --tags,p with other rotations,"at most .05 to hold, above .20 to fail",0.118,0.136,0.136,inconclusive,same
+T-1943,theories/failed/unanswered-turn.md,unanswered_turn.py,"extra turn after an unanswered call, degrees (95% interval)",interval above 0,+2.12 (-2.72 to +10.13),+0.55 (-2.60 to +10.18),+0.55 (-2.60 to +10.18),not supported,same
+T-1943,theories/failed/unanswered-turn.md,unanswered_turn_check.py,"the same, counted again",interval above 0,+2.12 (-2.70 to +9.84),+0.55 (-2.59 to +9.71),+0.55 (-2.59 to +9.71),not supported,same
+T-1943,theories/failed/unanswered-turn.md,unanswered_turn_latency.py,"mean turn when no reply came within 30 s, degrees",none,19.2,5.9,5.9,description,same
+T-429,theories/current/stillness.md,stillness.py,"prediction 1: slower rotation 2 to 4 s after a call, p by date, without the largest date, by linked dates","at most .025, .025, .05",0.0040 0.0088 0.0095,0.0158 0.0301 0.0095,0.0158 0.0301 0.0095,held,"both: inconclusive (known, #1613)"
+T-429,theories/current/stillness.md,stillness.py,"prediction 2: less rotation after a new voice than after the same, p by date, without the largest date, by linked dates","at most .025, .025, .05",0.7747 0.5674 0.8279,0.6915 0.3959 0.6451,0.6915 0.3959 0.6451,failed,same
+T-429,theories/current/stillness.md,stillness.py,"prediction 3: as 1, on calls that 1 left out, p by date, without the largest date, by linked dates","at most .025, .025, .05",0.0037 0.0072 0.0329,0.0046 0.0087 0.0329,0.0046 0.0087 0.0329,repeated,same
+T-429,theories/current/stillness.md,stillness.py --followup,"predictions 1 and 3 together, the same three p","none, a follow-up",0.0021 0.0050 0.0095,0.0036 0.0095 0.0244,0.0036 0.0095 0.0244,follow-up,same
+T-429,theories/current/stillness.md,stillness_check.py,"prediction 1, counted again, p by date",at most .025,0.0045,0.0166,0.0166,held,same
+T-429,theories/current/stillness.md,stillness_check.py,"prediction 1, counted again, p without the largest date",at most .025,0.0099,0.0332,0.0332,held,"both: inconclusive (known, #1613)"
+T-1079,theories/failed/same-call.md,same-call/same_call.py --score,"largest of five changes after a repeated call, p",at most .01,0.2926,0.2679,0.2679,not supported,same
+T-496,theories/failed/search-return.md,search-return/score.py --out,"error saved with the other tag's return, development, %",at least 0.5,+0.0175,+0.0143,+0.0143,retired,same
+T-496,theories/failed/search-return.md,search-return/score.py --later --out,"error saved with the other tag's return, later, %",at least 0.5,-0.1083,-0.0898,-0.0898,retired,same
+T-1331,experiments/listener-days/README.md,listener-days/power.py --quiet --pick,"recording days needed to notice more body rotation after one call in five, 5 calls a day",none,18,18,18,design calculation,same
+T-1331,experiments/listener-days/README.md,listener-days/check.py,"the same, second program",none,15,15,15,design calculation,same
+T-1329,theories/failed/tilt-mismatch.md,tilt-mismatch/score.py --rows,"error saved with the tempo difference, development, %",at least 1,-5.78381,-5.78381,-6.48029,retired,same
+T-1329,theories/failed/tilt-mismatch.md,tilt-mismatch/score.py --later --rows,"the same, later (too few dates)",above 0,-1.05470,-1.05470,+0.32847,retired,same: the early dates decide
+T-1329,theories/failed/tilt-mismatch.md,tilt-mismatch/check.py,"the same, development, counted again, %",at least 1,-5.784,-5.784,-6.480,retired,same
+T01 (#1353),theories/failed/turn-allocation.md,turn-allocation/score.py --rows,"error saved with the uneven opening, development, %",at least 1,-0.24280,-0.20746,-0.24697,retired,same
+T01 (#1353),theories/failed/turn-allocation.md,turn-allocation/score.py --later --rows,"the same, later, %",above 0,-0.51269,-0.44465,-0.71147,retired,same
+T01 (#1353),theories/failed/turn-allocation.md,turn-allocation/check.py,"the same, development, counted again, %",at least 1,-0.243,-0.207,-0.247,retired,same
+T01 (#1353),theories/failed/turn-allocation.md,turn-allocation/check.py,"the same, later, counted again, %",above 0,-0.513,-0.445,-0.711,retired,same
+T-1307,theories/failed/turn-excess.md,turn-excess/score.py --rows,"error saved with the imbalance of the opening, development, %",at least 1,-0.17804,-0.18211,-0.11267,retired,same
+T-1307,theories/failed/turn-excess.md,turn-excess/score.py --later --rows,"the same, later, %",above 0,+0.05676,-0.23942,-0.62037,retired,same: the early dates decide
+T-1307,theories/failed/turn-excess.md,turn-excess/check.py,early forecasts that agree with the scorer,all 575,575,575,575,retired,same
+T-1307,theories/failed/turn-excess.md,turn-excess/check.py,later forecasts that agree with the scorer,all 131,131,131,131,retired,same
+T-1332,theories/failed/start-before-turn.md,start-before-turn/forecast.py --rows,"error saved with four or more clicks, early dates",at least 0.001,-0.000022,-0.000658,-0.000498,retired,same
+T-1332,theories/failed/start-before-turn.md,start-before-turn/check.py,"the same, counted again",at least 0.001,-0.000022,-0.000658,-0.000498,retired,same
+T-527,theories/failed/search-reversal.md,search-reversal/score.py,"error saved after faster search clicks, four dates",above 0,-0.000339,-0.000700,-0.000670,retired,same
+T-1406,theories/failed/which-ear.md,which-ear/moment.py,"size of the side at the call itself, p","none, a follow-up",0.0117,0.0070,0.0070,not supported,same
+T-527,theories/failed/search-reversal.md,search-reversal/check.py,"the same, counted again",above 0,-0.000339,-0.000700,-0.000670,retired,same
+T-610,theories/current/shared-search.md,shared-search/check.py,"largest possible gain, counted again, degrees",below 0.5 to retire,0.733381,0.700184,0.611613,inconclusive,same
+T-1838,theories/current/left-roll.md,right-handed/attack.py,"full turns by the left side, % (p)",a check,66.2 (0.0000),66.2 (0.0000),68.4 (0.0000),held,same
+T-1838,theories/current/left-roll.md,right-handed/circle.py,"one common turn while upright, p",below .05,0.550,0.846,0.384,none,same
+T-1838,theories/current/left-roll.md,right-handed/circle.py,"turning upright against rolling, p",below .05,0.461,0.418,0.101,none,same
+T-1838,theories/current/left-roll.md,right-handed/circle.py,"one common turn while upside down, p","none, the plan gives it no vote",0.522,0.042,0.255,none,"same: below .05 with the magnetometer wrong, but it has no vote"
+T-1838,theories/current/left-roll.md,right-handed/more.py,"second half of the rolls of a tag by the left side, % (p)",a check,60.8 (0.0063),60.8 (0.0063),62.6 (0.0009),held,same
+T-1838,theories/current/left-roll.md,right-handed/place.py,"left side on tags that sit on the right flank, p",a check,0.0340,0.0340,0.0076,held,same
+T-1838,theories/current/left-roll.md,right-handed/catch_why.py,"side near long breaks, p",a check,0.069,0.069,0.209,undecided,same
+T-1838,theories/current/left-roll.md,right-handed/side.py,"files in which the field dips below the horizon, as it must there",27 of 27,26,27,27,description,same
+T-1493,theories/current/woken.md,before-speaking/score.py --planted,share of made-up rolls of 20 degrees that the test finds,none,0.74,0.74,0.81,sensitivity,same
+T-496,theories/failed/search-return.md,search-return/check.py,"the same without possible copies, development, %",at least 0.5,+0.0076,+0.0071,+0.0071,retired,same
+T-1632,experiments/behaviour-labels/README.md,behaviour-labels/build.py,"agreement of two programs on resting, its own repair of 114b taken out",none,0.97,0.89,0.89,description,same
+T-1632,experiments/behaviour-labels/README.md,behaviour-labels/build.py,"agreement on lying level at the surface, its own repair taken out",none,0.88,0.95,0.95,description,same
+T-1894,theories/current/scan-step.md,scan-step/sideways.py --held,"slope sideways on the three tags, its own repair taken out (p)",p below .05,-0.57 (0.0033),-0.55 (0.0066),-0.55 (0.0066),"held by its rule, on one whale of three",same
+T-644,theories/failed/spectral-glide.md,spectral_glide.py --rows,"error saved with the spectral shift, %",at least 2,-0.075,-0.052,-0.052,retired,same
+T-644,theories/failed/spectral-glide.md,spectral_glide.py --clock,"the same with the clock of 091a, %",a check,+0.629,+0.657,+0.657,retired,same
+T-644,theories/failed/spectral-glide.md,spectral_glide.py --clock,"the same with the clock of 091b, %",a check,+0.488,+0.583,+0.583,retired,same
+T-1838,theories/current/left-roll.md,right-handed/score.py --real,"rolls by the left side, % (p)",p below .025,62.3 (0.0001),62.3 (0.0001),63.2 (0.0001),held,same
+T-1838,theories/current/left-roll.md,right-handed/score.py --real,"a side of its own for each tag, p",below .025,0.0010,0.0010,0.0865,"held, withdrawn on the page","accelerometer: not held (known, its page)"
+T-1838,theories/current/left-roll.md,right-handed/check.py,"rolls by the left side, second program, % (p)",p below .025,62.0 (0.0001),62.0 (0.0001),63.0 (0.0001),held,same
+T-1838,theories/current/left-roll.md,right-handed/catch.py --real,"side at a catch against other rolls, p",below .05,0.4337,0.4337,0.2633,undecided,same
+T-429,theories/current/heard-call.md,heard_call_check.py,"anything unusual after the call, counted again, p",at most .05,0.0046,0.0043,0.0043,inconclusive,same
+T-429,theories/current/heard-call.md,heard_call_check.py,"leading measure before the call, share, % (after the call 61.70 in all three)",after further from 50 than before,65.29,65.48,65.48,inconclusive,same
+T-642,theories/current/expected-turn.md,expected_turn_check.py,"error saved with the return, development, counted again, %",at least 1,+1.879,+1.677,+1.677,passes its average checks,same
+T-642,theories/current/expected-turn.md,expected_turn_check.py,"the same on later dates, %",above 0,+0.119,+0.113,+0.113,passes its average checks,same
+T-429 (#436),theories/failed/paired-swing.md,paired_swing_check.py,"gain with the pair, counted again",above 0,-0.0359948,-0.0103226,-0.0103226,retired,same
+T-429 (#436),theories/failed/paired-swing.md,paired_swing_check.py,"the same, later, counted again",above 0,-0.108402,-0.108402,-0.108402,retired,same
+T-429 (#454),theories/failed/turn-window.md,turn_window_check.py,"gain for the listener, counted again",above 0,-0.084677,-0.063053,-0.063053,retired,same
+T-429 (#454),theories/failed/turn-window.md,turn_window_check.py,"listener minus caller, counted again",above 0,-0.125086,-0.105704,-0.105704,retired,same
+T-566,theories/failed/gap-sweep.md,gap-sweep/check.py,"the same, counted again",at least .0005,-0.000172,-0.000210,-0.000209,retired,same
+T-945,theories/failed/wearer-transfer.md,wearer_transfer.py,gain of the first gap on other tags over: the whale's own history,above 0 for all four,+0.001674,-0.000757,+0.001396,retired,same: the average of the three gaps decides
+T-945,theories/failed/wearer-transfer.md,wearer_transfer.py,gain of the first gap on other tags over: the average of the three gaps,above 0 for all four,-0.000228,-0.002614,+0.000434,retired,accelerometer: open
+T-945,theories/failed/wearer-transfer.md,wearer_transfer.py,gain of the first gap on other tags over: the training median,above 0 for all four,+0.043308,+0.043608,+0.043767,retired,same
+T-945,theories/failed/wearer-transfer.md,wearer_transfer.py,gain of the first gap on other tags over: another gap of the same tag,above 0 for all four,+0.014679,+0.015561,+0.015377,retired,same
+T-509,theories/current/shallow-search.md,shallow-search/influence.py,error saved on 50 slower groups in April,"none, a follow-up",+0.044094,+0.044094,+0.044094,follow-up,same
+behaviour labels,experiments/behaviour-labels/README.md,behaviour-labels/lookahead.py --sum,share of labels that a cut 60 s later still changes,"none, a check of the labels",0.002,0.002,0.002,labels,same
+T-329,theories/failed/dialect-turn.md,dialect_turn.py --later --details,"error saved with the regional rhythm, %",above 0,-0.46,-0.80,-0.80,retired,same
+T-329,theories/failed/dialect-turn.md,dialect_turn.py --later --details,"the same on dates used before, %","above 0, not enough alone",-2.08,-1.84,-1.84,retired,same
+T-329,theories/failed/dialect-turn.md,dialect_turn.py --later --details,"the same on the one later date, %","above 0, not enough alone",+3.81,+3.30,+3.30,retired,same
+#1454,theories/failed/coda-roll.md,coda-roll/score.py --rows,"error saved with the slowing, %",at least 1,-0.85,-0.91,-1.02,retired,same
+#1454,theories/failed/coda-roll.md,coda-roll/recount.py --audit,"the same, counted again, %",at least 1,-0.85,-0.91,-1.02,retired,same
+#1089,theories/failed/reversal.md,reversal.py --later --rows,"error saved with A's vote, early dates",at least .005 in both,+0.017346,+0.017335,+0.017337,retired,same
+#1089,theories/failed/reversal.md,reversal.py --later --rows,"the same, later dates",at least .005 in both,+0.004855,+0.004873,+0.004875,retired,same
+#1089,theories/failed/reversal.md,reversal.py --later --rows,"the same, later dates without 12 April 2016",above 0,-0.001707,-0.001687,-0.001685,retired,same
+#1089,theories/failed/reversal.md,reversal_check.py --later,"early dates, counted again",at least .005 in both,+0.017346,+0.017335,+0.017337,retired,same
+#1089,theories/failed/reversal.md,reversal_check.py --later,"later dates, counted again",at least .005 in both,+0.004855,+0.004873,+0.004875,retired,same
+T-487,theories/failed/individual-sound.md,individual_sound.py,"error saved with the unusual sound, early dates",at least .005 in both,-0.002215,-0.002215,-0.002483,retired,same
+T-487,theories/failed/individual-sound.md,individual_followup.py,"error saved with unusual changes inside a coda, early dates",above 0 in both,-0.010494,-0.010494,-0.012003,failed,same
+T-487,theories/failed/individual-sound.md,individual_sound.py,"the same, later dates",at least .005 in both,+0.003346,+0.003346,+0.003211,retired,same
+T-487,theories/failed/individual-sound.md,individual_followup.py,"error saved with unusual changes inside a coda, later dates",above 0 in both,+0.006924,+0.006924,+0.006933,failed,same
+T-487,theories/failed/individual-sound.md,individual-check/check.py,"error saved with the unusual sound, early dates, counted again",at least .005 in both,-0.002215,-0.002215,-0.002483,retired,same
+T-487,theories/failed/individual-sound.md,individual-check/check.py,"the same, later dates, counted again",at least .005 in both,+0.003346,+0.003346,+0.003211,retired,same
+T-487,theories/failed/individual-sound.md,individual-check/balance.py,"sound error from the same whale minus a mixed library, dB",below 0,+0.686,+0.686,+0.701,failed,same
+T-1079,theories/failed/same-call.md,same-call/check.py,"the same, counted again, p",at most .01,0.2999,0.2747,0.2747,not supported,same

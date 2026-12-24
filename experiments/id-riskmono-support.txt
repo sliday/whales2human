@@ -1,0 +1,12 @@
+components 173 anchors 1275 unique audio cuts 1256
+losses {'fewer than seven isolated': 101} timing 72 clipped 5
+upper counts including all starts per component [((1, 1), 36), ((2, 1), 4), ((2, 2), 42), ((3, 2), 2), ((3, 3), 3), ((4, 2), 1)]
+all 67 (rows,names): count [((1, 1), 31), ((2, 1), 1), ((2, 2), 34), ((3, 2), 1)]
+common 62 (rows,names): count [((1, 1), 31), ((2, 2), 31)]
+2005-01-23 26 (rows,names): count [((1, 1), 14), ((2, 1), 1), ((2, 2), 11)]
+2005-02-01 6 (rows,names): count [((2, 2), 6)]
+2005-02-02 2 (rows,names): count [((2, 2), 2)]
+2005-02-03 13 (rows,names): count [((2, 2), 12), ((3, 2), 1)]
+2005-02-07 7 (rows,names): count [((1, 1), 5), ((2, 2), 2)]
+2005-02-17 4 (rows,names): count [((1, 1), 3), ((2, 2), 1)]
+2005-02-18 9 (rows,names): count [((1, 1), 9)]

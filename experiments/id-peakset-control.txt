@@ -1,0 +1,36 @@
+S04 verified 391 original probabilities and decisions
+Remote verified 146 original probabilities and decisions
+trials 67
+different picks past bounded 0
+different picks past future 1
+different picks past all 2
+different picks past greedy 3
+different picks bounded future 1
+different picks bounded all 2
+different picks bounded greedy 3
+different picks future all 3
+different picks future greedy 4
+different picks all greedy 1
+size 938
+past 323
+past_selected 2
+future 92
+future_selected 2
+first 1 3 10 100 all median maximum 17 21 28 37 38 2.0 110
+trials 35
+different picks past bounded 0
+different picks past future 1
+different picks past all 0
+different picks past greedy 1
+different picks bounded future 1
+different picks bounded all 0
+different picks bounded greedy 1
+different picks future all 1
+different picks future greedy 2
+different picks all greedy 1
+size 490
+past 170
+past_selected 2
+future 45
+future_selected 2
+first 1 3 10 100 all median maximum 5 7 11 16 17 5.0 110

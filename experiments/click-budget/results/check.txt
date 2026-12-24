@@ -1,0 +1,1 @@
+562 pairs of hunts in a row on 111 tags, slope -0.18 (95% -0.32 to -0.03); 0 = by time, 1 = by count

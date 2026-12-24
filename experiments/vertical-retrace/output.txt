@@ -1,0 +1,82 @@
+sw02_254a 27618 55200.0166015625 81399.3203125
+sw02_254b 14726 55200.236328125 79567.2734375
+sw02_254c 20020 55200.26171875 79511.3359375
+sw03_253a 35132 678.121104166667 22103.6206666669
+sw03_253b 55756 731.0281875 42624.2500729168
+sw03_253c 30184 2651.1946458333327 20419.2480416667
+pm10_222a 18802 44930.67 65687.62
+pm10_222b 30004 46252.05 99675.23999999999
+pm10_228a 51366 37051.68 108558.88
+pm10_228b 39821 43722.97 95700.4
+miss sw02_254a sw02_254b 74280 74400 -1.6331
+miss sw02_254a sw02_254c 55800 55680 -15.7666
+miss sw02_254a sw02_254c 61080 61320 -1.5333
+miss sw02_254a sw02_254c 74280 74160 -6.0539
+miss sw02_254b sw02_254a 57480 57600 -6.1662
+miss sw02_254b sw02_254a 74880 75120 0.0
+miss sw02_254b sw02_254c 57120 57240 -1.1397
+miss sw02_254c sw02_254a 57480 57600 -6.1662
+miss sw02_254c sw02_254a 61080 61320 -1.4181
+miss sw02_254c sw02_254a 74280 73680 -2.8243
+miss sw02_254c sw02_254b 74520 74760 -1.3602
+0 sw02_254 {'grid': 1246, 'eligible': 167, 'matched': 24, 'lostHigh': 5, 'lostLow': 4, 'unused': 119} bouts 8 complete 16 positive 5
+pre concurrent future primary high low -1.05423 0.2996 -1.18758 -1.48718 0.79963 1.98721
+miss sw03_253a sw03_253b 4560 5040 -2.9274
+miss sw03_253a sw03_253b 12000 12120 0.0
+miss sw03_253a sw03_253b 14640 15000 -4.6993
+miss sw03_253b sw03_253a 2040 1560 -9.7314
+miss sw03_253b sw03_253a 2280 2640 -8.2766
+miss sw03_253b sw03_253a 5160 4560 -13.3489
+miss sw03_253b sw03_253a 7920 8640 -1.284
+miss sw03_253b sw03_253a 14880 14640 -0.7148
+miss sw03_253b sw03_253c 12720 12000 0.0
+miss sw03_253b sw03_253c 18240 17760 -4.465
+miss sw03_253c sw03_253a 12240 12360 0.0
+miss sw03_253c sw03_253b 17880 18600 -7.3297
+0 sw03_253 {'grid': 1352, 'eligible': 277, 'matched': 27, 'lostHigh': 1, 'lostLow': 6, 'unused': 223} bouts 12 complete 20 positive 8
+pre concurrent future primary high low 0.08408 -0.72803 -2.37654 -1.64852 0.94443 3.32097
+0 pm10_222 {'grid': 618, 'eligible': 41, 'matched': 1, 'lostHigh': 1, 'lostLow': 0, 'unused': 39} bouts 0 complete 0 positive 0
+miss pm10_228a pm10_228b 54240 53640 -0.8227
+miss pm10_228b pm10_228a 47280 48000 0.0
+0 pm10_228 {'grid': 1029, 'eligible': 141, 'matched': 4, 'lostHigh': 1, 'lostLow': 0, 'unused': 133} bouts 3 complete 3 positive 1
+pre concurrent future primary high low -3.90428 0.27422 0.39859 0.12436 1.03124 0.63265
+equal 0 -1.62481 -0.0514 -1.05518 -1.00378 0.9251 1.98028 tail 7 8 omit [-0.76208, -0.68141, -1.56785]
+-60 sw02_254 {'grid': 1246, 'eligible': 161, 'matched': 23, 'lostHigh': 5, 'lostLow': 8, 'unused': 115} bouts 7 complete 12 positive 3
+pre concurrent future primary high low -0.59805 -0.47743 -2.22175 -1.74432 1.33533 3.55708
+-60 sw03_253 {'grid': 1352, 'eligible': 271, 'matched': 25, 'lostHigh': 5, 'lostLow': 5, 'unused': 221} bouts 11 complete 15 positive 8
+pre concurrent future primary high low 0.21669 0.27089 -0.00865 -0.27954 2.60751 2.61616
+-60 pm10_222 {'grid': 618, 'eligible': 40, 'matched': 1, 'lostHigh': 0, 'lostLow': 0, 'unused': 38} bouts 1 complete 1 positive 0
+pre concurrent future primary high low 0.0 0.0 0.0 0.0 0.0 0.0
+-60 pm10_228 {'grid': 1029, 'eligible': 142, 'matched': 3, 'lostHigh': 2, 'lostLow': 0, 'unused': 136} bouts 1 complete 1 positive 1
+pre concurrent future primary high low -1.7764 0.44148 1.7764 1.33492 1.7764 0.0
+equal -60 -0.53944 0.05874 -0.1135 -0.17223 1.42981 1.54331 tail 12 16 omit [0.35179, -0.13646, -0.22965, -0.67462]
+removed added 34 24
+60 sw02_254 {'grid': 1246, 'eligible': 156, 'matched': 18, 'lostHigh': 5, 'lostLow': 1, 'unused': 120} bouts 6 complete 13 positive 6
+pre concurrent future primary high low -2.51082 2.09259 2.7909 0.69831 3.23004 0.43914
+60 sw03_253 {'grid': 1352, 'eligible': 274, 'matched': 28, 'lostHigh': 3, 'lostLow': 6, 'unused': 218} bouts 11 complete 19 positive 11
+pre concurrent future primary high low -0.425 -0.93477 0.20221 1.13698 2.46153 2.25932
+60 pm10_222 {'grid': 618, 'eligible': 39, 'unused': 37, 'matched': 1, 'lostHigh': 0, 'lostLow': 1} bouts 0 complete 0 positive 0
+60 pm10_228 {'grid': 1029, 'eligible': 143, 'matched': 7, 'lostHigh': 1, 'lostLow': 0, 'unused': 129} bouts 6 complete 6 positive 4
+pre concurrent future primary high low -1.41909 -2.6803 -0.1167 2.5636 0.51562 0.63232
+equal 60 -1.45164 -0.50749 0.9588 1.4663 2.06906 1.11026 tail 1 8 omit [1.85029, 1.63096, 0.91765]
+removed added 29 28
+-300 sw02_254 {'grid': 1246, 'eligible': 158, 'matched': 22, 'lostHigh': 6, 'lostLow': 6, 'unused': 114} bouts 6 complete 11 positive 4
+pre concurrent future primary high low 2.21861 -0.41344 -1.27306 -0.85963 1.24409 2.51716
+-300 sw03_253 {'grid': 1352, 'eligible': 277, 'matched': 33, 'lostHigh': 9, 'lostLow': 8, 'unused': 211} bouts 12 complete 18 positive 5
+pre concurrent future primary high low 0.46207 0.32037 -1.17568 -1.49604 1.28722 2.4629
+-300 pm10_222 {'grid': 618, 'eligible': 38, 'unused': 36, 'matched': 1, 'lostHigh': 0, 'lostLow': 0} bouts 1 complete 1 positive 0
+pre concurrent future primary high low 0.0 0.0 0.0 0.0 0.0 0.0
+-300 pm10_228 {'grid': 1029, 'eligible': 146, 'matched': 9, 'lostHigh': 2, 'lostLow': 3, 'unused': 128} bouts 3 complete 4 positive 2
+pre concurrent future primary high low 2.1223 -0.70589 -6.016 -5.31011 0.49399 6.50999
+equal -300 1.20075 -0.19974 -2.11618 -1.91645 0.75633 2.87251 tail 16 16 omit [-2.26872, -2.05658, -2.55526, -0.78522]
+removed added 35 30
+300 sw02_254 {'grid': 1246, 'eligible': 155, 'matched': 20, 'lostHigh': 2, 'lostLow': 5, 'unused': 115} bouts 7 complete 13 positive 6
+pre concurrent future primary high low -0.46035 1.29108 0.28963 -1.00144 1.80072 1.51109
+300 sw03_253 {'grid': 1352, 'eligible': 277, 'matched': 26, 'lostHigh': 8, 'lostLow': 5, 'unused': 225} bouts 11 complete 16 positive 8
+pre concurrent future primary high low 2.39794 0.27221 1.32 1.04779 3.05746 1.73745
+300 pm10_222 {'grid': 618, 'eligible': 35, 'matched': 1, 'lostHigh': 0, 'lostLow': 0, 'unused': 33} bouts 1 complete 1 positive 0
+pre concurrent future primary high low -4.14512 0.0 0.0 0.0 0.0 0.0
+300 pm10_228 {'grid': 1029, 'eligible': 142, 'matched': 7, 'lostHigh': 0, 'lostLow': 1, 'unused': 128} bouts 5 complete 6 positive 2
+pre concurrent future primary high low -1.14495 -4.08668 0.1767 4.26338 0.44057 0.26387
+equal 300 -0.83812 -0.63085 0.44658 1.07743 1.32469 0.87811 tail 4 16 omit [1.77039, 1.08731, 1.43658, 0.01545]
+removed added 34 31

@@ -1,0 +1,9 @@
+no clans at all, days differ in speed by 20% | agree 0.26
+  published names   | rank r median +0.95, p<.05 1.00
+  names from rhythm | rank r median +0.04, p<.05 0.00
+clans with an accent of 10%, true names | agree 0.51
+  published names   | rank r median +0.45, p<.05 0.60
+  names from rhythm | rank r median +0.22, p<.05 0.20
+clans with an accent of 20%, true names | agree 0.54
+  published names   | rank r median +0.75, p<.05 1.00
+  names from rhythm | rank r median +0.43, p<.05 0.20

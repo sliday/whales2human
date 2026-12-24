@@ -1,0 +1,3 @@
+sperm whale: tags 1, pauses 427, last gap longer than the one before in 74%, ten gaps earlier 49%, tags with more at the end 1
+Risso's dolphin: tags 9, pauses 720, last gap longer than the one before in 60%, ten gaps earlier 52%, tags with more at the end 8
+Sowerby's beaked whale: tags 2, pauses 37, last gap longer than the one before in 43%, ten gaps earlier 59%, tags with more at the end 1

@@ -1,0 +1,2700 @@
+{
+  "A_pseudo": 0.16755020343036595,
+  "A_real": 0.15298603289103854,
+  "C": 0.0001352483584455471,
+  "C_without_2014-04-16": 0.0001352483584455471,
+  "C_without_each_date": {
+    "sw061b": 0.00043987597899622713,
+    "sw078a": 7.503073174032308e-05,
+    "sw085a": -0.00013558919662634908,
+    "sw090b": 0.00012786383006060042,
+    "sw119b": 0.00016906044805693385
+  },
+  "G_pseudo": -0.0013643591868584353,
+  "G_real": -0.0012291108284128883,
+  "L_pseudo": 0.16618584424350752,
+  "L_real": 0.15175692206262564,
+  "by_date": {
+    "sw061b": {
+      "C": -0.0010832621237571731,
+      "G_pseudo": -0.000723841777550273,
+      "G_real": -0.001807103901307446,
+      "n": 19,
+      "pseudo_reversals": 4,
+      "real_reversals": 3
+    },
+    "sw078a": {
+      "C": 0.000376118865266443,
+      "G_pseudo": -8.126411793469586e-05,
+      "G_real": 0.00029485474733174715,
+      "n": 16,
+      "pseudo_reversals": 2,
+      "real_reversals": 1
+    },
+    "sw085a": {
+      "C": 0.0012185985787331317,
+      "G_pseudo": -0.0042975077741051245,
+      "G_real": -0.0030789091953719924,
+      "n": 36,
+      "pseudo_reversals": 9,
+      "real_reversals": 1
+    },
+    "sw090b": {
+      "C": 0.00016478647198533373,
+      "G_pseudo": -0.012263297826591663,
+      "G_real": -0.01209851135460633,
+      "n": 4,
+      "pseudo_reversals": 0,
+      "real_reversals": 1
+    },
+    "sw119b": {
+      "C": 0.0,
+      "G_pseudo": 0.01054411556188958,
+      "G_real": 0.01054411556188958,
+      "n": 2,
+      "pseudo_reversals": 1,
+      "real_reversals": 1
+    }
+  },
+  "id": "T-103 state-matched pseudo-issue audit / PR #1918",
+  "n_dates": 5,
+  "n_original_T103": 322,
+  "n_pairs": 77,
+  "n_unmatched_real": 245,
+  "pseudo_reversals": 16,
+  "pseudo_with_prior_annotated_coda_10s": 0,
+  "real_reversals": 7,
+  "real_with_prior_annotated_coda_10s": 72,
+  "relative_G_real": -0.008099207678353348,
+  "rows": [
+    {
+      "contrast": 0.0,
+      "cue": -1.0,
+      "match_distance": 1.1905306357379988,
+      "p": 0.14682374931224787,
+      "pseudo_saving": 0.016111766572040546,
+      "pseudo_tick": 19390,
+      "pseudo_y": 0,
+      "q": 0.07379327062859635,
+      "real_saving": 0.016111766572040546,
+      "real_tick": 17728,
+      "real_y": 0,
+      "s19a_row": 3651,
+      "tag": "sw119b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.08300503365134065,
+      "match_distance": 1.354053453887968,
+      "p": 0.22843557374166762,
+      "pseudo_saving": 0.004976464551738613,
+      "pseudo_tick": 66560,
+      "pseudo_y": 1,
+      "q": 0.2316672600262234,
+      "real_saving": 0.004976464551738613,
+      "real_tick": 19816,
+      "real_y": 1,
+      "s19a_row": 3656,
+      "tag": "sw119b"
+    },
+    {
+      "contrast": 0.005967068278105246,
+      "cue": 0.10184647637321902,
+      "match_distance": 0.963559069774652,
+      "p": 0.11966208561567093,
+      "pseudo_saving": -0.0007229333111280697,
+      "pseudo_tick": 4140,
+      "pseudo_y": 0,
+      "q": 0.12264561975472353,
+      "real_saving": 0.005244134966977176,
+      "real_tick": 1714,
+      "real_y": 1,
+      "s19a_row": 19,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.014595165800532961,
+      "match_distance": 1.5620029280416745,
+      "p": 0.1767535761056905,
+      "pseudo_saving": 0.002005510919555597,
+      "pseudo_tick": 76490,
+      "pseudo_y": 0,
+      "q": 0.17098630280403904,
+      "real_saving": 0.002005510919555597,
+      "real_tick": 1755,
+      "real_y": 0,
+      "s19a_row": 20,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.003966467465725666,
+      "cue": 0.015097753574357534,
+      "match_distance": 0.6659290006396534,
+      "p": 0.10230079935293236,
+      "pseudo_saving": -0.0035646278894136962,
+      "pseudo_tick": 73900,
+      "pseudo_y": 1,
+      "q": 0.10031756562006953,
+      "real_saving": 0.0004018395763119697,
+      "real_tick": 39047,
+      "real_y": 0,
+      "s19a_row": 101,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.01897225849330819,
+      "match_distance": 0.7008061729449455,
+      "p": 0.13359214226295965,
+      "pseudo_saving": 0.0012770632686706432,
+      "pseudo_tick": 38490,
+      "pseudo_y": 0,
+      "q": 0.12872372433136095,
+      "real_saving": 0.0012770632686706432,
+      "real_tick": 39390,
+      "real_y": 0,
+      "s19a_row": 112,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": -0.017748994862057346,
+      "cue": 0.19730792162162003,
+      "match_distance": 0.9641129911815302,
+      "p": 0.08617459981385141,
+      "pseudo_saving": 0.01614072562806812,
+      "pseudo_tick": 255410,
+      "pseudo_y": 1,
+      "q": 0.09504909724488005,
+      "real_saving": -0.0016082692339892245,
+      "real_tick": 144416,
+      "real_y": 0,
+      "s19a_row": 353,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.09604999832481641,
+      "match_distance": 0.4205129169253066,
+      "p": 0.079270055049047,
+      "pseudo_saving": -0.0003127800250864376,
+      "pseudo_tick": 106980,
+      "pseudo_y": 0,
+      "q": 0.08121897347643209,
+      "real_saving": -0.0003127800250864376,
+      "real_tick": 144739,
+      "real_y": 0,
+      "s19a_row": 373,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0048130283019013915,
+      "cue": 0.07852413550574888,
+      "match_distance": 0.5082385768270316,
+      "p": 0.08880224421075249,
+      "pseudo_saving": -0.00043319902501742953,
+      "pseudo_tick": 165870,
+      "pseudo_y": 0,
+      "q": 0.09120875836170314,
+      "real_saving": 0.004379829276883962,
+      "real_tick": 144780,
+      "real_y": 1,
+      "s19a_row": 374,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.07449959096612556,
+      "match_distance": 0.945920994352871,
+      "p": 0.11782542144100812,
+      "pseudo_saving": -0.00044632971824504035,
+      "pseudo_tick": 170820,
+      "pseudo_y": 0,
+      "q": 0.1197044679867724,
+      "real_saving": -0.00044632971824504035,
+      "real_tick": 145019,
+      "real_y": 0,
+      "s19a_row": 388,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.01840383159029504,
+      "match_distance": 0.4334628944237227,
+      "p": 0.08827234834137535,
+      "pseudo_saving": -0.006662051613951614,
+      "pseudo_tick": 253880,
+      "pseudo_y": 1,
+      "q": 0.0846261078592519,
+      "real_saving": -0.006662051613951614,
+      "real_tick": 145396,
+      "real_y": 1,
+      "s19a_row": 418,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.11482826153997916,
+      "match_distance": 0.9922679333837057,
+      "p": 0.14674522147299984,
+      "pseudo_saving": -0.004062447564052423,
+      "pseudo_tick": 187660,
+      "pseudo_y": 0,
+      "q": 0.1599893983650548,
+      "real_saving": -0.004062447564052423,
+      "real_tick": 145729,
+      "real_y": 0,
+      "s19a_row": 434,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.26953557337682205,
+      "match_distance": 1.1383136172261639,
+      "p": 0.17359078121504862,
+      "pseudo_saving": -0.013533428990677911,
+      "pseudo_tick": 35450,
+      "pseudo_y": 0,
+      "q": 0.20896695507550658,
+      "real_saving": -0.013533428990677911,
+      "real_tick": 146149,
+      "real_y": 0,
+      "s19a_row": 444,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.007482104329951069,
+      "match_distance": 1.2258615317745216,
+      "p": 0.1973927969629725,
+      "pseudo_saving": -0.0010474609286523426,
+      "pseudo_tick": 35160,
+      "pseudo_y": 0,
+      "q": 0.20002844103156336,
+      "real_saving": -0.0010474609286523426,
+      "real_tick": 146194,
+      "real_y": 0,
+      "s19a_row": 445,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.007981729941246839,
+      "match_distance": 0.5409279485089955,
+      "p": 0.14727004078743025,
+      "pseudo_saving": 9.255183372816611e-06,
+      "pseudo_tick": 77310,
+      "pseudo_y": 0,
+      "q": 0.14723861494240753,
+      "real_saving": 9.255183372816611e-06,
+      "real_tick": 146311,
+      "real_y": 0,
+      "s19a_row": 448,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": -0.017579549535061245,
+      "cue": 0.09393981117159383,
+      "match_distance": 1.3155811450398283,
+      "p": 0.12587368003993024,
+      "pseudo_saving": 0.015289486801174923,
+      "pseudo_tick": 110680,
+      "pseudo_y": 1,
+      "q": 0.13466345480746086,
+      "real_saving": -0.002290062733886322,
+      "real_tick": 162196,
+      "real_y": 0,
+      "s19a_row": 762,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.043402361703051534,
+      "match_distance": 0.8785232870943653,
+      "p": 0.1492482359598834,
+      "pseudo_saving": 0.00044398141465169794,
+      "pseudo_tick": 172440,
+      "pseudo_y": 0,
+      "q": 0.14775335705995088,
+      "real_saving": 0.00044398141465169794,
+      "real_tick": 167421,
+      "real_y": 0,
+      "s19a_row": 790,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.07780458649333545,
+      "match_distance": 1.31936959016995,
+      "p": 0.12546509592152993,
+      "pseudo_saving": -0.00028744854517670157,
+      "pseudo_tick": 170200,
+      "pseudo_y": 0,
+      "q": 0.12660544553760478,
+      "real_saving": -0.00028744854517670157,
+      "real_tick": 167665,
+      "real_y": 0,
+      "s19a_row": 802,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.18844266079735347,
+      "match_distance": 0.7452421248896454,
+      "p": 0.09776816800841731,
+      "pseudo_saving": -0.003902839275267465,
+      "pseudo_tick": 254600,
+      "pseudo_y": 0,
+      "q": 0.1160235060278286,
+      "real_saving": -0.003902839275267465,
+      "real_tick": 168191,
+      "real_y": 0,
+      "s19a_row": 823,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.19654326100461741,
+      "match_distance": 0.7907349397396449,
+      "p": 0.12245176983891898,
+      "pseudo_saving": -0.00476832826462221,
+      "pseudo_tick": 165240,
+      "pseudo_y": 0,
+      "q": 0.14058009888069434,
+      "real_saving": -0.00476832826462221,
+      "real_tick": 169105,
+      "real_y": 0,
+      "s19a_row": 847,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.06007146120757575,
+      "match_distance": 1.3201108485013833,
+      "p": 0.2449134860092156,
+      "pseudo_saving": -0.009175141837657642,
+      "pseudo_tick": 171710,
+      "pseudo_y": 0,
+      "q": 0.2629786254942479,
+      "real_saving": -0.009175141837657642,
+      "real_tick": 180185,
+      "real_y": 0,
+      "s19a_row": 1149,
+      "tag": "sw061b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.07735775554872393,
+      "match_distance": 0.9185410809097674,
+      "p": 0.11528844942848862,
+      "pseudo_saving": -0.000293439794508488,
+      "pseudo_tick": 38950,
+      "pseudo_y": 0,
+      "q": 0.11655413491649992,
+      "real_saving": -0.000293439794508488,
+      "real_tick": 8599,
+      "real_y": 0,
+      "s19a_row": 1293,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.006568382773080918,
+      "cue": -0.06555722141783377,
+      "match_distance": 0.5818953473523283,
+      "p": 0.09835945759691221,
+      "pseudo_saving": -0.005933106119295206,
+      "pseudo_tick": 25600,
+      "pseudo_y": 1,
+      "q": 0.09507526621037177,
+      "real_saving": 0.0006352766537857119,
+      "real_tick": 8869,
+      "real_y": 0,
+      "s19a_row": 1304,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.02054220024507145,
+      "match_distance": 0.6661586627626092,
+      "p": 0.1289278119286021,
+      "pseudo_saving": 0.0002929425585484549,
+      "pseudo_tick": 15020,
+      "pseudo_y": 0,
+      "q": 0.12778668995692993,
+      "real_saving": 0.0002929425585484549,
+      "real_tick": 9225,
+      "real_y": 0,
+      "s19a_row": 1314,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": -0.0021476531567931343,
+      "cue": 0.14749257933670065,
+      "match_distance": 0.5718724351049708,
+      "p": 0.08100043650406097,
+      "pseudo_saving": 0.001972539210113089,
+      "pseudo_tick": 331120,
+      "pseudo_y": 1,
+      "q": 0.08207426308245758,
+      "real_saving": -0.0001751139466800453,
+      "real_tick": 9376,
+      "real_y": 0,
+      "s19a_row": 1320,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.09774551264648637,
+      "match_distance": 1.155223361606076,
+      "p": 0.1166045534641121,
+      "pseudo_saving": -9.328732588371504e-05,
+      "pseudo_tick": 193390,
+      "pseudo_y": 0,
+      "q": 0.11700388546731554,
+      "real_saving": -9.328732588371504e-05,
+      "real_tick": 9481,
+      "real_y": 0,
+      "s19a_row": 1322,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.044261875716539785,
+      "match_distance": 0.6496310086521874,
+      "p": 0.09067949713335184,
+      "pseudo_saving": 0.00021312537776963826,
+      "pseudo_tick": 121880,
+      "pseudo_y": 0,
+      "q": 0.0894966246435469,
+      "real_saving": 0.00021312537776963826,
+      "real_tick": 9572,
+      "real_y": 0,
+      "s19a_row": 1326,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.16106476315153814,
+      "match_distance": 0.9704956825590487,
+      "p": 0.10392701350046167,
+      "pseudo_saving": 0.0004480246786642203,
+      "pseudo_tick": 6120,
+      "pseudo_y": 0,
+      "q": 0.10174870739454592,
+      "real_saving": 0.0004480246786642203,
+      "real_tick": 31815,
+      "real_y": 0,
+      "s19a_row": 1330,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.0022932669815601695,
+      "match_distance": 1.339694100447487,
+      "p": 0.09556756305598489,
+      "pseudo_saving": 8.600428428023194e-07,
+      "pseudo_tick": 68610,
+      "pseudo_y": 0,
+      "q": 0.09556306329129914,
+      "real_saving": 8.600428428023194e-07,
+      "real_tick": 31889,
+      "real_y": 0,
+      "s19a_row": 1333,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.11042603877164746,
+      "match_distance": 0.8645856879814936,
+      "p": 0.09609952472473411,
+      "pseudo_saving": -0.0006450488358257303,
+      "pseudo_tick": 84340,
+      "pseudo_y": 0,
+      "q": 0.09939903162579358,
+      "real_saving": -0.0006450488358257303,
+      "real_tick": 31935,
+      "real_y": 0,
+      "s19a_row": 1335,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.44252061853867997,
+      "match_distance": 0.5856939032564776,
+      "p": 0.11891843163653976,
+      "pseudo_saving": 0.001735843075469699,
+      "pseudo_tick": 70430,
+      "pseudo_y": 0,
+      "q": 0.11138110390647366,
+      "real_saving": 0.001735843075469699,
+      "real_tick": 32530,
+      "real_y": 0,
+      "s19a_row": 1347,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.05269734779058267,
+      "match_distance": 0.5359947841529457,
+      "p": 0.0936333941389533,
+      "pseudo_saving": 0.0006751506572062454,
+      "pseudo_tick": 12620,
+      "pseudo_y": 0,
+      "q": 0.08995588830518172,
+      "real_saving": 0.0006751506572062454,
+      "real_tick": 33020,
+      "real_y": 0,
+      "s19a_row": 1381,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.015845040074369883,
+      "match_distance": 1.104832347490154,
+      "p": 0.08963811592871627,
+      "pseudo_saving": 0.00030804486419290945,
+      "pseudo_tick": 33620,
+      "pseudo_y": 0,
+      "q": 0.08790305434430062,
+      "real_saving": 0.00030804486419290945,
+      "real_tick": 33186,
+      "real_y": 0,
+      "s19a_row": 1390,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.05848328336447593,
+      "match_distance": 0.9946593000204766,
+      "p": 0.11195326799499926,
+      "pseudo_saving": 0.0001395576856092779,
+      "pseudo_tick": 88700,
+      "pseudo_y": 0,
+      "q": 0.1113282377887607,
+      "real_saving": 0.0001395576856092779,
+      "real_tick": 87017,
+      "real_y": 0,
+      "s19a_row": 1414,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.05196389547346905,
+      "match_distance": 1.1470185370857688,
+      "p": 0.1050275445286227,
+      "pseudo_saving": 2.644656881238029e-05,
+      "pseudo_tick": 68830,
+      "pseudo_y": 0,
+      "q": 0.1049015659601869,
+      "real_saving": 2.644656881238029e-05,
+      "real_tick": 87835,
+      "real_y": 0,
+      "s19a_row": 1432,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0015971722279753044,
+      "cue": 0.0999506378684716,
+      "match_distance": 0.6084254342543782,
+      "p": 0.09970382405287588,
+      "pseudo_saving": -0.00015988191858164712,
+      "pseudo_tick": 30690,
+      "pseudo_y": 0,
+      "q": 0.10050241016686355,
+      "real_saving": 0.0014372903093936573,
+      "real_tick": 88298,
+      "real_y": 1,
+      "s19a_row": 1440,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.09802493165271518,
+      "match_distance": 0.469160534281575,
+      "p": 0.06336167030574888,
+      "pseudo_saving": 1.2003387910936025e-05,
+      "pseudo_tick": 28130,
+      "pseudo_y": 0,
+      "q": 0.06326687819091031,
+      "real_saving": 1.2003387910936025e-05,
+      "real_tick": 88467,
+      "real_y": 0,
+      "s19a_row": 1448,
+      "tag": "sw078a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.044706986705729874,
+      "match_distance": 0.7040521157412049,
+      "p": 0.1182946881105861,
+      "pseudo_saving": 0.0005414349927272324,
+      "pseudo_tick": 390,
+      "pseudo_y": 0,
+      "q": 0.11598361195640361,
+      "real_saving": 0.0005414349927272324,
+      "real_tick": 726,
+      "real_y": 0,
+      "s19a_row": 1530,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.12892291285879467,
+      "match_distance": 0.34313227588653844,
+      "p": 0.14088654198861947,
+      "pseudo_saving": -0.0016259521945244243,
+      "pseudo_tick": 87640,
+      "pseudo_y": 0,
+      "q": 0.14654340622503442,
+      "real_saving": -0.0016259521945244243,
+      "real_tick": 995,
+      "real_y": 0,
+      "s19a_row": 1537,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.051775307587568604,
+      "match_distance": 0.7140743719490882,
+      "p": 0.1502802374720026,
+      "pseudo_saving": -0.003125144026090765,
+      "pseudo_tick": 217700,
+      "pseudo_y": 1,
+      "q": 0.14844329674605516,
+      "real_saving": -0.003125144026090765,
+      "real_tick": 11311,
+      "real_y": 1,
+      "s19a_row": 1590,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.040028207983159314,
+      "match_distance": 0.8104535607192839,
+      "p": 0.1366382238734235,
+      "pseudo_saving": -0.0012007818267933748,
+      "pseudo_tick": 132520,
+      "pseudo_y": 0,
+      "q": 0.14096377566622276,
+      "real_saving": -0.0012007818267933748,
+      "real_tick": 11574,
+      "real_y": 0,
+      "s19a_row": 1601,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.176656638008251,
+      "match_distance": 0.4599053462728457,
+      "p": 0.11303362982435808,
+      "pseudo_saving": -0.0035777037567507105,
+      "pseudo_tick": 171240,
+      "pseudo_y": 0,
+      "q": 0.12788395219112023,
+      "real_saving": -0.0035777037567507105,
+      "real_tick": 11625,
+      "real_y": 0,
+      "s19a_row": 1604,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.030230763907250283,
+      "match_distance": 0.7257657931337621,
+      "p": 0.09999396944810207,
+      "pseudo_saving": 3.9771468500690577e-05,
+      "pseudo_tick": 284360,
+      "pseudo_y": 0,
+      "q": 0.09979490196140924,
+      "real_saving": 3.9771468500690577e-05,
+      "real_tick": 11690,
+      "real_y": 0,
+      "s19a_row": 1609,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.009066312524347751,
+      "cue": 0.028749702730224376,
+      "match_distance": 0.5858351906728554,
+      "p": 0.10242312899335301,
+      "pseudo_saving": -0.008158261932869726,
+      "pseudo_tick": 15030,
+      "pseudo_y": 1,
+      "q": 0.09788997273117919,
+      "real_saving": 0.0009080505914780251,
+      "real_tick": 11821,
+      "real_y": 0,
+      "s19a_row": 1616,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.03279341474502713,
+      "match_distance": 0.6031746576273057,
+      "p": 0.09346350726193116,
+      "pseudo_saving": 0.0008528023954661925,
+      "pseudo_tick": 147450,
+      "pseudo_y": 0,
+      "q": 0.0887841472011466,
+      "real_saving": 0.0008528023954661925,
+      "real_tick": 11888,
+      "real_y": 0,
+      "s19a_row": 1620,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.04254460826350239,
+      "match_distance": 1.019340361425426,
+      "p": 0.08896771069674912,
+      "pseudo_saving": 0.0005126252540687557,
+      "pseudo_tick": 88610,
+      "pseudo_y": 0,
+      "q": 0.08603852795435131,
+      "real_saving": 0.0005126252540687557,
+      "real_tick": 12017,
+      "real_y": 0,
+      "s19a_row": 1628,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.08903048515596591,
+      "match_distance": 0.49700320487175115,
+      "p": 0.11808570390909782,
+      "pseudo_saving": -0.00020132751743454774,
+      "pseudo_tick": 136790,
+      "pseudo_y": 0,
+      "q": 0.11893511249896588,
+      "real_saving": -0.00020132751743454774,
+      "real_tick": 12162,
+      "real_y": 0,
+      "s19a_row": 1632,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.15062816697299006,
+      "match_distance": 0.5777370074430328,
+      "p": 0.12584422902768008,
+      "pseudo_saving": -0.0017451896645255816,
+      "pseudo_tick": 24890,
+      "pseudo_y": 0,
+      "q": 0.13259698203238557,
+      "real_saving": -0.0017451896645255816,
+      "real_tick": 18832,
+      "real_y": 0,
+      "s19a_row": 1643,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -1.0,
+      "match_distance": 0.8064325467243508,
+      "p": 0.476065013779581,
+      "pseudo_saving": -0.10076527815896338,
+      "pseudo_tick": 9930,
+      "pseudo_y": 0,
+      "q": 0.5721915549044009,
+      "real_saving": -0.10076527815896338,
+      "real_tick": 19416,
+      "real_y": 0,
+      "s19a_row": 1657,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.023300665546293054,
+      "match_distance": 0.5354605352184312,
+      "p": 0.16478134275217712,
+      "pseudo_saving": -0.012519705232256546,
+      "pseudo_tick": 20930,
+      "pseudo_y": 0,
+      "q": 0.1991798085938106,
+      "real_saving": -0.012519705232256546,
+      "real_tick": 19941,
+      "real_y": 0,
+      "s19a_row": 1678,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.03994006986956186,
+      "match_distance": 1.1043405729180482,
+      "p": 0.08717291160654426,
+      "pseudo_saving": 0.000958882638519629,
+      "pseudo_tick": 25990,
+      "pseudo_y": 0,
+      "q": 0.0814876302235054,
+      "real_saving": 0.000958882638519629,
+      "real_tick": 22005,
+      "real_y": 0,
+      "s19a_row": 1711,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.014722563246090366,
+      "match_distance": 0.4341102233061223,
+      "p": 0.15723009957489467,
+      "pseudo_saving": -0.010394850623704651,
+      "pseudo_tick": 53210,
+      "pseudo_y": 0,
+      "q": 0.1873930490600864,
+      "real_saving": -0.010394850623704651,
+      "real_tick": 22796,
+      "real_y": 0,
+      "s19a_row": 1732,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.012265617658925506,
+      "match_distance": 1.164892272032406,
+      "p": 0.1373106517885306,
+      "pseudo_saving": -0.0011495840459082723,
+      "pseudo_tick": 217490,
+      "pseudo_y": 0,
+      "q": 0.1414347875895438,
+      "real_saving": -0.0011495840459082723,
+      "real_tick": 94330,
+      "real_y": 0,
+      "s19a_row": 1765,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.1471504742536369,
+      "match_distance": 0.5929296845586643,
+      "p": 0.15989589174873048,
+      "pseudo_saving": 0.003216550656346337,
+      "pseudo_tick": 87690,
+      "pseudo_y": 0,
+      "q": 0.14949965064098109,
+      "real_saving": 0.003216550656346337,
+      "real_tick": 94372,
+      "real_y": 0,
+      "s19a_row": 1766,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.06763682739230474,
+      "match_distance": 0.7323419433567019,
+      "p": 0.1104195193792189,
+      "pseudo_saving": -0.0001446402663301035,
+      "pseudo_tick": 145390,
+      "pseudo_y": 0,
+      "q": 0.11107254623113581,
+      "real_saving": -0.0001446402663301035,
+      "real_tick": 94417,
+      "real_y": 0,
+      "s19a_row": 1769,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.08104423646446254,
+      "match_distance": 0.7376704425086907,
+      "p": 0.1370164354604585,
+      "pseudo_saving": 0.0028905049411566235,
+      "pseudo_tick": 8930,
+      "pseudo_y": 0,
+      "q": 0.12602776934125814,
+      "real_saving": 0.0028905049411566235,
+      "real_tick": 94457,
+      "real_y": 0,
+      "s19a_row": 1770,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.0867871260318996,
+      "match_distance": 0.9713861937154654,
+      "p": 0.12754340962880337,
+      "pseudo_saving": -0.00012335682788583435,
+      "pseudo_tick": 88720,
+      "pseudo_y": 0,
+      "q": 0.12802608393458953,
+      "real_saving": -0.00012335682788583435,
+      "real_tick": 94950,
+      "real_y": 0,
+      "s19a_row": 1789,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.09966320317630704,
+      "match_distance": 0.561429486198074,
+      "p": 0.10744200340167194,
+      "pseudo_saving": 0.0004168501803371999,
+      "pseudo_tick": 251290,
+      "pseudo_y": 0,
+      "q": 0.10548428278481911,
+      "real_saving": 0.0004168501803371999,
+      "real_tick": 95063,
+      "real_y": 0,
+      "s19a_row": 1795,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": -0.004719345361836149,
+      "cue": 0.16481090911272656,
+      "match_distance": 0.8318195468234094,
+      "p": 0.10381335216358058,
+      "pseudo_saving": 0.004223846244645224,
+      "pseudo_tick": 168920,
+      "pseudo_y": 1,
+      "q": 0.10617302484449864,
+      "real_saving": -0.0004954991171909253,
+      "real_tick": 95103,
+      "real_y": 0,
+      "s19a_row": 1797,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.10321610227924043,
+      "match_distance": 0.2535131913852319,
+      "p": 0.10888364175480025,
+      "pseudo_saving": 0.00026383605727967226,
+      "pseudo_tick": 145870,
+      "pseudo_y": 0,
+      "q": 0.1076652747384597,
+      "real_saving": 0.00026383605727967226,
+      "real_tick": 95234,
+      "real_y": 0,
+      "s19a_row": 1802,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": -0.012434243895783185,
+      "cue": 0.18496454613753827,
+      "match_distance": 0.7969451222245598,
+      "p": 0.12024549383963651,
+      "pseudo_saving": 0.010900429492697317,
+      "pseudo_tick": 149030,
+      "pseudo_y": 1,
+      "q": 0.12646261578752802,
+      "real_saving": -0.0015338144030858682,
+      "real_tick": 95436,
+      "real_y": 0,
+      "s19a_row": 1809,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.01118433942647511,
+      "match_distance": 0.6366340250939349,
+      "p": 0.12314874823170767,
+      "pseudo_saving": 0.0020422560250989343,
+      "pseudo_tick": 91270,
+      "pseudo_y": 0,
+      "q": 0.11455722659848915,
+      "real_saving": 0.0020422560250989343,
+      "real_tick": 95860,
+      "real_y": 0,
+      "s19a_row": 1822,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.006880270662789446,
+      "match_distance": 0.734352978654609,
+      "p": 0.13330276242349684,
+      "pseudo_saving": 0.0020709261921462857,
+      "pseudo_tick": 285250,
+      "pseudo_y": 0,
+      "q": 0.12529445429702368,
+      "real_saving": 0.0020709261921462857,
+      "real_tick": 100166,
+      "real_y": 0,
+      "s19a_row": 1825,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": -0.0010085696207229045,
+      "cue": 0.10472868191510935,
+      "match_distance": 0.7828382108504246,
+      "p": 0.13972789984665662,
+      "pseudo_saving": 0.0008673900026001657,
+      "pseudo_tick": 127700,
+      "pseudo_y": 1,
+      "q": 0.14023218465701817,
+      "real_saving": -0.00014117961812273871,
+      "real_tick": 100435,
+      "real_y": 0,
+      "s19a_row": 1833,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.06890597200785693,
+      "match_distance": 0.7415590235909973,
+      "p": 0.11695894384281844,
+      "pseudo_saving": 0.0008225644416129992,
+      "pseudo_tick": 68400,
+      "pseudo_y": 0,
+      "q": 0.11338796277918815,
+      "real_saving": 0.0008225644416129992,
+      "real_tick": 101199,
+      "real_y": 0,
+      "s19a_row": 1847,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": -0.11127648097892913,
+      "match_distance": 1.1556857935272853,
+      "p": 0.16322000387493843,
+      "pseudo_saving": 0.001734299717831074,
+      "pseudo_tick": 87880,
+      "pseudo_y": 0,
+      "q": 0.157817837860946,
+      "real_saving": 0.001734299717831074,
+      "real_tick": 206062,
+      "real_y": 0,
+      "s19a_row": 1875,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.02156629440136243,
+      "cue": -0.1467304371748419,
+      "match_distance": 0.8454426214108288,
+      "p": 0.14807042716322935,
+      "pseudo_saving": -0.0184892402405763,
+      "pseudo_tick": 145580,
+      "pseudo_y": 1,
+      "q": 0.13728727996254816,
+      "real_saving": 0.00307705416078613,
+      "real_tick": 206139,
+      "real_y": 0,
+      "s19a_row": 1879,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.01808631261401747,
+      "cue": -0.057739836826553766,
+      "match_distance": 1.7548358769977423,
+      "p": 0.129751030985625,
+      "pseudo_saving": -0.015821373581613396,
+      "pseudo_tick": 136680,
+      "pseudo_y": 1,
+      "q": 0.12070787467861632,
+      "real_saving": 0.002264939032404073,
+      "real_tick": 206298,
+      "real_y": 0,
+      "s19a_row": 1889,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.008827724181375896,
+      "cue": 0.039063212501176364,
+      "match_distance": 1.1059342391034197,
+      "p": 0.14838590817250905,
+      "pseudo_saving": -0.007537296490181644,
+      "pseudo_tick": 21200,
+      "pseudo_y": 1,
+      "q": 0.14397204608182115,
+      "real_saving": 0.0012904276911942514,
+      "real_tick": 206515,
+      "real_y": 0,
+      "s19a_row": 1893,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.007072539539540005,
+      "match_distance": 0.4370342933949511,
+      "p": 0.11075868242557789,
+      "pseudo_saving": 0.001861474683666717,
+      "pseudo_tick": 147590,
+      "pseudo_y": 0,
+      "q": 0.10200985760691611,
+      "real_saving": 0.001861474683666717,
+      "real_tick": 206803,
+      "real_y": 0,
+      "s19a_row": 1905,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.07790212747556545,
+      "match_distance": 1.0410651304053224,
+      "p": 0.09446204590805338,
+      "pseudo_saving": 0.0008150219100092945,
+      "pseudo_tick": 148300,
+      "pseudo_y": 0,
+      "q": 0.0900447455831038,
+      "real_saving": 0.0008150219100092945,
+      "real_tick": 206933,
+      "real_y": 0,
+      "s19a_row": 1911,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.09567972340867018,
+      "match_distance": 1.4679612464009641,
+      "p": 0.10288963550571796,
+      "pseudo_saving": 0.0007479054107914548,
+      "pseudo_tick": 91740,
+      "pseudo_y": 0,
+      "q": 0.09918856629525423,
+      "real_saving": 0.0007479054107914548,
+      "real_tick": 206974,
+      "real_y": 0,
+      "s19a_row": 1913,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.004485063991631441,
+      "cue": 0.07718117468418736,
+      "match_distance": 0.7767457134157358,
+      "p": 0.1293463717773345,
+      "pseudo_saving": -0.003909966186877001,
+      "pseudo_tick": 157880,
+      "pseudo_y": 1,
+      "q": 0.12710383978151876,
+      "real_saving": 0.0005750978047544403,
+      "real_tick": 218889,
+      "real_y": 0,
+      "s19a_row": 1943,
+      "tag": "sw085a"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.037609485521309896,
+      "match_distance": 1.349522181017893,
+      "p": 0.13802685391935424,
+      "pseudo_saving": 0.0014068654055570708,
+      "pseudo_tick": 163290,
+      "pseudo_y": 0,
+      "q": 0.13283277832416848,
+      "real_saving": 0.0014068654055570708,
+      "real_tick": 117259,
+      "real_y": 0,
+      "s19a_row": 2422,
+      "tag": "sw090b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.6917840506662876,
+      "match_distance": 0.33626296770403225,
+      "p": 0.15337344142338089,
+      "pseudo_saving": -0.05081675601122123,
+      "pseudo_tick": 231770,
+      "pseudo_y": 0,
+      "q": 0.27265393550299705,
+      "real_saving": -0.05081675601122123,
+      "real_tick": 276211,
+      "real_y": 0,
+      "s19a_row": 2451,
+      "tag": "sw090b"
+    },
+    {
+      "contrast": 0.0006591458879413349,
+      "cue": -0.1036611613456865,
+      "match_distance": 0.8927522816330574,
+      "p": 0.12531645349386705,
+      "pseudo_saving": -8.271044333727287e-05,
+      "pseudo_tick": 231670,
+      "pseudo_y": 0,
+      "q": 0.12564602643783773,
+      "real_saving": 0.000576435444604062,
+      "real_tick": 276465,
+      "real_y": 1,
+      "s19a_row": 2461,
+      "tag": "sw090b"
+    },
+    {
+      "contrast": 0.0,
+      "cue": 0.012799068730404865,
+      "match_distance": 1.6598162901581859,
+      "p": 0.05813896100185273,
+      "pseudo_saving": 0.0004394097426347731,
+      "pseudo_tick": 278400,
+      "pseudo_y": 0,
+      "q": 0.054228489226053306,
+      "real_saving": 0.0004394097426347731,
+      "real_tick": 279121,
+      "real_y": 0,
+      "s19a_row": 2510,
+      "tag": "sw090b"
+    }
+  ],
+  "supported": false,
+  "unmatched_real": [
+    {
+      "real_tick": 100093,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3228,
+      "tag": "sw106a"
+    },
+    {
+      "real_tick": 10211,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3602,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 10400,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3610,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 16988,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3634,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 17160,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3640,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 17526,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3648,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 17577,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3649,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 17636,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3650,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 20198,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3664,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 20292,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 3666,
+      "tag": "sw119b"
+    },
+    {
+      "real_tick": 1535,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 11,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 1617,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 15,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 2071,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 35,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 2143,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 37,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 2208,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 40,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 2470,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 41,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 38842,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 92,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 38918,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 96,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 38968,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 97,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 39343,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 110,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 39438,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 115,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 39480,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 117,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 39523,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 118,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 39571,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 120,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 39637,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 122,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 39789,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 129,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 73276,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 219,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 137687,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 266,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 137738,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 267,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 137788,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 268,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 143981,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 327,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 144315,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 344,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 144553,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 362,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 145060,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 393,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 145142,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 397,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 145184,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 400,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 145267,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 407,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 145461,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 424,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 145528,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 428,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 145844,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 438,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 145989,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 442,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 146382,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 452,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 146519,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 455,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 146644,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 456,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 147330,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 457,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 147609,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 466,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 147653,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 469,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 147705,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 472,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 147854,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 478,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 147928,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 484,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 147994,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 488,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 148257,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 500,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 154929,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 515,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 154975,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 518,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 155208,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 526,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 155963,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 553,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 156056,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 556,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 156151,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 561,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 156438,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 576,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 156601,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 588,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 156728,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 597,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 156810,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 601,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 156872,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 605,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 156926,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 609,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 157175,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 620,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 157262,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 623,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 157600,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 628,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 157817,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 630,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 157858,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 631,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 157911,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 633,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158046,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 642,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158093,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 646,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158156,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 650,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158266,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 656,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158336,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 659,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158532,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 668,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158589,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 671,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158629,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 672,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 158719,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 676,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 159258,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 683,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 159331,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 685,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 159405,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 687,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 159547,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 692,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 159793,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 695,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 159989,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 701,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 160057,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 703,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 160618,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 713,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 160754,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 718,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 160799,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 719,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 160889,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 723,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 161025,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 730,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 161069,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 732,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 161271,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 737,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 161565,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 742,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 161702,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 752,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 161762,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 757,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 161937,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 760,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 162021,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 761,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 162738,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 767,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 162898,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 769,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 162966,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 770,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 167079,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 774,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 167142,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 779,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 167203,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 782,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 167381,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 788,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 168503,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 837,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 168569,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 839,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 168637,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 840,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 168698,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 841,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 169213,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 849,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 169775,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 856,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 169829,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 859,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 169876,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 862,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 172072,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 877,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 172168,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 879,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 172756,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 884,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 172860,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 891,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 172927,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 895,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 172993,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 899,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 173106,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 906,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 173196,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 909,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 173246,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 911,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 173289,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 913,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 173347,
+      "reason": "all state-eligible pseudo controls were already taken under 40-tick spacing",
+      "s19a_row": 917,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 173523,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 925,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 173647,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 931,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 173884,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 941,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 174150,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 952,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 174226,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 954,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 174294,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 959,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 174338,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 962,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 174410,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 968,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 174518,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 976,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 174958,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 999,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 175046,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1000,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 175094,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1001,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 175375,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1012,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 175885,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1025,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 175927,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1027,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 177549,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1075,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 177594,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1077,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 177710,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1080,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 177776,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1083,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 177919,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1087,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 177964,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1090,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 178008,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1092,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 178050,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1093,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 178397,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1095,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 178969,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1120,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 179396,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1127,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 179485,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1130,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 179560,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1134,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 179614,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1136,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 179659,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1137,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 179903,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1141,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 179952,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1143,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 179999,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1144,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 180108,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1146,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 180229,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1150,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 180374,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1155,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 180475,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1160,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 180517,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1163,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 215074,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1216,
+      "tag": "sw061b"
+    },
+    {
+      "real_tick": 4141,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1273,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 6985,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1278,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 7050,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1281,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 7090,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1283,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 7131,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1285,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 8656,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1296,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 8778,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1301,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 9530,
+      "reason": "all state-eligible pseudo controls were already taken under 40-tick spacing",
+      "s19a_row": 1324,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 32588,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1349,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 32820,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1370,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 32862,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1375,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 86410,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1400,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 87699,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1429,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 87788,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1431,
+      "tag": "sw078a"
+    },
+    {
+      "real_tick": 924,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1536,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 1200,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1539,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 1287,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1542,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 1409,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1547,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 8582,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1565,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 8626,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1566,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 9076,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1576,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 11351,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1591,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 11411,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1593,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 11452,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1597,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 11506,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1598,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 18981,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1644,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 19262,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1649,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 19326,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1651,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 19680,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1668,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 21782,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1702,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 21915,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1708,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 94016,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1751,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 94088,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1754,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 94870,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1785,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 206006,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1872,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 206222,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 1885,
+      "tag": "sw085a"
+    },
+    {
+      "real_tick": 32988,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2293,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 33328,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2306,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 33409,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2308,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 33551,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2312,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 33595,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2313,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 36852,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2320,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 37166,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2332,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 37260,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2334,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 37307,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2335,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 37399,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2338,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 37446,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2340,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 116403,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2413,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 116451,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2414,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 116508,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2415,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 132119,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2432,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 132170,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2434,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 276356,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2454,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 276397,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2457,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 276609,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2465,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 277129,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2484,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 277183,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2487,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 277263,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2490,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 277310,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2493,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 277670,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2497,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 277781,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2499,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 278949,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2507,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 279021,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2508,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 279074,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2509,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 284782,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2520,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 284840,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2521,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 284974,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2523,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315400,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2524,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315459,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2526,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315538,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2529,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315655,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2531,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315732,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2534,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315812,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2537,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315853,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2539,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315938,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2541,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 315982,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2542,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 316305,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2546,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 316662,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2552,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 321693,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2555,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 322327,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2560,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 322452,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2565,
+      "tag": "sw090b"
+    },
+    {
+      "real_tick": 322530,
+      "reason": "no pseudo candidate within frozen state caliper",
+      "s19a_row": 2569,
+      "tag": "sw090b"
+    }
+  ],
+  "verdict": "inconclusive: matched sample lacks 10 cases of each outcome on both sides"
+}

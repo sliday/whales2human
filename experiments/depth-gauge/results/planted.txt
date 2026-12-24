@@ -1,0 +1,6 @@
+5R1 going down: 19 runs, 190 calls, 11 tags, 9 dates; depth 81 to 199 m in the median run; spread of the length in a run 3.6%
+1+1+3 going down: 4 runs, 96 calls, 3 tags, 2 dates; depth 33 to 133 m in the median run; spread of the length in a run 8.9%
+1+1+3 going up: 8 runs, 106 calls, 5 tags, 5 dates; depth 52 to 200 m in the median run; spread of the length in a run 4.3%
+5R1 going down, slope planted: 0% for 100 m found in 4%, 1% for 100 m found in 11%, 2% for 100 m found in 32%, 3% for 100 m found in 46%, 5% for 100 m found in 82%
+('1+1+3', 'down') too few dates
+1+1+3 going up, slope planted: 0% for 100 m found in 0%, 1% for 100 m found in 0%, 2% for 100 m found in 0%, 3% for 100 m found in 0%, 5% for 100 m found in 0%

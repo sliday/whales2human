@@ -1,0 +1,217 @@
+W03 regular-transition correction; EXPLORATORY reused S01; no held test
+F2 all views=907; 3 ms kept=867 dropped=40
+dropped regular static=0 regular transition=0 split5 transition=0
+all views regular history: persistent 0/324 close vs 10/583 farther | one-change 2/324 close vs 2/583 farther | joint-transition 0/324 close vs 0/583 farther
+3 ms dedup regular history: persistent 0/312 close vs 10/555 farther | one-change 2/312 close vs 2/555 farther | joint-transition 0/312 close vs 0/555 farther
+original static regular Fisher upper=0.982601; split5 Fisher upper=0.000793
+original marginal product regular: close=0.620313 farther=1.116181
+original marginal product split5: close=10.649694 farther=19.162875
+== all tag views ==
+development n=720
+  regular static:      2/240 close vs 12/480 farther
+  regular transition:  0/240 close vs 0/480 farther
+  split5 transition:   3/240 close vs 1/480 farther
+  regular static within-REC null:      observed=2 expected=4.007423 upper=0.986201 lower=0.106384
+  regular transition within-REC null:  observed=0 expected=0.000000 upper=1.000000 lower=1.000000
+  split5 transition within-REC null:   observed=3 expected=1.308608 upper=0.105327 lower=0.988663
+already_scored n=187
+  regular static:      0/84 close vs 0/103 farther
+  regular transition:  0/84 close vs 0/103 farther
+  split5 transition:   1/84 close vs 0/103 farther
+  regular static within-REC null:      observed=0 expected=0.000000 upper=1.000000 lower=1.000000
+  regular transition within-REC null:  observed=0 expected=0.000000 upper=1.000000 lower=1.000000
+  split5 transition within-REC null:   observed=1 expected=0.461538 upper=0.461538 lower=1.000000
+all n=907
+  regular static:      2/324 close vs 12/583 farther
+  regular transition:  0/324 close vs 0/583 farther
+  split5 transition:   4/324 close vs 1/583 farther
+  regular static within-REC null:      observed=2 expected=4.007423 upper=0.986201 lower=0.106384
+  regular transition within-REC null:  observed=0 expected=0.000000 upper=1.000000 lower=1.000000
+  split5 transition within-REC null:   observed=4 expected=1.770147 upper=0.054717 lower=0.994767
+== two-tag copies removed at 3 ms ==
+development n=695
+  regular static:      2/232 close vs 12/463 farther
+  regular transition:  0/232 close vs 0/463 farther
+  split5 transition:   3/232 close vs 1/463 farther
+  regular static within-REC null:      observed=2 expected=4.164286 upper=0.988738 lower=0.089293
+  regular transition within-REC null:  observed=0 expected=0.000000 upper=1.000000 lower=1.000000
+  split5 transition within-REC null:   observed=3 expected=1.308608 upper=0.105327 lower=0.988663
+already_scored n=172
+  regular static:      0/80 close vs 0/92 farther
+  regular transition:  0/80 close vs 0/92 farther
+  split5 transition:   1/80 close vs 0/92 farther
+  regular static within-REC null:      observed=0 expected=0.000000 upper=1.000000 lower=1.000000
+  regular transition within-REC null:  observed=0 expected=0.000000 upper=1.000000 lower=1.000000
+  split5 transition within-REC null:   observed=1 expected=0.461538 upper=0.461538 lower=1.000000
+all n=867
+  regular static:      2/312 close vs 12/555 farther
+  regular transition:  0/312 close vs 0/555 farther
+  split5 transition:   4/312 close vs 1/555 farther
+  regular static within-REC null:      observed=2 expected=4.164286 upper=0.988738 lower=0.089293
+  regular transition within-REC null:  observed=0 expected=0.000000 upper=1.000000 lower=1.000000
+  split5 transition within-REC null:   observed=4 expected=1.770147 upper=0.054717 lower=0.994767
+== regular outcomes by date (3 ms deduplicated) ==
+date	static close/far	transition close/far	static pairs
+2014-04-16	0/16 vs 0/27	0/16 vs 0/27	0
+2014-04-24	0/0 vs 0/8	0/0 vs 0/8	0
+2014-04-29	0/4 vs 0/6	0/4 vs 0/6	0
+2015-03-02	0/111 vs 0/251	0/111 vs 0/251	0
+2015-03-19	0/14 vs 1/37	0/14 vs 0/37	1
+2015-03-26	1/40 vs 10/84	0/40 vs 0/84	11
+2015-03-31	1/47 vs 1/50	0/47 vs 0/50	2
+2015-04-01	0/20 vs 0/25	0/20 vs 0/25	0
+2015-04-07	0/4 vs 0/6	0/4 vs 0/6	0
+2015-04-10	0/22 vs 0/35	0/22 vs 0/35	0
+2016-04-24	0/5 vs 0/2	0/5 vs 0/2	0
+2016-05-12	0/25 vs 0/19	0/25 vs 0/19	0
+2016-05-13	0/4 vs 0/5	0/4 vs 0/5	0
+== regular outcomes by REC (3 ms deduplicated) ==
+REC	static close/far	transition close/far	static pairs
+sw061b001_124	0/9 vs 0/7	0/9 vs 0/7	0
+sw061b001_3872	0/6 vs 0/11	0/6 vs 0/11	0
+sw061b001_4333	0/2 vs 0/2	0/2 vs 0/2	0
+sw061b001_513	0/3 vs 0/5	0/3 vs 0/5	0
+sw061b001_629	0/0 vs 0/1	0/0 vs 0/1	0
+sw061b001_7071	0/1 vs 0/5	0/1 vs 0/5	0
+sw061b001_7223	0/0 vs 0/5	0/0 vs 0/5	0
+sw061b002	0/2 vs 0/17	0/2 vs 0/17	0
+sw061b002_11093	0/3 vs 0/5	0/3 vs 0/5	0
+sw061b002_13766	0/2 vs 0/6	0/2 vs 0/6	0
+sw061b002_13901	0/0 vs 0/6	0/0 vs 0/6	0
+sw061b002_14375	0/13 vs 0/33	0/13 vs 0/33	0
+sw061b003	0/68 vs 0/140	0/68 vs 0/140	0
+sw061b004	0/2 vs 0/8	0/2 vs 0/8	0
+sw078a001_3209	0/8 vs 0/19	0/8 vs 0/19	0
+sw078a001_688	0/0 vs 1/2	0/0 vs 0/2	1
+sw078a001_848	0/0 vs 0/9	0/0 vs 0/9	0
+sw078a002_8636	0/4 vs 0/6	0/4 vs 0/6	0
+sw078c001_906	0/1 vs 0/1	0/1 vs 0/1	0
+sw078c004_21249	0/1 vs 0/0	0/1 vs 0/0	0
+sw085a001_1109	0/8 vs 0/10	0/8 vs 0/10	0
+sw085a001_116	0/0 vs 0/3	0/0 vs 0/3	0
+sw085a001_1851	0/7 vs 0/4	0/7 vs 0/4	0
+sw085a001_2121	0/6 vs 0/11	0/6 vs 0/11	0
+sw085a001_51	0/0 vs 0/3	0/0 vs 0/3	0
+sw085a001_795	0/0 vs 0/2	0/0 vs 0/2	0
+sw085a001_828	0/0 vs 0/1	0/0 vs 0/1	0
+sw085a001_850	0/0 vs 0/2	0/0 vs 0/2	0
+sw085a001_894	0/1 vs 0/0	0/1 vs 0/0	0
+sw085a002_10006	0/1 vs 0/3	0/1 vs 0/3	0
+sw085a002_10097	0/1 vs 0/2	0/1 vs 0/2	0
+sw085a002_10505	0/1 vs 0/2	0/1 vs 0/2	0
+sw085a002_9376	1/9 vs 2/19	0/9 vs 0/19	3
+sw085a003_20590	0/4 vs 8/8	0/4 vs 0/8	8
+sw085a003_20645	0/1 vs 0/8	0/1 vs 0/8	0
+sw085a003_20753	0/0 vs 0/2	0/0 vs 0/2	0
+sw085a003_21827	0/1 vs 0/4	0/1 vs 0/4	0
+sw090a001_1102	0/0 vs 0/5	0/0 vs 0/5	0
+sw090a001_5117	0/6 vs 0/4	0/6 vs 0/4	0
+sw090a001_5294	0/1 vs 0/2	0/1 vs 0/2	0
+sw090a001_5869	0/2 vs 0/1	0/2 vs 0/1	0
+sw090a001_587	0/1 vs 1/4	0/1 vs 0/4	1
+sw090a002_12388	0/3 vs 0/2	0/3 vs 0/2	0
+sw090a002_13169	0/1 vs 0/0	0/1 vs 0/0	0
+sw090a002_14644	0/0 vs 0/1	0/0 vs 0/1	0
+sw090a004_29065	0/2 vs 0/13	0/2 vs 0/13	0
+sw090a004_29203	0/1 vs 0/0	0/1 vs 0/0	0
+sw090a004_29878	0/0 vs 0/1	0/0 vs 0/1	0
+sw090a005_32985	0/3 vs 0/0	0/3 vs 0/0	0
+sw090a005_33673	0/6 vs 0/0	0/6 vs 0/0	0
+sw090b001_3269	0/3 vs 0/3	0/3 vs 0/3	0
+sw090b001_3663	0/3 vs 0/2	0/3 vs 0/2	0
+sw090b001_3840	0/1 vs 0/0	0/1 vs 0/0	0
+sw090b001_4418	0/2 vs 0/0	0/2 vs 0/0	0
+sw090b002_10922	0/2 vs 0/3	0/2 vs 0/3	0
+sw090b002_13178	0/0 vs 0/1	0/0 vs 0/1	0
+sw090b004_27614	1/3 vs 0/6	0/3 vs 0/6	1
+sw090b004_28424	0/0 vs 0/1	0/0 vs 0/1	0
+sw090b005_31535	0/3 vs 0/0	0/3 vs 0/0	0
+sw090b005_31618	0/0 vs 0/1	0/0 vs 0/1	0
+sw090b005_32219	0/4 vs 0/0	0/4 vs 0/0	0
+sw091a002_14558	0/4 vs 0/4	0/4 vs 0/4	0
+sw091a002_6771	0/1 vs 0/2	0/1 vs 0/2	0
+sw091a002_7459	0/0 vs 0/1	0/0 vs 0/1	0
+sw091a002_7862	0/3 vs 0/0	0/3 vs 0/0	0
+sw091a002_7973	0/0 vs 0/1	0/0 vs 0/1	0
+sw091a003_15105	0/1 vs 0/4	0/1 vs 0/4	0
+sw091a003_15145	0/3 vs 0/7	0/3 vs 0/7	0
+sw091b001_5849	0/2 vs 0/0	0/2 vs 0/0	0
+sw091b001_5967	0/0 vs 0/1	0/0 vs 0/1	0
+sw091b002_13142	0/1 vs 0/0	0/1 vs 0/0	0
+sw091b004_27401	0/2 vs 0/3	0/2 vs 0/3	0
+sw091b004_28079	0/3 vs 0/2	0/3 vs 0/2	0
+sw097a001_480	0/2 vs 0/4	0/2 vs 0/4	0
+sw097a001_524	0/2 vs 0/2	0/2 vs 0/2	0
+sw100a002_10216	0/1 vs 0/2	0/1 vs 0/2	0
+sw100a002_9490	0/0 vs 0/7	0/0 vs 0/7	0
+sw100a002_9639	0/0 vs 0/1	0/0 vs 0/1	0
+sw100b001_131	0/6 vs 0/7	0/6 vs 0/7	0
+sw100b001_93	0/0 vs 0/3	0/0 vs 0/3	0
+sw100b002	0/6 vs 0/7	0/6 vs 0/7	0
+sw100b003	0/9 vs 0/8	0/9 vs 0/8	0
+sw106a002_9999	0/3 vs 0/6	0/3 vs 0/6	0
+sw106a004_30637	0/0 vs 0/4	0/0 vs 0/4	0
+sw106a004_30827	0/3 vs 0/3	0/3 vs 0/3	0
+sw106a004_31356	0/0 vs 0/3	0/0 vs 0/3	0
+sw106b004_26933	0/6 vs 0/5	0/6 vs 0/5	0
+sw106b004_27027	0/3 vs 0/5	0/3 vs 0/5	0
+sw106b004_27585	0/1 vs 0/1	0/1 vs 0/1	0
+sw114b001_3534	0/0 vs 0/7	0/0 vs 0/7	0
+sw114b001_3762	0/0 vs 0/1	0/0 vs 0/1	0
+sw115b001_140	0/3 vs 0/1	0/3 vs 0/1	0
+sw115b001_45	0/2 vs 0/1	0/2 vs 0/1	0
+sw119a001_2890	0/2 vs 0/1	0/2 vs 0/1	0
+sw119a001_3559	0/0 vs 0/4	0/0 vs 0/4	0
+sw119b001_1020	0/2 vs 0/0	0/2 vs 0/0	0
+sw119b001_1690	0/0 vs 0/1	0/0 vs 0/1	0
+sw133a004_20239	0/9 vs 0/1	0/9 vs 0/1	0
+sw133a004_20304	0/1 vs 0/0	0/1 vs 0/0	0
+sw133b001_5000	0/3 vs 0/4	0/3 vs 0/4	0
+sw133b001_5186	0/3 vs 0/0	0/3 vs 0/0	0
+sw133b001_5231	0/1 vs 0/1	0/1 vs 0/1	0
+sw133b001_5956	0/5 vs 0/4	0/5 vs 0/4	0
+sw133b002_8905	0/1 vs 0/4	0/1 vs 0/4	0
+sw133b002_9467	0/2 vs 0/5	0/2 vs 0/5	0
+sw134a001_10	0/1 vs 0/4	0/1 vs 0/4	0
+sw134a001_319	0/3 vs 0/1	0/3 vs 0/1	0
+components development regular: static=10 transition=0
+components development split5: static=38 transition=4
+components already_scored regular: static=0 transition=0
+components already_scored split5: static=9 transition=1
+components all regular: static=10 transition=0
+components all split5: static=47 transition=5
+== every regular static pair in the original 907-view population ==
+date	REC	new CSV lines	previous CSV lines	lag_ms	history	kept_3ms
+2015-03-19	sw078a001_688	1295/1296	1293/1294	319.700	persistent	yes
+2015-03-26	sw085a002_9376	1777/1778	1775/1776	726.900	one-change	yes
+2015-03-26	sw085a002_9376	1779/1780	1777/1778	340.400	persistent	yes
+2015-03-26	sw085a002_9376	1794/1795	1792/1793	207.900	one-change	yes
+2015-03-26	sw085a003_20590	1904/1905	1903/1902	468.500	persistent	yes
+2015-03-26	sw085a003_20590	1906/1907	1904/1905	497.000	persistent	yes
+2015-03-26	sw085a003_20590	1909/1910	1906/1908	554.300	one-change	yes
+2015-03-26	sw085a003_20590	1911/1912	1909/1910	813.500	persistent	yes
+2015-03-26	sw085a003_20590	1912/1913	1910/1911	616.700	persistent	yes
+2015-03-26	sw085a003_20590	1913/1914	1911/1912	862.800	persistent	yes
+2015-03-26	sw085a003_20590	1914/1915	1912/1913	291.500	persistent	yes
+2015-03-26	sw085a003_20590	1915/1916	1913/1912	703.470	persistent	yes
+2015-03-31	sw090a001_587	1990/1991	1989/1988	250.600	persistent	yes
+2015-03-31	sw090b004_27614	2504/2505	2502/2503	94.800	one-change	yes
+== influence and sensitivity ==
+development omit date 2014-04-16: regular transition observed=0 expected=0.000000 difference=+0.000000 upper=1.000000
+development omit date 2014-04-24: regular transition observed=0 expected=0.000000 difference=+0.000000 upper=1.000000
+development omit date 2014-04-29: regular transition observed=0 expected=0.000000 difference=+0.000000 upper=1.000000
+development omit date 2015-03-02: regular transition observed=0 expected=0.000000 difference=+0.000000 upper=1.000000
+development omit date 2015-03-19: regular transition observed=0 expected=0.000000 difference=+0.000000 upper=1.000000
+development omit date 2015-03-26: regular transition observed=0 expected=0.000000 difference=+0.000000 upper=1.000000
+development omit date 2015-03-31: regular transition observed=0 expected=0.000000 difference=+0.000000 upper=1.000000
+all omit REC sw078a001_688: regular static 2/312 close vs 11/553 farther | transition 0/312 close vs 0/553 farther
+all omit REC sw085a002_9376: regular static 1/303 close vs 10/536 farther | transition 0/303 close vs 0/536 farther
+all omit REC sw085a003_20590: regular static 2/308 close vs 4/547 farther | transition 0/308 close vs 0/547 farther
+all omit REC sw090a001_587: regular static 2/311 close vs 11/551 farther | transition 0/311 close vs 0/551 farther
+all omit REC sw090b004_27614: regular static 1/309 close vs 12/549 farther | transition 0/309 close vs 0/549 farther
+2 ms dedup: kept=873 dropped=34 regular_static_dropped=0 regular_transition_dropped=0
+2 ms development regular static: 2/232 close vs 12/467 farther
+2 ms development regular transition: 0/232 close vs 0/467 farther
+== verdict ==
+regular transition events=0 close_events=0 components=0 dates=0 RECs=0 upper=1.000000 leave-date-positive=False
+INCONCLUSIVE; original shape-specific claim and rejection of shared-transition rival withdrawn

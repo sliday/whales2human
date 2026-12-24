@@ -1,0 +1,19 @@
+hit,error,hit_method,error_method,pcm,exact,partial,shared_samples,hit_crop,hit_matched,error_crop,error_matched
+237,256,height,height,94511,5,0,2205,5,1 2 3 4 5,5,1 2 3 4 5
+237,256,height,guard,94511,5,0,2205,5,1 2 3 4 5,5,1 2 3 4 5
+237,256,height,marked,94511,0,1,165,5,4,5,4
+237,256,guard,height,94511,5,0,2205,5,1 2 3 4 5,5,1 2 3 4 5
+237,256,guard,guard,94511,5,0,2205,5,1 2 3 4 5,5,1 2 3 4 5
+237,256,guard,marked,94511,0,1,165,5,4,5,4
+237,256,marked,height,94511,0,3,1070,5,1 2 4,5,1 2 4
+237,256,marked,guard,94511,0,3,1070,5,1 2 4,5,1 2 4
+237,256,marked,marked,94511,0,2,367,5,4 5,5,4 5
+238,257,height,height,97042,5,0,2205,5,1 2 3 4 5,5,1 2 3 4 5
+238,257,height,guard,97042,4,0,1764,5,1 3 4 5,5,1 3 4 5
+238,257,height,marked,97042,0,1,206,5,3,5,3
+238,257,guard,height,97042,4,0,1764,5,1 3 4 5,5,1 3 4 5
+238,257,guard,guard,97042,5,0,2205,5,1 2 3 4 5,5,1 2 3 4 5
+238,257,guard,marked,97042,0,2,405,5,2 3,5,2 3
+238,257,marked,height,97042,0,1,87,5,3,5,3
+238,257,marked,guard,97042,0,2,286,5,2 3,5,2 3
+238,257,marked,marked,97042,2,0,882,5,1 2,5,1 2

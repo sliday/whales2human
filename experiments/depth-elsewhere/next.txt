@@ -1,0 +1,5 @@
+coefficients of escarpment-halves.csv: others 0.59, own 0.92, together 0.89 and 0.07
+  depth after minute 4 from the others before it +11% squared error gone (-9% to +29%), 132 whales, 42 days
+  the same, whales not heard before minute 4   +3% squared error gone (-24% to +24%), 108 whales, 38 days
+  from its own depth before                    +4% squared error gone (-109% to +79%), 24 whales, 13 days
+  what the others add to its own               +4% squared error gone (-6% to +8%), 24 whales, 13 days

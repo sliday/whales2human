@@ -132,7 +132,7 @@ The same score with one thing changed. The share is below chance in every row. *
 - **Not that nobody ever waits.** Six more silences of over an hour began beside clicking companions, two beside silent ones. The plan left them out, because they can hide a hunt. None of the six has a depth record. Where there is one, 9 of 11 such gaps hid no dive.
 - Not that the clicks do nothing. One weak check speaks for them, none settles it.
 - Nothing about food. On a good patch whales may hunt longer and rest less. Then a companion still clicks and the stay is short, though nobody listens.
-- Nothing about calves, which Whitehead's idea needs, about untagged companions, or about what the listener heard and from how far.
+- Nothing about calves, which Whitehead's idea needs, about untagged companions, or about what the listener heard and from how far. [T-2511](calf-guard.md) looked at dives beside a calf in photographs and saw no sign of waiting within 60 s in groups of two or three. That reading was chosen after the score.
 - Twelve of the 23 tags have no depth record. An eleventh record exists, of sw15_061c, which the plan and the two depth columns overlook. With it the stays read from depth give .35 again (59 stays, p = .053 and .166).
 
 ## What would settle it

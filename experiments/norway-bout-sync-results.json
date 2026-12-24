@@ -1,0 +1,199 @@
+{
+  "groups": [
+    {
+      "date": "2005-07-18",
+      "source": "S148M",
+      "pair_count": 3,
+      "pairs": [
+        {
+          "a": "sw05_199a",
+          "b": "sw05_199b",
+          "score": 0.05555555555555555,
+          "matches": 1,
+          "n_a": 20,
+          "n_b": 16,
+          "blocks": 1,
+          "common_minutes": 799
+        },
+        {
+          "a": "sw05_199a",
+          "b": "sw05_199c",
+          "score": 0.0,
+          "matches": 0,
+          "n_a": 19,
+          "n_b": 9,
+          "blocks": 1,
+          "common_minutes": 772
+        },
+        {
+          "a": "sw05_199b",
+          "b": "sw05_199c",
+          "score": 0.0,
+          "matches": 0,
+          "n_a": 12,
+          "n_b": 8,
+          "blocks": 1,
+          "common_minutes": 665
+        }
+      ],
+      "score": 0.018518518518518517,
+      "null_mean": 0.037545437762897156,
+      "delta_from_null_mean": -0.01902691924437864,
+      "lag_minus_60_score": 0.0,
+      "lag_plus_60_score": 0.018518518518518517
+    },
+    {
+      "date": "2017-07-01",
+      "source": "S148M",
+      "pair_count": 1,
+      "pairs": [
+        {
+          "a": "sw17_182a",
+          "b": "sw17_182b",
+          "score": 0.0,
+          "matches": 0,
+          "n_a": 6,
+          "n_b": 9,
+          "blocks": 1,
+          "common_minutes": 281
+        }
+      ],
+      "score": 0.0,
+      "null_mean": 0.05772676190474663,
+      "delta_from_null_mean": -0.05772676190474663,
+      "lag_minus_60_score": 0.13333333333333333,
+      "lag_plus_60_score": 0.0
+    },
+    {
+      "date": "2017-07-05",
+      "source": "S148M",
+      "pair_count": 1,
+      "pairs": [
+        {
+          "a": "sw17_186a",
+          "b": "sw17_186b",
+          "score": 0.0,
+          "matches": 0,
+          "n_a": 5,
+          "n_b": 3,
+          "blocks": 1,
+          "common_minutes": 271
+        }
+      ],
+      "score": 0.0,
+      "null_mean": 0.03316888888888455,
+      "delta_from_null_mean": -0.03316888888888455,
+      "lag_minus_60_score": 0.0,
+      "lag_plus_60_score": 0.0
+    },
+    {
+      "date": "2019-08-29",
+      "source": "S160W",
+      "pair_count": 1,
+      "pairs": [
+        {
+          "a": "sw19_241a",
+          "b": "sw19_241b",
+          "score": 0.13793103448275862,
+          "matches": 2,
+          "n_a": 15,
+          "n_b": 14,
+          "blocks": 4,
+          "common_minutes": 998
+        }
+      ],
+      "score": 0.13793103448275862,
+      "null_mean": 0.0341497183907963,
+      "delta_from_null_mean": 0.10378131609196231,
+      "lag_minus_60_score": 0.13793103448275862,
+      "lag_plus_60_score": 0.0
+    },
+    {
+      "date": "2019-09-02",
+      "source": "S160W",
+      "pair_count": 1,
+      "pairs": [
+        {
+          "a": "sw19_244a",
+          "b": "sw19_245a",
+          "score": 0.0,
+          "matches": 0,
+          "n_a": 4,
+          "n_b": 4,
+          "blocks": 2,
+          "common_minutes": 273
+        }
+      ],
+      "score": 0.0,
+      "null_mean": 0.04980389682539739,
+      "delta_from_null_mean": -0.04980389682539739,
+      "lag_minus_60_score": 0.0,
+      "lag_plus_60_score": 0.0
+    },
+    {
+      "date": "2019-09-12",
+      "source": "S160W",
+      "pair_count": 1,
+      "pairs": [
+        {
+          "a": "sw19_255b",
+          "b": "sw19_255c",
+          "score": 0.0,
+          "matches": 0,
+          "n_a": 7,
+          "n_b": 7,
+          "blocks": 1,
+          "common_minutes": 473
+        }
+      ],
+      "score": 0.0,
+      "null_mean": 0.03507104761905198,
+      "delta_from_null_mean": -0.03507104761905198,
+      "lag_minus_60_score": 0.0,
+      "lag_plus_60_score": 0.0
+    },
+    {
+      "date": "2019-09-16",
+      "source": "S160W",
+      "pair_count": 1,
+      "pairs": [
+        {
+          "a": "sw19_259a",
+          "b": "sw19_259b",
+          "score": 0.0,
+          "matches": 0,
+          "n_a": 4,
+          "n_b": 4,
+          "blocks": 1,
+          "common_minutes": 241
+        }
+      ],
+      "score": 0.0,
+      "null_mean": 0.027467142857142572,
+      "delta_from_null_mean": -0.027467142857142572,
+      "lag_minus_60_score": 0.25,
+      "lag_plus_60_score": 0.0
+    }
+  ],
+  "mean_observed": 0.02234993614303959,
+  "null_mean": 0.03927612774984696,
+  "observed_minus_null": -0.016926191606805637,
+  "null_95pct": 0.09721324640967487,
+  "p_one_sided": 0.6520634793652064,
+  "positive_groups": 1,
+  "leave_one_group_out_effects": [
+    -0.016576070333876803,
+    -0.010126096557148802,
+    -0.014219075393125816,
+    -0.03704410955660029,
+    -0.011446574070373675,
+    -0.01390204893809791,
+    -0.015169366398416146
+  ],
+  "lag_control_means": {
+    "minus_60_s": 0.07446633825944171,
+    "plus_60_s": 0.0026455026455026454
+  },
+  "null_draws": 100000,
+  "seed": 35
+}

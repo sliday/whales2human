@@ -1,0 +1,5 @@
+32 exchanges, 17 encounters, 1179 calls, 5.08 clicks a call; 32 exchanges have less than 60 s of record before them, so their opening may be cut off
+first call 0 clicks longer: found in 1%
+first call 0.5 clicks longer: found in 80%
+first call 1 clicks longer: found in 100%
+first call 1.5 clicks longer: found in 100%

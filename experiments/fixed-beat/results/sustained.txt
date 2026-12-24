@@ -1,0 +1,8 @@
+mean gap over two minutes 8.6 s (103 beats) against 12.0 s (103), whole curve: stretch 1.004 (95% 1.000 to 1.008), likeness 0.93, exponent +0.012
+mean gap over two minutes 8.6 s (103 beats) against 12.0 s (103), first 1.5 s: stretch 1.008 (95% 1.008 to 1.012), likeness 0.95, exponent +0.024
+the same gaps would ask for a stretch of 1.18 (Bazett), 1.12 (Fridericia), 1.16 (brown bears over the year)
+mark 1.45 s after the first trough, 275 beats: exponent on the mean gap +0.006 (-0.020 to +0.032)
+mark 1.60 s after the first trough, 271 beats: exponent on the mean gap -0.004 (-0.035 to +0.024)
+mark 2.25 s after the first trough, 267 beats: exponent on the mean gap -0.027 (-0.060 to +0.005)
+mark 3.06 s after the first trough, 262 beats: exponent on the mean gap +0.073 (+0.046 to +0.098)
+mark 3.50 s after the first trough, 271 beats: exponent on the mean gap -0.011 (-0.029 to +0.008)

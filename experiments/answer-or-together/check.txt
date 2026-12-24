@@ -1,0 +1,56 @@
+2014-04-16  sw106a  clusters   4  wearer   49  others   49  screened out {'shared click': 2}
+2014-04-24  sw114b  clusters   1  wearer   13  others   15  screened out {}
+2014-04-29  sw119a  clusters   2  wearer   16  others   36  screened out {}
+2015-03-02  sw061b  clusters  17  wearer  405  others  801  screened out {'shared click': 45}
+2015-03-19  sw078a  clusters   3  wearer   66  others   78  screened out {'shared click': 16}
+2015-03-26  sw085a  clusters   9  wearer  185  others  146  screened out {'shared click': 20}
+2015-03-31  sw090a  clusters  12  wearer  138  others  121  screened out {'same rhythm': 1, 'shared click': 15}
+2015-04-01  sw091a  clusters   4  wearer   53  others   42  screened out {'shared click': 11, 'same rhythm': 4}
+2015-04-07  sw097a  clusters   1  wearer   12  others   20  screened out {'same rhythm': 2, 'shared click': 3}
+2015-04-10  sw100b  clusters   3  wearer   55  others   46  screened out {'same rhythm': 5, 'shared click': 12}
+2016-04-12  sw103a  clusters   5  wearer   44  others   61  screened out {'shared click': 3, 'same rhythm': 1}
+2016-04-24  sw115b  clusters   1  wearer    7  others   38  screened out {}
+2016-05-12  sw133a  clusters   1  wearer   16  others   17  screened out {'shared click': 3}
+2016-05-13  sw134a  clusters   2  wearer   17  others   13  screened out {'shared click': 3}
+
+== all dates: 65 clusters, 2559 codas
+  near   observed  116  expected   48.345 (closed form   48.352)  R 2.399
+  before observed  181  expected  135.387 (closed form  135.400)  R 1.337
+  after  observed  192  expected  138.340 (closed form  138.348)  R 1.388
+    2014-04-16  near 2/1.31  before 5/3.46  after 10/3.81
+    2014-04-24  near 0/0.86  before 0/2.37  after 5/2.59
+    2014-04-29  near 2/0.70  before 4/1.88  after 2/2.11
+    2015-03-02  near 51/24.79  before 94/69.86  after 86/70.15
+    2015-03-19  near 4/3.12  before 10/8.81  after 9/8.91
+    2015-03-26  near 16/6.52  before 24/18.49  after 41/19.03
+    2015-03-31  near 11/3.69  before 13/10.49  after 14/10.76
+    2015-04-01  near 4/1.86  before 13/5.06  after 4/5.10
+    2015-04-07  near 2/0.44  before 2/1.13  after 2/1.27
+    2015-04-10  near 7/1.66  before 3/4.71  after 8/4.81
+    2016-04-12  near 8/1.58  before 6/4.32  after 7/4.53
+    2016-04-24  near 1/0.40  before 0/1.04  after 2/1.15
+    2016-05-12  near 7/0.73  before 1/2.00  after 2/2.09
+    2016-05-13  near 1/0.66  before 6/1.76  after 0/2.03
+  answering only: g 1.255  p_w 0.057  p_o 0.061;  miss on 200 fresh worlds: codas +0.1%, before +0.4%, after -0.4%  -> within 3%
+    1000 worlds: mean codas 2561.6, before 1.339, after 1.380
+    R near median 1.054, 95% range 0.799 to 1.344, max 1.537
+    at or above the observed 2.399: 0/1000 = 0.00%
+  together: g 1.302  p_w 0.082  p_o 0.092;  miss on 200 fresh worlds: codas +0.0%, before +0.5%, after -0.4%  -> within 3%
+    500 worlds: mean codas 2558.5, before 1.343, after 1.386
+    R near median 2.053, 95% range 1.700 to 2.421, max 2.653
+    at or above the observed 2.399: 15/500 = 3.00%
+    above the answering-only 97.5% point 1.344: 100.0%
+
+== without sw061b: 48 clusters, 1353 codas
+  near   observed   65  expected   23.553 (closed form   23.556)  R 2.760
+  before observed   87  expected   65.525 (closed form   65.533)  R 1.328
+  after  observed  106  expected   68.188 (closed form   68.191)  R 1.555
+  answering only: g 1.078  p_w 0.069  p_o 0.105;  miss on 200 fresh worlds: codas -0.2%, before +0.7%, after +0.7%  -> within 3%
+    1000 worlds: mean codas 1350.0, before 1.323, after 1.556
+    R near median 1.063, 95% range 0.709 to 1.482, max 1.815
+    at or above the observed 2.760: 0/1000 = 0.00%
+  together: g 1.113  p_w 0.103  p_o 0.165;  miss on 200 fresh worlds: codas -0.1%, before -1.8%, after -0.0%  -> within 3%
+    500 worlds: mean codas 1351.3, before 1.298, after 1.570
+    R near median 2.377, 95% range 1.856 to 2.961, max 3.406
+    at or above the observed 2.760: 61/500 = 12.20%
+    above the answering-only 97.5% point 1.482: 100.0%

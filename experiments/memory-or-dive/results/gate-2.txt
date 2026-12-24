@@ -1,0 +1,8 @@
+bout           200 runs: gain without phase +0.290, with phase +0.298; ABSORBED 0.0%, NOT ABSORBED 100.0%, NO ANSWER 0.0%; needs ABSORBED at most 5%: PASS
+mem0.1         200 runs: gain without phase +0.084, with phase +0.059; ABSORBED 1.5%, NOT ABSORBED 40.5%, NO ANSWER 58.0%; needs ABSORBED at most 5%: PASS
+mem0.15        200 runs: gain without phase +0.118, with phase +0.090; ABSORBED 0.0%, NOT ABSORBED 63.5%, NO ANSWER 36.5%; needs ABSORBED at most 5%: PASS
+mem0.3         200 runs: gain without phase +0.198, with phase +0.163; ABSORBED 0.0%, NOT ABSORBED 91.5%, NO ANSWER 8.5%; needs ABSORBED at most 5%: PASS
+mem0           200 runs: gain without phase -0.004, with phase -0.001; ABSORBED 0.0%, NOT ABSORBED 0.0%, NO ANSWER 100.0%; needs each verdict at most 5%: PASS
+phase          200 runs: gain without phase +0.101, with phase -0.001; ABSORBED 95.5%, NOT ABSORBED 0.0%, NO ANSWER 4.5%; needs ABSORBED at least 80%: PASS
+phase_placebo  200 runs: gain without phase +0.101, with phase +0.088; ABSORBED 0.0%, NOT ABSORBED 88.0%, NO ANSWER 12.0%; needs ABSORBED at most 5%: PASS
+whale          200 runs: gain without phase +0.457, with phase +0.524; ABSORBED 0.0%, NOT ABSORBED 100.0%, NO ANSWER 0.0%; needs ABSORBED at most 5%: PASS

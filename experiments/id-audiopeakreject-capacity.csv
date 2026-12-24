@@ -1,0 +1,55 @@
+panel,band,against,status,n,maximum,lines
+duration,all,,all,7340,13,126 217 808 1651 1887 2540 3336 3507 3894 6484 7127 7253 7315
+duration,all,profile,unequal,1721,11,1434 1909 2623 2788 3182 3604 4026 6108 6654 7112 7307
+duration,all,profile,opposed,1569,11,1434 1793 2557 2844 3027 3611 4129 6112 6471 6708 7264
+duration,all,profile,peak_only,1017,10,1434 1944 2389 2576 3229 3592 3952 6108 6859 7152
+duration,all,profile,control_only,552,7,2835 3116 3197 3533 3717 4372 6683
+duration,all,gap,unequal,3057,13,69 246 1089 1884 3009 3249 3400 3521 4002 5798 6497 6923 7308
+duration,all,gap,opposed,2905,13,43 339 1081 2438 2866 3400 3546 6113 6567 6765 6888 7297 7314
+duration,all,gap,peak_only,2319,12,128 254 1709 1809 2381 2625 4705 5909 7033 7245 7270 7312
+duration,all,gap,control_only,586,9,2554 2835 3286 3402 3513 3795 4304 6755 7314
+duration,close,,all,1055,5,294 1069 2190 3895 5172
+duration,close,profile,unequal,125,4,20 1879 2466 7248
+duration,close,profile,opposed,123,4,20 1879 2466 7248
+duration,close,profile,peak_only,123,4,20 1879 2466 7248
+duration,close,profile,control_only,0,0,
+duration,close,gap,unequal,580,5,474 1079 1965 3894 7321
+duration,close,gap,opposed,578,5,474 1079 1965 3894 7321
+duration,close,gap,peak_only,578,5,474 1079 1965 3894 7321
+duration,close,gap,control_only,0,0,
+duration,far,,all,6285,13,51 309 1427 1930 2759 3400 3891 4012 6254 6695 7057 7200 7311
+duration,far,profile,unequal,1596,11,1434 2571 2809 2978 3157 3550 4035 6116 7131 7264 7318
+duration,far,profile,opposed,1446,11,1434 2350 2539 2797 3242 3502 4147 6108 6696 7129 7264
+duration,far,profile,peak_only,894,10,1434 1809 2453 2624 3026 3606 4035 6116 6479 7036
+duration,far,profile,control_only,552,7,2835 3116 3197 3533 3717 4372 6683
+duration,far,gap,unequal,2477,13,66 255 1089 1930 2906 3002 3406 3427 4590 6494 6893 7297 7307
+duration,far,gap,opposed,2327,13,63 253 1089 1806 2845 3302 3360 3520 6116 6624 7004 7237 7311
+duration,far,gap,peak_only,1741,12,53 352 1808 2435 2753 4681 6009 6113 6500 7053 7298 7311
+duration,far,gap,control_only,586,9,2554 2835 3286 3402 3513 3795 4304 6755 7314
+unmixed,all,,all,48,2,7349 7379
+unmixed,all,profile,unequal,15,2,7358 7363
+unmixed,all,profile,opposed,13,2,7358 7362
+unmixed,all,profile,peak_only,11,2,7350 7372
+unmixed,all,profile,control_only,2,1,7353
+unmixed,all,gap,unequal,24,2,7349 7379
+unmixed,all,gap,opposed,22,2,7349 7379
+unmixed,all,gap,peak_only,17,2,7352 7379
+unmixed,all,gap,control_only,5,1,7358
+unmixed,close,,all,7,1,7372
+unmixed,close,profile,unequal,5,1,7372
+unmixed,close,profile,opposed,4,1,7372
+unmixed,close,profile,peak_only,4,1,7372
+unmixed,close,profile,control_only,0,0,
+unmixed,close,gap,unequal,3,1,7365
+unmixed,close,gap,opposed,2,1,7365
+unmixed,close,gap,peak_only,2,1,7365
+unmixed,close,gap,control_only,0,0,
+unmixed,far,,all,41,2,7356 7371
+unmixed,far,profile,unequal,10,2,7358 7363
+unmixed,far,profile,opposed,9,2,7358 7360
+unmixed,far,profile,peak_only,7,1,7388
+unmixed,far,profile,control_only,2,1,7353
+unmixed,far,gap,unequal,21,2,7354 7379
+unmixed,far,gap,opposed,20,2,7354 7379
+unmixed,far,gap,peak_only,15,2,7352 7379
+unmixed,far,gap,control_only,5,1,7358

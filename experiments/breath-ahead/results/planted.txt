@@ -1,0 +1,7 @@
+875 rests between hunts on 87 tags, 70 dates; rest 13.8 min (middle half 10.5 to 18.1), hunt 37.5 min (31.7 to 42.4); by place Azores 23, Dominica 17, GoM 10, Mediterranean 4, Norway 9, not named 24
+a hunt longer by 0.0% after a rest longer by 10%: found in 3% of 400 made-up sets
+a hunt longer by 0.5% after a rest longer by 10%: found in 10% of 400 made-up sets
+a hunt longer by 1.0% after a rest longer by 10%: found in 18% of 400 made-up sets
+a hunt longer by 1.5% after a rest longer by 10%: found in 30% of 400 made-up sets
+a hunt longer by 2.0% after a rest longer by 10%: found in 54% of 400 made-up sets
+a hunt longer by 3.0% after a rest longer by 10%: found in 88% of 400 made-up sets

@@ -1,0 +1,78 @@
+trigger: receiver UTC(floor) B-row A-row P Q H motion Y first
+score: n MAE(H C O F [future]) H-F wins ties losses within100 follows200
+clock shift seconds 0
+receiver 241a crossings 19 clock=1 off-gap=2 off-score=5 old=6 on-score=1 own-history=2 source-history=2
+trigger 241a 08-29/23:28 28380 29660 1219.15 808.26 1158.73 428.20 449.38 1
+receiver 241b crossings 19 off-censored=1 off-gap=2 off-score=6 old=6 on-score=1 own-history=2 source-history=1
+trigger 241b 08-30/01:33 29842 28423 449.38 1231.71 456.88 1051.69 532.40 1
+receiver 244a crossings 26 clock=20 off-gap=1 old=2 source-history=3
+receiver 245a crossings 12 clock=2 old=6 on-gap=1 on-no-mark=2 own-history=1
+trigger 245a 09-02/22:48 33682 32985 637.95 1340.80 251.11 1137.82 no-mark 1
+trigger 245a 09-02/23:03 33697 32985 637.95 1340.80 251.11 1137.82 no-mark 0
+trigger 245a 09-02/23:05 33699 32985 637.95 1340.80 251.11 1137.82 gap 0
+receiver 255b crossings 22 clock=14 off-no-mark=2 off-score=3 own-history=1 source-history=2
+receiver 255c crossings 8 off-score=2 old=4 own-history=1 source-history=1
+receiver 259a crossings 4 off-gap=1 off-score=1 own-history=1 source-history=1
+receiver 259b crossings 31 clock=26 history-gap=1 off-score=1 on-score=1 own-history=1 source-history=1
+trigger 259b 09-16/14:28 44099 43742 1211.09 1520.98 1021.65 1344.07 1344.49 1
+241 issued distinct-Q 2 2 background shifts/total 7 11
+panel issued distinct-Q 6 4 background shifts/total 10 18
+241a 1 709.343 344.079 739.554 534.109 175.235 1 0 0 0 1
+241b 1 75.525 221.880 79.270 311.894 -236.370 0 0 1 0 0
+241 2 392.434 282.980 409.412 423.002 -30.567 1 0 1 0 1
+244a 0 nan nan nan nan nan 0 0 0 0 0
+245a 0 nan nan nan nan nan 0 0 0 0 0
+244 0 nan nan nan nan nan 0 0 0 0 0
+255b 0 nan nan nan nan nan 0 0 0 0 0
+255c 0 nan nan nan nan nan 0 0 0 0 0
+255 0 nan nan nan nan nan 0 0 0 0 0
+259a 0 nan nan nan nan nan 0 0 0 0 0
+259b 1 322.838 161.630 228.115 73.171 249.667 1 0 0 0 1
+259 1 322.838 161.630 228.115 73.171 249.667 1 0 0 0 1
+panel 3 357.636 222.305 318.764 248.086 109.550 2 0 1 0 2
+clock shift seconds -20
+241 issued distinct-Q 2 2 background shifts/total 7 11
+panel issued distinct-Q 6 4 background shifts/total 10 18
+241a 1 709.343 344.079 739.554 534.109 175.235 1 0 0 0 1
+241b 1 75.525 221.880 79.270 311.894 -236.370 0 0 1 0 0
+241 2 392.434 282.980 409.412 423.002 -30.567 1 0 1 0 1
+244a 0 nan nan nan nan nan 0 0 0 0 0
+245a 0 nan nan nan nan nan 0 0 0 0 0
+244 0 nan nan nan nan nan 0 0 0 0 0
+255b 0 nan nan nan nan nan 0 0 0 0 0
+255c 0 nan nan nan nan nan 0 0 0 0 0
+255 0 nan nan nan nan nan 0 0 0 0 0
+259a 0 nan nan nan nan nan 0 0 0 0 0
+259b 1 322.838 161.630 228.115 73.171 249.667 1 0 0 0 1
+259 1 322.838 161.630 228.115 73.171 249.667 1 0 0 0 1
+panel 3 357.636 222.305 318.764 248.086 109.550 2 0 1 0 2
+retained 3
+clock shift seconds 20
+241 issued distinct-Q 2 2 background shifts/total 7 11
+panel issued distinct-Q 6 4 background shifts/total 10 18
+241a 1 709.343 344.079 739.554 534.109 175.235 1 0 0 0 1
+241b 1 75.525 221.880 79.270 311.894 -236.370 0 0 1 0 0
+241 2 392.434 282.980 409.412 423.002 -30.567 1 0 1 0 1
+244a 0 nan nan nan nan nan 0 0 0 0 0
+245a 0 nan nan nan nan nan 0 0 0 0 0
+244 0 nan nan nan nan nan 0 0 0 0 0
+255b 0 nan nan nan nan nan 0 0 0 0 0
+255c 0 nan nan nan nan nan 0 0 0 0 0
+255 0 nan nan nan nan nan 0 0 0 0 0
+259a 0 nan nan nan nan nan 0 0 0 0 0
+259b 1 322.838 161.630 228.115 73.171 249.667 1 0 0 0 1
+259 1 322.838 161.630 228.115 73.171 249.667 1 0 0 0 1
+panel 3 357.636 222.305 318.764 248.086 109.550 2 0 1 0 2
+retained 3
+241 2 392.434 282.980 409.412 423.002 -30.567 1 0 1 0 1
+241-first 2 392.434 282.980 409.412 423.002 -30.567 1 0 1 0 1
+241-future 1 709.343 344.079 739.554 534.109 358.417 175.235 1 0 0 0 1
+241 inconclusive future-condition False
+panel 3 357.636 222.305 318.764 248.086 109.550 2 0 1 0 2
+panel-first 3 357.636 222.305 318.764 248.086 109.550 2 0 1 0 2
+panel-future 1 709.343 344.079 739.554 534.109 358.417 175.235 1 0 0 0 1
+without-241 1 322.838 161.630 228.115 73.171 249.667 1 0 0 0 1
+without-244 3 357.636 222.305 318.764 248.086 109.550 2 0 1 0 2
+without-255 3 357.636 222.305 318.764 248.086 109.550 2 0 1 0 2
+without-259 2 392.434 282.980 409.412 423.002 -30.567 1 0 1 0 1
+panel inconclusive future-condition False

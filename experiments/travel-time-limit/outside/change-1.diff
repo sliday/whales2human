@@ -1,0 +1,87 @@
+--- v1/tracks.py
++++ tracks.py
+@@ -124,16 +124,19 @@
+     nm = nc = 0
+     for i in range(len(off) - 1):
+         a, z = off[i], off[i + 1]
+-        k = a + 1
+-        while k < z - 1:
+-            w = math.floor((t[k] + TOL) / 60)
++        ks = np.array([k for k in range(a + 1, z - 1) if reg[k - 1] and reg[k]], dtype=np.int64)
++        ws = np.floor((t[ks] + TOL) / 60).astype(np.int64)
++        order = np.argsort(ws, kind="mergesort")     # stable: a rebuilt click can go back over a minute's edge
++        p = 0
++        while p < len(ks):
++            w = ws[order[p]]
+             start = nc
+-            while k < z - 1 and math.floor((t[k] + TOL) / 60) == w:
+-                if reg[k - 1] and reg[k]:
+-                    click[nc] = k
+-                    e[nc] = math.log(x[k] / x[k - 1])
+-                    nc += 1
+-                k += 1
++            while p < len(ks) and ws[order[p]] == w:
++                k = ks[order[p]]
++                click[nc] = k
++                e[nc] = math.log(x[k] / x[k - 1])
++                nc += 1
++                p += 1
+             if nc - start < 15:
+                 nc = start
+                 continue
+--- v1/job_b.py
++++ job_b.py
+@@ -17,7 +17,7 @@
+          8: (0.0, 5.0, False), 23: (0.0, 4.0, True), 24: (0.0, 5.0, True)}
+ POOLED, NEAREST = 9.1166, 12.1248
+ HEAD = ["cell", "i", "move_0716", "move_0918", "move_1028", "pooled", "nearest", "pair_minutes",
+-        "minutes_with_a_pair", "on_edge", "nearest_other_reading"]
++        "minutes_with_a_pair", "on_edge", "nearest_other_reading", "clicks_not_after_the_one_before"]
+ 
+ 
+ @njit(cache=True)
+@@ -76,8 +76,6 @@
+                 if not np.isnan(f):
+                     tot += math.cos(f + ab[h, 0] + ab[h, 1] * now)
+             s[k + 1] = now + x[k] + size / 1000 * tot
+-            if not s[k + 1] > now:
+-                raise ValueError("a rebuilt click is not after the one before")
+     return s
+ 
+ 
+@@ -125,13 +123,14 @@
+ def one_set(encs, cell, i, spec=None, edges=True):
+     L, size, nearest = spec or CELLS[cell]
+     moves, plan = draws(encs, cell, i)
+-    rows, near, edge = [], [], 0
++    rows, near, edge, back = [], [], 0, 0
+     for en, (M, start, who, ab) in zip(encs, plan):
+         pick = pushers(en.off, en.t, en.b0, en.doff, en.d, start, who, M) if nearest else np.zeros(1, np.int64)
+         s = rebuild(en.off, en.t, en.x, en.foff, en.ft, en.fx, en.freg, start, who, ab, pick, nearest, M, L, size)
+         sx = np.full(len(s), np.nan)
+         sx[:-1] = np.diff(s)
+         sx[en.off[1:] - 1] = np.nan
++        back += int(np.sum(sx <= 0))
+         got, _, _ = T.score_encounter(en, M, s, sx)
+         rows.append(got)
+         near.append(T.nearest_rows(got))
+@@ -139,7 +138,7 @@
+             edge += on_edge(en.off, s, sx, en.first, en.last, en.t, M)
+     rows, near = np.concatenate(rows), np.concatenate(near)
+     other = rows[rows[:, 1] == rows[:, 9]]      # a minute counts only if its nearest whale could be scored
+-    return moves, T.beat(rows), T.beat(near), len(rows), len(near), int(edge), T.beat(other)
++    return moves, T.beat(rows), T.beat(near), len(rows), len(near), int(edge), T.beat(other), back
+ 
+ 
+ def main():
+@@ -165,8 +164,8 @@
+             for i in range(a.lo, a.hi):
+                 if (cell, i) in done:
+                     continue
+-                mv, pooled, near, n, nn, edge, other = one_set(encs, cell, i)
+-                w.writerow([cell, i, *mv, f"{pooled:.15g}", f"{near:.15g}", n, nn, edge, f"{other:.15g}"])
++                mv, pooled, near, n, nn, edge, other, back = one_set(encs, cell, i)
++                w.writerow([cell, i, *mv, f"{pooled:.15g}", f"{near:.15g}", n, nn, edge, f"{other:.15g}", back])
+                 fh.flush()
+             print(f"cell {cell} written, {time.time() - t0:.1f} s", flush=True)
+     rows = list(csv.DictReader(open(a.out)))

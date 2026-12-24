@@ -1,0 +1,37 @@
+setting of the first check, 11 min of rest, 2 talks of 12 calls, 8 dates: sets with four dates that count, sets that pass
+  26 min of shallow time: 100.0%, 0.0%
+  27 min of shallow time: 0.0%, 0.0%
+  67 min of shallow time: 0.0%, 0.0%
+  117 min of shallow time: 0.0%, 0.0%
+30 min of rest a date. Passed by luck: settled rule, with joint odds. Real quiet: settled rule, with joint odds
+  5 dates, 67 min, talks 1 of 40: luck 16.9%, 0.0% | quiet 100.0%, 0.0%
+  5 dates, 67 min, talks 2 of 24: luck 1.7%, 0.0% | quiet 100.0%, 0.8%
+  5 dates, 67 min, talks 4 of 12: luck 0.1%, 0.1% | quiet 100.0%, 29.7%
+  5 dates, 67 min, talks 6 of 12: luck 0.0%, 0.0% | quiet 100.0%, 76.0%
+  5 dates, 67 min, talks 10 of 12: luck 0.0%, 0.0% | quiet 100.0%, 99.7%
+  5 dates, 83 min, talks 1 of 40: luck 32.2%, 0.0% | quiet 100.0%, 0.0%
+  5 dates, 83 min, talks 2 of 24: luck 6.5%, 0.0% | quiet 100.0%, 0.0%
+  5 dates, 83 min, talks 4 of 12: luck 0.3%, 0.0% | quiet 100.0%, 11.0%
+  5 dates, 83 min, talks 6 of 12: luck 0.1%, 0.0% | quiet 100.0%, 58.2%
+  5 dates, 83 min, talks 10 of 12: luck 0.0%, 0.0% | quiet 100.0%, 97.2%
+  5 dates, 117 min, talks 1 of 40: luck 54.8%, 0.0% | quiet 100.0%, 0.0%
+  5 dates, 117 min, talks 2 of 24: luck 22.4%, 0.0% | quiet 100.0%, 0.0%
+  5 dates, 117 min, talks 4 of 12: luck 3.0%, 0.0% | quiet 100.0%, 0.1%
+  5 dates, 117 min, talks 6 of 12: luck 0.1%, 0.0% | quiet 100.0%, 14.1%
+  5 dates, 117 min, talks 10 of 12: luck 0.0%, 0.0% | quiet 100.0%, 88.0%
+  8 dates, 67 min, talks 1 of 40: luck 3.4%, 0.0% | quiet 100.0%, 0.0%
+  8 dates, 67 min, talks 2 of 24: luck 0.1%, 0.0% | quiet 100.0%, 0.7%
+  8 dates, 67 min, talks 4 of 12: luck 0.0%, 0.0% | quiet 100.0%, 57.5%
+  8 dates, 67 min, talks 6 of 12: luck 0.0%, 0.0% | quiet 100.0%, 97.2%
+  8 dates, 67 min, talks 10 of 12: luck 0.0%, 0.0% | quiet 100.0%, 100.0%
+  8 dates, 83 min, talks 1 of 40: luck 8.9%, 0.0% | quiet 100.0%, 0.0%
+  8 dates, 83 min, talks 2 of 24: luck 0.4%, 0.0% | quiet 100.0%, 0.0%
+  8 dates, 83 min, talks 4 of 12: luck 0.0%, 0.0% | quiet 100.0%, 23.1%
+  8 dates, 83 min, talks 6 of 12: luck 0.0%, 0.0% | quiet 100.0%, 85.5%
+  8 dates, 83 min, talks 10 of 12: luck 0.0%, 0.0% | quiet 100.0%, 100.0%
+  8 dates, 117 min, talks 1 of 40: luck 27.0%, 0.0% | quiet 100.0%, 0.0%
+  8 dates, 117 min, talks 2 of 24: luck 4.7%, 0.0% | quiet 100.0%, 0.0%
+  8 dates, 117 min, talks 4 of 12: luck 0.1%, 0.0% | quiet 100.0%, 0.1%
+  8 dates, 117 min, talks 6 of 12: luck 0.0%, 0.0% | quiet 100.0%, 33.7%
+  8 dates, 117 min, talks 10 of 12: luck 0.0%, 0.0% | quiet 100.0%, 99.4%
+most sets passed by luck with joint odds in the 30 settings: 0.05%

@@ -1,0 +1,321 @@
+# first test: counts
+sw061b 51 bouts; deep 212 codas 1109 clicks 30 bouts; surface 74 codas 383 clicks 12 bouts; between 85 codas 456 clicks 18 bouts
+sw085a 32 bouts; deep 22 codas 139 clicks 6 bouts; surface 32 codas 173 clicks 4 bouts; between 142 codas 728 clicks 26 bouts
+sw090a 21 bouts; deep 34 codas 184 clicks 7 bouts; surface 14 codas 78 clicks 5 bouts; between 85 codas 427 clicks 12 bouts
+sw078a 13 bouts; deep 4 codas 34 clicks 1 bouts; surface 18 codas 118 clicks 4 bouts; between 47 codas 245 clicks 12 bouts
+
+# first test: ends
+end codas left out, spectra and click count differ: [5092, 5096, 7184]
+sw061b: surface 383 clicks sd 0.234 middle 0.026; deep 1094 sd 0.206 middle 0.069; separation 4.53 SD; bout, coda, click SD [0.136 0.15  0.073]; used in the controls [0.15 0.15 0.08]
+sw085a: surface 173 clicks sd 0.155 middle 0.006; deep 139 sd 0.111 middle 0.000; separation 7.42 SD; bout, coda, click SD [0.082 0.101 0.053]; used in the controls [0.082 0.101 0.053]
+sw090a: surface 78 clicks sd 0.087 middle 0.000; deep 178 sd 0.280 middle 0.067; separation 4.82 SD; bout, coda, click SD [0.136 0.144 0.116]; used in the controls [0.15  0.144 0.116]
+
+# first test: controls
+world slide: two kinds 0.000, slide 0.868, undetermined 0.133 (no answer possible 0.000), two tags left 0.000, mean K 1.03, sd 0.09
+world coda: two kinds 0.877, slide 0.000, undetermined 0.122 (no answer possible 0.000), two tags left 0.000, mean K -0.01, sd 0.11
+world half: two kinds 0.000, slide 0.000, undetermined 1.000 (no answer possible 0.000), two tags left 0.000, mean K 0.55, sd 0.11
+world click: two kinds 0.995, slide 0.000, undetermined 0.005 (no answer possible 0.000), two tags left 0.000, mean K 0.01, sd 0.07
+world impure: two kinds 0.873, slide 0.000, undetermined 0.128 (no answer possible 0.000), two tags left 0.000, mean K 0.00, sd 0.10
+world quarter: two kinds 0.092, slide 0.000, undetermined 0.907 (no answer possible 0.000), two tags left 0.000, mean K 0.29, sd 0.11
+world wander: two kinds 0.172, slide 0.000, undetermined 0.828 (no answer possible 0.000), two tags left 0.000, mean K 0.18, sd 0.20
+world step: two kinds 0.000, slide 0.055, undetermined 0.945 (no answer possible 0.007), two tags left 0.532, mean K 0.35, sd 10.25
+blend slide: 200 of 200 tables, tags with too few range clicks left out, mean K 1.158 (1.048 to 1.264), left out {'sw085a': 64}
+blend coda: 200 of 200 tables, tags with too few range clicks left out, mean K 0.007 (-0.038 to 0.059), left out {}
+
+# first test: score
+codas left out, spectra and click count differ: [5092, 5096, 6627, 6629, 7115, 7184]
+primary: K +0.938 [+0.541, +1.227], D 0.4409, G 0.4698, undetermined, skipped draws 1527
+   sw061b: 102 clicks, 19 codas, 8 bouts between 21.2 and 42.7 m; in the middle 0.186, two kinds predict 0.052, a slide 0.368; ends 0.026 and 0.069; above .5 0.588; side two
+   sw085a: 65 clicks, 13 codas, 4 bouts between 20.9 and 26.8 m; in the middle 0.800, two kinds predict 0.003, a slide 0.678; ends 0.006 and 0.000; above .5 0.492; side slide
+   sw090a: 45 clicks, 9 codas, 3 bouts between 15.7 and 20.5 m; in the middle 0.644, two kinds predict 0.024, a slide 0.545; ends 0.000 and 0.067; above .5 0.356; side slide
+VERDICT: undetermined
+
+# first test: planned checks
+1 axis of the other two tags: K +0.359 [-1.254, +3.951], D 0.0165, G 0.0460, undetermined, skipped draws 17
+   sw061b: 114 clicks, 21 codas, 9 bouts between 19.9 and 42.7 m; in the middle 0.254, two kinds predict 0.105, a slide 0.286; ends 0.138 and 0.073; above .5 0.509; side slide
+   sw090a: 456 clicks, 91 codas, 14 bouts between 4.6 and 87.2 m; in the middle 0.143, two kinds predict 0.159, a slide 0.171; ends 0.141 and 0.191; above .5 0.364; side none
+2 middle .25 to .75: K +0.892 [+0.515, +1.157], D 0.4954, G 0.5555, undetermined, skipped draws 258
+   sw061b: 102 clicks, 19 codas, 8 bouts between 21.2 and 42.7 m; in the middle 0.284, two kinds predict 0.081, a slide 0.476; ends 0.044 and 0.107; above .5 0.588; side slide
+   sw085a: 65 clicks, 13 codas, 4 bouts between 20.9 and 26.8 m; in the middle 0.877, two kinds predict 0.031, a slide 0.797; ends 0.046 and 0.014; above .5 0.492; side slide
+   sw090a: 45 clicks, 9 codas, 3 bouts between 15.7 and 20.5 m; in the middle 0.689, two kinds predict 0.038, a slide 0.653; ends 0.000 and 0.107; above .5 0.356; side slide
+2 middle .35 to .65: K +1.010 [+0.516, +1.355], D 0.3649, G 0.3613, undetermined, skipped draws 258
+   sw061b: 102 clicks, 19 codas, 8 bouts between 21.2 and 42.7 m; in the middle 0.118, two kinds predict 0.034, a slide 0.267; ends 0.016 and 0.047; above .5 0.588; side two
+   sw085a: 65 clicks, 13 codas, 4 bouts between 20.9 and 26.8 m; in the middle 0.677, two kinds predict 0.003, a slide 0.544; ends 0.006 and 0.000; above .5 0.492; side slide
+   sw090a: 45 clicks, 9 codas, 3 bouts between 15.7 and 20.5 m; in the middle 0.578, two kinds predict 0.022, a slide 0.414; ends 0.000 and 0.062; above .5 0.356; side slide
+2 range .1 to .9: K +1.088 [+0.639, +1.538], D 0.3143, G 0.2889, slide, skipped draws 103
+   sw061b: 200 clicks, 37 codas, 11 bouts between 16.7 and 52.4 m; in the middle 0.195, two kinds predict 0.051, a slide 0.269; ends 0.026 and 0.069; above .5 0.585; side slide
+   sw085a: 160 clicks, 32 codas, 12 bouts between 17.8 and 26.8 m; in the middle 0.431, two kinds predict 0.005, a slide 0.329; ends 0.006 and 0.000; above .5 0.212; side slide
+   sw090a: 90 clicks, 18 codas, 4 bouts between 13.3 and 20.5 m; in the middle 0.511, two kinds predict 0.017, a slide 0.401; ends 0.000 and 0.067; above .5 0.256; side slide
+2 ends at 3 and 40 m: K +0.746 [+0.294, +1.073], D 0.3503, G 0.4695, undetermined, skipped draws 214
+   sw061b: 109 clicks, 20 codas, 9 bouts between 20.6 and 42.7 m; in the middle 0.202, two kinds predict 0.060, a slide 0.393; ends 0.038 and 0.078; above .5 0.550; side two
+   sw085a: 55 clicks, 11 codas, 4 bouts between 21.2 and 26.8 m; in the middle 0.764, two kinds predict 0.000, a slide 0.740; ends 0.000 and 0.000; above .5 0.473; side slide
+3 distance to the nearer end, no axis
+   sw061b: beyond the 90th percentile of the ends 0.206 of range clicks, 0.000 of those in the middle; ends apart 8.2; median distance off the line: surface 5.07, deep 4.07, middle of the range 2.71
+   sw085a: beyond the 90th percentile of the ends 0.877 of range clicks, 0.904 of those in the middle; ends apart 9.7; median distance off the line: surface 3.10, deep 2.69, middle of the range 4.91
+   sw090a: beyond the 90th percentile of the ends 0.089 of range clicks, 0.138 of those in the middle; ends apart 8.6; median distance off the line: surface 2.67, deep 4.82, middle of the range 4.67
+4 codas
+   sw061b: 4 range codas with a mean in the middle; spread of their clicks 0.050, of end codas 0.044; share of their clicks in the middle 0.700
+   sw085a: 11 range codas with a mean in the middle; spread of their clicks 0.101, of end codas 0.041; share of their clicks in the middle 0.891
+   sw090a: 5 range codas with a mean in the middle; spread of their clicks 0.054, of end codas 0.056; share of their clicks in the middle 0.920
+4 one value per coda: K +0.889 [+0.485, +1.413], D 0.4120, G 0.4632, undetermined, skipped draws 2172
+   sw061b: 15 clicks, 15 codas, 5 bouts between 22.2 and 39.7 m; in the middle 0.200, two kinds predict 0.054, a slide 0.425; ends 0.027 and 0.071; above .5 0.600; side two
+   sw085a: 6 clicks, 6 codas, 1 bouts between 25.7 and 26.8 m; in the middle 0.833, two kinds predict 0.000, a slide 0.759; ends 0.000 and 0.000; above .5 0.500; side slide
+   sw090a: 15 clicks, 15 codas, 4 bouts between 14.4 and 20.5 m; in the middle 0.533, two kinds predict 0.024, a slide 0.461; ends 0.000 and 0.061; above .5 0.400; side slide
+4 without first clicks: K +0.829 [+0.474, +1.189], D 0.3686, G 0.4448, undetermined, skipped draws 475
+   sw061b: 97 clicks, 22 codas, 9 bouts between 20.6 and 43.9 m; in the middle 0.175, two kinds predict 0.050, a slide 0.349; ends 0.026 and 0.070; above .5 0.536; side two
+   sw085a: 44 clicks, 11 codas, 4 bouts between 21.2 and 26.8 m; in the middle 0.727, two kinds predict 0.000, a slide 0.729; ends 0.000 and 0.000; above .5 0.523; side slide
+   sw090a: 44 clicks, 11 codas, 3 bouts between 15.3 and 20.5 m; in the middle 0.568, two kinds predict 0.023, a slide 0.503; ends 0.000 and 0.062; above .5 0.364; side slide
+5 only 1+1+3: K +0.481 [+0.223, +0.744], D 0.2810, G 0.5838, undetermined, skipped draws 701
+   sw061b: 50 clicks, 10 codas, 2 bouts between 19.9 and 33.9 m; in the middle 0.160, two kinds predict 0.043, a slide 0.562; ends 0.013 and 0.074; above .5 0.500; side two
+   sw090a: 170 clicks, 34 codas, 7 bouts between 11.2 and 19.7 m; in the middle 0.329, two kinds predict 0.000, a slide 0.603; ends 0.000 and 0.000; above .5 0.406; side slide
+   codas without an overlapping coda: 325 of 700 | in the range: [('sw061b', 5, 19), ('sw085a', 5, 13), ('sw090a', 2, 9)]
+5 no overlapping coda: fewer than two tags have enough clicks in the ends and in the range
+6 slow depth change: fewer than two tags have enough clicks in the ends and in the range
+6 depth 60 s earlier: K -0.025 [-0.544, +0.725], D -0.0026, G 0.1036, undetermined, skipped draws 242
+   sw061b: 714 clicks, 140 codas, 25 bouts between 4.1 and 57.9 m; in the middle 0.050, two kinds predict 0.057, a slide 0.137; ends 0.063 and 0.049; above .5 0.464; side none
+   sw085a: 100 clicks, 20 codas, 8 bouts between 23.0 and 132.4 m; in the middle 0.030, two kinds predict 0.009, a slide 0.238; ends 0.031 and 0.000; above .5 0.700; side two
+   sw090a: 52 clicks, 9 codas, 3 bouts between 19.5 and 45.1 m; in the middle 0.135, two kinds predict 0.134, a slide 0.313; ends 0.182 and 0.079; above .5 0.462; side two
+5 and 6 with the axis, ends and range of the planned test kept: share in the middle of the range clicks that remain
+   sw061b only 1+1+3: 0.215 of 65 clicks, 13 codas
+   sw061b no overlapping coda: 0.280 of 25 clicks, 5 codas
+   sw061b slow depth change: none
+   sw085a only 1+1+3: 0.800 of 65 clicks, 13 codas
+   sw085a no overlapping coda: 0.720 of 25 clicks, 5 codas
+   sw085a slow depth change: 0.800 of 65 clicks, 13 codas
+   sw090a only 1+1+3: 0.644 of 45 clicks, 9 codas
+   sw090a no overlapping coda: 0.700 of 10 clicks, 2 codas
+   sw090a slow depth change: 0.400 of 25 clicks, 5 codas
+7 labels of codas: automatic / manual
+   sw061b surface end, clicks: automatic {'i': 326, '?': 44, 'a': 13}, manual {'i': 365, 'a': 8, 'none': 10}
+   sw061b deep end, clicks: automatic {'a': 988, '?': 106}, manual {'a': 1029, 'i': 15, 'none': 50}
+   sw061b range, in the middle, clicks: automatic {'a': 19}, manual {'a': 19}
+   sw061b range, not in the middle, clicks: automatic {'a': 67, '?': 16}, manual {'i': 42, 'a': 41}
+   sw085a surface end, clicks: automatic {'a': 27, '?': 66, 'i': 80}, manual {'a': 22, 'i': 151}
+   sw085a deep end, clicks: automatic {'a': 139}, manual {'a': 139}
+   sw085a range, in the middle, clicks: automatic {'a': 46, '?': 6}, manual {'a': 52}
+   sw085a range, not in the middle, clicks: automatic {'a': 9, '?': 4}, manual {'a': 13}
+   sw090a surface end, clicks: automatic {'i': 73, 'a': 5}, manual {'i': 73, 'a': 5}
+   sw090a deep end, clicks: automatic {'a': 168, '?': 10}, manual {'a': 178}
+   sw090a range, in the middle, clicks: automatic {'a': 22, '?': 7}, manual {'a': 26, 'none': 3}
+   sw090a range, not in the middle, clicks: automatic {'a': 8, '?': 3, 'i': 5}, manual {'a': 9, 'none': 2, 'i': 5}
+8 without sw061b: K +1.184 [+0.610, +1.466], D 0.7248, G 0.6121, slide, skipped draws 278
+   sw085a: 65 clicks, 13 codas, 4 bouts between 20.9 and 26.8 m; in the middle 0.800, two kinds predict 0.003, a slide 0.678; ends 0.006 and 0.000; above .5 0.492; side slide
+   sw090a: 45 clicks, 9 codas, 3 bouts between 15.7 and 20.5 m; in the middle 0.644, two kinds predict 0.024, a slide 0.545; ends 0.000 and 0.067; above .5 0.356; side slide
+8 without sw085a: K +0.748 [+0.258, +1.252], D 0.2834, G 0.3790, undetermined, skipped draws 181
+   sw061b: 102 clicks, 19 codas, 8 bouts between 21.2 and 42.7 m; in the middle 0.186, two kinds predict 0.052, a slide 0.368; ends 0.026 and 0.069; above .5 0.588; side two
+   sw090a: 45 clicks, 9 codas, 3 bouts between 15.7 and 20.5 m; in the middle 0.644, two kinds predict 0.024, a slide 0.545; ends 0.000 and 0.067; above .5 0.356; side slide
+8 without sw090a: K +0.861 [+0.398, +1.183], D 0.3925, G 0.4561, undetermined, skipped draws 114
+   sw061b: 102 clicks, 19 codas, 8 bouts between 21.2 and 42.7 m; in the middle 0.186, two kinds predict 0.052, a slide 0.368; ends 0.026 and 0.069; above .5 0.588; side two
+   sw085a: 65 clicks, 13 codas, 4 bouts between 20.9 and 26.8 m; in the middle 0.800, two kinds predict 0.003, a slide 0.678; ends 0.006 and 0.000; above .5 0.492; side slide
+8 sw078a: None
+
+# follow-up: counts
+a TBB 47 codas, 9 cells, S 3.99 depth 8 to 268
+a FRUIT 26 codas, 9 cells, S 1.88 depth 65 to 455
+a JOCASTA 48 codas, 5 cells, S 20.12 depth 8 to 328
+a SAM 38 codas, 3 cells, S 3.26 depth 42 to 208
+a LAIUS 20 codas, 5 cells, S 0.98 depth 2 to 107
+a SOPH 14 codas, 3 cells, S 1.54 depth 58 to 222
+a LADYO 7 codas, 1 cells, S 0.1 depth 67 to 100
+i TBB 25 codas, 3 cells, S 0.53 depth 2 to 186
+i FRUIT 6 codas, 2 cells, S 0.01 depth 167 to 196
+i JOCASTA 8 codas, 2 cells, S 0.2 depth 6 to 313
+i SAM 4 codas, 3 cells, S 0.02 depth 15 to 71
+i LAIUS 9 codas, 2 cells, S 4.06 depth 0 to 115
+i SOPH 14 codas, 1 cells, S 0.01 depth 1 to 3
+
+# follow-up: known whales
+known whales, a: T +0.0714 [+0.0036, +0.1392]; ATWOOD +0.040 (S 47.8, n 206), FORK +0.090 (S 36.8, n 127), PINCHY +0.085 (S 15.5, n 68)
+   ATWOOD sd around the line 0.041 correlation of successive codas 0.48
+   FORK sd around the line 0.065 correlation of successive codas 0.75
+   PINCHY sd around the line 0.032 correlation of successive codas 0.15
+
+# follow-up: controls
+slope 0, whales differ by sd 0: {'repeats': 0.007, 'does not repeat': 0.315, 'undetermined': 0.678}
+slope 0, whales differ by sd 0.03: {'repeats': 0.018, 'does not repeat': 0.244, 'undetermined': 0.738}
+slope 0.036, whales differ by sd 0.03: {'repeats': 0.196, 'does not repeat': 0.018, 'undetermined': 0.785}
+slope 0.072, whales differ by sd 0: {'repeats': 0.786, 'does not repeat': 0.0, 'undetermined': 0.213}
+slope 0.072, whales differ by sd 0.03: {'repeats': 0.62, 'does not repeat': 0.001, 'undetermined': 0.38}
+
+# follow-up: score
+new whales, a: T +0.0528 [+0.0165, +0.0892]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14)
+VERDICT: repeats
+
+# follow-up: checks
+planned: T +0.0528 [+0.0165, +0.0892]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14)
+centroid: T +0.0424 [+0.0125, +0.0722]; TBB +0.035 (S 4.0, n 47), FRUIT +0.063 (S 1.9, n 26), JOCASTA +0.058 (S 19.9, n 47), SAM +0.057 (S 3.3, n 38), LAIUS +0.030 (S 1.0, n 20), SOPH -0.046 (S 1.5, n 14)
+30 m and deeper: T +0.0333 [-0.0043, +0.0710]; TBB +0.010 (S 3.9, n 37), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.021 (S 10.9, n 44), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 17), SOPH +0.007 (S 1.5, n 14)
+only 1+1+3: T +0.0574 [-0.3789, +0.4937]; JOCASTA +0.092 (S 15.9, n 19), LAIUS +0.023 (S 1.0, n 17)
+only 5R1: T +0.0271 [-0.0296, +0.0838]; TBB +0.004 (S 3.5, n 25), JOCASTA +0.010 (S 3.1, n 25), SAM +0.078 (S 3.3, n 34), SOPH +0.006 (S 1.5, n 9)
+equal weights: 0.045 | sd of whales 0.0313
+  without TBB T +0.0604 [+0.0192, +0.1015]
+  without FRUIT T +0.0495 [+0.0045, +0.0946]
+  without JOCASTA T +0.0433 [+0.0013, +0.0853]
+  without SAM T +0.0438 [+0.0046, +0.0831]
+  without LAIUS T +0.0541 [+0.0147, +0.0934]
+  without SOPH T +0.0565 [+0.0191, +0.0940]
+added: automatic label a too
+  : T +0.0595 [+0.0171, +0.1018]; TBB +0.025 (S 3.5, n 39), FRUIT +0.072 (S 1.8, n 20), JOCASTA +0.083 (S 17.9, n 39), SAM +0.078 (S 3.3, n 38), SOPH +0.000 (S 1.3, n 12)
+FORK on two other days: [0.126, 6.551] 52 codas
+i codas, all whales with S of 0.5 or more: T -0.0771 [-0.3606, +0.2064]; ATWOOD +0.009 (S 25.8, n 151), FORK -0.280 (S 5.1, n 64), PINCHY -0.279 (S 2.0, n 62), TBB -0.038 (S 0.5, n 25), LAIUS +0.149 (S 4.1, n 9)
+a codas, known whales: T +0.0714 [+0.0036, +0.1392]; ATWOOD +0.040 (S 47.8, n 206), FORK +0.090 (S 36.8, n 127), PINCHY +0.085 (S 15.5, n 68)
+added: a codas above 30 m, all whales: T +0.1671 [-0.1892, +0.5235]; ATWOOD +0.030 (S 0.7, n 9), FORK +0.317 (S 2.4, n 105), PINCHY +0.155 (S 1.1, n 35)
+added: i codas above 30 m, all whales: T -0.2436 [-0.3990, -0.0882]; ATWOOD -0.171 (S 11.6, n 148), FORK -0.280 (S 5.1, n 64), PINCHY -0.279 (S 2.0, n 62)
+added: time held fixed as a straight line inside cells: TBB +0.020 (S 4.0), FRUIT +0.087 (S 1.2), JOCASTA +0.084 (S 18.1), SAM +0.094 (S 2.7), SOPH +0.035 (S 0.6) T +0.0638 [+0.0160, +0.1116]
+added: loudness held fixed as a straight line inside cells: TBB +0.020 (S 4.0), FRUIT +0.068 (S 1.9), JOCASTA +0.073 (S 19.8), SAM +0.089 (S 2.9), SOPH -0.052 (S 0.7) T +0.0543 [+0.0087, +0.0999]
+added: sounds rotated and flipped inside cells, order kept, slope over all whales +0.0616, two-sided p 0.00040
+added: loudest frequency in kHz of a and i codas by depth, all whales, median of codas (codas, whales)
+   a all types 0-5 m 5.22 (8, 4); 5-10 m 5.74 (34, 5); 10-20 m 5.81 (105, 5); 20-30 m 6.11 (18, 3); 30-50 m 6.32 (32, 5); 50-100 m 6.51 (146, 10); 100-200 m 6.65 (194, 9); 200-1000 m 6.94 (63, 8)
+   a 1+1+3 0-5 m 4.86 (2, 2); 5-10 m 5.72 (23, 5); 10-20 m 5.81 (101, 4); 20-30 m 6.13 (17, 3); 30-50 m 6.32 (27, 5); 50-100 m 6.37 (69, 3); 100-200 m 6.61 (57, 6); 200-1000 m 6.96 (24, 3)
+   i all types 0-5 m 4.04 (142, 6); 5-10 m 3.78 (73, 5); 10-20 m 3.70 (88, 5); 20-30 m 3.66 (9, 2); 30-50 m 4.85 (2, 2); 50-100 m 6.91 (2, 2); 100-200 m 6.58 (21, 5); 200-1000 m 7.05 (6, 1)
+   i 1+1+3 0-5 m 4.06 (125, 6); 5-10 m 3.94 (64, 4); 10-20 m 3.70 (77, 5); 20-30 m 3.61 (4, 1); 30-50 m 5.92 (1, 1); 50-100 m none; 100-200 m 5.86 (9, 4); 200-1000 m 7.05 (6, 1)
+added: at 5 to 20 m, a against i on an axis from the other whales. Clicks by score, 0 = mean i, 1 = mean a of the same tag
+   ATWOOD: 69 i and 4 a codas; below -.1, to .3, to .7, to 1.1, to 1.5, above: [120 198  49  17   3   0]; middle 0.127; sd i 0.26, a 0.08
+   FORK: 35 i and 89 a codas; below -.1, to .3, to .7, to 1.1, to 1.5, above: [ 99  62 111 188 188   3]; middle 0.171; sd i 0.39, a 0.29
+   FORK 2: 23 i and 24 a codas; below -.1, to .3, to .7, to 1.1, to 1.5, above: [55 36 34 89 31  0]; middle 0.139; sd i 0.40, a 0.18
+   PINCHY: 49 i and 33 a codas; below -.1, to .3, to .7, to 1.1, to 1.5, above: [ 65 163  42  85  54   7]; middle 0.101; sd i 0.28, a 0.28
+added after the independent check
+  a codas above 30 m: {'TBB': 10, 'JOCASTA': 3, 'LAIUS': 3} of 192
+  without the JOCASTA codas above 30 m: T +0.0357 [+0.0016, +0.0699]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.021 (S 10.9, n 44), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14)
+   rule says undetermined | [(8373, 20, 3776), (8374, 14, 3781), (8375, 8, 3786)]
+  41 bouts; the verdict changes without any one of 2: [(('sw097a', 3), [7807, 7808, 7809], 'T +0.0476 [-0.0065, +0.1018]'), (('sw114b', 2), [8371, 8372, 8373, 8374, 8375], 'T +0.0293 [-0.0157, +0.0743]')]
+  whales with a shared date as one group: T +0.0520 [+0.0086, +0.0955]; TBB and SAM +0.047 (S 7.2, n 85), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), LAIUS and SOPH +0.013 (S 2.5, n 34)
+  clock of one JOCASTA tag moved by up to 60 s: T +0.0425 to +0.0564, lowest lower end +0.0124
+  vertical speed held fixed (5 whales): T +0.0486 [+0.0196, +0.0776]
+  TBB: 47 codas, 7.5 to 268.3 m, 42 in descents, 5 in ascents
+  FRUIT: 26 codas, 65.4 to 455.3 m, 21 in descents, 5 in ascents
+  JOCASTA: 47 codas, 8.5 to 328.4 m, 27 in descents, 20 in ascents
+  SAM: 38 codas, 41.8 to 208.5 m, 36 in descents, 2 in ascents
+  LAIUS: 20 codas, 2.1 to 107.3 m, 17 in descents, 3 in ascents
+  SOPH: 14 codas, 57.9 to 221.7 m, 14 in descents, 0 in ascents
+  descending: T +0.0242 [-0.0227, +0.0711]; TBB +0.021 (S 4.0, n 42), FRUIT -0.006 (S 0.6, n 21), JOCASTA -0.005 (S 4.0, n 27), SAM +0.078 (S 3.3, n 36), LAIUS +0.023 (S 1.0, n 17), SOPH +0.007 (S 1.5, n 14)
+  ascending: T +0.0917 [+nan, +nan]; JOCASTA +0.092 (S 15.9, n 20)
+  all whales, known and new: T +0.0654 [+0.0388, +0.0920]; ATWOOD +0.040 (S 47.8, n 206), FORK +0.090 (S 36.8, n 127), PINCHY +0.085 (S 15.5, n 68), TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14)
+  all whales, 30 m and deeper: T +0.0333 [+0.0129, +0.0536]; ATWOOD +0.033 (S 32.6, n 197), FORK +0.013 (S 0.7, n 22), PINCHY +0.083 (S 1.6, n 33), TBB +0.010 (S 3.9, n 37), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.021 (S 10.9, n 44), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 17), SOPH +0.007 (S 1.5, n 14)
+
+# second program
+verified 17b37605e56a21fb96bff301a2d43c4139693f7def23d4e3801d046026069856 S19A/retag.csv
+verified e3fc6b402eeafa94a168ed215255255ed3d3acbeef2d65abe54312526b42a899 S58B/codamd.csv
+verified f9a0c5589022eb77c8947ed0b7db4c271ab4d8caa739cacf15fd7b6517ab1c60 S182C/clickspec.csv
+FIRST TEST
+verified 3d3e087e4a81676b1d643f9f92687da0fd6879458521642f6cadafb7111f8861 S06/sw15_061bprh10.mat
+sw061b: 102 clicks, middle 0.1863, two kinds 0.0516, slide 0.3680; log-likelihood per click, two ends minus slide -0.066
+verified 4eb203ba4c8e54d6a8531677f4bcaae9f7388c2899bfa65f1e012993b87491bc S06/sw15_085aprh10.mat
+sw085a: 65 clicks, middle 0.8000, two kinds 0.0029, slide 0.6783; log-likelihood per click, two ends minus slide -3.678
+verified 3ea8e4faaeaba078b3497b354ee3f0212bd42bd3a08940d435ce816a0d1ec371 S06/sw15_090aprh10.mat
+sw090a: 45 clicks, middle 0.6444, two kinds 0.0240, slide 0.5447; log-likelihood per click, two ends minus slide -1.123
+K +0.9384
+all tags: -1.398 [-2.160, -0.551], bouts resampled
+FOLLOW-UP, one regression per whale with a dummy for each tag and coda type
+verified 782295a97a144402a26f8b107704b21247c3b68ade1e96912a7e33f5c5942c4e S06/sw14_119bprh10.mat
+verified f8a49612a76605918ee1876c7d5b16911c81ad5a3e2c3ced080f019aa879d82e S06/sw15_091aprh10.mat
+verified 10bc24d323132cfc7db2fbde61b60b9dd98e6ec460ed84d7e96b86cac378aac5 S06/sw15_097aprh10.mat
+verified 22565bea4ff573ea949fd30f37bd0ce32a242f5a995c503c2feaa39929d7460c S06/sw14_106aprh10.mat
+verified f0a42b091984a804904e307dec6a76041d9007ec9c511731f23d9bd554a1fee6 S06/sw14_114bprh10.mat
+verified 06f68cfe256c7cb2e5f8cc4cab128b8bb4d399bf58aebb8ddd2094a639066261 S06/sw16_133aprh10.mat
+verified b7baa5cc481c90b2492d3cb0ade81c56fd33735ef0a8d885e965e5388c059853 S06/sw15_091bprh10.mat
+verified 7e86b54c24c9d9d19a9d8ab12951967abaf66274f92c1cb2a211cdc46cc46792 S06/sw15_100aprh10.mat
+verified c325460e2ad22bbdc32c7c736cf769d5f2fdedbf7959d04efdc71ea652349ed6 S06/sw16_134aprh13.mat
+verified 4d379bf111dc7341e2115b9fc4dc101b877f0358a546630e89f8c696a008467b S06/sw15_100bprh10.mat
+verified e15234d27247d4f55229e7116210c88b654761db105df60cff16fb31ef0fe274 S06/sw16_115bprh10.mat
+  whale  codas  slope       S  rank correlation
+    TBB     47 0.0214  3.9886            0.0897
+  FRUIT     26 0.0689  1.8758            0.2834
+JOCASTA     47 0.0725 19.8595            0.4520
+    SAM     38 0.0777  3.2604            0.5413
+  LAIUS     20 0.0230  0.9762            0.0588
+   SOPH     14 0.0067  1.5367            0.1077
+  LADYO      7 0.0131  0.1027            0.2162
+random-effects mean +0.0563 [+0.0267, +0.0859]
+
+# follow-up with the three whales left out, added after the score
+wearers with manual a codas, by tag:
+   ATWOOD: {'sw061b': 208} known
+   FORK: {'sw078a': 32, 'sw085a': 129, 'sw090b': 21} known
+   FRUIT: {'sw106a': 26} in the plan
+   JOCASTA: {'sw114b': 28, 'sw133a': 20} in the plan
+   LADYO: {'sw115b': 7} in the plan
+   LAIUS: {'sw100a': 10, 'sw134a': 10} in the plan
+   NALGENE: {'sw078b': 4} LEFT OUT
+   PINCHY: {'sw090a': 78} known
+   SAM: {'sw091b': 47} in the plan
+   SOPH: {'sw100b': 14} in the plan
+   SOURSOP: {'sw106b': 10} LEFT OUT
+   TBB: {'sw091a': 28, 'sw097a': 15, 'sw119b': 45} in the plan
+   TWEAK: {'sw078c': 13} LEFT OUT
+tags with no listed depth file: none
+TBB: 47 codas, 9 cells, S 3.99, 8 to 268 m
+FRUIT: 26 codas, 9 cells, S 1.88, 65 to 455 m
+JOCASTA: 47 codas, 5 cells, S 19.86, 8 to 328 m
+SAM: 38 codas, 3 cells, S 3.26, 42 to 208 m
+LAIUS: 20 codas, 5 cells, S 0.98, 2 to 107 m
+SOPH: 14 codas, 3 cells, S 1.54, 58 to 222 m
+LADYO: 7 codas, 1 cells, S 0.10, 67 to 100 m
+TWEAK: 13 codas, 4 cells, S 3.52, 9 to 270 m
+SOURSOP: 10 codas, 3 cells, S 1.43, 39 to 177 m
+NALGENE: 4 codas, 4 cells, S 0.00, 172 to 269 m
+as published:
+   : T +0.0528 [+0.0165, +0.0892]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14)
+     rule says repeats
+with the three:
+   : T +0.0547 [+0.0249, +0.0845]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+equal weights 0.0421
+without TBB: T +0.0599 [+0.0313, +0.0885]; FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+without FRUIT: T +0.0528 [+0.0182, +0.0874]; TBB +0.021 (S 4.0, n 47), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+without JOCASTA: T +0.0459 [+0.0096, +0.0821]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+without SAM: T +0.0495 [+0.0128, +0.0863]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+without LAIUS: T +0.0557 [+0.0246, +0.0868]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+without SOPH: T +0.0574 [+0.0270, +0.0878]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+without TWEAK: T +0.0488 [+0.0125, +0.0852]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+without SOURSOP: T +0.0584 [+0.0295, +0.0873]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13)
+     rule says repeats
+without the JOCASTA codas above 30 m: T +0.0376 [+0.0084, +0.0669]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.021 (S 10.9, n 44), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says repeats
+without 24 April 2014 (sw14_114b): T +0.0363 [-0.0004, +0.0729]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA -0.004 (S 3.9, n 20), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+     rule says undetermined
+the six planned whales without 24 April 2014: T +0.0311 [-0.0129, +0.0750]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA -0.004 (S 3.9, n 20), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14)
+     rule says undetermined
+30 m and deeper: T +0.0296 [-0.0020, +0.0611]; TBB +0.010 (S 3.9, n 37), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.021 (S 10.9, n 44), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 17), SOPH +0.007 (S 1.5, n 14), SOURSOP -0.012 (S 1.4, n 10)
+     rule says undetermined
+descents only: T +0.0209 [-0.0188, +0.0605]; TBB +0.021 (S 4.0, n 42), FRUIT -0.006 (S 0.6, n 21), JOCASTA -0.005 (S 4.0, n 27), SAM +0.078 (S 3.3, n 36), LAIUS +0.023 (S 1.0, n 17), SOPH +0.007 (S 1.5, n 14), SOURSOP -0.012 (S 1.4, n 10)
+     rule says undetermined
+whales with a shared date as one group: T +0.0547 [+0.0267, +0.0828]; TBB and SAM +0.047 (S 7.2, n 85), FRUIT and SOURSOP +0.034 (S 3.3, n 36), JOCASTA +0.072 (S 19.9, n 47), LAIUS and SOPH +0.013 (S 2.5, n 34), TWEAK +0.079 (S 3.5, n 13)
+     rule says repeats
+47 bouts, the verdict changes without any one of 3: [(('sw097a', 3), 'T +0.0516 [+0.0131, +0.0900]'), (('sw100b', 2), 'T +0.0545 [+0.0237, +0.0853]'), (('sw114b', 2), 'T +0.0347 [-0.0033, +0.0727]')] | lowest T +0.0347, lowest lower end -0.0033
+where the contrast in depth comes from:
+   six whales: 192 codas, 16 above 30 m, share of the sum of squares of x between bouts 0.93
+      cell on both sides of 30 m: ('sw14_114b', '1+1+3'), [(8373, 19.8), (8375, 8.5)] against 17 deeper, share of the summed x times y 0.75, of the codas above 30 m alone 0.56
+      slopes inside bouts: TBB +0.178, FRUIT -0.114, JOCASTA +0.177, SAM +0.149, LAIUS -0.162, SOPH -0.004
+   with the three: 215 codas, 17 above 30 m, share of the sum of squares of x between bouts 0.94
+      cell on both sides of 30 m: ('sw14_114b', '1+1+3'), [(8373, 19.8), (8375, 8.5)] against 17 deeper, share of the summed x times y 0.66, of the codas above 30 m alone 0.49
+      cell on both sides of 30 m: ('sw15_078c', '1+1+3'), [(6406, 8.8)] against 2 deeper, share of the summed x times y 0.16, of the codas above 30 m alone 0.11
+      slopes inside bouts: TBB +0.178, FRUIT -0.114, JOCASTA +0.177, SAM +0.149, LAIUS -0.162, SOPH -0.004, TWEAK -0.302, SOURSOP -0.180
+sounds rotated and flipped inside cells, all: two-sided p 0.00035
+sounds rotated and flipped inside cells, without JOCASTA 1+1+3 of 24 April 2014: two-sided p 0.03055
+all eleven whales with enough depth range, known and new: T +0.0645 [+0.0387, +0.0902]; ATWOOD +0.040 (S 47.8, n 206), FORK +0.090 (S 36.8, n 127), PINCHY +0.085 (S 15.5, n 68), TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 20), SOPH +0.007 (S 1.5, n 14), TWEAK +0.079 (S 3.5, n 13), SOURSOP -0.012 (S 1.4, n 10)
+the same, 30 m and deeper: T +0.0316 [+0.0149, +0.0483]; ATWOOD +0.033 (S 32.6, n 197), FORK +0.013 (S 0.7, n 22), PINCHY +0.083 (S 1.6, n 33), TBB +0.010 (S 3.9, n 37), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.021 (S 10.9, n 44), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 17), SOPH +0.007 (S 1.5, n 14), SOURSOP -0.012 (S 1.4, n 10)
+surface echo inside a window of 1 / 234.375 Hz, for whales less than 3.2 m down:
+   first test, i codas at the surface end 113, of them less than 3.2 m down 56
+   follow-up, six whales, codas above 5 m 3
+   without them: T +0.0528 [+0.0165, +0.0892]; TBB +0.021 (S 4.0, n 47), FRUIT +0.069 (S 1.9, n 26), JOCASTA +0.072 (S 19.9, n 47), SAM +0.078 (S 3.3, n 38), LAIUS +0.023 (S 1.0, n 17), SOPH +0.007 (S 1.5, n 14)
+inside bouts with other limits for the pause that ends a bout (added after publication, from a note by @DenisSergeevitch):
+   10 s: 0.93 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.073 [-0.093, +0.239], with the three +0.067 [-0.091, +0.226]; TBB +0.178 (S 0.18), FRUIT -0.114 (S 0.10), JOCASTA +0.177 (S 0.88), SAM +0.149 (S 0.39), LAIUS -0.162 (S 0.30), SOPH -0.004 (S 0.38), TWEAK -0.302 (S 0.01), SOURSOP -0.180 (S 0.04)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 1
+   20 s: 0.88 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.090 [-0.017, +0.196], with the three +0.081 [-0.017, +0.179]; TBB +0.030 (S 0.41), FRUIT -0.114 (S 0.10), JOCASTA +0.155 (S 1.07), SAM +0.171 (S 0.93), LAIUS +0.023 (S 0.98), SOPH -0.004 (S 0.38), TWEAK -0.073 (S 0.14), SOURSOP -0.180 (S 0.04)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 3, with those only T +0.116 [-0.085, +0.317]
+   30 s: 0.83 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.079 [-0.003, +0.161], with the three +0.073 [-0.005, +0.150]; TBB +0.030 (S 0.41), FRUIT -0.109 (S 0.10), JOCASTA +0.155 (S 1.07), SAM +0.103 (S 2.06), LAIUS +0.023 (S 0.98), SOPH +0.035 (S 0.63), TWEAK -0.073 (S 0.14), SOURSOP -0.180 (S 0.04)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 4, with those only T +0.087 [-0.011, +0.185]
+   60 s: 0.74 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.046 [-0.044, +0.135], with the three +0.033 [-0.059, +0.125]; TBB -0.041 (S 2.00), FRUIT -0.109 (S 0.10), JOCASTA +0.103 (S 1.66), SAM +0.091 (S 2.70), LAIUS +0.023 (S 0.98), SOPH +0.035 (S 0.63), TWEAK -0.239 (S 0.35), SOURSOP -0.180 (S 0.04)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 5, with those only T +0.047 [-0.047, +0.142]
+   120 s: 0.68 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.056 [+0.003, +0.109], with the three +0.036 [-0.017, +0.090]; TBB +0.020 (S 3.95), FRUIT -0.109 (S 0.10), JOCASTA +0.103 (S 1.66), SAM +0.091 (S 2.70), LAIUS +0.023 (S 0.98), SOPH +0.035 (S 0.63), TWEAK -0.239 (S 0.35), SOURSOP -0.012 (S 1.43)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 5, with those only T +0.058 [+0.002, +0.114]
+   300 s: 0.20 of the contrast in depth in the six whales lies between bouts; inside bouts T +0.057 [+0.007, +0.108], with the three +0.046 [-0.011, +0.103]; TBB +0.020 (S 3.95), FRUIT -0.109 (S 0.10), JOCASTA +0.086 (S 16.93), SAM +0.091 (S 2.70), LAIUS +0.023 (S 0.98), SOPH +0.035 (S 0.63), TWEAK -0.239 (S 0.35), SOURSOP -0.012 (S 1.43)
+      of the six, enough depth range inside bouts by the planned limit (S 0.5): 5, with those only T +0.058 [+0.007, +0.110]

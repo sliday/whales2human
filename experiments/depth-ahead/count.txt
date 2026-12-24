@@ -1,0 +1,12 @@
+all: 3081 pairs, 634 later whales on 50 days, the heaviest day has 43% of the weight
+without 10 and 11 September 2018: 394 pairs, 234 later whales on 48 days, the heaviest day has 18% of the weight
+  ble508: 2890 pairs, 497 later whales on 13 days
+  ble501: 44 pairs, 36 later whales on 8 days
+  sav505: 0 pairs, 0 later whales on 0 days
+  sav509: 66 pairs, 39 later whales on 11 days
+  sav510: 0 pairs, 0 later whales on 0 days
+  sav679: 16 pairs, 14 later whales on 3 days
+  wil379: 16 pairs, 13 later whales on 4 days
+  wil504: 19 pairs, 15 later whales on 5 days
+  wil511: 1 pairs, 1 later whales on 1 days
+  wil532: 29 pairs, 19 later whales on 5 days

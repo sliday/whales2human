@@ -1,0 +1,15 @@
+sw14_106a off the whale, rate of the best rhythm, * above 100 shuffled: 5.4 16.0 4.8
+sw14_106b off the whale, rate of the best rhythm, * above 100 shuffled: 9.9 18.6 8.1 12.2 4.0
+sw14_114b off the whale, rate of the best rhythm, * above 100 shuffled: 6.8 10.3 7.6 4.0 5.4
+sw14_119a off the whale, rate of the best rhythm, * above 100 shuffled: 5.4 10.6 5.3 7.7 4.9
+sw14_119b off the whale, rate of the best rhythm, * above 100 shuffled: 4.1* 4.1 5.6 5.9 5.9
+sw15_061b off the whale, rate of the best rhythm, * above 100 shuffled: 6.2 4.0 6.8 7.4* 6.7
+sw15_078a off the whale, rate of the best rhythm, * above 100 shuffled: 4.7 6.2 10.7 10.7 7.9
+sw15_090b off the whale, rate of the best rhythm, * above 100 shuffled: 17.5 11.4 5.2 5.3 9.3
+sw15_090c off the whale, rate of the best rhythm, * above 100 shuffled: 4.5 4.3 6.3 8.2 6.8
+sw15_091a off the whale, rate of the best rhythm, * above 100 shuffled: 6.6 5.3 7.2 7.3 5.6
+sw15_091b off the whale, rate of the best rhythm, * above 100 shuffled: 12.2 15.0 5.1 5.1 4.7
+sw15_097a off the whale, rate of the best rhythm, * above 100 shuffled: 4.1 9.2 7.0 4.1 6.2
+sw15_100b off the whale, rate of the best rhythm, * above 100 shuffled: 4.6 6.2 8.1 6.7 7.5
+sw16_133a off the whale, rate of the best rhythm, * above 100 shuffled: 6.1 7.4 5.0 6.3 8.6
+beats in 2 of 68 windows off the whale

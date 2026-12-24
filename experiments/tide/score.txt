@@ -1,0 +1,7 @@
+5762 whales, 2022: 2203 in 43 weeks, 2023: 2123 in 39 weeks, 2024: 1436 in 30 weeks
+MAIN  whales late against the model by -0.8 h (95% -1.4 to -0.1), sense as measured
+SECOND  N2, S2, K1 and O1 explain +64.3 more, moved in time -30.0, 95% below +25.8, p 0.0000
+2022  best -0.6 h late. Share explained: model on time 2.07%, at its best 2.22%, free shape 2.29%
+2023  best -1.1 h late. Share explained: model on time 1.73%, at its best 2.10%, free shape 2.13%
+2024  best -0.4 h late. Share explained: model on time 1.56%, at its best 1.60%, free shape 1.61%
+explained by delay, every 0.6 h, as measured: 380 309 226 160 137 168 242 327 393 418 397 | mirrored: 336 250 160 98 90 141 229 320 382 396 359

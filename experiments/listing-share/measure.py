@@ -5,7 +5,7 @@ measure.py S06 retag.csv     prints counts and rates only, writes shares.csv bes
 Clock of two tags: codas with equal click counts and intervals within 2 ms; at least four must agree within 0.5 s.
 A coda of tag B, moved to the clock of tag A, is "listed" if A has a coda with as many clicks within 1 s.
 A coda that two other tags list counts once for A. Band: shallowest depth of A during the coda.
-Only time between the first and last moment of A deeper than 20 m. Exchange: codas less than 120 s apart, cut at band edges.
+Only time from the first to the last dive of A, see worn() in listing.py. Exchange: codas less than 120 s apart, cut at band edges.
 Encounter: dates up to 3 days apart. Limits of the mean share per exchange come from every way to draw the encounters again.
 Inputs are checked against inputs.sha256 first.
 """
@@ -19,8 +19,9 @@ from pathlib import Path
 
 import numpy as np
 from scipy.io import loadmat
+from scipy.ndimage import median_filter
 
-from listing import manifest, verified
+from listing import manifest, verified, worn
 
 HERE = Path(__file__).resolve().parent
 EDGES = (2, 200, 400)
@@ -62,16 +63,16 @@ def clocks(codas, least):
     return out
 
 
-def rows(codas, depth, clock, slip=0.0, count=True, start=False):
+def rows(codas, depth, clock, slip=0.0, count=True, start=False, least=1.0):
     """One row per coda and ordered pair: A, B, time on A, listed on A, depth of A, depth of B."""
     out = []
     for (a, b), off in sorted(clock.items()):
         if a not in depth:
             continue
         p, fs = depth[a]
-        worn = np.flatnonzero(p > 20) / fs
+        first, last = worn(p, fs, least)
         for s, d, n in zip(codas[b][0] + off, codas[b][1], codas[b][2]):
-            if not worn[0] <= s <= worn[-1] or (s + d) * fs >= len(p) - 1:
+            if not first <= s <= last or (s + d) * fs >= len(p) - 1:
                 continue
             z = p[int(s * fs)] if start else p[int(s * fs):int(np.ceil((s + d) * fs)) + 1].min()
             near = np.abs(codas[a][0] - s - slip) <= 1
@@ -191,12 +192,25 @@ if __name__ == "__main__":
     for slip in (-60, -20, 20, 60):
         print(f"  luck, tables slipped by {slip:4d} s:     ", line(once(rows(codas, depth, four, slip=slip))))
 
+    print("\nRECORD: first and last second of the dives. Listed are tags where any sample below 20 m would move one of them by a second or more")
+    for a, (p, f) in sorted(depth.items()):
+        (u, v), (x, y) = worn(p, f, 0), worn(p, f)
+        if max(abs(u - x), abs(v - y)) >= 1:
+            print(f"  {a}  {u:.1f} to {v:.1f} becomes {x:.1f} to {y:.1f}")
+    for least in (0, 5, 30):
+        print(f"  dives of {least:2d} s or more:                ", line(once(rows(codas, depth, four, least=least))))
+    smooth = {a: (median_filter(p, int(5 * f) | 1, mode="nearest"), f) for a, (p, f) in depth.items()}
+    print("  depth smoothed over 5 s on every tag:", line(once(rows(codas, smooth, four))))
+    with open(HERE.parent / "behaviour-labels" / "deployments.csv", newline="") as f:
+        on = {r["tag"][5:]: (float(r["on_whale_s"]), float(r["off_whale_s"])) for r in csv.DictReader(f)}
+    print("  only while T-1632 has it on a whale: ", line(once([r for r in pairs if on[r[0]][0] <= r[2] <= on[r[0]][1]])))
+
     print("\nBLIND SPOT: hours of the listening tag with both tags on a whale, and how many of them have the second tag above 2 m or below 400 m, where it lists little itself")
     hours = np.zeros((4, 2))
     for (a, b), off in four.items():
         (p, f), (q, g) = depth[a], depth[b]
-        on, too = np.flatnonzero(p > 20) / f, np.flatnonzero(q > 20) / g + off
-        t = np.arange(max(on[0], too[0]), min(on[-1], too[-1]))
+        on, too = worn(p, f), worn(q, g)
+        t = np.arange(max(on[0], too[0] + off), min(on[1], too[1] + off))
         za, zb = p[(t * f).astype(int)], q[((t - off) * g).astype(int)]
         for k in range(4):
             here = np.searchsorted(EDGES, za, "right") == k

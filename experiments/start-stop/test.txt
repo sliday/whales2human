@@ -1,0 +1,11 @@
+2022, 2024: 3706 recordings with two whales or more and a start or stop
+  a start and another whale's start      +0.2 in 100  95% [-0.6, +1.1]  1241 pairs within a minute, 1230 by chance, 6252 starts, 86 weeks
+    -> INDEPENDENT, fewer than 3 in 100
+  a stop and another whale's stop        +0.5 in 100  95% [-0.5, +1.6]  1355 pairs within a minute, 1322 by chance, 6462 stops, 86 weeks
+    -> INDEPENDENT, fewer than 3 in 100
+  a stop, then another whale's start     +1.9 in 100  95% [+0.8, +2.9]  1457 pairs within a minute, 1337 by chance, 6462 stops, 86 weeks
+    -> INDEPENDENT, fewer than 3 in 100
+Without a vote
+  within 15 s       start-start +0.1 (-0.4 to +0.6)  stop-stop -0.4 (-0.8 to +0.1)  stop-start +0.9 (+0.3 to +1.4)
+  within 30 s       start-start +0.3 (-0.4 to +1.2)  stop-stop -0.2 (-0.9 to +0.6)  stop-start +1.1 (+0.3 to +1.8)
+  within 2 minutes  start-start +1.1 (+0.1 to +2.1)  stop-stop +1.1 (+0.0 to +2.3)  stop-start +1.8 (+0.4 to +3.2)

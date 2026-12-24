@@ -45,6 +45,8 @@ This test aims at the cleanest identities these tags allow:
 
 "Expected" compares moments at the same time since the voice's own last coda. The HR also adjusts for joining and recent activity. The rows share their data, so they are one piece of evidence and not ten.
 
+*Corrected 23 December 2026 ([#1961](https://github.com/DenisSergeevitch/whales2human/pull/1961)):* the row with each voice's own recent rate also counted the start it predicts, a slip of [T-548](join-cycle.md#post-hoc-check-each-voices-own-clock-code-review)'s program that it uses. Counted strictly before, the HR is 0.64 (0.39–1.06). Both programs of this page agree once that count is changed. No other row uses it, and the verdict stays.
+
 - **Every row points the same way.** No row the plan named has an interval that excludes 1. Three post hoc cuts do, but they were chosen after the verdict, so they do not count as support.
 - **Identity is less clean than the plan assumed, but that does not make the shortfall.** Some codas labelled as the wearer's have another whale's interval. On 2 March 2015 (sw061b), two `Whale` numbers hold 378 of the 957 starts, and their pulse intervals form several separate groups: either several whales under one number, or misread intervals. Dropping either leaves the HR at 0.66 or 0.58.
 - **Dates differ.** Adding the term helps the forecast on 7 of 11 scored dates, but not on 2 March 2015, which holds 523 of the 957 starts. The gain is small, 0.0023 nats per start.

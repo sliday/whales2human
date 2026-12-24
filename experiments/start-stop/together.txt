@@ -1,0 +1,5 @@
+16564 recordings with two whales or more. Whales more than 20 degrees apart, within a minute
+  Start after a start  -0.14 for 100 events  95% [-0.62, +0.41]  5764 pairs, 5804 by chance, 28995 events, 1007 weeks
+  Stop after a stop    -0.29 for 100 events  95% [-0.75, +0.18]  6012 pairs, 6099 by chance, 29992 events, 1008 weeks
+  Start after a stop   +0.85 for 100 events  95% [+0.38, +1.31]  6414 pairs, 6160 by chance, 29868 events, 1007 weeks
+  Stop after a start   -0.71 for 100 events  95% [-1.22, -0.19]  5977 pairs, 6183 by chance, 29086 events, 1008 weeks

@@ -1,0 +1,26 @@
+COURSE same recording, 95% intervals, pairs/station-days
+  test seasons                                 near +0.47 (+0.22 to +0.70) 199/25   far +0.96 (+0.33 to +1.64) 214/13   near less far -0.50 (-1.20 to +0.16)
+    far if both ranges were a third too long   near +0.47 (+0.22 to +0.70) 199/25   far +0.81 (-0.33 to +2.20) 49/8   near less far -0.34 (-1.74 to +0.84)
+    15 to 60 degrees apart                     near +0.50 (+0.23 to +0.75) 180/25   far -0.56 (-1.26 to +0.00) 5/3   near less far +1.06 (+0.38 to +1.82)
+    60 to 180 degrees apart                    near +0.09 (-1.67 to +2.76) 19/6   far +0.99 (+0.35 to +1.67) 209/13   near less far -0.90 (-2.97 to +2.20)
+    without Blake Escarpment                   near +1.58 (+0.07 to +2.81) 3/2   far +nan (+nan to +nan) 0/0   near less far +nan (+nan to +nan)
+    far, without any one station-day           +0.75 to +1.15
+  all three seasons                            near +0.39 (+0.22 to +0.57) 367/45   far +0.71 (+0.32 to +1.16) 285/27   near less far -0.32 (-0.78 to +0.10)
+    far if both ranges were a third too long   near +0.39 (+0.22 to +0.57) 367/45   far +0.52 (-0.29 to +1.49) 61/11   near less far -0.12 (-1.10 to +0.72)
+    15 to 60 degrees apart                     near +0.40 (+0.23 to +0.59) 335/45   far -0.56 (-1.26 to +0.00) 5/3   near less far +0.97 (+0.32 to +1.70)
+    60 to 180 degrees apart                    near +0.53 (-0.94 to +1.73) 32/11   far +0.72 (+0.33 to +1.17) 280/27   near less far -0.19 (-1.83 to +1.20)
+    without Blake Escarpment                   near +0.96 (+0.05 to +2.13) 8/5   far +0.19 (+0.19 to +0.19) 3/1   near less far +0.77 (-0.14 to +1.50)
+    far, without any one station-day           +0.57 to +0.81
+PACE same recording, 95% intervals, pairs/station-days
+  test seasons                                 near +0.36 (+0.17 to +0.62) 323/37   far +0.41 (+0.17 to +0.83) 419/22   near less far -0.05 (-0.39 to +0.21)
+    far if both ranges were a third too long   near +0.36 (+0.17 to +0.62) 323/37   far +0.48 (+0.09 to +1.18) 149/15   near less far -0.12 (-0.71 to +0.28)
+    15 to 60 degrees apart                     near +0.39 (+0.19 to +0.65) 275/35   far +0.58 (+0.09 to +1.36) 79/14   near less far -0.19 (-0.85 to +0.33)
+    60 to 180 degrees apart                    near +0.23 (-0.12 to +0.76) 48/13   far +0.32 (+0.13 to +0.66) 340/16   near less far -0.10 (-0.62 to +0.45)
+    without Blake Escarpment                   near +1.81 (+0.39 to +3.25) 9/5   far -0.38 (-0.38 to -0.38) 1/1   near less far +2.18 (+0.76 to +3.63)
+    far, without any one station-day           +0.30 to +0.48
+  all three seasons                            near +0.28 (+0.16 to +0.43) 590/66   far +0.30 (+0.17 to +0.47) 844/49   near less far -0.02 (-0.17 to +0.14)
+    far if both ranges were a third too long   near +0.28 (+0.16 to +0.43) 590/66   far +0.35 (+0.15 to +0.60) 369/37   near less far -0.07 (-0.29 to +0.14)
+    15 to 60 degrees apart                     near +0.29 (+0.17 to +0.44) 506/63   far +0.34 (+0.15 to +0.61) 312/35   near less far -0.05 (-0.28 to +0.17)
+    60 to 180 degrees apart                    near +0.16 (-0.05 to +0.43) 84/25   far +0.27 (+0.14 to +0.43) 532/36   near less far -0.11 (-0.39 to +0.19)
+    without Blake Escarpment                   near +0.78 (+0.17 to +1.56) 36/13   far +0.16 (-0.88 to +0.83) 41/5   near less far +0.62 (-0.26 to +1.89)
+    far, without any one station-day           +0.24 to +0.32

@@ -1,0 +1,339 @@
+program,command,result
+experiments/adeon-run-types/score.py,"python3 -s -E experiments/adeon-run-types/score.py ""$S01"" ""$S02"" ""$S28V"" ""$D""","not run, input or setting missing"
+experiments/adeon_attribution.py,"python3 -I experiments/adeon_attribution.py --dev ""$D"" --sha256 experiments/adeon-listener.sha256 --details","not run, needs soundfile"
+experiments/adeon_attribution.py,"python3 -I experiments/adeon_attribution.py --eval ""$D"" --sha256 experiments/adeon-listener.sha256 --details","not run, needs soundfile"
+experiments/adeon_attribution.py,python3 -I experiments/adeon_attribution.py --power-check,"not run, needs soundfile"
+experiments/adeon_attribution.py,python3 -I experiments/adeon_attribution.py --selftest,"not run, needs soundfile"
+experiments/adeon_attribution_check.py,"python3 -I experiments/adeon_attribution_check.py --eval ""$D"" --sha256 experiments/adeon-listener.sha256 --details","not run, needs soundfile"
+experiments/adeon_attribution_check.py,"python3 -I experiments/adeon_attribution_check.py --eval ""$D"" --sha256 experiments/adeon-listener.sha256 --tracker checker1060","not run, needs soundfile"
+experiments/adeon_attribution_check.py,python3 -I experiments/adeon_attribution_check.py --power-check,same
+experiments/adeon_attribution_check.py,python3 -I experiments/adeon_attribution_check.py --selftest,"not run, needs soundfile"
+experiments/adeon_codas_check.py,"python3 -s -E experiments/adeon_codas_check.py ""$D""","not run, input or setting missing"
+experiments/after-tagging/checks.py,"""$P"" $E/checks.py ""$D/S06""",drifts
+experiments/answer_rows.py,"""$P"" -I experiments/answer_rows.py ""$D/$f"" --details --check","not run, input or setting missing"
+experiments/array_pace.py,"""$P"" -I experiments/array_pace.py ""$D"" --details","not run, needs h5py"
+experiments/array_pace.py,"""$P"" -I experiments/array_pace.py ""$D"" --reset --details","not run, needs h5py"
+experiments/array_pace.py,"""$P"" -I experiments/array_pace.py ""$D"" --transfer --details","not run, needs h5py"
+experiments/array_pace.py,"""$P"" -I experiments/array_pace.py ""$D"" --transfer --reset --details","not run, needs h5py"
+experiments/arrival_level.py,"""$P"" -I experiments/arrival_level.py ""$D"" > ""$D/out""","not run, needs soundfile"
+experiments/audience_identity_check.py,"python3 -I experiments/audience_identity_check.py ""$D"" --cases check.tsv",same
+experiments/audience_identity_check.py,"python3 -I experiments/audience_identity_check.py ""$D"" --reach 10 --cases check.reach10.tsv",same
+experiments/audience_identity_check.py,"python3 -I experiments/audience_identity_check.py ""$D"" --recover --cases check.recover.tsv",same
+experiments/audience_identity_check.py,"python3 -I experiments/audience_identity_check.py ""$D"" --recover --reach 10 --cases check.recover-reach10.tsv",same
+experiments/audio_caller_check.py,"""$P"" -I experiments/audio_caller_check.py ""$D""","not run, needs xlrd"
+experiments/audio_caller_check.py,"""$P"" -I experiments/audio_caller_check.py ""$D"" --gate","not run, needs xlrd"
+experiments/audio_caller_check.py,"""$P"" -I experiments/audio_caller_check.py ""$D"" --test","not run, needs xlrd"
+experiments/audio_caller_check_check.py,"""$P"" -I experiments/audio_caller_check_check.py ""$D""","not run, needs xlrd"
+experiments/audio_caller_check_check.py,"""$P"" -I experiments/audio_caller_check_check.py ""$D"" --test","not run, needs xlrd"
+experiments/balearic/balearic.py,"python3 -I experiments/balearic/balearic.py ""$D/S01/sperm-whale-dialogues.csv"" ""$D/IDcall/IDcallR_SpermWhaleCodas.csv"" --csv ""$D/balearic-aggregate.csv"" > ""$D/balearic-replay.txt""","not run, input or setting missing"
+experiments/balearic/balearic.py,"python3 -I experiments/balearic/balearic.py ""$D/S01/sperm-whale-dialogues.csv"" --train-only > ""$D/balearic-training.json""",same
+experiments/bout_opening_repeat.py,"OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 -I experiments/bout_opening_repeat.py ""$R"" ""$H"" ""$D"" --dump ""$A""","not run, input or setting missing"
+experiments/buzz-direction/check.py,"""$P"" -I experiments/buzz-direction/check.py ""$D"" ""$D/run.txt""","not run, input or setting missing"
+experiments/california_files.py,python3 -I experiments/california_files.py --test,same
+experiments/california_files.py,python3 -I experiments/california_files.py LISTING DETECTIONS OTHER --check,"not run, input or setting missing"
+experiments/california_files.py,python3 -I experiments/california_files.py LISTING DETECTIONS OTHER --frozen,"not run, input or setting missing"
+experiments/catch_up.py,"""$P"" -I experiments/catch_up.py ""$D""","not run, input or setting missing"
+experiments/catch_up.py,"""$P"" -I experiments/catch_up.py ""$D"" --gate","not run, input or setting missing"
+experiments/catch_up.py,"""$P"" -I experiments/catch_up.py ""$D"" --test","not run, input or setting missing"
+experiments/catch_up_check.py,"""$P"" -I experiments/catch_up_check.py ""$D""","not run, input or setting missing"
+experiments/catch_up_check.py,"""$P"" -I experiments/catch_up_check.py ""$D"" --gate","not run, input or setting missing"
+experiments/catch_up_check.py,"""$P"" -I experiments/catch_up_check.py ""$D"" --test",same
+experiments/catch_up_forecast_check.py,"""$P"" -I experiments/catch_up_forecast_check.py ""$D""","not run, input or setting missing"
+experiments/catch_up_forecast_check.py,"""$P"" -I experiments/catch_up_forecast_check.py ""$D"" --gate","not run, input or setting missing"
+experiments/catch_up_forecast_check.py,"""$P"" -I experiments/catch_up_forecast_check.py ""$D"" --test",same
+experiments/change_code.py,"python3 -I experiments/change_code.py ""$D"" --rows","not run, input or setting missing"
+experiments/check_buzz_label_budget.py,"python3 experiments/check_buzz_label_budget.py ""$D/movement.Rdata"" ""$D/budget.csv""","not run, input or setting missing"
+experiments/claims-multiplicity/multiplicity.py,.venv/bin/python -I $P/multiplicity.py /tmp/log-base /tmp/log-rows.csv,"not run, input or setting missing"
+experiments/claims-multiplicity/w04.py,".venv/bin/python -I $P/w04.py ""$D""","not run, input or setting missing"
+experiments/clan_change.py,"""$P"" -I experiments/clan_change.py ""$D"" --all --details > ""$D/pairs.txt""",same
+experiments/clan_depth.py,"""$P"" -I experiments/clan_depth.py ""$D"" --details > ""$D/dates.txt""","not run, needs openpyxl"
+experiments/clan_depth.py,"""$P"" -I experiments/clan_depth.py ""$D"" --transfer --details > ""$D/transfer.txt""","not run, needs openpyxl"
+experiments/clan_mixture_gate_check.py,"python3 -I experiments/clan_mixture_gate_check.py --pacific ""$D/S02/pacific_coda_data.csv""      --galapagos ""$D/S03/codasp.galapagos.20260423.csv""","not run, input or setting missing"
+experiments/clan_pause.py,"""$P"" -I experiments/clan_pause.py ""$D"" --all --details > ""$D/cases.txt""",same
+experiments/click_vowel.py,"python3 -I experiments/click_vowel.py ""$D"" --rotations 199 --jobs 3 --steps /tmp/click-vowel-steps.csv","not run, input or setting missing"
+experiments/click_vowel.py,python3 -I experiments/click_vowel.py --test,same
+experiments/click_vowel_check.py,"python3 -I experiments/click_vowel_check.py ""$D"" --rotations 199 --workers 3 --steps /tmp/click-vowel-check.csv","not run, input or setting missing"
+experiments/clicks_so_far.py,"""$P"" -IB experiments/clicks_so_far.py ""$D/roles.csv"" ""$D/omnibus_granger.py"" --nulls --details","not run, input or setting missing"
+experiments/clicks_so_far.py,"curl -fLsS https://raw.githubusercontent.com/weals-theater/whales2human/6ed3088f9ca4e0f67466cf8b95d64705e784205c/experiments/clicks_so_far.py -o ""$D/clicks_so_far.py""",not finished in time
+experiments/closing_range.py,"""$P"" -I experiments/closing_range.py ""$D/latte.pdf"" > ""$D/close.log""","not run, needs pypdf"
+experiments/coda-midpoint/score.py,"python3 -I experiments/coda-midpoint/score.py ""$D/retagged.csv"" ""$D/S04"" --cases","not run, needs xlrd"
+experiments/coda_1107_check.py,"python3 -IB experiments/coda_1107_check.py ""$DOMINICA""","not run, input or setting missing"
+experiments/coda_1121.py,"python3 -IB experiments/coda_1121.py ""$PACIFIC""","not run, input or setting missing"
+experiments/coda_1122.py,"python3 -IB experiments/coda_1122.py ""$DOMINICA""","not run, input or setting missing"
+experiments/coda_1122.py,"python3 -IB experiments/coda_1122.py ""$DOMINICA"" --no-screen","not run, input or setting missing"
+experiments/coda_1135.py,"python3 -IB experiments/coda_1135.py ""$PACIFIC""","not run, input or setting missing"
+experiments/coda_1139.py,"python3 -IB experiments/coda_1139.py ""$PACIFIC"" ""$MED"" ""$DOMINICA""","not run, input or setting missing"
+experiments/coda_1142.py,"python3 -IB experiments/coda_1142.py ""$MED""","not run, input or setting missing"
+experiments/coda_1142_check.py,"python3 -IB experiments/coda_1142_check.py ""$MED""","not run, input or setting missing"
+experiments/coda_1149.py,"python3 -IB experiments/coda_1149.py ""$PACIFIC""","not run, input or setting missing"
+experiments/coda_1386.py,"python3 -IB experiments/coda_1386.py ""$DOM"" ""$IDCALL"" ""$SURVEY"" > ""$D/frozen.log""","not run, input or setting missing"
+experiments/coda_end.py,"""$P"" -I experiments/coda_end.py ""$D""","not run, input or setting missing"
+experiments/coda_end.py,"""$P"" -I experiments/coda_end.py ""$D"" --gate","not run, input or setting missing"
+experiments/coda_end.py,"""$P"" -I experiments/coda_end.py ""$D"" --test",same
+experiments/coda_ensemble.py,"python3 -IB experiments/coda_ensemble.py ""$D"" ""$P"" ""$M"" ""$G"" ""$V"" --dates","not run, input or setting missing"
+experiments/companion-stop/recount.py,"""${P[@]}"" experiments/companion-stop/recount.py ""$D/S429C/clall.txt""",same
+experiments/company-below/company_below.py,"""$P"" $E/company_below.py ""$D/clall.txt""",same
+experiments/company-below/company_below.py,"""$P"" $E/company_below.py ""$D/clall.txt"" --plan",same
+experiments/content_test_check.py,"python3 -s -E experiments/content_test_check.py ""$D""","not run, needs xlrd"
+experiments/content_test_check.py,"python3 -s -E experiments/content_test_check.py ""$D"" --people ""$P""","not run, needs xlrd"
+experiments/convergence.py,"""$D/gap-env/bin/python"" -I experiments/convergence.py ""$D"" --details",same
+experiments/deep_cadence.py,"""$P"" -I experiments/deep_cadence.py ""$D"" > ""$D/cadence.log""",same
+experiments/delayed_motion.py,"""$P"" -I experiments/delayed_motion.py ""$D"" --all --details > ""$D/trials.txt""","not run, input or setting missing"
+experiments/dialect_clock.py,"""$P"" -I experiments/dialect_clock.py ""$D"" --details --replay > ""$D/returns.txt""","not run, input or setting missing"
+experiments/dialect_clock.py,"""$P"" -I experiments/dialect_clock.py ""$D"" --synthetic",same
+experiments/dialect_turn.py,"""$P"" -I experiments/dialect_turn.py ""$D"" --regional-only","not run, needs openpyxl"
+experiments/dialect_turn.py,"OPENBLAS_NUM_THREADS=1 ""$P"" -I experiments/dialect_turn.py ""$D"" --later --details > ""$D/turn.txt""","not run, needs openpyxl"
+experiments/dive-memory-again/six.py,"""$P"" experiments/dive-memory-again/six.py ""$D/GOC""",same
+experiments/dive_depth.py,"""$D/dive-env/bin/python"" -I experiments/dive_depth.py ""$D"" --test --details",same
+experiments/duet.py,"python3 -I experiments/duet.py ""$D"" --details > ""$D/decisions.txt""","not run, needs openpyxl"
+experiments/duet_5r1.py,"python3 -I experiments/duet_5r1.py ""$D"" --details > ""$D/fives.txt""","not run, needs openpyxl"
+experiments/duet_pulse.py,"python3 -I experiments/duet_pulse.py ""$D"" --details > ""$D/pulses.txt""","not run, needs pdfplumber"
+experiments/echo_pace.py,"python3 -I experiments/echo_pace.py ""$D""","not run, input or setting missing"
+experiments/end_warning_check.py,"""$P"" -I experiments/end_warning_check.py ""$D"" ""$D/main.log""","not run, needs soundfile"
+experiments/entry.py,"""$P"" -I experiments/entry.py ""$D"" --details",same
+experiments/entry.py,"""$P"" -I experiments/entry.py ""$D"" --details --transfer --sensors --may","not run, needs xlrd"
+experiments/escape_window.py,"python3 -IB experiments/escape_window.py ""$D"" ""$P"" ""$M"" ""$G""","not run, input or setting missing"
+experiments/expected_turn.py,"""$HOME/expected-turn-642/env/bin/python"" -I experiments/expected_turn.py ""$HOME/expected-turn-642"" --details --check-roles > ""$HOME/expected-turn-642/dev.csv""","not run, input or setting missing"
+experiments/expected_turn.py,"""$HOME/expected-turn-642/env/bin/python"" -I experiments/expected_turn.py ""$HOME/expected-turn-642"" --later --details --check-roles > ""$HOME/expected-turn-642/later.csv""","not run, input or setting missing"
+experiments/extra_gap.py,"python3 -I experiments/extra_gap.py ""$D"" --rows","not run, input or setting missing"
+experiments/fair-chance-replay/reach.py,"python3 -B experiments/fair-chance-replay/reach.py ""$D"" --out ""$D/reach.csv""","not run, needs openpyxl"
+experiments/five-brackets/audit.py,"python3 -I experiments/five-brackets/audit.py ""$D"" > ""$D/brackets.txt""",same
+experiments/fourth_cross_alternate.py,"python3 -IB experiments/fourth_cross_alternate.py ""$A"" ""$D""","not run, needs xlrd"
+experiments/fourth_return.py,"""$py"" -I experiments/fourth_return.py ""$D"" --details","not run, needs xlrd"
+experiments/fourth_tail.py,"python3 -IB experiments/fourth_tail.py ""$A"" ""$D""","not run, needs xlrd"
+experiments/gap_covariance.py,"python3 -IB experiments/gap_covariance.py ""$F"" --details ""$D/gaps.tsv""","not run, input or setting missing"
+experiments/gap_domains.py,"python3 -IB experiments/gap_domains.py ""$R"" ""$D""","not run, needs xlrd"
+experiments/hear_catalogue.py,python3 -I experiments/hear_catalogue.py --dominica $D/S01/DominicaCodas.csv --retag $D/S01/retag.csv --pacific $D/pacific_coda_data.csv,"not run, input or setting missing"
+experiments/hear_catalogue_check.py,python3 -I experiments/hear_catalogue_check.py $D/S01/DominicaCodas.csv $D/S01/retag.csv,same
+experiments/held_marks.py,"python3 -IB experiments/held_marks.py ""$D"" ""$P"" ""$M"" ""$G"" ""$C"" ""$R""","not run, input or setting missing"
+experiments/hidden_beats.py,"python3 -IB experiments/hidden_beats.py ""$D"" ""$P""","not run, input or setting missing"
+experiments/hunt-together/checks.py,"""$P"" -I $E/checks.py ""$D/clall.txt""",same
+experiments/hunt-together/recount.py,"""$P"" -I $E/recount.py ""$D/clall.txt""",same
+experiments/identified_floor.py,"""$P"" -I experiments/identified_floor.py ""$D""",same
+experiments/identified_floor.py,"""$P"" -I experiments/identified_floor.py ""$D"" --audit","not run, needs xlrd"
+experiments/identified_floor.py,"""$P"" -I experiments/identified_floor.py ""$D"" --cases",same
+experiments/identified_floor.py,"""$P"" -I experiments/identified_floor.py ""$D"" --confirm","not run, needs xlrd"
+experiments/identified_floor.py,"""$P"" -I experiments/identified_floor.py ""$D"" --counts",same
+experiments/identified_floor.py,"""$P"" -I experiments/identified_floor.py ""$D"" --power",same
+experiments/identified_floor.py,"""$P"" -I experiments/identified_floor.py ""$D"" --sensitivity",same
+experiments/in_step.py,"""$P"" -I experiments/in_step.py ""$D"" --procs 8","not run, input or setting missing"
+experiments/in_step.py,"""$P"" -I experiments/in_step.py ""$D"" --test","not run, input or setting missing"
+experiments/inside_opening.py,"""$PY"" -I experiments/inside_opening.py ""$D"" --details","not run, input or setting missing"
+experiments/interrupted_opening.py,"python3 -I experiments/interrupted_opening.py ""$D"" --details",same
+experiments/interrupted_opening.py,"python3 -I experiments/interrupted_opening.py ""$D"" --details --transfer","not run, needs xlrd"
+experiments/layer_gap.py,"python3 -IB experiments/layer_gap.py ""$D""","not run, input or setting missing"
+experiments/layer_pass.py,"python3 -I experiments/layer_pass.py ""$D""","not run, input or setting missing"
+experiments/left-before-click/left_before_click.py,"""$P"" $E/left_before_click.py ""$D/clall.txt"" ""$D/S06""",same
+experiments/left-before-click/left_before_click.py,"""$P"" $E/left_before_click.py ""$D/clall.txt"" ""$D/S06"" --plan",same
+experiments/listener-map/listener_map.py,$P -B $E/listener_map.py $A,"not run, input or setting missing"
+experiments/listener-map/listener_map.py,$P -B $E/listener_map.py $A --plan,"not run, input or setting missing"
+experiments/listener-map/trimmed.py,$P -B $E/trimmed.py $A,"not run, input or setting missing"
+experiments/listener_cycle.py,"python3 -I -B experiments/listener_cycle.py ""$D""","not run, input or setting missing"
+experiments/listener_cycle_limits.py,"python3 -I -B experiments/listener_cycle_limits.py ""$D""","not run, input or setting missing"
+experiments/longer_faster_transfer_check.py,"python -I experiments/longer_faster_transfer_check.py ""$D/rsos211737_si_002.xlsx""","not run, input or setting missing"
+experiments/lull-timing/origins.py,"""$P"" -IB experiments/lull-timing/origins.py ""$D"" --table ""$D/origins.csv""",same
+experiments/marked_break.py,"python -I experiments/marked_break.py ""$D/clall.txt"" --details",same
+experiments/marked_grid.py,"python3 -I experiments/marked_grid.py ""$D""","not run, needs soundfile"
+experiments/matched_wearer_check.py,"""$P"" -I experiments/matched_wearer_check.py ""$D""","not run, input or setting missing"
+experiments/matched_wearer_check.py,"""$P"" -I experiments/matched_wearer_check.py ""$D"" --gate","not run, input or setting missing"
+experiments/matched_wearer_check.py,"""$P"" -I experiments/matched_wearer_check.py ""$D"" --test",same
+experiments/may_join.py,"""$D/s04-env/bin/python"" -I experiments/may_join.py ""$D""","not run, needs xlrd"
+experiments/may_join.py,"""$D/s04-env/bin/python"" -I experiments/may_join.py ""$D"" --details","not run, needs xlrd"
+experiments/may_join.py,"""$D/s04-env/bin/python"" -I experiments/may_join.py ""$D"" --posthoc","not run, needs xlrd"
+experiments/may_join.py,"""$D/s04-env/bin/python"" -I experiments/may_join.py --selftest",same
+experiments/may_own_cycle.py,"""$D/s04-env/bin/python"" -I experiments/may_own_cycle.py ""$D""","not run, needs xlrd"
+experiments/may_own_cycle.py,"""$D/s04-env/bin/python"" -I experiments/may_own_cycle.py ""$D"" --rotations 0","not run, needs xlrd"
+experiments/may_own_cycle.py,"""$D/s04-env/bin/python"" -I experiments/may_own_cycle.py --test",same
+experiments/may_own_cycle_check.py,"""$D/s04-env/bin/python"" -I experiments/may_own_cycle_check.py ""$D"" --cases-tsv cases.tsv","not run, needs xlrd"
+experiments/may_wearer_join.py,"""$D/s04-env/bin/python"" -I experiments/may_wearer_join.py ""$D"" --posthoc","not run, needs xlrd"
+experiments/may_wearer_join.py,"""$D/s04-env/bin/python"" -I experiments/may_wearer_join.py ""$D"" --procs 2","not run, needs xlrd"
+experiments/may_wearer_join.py,"""$D/s04-env/bin/python"" -I experiments/may_wearer_join.py ""$D"" --rotations 0","not run, needs xlrd"
+experiments/may_wearer_join.py,"""$D/s04-env/bin/python"" -I experiments/may_wearer_join.py --test",same
+experiments/may_wearer_join_check.py,"""$D/s04-env/bin/python"" -I experiments/may_wearer_join_check.py ""$D""","not run, needs xlrd"
+experiments/missed-codas/find.py,"""$P"" -I ""$E/find.py"" ""$D"" ""$OUT"" 3","not run, needs soundfile"
+experiments/missed_beat.py,"python3 -I experiments/missed_beat.py ""$D/S19A/roles.csv"" --details --later",same
+experiments/missed_beat.py,"python3 -I experiments/missed_beat.py ""$D/S19A/roles.csv"" --review",same
+experiments/motion_links.py,"python3 -IB experiments/motion_links.py ""$D""",same
+experiments/motion_links.py,"python3 -IB experiments/motion_links.py ""$D"" --omit-maximum",same
+experiments/next-move-again/again.py,"""$P"" $E/again.py --freeze ""$D/S06"" ""$D/retag.csv""",same
+experiments/next-move-again/again.py,"""$P"" experiments/next-move-again/again.py ""$D/S06"" ""$D/retag.csv""",drifts
+experiments/next-move-again/checks.py,"""$P"" experiments/next-move-again/checks.py ""$D/S06"" ""$D/retag.csv""",drifts
+experiments/next-move/posture.py,"""$P"" experiments/next-move/posture.py ""$D/S06"" ""$D/retag.csv""",drifts
+experiments/next-move/whose.py,"""$P"" experiments/next-move/whose.py ""$D/S06"" ""$D/retag.csv""",drifts
+experiments/next_click_after.py,"python3 experiments/next_click_after.py ""$D/clall.txt"" clocks",same
+experiments/next_click_after.py,"python3 experiments/next_click_after.py ""$D/clall.txt"" drift 3 known sw18_140",same
+experiments/next_click_after.py,"python3 experiments/next_click_after.py ""$D/clall.txt"" level",same
+experiments/next_click_after.py,"python3 experiments/next_click_after.py ""$D/clall.txt"" power 3",same
+experiments/next_click_after.py,"python3 experiments/next_click_after.py ""$D/clall.txt"" power 3 known","not run, input or setting missing"
+experiments/next_click_after.py,"python3 experiments/next_click_after.py ""$D/clall.txt"" power 3 known sw18_140 sw21_215 sw15_078",same
+experiments/next_click_after.py,"python3 experiments/next_click_after.py ""$D/clall.txt"" shapes",same
+experiments/next_click_after.py,"python3 experiments/next_click_after.py ""$D/clall.txt"" shared",same
+experiments/ntp_rangefinder_controls.py,"python3 -I experiments/ntp_rangefinder_controls.py    --shane ""$D/S04/Shane_Annotations.xlsx""    --s01 ""$D/S01/sperm-whale-dialogues.csv""    --s06 ""$D/S06""    --null-reps 500","not run, input or setting missing"
+experiments/off-beat/challenge.py,"python3 -I experiments/off-beat/challenge.py ""$D"" --runs 200",not finished in time
+experiments/off-beat/score.py,"python3 -I experiments/off-beat/score.py ""$D""",same
+experiments/off-beat/simulate.py,"python3 -I experiments/off-beat/simulate.py ""$D"" --runs 300",not finished in time
+experiments/offset.py,".venv/bin/python -I experiments/offset.py ""$D"" --details",same
+experiments/offset_site.py,"python3 -I experiments/offset_site.py ""$D"" --rows","not run, input or setting missing"
+experiments/older_call.py,"python3 -IB experiments/older_call.py ""$D/S19A/retag.csv"" ""$D""","not run, needs xlrd"
+experiments/one_whale_ranges_check.py,"python3 -s -E experiments/one_whale_ranges_check.py ""$D"" T-548 --days --tau 0.6",not finished in time
+experiments/online_pace.py,"python3 -IB experiments/online_pace.py ""$R"" ""$D""","not run, needs xlrd"
+experiments/onset-order/advance.py,"python3 -I experiments/onset-order/advance.py ""$D/S01.csv"" ""$D/S19A.csv"" --details","not run, input or setting missing"
+experiments/onset-order/score.py,"python3 -I experiments/onset-order/score.py ""$D/S01.csv"" ""$D/S19A.csv"" --details > ""$D/details.txt""","not run, input or setting missing"
+experiments/opening-tempo-closing/score.py,"python3 -I experiments/opening-tempo-closing/score.py ""$D/S01/sperm-whale-dialogues.csv"" ""$D/S02/pacific_coda_data.csv""","not run, input or setting missing"
+experiments/order_cost.py,"python3 -IB experiments/order_cost.py ""$D"" ""$P"" ""$M"" ""$G"" --workbook ""$V""","not run, input or setting missing"
+experiments/overhang.py,"""$P"" -I experiments/overhang.py",same
+experiments/overhang.py,"""$P"" -I experiments/overhang.py ""$D"" --later --cases > ""$D/overhang.txt""","not run, needs xlrd"
+experiments/own_cycle_2018_robust_check.py,"""$P"" -I experiments/own_cycle_2018_robust_check.py ""$D""","not run, needs soundfile"
+experiments/own_cycle_2018_robust_check.py,"""$P"" -I experiments/own_cycle_2018_robust_check.py ""$D"" --gate","not run, needs soundfile"
+experiments/own_cycle_2018_robust_check.py,"""$P"" -I experiments/own_cycle_2018_robust_check.py --test","not run, needs soundfile"
+experiments/pace_following.py,"python3 -I experiments/pace_following.py ""$D""","not run, input or setting missing"
+experiments/pace_following.py,"python3 -I experiments/pace_following.py ""$D"" --no-screen","not run, input or setting missing"
+experiments/pacific_form_tempo.py,python3 -IB experiments/pacific_form_tempo.py ../inputs/pacific_coda_data.csv,"not run, input or setting missing"
+experiments/pair_voice_check.py,"python3 -I experiments/pair_voice_check.py ""$D""",same
+experiments/path_rivals.py,"python3 -IB experiments/path_rivals.py ""$D""",same
+experiments/peak_runner.py,"python3 -IB experiments/peak_runner.py ""$P"" ""$C"" --details ""$D/peak.tsv""","not run, input or setting missing"
+experiments/phase-forecast.py,"python -I experiments/phase-forecast.py ""$CSV"" ""$SHEETS"" --details --review","not run, needs xlrd"
+experiments/phase_geometry.py,"python3 -IB experiments/phase_geometry.py ""$D""",same
+experiments/phase_landing.py,"python3 -IB experiments/phase_landing.py ""$D/S19A/retag.csv"" ""$D""","not run, needs xlrd"
+experiments/phase_response.py,"python3 -I experiments/phase_response.py ""$D"" --sample confirm","not run, needs xlrd"
+experiments/phase_response.py,"python3 -I experiments/phase_response.py ""$D"" --sample confirm --skip sw140b_Coda_27 sw143a_Coda_8","not run, needs xlrd"
+experiments/phase_response.py,"python3 -I experiments/phase_response.py ""$D"" --sample dev --contrast",same
+experiments/phase_response.py,"python3 -I experiments/phase_response.py ""$D"" --sample dev --details",same
+experiments/phase_response_check.py,"python3 -I experiments/phase_response_check.py ""$D""",same
+experiments/phase_response_check.py,"python3 -I experiments/phase_response_check.py ""$D"" --sample confirm","not run, needs xlrd"
+experiments/phase_response_check.py,"python3 -I experiments/phase_response_check.py ""$D"" --sample confirm --skip sw140b_Coda_27 sw143a_Coda_8","not run, needs xlrd"
+experiments/pitch_labels.py,"python -I -X utf8 experiments/pitch_labels.py ""$D"" --details --exhaustive","not run, input or setting missing"
+experiments/prefix_tracks.py,python3 -I -B experiments/prefix_tracks.py,same
+experiments/prefix_tracks.py,"python3 -I -B experiments/prefix_tracks.py ""$D/H1539""","not run, input or setting missing"
+experiments/prolong.py,"python3 -I experiments/prolong.py ""$D"" --rotations 199 --jobs 3",same
+experiments/prolong.py,python3 -I experiments/prolong.py --test,same
+experiments/quiet_recruit.py,"""$D/quiet-env/bin/python"" -I experiments/quiet_recruit.py ""$D"" --as-released --dump main-raw.csv",same
+experiments/quiet_recruit.py,"""$D/quiet-env/bin/python"" -I experiments/quiet_recruit.py ""$D"" --dump main.csv",same
+experiments/quiet_recruit.py,"""$D/quiet-env/bin/python"" -I experiments/quiet_recruit.py --self-test",same
+experiments/quieter.py,"""$P"" -I experiments/quieter.py ""$D"" --details > ""$D/forecasts.txt""","not run, input or setting missing"
+experiments/quieter.py,"""$P"" -I experiments/quieter.py ""$D"" --train","not run, input or setting missing"
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py ""$D"" --by-end",same
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py ""$D"" --collision mark",same
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py ""$D"" --details",same
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py ""$D"" --grid",same
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py ""$D"" --log-depth",same
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py ""$D"" --s19a-dates",same
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py ""$D"" --tags original",same
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py ""$D"" --tags original --rarity as-scored",same
+experiments/rare_turn.py,"""$D/rare-env/bin/python"" -I experiments/rare_turn.py --selftest",same
+experiments/raw-final-gap-within-type/score.py,"python3 -I experiments/raw-final-gap-within-type/score.py ""$D/S02/pacific_coda_data.csv""","not run, input or setting missing"
+experiments/recipient_pace.py,"""$D/pace-env/bin/python"" -I experiments/recipient_pace.py ""$D"" --details",same
+experiments/recipient_pace.py,"""$D/pace-env/bin/python"" -I experiments/recipient_pace.py ""$D"" --transfer --details",same
+experiments/reinforcement_calibration.py,.venv/bin/python -I experiments/reinforcement_calibration.py data > output/descent/calibration.txt,"not run, input or setting missing"
+experiments/reinforcement_clock.py,.venv/bin/python -I experiments/reinforcement_clock.py data --mode 1 > output/descent/refractory.txt,"not run, input or setting missing"
+experiments/reinforcement_clock.py,.venv/bin/python -I experiments/reinforcement_clock.py data --mode 2 > output/descent/pause.txt,"not run, input or setting missing"
+experiments/reinforcement_clock.py,.venv/bin/python -I experiments/reinforcement_clock.py data > output/descent/clocks.txt,"not run, input or setting missing"
+experiments/reply_gap_anchor.py,"python3 -I experiments/reply_gap_anchor.py ""$D"" --sample birth","not run, input or setting missing"
+experiments/reply_gap_anchor.py,"python3 -I experiments/reply_gap_anchor.py ""$D"" --sample s01 --details",same
+experiments/reply_gap_anchor.py,"python3 -I experiments/reply_gap_anchor.py ""$D"" --sample s01 --v1",same
+experiments/role_arrival.py,"python3 -I experiments/role_arrival.py ""$D/S01/sperm-whale-dialogues.csv""",same
+experiments/role_clocks.py,"python3 -I experiments/role_clocks.py ""$D/retagged.csv""",same
+experiments/role_clocks.py,"python3 -I experiments/role_clocks.py ""$D/retagged.csv"" --parent-dates experiments/pause-and-role-dates.csv --parent-only",same
+experiments/role_delta/compare.py,"python3 -I experiments/role_delta/compare.py ""$D/retagged.csv"" --dialogues ""$D/dialogues.csv""",same
+experiments/role_from_voice.py,"python3 -I experiments/role_from_voice.py --codas ""$D/S01/DominicaCodas.csv""",same
+experiments/role_recovery.py,"python3 -I -B experiments/role_recovery.py ""$D/retagged.csv""",same
+experiments/role_recovery.py,"python3 -I -B experiments/role_recovery.py ""$D/retagged.csv"" --details > ""$D/recovery.txt""",same
+experiments/second_table.py,"env -i ""$PWD/.venv/bin/python"" -I experiments/second_table.py ""$D"" ""$Q"" --details","not run, needs openpyxl"
+experiments/shared-layer/recount.py,"""$P"" -I experiments/shared-layer/recount.py ""$D/S429C/clall.txt""",same
+experiments/shared_pause.py,"python3 -I experiments/shared_pause.py ""$D"" --details",crashes
+experiments/sleeping-heart/jolt.py,"""$P"" experiments/sleeping-heart/jolt.py ""$D/S06""",same
+experiments/sonar-on/check.py,"""$P"" -I experiments/sonar-on/check.py ""$D/S429C/clall.txt"" ""$D/rows.txt"" ""$D/S06""","not run, input or setting missing"
+experiments/sonar-on/check.py,"""$P"" -I experiments/sonar-on/check.py ""$D/S429C/clall.txt"" ""$D/rows.txt"" ""$D/S06"" --rows > ""$D/shared.txt""","not run, input or setting missing"
+experiments/sonar-on/sonar_on.py,"""$P"" -I experiments/sonar-on/sonar_on.py ""$D/S429C/clall.txt"" --drop ""$D/shared.txt""","not run, input or setting missing"
+experiments/sonar-on/sonar_on.py,"""$P"" -I experiments/sonar-on/sonar_on.py ""$D/S429C/clall.txt"" --plan",same
+experiments/sonar-on/sonar_on.py,"""$P"" -I experiments/sonar-on/sonar_on.py ""$D/S429C/clall.txt"" --rows > ""$D/rows.txt""",same
+experiments/stage_lull.py,"""$P"" -IB experiments/stage_lull.py ""$D"" --cases --calf > ""$D/calf.txt""","not run, input or setting missing"
+experiments/stage_lull.py,"""$P"" -IB experiments/stage_lull.py ""$D"" --cases > ""$D/dev.txt""","not run, input or setting missing"
+experiments/stillness.py,"python3 experiments/stillness.py ""$D""",same
+experiments/stillness.py,"python3 experiments/stillness.py ""$D"" --calibrate",same
+experiments/stillness.py,"python3 experiments/stillness.py ""$D"" --followup",same
+experiments/stillness.py,"python3 experiments/stillness.py ""$D"" --slide 1 24",same
+experiments/stroke_pause.py,"python -I experiments/stroke_pause.py ""$D"" --details",same
+experiments/stroke_pause.py,"python -I experiments/stroke_pause.py ""$D"" --diagnostics --perms 0",same
+experiments/stroke_pause.py,"python -I experiments/stroke_pause.py ""$D"" --test",same
+experiments/stroke_pause.py,"python -I experiments/stroke_pause.py ""$D"" --zero-ici-unknown",same
+experiments/stroke_pause_check.py,"python -I experiments/stroke_pause_check.py ""$D"" --cases checker.tsv",same
+experiments/stroke_pause_check.py,"python -I experiments/stroke_pause_check.py ""$D"" --diagnostics",same
+experiments/stroke_pause_check.py,"python -I experiments/stroke_pause_check.py ""$D"" --zero-ici-unknown",same
+experiments/stroke_pause_check.py,python -I experiments/stroke_pause_check.py --test,same
+experiments/sudden_move_check.py,"""$D/jerk-env/bin/python"" -I experiments/sudden_move_check.py ""$D""",same
+experiments/tempo_midpoint.py,"python3 -IB experiments/tempo_midpoint.py ""$D/S19A/retag.csv"" ""$D""","not run, needs xlrd"
+experiments/tempo_scale.py,"python3 -I experiments/tempo_scale.py ""$D"" --rows","not run, input or setting missing"
+experiments/test_next_click.py,python3 -m unittest experiments/test_next_click.py,same
+experiments/test_search_braking.py,"""$py"" -I experiments/test_search_braking.py",same
+experiments/thirty/e6.py,"python3 -I experiments/thirty/e6.py ""$D"" --calibrate OUT/e2.txt OUT/e4.txt","not run, input or setting missing"
+experiments/thirty/e6.py,"python3 -I experiments/thirty/e6.py ""$D"" --score OUT/e2.txt OUT/e4.txt > OUT/e6.txt","not run, input or setting missing"
+experiments/thirty/e6.py,"python3 -I experiments/thirty/e6.py ""$D"" --selftest",same
+experiments/three_click_acceleration.py,"python3 -I experiments/three_click_acceleration.py ""$D/dialogues.csv"" --details ""$D/details.csv""",order of lines
+experiments/turn_displacement.py,"python3 -IB experiments/turn_displacement.py ""$D/S19A/retag.csv"" ""$D""","not run, needs xlrd"
+experiments/turn_speed.py,"python -I experiments/turn_speed.py ""$D/S01/sperm-whale-dialogues.csv"" --control normal",same
+experiments/turn_speed.py,"python -I experiments/turn_speed.py ""$D/S01/sperm-whale-dialogues.csv"" --score",same
+experiments/turn_speed.py,python -I experiments/turn_speed.py sperm-whale-dialogues.csv --control normal,"not run, input or setting missing"
+experiments/turn_speed.py,python -I experiments/turn_speed.py sperm-whale-dialogues.csv --score,"not run, input or setting missing"
+experiments/turn_speed_check.py,"python -I experiments/turn_speed_check.py ""$D/S01/sperm-whale-dialogues.csv""",drifts
+experiments/turn_speed_check.py,python -I experiments/turn_speed_check.py sperm-whale-dialogues.csv,"not run, input or setting missing"
+experiments/two_kinds.py,"python experiments/two_kinds.py ""$D"" blend","not run, input or setting missing"
+experiments/two_kinds.py,"python experiments/two_kinds.py ""$D"" control slide","not run, input or setting missing"
+experiments/two_kinds.py,"python experiments/two_kinds.py ""$D"" counts","not run, input or setting missing"
+experiments/two_kinds.py,"python experiments/two_kinds.py ""$D"" ends","not run, input or setting missing"
+experiments/two_kinds.py,"python experiments/two_kinds.py ""$D"" score","not run, input or setting missing"
+experiments/two_kinds_checks.py,"python experiments/two_kinds_checks.py ""$D""","not run, input or setting missing"
+experiments/two_kinds_follow.py,"python experiments/two_kinds_follow.py ""$D"" control","not run, input or setting missing"
+experiments/two_kinds_follow.py,"python experiments/two_kinds_follow.py ""$D"" score","not run, input or setting missing"
+experiments/two_tag_labels.py,"""$P"" -I experiments/two_tag_labels.py --s04 ""$D/S04"" --stage inventory","not run, needs soundfile"
+experiments/two_tag_labels.py,"""$P"" -I experiments/two_tag_labels.py --s04 ""$D/S04"" --stage levels","not run, needs soundfile"
+experiments/two_tag_labels.py,"""$P"" -I experiments/two_tag_labels.py --s04 ""$D/S04"" --stage recheck --skip-verify","not run, needs soundfile"
+experiments/two_tag_labels.py,"""$P"" -I experiments/two_tag_labels.py --s04 ""$D/S04"" --stage score --views ""$O/views.csv""","not run, needs soundfile"
+experiments/two_tag_labels.py,"""$P"" -I experiments/two_tag_labels.py --self-test","not run, needs soundfile"
+experiments/type_flags_check.py,"python3 -IB experiments/type_flags_check.py ""$F"" ""$D/counts.tsv""","not run, input or setting missing"
+experiments/type_switch.py,"python3 -I experiments/type_switch.py ""$D"" --alt",same
+experiments/type_switch.py,"python3 -I experiments/type_switch.py ""$D"" --margin 0.2",same
+experiments/type_switch.py,"python3 -I experiments/type_switch.py ""$D"" --secondary",same
+experiments/type_switch.py,"python3 -I experiments/type_switch.py ""$D"" --transfer","not run, input or setting missing"
+experiments/unanswered.py,"python3 -I experiments/unanswered.py ""$R""","not run, input or setting missing"
+experiments/unanswered.py,"python3 -I experiments/unanswered.py ""$R"" --census","not run, input or setting missing"
+experiments/unanswered.py,"python3 -I experiments/unanswered.py ""$R"" --post-hoc","not run, input or setting missing"
+experiments/unanswered.py,"python3 -I experiments/unanswered.py ""$R"" --simulate","not run, input or setting missing"
+experiments/unanswered.py,"python3 -I experiments/unanswered.py ""$R"" --variants","not run, input or setting missing"
+experiments/unanswered.py,python3 -I experiments/unanswered.py --self-test,same
+experiments/unanswered_check.py,"python3 -I experiments/unanswered_check.py ""$R""","not run, input or setting missing"
+experiments/unanswered_turn.py,"python3 -I experiments/unanswered_turn.py ""$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"" ""$D/S06""",same
+experiments/unit-drift/coverage.py,"python -s -E $U/coverage.py ""$D/rsos211737_si_002.xlsx"" ""$D/DominicaCodas.csv""","not run, needs openpyxl"
+experiments/unit_arrival.py,"python3 -I experiments/unit_arrival.py --presence ""$D/Unit_presence_absence.csv"" --codas ""$D/DominicaCodas.csv"" --posthoc","not run, input or setting missing"
+experiments/unit_arrival.py,"python3 -I experiments/unit_arrival.py --presence ""$D/Unit_presence_absence.csv"" --codas ""$D/DominicaCodas.csv"" --train-only","not run, input or setting missing"
+experiments/unseen.py,"python3 -IB experiments/unseen.py ""$F"" --details ""$D/unseen.tsv""","not run, input or setting missing"
+experiments/unseen_check.py,"python3 -IB experiments/unseen_check.py ""$F"" ""$D/unseen.tsv""","not run, input or setting missing"
+experiments/voice_reply.py,"""$D/voice-env/bin/python"" -I experiments/voice_reply.py ""$D"" --coverage any",same
+experiments/voice_reply.py,"""$D/voice-env/bin/python"" -I experiments/voice_reply.py ""$D"" --details",same
+experiments/voice_reply.py,"""$D/voice-env/bin/python"" -I experiments/voice_reply.py ""$D"" --ipi tick",same
+experiments/voice_reply.py,"""$D/voice-env/bin/python"" -I experiments/voice_reply.py ""$D"" --ipi tolerance",same
+experiments/voice_reply.py,"""$D/voice-env/bin/python"" -I experiments/voice_reply.py ""$D"" --strict",same
+experiments/voice_reply.py,"""$D/voice-env/bin/python"" -I experiments/voice_reply.py ""$D"" --zero-ici gap",same
+experiments/voice_reply.py,"""$D/voice-env/bin/python"" -I experiments/voice_reply.py ""$D"" --zero-ici gap --coverage any",same
+experiments/voice_reply.py,"""$D/voice-env/bin/python"" -I experiments/voice_reply.py --self-test",same
+experiments/vowel_switch.py,"python3 -I experiments/vowel_switch.py ""$D"" --test --cases scorer.tsv","not run, input or setting missing"
+experiments/w01_count_hazard_review.py,"python3 -I experiments/w01_count_hazard_review.py ""$S01"" ""$S02""","not run, input or setting missing"
+experiments/w03-part2-geography.py,"python3 -I experiments/w03-part2-geography.py ""$D/S01/sperm-whale-dialogues.csv""",same
+experiments/w04_fifth_click_check.py,"python3 -I experiments/w04_fifth_click_check.py ""$D/S01/sperm-whale-dialogues.csv""    ""$D/S28V/rsos211737_si_002.xlsx"" ""$D/S01/DominicaCodas.csv""    ""$D/S05/Haifa_annotations.csv"" ""$D/S02/pacific_coda_data.csv""","not run, input or setting missing"
+experiments/w04_tail_opening.py,"python3 -I experiments/w04_tail_opening.py --dialogues ""$D/S01/sperm-whale-dialogues.csv""    --pacific ""$D/S02/pacific_coda_data.csv"" --vachon ""$D/S28V/rsos211737_si_002.xlsx""    --older ""$D/S01/DominicaCodas.csv""","not run, input or setting missing"
+experiments/w04_tail_opening_check.py,"python3 -I experiments/w04_tail_opening_check.py ""$D/S01/sperm-whale-dialogues.csv""    ""$D/S02/pacific_coda_data.csv"" ""$D/S28V/rsos211737_si_002.xlsx"" ""$D/S01/DominicaCodas.csv""","not run, input or setting missing"
+experiments/waveforms.py,"python -I experiments/waveforms.py ""$D"" --groups > ""$D/groups.csv""","not run, input or setting missing"
+experiments/waveforms.py,"python3 -I experiments/waveforms.py ""$D"" --groups > ""$D/groups.csv""","not run, input or setting missing"
+experiments/wearer_heard_type.py,"python3 -I experiments/wearer_heard_type.py ""$D/retagged.csv""",same
+experiments/wearer_heard_type.py,"python3 -I experiments/wearer_heard_type.py ""$D/retagged.csv"" --posthoc",same
+experiments/wearer_heard_type.py,"python3 -I experiments/wearer_heard_type.py ""$D/retagged.csv"" --power --runs 400",same
+experiments/wearer_join_check.py,"python3 -I experiments/wearer_join_check.py ""$D"" --procs 3 --cases check.tsv",not finished in time
+experiments/wearer_join_coverage.py,"python3 -s -E experiments/wearer_join_coverage.py ""$D"" --procs 12",not finished in time
+experiments/who_adjusts_check.py,"""$P"" -I experiments/who_adjusts_check.py ""$D""","not run, input or setting missing"
+experiments/who_adjusts_check.py,"""$P"" -I experiments/who_adjusts_check.py ""$D"" --gate","not run, input or setting missing"
+experiments/who_adjusts_check.py,"""$P"" -I experiments/who_adjusts_check.py ""$D"" --test",same
+experiments/within_rhythm.py,"""$P"" -I experiments/within_rhythm.py ""$D"" --details","not run, input or setting missing"
+experiments/within_rhythm.py,"""$P"" -I experiments/within_rhythm.py ""$D"" --details --checks","not run, input or setting missing"
+experiments/within_rhythm.py,"""$P"" -I experiments/within_rhythm.py ""$D"" --transfer --details","not run, input or setting missing"
+experiments/within_rhythm.py,"""$P"" -I experiments/within_rhythm.py ""$D"" --transfer --details --checks","not run, input or setting missing"
+experiments/zipf_brevity_check.py,"python3 -I experiments/zipf_brevity_check.py ""$D/S02/pacific_coda_data.csv""","not run, input or setting missing"

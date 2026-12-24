@@ -1,0 +1,62 @@
+steps {'labelled': 53194, 'several labels': 1316, 'not sure': 32871, 'situation': 1071} left 17144 in blocks 5147
+calls 3256 runs 2472 blocks 979 nights 150 caller-nights 486
+
+MAIN COMPARISON
+strict test, dealt again in the block                              0.5679  chance 0.4993 (sd 0.0195)  p 0.002  without 230 p 0.006
+   by caller 207: 0.609 208: 0.432 210: 0.535 211: 0.637 215: 0.590 216: 0.568 220: 0.534 230: 0.641 231: 0.565
+   interval over the nine callers (t, 95%): 0.518 to 0.617
+other draw of night groups, 101                                    0.5665  chance 0.4996 (sd 0.0208)  p 0.005  without 207 p 0.005
+other draw of night groups, 102                                    0.5547  chance 0.4998 (sd 0.0193)  p 0.005  without 207 p 0.030
+other draw of night groups, 103                                    0.5652  chance 0.4993 (sd 0.0193)  p 0.005  without 211 p 0.005
+no floor in the scaling (the floor of 5% is not in the plan)       0.5729  chance 0.4996 (sd 0.0193)  p 0.005  without 230 p 0.010
+
+ORDER: runs next to each other always have different partners in the real table, not in the deals
+dealt again, neighbours kept different                             0.5679  chance 0.4944 (sd 0.0190)  p 0.002  without 230 p 0.002
+   blocks whose order can still change: 811 of 979
+
+DISTANCE AND DIRECTION TO THE MICROPHONE: loudness was left out of the test, never tested
+loudness alone (mean, peak, spread of coefficient 0)               0.5141  chance 0.5005 (sd 0.0198)  p 0.236  without 207 p 0.418
+sound with loudness taken out                                      0.5604  chance 0.4992 (sd 0.0189)  p 0.002  without 230 p 0.014
+sound with loudness, order, time and length taken out              0.5573  chance 0.4994 (sd 0.0187)  p 0.002  without 207 p 0.010
+
+HOW FAR APART ARE THE TWO CALLS OF A PAIR?
+   minutes, quartiles [1.4 4.1 8.4]
+   blocks 559 pairs 1133
+pairs 0 to 120 s apart                                             0.5186  chance 0.4997 (sd 0.0260)  p 0.244  without 211 p 0.478
+   blocks 655 pairs 1744
+pairs 120 to 600 s apart                                           0.5944  chance 0.4994 (sd 0.0235)  p 0.002  without 220 p 0.004
+   blocks 151 pairs 651
+pairs 600 to 3601 s apart                                          0.6376  chance 0.4989 (sd 0.0689)  p 0.014  without 208 p 0.022
+   other cuts:
+   less than 60 s                                                  0.5496  chance 0.5020 (sd 0.0322)  p 0.075  without 207 p 0.225
+   60 s or more                                                    0.5683  chance 0.4999 (sd 0.0212)  p 0.005  without 230 p 0.010
+   less than 180 s                                                 0.5379  chance 0.5001 (sd 0.0241)  p 0.060  without 211 p 0.190
+   180 s or more                                                   0.5890  chance 0.4993 (sd 0.0232)  p 0.005  without 230 p 0.005
+   less than 300 s                                                 0.5510  chance 0.4999 (sd 0.0225)  p 0.010  without 230 p 0.060
+   300 s or more                                                   0.6066  chance 0.4987 (sd 0.0295)  p 0.005  without 211 p 0.005
+pairs from neighbouring runs                                       0.5697  chance 0.4992 (sd 0.0208)  p 0.002  without 211 p 0.008
+   the same, neighbours kept different in the deals                0.5697  chance 0.4945 (sd 0.0192)  p 0.002  without 211 p 0.002
+pairs from runs further apart                                      0.5806  chance 0.4980 (sd 0.0328)  p 0.006  without 230 p 0.032
+under 120 s, loudness, order, time and length taken out            0.5178  chance 0.4999 (sd 0.0252)  p 0.232  without 207 p 0.488
+120 s or more, the same taken out                                  0.5722  chance 0.4989 (sd 0.0221)  p 0.002  without 220 p 0.008
+   real: near 0.519, far 0.594, far minus near 0.075. A planted sign that is always there, 100 tries each:
+   size 0.045: all 0.570, near 0.570, far 0.571, far minus near 0.002 (sd 0.025), as large as the real one in 0; near as low as the real one in 4
+   size 0.055: all 0.595, near 0.598, far 0.594, far minus near -0.005 (sd 0.026), as large as the real one in 0; near as low as the real one in 1
+
+THE LISTENER'S OWN VOICE (own version: class means of other callers' calls, night left out, plain scaling)
+nearer to the listener's voice                                     0.5892  chance 0.5005 (sd 0.0223)  p 0.002  without 207 p 0.004
+   by caller 207: 0.784 208: 0.763 210: 0.635 211: 0.576 215: 0.506 216: 0.533 220: 0.504 230: 0.522 231: 0.480
+   correlation over callers of strict test and voice test -0.37
+   207, 208, 210  voice   0.728 against 0.501, p 0.002
+   207, 208, 210  strict  0.525 against 0.498, p 0.266
+   the other six  voice   0.520 against 0.500, p 0.158
+   the other six  strict  0.589 against 0.500, p 0.002
+
+WHO CARRIES IT
+   five bats kept apart from the colony as pups (treatments 11-15)  0.582 against 0.500, p 0.002
+   four bats raised in the colony                                   0.551 against 0.499, p 0.058
+   blocks 867
+treatments 16 and 17                                               0.5798  chance 0.4991 (sd 0.0210)  p 0.005  without 207 p 0.005
+   blocks 112
+treatments 18 to 20                                                0.4840  chance 0.5123 (sd 0.0853)  p 0.605  without 210 p 0.795
+   calls that share caller and second with another call read: 0

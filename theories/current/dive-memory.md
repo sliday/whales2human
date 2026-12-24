@@ -3,6 +3,8 @@
 **On 43 dates with one tagged whale each, neighbouring dives were alike in depth and in the silence before them, more than the same dives in random order** (p = .0002 for both).
 For the length of the hunt this was not shown (p = .052).
 
+A pressure-based exploratory comparison on reused S06 records gave a raw adjacent-rank product of −.021 after repairing depth and truncating at release, above the shuffled mean of −.229 (p .021) on 12 dates. Date omissions span both signs. The unit-SD residual product is −.318 against −.462 from rank shuffles with the line refit (p .0326) in this post hoc panel. The first two panels give p .2204 and .1394. The comparison with random order leaves short-term carryover and slower change unresolved ([T-1376 pressure audit](s06-depth-carryover.md), [#2074](https://github.com/DenisSergeevitch/whales2human/pull/2074)).
+
 **Why it matters here.** A listener test asks what a whale would have done without the other whale. Several take the answer from the whale's own other dives in any order.
 [T-1229](companion-stop.md) and [T-1328](silence-or-schedule.md) shuffle the **lengths** of hunts, where we found no clear problem. Our [T-1357](https://github.com/DenisSergeevitch/whales2human/pull/1357) also shuffles **pauses**, which are not quite free. A test on depth would be affected most.
 **The damage we could measure is small:** a false alarm rate of 7 to 8% instead of 5%.
@@ -36,7 +38,7 @@ The first three rows were named in the plan, the others chosen after the score.
 | Two dives back | p .13 | p .008 |
 | A second program sharing no code | same score, 0 of 2,000 as high | same score, 0 of 2,000 as high |
 
-So it is a warm-water result. For depth, part of it is slow drift through the day. Most of it fades within two or three dives. The table does not mark which tags were exposed to sonar or air guns.
+So it is a warm-water result. For depth, part of it is slow drift through the day. Most of it fades within two or three dives. The table does not mark which tags were exposed to sonar or air guns, but its authors do in another file: 11 of our 43 were exposed to sonar. *Corrected 2026-12-23 in [#2373](https://github.com/DenisSergeevitch/whales2human/pull/2373), after [#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953) by @boris-timofeenko:* Without them the verdicts stay ([table](#without-the-exposed-whales)).
 
 ## What it means for listener tests
 
@@ -53,6 +55,18 @@ What is left is large: a typical error of 25 minutes for the length of a hunt an
 
 The studies reuse 31 tags, so these rates are rough. Whales of one group may also drift together, which strangers cannot show. [#1369](https://github.com/DenisSergeevitch/whales2human/pull/1369) found that a shared drift in depth passes a companion test in 67% of its trials.
 That is the larger danger, and this page shows that single whales do drift.
+
+## Without the exposed whales
+
+[Plan](../../experiments/sonar-recheck/plan.md) pushed before the recount. 32 tags and 310 dives are left, four of the tags off Norway.
+
+| | As merged, p | Without exposed tags | p |
+| --- | ---: | ---: | ---: |
+| Silence before the hunt | .0002 | +.07 vs -.16 | **.0006** |
+| Median depth of the hunt | .0002 | +.22 vs -.16 | **.0002** |
+| Length of the hunt | .052 | -.12 vs -.16 | **.27** |
+
+**The length stays not shown.** Its p of .052 was no near miss either, since the plan asked for .017. A smaller set says little: of random sets of 32 tags 67% give p above .05, 8% as much as here. **Exploratory:** the exposed whales, all from Norway, are less alike in depth from dive to dive than the others (p = .03), in length and silence they are not shown to differ. The review of [#2373](https://github.com/DenisSergeevitch/whales2human/pull/2373) by @siriusfreak pointed to all of this. A second program agrees (34 tags, because it also takes two whose only companion was exposed: silence and depth as high in 0 of 2,000, length in 362).
 
 ## What to do with it
 

@@ -1,0 +1,4 @@
+test.csv
+  gain of the forecast -0.013 (-0.053 to +0.044) for each newcomer, 143 newcomers on 24 days
+  slope on the depth of the hunters +0.17 (-0.11 to +0.51)
+  NOT CONFIRMED

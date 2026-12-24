@@ -31,7 +31,7 @@ Rows 191, 770, 1155 and 1282 have no comparable call within a factor of 1.2. Row
 
 ## Rescoring W04 with supported sevens only
 
-Count a seven, sharp or mild, only if a comparable seven has all three late gaps within a factor of 1.05. That keeps 9 of 30 sharp and 4 of 18 mild sevens. The matched score is **9/62 vs 2.17**, which meets the frozen threshold. The rule is deliberately strict: it supports 4% of real-offset merges and only 32% of ordinary calls. The low count is therefore expected and does not mean the others are merged.
+Count a seven, sharp or mild, only if a comparable seven has all three late gaps within a factor of 1.05. That keeps 9 of 30 sharp and 4 of 18 mild sevens. The matched score is **9/62 vs 2.17**, which meets the frozen threshold (5/18 vs 1.83 without 2 March 2015). The rule is deliberately strict: it supports 4% of real-offset merges and only 32% of ordinary calls. The low count is therefore expected and does not mean the others are merged.
 
 ## What this cannot exclude
 

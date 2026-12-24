@@ -1,0 +1,116 @@
+whale  strokes circles clicks descents with-coda with-start
+211b      10      91  44449      12        4        12
+222a       5      35  18802       7        1         7
+222b       9     113  30004       9        5         9
+226a      12      55  53124      17        3        17
+228a      15      74  51366      19        4        19
+228b      11       0  39821      14        0        14
+230a      10       0  47084      15        0        15
+all 93 17 93
+
+                                                  n  seen  expect   chance
+THE RULE                                         89    13    8.49   0.0742
+same whale only                                  86    13    8.50   0.0603
+without 211                                      77    11    5.65   0.0206
+without 222                                      73     8    6.50   0.3218
+without 226                                      72    10    6.31   0.0907
+without 228                                      56    10    7.30   0.1811
+without 230                                      74    13    7.89   0.0430
+five calling whales                              60    13    8.93   0.0926
+five calling whales, same whale                  59    13    8.50   0.0603
+-7.5 to 37.5 m                                   89    12    8.58   0.1403
+-7.5 to 52.5 m                                   89    13    9.24   0.1234
+7.5 to 37.5 m                                    89    12    7.70   0.0757
+7.5 to 67.5 m                                    89    13    9.35   0.1342
+7.5 to 82.5 m                                    89    13    9.50   0.1470
+7.5 to 112.5 m                                   89    14   10.35   0.1453
+older codas only                                 89     2    3.96   0.9263
+  211b: starts 10, seen 2, expected 1.11
+  222a: starts 5, seen 1, expected 0.23
+  222b: starts 9, seen 4, expected 0.58
+  226a: starts 17, seen 3, expected 2.36
+  228a: starts 19, seen 3, expected 1.95
+  228b: starts 14, seen 0, expected 0.81
+  230a: starts 15, seen 0, expected 1.45
+DECISION NOT HELD: expected>=3 True, chance<=.05 False, seen/expected 1.53, gates without dates [True, True, True, True, True], same whale True
+
+other readings
+columns from hour 0: floor(x-92.83)        descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+columns from hour 0 with .01 slack         descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+nearest column                             descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+clicks one column later                    descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+clicks one column earlier                  descents  93 coda  17 |  89  13   8.41 0.0698 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+record limits by column                    descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+surface strictly < 22.5                    descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+surface up to 15 m                         descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+surface up to 30 m                         descents  93 coda  17 |  89  13   8.44 0.0711 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+19 gaps (20 clicks)                        descents  93 coda  17 |  89  13   8.58 0.0798 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+21 gaps                                    descents  93 coda  17 |  89  13   8.40 0.0691 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+run may pass the end of the dive           descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+start only within the descent              descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+strict distance limits                     descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+window by rows, 1-3 above                  descents  93 coda  17 |  89  13   8.55 0.0775 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+row of the start counts                    descents  93 coda  17 |  89  13   9.24 0.1234 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+codas not after the column of the start    descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+descents without a start also compared     descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+no deepest-point condition                 descents  93 coda  17 |  89  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+at least 2 in the comparison               descents  93 coda  17 |  92  13   8.49 0.0742 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+
+============================== THE SAME WITH THE FIRST POINT OF EACH LINE KEPT ==============================
+whale  strokes circles clicks descents with-coda with-start
+211b      10      91  44449      13        5        13
+222a       5      35  18802       7        1         7
+222b       9     113  30004       9        5         9
+226a      12      55  53124      17        3        17
+228a      15      74  51366      20        4        20
+228b      11       0  39821      14        0        14
+230a      10       0  47084      15        0        15
+all 95 18 95
+
+                                                  n  seen  expect   chance
+THE RULE                                         91    14    8.83   0.0510
+same whale only                                  88    14    9.30   0.0565
+without 211                                      78    11    5.70   0.0220
+without 222                                      75     9    6.84   0.2400
+without 226                                      74    11    6.72   0.0641
+without 228                                      57    11    7.60   0.1234
+without 230                                      76    14    8.25   0.0287
+five calling whales                              62    14    9.36   0.0685
+five calling whales, same whale                  61    14    9.30   0.0565
+-7.5 to 37.5 m                                   91    13    9.00   0.1052
+-7.5 to 52.5 m                                   91    14    9.65   0.0923
+7.5 to 37.5 m                                    91    13    8.05   0.0516
+7.5 to 67.5 m                                    91    14    9.72   0.0987
+7.5 to 82.5 m                                    91    14    9.87   0.1090
+7.5 to 112.5 m                                   91    15   10.72   0.1087
+older codas only                                 91     2    4.00   0.9284
+  211b: starts 11, seen 3, expected 1.31
+  222a: starts 5, seen 1, expected 0.23
+  222b: starts 9, seen 4, expected 0.58
+  226a: starts 17, seen 3, expected 2.32
+  228a: starts 20, seen 3, expected 2.13
+  228b: starts 14, seen 0, expected 0.81
+  230a: starts 15, seen 0, expected 1.45
+DECISION NOT HELD: expected>=3 True, chance<=.05 False, seen/expected 1.59, gates without dates [True, True, True, True, True], same whale True
+
+other readings
+columns from hour 0: floor(x-92.83)        descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+columns from hour 0 with .01 slack         descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+nearest column                             descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+clicks one column later                    descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+clicks one column earlier                  descents  95 coda  18 |  91  14   8.75 0.0477 HELD gates ['+', '+', '+', '+', '+', '+']
+record limits by column                    descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+surface strictly < 22.5                    descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+surface up to 15 m                         descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+surface up to 30 m                         descents  96 coda  19 |  92  15   8.87 0.0264 HELD gates ['+', '+', '+', '+', '+', '+']
+19 gaps (20 clicks)                        descents  95 coda  18 |  91  14   8.92 0.0552 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+21 gaps                                    descents  95 coda  18 |  91  14   8.74 0.0472 HELD gates ['+', '+', '+', '+', '+', '+']
+run may pass the end of the dive           descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+start only within the descent              descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+strict distance limits                     descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+window by rows, 1-3 above                  descents  95 coda  18 |  91  14   8.88 0.0534 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+row of the start counts                    descents  95 coda  18 |  91  14   9.65 0.0923 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+codas not after the column of the start    descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+descents without a start also compared     descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+no deepest-point condition                 descents  95 coda  18 |  91  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']
+at least 2 in the comparison               descents  95 coda  18 |  94  14   8.83 0.0510 NOT HELD gates ['+', '+', '+', '+', '+', '+']

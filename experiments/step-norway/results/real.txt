@@ -1,0 +1,4 @@
+7 tags on 5 dates, 1414 trains; gap 0.60 s, time between headings 52 s, turn 19 degrees; a buzz follows 34%
+THE VOTE, buzzes next to the train taken out: slope of turning on the gap -0.86 (95% over dates -1.39 to -0.63), below zero on 7 of 7, turns moved round +0.09, one-sided p 0.0005
+   17_180a -2.06 (112), 17_182a -0.78 (121), 17_182b -0.97 (54), 17_186a -0.33 (400), 17_186b -1.03 (182), 17_188a -0.95 (223), 17_191a -0.55 (322)
+beside it, buzzes left alone: slope of turning on the gap -0.92 (95% over dates -1.34 to -0.70), below zero on 7 of 7, turns moved round +0.09, one-sided p 0.0005

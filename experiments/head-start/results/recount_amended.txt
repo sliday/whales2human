@@ -1,0 +1,15 @@
+slope seen +0.012490
+without each date: 2002-09-11 +0.014, 2003-07-25 +0.013, 2003-09-10 +0.018, 2010-08-10 -0.015, 2010-08-16 +0.019, 2014-04-24 +0.011, 2014-04-29 +0.009, 2015-03-02 +0.014, 2015-03-19 +0.012, 2015-04-01 +0.019, 2018-05-20 +0.021, 2021-08-03 +0.017
+no forecast for a first row: own history 24.41, with the head start 24.75, 64 hunts
+first rows from other dates: own history 24.12, with the head start 24.53, 94 hunts
+planted effects, 500 worlds a line: rows, slope, sd, as high as seen or more
+  sooner only       0%   92.4  -0.005  0.034   30.4%
+  sooner only      25%   88.3  -0.017  0.050   26.8%
+  sooner only      50%   84.2  -0.042  0.065   20.8%
+  sooner only      75%   80.6  -0.109  0.089    7.6%
+  sooner only     100%   76.7  -0.243  0.089    0.4%
+  sooner or later   0%   92.5  -0.006  0.034   30.0%
+  sooner or later  25%   88.1  -0.029  0.048   19.4%
+  sooner or later  50%   84.2  -0.087  0.077   10.2%
+  sooner or later  75%   80.4  -0.174  0.099    1.0%
+  sooner or later 100%   76.7  -0.339  0.089    0.0%

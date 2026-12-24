@@ -1,0 +1,29 @@
+96 rests, 89 end in a deep dive
+PLANNED: 86 departures compared, 3 not; after a coda 1, expected 3.95, chance 0.0806
+VERDICT NOT HELD
+without date 211b: 74 departures compared, 3 not; after a coda 1, expected 3.03, chance 0.1762
+without date 222: 71 departures compared, 4 not; after a coda 0, expected 1.75, chance 0.1598
+without date 226a: 69 departures compared, 3 not; after a coda 0, expected 3.43, chance 0.0267
+without date 228: 56 departures compared, 1 not; after a coda 0, expected 2.92, chance 0.0442
+without date 230a: 72 departures compared, 3 not; after a coda 1, expected 3.86, chance 0.0851
+departures of 211b: 12, after a coda 0, expected 0.31; rests with a coda that counts 2
+departures of 222a: 6, after a coda 0, expected 0.19; rests with a coda that counts 0
+departures of 222b: 8, after a coda 0, expected 0.74; rests with a coda that counts 2
+departures of 226a: 16, after a coda 0, expected 0.66; rests with a coda that counts 1
+departures of 228a: 18, after a coda 1, expected 0.86; rests with a coda that counts 2
+departures of 228b: 12, after a coda 0, expected 0.82; rests with a coda that counts 0
+departures of 230a: 14, after a coda 0, expected 0.37; rests with a coda that counts 0
+same whale only, 3 rests or more: 80 departures compared, 9 not; after a coda 0, expected 1.97, chance 0.1107
+alike in dips below 22.5 m in the last 4 columns: 86 departures compared, 3 not; after a coda 1, expected 3.98, chance 0.0776
+open rests left out: 85 departures compared, 4 not; after a coda 0, expected 3.19, chance 0.0356
+coda in the last 2 columns: 86 departures compared, 3 not; after a coda 0, expected 3.10, chance 0.0376
+coda in the last 3 columns: 86 departures compared, 3 not; after a coda 0, expected 3.30, chance 0.0304
+coda in the last 5 columns: 86 departures compared, 3 not; after a coda 2, expected 4.82, chance 0.1228
+coda in the last 6 columns: 86 departures compared, 3 not; after a coda 3, expected 5.28, chance 0.2092
+coda in the last 9 columns: 86 departures compared, 3 not; after a coda 4, expected 6.16, chance 0.2420
+codas from column 0: 86 departures compared, 3 not; after a coda 1, expected 3.95, chance 0.0806
+codas from column 1: 86 departures compared, 3 not; after a coda 1, expected 3.95, chance 0.0806
+codas from column 5: 86 departures compared, 3 not; after a coda 1, expected 3.40, chance 0.1262
+one case per rest, its first coda: 6 departures compared, 0 not; after a coda 0, expected 1.87, chance 0.0420
+first codas (whale, minutes after surfacing, left within the wait, share of alike rests): [('211b', 2, np.False_, 0.06), ('211b', 2, np.False_, 0.06), ('222b', 7, np.False_, 0.86), ('222b', 15, np.False_, 0.11), ('228a', 4, np.False_, 0.37), ('228a', 12, np.False_, 0.4)]
+departures after a coda (whale, minutes after surfacing, share): [('228a', 61, 0.4)]

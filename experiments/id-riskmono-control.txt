@@ -1,0 +1,13 @@
+dropped for anchor reuse 93 172 197 200 209 210 225 226 232 239 240
+no reuse 56 dates 6
+reference train singles doubles 3+ issued correct single_calls matched_spectrum matched_level
+rows S04 31 25 0 17 15.0 2 7.0 6.0
+rows Remote 31 25 0 13 12.0 1 6.0 5.0
+names S04 32 24 0 17 15.0 2 6.0 6.0
+names Remote 32 24 0 13 12.0 1 6.0 5.0
+same references 65 dates 7
+reference train singles doubles 3+ issued correct single_calls matched_spectrum matched_level
+rows S04 31 34 0 25 23.0 2 13.0 9.0
+rows Remote 31 34 0 17 16.0 1 10.0 7.0
+names S04 31 34 0 25 23.0 2 13.0 9.0
+names Remote 31 34 0 17 16.0 1 10.0 7.0

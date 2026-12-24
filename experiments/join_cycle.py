@@ -41,7 +41,7 @@ REASONS = ("focal unknown", "unknown end", "duplicate flag", "own overlap",
 NAMES = ("z", "c", "w", "o", "q")
 FULL, BASE = (0, 1, 2, 3, 4), (1, 2, 3, 4)
 # post hoc (code review of #548): r = log(1 + the recipient voice's own unflagged onsets
-# in (t - 60, t]), a history-derived measure of its own calling rate
+# in (t - 60, t)), a history-derived measure of its own calling rate
 FULL_R, BASE_R = (0, 1, 2, 3, 4, 5), (1, 2, 3, 4, 5)
 
 
@@ -319,7 +319,8 @@ def design(ivs, rs, W, O, cue=CUE, clock=None, own=False):
     W[tag] = (wearer onsets, wearer ends); O[tag] = (other onsets, per voice).
     clock(j) gives the absolute time origin of interval j (default its E).
     own (post hoc, code review): append r = log(1 + the voice's own onsets in
-    (t - 60, t])."""
+    (t - 60, t)). Until 23 December 2026 this included t, and so counted the start
+    that the model predicts."""
     out = []
     for i, R, e in rs:
         tag = ivs[i]["tag"]
@@ -331,7 +332,7 @@ def design(ivs, rs, W, O, cue=CUE, clock=None, own=False):
             t = ivs[j]["E"] + e
             x = covariates(t, ivs[j]["voice"], won, wen, oon, oper, cue)
             if own:
-                x += (math.log1p(count_in(oper.get(ivs[j]["voice"], []), t - HORIZON, t)),)
+                x += (math.log1p(count_in(oper.get(ivs[j]["voice"], []), t - HORIZON, t - 1)),)
             cnt[x] += 1
             if j == i:
                 ev = x
@@ -741,7 +742,7 @@ def posthoc_voice(rows, R=ROTATIONS, out=print, jobs=1):
     tdate = tag_dates(rows)
     flagged = flag_duplicates(rows, tdate)
     near = {l for l, c in ipi_classes(rows, signatures(rows, flagged)).items() if c == "near"}
-    out("POST HOC recipient baseline (code review): r = log(1 + own onsets in (t-60, t])")
+    out("POST HOC recipient baseline (code review): r = log(1 + own onsets in (t-60, t))")
     res = {}
     for label, rr in (("frozen cohort", rows), ("IPI-near rows removed", without(rows, near))):
         for stratum, own, name in SPECS:
@@ -1144,7 +1145,7 @@ def self_test():
     td = tag_dates(rows)
     rv = quick(rows, td, set(), stratum="voice")
     assert abs(rv["beta"][0]) < 1e-6 and rv["O"] == round(rv["E_own"], 9), rv["beta"]
-    # the own-rate covariate alone does not remove this artefact (HR about 6.3)
+    # the own-rate covariate alone does not remove this artefact (HR about 7.8)
     assert quick(rows, td, set(), stratum="tag", own=True)["beta"][0] > 1
     # planted joining still survives voice strata and the own-rate covariate
     rows = []

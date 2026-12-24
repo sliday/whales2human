@@ -1,0 +1,57 @@
+days without any number of clicks with three calls, never scored: 3
+spread of a day's speed given rhythm, inside published clans 0.178; published clan means FP +0.25 PALI -0.28 PO +0.22 REG +0.09 RI -0.42 SH -0.10 SI +0.30
+clan means under names from rhythm FP +0.14 PALI -0.24 PO +0.15 REG +0.04 RI -0.17 SH -0.07 SI +0.19
+published names, one clan left out
+  published, without FP                                      r +0.73  band +0.15 to +1.31  p 0.0056  same length +0.79  groups 6
+  published, without PALI                                    r +0.74  band +0.16 to +1.31  p 0.0083  same length +0.77  groups 6
+  published, without PO                                      r +0.74  band +0.14 to +1.33  p 0.0056  same length +0.81  groups 6
+  published, without REG                                     r +0.75  band +0.14 to +1.36  p 0.0167  same length +0.81  groups 6
+  published, without RI                                      r +0.69  band +0.12 to +1.26  p 0.0083  same length +0.78  groups 6
+  published, without SH                                      r +0.74  band +0.02 to +1.46  p 0.0194  same length +0.81  groups 6
+  published, without SI                                      r +0.72  band +0.14 to +1.31  p 0.0056  same length +0.83  groups 6
+names from rhythm, one clan left out of the table before naming
+  from rhythm, without FP                                    r +0.47  band +0.04 to +0.90  p 0.0333  same length +0.56  groups 6
+  from rhythm, without PALI                                  r +0.33  band -0.05 to +0.71  p 0.0722  same length +0.40  groups 6
+  from rhythm, without PO                                    r +0.44  band +0.05 to +0.84  p 0.0333  same length +0.50  groups 6
+  from rhythm, without REG                                   r +0.40  band +0.01 to +0.80  p 0.0458  same length +0.40  groups 6
+  from rhythm, without RI                                    r +0.51  band +0.05 to +0.97  p 0.0194  same length +0.59  groups 6
+  from rhythm, without SH                                    r +0.51  band +0.00 to +1.02  p 0.0472  same length +0.56  groups 6
+  from rhythm, without SI                                    r +0.41  band +0.03 to +0.78  p 0.0292  same length +0.49  groups 6
+other numbers of kinds and other starts of k-means
+  kinds  3 start 1: agree 0.72  published r +0.74  from rhythm r +0.27 p 0.0621  share kept 0.37
+  kinds  3 start 2: agree 0.71  published r +0.73  from rhythm r +0.26 p 0.0929  share kept 0.35
+  kinds  3 start 3: agree 0.72  published r +0.75  from rhythm r +0.29 p 0.0645  share kept 0.38
+  kinds  5 start 1: agree 0.79  published r +0.73  from rhythm r +0.39 p 0.0302  share kept 0.54
+  kinds  5 start 2: agree 0.77  published r +0.74  from rhythm r +0.47 p 0.0157  share kept 0.64
+  kinds  5 start 3: agree 0.76  published r +0.75  from rhythm r +0.33 p 0.0323  share kept 0.44
+  kinds  8 start 1: agree 0.80  published r +0.76  from rhythm r +0.62 p 0.0044  share kept 0.82
+  kinds  8 start 2: agree 0.81  published r +0.73  from rhythm r +0.59 p 0.0040  share kept 0.82
+  kinds  8 start 3: agree 0.80  published r +0.74  from rhythm r +0.59 p 0.0050  share kept 0.80
+  kinds 12 start 1: agree 0.80  published r +0.75  from rhythm r +0.57 p 0.0071  share kept 0.75
+  kinds 12 start 2: agree 0.80  published r +0.77  from rhythm r +0.61 p 0.0058  share kept 0.79
+  kinds 12 start 3: agree 0.80  published r +0.75  from rhythm r +0.60 p 0.0044  share kept 0.81
+tie of rhythm and speed inside published names, against days of one clan given each other's speed, 500 draws
+  all         +0.23  shuffled +0.02 (95% up to +0.20)  p 0.022
+  without SH  +0.28  shuffled +0.03 (95% up to +0.23)  p 0.014
+  SH alone    +0.16  shuffled +0.00 (95% up to +0.30)  p 0.186
+made-up clans with own rhythms and NO accent; a part of the days is named by speed, the rest truly
+  days differ 0.15, named by speed 10%: published r +0.24 (up to +0.43), reaches +.73 in 0.00; from rhythm r -0.05, p<.05 0.03; agree 0.72
+  days differ 0.15, named by speed 20%: published r +0.36 (up to +0.60), reaches +.73 in 0.00; from rhythm r -0.06, p<.05 0.00; agree 0.66
+  days differ 0.15, named by speed 30%: published r +0.50 (up to +0.67), reaches +.73 in 0.00; from rhythm r -0.06, p<.05 0.02; agree 0.59
+  days differ 0.15, named by speed 50%: published r +0.67 (up to +0.83), reaches +.73 in 0.33; from rhythm r -0.02, p<.05 0.00; agree 0.45
+  days differ 0.25, named by speed 10%: published r +0.23 (up to +0.51), reaches +.73 in 0.00; from rhythm r -0.09, p<.05 0.02; agree 0.72
+  days differ 0.25, named by speed 20%: published r +0.42 (up to +0.66), reaches +.73 in 0.03; from rhythm r -0.05, p<.05 0.02; agree 0.65
+  days differ 0.25, named by speed 30%: published r +0.60 (up to +0.77), reaches +.73 in 0.13; from rhythm r +0.00, p<.05 0.00; agree 0.57
+  days differ 0.25, named by speed 50%: published r +0.76 (up to +0.87), reaches +.73 in 0.58; from rhythm r -0.04, p<.05 0.00; agree 0.44
+made-up clans with an accent, true names: how often is so little left as in the real table (r from rhythm <= .56 of published)?
+  accent 10%: published r +0.49, share kept 0.72, kept <= .56 in 0.28
+  accent 15%: published r +0.71, share kept 0.81, kept <= .56 in 0.18
+  accent 20%: published r +0.81, share kept 0.83, kept <= .56 in 0.05
+  accent 30%: published r +0.89, share kept 0.85, kept <= .56 in 0.03
+would the finer sorting (8 kinds) let the artefact through? No accent in any row
+  no clans, tie 0, days grouped by kind of call       : published r +0.97 (up to +0.98); from rhythm r -0.02 (up to +0.28), p<.05 0.03; stands 0.00; agree 0.40; tie -0.00
+  no clans, tie 0.3, days grouped by kind of call     : published r +0.96 (up to +0.98); from rhythm r +0.14 (up to +0.51), p<.05 0.15; stands 0.00; agree 0.42; tie +0.06
+  no clans, tie 0.6, days grouped by kind of call     : published r +0.96 (up to +0.97); from rhythm r +0.42 (up to +0.63), p<.05 0.58; stands 0.05; agree 0.45; tie +0.15
+  clans in rhythm, tie 0, 20% of days named by speed  : published r +0.41 (up to +0.60); from rhythm r -0.08 (up to +0.24), p<.05 0.03; stands 0.02; agree 0.67; tie +0.03
+  clans in rhythm, tie 0.3, 20% of days named by speed: published r +0.42 (up to +0.68); from rhythm r -0.02 (up to +0.30), p<.05 0.07; stands 0.03; agree 0.67; tie +0.11
+  clans in rhythm, tie 0.6, 20% of days named by speed: published r +0.40 (up to +0.55); from rhythm r +0.11 (up to +0.36), p<.05 0.05; stands 0.05; agree 0.67; tie +0.30

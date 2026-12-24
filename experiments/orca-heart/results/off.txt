@@ -1,0 +1,2 @@
+copies with random phases, as planned: on the whale +1.72 spreads (error 0.52, 23 stretches of up to 45 s), off the whale +0.64 (error 0.33, 11 pieces of two tags); one-sided p that the whale has more 0.09
+pieces of 1 to 2 s dealt anew: on the whale +0.87 spreads (error 0.44, 23 stretches of up to 45 s), off the whale +0.69 (error 0.33, 11 pieces of two tags); one-sided p that the whale has more 0.41

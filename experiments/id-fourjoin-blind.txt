@@ -1,0 +1,4 @@
+valid rows, four, components 8705 818 263
+proposal raw screened unique 14 14 14
+placebo raw screened unique 1 1 1
+outside hits/total 2757 296069

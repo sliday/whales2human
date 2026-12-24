@@ -1,0 +1,205 @@
+methods spectrum level background repeat elapsed periodic
+Remote 172 {'unequal': 80, 'equal': 50, 'one': 42, 'duplicate_target_occurrences': 3, 'across_trials': 0} clipped close repeated third 0 5 1 4
+all trials groups marks missing_tracks 172 12 718 42
+exact 143 121 16 32 65 27
+group [0.7725  0.51832 0.15427 0.26333 0.29019 0.08981]
+hits 667 610 355 416 497 422
+false_tracks 5 6 36 40 15 31
+min gain omit [0.18639 0.58353 0.46456 0.43525 0.65385]
+one trials groups marks missing_tracks 42 7 110 42
+exact 36 35 6 2 27 11
+group [0.83482 0.83036 0.09375 0.00893 0.54613 0.18304]
+hits 100 98 42 46 86 57
+false_tracks 5 6 36 40 15 31
+min gain omit [0.      0.69792 0.79688 0.17014 0.59375]
+unequal trials groups marks missing_tracks 80 10 364 0
+exact 66 57 8 9 31 12
+group [0.7197  0.59394 0.08409 0.20076 0.36364 0.1553 ]
+hits 337 319 189 211 252 223
+false_tracks 0 0 0 0 0 0
+min gain omit [0.08418 0.59512 0.46549 0.28451 0.51599]
+equal trials groups marks missing_tracks 50 10 244 0
+exact 41 29 2 21 7 4
+group [0.81667 0.47361 0.125   0.38194 0.15556 0.06944]
+hits 230 193 124 159 159 142
+false_tracks 0 0 0 0 0 0
+min gain omit [0.27006 0.65741 0.37191 0.62346 0.71914]
+other no nonempty trials
+2+2 trials groups marks missing_tracks 22 6 88 0
+exact 19 14 1 6 6 3
+group [0.75926 0.57407 0.16667 0.34259 0.2963  0.12963]
+hits 84 72 39 52 63 55
+false_tracks 0 0 0 0 0 0
+min gain omit [0.02222 0.51111 0.3     0.35556 0.55556]
+reversal trials groups marks missing_tracks 40 7 173 0
+exact 36 27 5 0 17 9
+group [0.83929 0.53656 0.19558 0.      0.47534 0.19303]
+hits 167 146 85 44 122 111
+false_tracks 0 0 0 0 0 0
+min gain omit [0.18651 0.58433 0.8125  0.25794 0.5873 ]
+third trials groups marks missing_tracks 4 1 17 1
+exact 0 0 0 0 0 0
+group [0. 0. 0. 0. 0. 0.]
+hits 12 12 7 5 9 8
+false_tracks 0 0 1 1 1 1
+third marks 5
+spectrum third assignments {'A': 4, 'B': 1}
+level third assignments {'B': 2, 'A': 3}
+background third assignments {'B': 4, 'A': 1}
+repeat third assignments {'B': 2, 'A': 3}
+elapsed third assignments {'A': 4, 'B': 1}
+periodic third assignments {'A': 2, 'B': 3}
+first trials groups marks missing_tracks 26 12 128 4
+exact 19 14 1 4 4 0
+group [0.77083 0.55208 0.08333 0.21875 0.16319 0.     ]
+hits 116 102 70 89 77 67
+false_tracks 2 1 4 4 4 4
+min gain omit [0.14773 0.65909 0.51136 0.57197 0.75   ]
+strict trials groups marks missing_tracks 167 12 697 41
+exact 139 118 14 30 65 27
+group [0.745   0.54609 0.12593 0.26211 0.29158 0.0904 ]
+hits 648 592 342 402 485 411
+false_tracks 5 6 35 39 14 30
+min gain omit [0.12608 0.58444 0.43588 0.40373 0.62321]
+strict one trials groups marks missing_tracks 41 7 106 41
+exact 35 34 6 2 27 11
+group [0.8341  0.82949 0.09447 0.00922 0.54916 0.18433]
+hits 96 94 40 44 83 55
+false_tracks 5 6 35 39 14 30
+min gain omit [0.      0.69624 0.7957  0.16577 0.5914 ]
+CETI22-027 trials groups marks missing_tracks 23 1 102 2
+exact 23 16 2 5 9 4
+group [1.      0.69565 0.08696 0.21739 0.3913  0.17391]
+hits 102 85 50 56 74 68
+false_tracks 0 0 2 2 0 0
+CETI23-037 trials groups marks missing_tracks 11 1 41 3
+exact 10 9 1 2 4 1
+group [0.90909 0.81818 0.09091 0.18182 0.36364 0.09091]
+hits 38 38 20 19 30 23
+false_tracks 0 0 3 3 1 3
+CETI23-086 trials groups marks missing_tracks 2 1 7 1
+exact 2 2 0 1 1 0
+group [1.  1.  0.  0.5 0.5 0. ]
+hits 7 7 2 6 5 3
+false_tracks 0 0 1 1 0 1
+CETI23-104 trials groups marks missing_tracks 3 1 18 0
+exact 1 0 0 0 2 0
+group [0.33333 0.      0.      0.      0.66667 0.     ]
+hits 15 7 14 11 15 11
+false_tracks 0 0 0 0 0 0
+CETI23-131 trials groups marks missing_tracks 1 1 6 0
+exact 1 0 0 1 0 0
+group [1. 0. 0. 1. 0. 0.]
+hits 6 2 3 6 3 2
+false_tracks 0 0 0 0 0 0
+CETI23-157 trials groups marks missing_tracks 3 1 17 0
+exact 1 2 1 0 0 0
+group [0.33333 0.66667 0.33333 0.      0.      0.     ]
+hits 12 16 9 12 7 5
+false_tracks 0 0 0 0 0 0
+CETI23-163 trials groups marks missing_tracks 5 1 29 1
+exact 2 1 0 1 0 0
+group [0.4 0.2 0.  0.2 0.  0. ]
+hits 23 21 16 23 18 16
+false_tracks 1 1 1 1 1 1
+CETI23-181 trials groups marks missing_tracks 7 1 30 0
+exact 5 5 0 2 2 1
+group [0.71429 0.71429 0.      0.28571 0.28571 0.14286]
+hits 26 27 14 20 19 20
+false_tracks 0 0 0 0 0 0
+CETI23-203 trials groups marks missing_tracks 100 1 399 32
+exact 83 75 9 15 40 17
+group [0.83 0.75 0.09 0.15 0.4  0.17]
+hits 373 348 184 216 274 227
+false_tracks 4 5 27 30 11 23
+CETI23-213 trials groups marks missing_tracks 8 1 39 1
+exact 6 5 1 5 0 0
+group [0.75  0.625 0.125 0.625 0.    0.   ]
+hits 35 36 24 35 25 23
+false_tracks 0 0 1 1 1 1
+CETI23-232 trials groups marks missing_tracks 1 1 4 0
+exact 1 0 1 0 0 0
+group [1. 0. 1. 0. 0. 0.]
+hits 4 1 4 2 2 2
+false_tracks 0 0 0 0 0 0
+CETI23-239 trials groups marks missing_tracks 8 1 26 2
+exact 8 6 1 0 7 4
+group [1.    0.75  0.125 0.    0.875 0.5  ]
+hits 26 22 15 10 25 22
+false_tracks 0 0 1 2 1 2
+S04 128 {'unequal': 68, 'equal': 15, 'one': 44, 'empty': 1} clipped close repeated third 78 4 0 3
+all trials groups marks missing_tracks 127 2 500 44
+exact 115 98 16 6 47 18
+group [0.9236  0.84416 0.21706 0.10935 0.40257 0.2264 ]
+hits 478 442 249 229 339 283
+false_tracks 0 7 32 42 15 32
+min gain omit [-0.    0.6   0.75  0.5   0.6 ]
+one trials groups marks missing_tracks 44 2 100 44
+exact 43 37 12 2 28 11
+group [0.98438 0.86458 0.36979 0.08333 0.61979 0.32812]
+hits 98 86 42 42 79 50
+false_tracks 0 7 32 42 15 32
+min gain omit [0.08333 0.41667 0.83333 0.3125  0.5    ]
+unequal trials groups marks missing_tracks 68 2 332 0
+exact 60 50 4 2 14 4
+group [0.93443 0.85246 0.03279 0.07963 0.24122 0.09602]
+hits 315 297 168 155 210 189
+false_tracks 0 0 0 0 0 0
+min gain omit [-0.       0.80328  0.85246  0.67213  0.81967]
+equal trials groups marks missing_tracks 15 2 68 0
+exact 12 11 0 2 5 3
+group [0.42857 0.85714 0.      0.53571 0.17857 0.10714]
+hits 65 59 39 32 50 44
+false_tracks 0 0 0 0 0 0
+min gain omit [-1.  0. -1.  0.  0.]
+other no nonempty trials
+2+2 trials groups marks missing_tracks 6 2 24 0
+exact 5 5 0 1 2 1
+group [0.5 0.9 0.  0.5 0.2 0.1]
+hits 23 22 14 12 17 16
+false_tracks 0 0 0 0 0 0
+min gain omit [-1.  0. -1.  0.  0.]
+reversal trials groups marks missing_tracks 45 2 200 0
+exact 41 34 3 0 12 4
+group [0.95238 0.86905 0.03571 0.      0.14286 0.04762]
+hits 190 178 103 64 142 116
+false_tracks 0 0 0 0 0 0
+min gain omit [-0.       0.83333  0.90476  0.61905  0.80952]
+third trials groups marks missing_tracks 3 1 20 1
+exact 0 0 0 0 0 0
+group [0. 0. 0. 0. 0. 0.]
+hits 12 11 4 6 10 8
+false_tracks 0 1 1 1 0 0
+third marks 7
+spectrum third assignments {'A': 2, 'B': 5}
+level third assignments {'A': 7}
+background third assignments {'A': 5, 'B': 2}
+repeat third assignments {'A': 2, 'B': 5}
+elapsed third assignments {'A': 2, 'B': 5}
+periodic third assignments {'A': 2, 'B': 5}
+first trials groups marks missing_tracks 17 2 53 10
+exact 16 15 4 2 10 2
+group [0.95833 0.91667 0.225   0.14167 0.59167 0.14167]
+hits 52 50 24 25 37 28
+false_tracks 0 1 7 9 3 9
+min gain omit [-0.       0.66667  0.8      0.33333  0.8    ]
+strict trials groups marks missing_tracks 47 1 170 20
+exact 45 33 4 1 22 4
+group [0.95745 0.70213 0.08511 0.02128 0.46809 0.08511]
+hits 167 142 80 80 122 98
+false_tracks 0 5 19 20 5 19
+strict one trials groups marks missing_tracks 20 1 46 20
+exact 20 15 1 0 15 1
+group [1.   0.75 0.05 0.   0.75 0.05]
+hits 46 36 14 20 39 20
+false_tracks 0 5 19 20 5 19
+sw140 trials groups marks missing_tracks 107 1 454 32
+exact 96 79 9 2 38 11
+group [0.8972  0.73832 0.08411 0.01869 0.35514 0.1028 ]
+hits 433 397 222 207 308 256
+false_tracks 0 6 27 32 10 26
+sw143 trials groups marks missing_tracks 20 1 46 12
+exact 19 19 7 4 9 7
+group [0.95 0.95 0.35 0.2  0.45 0.35]
+hits 45 45 27 22 31 27
+false_tracks 0 1 5 10 5 6

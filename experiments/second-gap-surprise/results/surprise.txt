@@ -1,0 +1,136 @@
+S19A
+106a series 105 marks 710 segments 8 nonfocal 55 {'bad_prefix': 1, 'no_A_history': 10, 'scored': 5, 'B_active': 7, 'missing_or_late': 5, 'repeat_B': 5, 'no_recent_B': 22}
+114b series 50 marks 252 segments 6 nonfocal 22 {'no_A_history': 3, 'scored': 4, 'B_active': 8, 'missing_or_late': 1, 'repeat_B': 1, 'no_recent_B': 5}
+119a series 95 marks 479 segments 8 nonfocal 36 {'no_A_history': 6, 'B_active': 5, 'scored': 3, 'repeat_B': 2, 'missing_or_late': 1, 'no_recent_B': 18, 'early': 1}
+061b series 1270 marks 7160 segments 21 nonfocal 863 {'no_A_history': 30, 'B_active': 187, 'scored': 90, 'repeat_B': 62, 'early': 10, 'missing_or_late': 36, 'no_recent_B': 395, 'bad_prefix': 10, 'collision': 41, 'echo': 2}
+078a series 182 marks 1060 segments 8 nonfocal 112 {'no_A_history': 17, 'no_recent_B': 35, 'collision': 8, 'B_active': 23, 'scored': 13, 'repeat_B': 10, 'missing_or_late': 6}
+085a series 427 marks 2429 segments 27 nonfocal 228 {'no_A_history': 24, 'B_active': 74, 'missing_or_late': 12, 'no_recent_B': 77, 'scored': 23, 'repeat_B': 12, 'collision': 4, 'bad_prefix': 1, 'early': 1}
+090a series 333 marks 1840 segments 23 nonfocal 191 {'collision': 12, 'no_A_history': 28, 'B_active': 40, 'missing_or_late': 9, 'repeat_B': 5, 'no_recent_B': 88, 'scored': 7, 'early': 1, 'history_dispute': 1}
+091a series 119 marks 798 segments 13 nonfocal 63 {'no_A_history': 13, 'no_recent_B': 16, 'B_active': 6, 'scored': 19, 'missing_or_late': 1, 'collision': 4, 'early': 2, 'target_dispute': 1, 'history_dispute': 1}
+097a series 44 marks 236 segments 3 nonfocal 29 {'collision': 1, 'bad_prefix': 2, 'no_A_history': 3, 'scored': 4, 'B_active': 4, 'missing_or_late': 2, 'repeat_B': 1, 'no_recent_B': 12}
+100b series 173 marks 973 segments 7 nonfocal 118 {'no_A_history': 11, 'no_recent_B': 65, 'collision': 9, 'scored': 7, 'B_active': 21, 'missing_or_late': 3, 'repeat_B': 2}
+103a series 134 marks 655 segments 14 nonfocal 87 {'no_A_history': 15, 'no_recent_B': 45, 'scored': 3, 'missing_or_late': 3, 'B_active': 17, 'collision': 2, 'bad_prefix': 1, 'repeat_B': 1}
+115b series 45 marks 226 segments 2 nonfocal 38 {'bad_prefix': 1, 'no_A_history': 4, 'no_recent_B': 26, 'scored': 3, 'B_active': 1, 'missing_or_late': 1, 'collision': 2}
+133a series 52 marks 266 segments 8 nonfocal 21 {'no_A_history': 4, 'collision': 3, 'B_active': 9, 'scored': 1, 'no_recent_B': 4}
+134a series 42 marks 269 segments 5 nonfocal 25 {'collision': 2, 'no_A_history': 6, 'B_active': 2, 'scored': 4, 'missing_or_late': 2, 'repeat_B': 2, 'no_recent_B': 7}
+all development slope 0.01907077634380243
+development n 145 segments 31
+tag n pace raw marginal conditional gain slope/log-sec-per-bit
+106a 5 0.517156 0.508555 0.438201 0.433338 0.004863 0.007861
+114b 4 0.162419 0.105493 0.098455 0.098517 -0.000062 0.018930
+119a 3 0.849262 0.505647 0.538912 0.540428 -0.001516 0.019951
+061b 90 0.929948 1.037375 1.006700 1.009976 -0.003276 -0.032540
+078a 13 0.959810 1.048196 1.071430 1.067453 0.003977 0.065712
+085a 23 1.113774 1.120634 1.093991 1.160107 -0.066116 0.065712
+090a 7 1.457426 1.224405 1.217997 1.219410 -0.001413 0.021202
+equal date MSE 0.855685 0.792901 0.780812 0.789890 gain % -1.1626
+equal date MAE s 1.213390 1.126256 1.131731 1.137454
+bits marginal conditional 1.838315 1.348606
+date deletions min/max -0.011401 0.000429 positive dates 2 / 7
+movable n 131 dates 7 aligned vs rotations 0.685246 0.692970
+lead>300ms 129 7 0.584913 0.530145 0.519305 0.526659
+concordant 143 7 0.875516 0.820648 0.807943 0.816865
+worst A B rows 1837 1839 bits, actual/marginal/full seconds 1.643856 4.881418 0.817329 0.706079
+best A B rows 1239 1240 bits, actual/marginal/full seconds 3.876226 0.139802 0.362829 0.322208
+development refit without 061b n 55 segments 21
+tag n pace raw marginal conditional gain slope/log-sec-per-bit
+106a 5 0.480060 0.414626 0.398139 0.444851 -0.046712 -0.064564
+114b 4 0.045037 0.179813 0.171926 0.174336 -0.002410 -0.035395
+119a 3 0.597487 0.468064 0.488294 0.484022 0.004272 -0.027056
+078a 13 1.619828 1.859145 1.926353 1.940659 -0.014306 0.030216
+085a 23 1.863006 2.057232 2.166487 2.244477 -0.077989 0.030216
+090a 7 1.710748 1.834614 1.834286 1.832996 0.001291 -0.002619
+equal date MSE 1.052695 1.135582 1.164247 1.186890 gain % -1.9448
+equal date MAE s 1.340861 1.414948 1.454845 1.483763
+bits marginal conditional 1.763601 1.288849
+date deletions min/max -0.028025 -0.011573 positive dates 2 / 6
+movable n 44 dates 6 aligned vs rotations 1.019344 1.013973
+lead>300ms 50 6 0.655027 0.698893 0.719095 0.736839
+concordant 53 6 1.086053 1.175341 1.202568 1.225193
+worst A B rows 1684 1685 bits, actual/marginal/full seconds 1.184425 3.099008 0.361036 0.305466
+best A B rows 1316 1317 bits, actual/marginal/full seconds 0.347923 0.219214 3.152608 3.098438
+later n 41 segments 18
+tag n pace raw marginal conditional gain slope/log-sec-per-bit
+091a 19 0.996556 0.990316 1.001410 1.004288 -0.002878 0.019071
+097a 4 0.432553 0.351510 0.381006 0.377471 0.003535 0.019071
+100b 7 0.525852 0.477704 0.443996 0.441397 0.002599 0.019071
+103a 3 0.667546 0.719798 0.732213 0.727491 0.004721 0.019071
+115b 3 0.268408 0.390139 0.376349 0.382337 -0.005988 0.019071
+133a 1 2.428927 1.890324 1.830722 1.834832 -0.004110 0.018930
+134a 4 0.673799 0.874592 0.853057 0.856349 -0.003291 0.019071
+equal date MSE 0.856234 0.813483 0.802679 0.803452 gain % -0.0963
+equal date MAE s 1.179814 1.068439 1.048218 1.049905
+bits marginal conditional 1.486985 1.145383
+date deletions min/max -0.001689 0.000096 positive dates 3 / 7
+movable n 33 dates 5 aligned vs rotations 0.631254 0.636774
+lead>300ms 35 7 0.716900 0.634563 0.619015 0.619950
+concordant 37 5 0.579434 0.616852 0.611163 0.612368
+worst A B rows 2641 2642 bits, actual/marginal/full seconds 3.321928 0.110557 1.566819 1.576379
+best A B rows 2633 2634 bits, actual/marginal/full seconds 0.584963 0.293027 1.116136 1.112018
+later refit without 061b n 41 segments 18
+tag n pace raw marginal conditional gain slope/log-sec-per-bit
+091a 19 1.198360 1.203898 1.265405 1.264446 0.000959 -0.032540
+097a 4 0.576268 0.464753 0.536046 0.544183 -0.008137 -0.032540
+100b 7 0.589443 0.458557 0.488730 0.499991 -0.011261 -0.032540
+103a 3 0.791817 0.947764 0.988029 1.001519 -0.013490 -0.032540
+115b 3 0.304120 0.482939 0.421633 0.413061 0.008572 -0.032540
+133a 1 1.375385 1.626782 1.388900 1.386086 0.002814 -0.035395
+134a 4 1.126579 1.447716 1.386086 1.379970 0.006116 -0.032540
+equal date MSE 0.851710 0.947487 0.924976 0.927037 gain % -0.2228
+equal date MAE s 1.162012 1.148132 1.113947 1.109730
+bits marginal conditional 1.486985 1.145383
+date deletions min/max -0.003833 -0.000156 positive dates 4 / 7
+movable n 33 dates 5 aligned vs rotations 0.835148 0.829399
+lead>300ms 35 7 0.634780 0.713659 0.666706 0.667823
+concordant 37 5 0.758954 0.811572 0.819580 0.820330
+worst A B rows 2633 2634 bits, actual/marginal/full seconds 0.584963 0.293027 1.576540 1.591479
+best A B rows 2650 2651 bits, actual/marginal/full seconds 4.392317 0.510033 1.369971 1.324132
+S01 overlapping annotations only, no 103a
+106a series 107 marks 717 segments 8 nonfocal 57 {'bad_prefix': 1, 'no_A_history': 10, 'scored': 6, 'repeat_B': 6, 'B_active': 7, 'missing_or_late': 5, 'no_recent_B': 22}
+114b series 50 marks 251 segments 6 nonfocal 22 {'no_A_history': 3, 'scored': 4, 'B_active': 8, 'missing_or_late': 1, 'repeat_B': 1, 'no_recent_B': 5}
+119a series 95 marks 479 segments 8 nonfocal 36 {'no_A_history': 6, 'B_active': 5, 'scored': 3, 'repeat_B': 2, 'missing_or_late': 1, 'no_recent_B': 18, 'early': 1}
+061b series 1284 marks 7164 segments 23 nonfocal 871 {'no_A_history': 36, 'B_active': 187, 'scored': 88, 'repeat_B': 62, 'early': 10, 'missing_or_late': 36, 'no_recent_B': 401, 'bad_prefix': 7, 'collision': 42, 'echo': 2}
+078a series 185 marks 1058 segments 8 nonfocal 114 {'no_A_history': 17, 'no_recent_B': 35, 'collision': 10, 'B_active': 23, 'scored': 13, 'repeat_B': 10, 'missing_or_late': 6}
+085a series 436 marks 2449 segments 27 nonfocal 233 {'no_A_history': 24, 'B_active': 75, 'missing_or_late': 12, 'no_recent_B': 77, 'scored': 22, 'repeat_B': 12, 'collision': 4, 'bad_prefix': 5, 'early': 2}
+090a series 334 marks 1838 segments 23 nonfocal 192 {'collision': 12, 'no_A_history': 28, 'B_active': 40, 'missing_or_late': 9, 'repeat_B': 5, 'no_recent_B': 88, 'scored': 7, 'early': 1, 'bad_prefix': 1, 'history_dispute': 1}
+091a series 119 marks 798 segments 13 nonfocal 63 {'no_A_history': 13, 'no_recent_B': 16, 'B_active': 6, 'scored': 19, 'missing_or_late': 1, 'collision': 4, 'early': 2, 'target_dispute': 1, 'history_dispute': 1}
+097a series 44 marks 238 segments 3 nonfocal 29 {'collision': 1, 'no_A_history': 3, 'scored': 4, 'B_active': 5, 'missing_or_late': 2, 'repeat_B': 1, 'no_recent_B': 13}
+100b series 173 marks 973 segments 5 nonfocal 118 {'no_A_history': 9, 'no_recent_B': 66, 'collision': 9, 'scored': 8, 'B_active': 21, 'missing_or_late': 3, 'repeat_B': 2}
+115b series 45 marks 229 segments 2 nonfocal 38 {'no_A_history': 4, 'no_recent_B': 26, 'scored': 3, 'B_active': 2, 'missing_or_late': 1, 'collision': 2}
+133a series 52 marks 266 segments 8 nonfocal 21 {'no_A_history': 4, 'collision': 3, 'B_active': 9, 'scored': 1, 'no_recent_B': 4}
+134a series 42 marks 269 segments 5 nonfocal 25 {'collision': 2, 'no_A_history': 6, 'B_active': 2, 'scored': 4, 'missing_or_late': 2, 'repeat_B': 2, 'no_recent_B': 7}
+S01 development n 143 segments 33
+tag n pace raw marginal conditional gain slope/log-sec-per-bit
+106a 6 0.398818 0.410713 0.378957 0.340077 0.038880 0.060738
+114b 4 0.131078 0.090448 0.088194 0.087427 0.000767 0.076232
+119a 3 0.837536 0.515927 0.539800 0.548149 -0.008349 0.078128
+061b 88 0.876870 1.018475 0.998396 1.004973 -0.006577 -0.028243
+078a 13 0.930701 1.015979 1.033495 1.013590 0.019905 0.133609
+085a 22 1.136758 1.091554 1.076009 1.222660 -0.146651 0.133609
+090a 7 1.419177 1.209699 1.206498 1.215066 -0.008568 0.080620
+equal date MSE 0.818705 0.764685 0.760193 0.775992 gain % -2.0783
+equal date MAE s 1.179880 1.117457 1.126752 1.130254
+bits marginal conditional 1.791629 1.309586
+date deletions min/max -0.024912 0.006010 positive dates 3 / 7
+movable n 129 dates 7 aligned vs rotations 0.665202 0.702119
+lead>300ms 128 7 0.556644 0.503708 0.499907 0.512536
+concordant 135 7 0.852737 0.802603 0.797475 0.812070
+worst A B rows 1867 1869 bits, actual/marginal/full seconds 1.643856 4.881418 0.754235 0.565770
+best A B rows 1318 1320 bits, actual/marginal/full seconds 4.000000 4.745225 1.141873 1.269035
+S01 later n 39 segments 15
+tag n pace raw marginal conditional gain slope/log-sec-per-bit
+091a 19 0.950390 0.948713 0.951912 0.967058 -0.015146 0.076814
+097a 4 0.450683 0.366043 0.378714 0.373217 0.005497 0.076814
+100b 8 0.492046 0.498208 0.484025 0.455910 0.028115 0.076814
+115b 3 0.292578 0.420826 0.415945 0.438469 -0.022525 0.076814
+133a 1 2.423913 1.972627 1.941503 1.939064 0.002438 0.076232
+134a 4 0.616462 0.804576 0.789924 0.804738 -0.014814 0.076814
+equal date MSE 0.871012 0.835165 0.827004 0.829743 gain % -0.3312
+equal date MAE s 1.237932 1.168380 1.162353 1.169755
+bits marginal conditional 1.691557 1.366474
+date deletions min/max -0.008910 0.001218 positive dates 3 / 6
+movable n 35 dates 5 aligned vs rotations 0.612268 0.638541
+lead>300ms 34 6 0.760628 0.723326 0.714717 0.715846
+concordant 38 5 0.560432 0.607673 0.604104 0.607878
+worst A B rows 2677 2678 bits, actual/marginal/full seconds 3.321928 0.110557 1.433778 1.463756
+best A B rows 3117 3118 bits, actual/marginal/full seconds 6.451211 2.841875 1.593471 1.740189

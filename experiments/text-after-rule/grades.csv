@@ -1,0 +1,85 @@
+rank,name,published,reader
+1,linked five-click calls on 19 March / 31 March / 1 April,6 / 72 / 45,6 / 72 / 45
+1,scored cases on the three dates,4 / 50 / 27,4 / 50 / 27
+1,slow calls among the scored,3 / 21 / 13,3 / 21 / 13
+1,error of the history forecast (equal dates),0.07631,0.0763143
+1,error with the cue (equal dates),0.07948,0.07948
+1,error of B alone (equal dates),0.08499,0.0849877
+1,grade,,A
+2,windows / tags / dates (without sw15_090c),711 / 17 / 13,314 / 9 / 8
+2,slope of the turning on the speed (without sw15_090c),-0.20,-0.438445
+2,grade,,B
+3,complete primary pairs in S01 / groups,56 / 8,56 / 8
+3,error after entry: natural / with half correction (ms),8.816 / 10.837,8.81555 / 10.837
+3,error without entry: natural / with half correction (ms),10.612 / 14.193,10.6125 / 14.1929
+3,entry gain minus comparison gain (ms),1.559,1.55896
+3,grade,,A
+4,eligible rows / units / dates / mixable dates / movable rows,5467 / 10 / 86 / 9 / 1166,5467 / 10 / 86 / 9 / 1166
+4,Spearman rho over 45 pairs,-0.07041059,-0.0704106
+4,grade,,A
+5,kept calls S01 / S19A,3428 / 3485,3428 / 3485
+5,scored calls 0-5 s / 5-15 s / matched in S01,1963 / 2180 / 1715,1963 / 2180 / 1715
+5,scored calls 0-5 s / 5-15 s / matched in S19A,1920 / 2144 / 1665,1920 / 2144 / 1665
+5,steps 0-5 s / 5-15 s / matched in S01,0.05228 / 0.04216 / 0.00998,0.052283 / 0.0421635 / 0.00997706
+5,steps 0-5 s / 5-15 s / matched in S19A,0.04506 / 0.03503 / 0.01302,0.0450566 / 0.0350276 / 0.013018
+5,grade,,C
+6,exact names issued / correct with 5560 and 5561 paired,44 / 35,44 / 35
+6,pair suggestions / correct,39 / 39,39 / 39
+6,masked issues after removing the true output group,1,1
+6,outsider issues 2005 / each 2007 channel,0 / 5,0 / 5
+6,mean masked rate of the two-partner controls (percent),37.19,37.1945
+6,grade,,A
+7,starts on the chosen tags / forecasts / scored,3083 / 1183 / 1181,3083 / 1183 / 1181
+7,error of repeat B / older A / order hidden / latest A,0.134345 / 0.185061 / 0.182213 / 0.181965,0.134345 / 0.185061 / 0.182213 / 0.181965
+7,primary gain (order hidden minus latest),0.000248,0.00024799
+7,near pairs of the main audit,2924,2924
+7,both published contrasts,0.047811 / 0.052283,0.0478112 / 0.052283
+7,all marks with same role: contribution,0.024255,0.0242555
+7,grade,,A
+8,eligible openings / tags / dates / groups,1225 / 19 / 12 / 10,1225 / 19 / 12 / 10
+8,double fits at 15 m / at 5 m,25 / 7,25 / 7
+8,first-gap fits at 15 m / at 5 m,58 / 37,58 / 37
+8,equal-group gain at 15 m / at 5 m (points),1.18 / 0.12,1.17918 / 0.116362
+8,grade,,A
+9,joint stretches / near dates,86 / 9,100 / 9
+9,seconds with both silent,3711,4480
+9,seconds expected,3258,not given
+9,ratio (mean over dates),1.09,1.10461
+9,grade,,B
+10,parent intervals / events,1002 / 959,1002 / 959
+10,primary events / candidate places,860 / 98058,860 / 98058
+10,gain of the cue over H,0.045877,0.0458767
+10,gain of the cue after the fuller state,0.045874,0.0458745
+10,disagreements / won by the cue,43 / 30,43 / 30
+10,grade,,A
+11,cases development / later,145 / 41,145 / 41
+11,errors development: pace / marginal / full,0.855685 / 0.780812 / 0.789890,0.855783 / 0.804103 / 0.813138
+11,errors later: pace / marginal / full,0.856234 / 0.802679 / 0.803452,0.881018 / 0.832249 / 0.832825
+11,grade,,B
+14,first question: targets / dates,298 / 13,298 / 13
+14,first question: error last / median / hard / smooth,0.04388 / 0.08401 / 0.04480 / 0.04388,0.0438825 / 0.0840065 / 0.0447966 / 0.0438818
+14,second question: targets / dates,222 / 12,222 / 12
+14,second question: error with 1 / 2 / 3 / 4 / 5 calls,0.03515 / 0.03889 / 0.04412 / 0.04790 / 0.05378,0.0351522 / 0.0388908 / 0.0441184 / 0.0478963 / 0.0537752
+14,third question: targets / jumps,279 / 7,279 / 7
+14,third question: loss prevalence / baseline / with the ending,0.01818 / 0.01842 / 0.01852,0.0181804 / 0.0184214 / 0.0185222
+14,grade,,A
+15,kept codas,3527,3527
+15,ALL: codas / near pairs,2347 / 7346,2347 / 7346
+15,OVERLAP: codas / near pairs,2175 / 6652,2175 / 6652
+15,SIZE: codas / near pairs,236 / 506,241 / not given
+15,step ALL / OVERLAP / SIZE,0.040 / 0.053 / 0.066,0.0397542 / 0.0525072 / 0.0625023
+15,grade,,B
+16,voices / steps / pairs,245 / 2971 / 3164,245 / 2971 / 3164
+16,correlation over all pairs,-0.023,-0.0494007
+16,joint changes / share at the same kind (percent),414 / 16.9,447 / 15.66
+16,grade,,B
+17,external marks of A / usable queries,294 / 103,294 / 104
+17,any start / same count / full match among the usable,103 / 102 / 83,104 / not given / 83
+17,comparisons / contributing queries / groups,230 / 80 / 14,231 / 81 / not given
+17,primary contrast (points),-8.14,-8.27533
+17,grade,,B
+20,cases on the four near dates,823,824
+20,score toward the buzz (m),1.26,1.36254
+20,score of the minute before (m),-0.63,-0.883355
+20,score by date 2003 / 2018 / 2019 / 2021 (m),1.90 / 3.00 / 0.20 / -2.83,2.0033 / 2.90867 / 0.34273 / -3.11195
+20,grade,,B

@@ -1,0 +1,16 @@
+family, calf, mother of the plan | clusters shared with grown whales | suckling links shared with grown whales
+  A 55861 5586 genes | 5586 23, 5714 22, 5712 10 | 5586 13, 5714 5
+  A 57232 5723 genes | 5723 17, 5720 7, 5719 6 | 5723 9, 5720 1, 6196 1
+  A 57123 5712 genes | 5714 41, 5712 22, 5586 19 | 5714 16, 5586 9, 5712 9
+  J 59871 5987 number only | 5987 26, 5978 18, 5981 17 | 5987 8, 5981 6, 5978 1
+  J 59791 5979 genes | 5979 17, 5987 10, 5981 7 | 5979 12, 5987 7, 5981 3
+  N 57391 5739 number only | 5739 15, 5121 6, 5877 2 | 5739 7
+  R 57321 5732 number only | 5732 10, 5731 2, 5729 1 | 5732 4, 5731 1
+  R 57332 5733 genes | 5733 13, 5730 1, 5731 1 | 5733 12, 5730 1, 5731 1
+  T 56981 5698 number only | 5698 23, 5699 20, 5585 8 | 5699 9, 5698 8
+  F 6068 5561 published | 5561 73, 5722 34, 5727 21 | 5561 27, 5722 2
+  F 6070 5560 published | 5560 70, 5722 27, 5727 25 | 5560 19
+the main row with some births left out
+  mothers known by genes only: +0.184 (-0.056 to +0.425) NOT AS IN F, 5 births, 3 families
+  without 56981: +0.086 (-0.004 to +0.175) NOT AS IN F, 8 births, 4 families
+  calves called less than a year old only: +0.161 (-0.605 to +0.928) UNDECIDED, 3 births, 2 families

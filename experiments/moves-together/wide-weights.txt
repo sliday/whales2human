@@ -1,0 +1,30 @@
+Off the coast, 2017-2018 and 2019-2020
+  0.1 to 12 h  root n             same station +0.31 (+0.22 to +0.43)   another +0.02 (-0.07 to +0.12)   difference +0.28 (+0.18 to +0.42)   278304 and 20367 pairs
+  0.1 to 12 h  every pair alike   same station +0.13 (+0.08 to +0.27)   another +0.07 (-0.01 to +0.16)   difference +0.05 (-0.02 to +0.21)   278304 and 20367 pairs
+  0.1 to 12 h  every block alike  same station +0.67 (+0.51 to +0.85)   another -0.07 (-0.24 to +0.14)   difference +0.74 (+0.48 to +1.00)   278304 and 20367 pairs
+  0.1 to 1 h  root n             same station +0.42 (+0.33 to +0.54)   another +0.00 (-0.22 to +0.17)   difference +0.42 (+0.22 to +0.68)   27139 and 1678 pairs
+  0.1 to 1 h  every pair alike   same station +0.25 (+0.19 to +0.38)   another +0.20 (-0.11 to +0.33)   difference +0.05 (-0.10 to +0.40)   27139 and 1678 pairs
+  0.1 to 1 h  every block alike  same station +0.70 (+0.54 to +0.89)   another -0.15 (-0.37 to +0.07)   difference +0.86 (+0.57 to +1.15)   27139 and 1678 pairs
+  1 to 3 h  root n             same station +0.37 (+0.27 to +0.49)   another +0.08 (-0.08 to +0.21)   difference +0.29 (+0.13 to +0.48)   66659 and 3042 pairs
+  1 to 3 h  every pair alike   same station +0.21 (+0.14 to +0.34)   another +0.22 (-0.02 to +0.33)   difference -0.02 (-0.16 to +0.28)   66659 and 3042 pairs
+  1 to 3 h  every block alike  same station +0.74 (+0.53 to +0.97)   another -0.01 (-0.18 to +0.17)   difference +0.75 (+0.47 to +1.04)   66659 and 3042 pairs
+  3 to 12 h  root n             same station +0.21 (+0.13 to +0.34)   another +0.01 (-0.09 to +0.11)   difference +0.20 (+0.11 to +0.34)   184506 and 15647 pairs
+  3 to 12 h  every pair alike   same station +0.08 (+0.03 to +0.21)   another +0.03 (-0.02 to +0.13)   difference +0.05 (-0.02 to +0.17)   184506 and 15647 pairs
+  3 to 12 h  every block alike  same station +0.50 (+0.31 to +0.73)   another -0.06 (-0.25 to +0.15)   difference +0.56 (+0.29 to +0.84)   184506 and 15647 pairs
+Off the coast, 2018-2019
+  0.1 to 12 h  root n             same station +0.28 (+0.17 to +0.42)   another -0.19 (-0.53 to +0.15)   difference +0.47 (+0.11 to +0.85)   98043 and 1071 pairs
+  0.1 to 12 h  every pair alike   same station +0.15 (+0.06 to +0.27)   another -0.25 (-0.50 to +0.06)   difference +0.40 (+0.07 to +0.69)   98043 and 1071 pairs
+  0.1 to 12 h  every block alike  same station +0.99 (+0.63 to +1.42)   another -0.09 (-0.63 to +0.41)   difference +1.08 (+0.48 to +1.76)   98043 and 1071 pairs
+  0.1 to 1 h  root n             same station +0.37 (+0.25 to +0.53)   another -0.04 (-0.48 to +0.64)   difference +0.41 (-0.28 to +0.88)   12252 and 146 pairs
+  0.1 to 1 h  every pair alike   same station +0.20 (+0.10 to +0.34)   another -0.12 (-0.45 to +0.45)   difference +0.32 (-0.27 to +0.67)   12252 and 146 pairs
+  0.1 to 1 h  every block alike  same station +0.94 (+0.59 to +1.35)   another +0.07 (-0.57 to +0.95)   difference +0.87 (-0.09 to +1.67)   12252 and 146 pairs
+  1 to 3 h  root n             same station +0.31 (+0.19 to +0.47)   another -0.24 (-1.10 to +0.70)   difference +0.55 (-0.40 to +1.44)   29351 and 223 pairs
+  1 to 3 h  every pair alike   same station +0.18 (+0.08 to +0.32)   another -0.32 (-0.68 to +0.69)   difference +0.50 (-0.51 to +0.89)   29351 and 223 pairs
+  1 to 3 h  every block alike  same station +0.89 (+0.47 to +1.42)   another -0.22 (-1.95 to +1.12)   difference +1.12 (-0.30 to +2.93)   29351 and 223 pairs
+  3 to 12 h  root n             same station +0.19 (+0.08 to +0.32)   another -0.21 (-0.56 to +0.14)   difference +0.39 (+0.03 to +0.77)   56440 and 702 pairs
+  3 to 12 h  every pair alike   same station +0.12 (+0.03 to +0.24)   another -0.25 (-0.61 to +0.03)   difference +0.38 (+0.07 to +0.76)   56440 and 702 pairs
+  3 to 12 h  every block alike  same station +0.54 (+0.20 to +1.01)   another +0.02 (-0.44 to +0.55)   difference +0.52 (-0.07 to +1.14)   56440 and 702 pairs
+Inside the Gulf of Maine, one recording against another station
+  root n             one recording +0.41 (+0.21 to +0.63)   same station +0.26 (+0.16 to +0.40)   another +0.03 (-0.03 to +0.10)   one recording less another +0.38 (+0.18 to +0.58)   same less another +0.23 (+0.12 to +0.36)
+  every pair alike   one recording +0.42 (+0.14 to +0.77)   same station +0.23 (+0.08 to +0.51)   another +0.06 (-0.01 to +0.12)   one recording less another +0.37 (+0.10 to +0.68)   same less another +0.18 (+0.03 to +0.42)
+  every block alike  one recording +0.45 (+0.24 to +0.68)   same station +0.42 (+0.28 to +0.58)   another +0.04 (-0.08 to +0.16)   one recording less another +0.41 (+0.17 to +0.66)   same less another +0.38 (+0.20 to +0.58)

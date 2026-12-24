@@ -1,0 +1,13 @@
+1. shared course
+  sw15_078a sw15_078b FORK    NALGENE    96 minutes  score -0.163   within dives +0.086
+  sw15_078a sw15_078c FORK    TWEAK     295 minutes  score +0.354   within dives +0.182
+  sw15_078b sw15_078c NALGENE TWEAK      90 minutes  score +0.419   within dives +0.114
+  sw15_090a sw15_090b PINCHY  FORK      269 minutes  score +0.635   within dives +0.017
+  sw15_091a sw15_091b TBB     SAM       247 minutes  score +0.495   within dives -0.081
+  sw15_100a sw15_100b LAIUS   SOPH       64 minutes  score +0.580   within dives -0.071
+  average of 4 dates +0.478 (dates resampled +0.298 to +0.607). Strangers +0.088, 95% below +0.338, p 0.0017. Needed +0.338
+  strangers at the same time after tagging +0.065, 55 pairs
+3. course changes within dives -0.002. Strangers -0.001, 95% below +0.104, p 0.5057
+2. next two minutes, partial correlation
+  given own last five minutes: +0.147 on 881 forecasts. Strangers +0.031, 95% below +0.101, p 0.003
+  given also own older course: +0.109 on 881 forecasts. Strangers +0.008, 95% below +0.061, p 0.000

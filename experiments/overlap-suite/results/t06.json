@@ -1,0 +1,32 @@
+{
+  "task_id": "T06",
+  "verdict": "INCONCLUSIVE (underpowered)",
+  "support_ok": false,
+  "n_dev": 427,
+  "n_cue1": 22,
+  "n_cue0": 405,
+  "mixed_dates": 2,
+  "dev_base": 0.38522,
+  "dev_cue": 0.388628,
+  "dev_gain": -0.003408,
+  "dev_rel_pct": -0.885,
+  "full_beta": -0.006024,
+  "sign_folds": "4/7",
+  "jk_min": -0.011613,
+  "jk_max": -0.001664,
+  "p_rot": 0.5215,
+  "placebo_gain": 0.006624,
+  "placebo_beta": -0.348809,
+  "later_n": 93,
+  "later_c1": 4,
+  "later_mixed": 1,
+  "later_gain": 0.000228,
+  "gates": {
+    "g1": false,
+    "g2": false,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": true
+  }
+}

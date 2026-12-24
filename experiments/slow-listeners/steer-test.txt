@@ -1,0 +1,10 @@
+2022, 2024
+  same recording as the slow clicks            +0.00  95% [-0.13, +0.13]  356 cases, 47 weeks
+  whales of other days                         -0.01  95% of draws -0.13 to +0.12, two-sided p 0.8901
+    -> NO STRONG STEERING
+Without a vote
+  clear bouts only                             +0.18  95% [-0.05, +0.39]  82 cases, 31 weeks
+  15 to 45 minutes before                      +0.11  95% [+0.01, +0.21]  541 cases, 47 weeks
+  15 to 45 minutes after                       +0.04  95% [-0.11, +0.17]  551 cases, 50 weeks
+  1 to 3 hours before                          +0.03  95% [-0.06, +0.12]  1251 cases, 47 weeks
+  1 to 3 hours after                           -0.05  95% [-0.14, +0.06]  1393 cases, 49 weeks

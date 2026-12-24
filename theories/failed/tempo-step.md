@@ -136,3 +136,7 @@ A stronger test would mark the decision prospectively on new
 dated paths, predict only a turn starting later and compare
 an adjacent buzz with an older one. Until then we would use
 current motion before adding the change in tempo.
+
+A [follow-up in #2395](ramp-direction.md) compared current ramp fraction
+with prior ramp, cadence and motion. The planned forecast failed in
+separate DSWP and CETI fits.

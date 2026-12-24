@@ -1,0 +1,7 @@
+day permutations 4608 evaluated 4608
+raw_both observed 0.24295296086611426 expected 0.1946930633904409 inclusive tail 322 4608
+center_both observed 0.14388971156231936 expected 0.13105555538038546 inclusive tail 821 4608
+gain observed -0.0990632493037949 expected -0.06363750801005544 inclusive tail 4159 4608
+funnel [('few_returns', 53), ('small_gallery', 176), ('supported', 13)]
+diagnostic 12 {'raw_both': 0.0, 'raw_wrong': 16.0, 'raw_outside': 13.0, 'center_both': 1.0, 'center_wrong': 15.0, 'center_outside': 12.0, 'gain': 1.0}
+diagnostic 6 {'raw_both': 0.0, 'raw_wrong': 9.0, 'raw_outside': 7.0, 'center_both': 0.0, 'center_wrong': 9.0, 'center_outside': 7.0, 'gain': 0.0}

@@ -1,0 +1,850 @@
+program,arguments,records,both,page,note
+experiments/acceleration.py,$D --events,same,differs,experiments/README.md:3658,
+experiments/after-tagging/after_tagging.py,$D/S06,differs,differs,experiments/README.md:41933,
+experiments/after-tagging/after_tagging.py,$D/S06 --plan,differs,differs,experiments/README.md:41933,
+experiments/after-tagging/checks.py,$D/S06,differs,differs,experiments/README.md:41933,
+experiments/after-tagging/recount.py,$D/S06,differs,differs,experiments/README.md:41933,
+experiments/age_spectrum.py,$D,no record read,no record read,experiments/age-spectrum.md:98,
+experiments/alignment.py,$D --details,same,differs,experiments/README.md:3614,
+experiments/alignment.py,$D --details --audit,same,differs,experiments/README.md:3614,
+experiments/alignment.py,$D --details --stress,same,same,experiments/README.md:3614,
+experiments/april_marks.py,$D,input missing,input missing,experiments/README.md:12228,FileNotFoundError: [Errno 2] No such file or directory: '$D/S2B/codamd.csv'
+experiments/april_training.py,$D --rows,same,differs,experiments/README.md:19862,
+experiments/arrival_bank.py,$D,input missing,input missing,experiments/README.md:26089,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1414.wav'
+experiments/arrival_bank_check.py,$D $O/results,error,error,experiments/README.md:26089,AssertionError
+experiments/atwood-cadence/check.py,$D $O/out,same,differs,theories/failed/atwood-cadence.md:48,
+experiments/atwood-cadence/run.py,$D,same,differs,theories/failed/atwood-cadence.md:48,
+experiments/audio_ipi_bound_t297.py,--code experiments --data $D --model $O/error-model.json,input missing,input missing,experiments/README.md:23237,FileNotFoundError: [Errno 2] No such file or directory: '$O/error-model.json'
+experiments/axial_audit.py,$D/clall.txt $D/retag.csv $D/S06,differs,differs,experiments/README.md:32091,
+experiments/axis_order.py,$D,same,same,experiments/README.md:34533,
+experiments/azores-beat/check.py,$D $O/S-AZORES-ECHO,error after reading a record,error after reading a record,experiments/README.md:122,FileNotFoundError: [Errno 2] No such file or directory: '$O/S-AZORES-ECHO/sw17_196a_data.mat'
+experiments/azores-beat/extra.py,$D,input missing,input missing,experiments/README.md:122,FileNotFoundError: [Errno 2] No such file or directory: '$D/sw17_196a_data.mat'
+experiments/azores-beat/run.py,$D $O/S-AZORES-ECHO,error after reading a record,error after reading a record,experiments/README.md:122,FileNotFoundError: [Errno 2] No such file or directory: '$O/S-AZORES-ECHO/sw17_196a_data.mat'
+experiments/beat_never_met.py,,no record read,no record read,experiments/README.md:38302,
+experiments/beat_never_met.py,--check 12,no record read,no record read,experiments/README.md:38302,
+experiments/before-answer/check.py,$D $O/before-answer.txt,same,same,experiments/before-answer/README.md:12,
+experiments/before-answer/score.py,$D,same,differs,experiments/before-answer/README.md:12,
+experiments/before-joining/check.py,$D $O/state.txt,same,stops on the cut records,experiments/README.md:12496,AssertionError
+experiments/before-joining/score.py,$D --detail,same,stops on the cut records,experiments/README.md:12496,AssertionError
+experiments/before-speaking/check.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/before-speaking/README.md:8,
+experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --planted,differs,differs,experiments/before-speaking/README.md:8,
+experiments/before-speaking/score.py,$D/retagged/codas.csv $D/S06 --real,differs,differs,experiments/before-speaking/README.md:8,
+experiments/before_final.py,$D --audit $O/decisions.jsonl,input missing,input missing,experiments/README.md:39727,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.flac'
+experiments/before_final_audio.py,$D $O/decisions.jsonl,input missing,input missing,experiments/README.md:39727,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1204.wav'
+experiments/before_final_check.py,$D $O/decisions.jsonl,error after reading a record,error after reading a record,experiments/README.md:39727,"KeyError: ('sw061b00-002', 2)"
+experiments/behaviour-labels/build.py,$D/S06 $O/bouts.csv,stops on the cut records,stops on the cut records,experiments/README.md:41948,IndexError: index 31920 is out of bounds for axis 0 with size 30598
+experiments/behaviour-labels/labels.py,$D/S06 --at sw15_091a 9000,same,same,experiments/README.md:41948,
+experiments/behaviour-labels/labels.py,$D/S06 --seconds $O/seconds,error after reading a record,error after reading a record,experiments/README.md:41948,FileNotFoundError: [Errno 2] No such file or directory: '$O/seconds/sw14_106a.csv'
+experiments/behaviour-labels/lookahead.py,$D/S06,same,same,experiments/README.md:41948,
+experiments/behaviour-labels/lookahead.py,--sum $O/cuts.txt,same,same,experiments/README.md:41948,
+experiments/bend.py,$D,same,differs,experiments/click-bend/README.md:51,
+experiments/bend.py,$D --transfer --events,same,differs,experiments/README.md:3162,
+experiments/breath-ahead/check.py,$D/CUE/clall.txt $D/S06_OLD $D/S06_NEW,differs,differs,experiments/breath-ahead/README.md:8,
+experiments/buzz_arrival.py,$D,input missing,input missing,experiments/README.md:18012,FileNotFoundError: [Errno 2] No such file or directory: '$D/calves.pdf'
+experiments/calf_ascent.py,$O/calf.pdf --tags $D,input missing,input missing,experiments/README.md:11217,FileNotFoundError: [Errno 2] No such file or directory: '$O/calf.pdf'
+experiments/calf_ascent_check.py,$D,input missing,input missing,experiments/README.md:11217,FileNotFoundError: [Errno 2] No such file or directory: '$D/calf.pdf'
+experiments/calf_bank.py,$D,input missing,input missing,experiments/README.md:42813,FileNotFoundError: [Errno 2] No such file or directory: '$D/calves.pdf'
+experiments/calf_bank_check.py,$D,input missing,input missing,experiments/README.md:42813,FileNotFoundError: [Errno 2] No such file or directory: '$D/calves.pdf'
+experiments/calf_check.py,$O/ages.pdf $O/all.csv --later,error,error,experiments/README.md:11058,ValueError: Wrong audit groups
+experiments/calf_check.py,$O/ages.pdf $O/all.csv --later --sensors $D,input missing,input missing,experiments/README.md:11095,FileNotFoundError: [Errno 2] No such file or directory: '$O/all.csv'
+experiments/calf_check.py,$O/ages.pdf $O/r.csv,error,error,experiments/README.md:11058,ValueError: Wrong audit groups
+experiments/calf_contact.py,$O/T18.pdf --cases,input missing,input missing,experiments/README.md:11165,FileNotFoundError: [Errno 2] No such file or directory: '$O/T18.pdf'
+experiments/calf_contact.py,$O/T18.pdf --pressure $D/S06,input missing,input missing,experiments/README.md:11199,FileNotFoundError: [Errno 2] No such file or directory: '$O/T18.pdf'
+experiments/calf_contact.py,$O/T18.pdf --reference,input missing,input missing,experiments/README.md:11165,FileNotFoundError: [Errno 2] No such file or directory: '$O/T18.pdf'
+experiments/calf_path.py,$D,error after reading a record,error after reading a record,experiments/README.md:36055,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1204.wav'
+experiments/calf_path_check.py,$D,stops on the cut records,stops on the cut records,experiments/README.md:36055,statistics.StatisticsError: no median for empty data
+experiments/calf_posture.py,$D $O/stay.log,same,differs,experiments/README.md:6256,
+experiments/called_off_dives.py,$D,differs,differs,experiments/README.md:40666,
+experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --dev,differs,differs,experiments/README.md:44461,
+experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --held,differs,differs,experiments/README.md:44461,
+experiments/caller_dive.py,$D/S01/retag.csv $D/S06 experiments/w02-later.sha256 --held --no-exclusions,differs,differs,experiments/README.md:44461,
+experiments/caller_dive_inventory.py,$D/S01/retag.csv $D/S06,differs,differs,experiments/README.md:44461,
+experiments/caller_dive_recount.py,$D/S01/retag.csv $D/S06,same,differs,experiments/README.md:44461,
+experiments/caller_own_turn.py,--retag $D/S01/retag.csv --tags $D/S06 --dev,differs,differs,experiments/README.md:44418,
+experiments/caller_own_turn.py,--retag $D/S01/retag.csv --tags $D/S06 --held,differs,differs,experiments/README.md:44418,
+experiments/caller_own_turn_check.py,$D/S01/retag.csv $D/S06,differs,differs,experiments/README.md:44418,
+experiments/caller_own_turn_posthoc.py,--retag $D/S01/retag.csv --tags $D/S06,differs,differs,experiments/README.md:44433,
+experiments/caller_own_turn_review.py,--retag $D/S01/retag.csv --tags $D/S06,differs,differs,experiments/README.md:44445,
+experiments/calling-together/before.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43502,
+experiments/calling-together/before.py,$D/S06 $D/retag.csv --plan,same,same,experiments/README.md:43502,
+experiments/calling-together/calling_together.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43502,
+experiments/calling-together/calling_together.py,$D/S06 $D/retag.csv --plan,differs,differs,experiments/README.md:43502,
+experiments/calling-together/checks.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43502,
+experiments/calling-together/checks_2.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43502,
+experiments/calling-together/recount.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43502,
+experiments/calling_listener.py,$D --details $O/calling-listener.tsv,differs,differs,experiments/README.md:20815,
+experiments/calls-after-leaving/cover.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:41822,
+experiments/calls-after-leaving/supply.py,count $D/S06 $D/retag.csv tools/encounters.csv,differs,differs,experiments/README.md:41822,
+experiments/calls-after-leaving/supply.py,plant,no record read,no record read,experiments/README.md:41822,
+experiments/check_search_braking.py,$D $O/dev.txt $O/later.txt,differs,differs,experiments/README.md:42335,
+experiments/chorus_dive.py,$D/retagged/codas.csv $D/S06 --details,differs,differs,experiments/README.md:37045,
+experiments/chorus_views.py,$D/retag.csv $D/S06,stops on the cut records,stops on the cut records,experiments/README.md:37023,ValueError: Reconcile #474 primary counts
+experiments/chorus_views.py,$D/retag.csv $D/S06 --details --witness,stops on the cut records,stops on the cut records,theories/current/chorus-views.md:248,ValueError: Reconcile #474 primary counts
+experiments/chorus_views.py,$D/retag.csv $D/S06 --details --witness --review,stops on the cut records,stops on the cut records,theories/current/chorus-views.md:248,ValueError: Reconcile #474 primary counts
+experiments/chorus_views.py,$D/retag.csv $D/S06 --details --witness --review --wear $D/deployments.csv,stops on the cut records,stops on the cut records,experiments/README.md:37023,ValueError: Reconcile #474 primary counts
+experiments/clan_change.py,$D --all --details,same,differs,experiments/README.md:28067,
+experiments/clan_coverage.py,$D,no record read,no record read,experiments/README.md:28085,
+experiments/clan_depth.py,$D --details,error,error,experiments/README.md:11695,ValueError: Check input vachon.xlsx
+experiments/clan_depth.py,$D --transfer --details,error,error,experiments/README.md:11695,ValueError: Check input vachon.xlsx
+experiments/clan_depth_check.py,$D $O/dates.txt $O/transfer.txt,error,error,experiments/README.md:11695,ValueError: invalid literal for int() with base 10: '7.4075000000000002E-2'
+experiments/clan_pause.py,$D --all --details,same,differs,experiments/README.md:28000,
+experiments/clan_pause_check.py,$D $O/cases.txt --all,same,same,experiments/README.md:28000,
+experiments/clan_pause_check.py,$D $O/pairs.txt --all --changes,same,same,experiments/README.md:28067,
+experiments/click-edge/check.py,$D $D,input missing,input missing,experiments/README.md:30900,IsADirectoryError: [Errno 21] Is a directory: '$D'
+experiments/click-edge/score.py,$D --detail,same,stops on the cut records,experiments/README.md:30900,AssertionError
+experiments/click-stroke/aim.py,SW17 $D/CUE/clall.txt $D/S06_OLD $D/S06_NEW,input missing,input missing,experiments/click-stroke/README.md:8,FileNotFoundError: [Errno 2] No such file or directory: 'SW17/sw17_196a_data.mat'
+experiments/click-stroke/attack.py,$D/CUE/clall.txt $D/S06 bands,differs,differs,experiments/click-stroke/README.md:8,
+experiments/click-stroke/check.py,$D/CUE/clall.txt $D/S06,differs,differs,experiments/click-stroke/README.md:8,
+experiments/click-stroke/new.py,SW17 $D/CUE/clall.txt $D/S06_OLD $D/S06_NEW --real,input missing,input missing,experiments/click-stroke/README.md:8,FileNotFoundError: [Errno 2] No such file or directory: 'SW17/sw17_196a_data.mat'
+experiments/click-stroke/review.py,SW17 $D/CUE/clall.txt $D/S06_OLD $D/S06_NEW,input missing,input missing,experiments/click-stroke/README.md:8,FileNotFoundError: [Errno 2] No such file or directory: 'SW17/sw17_196a_data.mat'
+experiments/click-stroke/score.py,$D/CUE/clall.txt $D/S06 --real,differs,differs,experiments/click-stroke/README.md:8,
+experiments/click-stroke/slow.py,norway SW17,input missing,input missing,experiments/click-stroke/README.md:8,FileNotFoundError: [Errno 2] No such file or directory: 'SW17/sw17_196a_data.mat'
+experiments/click_clock.py,$D --missing,differs,differs,experiments/README.md:38634,
+experiments/click_clock.py,$D --score,differs,differs,experiments/README.md:38634,
+experiments/click_pressure.py,$D --details,differs,differs,experiments/README.md:16043,
+experiments/coarticulation_depth_audit.py,--inputs-root $D --boot-reps 1000 --seed 20261221 --json-out /tmp/t597_coarticulation.json,error after reading a record,error after reading a record,experiments/README.md:41525,PermissionError: [Errno 1] Operation not permitted: '/tmp/t597_coarticulation.json'
+experiments/coarticulation_depth_audit.py,--selftest,no record read,no record read,experiments/README.md:41525,
+experiments/coda-midpoint/pair.py,$D,differs,stops on the cut records,experiments/README.md:320,ValueError: unexpected incomplete rows
+experiments/coda-midpoint/pair.py,$D $D/S81A/Shane_Annotations.xlsx,differs,stops on the cut records,experiments/README.md:336,ValueError: unexpected incomplete rows
+experiments/coda-roll/recount.py,$D $D --audit,input missing,input missing,experiments/README.md:40581,IsADirectoryError: [Errno 21] Is a directory: '$D'
+experiments/coda_1134.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,differs,experiments/README.md:31034,
+experiments/coda_1134_check.py,$D/clall.txt $D/retag.csv $D/S06 --cases,same,same,experiments/README.md:31034,
+experiments/coda_1145.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,differs,experiments/README.md:35457,
+experiments/coda_1145_check.py,$D/clall.txt $D/retag.csv $D/S06 --cases,same,same,experiments/README.md:35457,
+experiments/coda_1146.py,$D/clall.txt $D/retag.csv $D/S06 --cases,differs,differs,experiments/README.md:35330,
+experiments/coda_1146_check.py,$D/clall.txt $D/retag.csv $D/S06 --cases,same,same,experiments/README.md:35330,
+experiments/coda_1189.py,$D/clall.txt $D/retag.csv $D/S06,differs,differs,experiments/README.md:35868,
+experiments/coda_1189.py,--summary,same,same,experiments/README.md:35868,
+experiments/coda_1219.py,$D/clall.txt $D/retag.csv $D/S06,differs,differs,experiments/README.md:34939,
+experiments/coda_1219.py,--summary,same,same,experiments/README.md:34939,
+experiments/coda_1235.py,--summary,same,same,experiments/README.md:34293,
+experiments/coda_1235.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06,differs,differs,experiments/README.md:34293,
+experiments/coda_1235.py,experiments/coda_1219.py $D/clall.txt $D/retag.csv $D/S06 --before,differs,differs,experiments/README.md:34311,
+experiments/coda_1381.py,$D/S06 experiments/inputs.sha256,error after reading a record,error after reading a record,experiments/README.md:33880,AssertionError
+experiments/coda_1381_check.py,$D/S06 experiments/inputs.sha256,error after reading a record,error after reading a record,experiments/README.md:33880,AssertionError
+experiments/coda_807.py,$D/retag.csv $D/S06,same,same,experiments/README.md:30913,
+experiments/coda_807_check.py,$D/retag.csv $D/S06,same,same,experiments/README.md:30913,
+experiments/coda_809.py,$D/retag.csv $D/S06,same,same,experiments/README.md:31005,
+experiments/coda_809_check.py,$D/retag.csv $D/S06,same,same,experiments/README.md:31005,
+experiments/coda_814.py,$D/retag.csv $D/S06,same,same,experiments/README.md:31125,
+experiments/coda_814_check.py,$D/retag.csv $D/S06,same,same,experiments/README.md:31125,
+experiments/cold-head/check.py,$D/S19A.csv $D/S06,differs,differs,experiments/cold-head/README.md:8,
+experiments/cold-head/flutter.py,$D/S19A.csv $D/S06,differs,differs,experiments/cold-head/README.md:8,
+experiments/cold-head/score.py,$D/S19A.csv $D/S06 --planted,differs,differs,experiments/cold-head/README.md:8,
+experiments/cold-head/score.py,$D/S19A.csv $D/S06 --real,differs,differs,experiments/cold-head/README.md:8,
+experiments/companion-wait/after_score.py,$D/S429C/clall.txt $D/S06,differs,differs,experiments/README.md:13641,
+experiments/companion-wait/surface_time.py,$D/S429C/clall.txt $D/S06,same,same,experiments/README.md:13641,
+experiments/companion-wait/surface_time.py,$D/S429C/clall.txt $D/S06 --score,same,differs,experiments/README.md:13641,
+experiments/companion_links.py,$D,same,differs,experiments/README.md:17139,
+experiments/companion_links.py,$D --extra,same,stops on the cut records,experiments/README.md:17139,ValueError: Check #513 prefix links
+experiments/company-below/departure.py,$D/clall.txt $D/S06,same,same,experiments/README.md:43233,
+experiments/compass-repair/repair.py,check $D/S06,differs,differs,experiments/README.md:15097,
+experiments/compass-repair/repair.py,placement $D/S06,differs,differs,experiments/README.md:15097,
+experiments/compass-repair/repair.py,turns $D/S06,differs,differs,experiments/README.md:15097,
+experiments/contact_duet.py,$D ../contact-output,no record read,no record read,experiments/README.md:15970,
+experiments/contact_longest.py,$D $D/DominicaCodas.csv ../contact-output,no record read,no record read,experiments/README.md:15970,
+experiments/contact_signals.py,$D $D/DominicaCodas.csv ../contact-output,differs,differs,experiments/README.md:15970,
+experiments/context.py,$D --details --transfer,input missing,input missing,experiments/README.md:12160,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/convergence.py,$D --details,same,differs,experiments/README.md:4252,
+experiments/corkscrew/check.py,$D/S06_OLD $D/S06_NEW,differs,differs,experiments/corkscrew/README.md:8,
+experiments/corkscrew/score.py,$D/S06_OLD $D/S06_NEW --real,differs,differs,experiments/corkscrew/README.md:8,
+experiments/corkscrew/share.py,$D/S06_OLD $D/S06_NEW,differs,differs,experiments/corkscrew/README.md:8,
+experiments/count-surprise/check.py,$D/S01/sperm-whale-dialogues.csv $D/S06,same,differs,experiments/README.md:168,
+experiments/count-surprise/score.py,$D/S01/sperm-whale-dialogues.csv $D/S06,differs,differs,experiments/README.md:168,
+experiments/count-surprise/transfer.py,$D/S01/sperm-whale-dialogues.csv $D/S06 $D/S19A.csv $D/S04,error after reading a record,error after reading a record,experiments/README.md:200,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/count-surprise/transfer_audio.py,$D/S01/sperm-whale-dialogues.csv $D/S06 $D/S04,same,same,experiments/README.md:200,
+experiments/count-surprise/transfer_check.py,$D/S01/sperm-whale-dialogues.csv $D/S06 $D/S19A.csv $D/S04,same,differs,experiments/README.md:200,
+experiments/count_rhythm.py,$D/DominicaCodas.csv $D/pacific_coda_data.csv $O/data_MedSpermWhales_RawCodas.csv --count --control,input missing,input missing,experiments/README.md:39890,FileNotFoundError: [Errno 2] No such file or directory: '$O/data_MedSpermWhales_RawCodas.csv'
+experiments/count_rhythm.py,$D/DominicaCodas.csv $D/pacific_coda_data.csv $O/data_MedSpermWhales_RawCodas.csv --score,input missing,input missing,experiments/README.md:39890,FileNotFoundError: [Errno 2] No such file or directory: '$O/data_MedSpermWhales_RawCodas.csv'
+experiments/count_rhythm_stress.py,$D/DominicaCodas.csv $D/pacific_coda_data.csv $O/data_MedSpermWhales_RawCodas.csv,input missing,input missing,experiments/README.md:39890,FileNotFoundError: [Errno 2] No such file or directory: '$O/data_MedSpermWhales_RawCodas.csv'
+experiments/covered/around.py,$D/retagged/codas.csv $D/S06,same,differs,experiments/covered/README.md:8,
+experiments/covered/check.py,$D/retagged/codas.csv $D/S06,same,same,experiments/covered/README.md:8,
+experiments/covered/missing.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/covered/README.md:8,
+experiments/covered/score.py,$D/retagged/codas.csv $D/S06,same,same,experiments/covered/README.md:8,
+experiments/crest.py,$D,differs,differs,experiments/README.md:21827,
+experiments/cumulative_turn.py,$D --events --transfer,same,differs,experiments/README.md:13343,
+experiments/deep_cadence.py,$D,differs,differs,experiments/README.md:5812,
+experiments/deep_rise.py,$D,differs,differs,experiments/README.md:14324,
+experiments/deep_rise_check.py,$D,differs,differs,experiments/README.md:14324,
+experiments/deferral/check.py,$D $D,input missing,input missing,experiments/deferral/README.md:103,FileNotFoundError: [Errno 2] No such file or directory: '$D/original.txt'
+experiments/delayed_motion.py,$D --all --details,input missing,input missing,experiments/README.md:3817,FileNotFoundError: [Errno 2] No such file or directory: '$D/S19A/sw103a.csv'
+experiments/delayed_motion_check.py,$D $O/trials.txt,input missing,input missing,experiments/README.md:3817,FileNotFoundError: [Errno 2] No such file or directory: '$D/S19A/sw103a.csv'
+experiments/depth-context/compare.py,$D $O/depth,differs,differs,experiments/depth-context/README.md:117,
+experiments/depth-direction/check.py,$D/clall.txt $O/cases.csv,no record read,no record read,experiments/depth-direction/plan.md:95,
+experiments/depth-direction/check.py,$D/clall.txt $O/cases.csv $D/S06,same,same,experiments/README.md:36302,
+experiments/depth-retrace.py,$D,same,differs,experiments/README.md:22170,
+experiments/depth-retrace_check.py,$D $O/depth-retrace.txt,same,same,experiments/README.md:22170,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --c 1500,same,same,experiments/README.md:30170,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --dz 300,same,same,experiments/README.md:30170,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --dz 75,same,same,experiments/README.md:30170,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --dz 75 --local,same,same,experiments/README.md:30142,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --dz 75 --tol 0.005,same,same,experiments/README.md:30142,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --list,same,same,experiments/README.md:30142,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --local,same,same,experiments/README.md:30170,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --tol 0.002,same,same,experiments/README.md:30170,
+experiments/depth_credit.py,--retag $D/S01/retag.csv --tags $D/S06 --tol 0.005,same,same,experiments/README.md:30170,
+experiments/depth_credit.py,--test,no record read,no record read,experiments/README.md:30142,
+experiments/depth_credit_check.py,$D/S01/retag.csv $D/S06,same,same,experiments/README.md:30142,
+experiments/depth_credit_coverage.py,--retag $D/S01/retag.csv --tags $D/S06,differs,differs,experiments/README.md:30170,
+experiments/depth_credit_posthoc.py,--retag $D/S01/retag.csv --tags $D/S06,same,same,experiments/README.md:30142,
+experiments/depth_order.py,$D --events,same,differs,experiments/README.md:30093,
+experiments/depth_order.py,$D --events --transfer,same,differs,experiments/README.md:30093,
+experiments/depth_order_audit.py,$D,same,differs,experiments/README.md:30093,
+experiments/depth_order_check.py,$D,same,differs,experiments/README.md:30093,
+experiments/depth_surprise.py,$D/clall.txt $D --rows,differs,differs,experiments/README.md:42695,
+experiments/depth_trail.py,$D,same,differs,experiments/README.md:24897,
+experiments/depth_trail.py,$D --spent,same,same,experiments/README.md:24897,
+experiments/depth_trail_check.py,$D $O/dev $O/april,same,differs,experiments/README.md:24897,
+experiments/depthband.py,$D/S19A/roles.csv $D --details,same,differs,experiments/README.md:22857,
+experiments/depthcurve.py,$D/S19A/roles.csv $D --details,same,differs,experiments/README.md:22750,
+experiments/depthflow.py,$D/S19A/roles.csv $D --details,same,differs,experiments/README.md:22736,
+experiments/depthreach.py,$D/S19A/roles.csv $D --details,same,differs,experiments/README.md:22829,
+experiments/depthsign.py,$D/S19A/roles.csv $D --details,same,differs,experiments/README.md:22843,
+experiments/dialect_clock.py,$D --details --replay,same,differs,experiments/README.md:20297,
+experiments/dialect_clock.py,$D --synthetic,no record read,no record read,experiments/README.md:20297,
+experiments/dialect_clock_check.py,$D $O/returns.txt --replay,same,differs,experiments/README.md:20297,
+experiments/dialect_turn.py,$D --details,input missing,input missing,experiments/dialect-turn-plan.md:101,FileNotFoundError: [Errno 2] No such file or directory: '$D/S03/codasp.galapagos.20260423.csv'
+experiments/dialect_turn.py,$D --later --details,input missing,input missing,experiments/README.md:14277,FileNotFoundError: [Errno 2] No such file or directory: '$D/S03/codasp.galapagos.20260423.csv'
+experiments/dialect_turn.py,$D --regional-only,input missing,input missing,experiments/README.md:14256,FileNotFoundError: [Errno 2] No such file or directory: '$D/S03/codasp.galapagos.20260423.csv'
+experiments/dip-lag/check.py,$D,differs,differs,experiments/README.md:1441,
+experiments/dip-lag/run.py,$D,differs,differs,experiments/README.md:1441,
+experiments/dive-in-step/checks.py,$D/S06 $D/S429C/clall.txt $D/s19a.csv,differs,differs,experiments/README.md:40063,
+experiments/dive-in-step/dive_in_step.py,$D/S06,differs,differs,experiments/README.md:40063,
+experiments/dive-in-step/dive_in_step.py,$D/S06 --plan,differs,differs,experiments/README.md:40063,
+experiments/dive-in-step/reclock.py,$D/S06,differs,differs,experiments/README.md:40063,
+experiments/dive-in-step/recount.py,$D/S06,differs,differs,experiments/README.md:40063,
+experiments/dive.py,,no record read,no record read,experiments/README.md:1827,
+experiments/dive.py,--dialogues $D/S01/sperm-whale-dialogues.csv --tags $D/S06,same,differs,experiments/README.md:1847,
+experiments/dive_anchored.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,differs,differs,experiments/README.md:43910,
+experiments/dive_depth.py,$D --test --details,differs,differs,experiments/README.md:14797,
+experiments/dive_depth_check.py,$D,differs,differs,experiments/README.md:14797,
+experiments/double-jolt/check.py,$D,same,differs,experiments/README.md:1528,
+experiments/double-jolt/extra.py,$D,same,differs,experiments/README.md:1528,
+experiments/double-jolt/run.py,$D,same,differs,experiments/README.md:1528,
+experiments/dreams/attack.py,$D/S06,same,same,experiments/dreams/README.md:8,
+experiments/dreams/check.py,$D/S06,same,same,experiments/dreams/README.md:8,
+experiments/dreams/flip.py,$D/S06,same,same,experiments/dreams/README.md:8,
+experiments/dreams/score.py,$D/S06 --real,same,same,experiments/dreams/README.md:8,
+experiments/duet.py,$D,same,differs,experiments/duet/README.md:63,
+experiments/duet.py,$D --as-written,error,error,experiments/duet/README.md:63,duet.py: error: unrecognized arguments: --as-written
+experiments/duet.py,$D --details,same,differs,experiments/README.md:40833,
+experiments/duet_check.py,$D $O/decisions.txt,same,differs,experiments/README.md:40833,
+experiments/duet_check.py,$D $O/decisions.txt --fives $O/fives.txt,input missing,input missing,experiments/README.md:40887,FileNotFoundError: [Errno 2] No such file or directory: '$O/decisions.txt'
+experiments/early_clocks.py,$D --rows,same,differs,experiments/README.md:19977,
+experiments/early_travel.py,$D $O/cases.csv,same,differs,experiments/README.md:36912,
+experiments/end-together/checks.py,$D/S06,differs,differs,experiments/README.md:41646,
+experiments/end-together/end_together.py,$D/S06,differs,differs,experiments/README.md:41646,
+experiments/end-together/end_together.py,$D/S06 --plan,differs,differs,experiments/README.md:41646,
+experiments/end-together/recount.py,$D/S06,differs,differs,experiments/README.md:41646,
+experiments/end-together/table_061.py,--check $D/S06 experiments/end-together/dives-061.csv,differs,differs,experiments/README.md:41646,
+experiments/ending-change/move.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/ending-change/README.md:8,
+experiments/ending-change/move_check.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/ending-change/README.md:8,
+experiments/ending-change/score.py,$D/retagged/codas.csv $D/S06 --planted,no record read,no record read,experiments/ending-change/README.md:8,
+experiments/ending-change/score.py,$D/retagged/codas.csv $D/S06 --real,differs,differs,experiments/ending-change/README.md:8,
+experiments/entry.py,$D --details,no record read,no record read,experiments/README.md:8996,
+experiments/entry.py,$D --details --transfer --sensors --may,error after reading a record,error after reading a record,experiments/README.md:9011,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/entry_motion.py,$D --details,same,differs,experiments/README.md:4296,
+experiments/even_pitch.py,$D $O/pitch.csv,same,differs,experiments/README.md:40383,
+experiments/expected_turn.py,$D --details,same,differs,experiments/expected-turn-plan.md:80,
+experiments/expected_turn.py,$D --details --check-roles,same,differs,experiments/README.md:21016,
+experiments/expected_turn.py,$D --later --details,same,same,experiments/expected-turn-plan.md:80,
+experiments/expected_turn.py,$D --later --details --check-roles,same,same,experiments/README.md:21016,
+experiments/expected_turn_check.py,$D $O/dev.csv $O/later.csv,same,stops on the cut records,experiments/README.md:21016,AssertionError
+experiments/extra-click/check.py,$D $O/forecast.txt,error after reading a record,error after reading a record,experiments/extra-click/README.md:13,"ValueError: too many values to unpack (expected 1, got 2)"
+experiments/extra-click/score.py,$D --rows,same,stops on the cut records,experiments/extra-click/README.md:13,AssertionError
+experiments/fair-chance-replay/reach.py,$D --out $O/reach.csv,error after reading a record,error after reading a record,experiments/README.md:37658,FileNotFoundError: [Errno 2] No such file or directory: '$O/tmpo6ol5gst/S04/sw140b_Coda_28.xls'
+experiments/fifth_rank.py,$D --details,same,differs,experiments/README.md:28164,
+experiments/first_down_dominica.py,$D --details dominica.tsv,differs,differs,experiments/README.md:19540,
+experiments/first_under_check.py,$D,same,same,experiments/README.md:43220,
+experiments/five-brackets/audit.py,$D,differs,differs,experiments/README.md:257,
+experiments/follow_gap_controls.py,$D $O/predictions.json --other --sensors --coverage,input missing,input missing,experiments/README.md:37838,FileNotFoundError: [Errno 2] No such file or directory: '$O/predictions.json'
+experiments/forecast-limits/controls.py,$D --large,differs,differs,experiments/forecast-limits/README.md:134,
+experiments/forecast-limits/test_limits.py,,no record read,no record read,experiments/forecast-limits/README.md:13,
+experiments/gap-sweep/check.py,$D ../cases.csv,error after reading a record,error after reading a record,experiments/README.md:42450,FileNotFoundError: [Errno 2] No such file or directory: '../cases.csv'
+experiments/gap-sweep/score.py,$D,same,same,experiments/README.md:42450,
+experiments/gap_activity.py,$D/clall.txt $D --rows,differs,differs,experiments/README.md:29912,
+experiments/gap_clock.py,$D/clall.txt $D --rows,differs,differs,experiments/README.md:29928,
+experiments/gap_position_motion.py,$D/S01/sperm-whale-dialogues.csv $D/S06,same,differs,experiments/README.md:16771,
+experiments/gate_brier.py,$D,no record read,no record read,experiments/README.md:26790,
+experiments/hawaii_coda_effect_encounters.py,$D,error,error,experiments/README.md:38333,ValueError: need at least one array to stack
+experiments/hawaii_coda_effect_encounters.py,$D --check,no record read,no record read,experiments/README.md:38333,
+experiments/hawaii_coda_effect_encounters.py,$D --controls,error,error,experiments/README.md:38333,ValueError: need at least one array to stack
+experiments/hawaii_coda_effect_encounters.py,--workbook $O/DetectionData.xlsx,input missing,input missing,experiments/README.md:38333,FileNotFoundError: [Errno 2] No such file or directory: '$O/DetectionData.xlsx'
+experiments/hawaii_codas_quality.py,$D plant --procs 6 --out $D,input missing,input missing,experiments/hawaii-codas-card.md:175,FileNotFoundError: [Errno 2] No such file or directory: '$D/S08C/1706_20170716_033021_568.flac'
+experiments/hawaii_codas_score.py,,no record read,no record read,experiments/README.md:41713,
+experiments/hawaii_codas_second.py,,no record read,no record read,experiments/hawaii-codas-second-plan.md:111,
+experiments/hawaii_codas_second.py,causes --s02 $D/pacific_coda_data.csv,no record read,no record read,experiments/hawaii-codas-second-plan.md:111,
+experiments/hawaii_codas_second.py,plant $D --s02 $D/pacific_coda_data.csv --procs 6 --out $D,input missing,input missing,experiments/hawaii-codas-second-plan.md:111,FileNotFoundError: [Errno 2] No such file or directory: '$D/S08C/1706_20170716_033021_568.flac'
+experiments/hawaii_codas_second.py,trains $D --procs 6 --out $D,input missing,input missing,experiments/hawaii-codas-second-plan.md:111,FileNotFoundError: [Errno 2] No such file or directory: '$D/S08C/1706_20170716_033021_568.flac'
+experiments/head_hold.py,$D,differs,differs,experiments/head-hold.md:59,
+experiments/heading_audit.py,$D/S19A/roles.csv $D --details --later,same,differs,experiments/README.md:21429,
+experiments/heard_call.py,$D --calibrate,too slow,differs,experiments/README.md:38548,
+experiments/heard_call.py,$D --details,same,differs,experiments/README.md:38548,
+experiments/heard_call.py,$D --followup,same,differs,experiments/README.md:38548,
+experiments/heard_call.py,$D --orientation,differs,differs,experiments/README.md:38548,
+experiments/heard_call.py,$D --review,same,differs,experiments/README.md:38548,
+experiments/heard_coda_surfacing.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,same,differs,experiments/README.md:36457,
+experiments/heard_coda_surfacing.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06 --posthoc,same,differs,experiments/README.md:36457,
+experiments/heard_coda_surfacing_check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06 199,same,same,experiments/README.md:36457,
+experiments/heart-turn/check.py,$D/S06,same,same,experiments/heart-turn/README.md:8,
+experiments/heart-turn/course.py,$D/S06,same,same,experiments/heart-turn/README.md:8,
+experiments/heart-turn/score.py,$D/S06 --real,same,same,experiments/heart-turn/README.md:8,
+experiments/heart-turn/swing.py,$D/S06,same,same,experiments/heart-turn/README.md:8,
+experiments/heart-wake/check.py,$D/S06,same,same,experiments/heart-wake/README.md:6,
+experiments/heart-wake/score.py,$D/S06 --real,same,same,experiments/heart-wake/README.md:6,
+experiments/heart-wake/wake.py,$D/S06,same,same,experiments/heart-wake/README.md:6,
+experiments/hush-then-call/after.py,$D/clall.txt $D/retag.csv,no record read,no record read,experiments/README.md:41662,
+experiments/hush-then-call/checks.py,$D/clall.txt $D/retag.csv,no record read,no record read,experiments/README.md:41662,
+experiments/hush-then-call/hush.py,$D/clall.txt $D/retag.csv,no record read,no record read,experiments/README.md:41662,
+experiments/hush-then-call/hush.py,$D/clall.txt $D/retag.csv --old $D/S06,same,same,experiments/README.md:41662,
+experiments/hush-then-call/hush.py,$D/clall.txt $D/retag.csv --plan,no record read,no record read,experiments/README.md:41662,
+experiments/hush-then-call/review.py,$D/clall.txt $D/retag.csv,no record read,no record read,experiments/README.md:41662,
+experiments/hydroaxis.py,$D/S19A/roles.csv $D --details,same,differs,experiments/README.md:23681,
+experiments/hydrocue.py,$D/S19A/roles.csv $D --details,same,differs,experiments/README.md:33606,
+experiments/hydrotime.py,$D/S19A/roles.csv $D --details,same,differs,experiments/README.md:23715,
+experiments/id_adeonline_order.py,$D,input missing,input missing,experiments/id-adeonline-order.md:27,FileNotFoundError: [Errno 2] No such file or directory: '$D/adeonline-data/2018-11-29.npz'
+experiments/id_adeonline_repeat.py,$D $D $D,input missing,input missing,experiments/id-adeonline-ble.md:71,FileNotFoundError: [Errno 2] No such file or directory: '$D/2019-04-17.npz'
+experiments/id_asymmetric.py,../research-id-twoarrays/experiments ../research-id-crossmono/experiments ../research-id-lagtag/experiments ../research-id-oneanchor/experiments ../research-id-longgap/experiments $D,input missing,input missing,experiments/id-asymmetric-replay.md:15,FileNotFoundError: [Errno 2] No such file or directory: '$D/twoarrays-asymmetric/AMAR384.20191101T150618Z.npz'
+experiments/id_asymmetric.py,../research-id-twoarrays/experiments ../research-id-crossmono/experiments ../research-id-lagtag/experiments ../research-id-oneanchor/experiments ../research-id-longgap/experiments $D --reverse,input missing,input missing,experiments/id-asymmetric-replay.md:15,FileNotFoundError: [Errno 2] No such file or directory: '$D/twoarrays-reverse/AMAR705.20191101T145956Z.npz'
+experiments/id_block.py,$D experiments/id_waveform.py experiments/id_pulse.py,input missing,input missing,experiments/id-block.md:80,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1.wav'
+experiments/id_cabrera_fetch.py,$D,error,error,experiments/id-cabrera-data.md:19,PermissionError: [Errno 1] Operation not permitted: '$D/Cabrera'
+experiments/id_peakquality.py,../research-id-twoarrays/experiments ../research-id-crossmono/experiments $D,input missing,input missing,experiments/id-peakquality.md:97,FileNotFoundError: [Errno 2] No such file or directory: '$D/quality1622/AMAR509.20190417T160141Z.npz'
+experiments/id_peakquality_check.py,$src $D,error,error,experiments/id-peakquality.md:166,AssertionError
+experiments/id_peakquality_data.py,../research-id-twoarrays/experiments ../research-id-crossmono/experiments $D $group,error,error,experiments/id-peakquality.md:97,PermissionError: [Errno 1] Operation not permitted: '$D/quality1622'
+experiments/id_peakquality_picks.py,,no record read,no record read,experiments/id-peakquality.md:156,
+experiments/id_peakquality_picks.py,$src $mono $D experiments/id-peakquality-picks.jsonl,input missing,input missing,experiments/id-peakquality.md:166,FileNotFoundError: [Errno 2] No such file or directory: '$D/quality1622/AMAR509.20190417T160141Z.npz'
+experiments/id_peakquality_rank.py,../research-id-twoarrays/experiments ../research-id-crossmono/experiments $D,input missing,input missing,experiments/id-peakquality.md:97,FileNotFoundError: [Errno 2] No such file or directory: '$D/quality1622/AMAR509.20190417T160141Z.npz'
+experiments/id_peakquality_template.py,$src $mono $D,input missing,input missing,experiments/id-peakquality.md:114,FileNotFoundError: [Errno 2] No such file or directory: '$D/quality1622/AMAR509.20190417T160141Z.npz'
+experiments/id_pulse_nonlinear.py,$D experiments/id_waveform.py,input missing,input missing,experiments/id-pulse.md:215,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1.wav'
+experiments/incoming/check.py,$D --later --rows $O/later.csv,differs,differs,experiments/README.md:21984,
+experiments/incoming/check.py,$D --rows $O/development.csv,differs,differs,experiments/README.md:21984,
+experiments/incoming/score.py,$D,differs,differs,experiments/incoming/plan.md:100,
+experiments/incoming/score.py,$D --later,differs,differs,experiments/incoming/plan.md:100,
+experiments/incoming/score.py,$D --later --rows $O/later.csv,differs,differs,experiments/README.md:21984,
+experiments/incoming/score.py,$D --rows $O/development.csv,differs,differs,experiments/README.md:21984,
+experiments/injected_response.py,$D,too slow,too slow,experiments/README.md:39803,
+experiments/injected_response_check.py,$D --reps 200,differs,differs,experiments/README.md:39803,
+experiments/intervening.py,$D --panel early --details,same,differs,experiments/README.md:24936,
+experiments/intervening.py,$D --panel later --details,same,differs,experiments/README.md:24936,
+experiments/intervening_check.py,$D $O/early.out $O/later.out,same,differs,experiments/README.md:24936,
+experiments/jocasta.py,$D,input missing,input missing,experiments/README.md:38852,FileNotFoundError: [Errno 2] No such file or directory: '$D/calves.pdf'
+experiments/join_advance.py,$D --cases,same,differs,experiments/README.md:27811,
+experiments/join_advance.py,$D --later --cases,same,differs,experiments/README.md:27811,
+experiments/join_advance.py,$D --may --cases,error after reading a record,error after reading a record,experiments/README.md:27831,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/join_advance.py,$D --stereo --cases,error after reading a record,error after reading a record,experiments/README.md:27831,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1217.wav'
+experiments/joint_quiet_posthoc.py,$D/retagged.csv $D/S06,differs,stops on the cut records,experiments/joint-quiet-recheck.md:516,"AssertionError: [3483, 3495, 3496, 3544, 3556, 3557]"
+experiments/joint_quiet_posthoc2.py,$D/retagged.csv $D/S06,differs,differs,experiments/joint-quiet-recheck.md:516,
+experiments/joint_quiet_posthoc3.py,$D/retagged.csv $D/S06,stops on the cut records,stops on the cut records,experiments/joint-quiet-recheck.md:516,AssertionError
+experiments/joint_quiet_recheck.py,$D/retagged.csv $D/S06,differs,differs,experiments/README.md:28718,
+experiments/joint_quiet_recheck.py,$D/retagged.csv $D/S06 1.5,differs,differs,experiments/README.md:28718,
+experiments/keep-five/check.py,$D $O/keep-five.txt,same,differs,experiments/README.md:41504,
+experiments/keep-five/score.py,$D,differs,differs,experiments/README.md:41504,
+experiments/known-stop/audit.py,$D,error after reading a record,error after reading a record,experiments/README.md:40026,FileNotFoundError: [Errno 2] No such file or directory: '$D/Supplementary_data.Rdata'
+experiments/label-dispute.py,$D,differs,differs,experiments/README.md:21688,
+experiments/label-motion.py,$D,differs,differs,experiments/README.md:22230,
+experiments/label-motion_check.py,$D $O/label-motion.txt,differs,differs,experiments/README.md:22230,
+experiments/last-minute-new-pair/checks.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43003,
+experiments/last-minute-new-pair/new_pair.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43003,
+experiments/last-minute-new-pair/new_pair.py,$D/S06 $D/retag.csv --old,same,same,experiments/README.md:43003,
+experiments/last-minute-new-pair/new_pair.py,- $D/retag.csv --clock,no record read,no record read,experiments/README.md:43003,
+experiments/last-minute-new-pair/recount.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43003,
+experiments/last-minute/after.py,$D/S06 $D/retag.csv,same,same,experiments/README.md:42848,
+experiments/last-minute/checks.py,$D/S06 $D/retag.csv,same,same,experiments/README.md:42848,
+experiments/last-minute/last_minute.py,$D/S06 $D/retag.csv,same,same,experiments/README.md:42848,
+experiments/last-minute/last_minute.py,$D/S06 $D/retag.csv --plan,same,same,experiments/README.md:42848,
+experiments/last-minute/recount.py,$D/S06 $D/retag.csv,same,same,experiments/README.md:42848,
+experiments/last-minute/review.py,$D/S06 $D/retag.csv,same,same,experiments/README.md:42848,
+experiments/late-click/bottom_check.py,$D/clall.txt $D/S06,differs,differs,experiments/late-click/README.md:47,
+experiments/late-click/move.py,$D/clall.txt $D/S06 --real,differs,differs,experiments/late-click/README.md:35,
+experiments/late-click/move_check.py,$D/clall.txt $D/S06,differs,differs,experiments/late-click/README.md:35,
+experiments/leaving-or-hearing/after.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:41856,
+experiments/leaving-or-hearing/checks.py,$D/S06 $D/retag.csv,same,same,experiments/README.md:41856,
+experiments/leaving-or-hearing/deaf.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:41856,
+experiments/leaving-or-hearing/leaving.py,$D/S06 $D/retag.csv,same,same,experiments/README.md:41856,
+experiments/leaving-or-hearing/leaving.py,$D/S06 $D/retag.csv --plan,differs,differs,experiments/README.md:41856,
+experiments/leaving-or-hearing/recount.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:41856,
+experiments/left-before-click/checks.py,$D/clall.txt $D/S06,differs,differs,experiments/README.md:40000,
+experiments/left-before-click/codas.py,$D/S06 $D/s19a.csv,differs,differs,experiments/README.md:40000,
+experiments/left-before-click/left_before_click.py,$D/clall.txt $D/S06,same,same,experiments/README.md:40000,
+experiments/left-before-click/left_before_click.py,$D/clall.txt $D/S06 --plan,same,same,experiments/README.md:40000,
+experiments/left-before-click/recount.py,$D/clall.txt $D/S06,same,same,experiments/README.md:40000,
+experiments/left-before-click/tag_errors.py,$D/clall.txt $D/S06 $D/s19a.csv,same,same,experiments/README.md:40000,
+experiments/left-before-click/together.py,$D/clall.txt $D/S06,same,same,experiments/README.md:40000,
+experiments/level_pitch.py,$D,same,differs,experiments/README.md:20568,
+experiments/level_pitch.py,$D --spent,same,same,experiments/README.md:20568,
+experiments/level_pitch_check.py,$D $O/$panel,input missing,input missing,experiments/README.md:20568,FileNotFoundError: [Errno 2] No such file or directory: '$O/$panel'
+experiments/listener-days/check.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/listener-days/README.md:102,
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06,too slow,too slow,experiments/listener-days/README.md:102,
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --drop 2015-03-02,differs,differs,experiments/listener-days/README.md:102,
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --first 40,differs,differs,experiments/listener-days/README.md:102,
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet,differs,differs,experiments/listener-days/README.md:102,
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet --pick 10,differs,differs,experiments/listener-days/README.md:102,
+experiments/listener-days/power.py,$D/retagged/codas.csv $D/S06 --quiet --pick 5,differs,differs,experiments/listener-days/README.md:102,
+experiments/listener-map/checks.py,$D/S06 $D/clall.txt $D/retag.csv,differs,differs,experiments/README.md:43289,
+experiments/listener-map/listener_map.py,$D/S06 $D/clall.txt $D/retag.csv,differs,differs,experiments/README.md:43289,
+experiments/listener-map/listener_map.py,$D/S06 $D/clall.txt $D/retag.csv --plan,differs,differs,experiments/README.md:43289,
+experiments/listener-map/own_forecasts.py,$D/S06 $D/clall.txt $D/retag.csv,differs,differs,experiments/README.md:43289,
+experiments/listener-map/recount.py,$D/S06 $D/clall.txt $D/retag.csv,differs,differs,experiments/README.md:43289,
+experiments/listener-map/trimmed.py,$D/S06 $D/clall.txt $D/retag.csv,differs,differs,experiments/README.md:43289,
+experiments/listener.py,$D --details,same,differs,experiments/README.md:1956,
+experiments/listener_clock.py,$D --details,differs,differs,experiments/README.md:2154,
+experiments/listener_dive.py,$D --details,same,differs,discoveries/t01-deeper-endpoint.md:102,
+experiments/listener_dive_check.py,$D,same,differs,discoveries/t01-deeper-endpoint.md:102,
+experiments/listing-share/example.py,$D/S06,differs,differs,experiments/README.md:42834,
+experiments/listing-share/measure.py,$D/S06 $D/S19A/dswp-2014-2016-retagged-maor-2025.csv,differs,differs,experiments/README.md:42834,
+experiments/local_motion.py,$D --rows,same,differs,experiments/README.md:20610,
+experiments/local_turn.py,$D --details,same,differs,experiments/README.md:11647,
+experiments/local_turn.py,$D --transfer --details,same,differs,experiments/README.md:11647,
+experiments/long_return.py,$D --later --details,stops on the cut records,stops on the cut records,experiments/README.md:3740,ValueError: Check 103a against long-return.csv
+experiments/lull-timing/check.py,$D $O/dev.txt $O/later.txt --origins $O/origins.csv,differs,differs,experiments/README.md:26592,
+experiments/lull-timing/origins.py,$D --table $O/origins.csv,same,differs,experiments/README.md:26592,
+experiments/lull-timing/score.py,$D dev --rows,same,differs,experiments/README.md:26592,
+experiments/lull-timing/score.py,$D later --rows,same,differs,experiments/README.md:26592,
+experiments/marked_grid.py,$D,error after reading a record,error after reading a record,experiments/README.md:24816,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/matched_phase.py,$D,differs,differs,experiments/matched-phase.md:87,
+experiments/matched_rate.py,$O/spermwhale_sonar_state_series.csv $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,input missing,input missing,experiments/README.md:43542,FileNotFoundError: [Errno 2] No such file or directory: '$O/spermwhale_sonar_state_series.csv'
+experiments/matched_turn.py,$D --details,same,differs,experiments/README.md:4575,
+experiments/matched_turn.py,$D --development,same,differs,experiments/README.md:4575,
+experiments/minimal_vowel_check.py,$D $O/pairs.csv,same,same,experiments/minimal-vowel-replay.md:15,
+experiments/minimal_vowels.py,$D $O/pairs.csv,differs,differs,experiments/minimal-vowel-replay.md:15,
+experiments/mirror-window/check.py,$D,same,differs,experiments/README.md:1597,
+experiments/mirror-window/run.py,$D,same,differs,experiments/README.md:1597,
+experiments/miscredit_posthoc.py,$D --audio --procs 4,input missing,input missing,experiments/README.md:40279,FileNotFoundError: [Errno 2] No such file or directory: '$D/t738/own_cycle_2018.py'
+experiments/miscredit_posthoc.py,$D --procs 4,input missing,input missing,experiments/README.md:40279,FileNotFoundError: [Errno 2] No such file or directory: '$D/t738/own_cycle_2018.py'
+experiments/miscredit_posthoc.py,--figure,no record read,no record read,experiments/README.md:40279,
+experiments/missed_click_slope.py,$D/DominicaCodas.csv $D/S02/pacific_coda_data.csv data_MedSpermWhales_RawCodas.csv --control 6,input missing,input missing,experiments/missed-click-slope-plan.md:104,FileNotFoundError: [Errno 2] No such file or directory: 'data_MedSpermWhales_RawCodas.csv'
+experiments/missed_click_slope.py,$D/DominicaCodas.csv $D/S02/pacific_coda_data.csv data_MedSpermWhales_RawCodas.csv --count,input missing,input missing,experiments/missed-click-slope-plan.md:104,FileNotFoundError: [Errno 2] No such file or directory: 'data_MedSpermWhales_RawCodas.csv'
+experiments/missed_click_slope.py,$D/DominicaCodas.csv $D/S02/pacific_coda_data.csv data_MedSpermWhales_RawCodas.csv --score,input missing,input missing,experiments/missed-click-slope-plan.md:104,FileNotFoundError: [Errno 2] No such file or directory: 'data_MedSpermWhales_RawCodas.csv'
+experiments/missed_click_slope.py,$D/DominicaCodas.csv $D/pacific_coda_data.csv $O/data_MedSpermWhales_AnalysedCodas.csv --control 6,input missing,input missing,experiments/README.md:39916,FileNotFoundError: [Errno 2] No such file or directory: '$O/data_MedSpermWhales_AnalysedCodas.csv'
+experiments/missed_click_slope.py,$D/DominicaCodas.csv $D/pacific_coda_data.csv $O/data_MedSpermWhales_AnalysedCodas.csv --count,input missing,input missing,experiments/README.md:39916,FileNotFoundError: [Errno 2] No such file or directory: '$O/data_MedSpermWhales_AnalysedCodas.csv'
+experiments/missed_click_slope.py,$D/DominicaCodas.csv $D/pacific_coda_data.csv $O/data_MedSpermWhales_AnalysedCodas.csv --score,input missing,input missing,experiments/README.md:39916,FileNotFoundError: [Errno 2] No such file or directory: '$O/data_MedSpermWhales_AnalysedCodas.csv'
+experiments/missed_click_slope.py,--rates $D/S01/sperm-whale-dialogues.csv $D/S01/dswp-2014-2016-retagged-maor-2025.csv $D/DominicaCodas.csv,no record read,no record read,experiments/missed-click-slope-plan.md:104,
+experiments/missed_click_slope.py,--rates $D/sperm-whale-dialogues.csv $D/dswp-2014-2016-retagged-maor-2025.csv $D/DominicaCodas.csv,no record read,no record read,experiments/README.md:39916,
+experiments/motion-axis/check.py,$D,same,differs,experiments/README.md:1663,
+experiments/motion-axis/run.py,$D,same,differs,experiments/README.md:1663,
+experiments/motion_context.py,$D,same,differs,experiments/README.md:26336,
+experiments/motion_context_check.py,$D,same,differs,experiments/README.md:26336,
+experiments/motion_links.py,$D,same,same,experiments/README.md:27305,
+experiments/motion_links.py,$D --omit-maximum,same,same,experiments/README.md:27305,
+experiments/motion_links_check.py,$D,same,same,experiments/README.md:27305,
+experiments/motion_links_check.py,$D --omit-maximum,same,same,experiments/README.md:27305,
+experiments/motion_transfer_test.py,$D $D/S01/sperm-whale-dialogues.csv,differs,differs,experiments/README.md:26863,
+experiments/motion_transfer_test_check.py,$D $D/S01/sperm-whale-dialogues.csv,differs,differs,experiments/README.md:26863,
+experiments/nearby_search_runs.py,$D,same,differs,experiments/README.md:30327,
+experiments/nearby_search_skip.py,$D,differs,differs,experiments/README.md:30327,
+experiments/next-move-again/again.py,--freeze $D/S06 $D/retag.csv,differs,differs,experiments/README.md:43692,
+experiments/next-move/april.py,$D,input missing,input missing,experiments/README.md:43663,FileNotFoundError: [Errno 2] No such file or directory: '$D/accessory.csv.zip'
+experiments/next-move/april.py,$D --plan,error,error,experiments/README.md:43663,concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the 
+experiments/next-move/next_move.py,$D --train,input missing,input missing,experiments/README.md:43663,FileNotFoundError: [Errno 2] No such file or directory: '$D/accessory.csv.zip'
+experiments/next-move/next_move.py,$D/S06 $D/retag.csv,differs,differs,experiments/README.md:43663,
+experiments/next-move/next_move.py,$D/S06 $D/retag.csv --plan,too slow,too slow,experiments/README.md:43663,
+experiments/northeast-dip/extra.py,,no record read,no record read,experiments/README.md:236,
+experiments/northeast-dip/run.py,$D/S06/sw16_134aprh13.mat $D/S06/sw16_134aprh13.mat,error,error,experiments/README.md:236,KeyError: '$D/S06/sw16_134aprh13.mat'
+experiments/northeast-dip/run.py,oo${tag}prh50.mat $O/oo${tag}prh50.mat,input missing,input missing,experiments/README.md:236,FileNotFoundError: [Errno 2] No such file or directory: '$O/oo${tag}prh50.mat'
+experiments/ntp_rangefinder_controls.py,--shane $D/S04/Shane_Annotations.xlsx --s01 $D/S01/sperm-whale-dialogues.csv --s06 $D/S06 --null-reps 500,differs,differs,experiments/README.md:44273,
+experiments/ntp_rangefinder_controls.py,--shane $D/Shane_Annotations.xlsx --s01 $D/sperm-whale-dialogues.csv --s06 $D/S06 --null-reps 500,differs,differs,theories/current/ntp-rangefinder-controls.md:103,
+experiments/obs403.py,$D $D,error,error,experiments/README.md:35704,PermissionError: [Errno 1] Operation not permitted: '$D/dispositions.csv'
+experiments/offbeat.py,$D --details,same,differs,experiments/README.md:10347,
+experiments/offbeat.py,$D --transfer --details,same,differs,experiments/README.md:10347,
+experiments/offset.py,$D --details,same,differs,experiments/README.md:11948,
+experiments/one_sided_range.py,$D --details --challenge --bounds,same,stops on the cut records,experiments/README.md:24001,ValueError: Different #606 selection
+experiments/onset_race.py,$D,same,same,experiments/README.md:33901,
+experiments/orca-side/score.py,DIR --real,error,error,experiments/orca-side/README.md:8,ValueError: need at least one array to concatenate
+experiments/ordered-motion/check.py,$D,same,differs,theories/failed/ordered-motion.md:208,
+experiments/ordered-motion/run.py,$D,same,differs,theories/failed/ordered-motion.md:208,
+experiments/other_voice_strokes.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,differs,differs,experiments/README.md:43559,
+experiments/overhang.py,,no record read,no record read,experiments/README.md:16928,
+experiments/overhang.py,$D --later --cases,input missing,input missing,experiments/README.md:16954,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/own_start.py,$D --other --audit $O/decisions.jsonl,differs,differs,experiments/README.md:37691,
+experiments/own_start_checks.py,$D --other,differs,differs,experiments/README.md:37691,
+experiments/own_start_verify.py,$D $O/decisions.jsonl,differs,differs,experiments/README.md:37691,
+experiments/own_tag_reply.py,$D --dev,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply.py,$D --diagnostics,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply.py,$D --f04,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply.py,$D --f04 --review,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply.py,$D --step1,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply.py,$D --step1 --hour,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply.py,--test,no record read,no record read,experiments/README.md:27430,
+experiments/own_tag_reply_check.py,$D --f04,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply_check.py,$D --f04 --review,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply_check.py,$D --step1,same,differs,experiments/README.md:27430,
+experiments/own_tag_reply_check.py,--test,no record read,no record read,experiments/README.md:27430,
+experiments/pace_adjustment.py,$D --rows,same,differs,experiments/README.md:20060,
+experiments/pair_motion.py,$D --other --audit $O/events.jsonl,differs,differs,experiments/README.md:37979,
+experiments/pair_motion_check.py,$D $O/events.jsonl,same,differs,experiments/README.md:37979,
+experiments/pair_range.py,$D,no record read,no record read,experiments/README.md:12449,
+experiments/pair_range.py,$D --depth,same,differs,experiments/README.md:12449,
+experiments/pair_range.py,$D --speed 1536,no record read,no record read,experiments/README.md:12449,
+experiments/pair_range.py,--selftest,no record read,no record read,experiments/README.md:12449,
+experiments/pair_voice.py,$D,no record read,no record read,experiments/README.md:23087,
+experiments/pair_voice.py,$D --checks,no record read,no record read,experiments/README.md:23087,
+experiments/pair_voice.py,$D --details,no record read,no record read,experiments/README.md:23087,
+experiments/pair_voice_neighbours.py,$D,no record read,no record read,experiments/README.md:23087,
+experiments/paired-turn-cue/check.py,$D/S01/sperm-whale-dialogues.csv $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,same,stops on the cut records,experiments/README.md:1981,AssertionError
+experiments/paired-turn-cue/turn.py,$D/S01/sperm-whale-dialogues.csv $D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06 --details,stops on the cut records,stops on the cut records,experiments/README.md:1981,ValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 d
+experiments/paired_clock.py,$D --details,same,same,experiments/README.md:16063,
+experiments/paired_coverage.py,$D --details,same,differs,experiments/README.md:2103,
+experiments/paired_descent.py,$D --details,same,differs,experiments/README.md:2085,
+experiments/paired_ending.py,$D --rows,same,differs,experiments/README.md:21473,
+experiments/paired_pitch_rhythm.py,$D,same,differs,experiments/README.md:40402,
+experiments/paired_pitch_rhythm.py,$D --details,same,differs,experiments/README.md:40402,
+experiments/paired_stay.py,$D,same,differs,experiments/README.md:13753,
+experiments/paired_stay_check.py,$D,differs,differs,experiments/README.md:13753,
+experiments/paired_swing.py,$D,same,differs,experiments/README.md:6402,
+experiments/paired_swing.py,$D --later,same,differs,experiments/README.md:6402,
+experiments/paired_swing_check.py,$D $O/all.log,same,same,experiments/README.md:6402,
+experiments/paired_turns.py,$D $O/paired-results,same,same,experiments/README.md:10999,
+experiments/partner_ending_controls.py,$D $O/events.json --other --sensors --coverage,input missing,input missing,experiments/README.md:37905,FileNotFoundError: [Errno 2] No such file or directory: '$O/events.json'
+experiments/partner_fluke.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06 --onsets,differs,differs,experiments/README.md:12634,
+experiments/path_rivals.py,$D,same,same,experiments/README.md:27400,
+experiments/path_rivals_check.py,$D,same,same,experiments/README.md:27400,
+experiments/pitch-phase/phase.py,$D --details,same,differs,experiments/pitch-phase/README.md:12,
+experiments/pitch-phase/phase.py,$D --replay --details,same,differs,experiments/pitch-phase/README.md:12,
+experiments/pitch-phase/verify.py,$D $O/dev.txt,same,differs,experiments/pitch-phase/README.md:12,
+experiments/pitch-phase/verify.py,$D $O/replay.txt --replay,same,differs,experiments/pitch-phase/README.md:12,
+experiments/pitch_continuity.py,$D/S19A/roles.csv $D --details --later,same,differs,experiments/README.md:21196,
+experiments/pitch_cycles.py,$D/retag.csv $D/S06 --details --transfer,same,differs,experiments/README.md:22078,
+experiments/pitch_delay.py,$D --details,input missing,input missing,experiments/README.md:4625,FileNotFoundError: [Errno 2] No such file or directory: '$D/calls.csv'
+experiments/pitch_delay.py,$D --transfer --details,input missing,input missing,experiments/README.md:4625,FileNotFoundError: [Errno 2] No such file or directory: '$D/calls.csv'
+experiments/pitch_delay.py,--synthetic,no record read,no record read,experiments/README.md:4606,
+experiments/pitch_labels.py,$D --details --exhaustive,same,differs,experiments/README.md:10262,
+experiments/prefix-overlap/coverage_check.py,$D,stops on the cut records,stops on the cut records,experiments/prefix-overlap/coverage.md:145,ValueError: movement ranks
+experiments/prefix-overlap/coverage_check.py,$D $O/sides.csv,error after reading a record,error after reading a record,experiments/prefix-overlap/coverage.md:160,FileNotFoundError: [Errno 2] No such file or directory: '$O/sides.csv'
+experiments/pressure-decimals/check.py,$D,same,differs,experiments/README.md:1705,
+experiments/pressure-decimals/extra.py,$D,same,differs,experiments/README.md:1705,
+experiments/pressure-decimals/run.py,$D,same,differs,experiments/README.md:1705,
+experiments/pressure-tempo/check.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/pressure-tempo/README.md:8,
+experiments/pressure-tempo/score.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/pressure-tempo/README.md:8,
+experiments/previous_cue_check.py,$D,same,same,experiments/README.md:25183,
+experiments/previous_cue_check.py,$D --mode scouting,same,same,experiments/README.md:25183,
+experiments/prior_delay.py,$D --rows,same,differs,experiments/README.md:21123,
+experiments/pulse_passport.py,$D/S19A/roles.csv,no record read,no record read,experiments/README.md:20261,
+experiments/pulse_passport.py,$D/S19A/roles.csv --details --sensors $D,differs,differs,experiments/README.md:20261,
+experiments/pulse_passport.py,$D/S19A/roles.csv --grid,no record read,no record read,experiments/README.md:20261,
+experiments/pulse_turn_5s.py,$D --audit --details,same,differs,experiments/README.md:4351,
+experiments/pulse_turn_5s.py,$D --paired $O/views.txt,error after reading a record,error after reading a record,experiments/README.md:4385,ValueError: Supply complete output of pulse_views.py on the pinned inputs
+experiments/pulse_turn_5s.py,$D --transfer --details,same,differs,experiments/README.md:4351,
+experiments/quiet_offsets.py,$D/retagged.csv $D/S06,same,same,experiments/README.md:28703,
+experiments/quiet_recruit_coverage.py,$D,same,same,experiments/README.md:12687,
+experiments/quiet_recruit_coverage.py,--self-test,no record read,no record read,experiments/README.md:12687,
+experiments/quietjoin_march_locators.py,$D/retag.csv $D/S06,same,same,experiments/README.md:24431,
+experiments/quorum_descent.py,--s19a $D/S19A.csv --stream-s06 --tmp-dir $O/tmp-s06 --out-tsv experiments/quorum-descent-rows.tsv --out-sha experiments/quorum-descent-archives.sha256,error,error,experiments/README.md:819,"subprocess.CalledProcessError: Command ['curl', '-sS', '-D', '-', '-o', '/dev/null', '-r', '0-0', '-A', 'Mozil"
+experiments/quorum_descent_check.py,--s19a $D/S19A.csv --stream-s06 --tmp-dir $O/tmp-check --tsv experiments/quorum-descent-rows.tsv,error,error,experiments/README.md:819,"subprocess.CalledProcessError: Command ['curl', '-sS', '-D', '-', '-o', '/dev/null', '-r', '0-0', '-A', 'Mozil"
+experiments/quorum_descent_posthoc.py,--s19a $D/S19A.csv,no record read,no record read,experiments/README.md:812,
+experiments/quorum_descent_posthoc.py,--s19a $D/S19A.csv --stream-s06 --tmp-dir $O/tmp-posthoc,no record read,no record read,experiments/README.md:812,
+experiments/rare_turn.py,$D --by-end,differs,differs,experiments/README.md:13034,
+experiments/rare_turn.py,$D --collision mark,differs,differs,experiments/README.md:13034,
+experiments/rare_turn.py,$D --details,differs,differs,experiments/README.md:13034,
+experiments/rare_turn.py,$D --grid,differs,differs,experiments/README.md:13034,
+experiments/rare_turn.py,$D --log-depth,differs,differs,experiments/README.md:13034,
+experiments/rare_turn.py,$D --s19a-dates,differs,differs,experiments/README.md:13034,
+experiments/rare_turn.py,$D --tags original,differs,differs,experiments/README.md:13034,
+experiments/rare_turn.py,$D --tags original --rarity as-scored,differs,differs,experiments/README.md:13034,
+experiments/rare_turn.py,--selftest,no record read,no record read,experiments/README.md:13034,
+experiments/rare_turn_check.py,$D,differs,differs,experiments/README.md:13034,
+experiments/rare_turn_check.py,$D --grid,differs,differs,experiments/README.md:13034,
+experiments/rare_turn_check.py,--selftest,no record read,no record read,experiments/README.md:13034,
+experiments/received_run.py,$D/clall.txt $D $O/run.csv,same,differs,experiments/README.md:40434,
+experiments/received_run_check.py,$D/clall.txt $D $O/run.csv,same,same,experiments/README.md:40434,
+experiments/recipient/forecast.py,$D --details,differs,differs,experiments/README.md:2175,
+experiments/recipient/forecast.py,$D --extra --details,same,differs,experiments/README.md:2183,
+experiments/recipient/forecast.py,$D --labels,no record read,no record read,experiments/README.md:2183,
+experiments/recipient/omissions.py,$D $O/run $O/audit,input missing,input missing,experiments/prefix-overlap/coverage.md:160,FileNotFoundError: [Errno 2] No such file or directory: '$O/run/primary/windows.csv'
+experiments/recipient/related.py,$D $O/run $O/172.csv $D/S06/sw14_114aprh10.mat,input missing,input missing,experiments/recipient/README.md:63,FileNotFoundError: [Errno 2] No such file or directory: '$O/172.csv'
+experiments/recipient/wham.py,$D $O/run $O/S07 $O/wham.csv,input missing,input missing,experiments/recipient/README.md:38,FileNotFoundError: [Errno 2] No such file or directory: '$O/S07/1.wav'
+experiments/recipient/wham.py,$D $O/run $O/wav $O/wham.csv --unpack $O/0.parquet $O/1.parquet,error,error,experiments/recipient/README.md:44,ModuleNotFoundError: No module named 'pyarrow'
+experiments/recipient_pace.py,$D --details,same,differs,experiments/README.md:2515,
+experiments/recipient_pace.py,$D --transfer --details,differs,differs,experiments/README.md:2565,
+experiments/recipient_pitch.py,$D --details,error,error,experiments/recipient-pitch-plan.md:78,ValueError: Expected the launch dialogue CSV and 12 sensor files
+experiments/recipient_pitch.py,$D --roles $D/Assayag/roles.csv --details,error,error,experiments/README.md:11905,ValueError: Expected the launch dialogue CSV and 12 sensor files
+experiments/recipient_sex.py,$D --details,same,differs,experiments/README.md:4104,
+experiments/recipient_sex.py,$D --spent --details,same,same,experiments/README.md:4104,
+experiments/recipient_sex_check.py,$D,same,same,experiments/README.md:4104,
+experiments/recipient_sex_check.py,$D --spent,same,same,experiments/README.md:4104,
+experiments/recipient_side.py,$D --rows,same,differs,experiments/README.md:20353,
+experiments/recipient_turn.py,$D --details,same,differs,experiments/README.md:3244,
+experiments/recipient_turn.py,$D --followup --details,same,differs,experiments/README.md:3295,
+experiments/recipient_turn.py,experiments/three_click_pitch.py $D,error,error,experiments/README.md:11499,recipient_turn.py: error: unrecognized arguments: $D
+experiments/recount_quiet.py,$D/retagged.csv $D/S06,same,differs,experiments/README.md:28703,
+experiments/regional_rhythm.py,$D --audio --details,input missing,input missing,experiments/README.md:5444,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/regional_rhythm.py,$D --details,same,differs,experiments/README.md:5444,
+experiments/regional_rhythm.py,$D --transfer --details,input missing,input missing,experiments/README.md:5444,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/regularity.py,$D --details,same,differs,experiments/regularity-plan.md:91,
+experiments/regularity.py,$D --details --roles $D/Assayag/roles.csv,same,differs,experiments/README.md:11881,
+experiments/response/audit.py,$D $O/may.txt,no record read,no record read,theories/failed/even-opening.md:119,
+experiments/restart-dose/audit.py,$D --trials,differs,differs,experiments/README.md:43312,
+experiments/restart-dose/check.py,$D $O/restart-trials.txt,differs,differs,experiments/README.md:43312,
+experiments/restart_wait.py,$D,no record read,no record read,experiments/README.md:42607,
+experiments/resurfacing.py,$D --details,differs,differs,experiments/README.md:12060,
+experiments/reversal.py,$D --later --rows,input missing,input missing,theories/failed/reversal.md:225,FileNotFoundError: [Errno 2] No such file or directory: '$D/S19A/sw103a.csv'
+experiments/reversal_check.py,$D ../turn-both.txt --later,input missing,input missing,theories/failed/reversal.md:225,FileNotFoundError: [Errno 2] No such file or directory: '../turn-both.txt'
+experiments/review_window_roles_check.py,$D $O/review-window-roles-primary.json,differs,differs,experiments/README.md:2252,
+experiments/rhythm-bursts/score.py,$D --rows $O/bursts.csv --check-prefixes,same,differs,experiments/README.md:38825,
+experiments/rhythm-peak-change/spectrum.py,$D $D --details,same,differs,experiments/README.md:9383,
+experiments/rhythm-roles/movement.py,$D,same,differs,experiments/README.md:9939,
+experiments/rhythm_audio.py,$D --unpack --examples --details,error,error,experiments/README.md:35104,ModuleNotFoundError: No module named 'pyarrow'
+experiments/rhythm_disruption_check.py,$D,same,stops on the cut records,experiments/README.md:38782,AssertionError
+experiments/rhythm_disruption_check.py,$D --half 25,same,stops on the cut records,experiments/README.md:38782,AssertionError
+experiments/rhythm_return.py,$D --details,no record read,no record read,experiments/README.md:35073,
+experiments/rhythm_source.py,$D,no record read,no record read,experiments/README.md:35104,
+experiments/rhythm_specificity.py,INPUT,input missing,input missing,experiments/rhythm-specificity.md:77,FileNotFoundError: [Errno 2] No such file or directory: 'INPUT/Assayag/roles.csv'
+experiments/right-handed/attack.py,$D/S06_OLD $D/S06_NEW,differs,differs,experiments/right-handed/README.md:8,
+experiments/right-handed/catch.py,$D/S06_OLD $D/S06_NEW $D/CUE/clall.txt --real,differs,differs,experiments/right-handed/README.md:8,
+experiments/right-handed/check.py,$D/S06_OLD $D/S06_NEW,differs,differs,experiments/right-handed/README.md:8,
+experiments/right-handed/circle.py,$D/S06_OLD $D/S06_NEW,differs,differs,experiments/right-handed/README.md:8,
+experiments/right-handed/mirrored.py,$D/S06_OLD $D/S06_NEW,differs,differs,experiments/right-handed/README.md:8,
+experiments/right-handed/place.py,$D/S06_OLD $D/S06_NEW,differs,differs,experiments/right-handed/README.md:8,
+experiments/right-handed/score.py,$D/S06_OLD $D/S06_NEW --real,differs,differs,experiments/right-handed/README.md:8,
+experiments/right-handed/side.py,$D/S06,differs,differs,experiments/right-handed/README.md:8,
+experiments/righting.py,$D --details,same,differs,experiments/README.md:21557,
+experiments/roll.py,$D --details,same,differs,experiments/README.md:10616,
+experiments/roll_return.py,$D --details $O/rows.tsv --s01 $D/S01/sperm-whale-dialogues.csv,same,differs,experiments/README.md:35189,
+experiments/same-call/check.py,$D,stops on the cut records,stops on the cut records,experiments/README.md:13731,"AssertionError: the plan announces other counts than (2043, 73, 14, 11, 852)"
+experiments/same-call/same_call.py,$D --follow-up,too slow,too slow,experiments/README.md:13731,
+experiments/same-call/same_call.py,$D --score,differs,differs,experiments/README.md:13731,
+experiments/same-call/same_call.py,--self-check,no record read,no record read,experiments/README.md:13731,
+experiments/same-depth/checks.py,$D/S06,differs,differs,experiments/README.md:42887,
+experiments/same-depth/recount.py,$D/S06,differs,differs,experiments/README.md:42887,
+experiments/same-depth/same_depth.py,$D/S06,differs,differs,experiments/README.md:42887,
+experiments/same-depth/same_depth.py,$D/S06 --plan,differs,differs,experiments/README.md:42887,
+experiments/scan-step/attack.py,$D/CUE/clall.txt $D/S06_OLD $D/S06_NEW,differs,differs,experiments/scan-step/README.md:8,
+experiments/scan-step/check.py,$D/CUE/clall.txt $D/S06_OLD $D/S06_NEW,differs,differs,experiments/scan-step/README.md:8,
+experiments/scan-step/score.py,$D/CUE/clall.txt $D/S06_OLD $D/S06_NEW --real,differs,differs,experiments/scan-step/README.md:8,
+experiments/scan-step/sideways.py,$D/CUE/clall.txt $D/S06_OLD $D/S06_NEW,differs,differs,experiments/scan-step/README.md:8,
+experiments/scan-step/sideways.py,$D/CUE/clall.txt $D/S06_OLD $D/S06_NEW --held,differs,differs,experiments/scan-step/README.md:8,
+experiments/search-effort/replay.py,$D,error,error,experiments/search-effort/README.md:16,PermissionError: [Errno 1] Operation not permitted: '$D/original-dev.csv'
+experiments/search-jitter/check.py,$O/data,input missing,input missing,experiments/README.md:42478,FileNotFoundError: [Errno 2] No such file or directory: '$O/data/clall.txt'
+experiments/search-return/check.py,$D $O/dev.csv $O/april.csv,differs,differs,experiments/search-return/README.md:19,
+experiments/search-return/score.py,$D --later --out $O/april.csv,differs,differs,experiments/search-return/README.md:19,
+experiments/search-return/score.py,$D --out $O/dev.csv,differs,differs,experiments/search-return/README.md:19,
+experiments/search-reversal/check.py,$O/data,error,error,experiments/README.md:42401,"ValueError: not enough values to unpack (expected 1, got 0)"
+experiments/search_braking.py,$D --audit --rows,differs,differs,experiments/README.md:42335,
+experiments/search_braking.py,$D --later --audit --rows,differs,differs,experiments/README.md:42335,
+experiments/second_balance.py,$D $O/all.log,same,differs,experiments/README.md:6310,
+experiments/second_call.py,$D,same,differs,experiments/README.md:19459,
+experiments/second_sensor.py,$D,differs,differs,experiments/README.md:6310,
+experiments/second_sensor.py,$D --later,differs,differs,experiments/README.md:6310,
+experiments/second_sensor_check.py,$D $O/all.log,differs,differs,experiments/README.md:6310,
+experiments/separation.py,$D --details --movement --birth,input missing,input missing,experiments/README.md:2406,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/separation.py,$D --details --movement --birth-labels,input missing,input missing,experiments/README.md:2423,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/shallow-search/influence.py,$D $O/april.csv,stops on the cut records,stops on the cut records,experiments/shallow-search/README.md:16,ValueError: zero-size array to reduction operation minimum which has no identity
+experiments/shallow-search/score.py,$D $O/april.csv --april,differs,differs,experiments/shallow-search/README.md:16,
+experiments/shallow-search/score.py,$D $O/dev.csv,differs,differs,experiments/shallow-search/README.md:16,
+experiments/shallow-search/test.py,,no record read,no record read,experiments/shallow-search/README.md:16,
+experiments/shape-return.py,$D,differs,differs,experiments/README.md:21809,
+experiments/shared-search/check.py,$D $O/april.csv --april,differs,differs,experiments/README.md:42514,
+experiments/shared-search/check.py,$D $O/development.csv,differs,differs,experiments/README.md:42514,
+experiments/shared-search/score.py,$D --april --rows $O/april.csv,same,differs,experiments/README.md:42514,
+experiments/shared-search/score.py,$D --rows $O/development.csv,same,differs,experiments/README.md:42514,
+experiments/ship_noise_vowel_audit.py,--results-xlsx $D/S82R/Results.xlsx --codasp-urn $O/codasp_w_urn.csv --s06 $D/S06 --s58b $D/S58B/codamd.csv --boot-reps 1000,input missing,input missing,experiments/README.md:14428,FileNotFoundError: [Errno 2] No such file or directory: '$O/codasp_w_urn.csv'
+experiments/side_roll.py,$D,same,differs,experiments/README.md:16794,
+experiments/sixth.py,$D --details --movement --birth,input missing,input missing,experiments/README.md:3361,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/sleepers-face/check.py,$D/S06,same,same,experiments/sleepers-face/README.md:8,
+experiments/sleepers-face/check.py,$D/S06 --awake,differs,differs,experiments/sleepers-face/README.md:8,
+experiments/sleepers-face/posture.py,$D/S06,same,same,experiments/sleepers-face/README.md:8,
+experiments/sleepers-face/score.py,$D/S06 --real,same,same,experiments/sleepers-face/README.md:8,
+experiments/sleeping-heart/after.py,$D/S06 $D/S19A.csv,differs,differs,experiments/sleeping-heart/README.md:8,
+experiments/sleeping-heart/check.py,$D/S06,same,same,experiments/sleeping-heart/README.md:8,
+experiments/sleeping-heart/offwhale_check.py,$D/S06,differs,differs,experiments/sleeping-heart/README.md:23,
+experiments/sleeping-heart/score.py,$D/S06 --developed,same,same,experiments/sleeping-heart/README.md:8,
+experiments/sleeping-heart/score.py,$D/S06 --real,same,same,experiments/sleeping-heart/README.md:8,
+experiments/small_caller_rise.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,same,differs,experiments/README.md:36473,
+experiments/small_caller_rise_posthoc.py,--retag $D --tags $D/S06,input missing,input missing,experiments/small-caller-rise-posthoc-output.md:8,IsADirectoryError: [Errno 21] Is a directory: '$D'
+experiments/small_caller_rise_power.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,same,same,experiments/README.md:36473,
+experiments/small_caller_rise_recount.py,--retag $D/S19A/dswp-2014-2016-retagged-maor-2025.csv --tags $D/S06,same,same,experiments/README.md:36473,
+experiments/sonar-on/check.py,$D/S429C/clall.txt $O/rows.txt $D/S06,same,same,experiments/README.md:13709,
+experiments/sonar-on/check.py,$D/S429C/clall.txt $O/rows.txt $D/S06 --rows,same,same,experiments/README.md:13709,
+experiments/spacing_change.py,$O/input.csv,input missing,input missing,experiments/README.md:16820,FileNotFoundError: [Errno 2] No such file or directory: '$O/input.csv'
+experiments/spacing_change.py,$O/input.csv $D,input missing,input missing,experiments/README.md:16836,FileNotFoundError: [Errno 2] No such file or directory: '$O/input.csv'
+experiments/spectral_entry.py,$D --details,same,differs,experiments/README.md:9358,
+experiments/spectral_glide.py,$D --clock 091a,same,same,experiments/README.md:10294,
+experiments/spectral_glide.py,$D --clock 091b,same,same,experiments/README.md:10294,
+experiments/spectral_glide.py,$D --rows,same,differs,experiments/README.md:10294,
+experiments/spectral_imitation.py,$D,no record read,no record read,experiments/spectral-imitation.md:94,
+experiments/spectral_order_turn.py,$D --rows,same,differs,experiments/README.md:10314,
+experiments/spectrum_depth.py,$D --details,differs,differs,experiments/spectrum-depth.md:107,
+experiments/spectrum_phase.py,$D --details,differs,differs,experiments/spectrum-phase.md:80,
+experiments/spectrum_posture.py,$D --details,differs,differs,experiments/spectrum-posture.md:80,
+experiments/split_switch.py,$D/S01/sperm-whale-dialogues.csv --details --sensitivity,no record read,no record read,experiments/README.md:2650,
+experiments/split_switch.py,$D/S01/sperm-whale-dialogues.csv --details --sensitivity --tags $D/S06,same,differs,experiments/README.md:2695,
+experiments/split_switch_check.py,$D/S01/sperm-whale-dialogues.csv,no record read,no record read,experiments/README.md:2650,
+experiments/split_switch_check.py,$D/S01/sperm-whale-dialogues.csv --tags $D/S06,same,differs,experiments/README.md:2695,
+experiments/start-before-turn/check.py,$D $O/race.csv,same,same,experiments/README.md:40087,
+experiments/stay_witness.py,$D --details,error after reading a record,error after reading a record,experiments/stay-witness.md:246,FileNotFoundError: [Errno 2] No such file or directory: '$D/T211/long-return.csv'
+experiments/stay_witness.py,$D --details --clock,error after reading a record,error after reading a record,experiments/README.md:6237,FileNotFoundError: [Errno 2] No such file or directory: '$D/T211/long-return.csv'
+experiments/steering/check.py,$D $O/results,same,same,theories/failed/steering.md:95,
+experiments/steering/score.py,$D,same,differs,theories/failed/steering.md:95,
+experiments/step_radius.py,$D,same,differs,experiments/README.md:26255,
+experiments/step_radius_check.py,$D,same,differs,experiments/README.md:26255,
+experiments/stereo_swing.py,$D $O/cases.csv,error,error,experiments/README.md:40258,"input check failed for 219 files, e.g. ['S07/1204.wav', 'S07/1205.wav', 'S07/1206.wav']"
+experiments/stereo_swing_check.py,$D $O/cases.csv $D/clall.txt,input missing,input missing,experiments/README.md:40258,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1204.wav'
+experiments/still_time.py,$D,same,same,experiments/README.md:33858,
+experiments/stillness.py,$D,differs,differs,experiments/README.md:38590,
+experiments/stillness.py,$D --calibrate,differs,differs,experiments/README.md:38590,
+experiments/stillness.py,$D --followup,too slow,too slow,experiments/README.md:38590,
+experiments/stillness.py,$D --slide 1 24,differs,differs,experiments/README.md:38590,
+experiments/stillness_check.py,$D,same,differs,experiments/README.md:38590,
+experiments/strangers/replay_1546.py,$D/S06,differs,differs,experiments/README.md:44519,
+experiments/stretch.py,$D --details,same,differs,experiments/README.md:4771,
+experiments/stroke_pause.py,$D --details,differs,differs,experiments/README.md:14839,
+experiments/stroke_pause.py,$D --diagnostics --perms 0,differs,differs,experiments/README.md:14839,
+experiments/stroke_pause.py,$D --test,differs,differs,experiments/README.md:14839,
+experiments/stroke_pause.py,$D --zero-ici-unknown,differs,differs,experiments/README.md:14839,
+experiments/stroke_pause_check.py,$D --cases checker.tsv,differs,differs,experiments/README.md:14839,
+experiments/stroke_pause_check.py,$D --diagnostics,differs,differs,experiments/README.md:14839,
+experiments/stroke_pause_check.py,$D --zero-ici-unknown,differs,differs,experiments/README.md:14839,
+experiments/stroke_pause_check.py,--test,no record read,no record read,experiments/README.md:14839,
+experiments/sudden_move.py,$D --details,differs,differs,experiments/README.md:14015,
+experiments/sudden_move_check.py,$D,differs,differs,experiments/README.md:14015,
+experiments/surface_opening_check.py,$D,same,differs,experiments/README.md:43075,
+experiments/surface_pairs.py,$D/S01/sperm-whale-dialogues.csv $D/S06,differs,differs,experiments/README.md:29268,
+experiments/sweep_lag.py,$D $O/forecasts.tsv,differs,differs,experiments/README.md:24049,
+experiments/sweep_lag_check.py,$D $O/forecasts.tsv,same,same,experiments/README.md:24049,
+experiments/swim-rhythm/check.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/swim-rhythm/README.md:8,
+experiments/swim-rhythm/score.py,$D/retagged/codas.csv $D/S06 --planted,differs,differs,experiments/swim-rhythm/README.md:8,
+experiments/swim-rhythm/score.py,$D/retagged/codas.csv $D/S06 --real,differs,differs,experiments/swim-rhythm/README.md:8,
+experiments/swing.py,$D,same,differs,experiments/README.md:19434,
+experiments/swing_check.py,$D $O/swing.txt,same,differs,experiments/README.md:19434,
+experiments/switch_flag.py,$D --details,no record read,no record read,experiments/README.md:16308,
+experiments/switch_review.py,$D --grid $O/grid.tsv,no record read,no record read,experiments/README.md:16336,
+experiments/switch_transfer.py,$D,input missing,input missing,experiments/README.md:16989,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/tagged-course/course.py,blind $D,differs,differs,experiments/README.md:15159,
+experiments/tagged-course/course.py,clocks $D,no record read,no record read,experiments/README.md:15159,
+experiments/tagged-course/course.py,score $D,differs,differs,experiments/README.md:15159,
+experiments/tagged-course/one_repair.py,$D $D-mag $D-acc,error after reading a record,error after reading a record,experiments/README.md:15171,FileNotFoundError: [Errno 2] No such file or directory: '$D-mag/s19a.csv'
+experiments/test_click_clock.py,,no record read,no record read,experiments/README.md:38634,
+experiments/test_heard_call.py,,no record read,no record read,experiments/README.md:38548,
+experiments/test_join_advance.py,,no record read,no record read,experiments/README.md:27799,
+experiments/test_obs403.py,$D $D,input missing,input missing,experiments/README.md:35704,FileNotFoundError: [Errno 2] No such file or directory: '$D/windows.csv'
+experiments/test_paired_pitch_rhythm.py,,no record read,no record read,experiments/README.md:40402,
+experiments/test_stillness.py,,no record read,no record read,experiments/README.md:38590,
+experiments/thirty/c4_bottom.py,$D,same,same,experiments/README.md:38698,
+experiments/thirty/e6.py,$D --calibrate OUT/e2.txt OUT/e4.txt,no record read,no record read,experiments/README.md:38698,
+experiments/thirty/e6.py,$D --score OUT/e2.txt OUT/e4.txt,input missing,input missing,experiments/README.md:38698,FileNotFoundError: [Errno 2] No such file or directory: 'OUT/e2.txt'
+experiments/thirty/e6.py,$D --selftest,no record read,no record read,experiments/README.md:38698,
+experiments/thirty/test_common.py,,no record read,no record read,experiments/README.md:38698,
+experiments/three_click_pitch.py,$D --events,same,differs,experiments/README.md:11531,
+experiments/three_click_pitch.py,$D --transfer --events,same,differs,experiments/README.md:11531,
+experiments/tilt-mismatch/check.py,$D $O/tilt-dev.csv $O/tilt-later.csv,same,same,experiments/README.md:9403,
+experiments/tilt_side.py,$D,differs,differs,experiments/README.md:26898,
+experiments/tilt_side_check.py,$D,differs,differs,experiments/README.md:26898,
+experiments/translator/replay.py,,error,error,experiments/translator/README.md:12,ModuleNotFoundError: No module named 'requests'
+experiments/turn-excess/check.py,$D $O/early.csv $O/later.csv,same,differs,experiments/README.md:21944,
+experiments/turn_memory.py,$D --rows,no record read,no record read,experiments/README.md:21639,
+experiments/turn_path.py,$D --cases $O/first.tsv,same,differs,experiments/README.md:15490,
+experiments/turn_path.py,$D --reverse-pitch --diagnostics --cases $O/corrected.tsv,differs,differs,experiments/README.md:15490,
+experiments/turn_path_check.py,$D --cases $O/check.tsv,same,differs,experiments/README.md:15490,
+experiments/turn_path_check.py,$D --reverse-pitch --cases $O/repeat.tsv,same,differs,experiments/README.md:15490,
+experiments/turn_reversal.py,$D/retag.csv $D/S06 --details --transfer,same,differs,experiments/README.md:13459,
+experiments/turn_screen.py,$D --cases $O/screen.tsv,same,differs,experiments/README.md:15521,
+experiments/turn_screen_check.py,$D --cases $O/rescreen.tsv,same,stops on the cut records,experiments/README.md:15521,ValueError: Check the original table and six-place rounding
+experiments/turn_sign.py,$D --details --check,same,differs,experiments/README.md:14049,
+experiments/turn_timing.py,$D --details,differs,differs,experiments/README.md:17755,
+experiments/turn_timing.py,$D --tag-join --details,differs,differs,experiments/README.md:17755,
+experiments/turn_timing_check.py,$D $O/timing-tag.txt,differs,differs,experiments/README.md:17755,
+experiments/turn_timing_check.py,$D $O/timing.txt,differs,differs,experiments/README.md:17755,
+experiments/turn_window.py,$D,same,differs,experiments/README.md:6726,
+experiments/turn_window.py,$D --april,same,differs,experiments/README.md:6726,
+experiments/turn_window_check.py,$D $O/all.log --april,same,differs,experiments/README.md:6726,
+experiments/turn_window_check.py,$D $O/all.log --april --clocks,input missing,input missing,experiments/README.md:6793,FileNotFoundError: [Errno 2] No such file or directory: '$O/all.log'
+experiments/turn_window_check.py,$D $O/earlier.log,same,differs,experiments/README.md:6726,
+experiments/twin_start.py,$D,same,differs,experiments/README.md:6814,
+experiments/twin_start.py,$D --all,same,differs,experiments/README.md:6814,
+experiments/twin_start_check.py,$D $O/all.log --all,same,same,experiments/README.md:6814,
+experiments/twin_start_check.py,$D $O/earlier.log,same,same,experiments/README.md:6814,
+experiments/two-before/check.py,$D,input missing,input missing,experiments/README.md:26129,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1204.wav'
+experiments/two-before/surface.py,$D,error after reading a record,error after reading a record,experiments/README.md:26129,ValueError: Check file dswp-2014-2016-retagged-maor-2025.csv
+experiments/two-tags-one-whale/after.py,$D,input missing,input missing,experiments/README.md:41448,FileNotFoundError: [Errno 2] No such file or directory: '$D/Supplementary_data.Rdata'
+experiments/two-tags-one-whale/power.py,$D,input missing,input missing,experiments/README.md:41448,FileNotFoundError: [Errno 2] No such file or directory: '$D/Supplementary_data.Rdata'
+experiments/two-tags-one-whale/review.py,$D,input missing,input missing,experiments/README.md:41448,FileNotFoundError: [Errno 2] No such file or directory: '$D/Supplementary_data.Rdata'
+experiments/two-tags-one-whale/same_whale.py,$D,input missing,input missing,experiments/README.md:41448,FileNotFoundError: [Errno 2] No such file or directory: '$D/Supplementary_data.Rdata'
+experiments/two-tags-one-whale/same_whale.py,$D --dev,input missing,input missing,experiments/README.md:41448,FileNotFoundError: [Errno 2] No such file or directory: '$D/Supplementary_data.Rdata'
+experiments/two_kinds.py,$D blend,same,same,experiments/README.md:43976,
+experiments/two_kinds.py,$D control slide,same,same,experiments/README.md:43976,
+experiments/two_kinds.py,$D counts,same,same,experiments/README.md:43976,
+experiments/two_kinds.py,$D ends,same,same,experiments/README.md:43976,
+experiments/two_kinds.py,$D score,same,same,experiments/README.md:43976,
+experiments/two_kinds_checks.py,$D,same,same,experiments/README.md:43976,
+experiments/two_kinds_follow.py,$D control,stops on the cut records,differs,experiments/README.md:43976,IndexError: index 306018 is out of bounds for axis 0 with size 305980
+experiments/two_kinds_follow.py,$D score,stops on the cut records,differs,experiments/README.md:43976,IndexError: index 306018 is out of bounds for axis 0 with size 305980
+experiments/two_kinds_follow_all.py,$D,stops on the cut records,differs,experiments/README.md:43976,IndexError: index 306018 is out of bounds for axis 0 with size 305980
+experiments/two_kinds_follow_checks.py,$D,stops on the cut records,differs,experiments/README.md:43976,IndexError: index 306018 is out of bounds for axis 0 with size 305980
+experiments/two_kinds_second.py,$D,stops on the cut records,differs,experiments/README.md:43976,IndexError: index 306018 is out of bounds for axis 0 with size 305980
+experiments/two_listeners_check.py,$D/S19A/retagged.csv $D/S82R/Results.xlsx $O/two-listeners.txt,no record read,no record read,experiments/README.md:28784,
+experiments/two_listeners_check.py,$D/S19A/retagged.csv $D/S82R/Results.xlsx $O/two-listeners.txt --context $D,input missing,input missing,experiments/README.md:28817,FileNotFoundError: [Errno 2] No such file or directory: '$O/two-listeners.txt'
+experiments/two_next_moves_check.py,$D experiments/beat-pace-trains.txt,differs,differs,experiments/README.md:40666,
+experiments/two_tag_pause.py,$D,same,differs,experiments/README.md:7061,
+experiments/two_tag_pause_check.py,$D $O/main.log,same,stops on the cut records,experiments/README.md:7061,AssertionError
+experiments/two_view_pulses.py,$D --details,no record read,no record read,experiments/README.md:12424,
+experiments/unanswered_turn.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,same,same,experiments/README.md:44374,
+experiments/unanswered_turn_check.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,same,same,experiments/README.md:44374,
+experiments/unanswered_turn_latency.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,same,same,experiments/README.md:44374,
+experiments/unfamiliar_turns.py,$D --details,same,differs,experiments/README.md:41200,
+experiments/variety_next.py,$D --details,same,differs,experiments/README.md:17341,
+experiments/vertical_pace.py,$D --details,same,differs,experiments/README.md:11266,
+experiments/vertical_path.py,$D --rows,same,differs,experiments/README.md:20992,
+experiments/voice_quorum.py,$D/S19A/dswp-2014-2016-retagged-maor-2025.csv $D/S06,differs,differs,experiments/README.md:43841,
+experiments/voice_stability.py,$D --details,no record read,no record read,experiments/voice-stability.md:50,
+experiments/vowel-pairs/check.py,$D,same,same,experiments/vowel-pairs/README.md:152,
+experiments/vowel-pairs/run.py,$D $O/grid.csv,differs,differs,experiments/vowel-pairs/README.md:152,
+experiments/vowel-shake/check.py,$D,same,differs,experiments/README.md:1747,
+experiments/vowel-shake/run.py,$D,same,differs,experiments/README.md:1747,
+experiments/vowel.py,$D --events --transfer,same,differs,experiments/README.md:8591,
+experiments/vowel.py,$D --events --transfer --automated,same,differs,experiments/README.md:8591,
+experiments/vowel_length.py,$D control,same,same,experiments/README.md:43761,
+experiments/vowel_length.py,$D score1,same,differs,experiments/README.md:43761,
+experiments/vowel_length.py,$D score2,same,same,experiments/README.md:43761,
+experiments/vowel_length_after.py,$D,same,same,experiments/README.md:43761,
+experiments/vowel_move.py,,input missing,input missing,experiments/README.md:20710,vowel_move.py: error: the following arguments are required: root
+experiments/vowel_move.py,$D,same,differs,experiments/README.md:10186,
+experiments/vowel_move.py,$D --auto,same,differs,experiments/README.md:10186,
+experiments/vowel_move.py,$D --details,same,differs,experiments/README.md:10186,
+experiments/vowel_move.py,$D --rounded,same,differs,experiments/README.md:10186,
+experiments/vowel_move_check.py,$D,same,differs,experiments/README.md:10186,
+experiments/vowel_move_check.py,$D --rounded,same,differs,experiments/README.md:10186,
+experiments/w02-before-crossing/score.py,DATA --cases CASES,input missing,input missing,experiments/README.md:43065,FileNotFoundError: [Errno 2] No such file or directory: 'DATA/retag.csv'
+experiments/w02_companions.py,--dialogues $D/S01/sperm-whale-dialogues.csv --tags $D/S06,same,same,experiments/README.md:37104,
+experiments/w02_later.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S01/retag.csv --tags $D/S06 --a1,same,same,experiments/README.md:31723,
+experiments/w02_later.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S01/retag.csv --tags $D/S06 --dev,differs,differs,experiments/README.md:31723,
+experiments/w02_later.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S01/retag.csv --tags $D/S06 --later,differs,differs,experiments/README.md:31723,
+experiments/w02_later_check.py,$D/S01/sperm-whale-dialogues.csv $D/S01/retag.csv $D/S06,same,differs,experiments/README.md:31723,
+experiments/w02_later_posthoc.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S01/retag.csv --tags $D/S06,same,differs,experiments/README.md:31723,
+experiments/w02_later_review2.py,--dialogues $D/S01/sperm-whale-dialogues.csv --retag $D/S01/retag.csv --tags $D/S06,differs,differs,experiments/README.md:31723,
+experiments/w02_measurement.py,$D,same,stops on the cut records,experiments/README.md:1919,ValueError: Check source attribution for row 3290
+experiments/w02_overlap.py,$D --audio,error after reading a record,error after reading a record,experiments/README.md:1935,FileNotFoundError: [Errno 2] No such file or directory: '$D/S07/1.wav'
+experiments/w02_right_edge.py,--dialogues $D/S01/sperm-whale-dialogues.csv --tags $D/S06,same,stops on the cut records,experiments/README.md:1897,KeyError: 3290
+experiments/w02_right_edge_check.py,--dialogues $D/S01/sperm-whale-dialogues.csv --tags $D/S06,same,stops on the cut records,experiments/README.md:1897,KeyError: 3290
+experiments/wearer_transfer.py,$D $D,input missing,input missing,experiments/README.md:26959,IsADirectoryError: [Errno 21] Is a directory: '$D'
+experiments/wearer_transfer_check.py,$D $D,input missing,input missing,experiments/README.md:26959,IsADirectoryError: [Errno 21] Is a directory: '$D'
+experiments/when_known.py,$D --details,input missing,input missing,experiments/README.md:19219,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/which-ear/check.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/which-ear/README.md:8,
+experiments/which-ear/score.py,$D/retagged/codas.csv $D/S06 --planted,differs,differs,experiments/which-ear/README.md:8,
+experiments/which-ear/score.py,$D/retagged/codas.csv $D/S06 --real,differs,differs,experiments/which-ear/README.md:8,
+experiments/which-ear/under.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/which-ear/README.md:8,
+experiments/who-bends-first/after.py,$D/S06,same,same,experiments/README.md:42867,
+experiments/who-bends-first/checks.py,$D/S06,same,same,experiments/README.md:42867,
+experiments/who-bends-first/corrected.py,$D/S06,same,same,experiments/README.md:42867,
+experiments/who-bends-first/corrected.py,$D/S06 --plan,same,same,experiments/README.md:42867,
+experiments/who-bends-first/recount.py,$D/S06,same,same,experiments/README.md:42867,
+experiments/who-bends-first/review.py,$D/S06,same,same,experiments/README.md:42867,
+experiments/who-bends-first/table_061.py,--check experiments/who-bends-first/departures-061.csv,no record read,no record read,experiments/README.md:42867,
+experiments/who-bends-first/who_bends_first.py,$D/S06,same,same,experiments/README.md:42867,
+experiments/who-bends-first/who_bends_first.py,$D/S06 --plan,same,same,experiments/README.md:42867,
+experiments/who-waits/after.py,$D/S06,differs,differs,experiments/README.md:41873,
+experiments/who-waits/checks.py,$D/S06,differs,differs,experiments/README.md:41873,
+experiments/who-waits/recount.py,$D/S06,differs,differs,experiments/README.md:41873,
+experiments/who-waits/who_waits.py,$D/S06,differs,differs,experiments/README.md:41873,
+experiments/who-waits/who_waits.py,$D/S06 --plan,differs,differs,experiments/README.md:41873,
+experiments/within_rhythm.py,$D --details,no record read,no record read,experiments/README.md:14524,
+experiments/within_rhythm.py,$D --details --checks,same,differs,experiments/README.md:14540,
+experiments/within_rhythm.py,$D --transfer --details,input missing,input missing,experiments/README.md:14524,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/within_rhythm.py,$D --transfer --details --checks,input missing,input missing,experiments/README.md:14540,FileNotFoundError: [Errno 2] No such file or directory: '$D/S04/sw140b_Coda_28.xls'
+experiments/without_091.py,$D,same,same,experiments/README.md:38634,
+experiments/woken/check.py,$D/retagged/codas.csv $D/S06,differs,differs,experiments/woken/README.md:8,
+experiments/woken/score.py,$D/retagged/codas.csv $D/S06 --planted,stops on the cut records,differs,experiments/woken/README.md:8,IndexError: index 30828 is out of bounds for axis 0 with size 30657
+experiments/woken/score.py,$D/retagged/codas.csv $D/S06 --real,stops on the cut records,differs,experiments/woken/README.md:8,IndexError: index 30828 is out of bounds for axis 0 with size 30657
+experiments/young_check.py,$D $O/development.txt $O/calf.txt,input missing,input missing,experiments/README.md:4517,FileNotFoundError: [Errno 2] No such file or directory: '$D/labels.csv'
+experiments/young_clock.py,$D,input missing,input missing,experiments/README.md:4552,FileNotFoundError: [Errno 2] No such file or directory: '$D/T18.pdf'
+experiments/young_depth.py,$D --calf --details,input missing,input missing,experiments/README.md:4517,FileNotFoundError: [Errno 2] No such file or directory: '$D/labels.csv'
+experiments/young_depth.py,$D --details,input missing,input missing,experiments/README.md:4517,FileNotFoundError: [Errno 2] No such file or directory: '$D/labels.csv'
+experiments/young_tilt_check.py,$D $O/dev.txt $O/later.txt,input missing,input missing,experiments/README.md:4142,FileNotFoundError: [Errno 2] No such file or directory: '$D/marks.csv'

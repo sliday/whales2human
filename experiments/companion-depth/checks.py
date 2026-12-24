@@ -32,8 +32,8 @@ def lagged(lag, soon=0, late=1e9):
         return total / n
 
 
-def fit(m, *cues, extra=None):
-    w = cd.weights(S.date[m])
+def fit(m, *cues, extra=None, w=None):
+    w = cd.weights(S.date[m]) if w is None else w
     Z = cd.own(S.y[m], S.h1[m], S.m3[m])
     if extra is not None:
         Z = np.column_stack([Z, extra[m]])
@@ -43,13 +43,14 @@ def fit(m, *cues, extra=None):
 
 
 def boot(m, f, n=4000):
-    """95% interval from resampling dates."""
+    """95% interval from resampling dates. A date drawn twice counts twice (before 23 December 2026 it counted once)."""
     rng, days = np.random.default_rng(3), np.unique(S.date[m])
+    of = {d: np.flatnonzero(m & (S.date == d)) for d in days}
     out = []
     for _ in range(n):
-        i = np.concatenate([np.flatnonzero(m & (S.date == d)) for d in rng.choice(days, len(days))])
+        i = [of[d] for d in rng.choice(days, len(days))]
         try:
-            out.append(f(i))
+            out.append(f(np.concatenate(i), np.concatenate([np.full(len(k), 1 / len(k)) for k in i])))
         except np.linalg.LinAlgError:
             pass
     return np.percentile(out, [2.5, 97.5])
@@ -63,7 +64,7 @@ if part == "neighbours":
         m = np.isfinite(c) & np.isfinite(other)
         a, b = fit(m, c)[0], fit(m, other)[0]
         both = fit(m, c, other)
-        ci = boot(m, lambda i: fit(i, c)[0] - fit(i, other)[0])
+        ci = boot(m, lambda i, w: fit(i, c, w=w)[0] - fit(i, other, w=w)[0])
         print(f"{name:26s} cases {m.sum():3d}  latest alone {a:+.3f}  this one alone {b:+.3f}  "
               f"latest minus this {a - b:+.3f} ({ci[0]:+.2f} to {ci[1]:+.2f})  together: latest {both[0]:+.3f}, this {both[1]:+.3f}")
     m = np.isfinite(c) & np.isfinite(before) & np.isfinite(after)

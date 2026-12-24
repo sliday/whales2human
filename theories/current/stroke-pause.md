@@ -518,6 +518,16 @@ permutations, so no number changed. p stays 0.053, and the verdict stays
 plan rule p is 0.013, see the
 [correction](#correction-coda-end-unknown-only-above-40-clicks).)
 
+## Later measurement checks
+
+[Two sensors](../failed/second-sensor.md) checked magnetic crossings
+under the earlier end rule. [Stroke replay](../failed/stroke-replay.md)
+checked all 15 delays under the corrected rule. Seven had unstable
+earlier amplitudes. Both oscillations weakened by more than half in
+4/8 stable cases. The rejection of a majority is fragile. Excluding
+already overdue line 741 post hoc gives 4/7. The stroke interpretation
+remains open.
+
 ## Next test
 
 Freeze the plan rule unchanged, for listeners in every direction, and

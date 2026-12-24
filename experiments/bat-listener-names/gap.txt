@@ -1,0 +1,15 @@
+a planted sign that is there at any distance, 200 tries for each size
+size 0.045
+   cut  60 s: real near 0.550, far 0.568, gap 0.019; planted gap 0.002 (sd 0.034), as large in 56 of 200
+   cut 120 s: real near 0.519, far 0.594, gap 0.075; planted gap 0.002 (sd 0.028), as large in 1 of 200
+   cut 180 s: real near 0.538, far 0.589, gap 0.051; planted gap 0.003 (sd 0.028), as large in 11 of 200
+   cut 300 s: real near 0.551, far 0.607, gap 0.056; planted gap -0.001 (sd 0.032), as large in 3 of 200
+   the largest of the four gaps, in chance spreads: real 2.62, planted as large in 3 of 200
+   no cut, correlation of right with log time apart: real 0.049, planted 0.006 (sd 0.020), as large in 6 of 200
+size 0.055
+   cut  60 s: real near 0.550, far 0.568, gap 0.019; planted gap 0.001 (sd 0.034), as large in 54 of 200
+   cut 120 s: real near 0.519, far 0.594, gap 0.075; planted gap 0.001 (sd 0.027), as large in 3 of 200
+   cut 180 s: real near 0.538, far 0.589, gap 0.051; planted gap 0.002 (sd 0.027), as large in 6 of 200
+   cut 300 s: real near 0.551, far 0.607, gap 0.056; planted gap 0.001 (sd 0.031), as large in 8 of 200
+   the largest of the four gaps, in chance spreads: real 2.72, planted as large in 4 of 200
+   no cut, correlation of right with log time apart: real 0.049, planted 0.010 (sd 0.023), as large in 4 of 200

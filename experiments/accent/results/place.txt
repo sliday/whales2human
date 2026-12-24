@@ -1,0 +1,14 @@
+dates off Galapagos: {'FP': np.int64(7), 'PALI': np.int64(11), 'PO': np.int64(13), 'REG': np.int64(41), 'RI': np.int64(5), 'SH': np.int64(16), 'SI': np.int64(10)} years: {'FP': '1989-2014', 'PALI': '2013-2014', 'PO': '1978-1989', 'REG': '1985-1995', 'RI': '1985-2013', 'SH': '1985-2014', 'SI': '1987-1999'}
+Galapagos only: FP, PALI, PO, REG, RI, SH, SI
+   speed  r +0.63  one-sided p 0.0089 of 5040 orders
+   last   r +0.46  one-sided p 0.0185 of 5040 orders
+   first  r +0.28  one-sided p 0.0488 of 5040 orders
+dates elsewhere: {'FP': 19, 'PALI': 4, 'PO': 2, 'REG': 9, 'RI': 14, 'SH': 35, 'SI': 5}
+from Galapagos to elsewhere: FP, PALI, PO, REG, RI, SH, SI
+   speed  r +0.63  one-sided p 0.0171 of 5040 orders
+   last   r +0.47  one-sided p 0.0389 of 5040 orders
+   first  r +0.38  one-sided p 0.0218 of 5040 orders
+without Plus-One, Regular and Palindrome: FP, RI, SH, SI
+   speed  r +0.81  one-sided p 0.0417 of 24 orders
+   last   r +0.58  one-sided p 0.0833 of 24 orders
+   first  r +0.20  one-sided p 0.1667 of 24 orders

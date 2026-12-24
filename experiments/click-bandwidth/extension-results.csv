@@ -1,0 +1,5 @@
+date,site,file,rate_hz,blocks,level,edge,local,phase,no_reference,opportunities,hits_11k,absent_11k,first_miss_11k,hits_7k,absent_7k,first_miss_7k
+2009-11-06,SOCAL-R,SOCAL35R_sitR_091106_222845.x.flac,200000,2400,2299,0,0,0,93,8,8,0,,7,1,105695362/456/absent
+2009-11-08,SOCAL-R,SOCAL35R_sitR_091108_224500.x.flac,200000,1680,1645,0,0,0,35,0,0,0,,0,0,
+2010-04-18,SOCAL-R,SOCAL38R_DL29_100418_005615.x.flac,200000,2400,2192,0,0,0,208,0,0,0,,0,0,
+2013-03-11,DCPP-C,DCPP01C_DL67_130311_021500.x.flac,200000,2400,2228,0,0,3,165,4,4,0,,3,0,150172156/897/947

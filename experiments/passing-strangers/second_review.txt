@@ -1,0 +1,96 @@
+1. THE MEETING OF 2011: had the two groups met before? Nearest-in-time distance of each day, km
+            00823-00845  00838-00845  05654-00845  00823-05921  00838-05921  05654-05921
+  18 Jul              8           15            7            -            -            -
+  20 Jul             27           32           26           25           23           26
+  21 Jul             11           20           21            9           23           18
+  22 Jul             24           29           28           15           30           15
+  23 Jul             24           26           22           30           36           35
+  24 Jul             51           57           58           68           70           56
+  25 Jul             54           51           55           49           42           39
+  26 Jul             34           35           39           28           42           38
+  27 Jul             44           50           41           25           28           26
+  28 Jul             60           61           57           49           59           53
+  29 Jul             90           96           94           98           91           92
+  30 Jul             92           45           61           94           65           86
+  31 Jul             52           51           48           34           51           41
+  01 Aug             16           11           25            8            7            4
+  02 Aug             72           19           18           69           17           11
+  03 Aug              8           21           19            5           20           18
+  04 Aug              4            9            4            9            7            4
+  05 Aug             16            7           10           17            7            9
+  06 Aug             13           15           19           19           21           19
+  07 Aug             32           34           21           27           33           25
+  08 Aug             22            -           27           19            -           39
+  09 Aug             18            -           16           14            -           22
+  10 Aug              2            -            5           13            -           10
+  11 Aug             32            -           27           27            -           25
+  12 Aug             23            -           33           30            -           45
+  13 Aug             22            -           40           25            -           38
+  14 Aug             26            -           27           40            -           27
+  15 Aug             19            -           21           28            -           29
+  16 Aug              -            -            -           38            -           23
+  17 Aug             27            -            -           43            -           34
+  18 Aug              -            -            -           90            -           89
+  19 Aug              -            -            -           36            -           30
+  20 Aug              7            -            6            7            -            4
+  21 Aug             75            -            -           69            -            -
+  22 Aug             52            -            -            -            -            -
+  23 Aug             33            -            -           39            -            -
+  days of pairs within 20 km: July 8 of 75, August 44 of 92; within 35 km in August 76
+  first three positions of 00845: 18 Jul 14:56 28.652 -88.489; 20 Jul 19:35 28.539 -88.033; 20 Jul 19:47 28.539 -88.038
+  The archive's list of tags gives 20 July 19:20 for the GPS tag of 00845. Its other tag has the same place of tagging and,
+  as time, the second of its first position, 18 July 14:56:57. That position lies 47 km from the place of tagging.
+  without that one position: strangers 74 steps, 14 meetings, 22 days
+  the score without that position                      strangers +0.602 (+0.34 to +0.80)  companions +0.855 (+0.80 to +0.90)  difference +0.25 (+0.05 to +0.51)
+                                                       less half +0.174 (-0.08 to +0.37)  without the longest meeting +0.463 against half 0.427  UNDECIDED
+
+2. HOW NEAR THE VERDICT IS TO THE OTHERS
+  as scored                                            strangers +0.591 (+0.31 to +0.80)  companions +0.857 (+0.81 to +0.90)  difference +0.27 (+0.05 to +0.55)
+                                                       less half +0.163 (-0.12 to +0.38)  without the longest meeting +0.431 against half 0.428  UNDECIDED
+  direction only                                       strangers +0.377 (+0.07 to +0.66)  companions +0.784 (+0.68 to +0.87)  difference +0.41 (+0.10 to +0.72)
+                                                       less half -0.015 (-0.33 to +0.28)  without the longest meeting +0.156 against half 0.392  COMPANY
+  2011 left out of everything                          strangers +0.431 (+0.00 to +0.75)  companions +0.822 (+0.72 to +0.90)  difference +0.39 (+0.06 to +0.83)
+                                                       less half +0.020 (-0.41 to +0.34)  without the longest meeting +0.330 against half 0.411  UNDECIDED
+  direction only, 2011 left out                        strangers +0.156 (-0.20 to +0.51)  companions +0.730 (+0.56 to +0.87)  difference +0.57 (+0.19 to +0.96)
+                                                       less half -0.209 (-0.57 to +0.15)  without the longest meeting +0.177 against half 0.365  COMPANY
+  median speed of the strangers of 2011: 56 km a day
+  median speed of the other strangers: 41 km a day
+  median speed of companions: 45 km a day
+
+3. WHOLE MEETINGS DRAWN AGAIN instead of days: days of one meeting are not separate
+  as scored, but whole meetings drawn                  strangers +0.591 (+0.15 to +0.80)  companions +0.857 (+0.74 to +0.89)  difference +0.27 (+0.03 to +0.70)
+                                                       less half +0.163 (-0.28 to +0.38)  without the longest meeting +0.431 against half 0.428  UNDECIDED
+
+4. EACH STEP COUNTS ONE, not each day of a meeting: the count used before the 2011 distances were seen
+  each step one, days drawn                            strangers +0.746 (+0.51 to +0.86)  companions +0.865 (+0.83 to +0.90)  difference +0.12 (-0.00 to +0.35)
+                                                       less half +0.313 (+0.08 to +0.43)  without the longest meeting +0.460 against half 0.433  PLACE
+  each step one, whole meetings drawn                  strangers +0.746 (+0.18 to +0.85)  companions +0.865 (+0.75 to +0.89)  difference +0.12 (-0.04 to +0.67)
+                                                       less half +0.313 (-0.24 to +0.43)  without the longest meeting +0.460 against half 0.433  UNDECIDED
+
+5. RULES THAT ONLY THE PROGRAM HELD
+  a day of companions counts one over all distances    strangers +0.591 (+0.32 to +0.80)  companions +0.854 (+0.79 to +0.90)  difference +0.26 (+0.04 to +0.54)
+                                                       less half +0.164 (-0.11 to +0.38)  without the longest meeting +0.431 against half 0.427  UNDECIDED
+  every day begins 6 hours later                       strangers +0.512 (+0.27 to +0.71)  companions +0.858 (+0.81 to +0.90)  difference +0.35 (+0.14 to +0.59)
+                                                       less half +0.083 (-0.16 to +0.28)  without the longest meeting +0.286 against half 0.429  UNDECIDED
+  days of a meeting of strangers: 6 days 1 times, 3 days 1 times, 2 days 1 times, 1 days 10 times; the longest is alone at the top, so no tie was broken
+
+6. POSITIONS FROM GPS ONLY
+  strangers whose four positions are all GPS: +0.65 by step (12 steps)
+  companions whose four positions are all GPS: +0.98 by step (94 steps)
+
+7. SAME PLACE, OTHER TIME: steps of single whales, another whale's step from within 20 km, this long before or after
+  1745 steps
+  under 6 h      +0.76 (662 pairs of steps)
+  6 h to 1 day   +0.18 (778 pairs of steps)
+  1 to 2 days    -0.03 (674 pairs of steps)
+  2 to 3 days    +0.00 (607 pairs of steps)
+  3 to 10 days   +0.06 (3574 pairs of steps)
+  10 to 30 days  +0.03 (5258 pairs of steps)
+  another year   +0.03 (35434 pairs of steps)
+
+8. SEX, 2002 to 2005, as the archive lists it: does the extra agreement of companions come from alike sexes?
+  whales: Female 34, Indeterminate 11, Male 6
+  strangers  both female -0.11  (8 steps, 5 meetings)
+  strangers  all others  +0.70  (16 steps, 7 meetings)
+  companions both female +0.82  (62 steps, 23 meetings)
+  companions all others  +0.90  (34 steps, 12 meetings)

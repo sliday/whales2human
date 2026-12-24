@@ -1,0 +1,6 @@
+beyond 135, all: 16 tags, 298 rolls, by the left 46% (exact p 0.520), spread 18.3 points, chance 12.8, p 0.0033; every other dive against the rest r +0.72 (13 tags, p 0.0018)
+beyond 135, names in m: 4 tags, 85 rolls, by the left 71% (exact p 0.250), spread 16.2 points, chance 10.4, p 0.0440; every other dive against the rest r +nan (0 tags, p nan)
+beyond 135, the others: 12 tags, 213 rolls, by the left 38% (exact p 0.048), spread 14.8 points, chance 12.0, p 0.1019; every other dive against the rest r +0.66 (10 tags, p 0.0206)
+beyond 90, all: 19 tags, 522 rolls, by the left 44% (exact p 0.228), spread 19.7 points, chance 11.4, p 0.0007; every other dive against the rest r +0.53 (16 tags, p 0.0164)
+beyond 90, names in m: 4 tags, 114 rolls, by the left 67% (exact p 0.250), spread 15.7 points, chance 9.6, p 0.0240; every other dive against the rest r +nan (0 tags, p nan)
+beyond 90, the others: 15 tags, 408 rolls, by the left 37% (exact p 0.022), spread 16.7 points, chance 10.4, p 0.0013; every other dive against the rest r +0.45 (13 tags, p 0.0576)

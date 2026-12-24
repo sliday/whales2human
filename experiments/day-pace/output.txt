@@ -1,0 +1,9 @@
+VOTE 1, the pace as it is: likeness +0.43, one-sided p 0.0062; without any one day +0.29 to +0.56; a true 0.5 reads this low or lower in 58.1%
+    every day counted once: +0.51, p 0.0034
+VOTE 2, at equal depth: likeness +0.44, one-sided p 0.0046; without any one day +0.29 to +0.56; a true 0.5 reads this low or lower in 58.2%
+    every day counted once: +0.52, p 0.0028
+Beside the votes, no decision
+    days: pm10_222 +0.4, pm10_228 +0.3, pm13_061 -0.3, sw02_238 -2.4, sw02_254 +0.4, sw03_165 +1.2, sw03_197 +1.4, sw03_206 +0.6, sw03_249 +1.5, sw03_253 +1.1, sw14_106 +0.4, sw14_114 -0.2, sw14_119 +0.0, sw15_061 -0.2, sw15_078 -0.2, sw15_090 +0.6, sw15_091 +0.8, sw15_100 +1.8, sw18_140 -0.1, sw21_215 +0.1
+    Dominica 2015: one day, two families +0.09 (4 pairs); one family, two days +0.05 (6 pairs)
+    45 whales of known length, 14 pairs, depth held: +0.68, p 0.010
+    45 whales of known length, 14 pairs, depth and length held: +0.39, p 0.083

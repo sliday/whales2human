@@ -1,0 +1,6 @@
+4 tags on 3 dates, 259 trains, speed 1.66 m/s, scatter within dives 15%
+trust of the speed 1: a slope of 1 gives +1.14 and falls below +0.44 in 2.5%, a slope of 0 does so in 79%; a slope of 0 goes above +0.87 in 2.5%, a slope of 1 does so in 78%
+trust of the speed 0.7: a slope of 1 gives +0.82 and falls below +0.06 in 2.5%, a slope of 0 does so in 42%; a slope of 0 goes above +0.86 in 2.5%, a slope of 1 does so in 48%
+THE VOTE, slope of the turning on the speed -1.12, trust 1: p 0.0010 if the turning follows the speed (slope 1), p 1.0000 if it does not (slope 0)
+THE VOTE, slope of the turning on the speed -1.12, trust 0.7: p 0.0010 if the turning follows the speed (slope 1), p 1.0000 if it does not (slope 0)
+beside it, on the gap -0.43 (-0.87 to +0.13); on the speed above zero on 0 of 4: 17_186a -0.64 (36), 17_186b -2.26 (53), 17_188a -0.92 (70), 17_191a -0.74 (100)

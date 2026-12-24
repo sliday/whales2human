@@ -1,0 +1,6 @@
+R1 held-out single credits, relative arrival order within excerpts (|dt| <= 30 s)
+  concordant 149, discordant 4, ties 2; distinct matched codas used 62
+    sw091a/sw091b: concordant 121, discordant 3, ties 2, codas 46
+    sw119a/sw119b: concordant 28, discordant 1, ties 0, codas 16
+  clearing the #81 allowance (2 ms + 6 ms per s): concordant 1 of 149, discordant 0 of 4
+    conc: rows 2684/2754 (A call) and 2685/2755 (B call), 0.06 s apart, gap +4.30 ms, allowance 2.39 ms

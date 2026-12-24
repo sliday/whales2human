@@ -1,0 +1,35 @@
+folds, refits, lost cell, lost name, boundary ties 20 1789 28 0 0
+mask 0 144 variants 14730
+unsupported 0 0
+fit 0 0
+name 0 0
+rank 0 0
+direct 0 0
+first_change 28 144
+pair_change 30 262
+rerank_change 37 194
+threshold_change 65 226
+gate_change 59 110
+issue_lost 31 42
+issue_flipped 0 0
+gate 34 31 0 3 0
+veto 3 2 0 1 0
+score 3 2 0 1 0
+margin 3 2 0 1 0
+mask 1 305 variants 22406
+unsupported 0 0
+fit 0 0
+name 0 0
+rank 0 0
+direct 0 0
+first_change 53 366
+pair_change 64 375
+rerank_change 59 318
+threshold_change 83 337
+gate_change 81 283
+issue_lost 32 120
+issue_flipped 0 0
+gate 54 38 0 3 13
+veto 22 9 0 2 11
+score 22 10 0 2 10
+margin 22 10 0 2 10

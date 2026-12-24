@@ -1,0 +1,56 @@
+side of the recorder
+first 77 pairs. Same side (cos > .5) 76 across 1 opposite 0
+  same side                          +0.56 (+0.23 to +0.87)  76 pairs, 14 station-days
+  across or opposite                 only 1 pairs
+  opposite side                      only 0 pairs
+second 211 pairs. Same side (cos > .5) 145 across 55 opposite 11
+  same side                          +0.32 (+0.10 to +0.54)  145 pairs, 40 station-days
+  across or opposite                 +0.00 (-0.28 to +0.41)  66 pairs, 21 station-days
+  opposite side                      -0.44 (-1.00 to +0.43)  11 pairs, 7 station-days
+third 132 pairs. Same side (cos > .5) 113 across 11 opposite 8
+  same side                          +0.64 (+0.47 to +0.78)  113 pairs, 40 station-days
+  across or opposite                 +0.30 (-0.40 to +0.72)  19 pairs, 10 station-days
+  opposite side                      +0.45 (-0.29 to +1.00)  8 pairs, 5 station-days
+hat: whales of other recordings, by hours apart
+  first, same recording              +0.62 (+0.30 to +0.94)  71 pairs, 13 station-days
+  first, 0.05 to 2 h                 +0.35 (+0.18 to +0.59)  1221 pairs, 27 station-days
+  first, 2 to 6 h                    +0.02 (-0.14 to +0.34)  1555 pairs, 18 station-days
+  first, 6 to 24 h                   -0.26 (-0.39 to -0.02)  1277 pairs, 17 station-days
+  first, 24 to 72 h                  -0.02 (-0.15 to +0.09)  6780 pairs, 27 station-days
+  first, 72 to 240 h                 +0.06 (-0.06 to +0.21)  3930 pairs, 33 station-days
+  first, 240 to 1e+09 h              +0.01 (-0.06 to +0.06)  37618 pairs, 56 station-days
+  second, same recording             +0.64 (+0.45 to +1.00)  13 pairs, 5 station-days
+  second, 0.05 to 2 h                +0.42 (+0.16 to +0.59)  257 pairs, 23 station-days
+  second, 2 to 6 h                   +0.32 (+0.08 to +0.76)  113 pairs, 9 station-days
+  second, 6 to 24 h                  +0.17 (-0.06 to +0.52)  95 pairs, 9 station-days
+  second, 24 to 72 h                 +0.38 (-0.02 to +0.70)  178 pairs, 18 station-days
+  second, 72 to 240 h                -0.22 (-0.42 to +0.12)  289 pairs, 29 station-days
+  second, 240 to 1e+09 h             +0.09 (+0.01 to +0.16)  9970 pairs, 45 station-days
+  third, same recording              +0.46 (-0.18 to +0.81)  32 pairs, 13 station-days
+  third, 0.05 to 2 h                 +0.31 (+0.10 to +0.58)  355 pairs, 36 station-days
+  third, 2 to 6 h                    +0.27 (+0.06 to +0.52)  446 pairs, 24 station-days
+  third, 6 to 24 h                   +0.21 (+0.02 to +0.41)  752 pairs, 27 station-days
+  third, 24 to 72 h                  +0.24 (+0.14 to +0.39)  1308 pairs, 34 station-days
+  third, 72 to 240 h                 +0.28 (+0.09 to +0.44)  1856 pairs, 61 station-days
+  third, 240 to 1e+09 h              +0.06 (+0.02 to +0.10)  52583 pairs, 82 station-days
+vac: whales of other recordings, by hours apart
+  first, 0.05 to 2 h                 only 3 pairs
+  first, 2 to 6 h                    -0.17 (-1.00 to +0.35)  9 pairs, 4 station-days
+  first, 6 to 24 h                   -0.54 (-0.83 to -0.27)  5 pairs, 2 station-days
+  first, 24 to 72 h                  -0.21 (-0.79 to +0.00)  41 pairs, 4 station-days
+  first, 72 to 240 h                 -0.08 (-0.09 to -0.06)  26 pairs, 2 station-days
+  first, 240 to 1e+09 h              +0.01 (-0.04 to +0.21)  55 pairs, 2 station-days
+  second, same recording             +0.26 (+0.04 to +0.48)  190 pairs, 37 station-days
+  second, 0.05 to 2 h                +0.27 (+0.18 to +0.38)  2734 pairs, 69 station-days
+  second, 2 to 6 h                   +0.04 (-0.07 to +0.18)  3945 pairs, 53 station-days
+  second, 6 to 24 h                  +0.01 (-0.03 to +0.07)  9293 pairs, 71 station-days
+  second, 24 to 72 h                 -0.02 (-0.08 to +0.03)  16557 pairs, 99 station-days
+  second, 72 to 240 h                -0.01 (-0.02 to +0.01)  56802 pairs, 109 station-days
+  second, 240 to 1e+09 h             -0.00 (-0.01 to +0.01)  360498 pairs, 109 station-days
+  third, same recording              +0.64 (+0.45 to +0.81)  68 pairs, 27 station-days
+  third, 0.05 to 2 h                 +0.38 (+0.18 to +0.58)  1089 pairs, 70 station-days
+  third, 2 to 6 h                    +0.08 (-0.07 to +0.25)  752 pairs, 48 station-days
+  third, 6 to 24 h                   +0.03 (-0.12 to +0.20)  1398 pairs, 58 station-days
+  third, 24 to 72 h                  -0.02 (-0.10 to +0.07)  4303 pairs, 83 station-days
+  third, 72 to 240 h                 +0.04 (-0.01 to +0.11)  14032 pairs, 99 station-days
+  third, 240 to 1e+09 h              -0.02 (-0.04 to -0.00)  131533 pairs, 101 station-days

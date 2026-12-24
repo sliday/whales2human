@@ -1,0 +1,29 @@
+# T-201 · How much date reweighting erases the Galápagos short-coda excess?
+
+2026-12-24 · @SeiOkami with OpenAI Codex · Exploratory sensitivity
+
+## Question and inputs
+
+Could unequal representation of recording dates account for the higher share of codas with at most five clicks in the 2023 archive? We expect a positive equal-date difference. The rival is a shift in date representation, with each represented date's annotated length distribution fixed. The unit is the recorded calendar date. The count is known once the annotated coda ends. The archives supply no common acoustic clock or established caller, listener or independent encounter identity.
+
+- **2023:** Gašper Beguš's [S03](../SOURCES.md#s03-galapagos-codas), `codasp.galapagos.20260423.csv`, SHA-256 `7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d`. Read `date` as YYYYMMDD and ICI1–ICI25 in index order. As in [#201](https://github.com/DenisSergeevitch/whales2human/pull/201), treat blanks as zero, strip trailing zeros, omit rows with no remaining interval, and count remaining intervals plus one. Fail on malformed dates, nonnumeric or nonfinite intervals, or support other than 687 eligible codas on 23 dates in 2023. Keep all eligible rows, including repeats. No separate dataset license identified.
+- **Historical:** Hersh et al.'s [S02](../SOURCES.md#s02-pacific-codas) v2, using [GAL-SST daily histograms](galapagos-ocean/data/codas.csv), SHA-256 `503c982ccb7ee25097d26415f39f8c3d7edb9f255d3a73b0a2308d2b3b7d2709`. One row per ISO date, short count `n2+n3+n4+n5`, total `n`. Require nonnegative integer bins summing to each positive `n`, unique dates, 103 dates, nine years spanning 1985–2014 and 10,598 annotations. Use all rows and the ordinary rather than unique bins. This published subset excludes the conflicting-year row, the pre-SST 1978 date and unassigned-clan rows already omitted by GAL-SST. Fail on a digest or input check mismatch. Reuse published aggregates and release further aggregates only.
+
+Both collections are spent. Prior exposure includes #201's pooled 480/687 and 5,008/10,959 and maximum pooled-clan 67.70%, plus the date-load inventory. The measured margins below have not been calculated for this study. #201 used pooled margins and a date bootstrap, while [#203](https://github.com/DenisSergeevitch/whales2human/pull/203) and [#1594](https://github.com/DenisSergeevitch/whales2human/pull/1594) tested clan-mixture fit. The new comparison is how much date weighting must change while holding within-date length frequencies fixed. No training or reserved evaluation groups.
+
+## Comparison and decision
+
+For each date, let `p = short count / total`. Describe each archive's coda-pooled share and its mean `p`, and give S03 minus historical for both. For multiplier `R >= 1`, independently in each archive allow nonnegative weights summing to one, each within `[1/(R*D), R/D]` for its date count `D`. Let `L(R)` be the lowest weighted S03 share minus the highest weighted historical share. To attain each extreme, start all dates at the lower weight and allocate remaining mass toward dates sorted in the favorable direction until their upper weights are filled. Break ties by ascending date. Compute the sign using exact fractions. Compare `L(2)` to zero inclusively. If `L(2) <= 0`, representation alone can erase the archived difference within this weight class. If positive, every weighting in this class retains a positive difference on these dates. Twofold is a sensitivity reference, without an empirical claim about effort.
+
+Report the smallest `R` with `L(R) <= 0`. Return `1` if `L(1) <= 0`. Otherwise, if the limiting difference `min(S03 p) - max(historical p)` is zero or positive, report no finite tipping point and distinguish equality in the limit from a positive limit. For a negative limit, double the upper bracket from 2 until it crosses and bisect until bracket width is at most `1e-6`, including equality on the crossing side. Report the bracket. Repeat the tipping calculation with historical shares fixed to #201's published full-pool `5008/10959` and rounded highest pooled-clan `0.6770`, separately and descriptively. Also report the sharp S03 pooled-share range obtained by permuting the 23 observed annotation totals among the fixed S03 date shares (sort totals in opposite and same orders as shares, divide by total annotations). Compare this range with the historical equal-date share. This checks what the observed load profile can do and requires no assumption that it was imposed by a quota.
+
+Show the primary `L(2)` and tipping-point ranges after deleting each modern date or historical survey year, one block at a time. For descriptive uncertainty, make 2,000 bootstrap draws with Python `random.Random(201)`. In each draw sample 23 dates from lexicographically sorted S03 dates with replacement, then nine years from ascending S02 years with replacement and include all dates in each sampled year. Treat repeats as separate entries. For `L(1)` and `L(2)`, report sorted draws at zero-based indices 50 and 1950. A range spanning zero indicates unstable direction under resampling. Unrecorded dates, shifts in within-date selection, clan composition and true detection effort remain outside this sensitivity. No raw rows, date-specific counts, identities, coverage of silence or conclusions about era change or communication.
+
+## Reproduce
+
+Run the standard-library scorer and independent checker from the repository root with the same explicit S03 path. The historical histogram path defaults to the tracked file above. The checker reconstructs counts and uses the fixed number of saturated weights plus at most one partially filled weight for the sharp contrast.
+
+```sh
+python -I experiments/galapagos_date_weight.py --galapagos /path/to/codasp.galapagos.20260423.csv
+python -I experiments/galapagos_date_weight_check.py --galapagos /path/to/codasp.galapagos.20260423.csv
+```

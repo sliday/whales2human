@@ -1,0 +1,2 @@
+rests by day 31 on 8 tags: back against the sun, one way 0.11 at 89 degrees, one axis 0.35, p 0.627
+net turn: median 126 degrees in 10 minutes, quartiles 58 and 217; local times of rests 8.5 to 14.5 h

@@ -1,0 +1,87 @@
+FILE, start of its first judged call, state then, state later, goes or stays below
+037   26 Feb       slower   not under  -> not under : False
+038   26 Feb       slower   not under  -> not under : False
+070   28 Feb-1 Mar fast   unclear  -> not under : False
+086   2 Mar        fast   not under  -> under 8.75: True
+093   2-3 Mar      fast   unclear  -> under 14.05: True
+093b  2-3 Mar      fast   under 15.45 -> under 15.25: True
+104   3-4 Mar      slower   not under  -> not under : False
+109   4 Mar        slower   under 6.15 -> under 8.35: True
+116   4 Mar        slower   not under  -> under 10.15: True
+131   5 Mar        fast   under 8.75 -> under 12.45: True
+163   7-9 Mar      fast   under 14.35 -> not under : False
+163b  7-9 Mar      fast   under 13.25 -> under 13.35: True
+163c  7-9 Mar      fast   under 10.65 -> not under : False
+181   no judged call; five or more clicks 7, with a pulse interval 6
+184   9-10 Mar     fast   under 6.75 -> not under : False
+190   9-10 Mar     slower   not under  -> not under : False
+192   9-10 Mar     slower   under 13.35 -> under 12.95: True
+205   13 Mar       fast   under 6.05 -> not under : False
+213   13 Mar       fast   not under  -> not under : False
+213b  13 Mar       fast   under 13.95 -> under 13.65: True
+221   13 Mar       slower   not under  -> under 13.25: True
+222   13 Mar       slower   not under  -> not under : False
+223   13 Mar       slower   not under  -> not under : False
+224   13 Mar       slower   not under  -> not under : False
+225   13 Mar       fast   under 6.65 -> under 10.35: True
+232   15 Mar       fast   under 13.45 -> under 13.85: True
+239   15 Mar       fast   not under  -> not under : False
+
+MAIN trips: fast 6 of 11, slower 4 of 8, p 0.6050 -> Failed
+   26 Feb 037+038 slower False
+   28 Feb-1 Mar 070 fast False
+   2 Mar 086 fast True
+   2-3 Mar 093+093b fast True
+   3-4 Mar 104 slower False
+   4 Mar 109 slower True
+   4 Mar 116 slower True
+   5 Mar 131 fast True
+   9-10 Mar 184 fast False
+   9-10 Mar 190 slower False
+   9-10 Mar 192 slower True
+   13 Mar 205 fast False
+   13 Mar 213 fast False
+   13 Mar 213b fast True
+   13 Mar 221 slower True
+   13 Mar 222+223+224 slower False
+   13 Mar 225 fast True
+   15 Mar 232 fast True
+   15 Mar 239 fast False
+files: fast 7 of 12, slower 4 of 11, p 0.2632
+dates: {'26 Feb slower': '0/2', '28 Feb-1 Mar fast': '0/1', '2 Mar fast': '1/1', '2-3 Mar fast': '2/2', '3-4 Mar slower': '0/1', '4 Mar slower': '2/2', '5 Mar fast': '1/1', '9-10 Mar fast': '0/1', '9-10 Mar slower': '1/2', '13 Mar fast': '2/4', '13 Mar slower': '1/4', '15 Mar fast': '1/2'}
+dates with both starts: fast 2 of 5, slower 2 of 4
+with 163: fast 7 of 14, slower 4 of 8, p 0.6703
+under later, delay not compared: fast 6 of 11, slower 4 of 8, p 0.6050
+already under at the call: fast 7 of 12, slower 2 of 11, p 0.0602
+state at the call as forecast: 17 of 23 | start as forecast: 14 of 23
+third judged call where the first three start alike: fast 4 of 6, slower 2 of 5, p 0.3918
+every judged call, by file (fast; slower):
+   037   0/0; 0/31
+   038   0/4; 0/9
+   070   0/3; 0/0
+   086   4/4; 0/0
+   093   3/3; 0/0
+   093b  2/2; 0/0
+   104   0/1; 0/2
+   109   2/3; 8/8
+   116   0/0; 2/2
+   131   2/2; 0/0
+   163   1/3; 1/2
+   163b  2/2; 0/0
+   163c  0/4; 0/1
+   181   0/0; 0/0
+   184   0/7; 0/0
+   190   0/0; 0/6
+   192   0/0; 4/4
+   205   0/2; 0/1
+   213   11/13; 0/0
+   213b  3/3; 0/0
+   221   0/0; 1/1
+   222   0/13; 0/78
+   223   2/23; 6/110
+   224   0/18; 2/43
+   225   11/12; 21/22
+   232   8/8; 0/0
+   239   0/1; 0/17
+shortest delay 5.0 ms: fast 6 of 11, slower 4 of 8, p 0.6050
+shortest delay 8.0 ms: fast 6 of 11, slower 4 of 8, p 0.6050

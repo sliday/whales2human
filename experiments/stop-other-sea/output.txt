@@ -1,0 +1,24 @@
+  PLANNED begun 3 to 15 min apart                 83 cases   -1.4 min  chance  +0.0  effect  -1.4  p 0.0039
+  -> repeated
+planned controls
+  under 3 min apart                               54 cases   -1.5 min  chance  -0.0  effect  -1.5  p 0.0195
+  15 to 60 min apart                              36 cases   -0.0 min  chance  +0.0  effect  -0.0  p 0.5015
+  any start                                      173 cases   -1.2 min  chance  -0.0  effect  -1.1  p 0.0005
+  counted from 10 min before the end              89 cases   +0.4 min  chance  +0.0  effect  +0.3  p 0.7415
+  without hunts ending within 2 min of each other  67 cases   -0.6 min  chance  +0.7  effect  -1.3  p 0.0145
+planned checks
+  own hunts rotated, not dealt                    83 cases   -1.4 min  chance  -0.0  effect  -1.4  p 0.0040
+  listener began later                            57 cases   -2.0 min  chance  -0.0  effect  -2.0  p 0.0025
+  listener began earlier                          26 cases   -0.1 min  chance  +0.0  effect  -0.1  p 0.4545
+  from hour 0                                    103 cases   -1.1 min  chance  -0.0  effect  -1.1  p 0.0160
+  from hour 3                                     94 cases   -1.2 min  chance  +0.0  effect  -1.2  p 0.0130
+  from hour 12                                    54 cases   -1.7 min  chance  -0.0  effect  -1.6  p 0.0110
+  from hour 24                                    37 cases   -2.1 min  chance  -0.0  effect  -2.1  p 0.0095
+  begun 1 to 15 min apart                        121 cases   -1.4 min  chance  -0.0  effect  -1.4  p 0.0005
+  begun 5 to 15 min apart                         59 cases   -1.4 min  chance  -0.0  effect  -1.4  p 0.0130
+  begun 3 to 10 min apart                         55 cases   -1.5 min  chance  +0.0  effect  -1.5  p 0.0240
+  begun 3 to 20 min apart                        106 cases   -1.2 min  chance  -0.0  effect  -1.2  p 0.0080
+  without 4405963                                 35 cases   -1.8 min  chance  +0.0  effect  -1.8  p 0.0070
+  without 4405841                                 35 cases   -1.1 min  chance  -0.0  effect  -1.1  p 0.1085
+  without 4405843                                 68 cases   -1.4 min  chance  +0.0  effect  -1.4  p 0.0115
+  without 4400837                                 28 cases   -1.5 min  chance  +0.0  effect  -1.5  p 0.0615

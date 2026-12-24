@@ -1,0 +1,24 @@
+sw14_114a asleep: 14.7 a minute, height 0.33 (random phases 99% 0.09)
+sw15_078a asleep: 11.1 a minute, height 0.47 (random phases 99% 0.09), 11.0 a minute, height 0.37 (random phases 99% 0.10), 11.2 a minute, height 0.48 (random phases 99% 0.10)
+sw15_078b asleep: 10.8 a minute, height 0.26 (random phases 99% 0.08), 10.9 a minute, height 0.23 (random phases 99% 0.09), 10.9 a minute, height 0.36 (random phases 99% 0.13)
+sw15_085a asleep: 14.1 a minute, height 0.49 (random phases 99% 0.10), 13.6 a minute, height 0.55 (random phases 99% 0.11), 12.8 a minute, height 0.46 (random phases 99% 0.12), 13.0 a minute, height 0.36 (random phases 99% 0.14)
+sw15_090a asleep: 14.9 a minute, height 0.44 (random phases 99% 0.09), 14.7 a minute, height 0.45 (random phases 99% 0.12), 14.3 a minute, height 0.37 (random phases 99% 0.09), 14.4 a minute, height 0.45 (random phases 99% 0.09), 13.9 a minute, height 0.36 (random phases 99% 0.11)
+sw15_090b asleep: 12.4 a minute, height 0.24 (random phases 99% 0.09), 11.4 a minute, height 0.22 (random phases 99% 0.10), 11.6 a minute, height 0.15 (random phases 99% 0.10), 11.3 a minute, height 0.24 (random phases 99% 0.09), 12.0 a minute, height 0.42 (random phases 99% 0.11)
+sw15_100a asleep: 16.3 a minute, height 0.53 (random phases 99% 0.08), 16.0 a minute, height 0.51 (random phases 99% 0.11), 16.0 a minute, height 0.43 (random phases 99% 0.08), 14.9 a minute, height 0.43 (random phases 99% 0.08), 14.5 a minute, height 0.49 (random phases 99% 0.10), 15.3 a minute, height 0.51 (random phases 99% 0.09)
+sw15_100b asleep: 13.4 a minute, height 0.28 (random phases 99% 0.08), 13.0 a minute, height 0.20 (random phases 99% 0.08), 13.9 a minute, height 0.17 (random phases 99% 0.08), 12.8 a minute, height 0.26 (random phases 99% 0.08)
+rests of the held-out tags above random phases (p < .01): 28 of 28; glides 22 of 27
+           stroke  asleep  glide  minutes
+sw14_114a     7.5    14.7    NaN     92.0
+sw14_119a     7.5     NaN   14.8    178.0
+sw14_119b     9.6     NaN   11.0    318.0
+sw15_078a     7.5    11.1   11.3    236.0
+sw15_078b     7.5    10.9    NaN    102.0
+sw15_085a     8.1    13.3   12.3    188.0
+sw15_090a     8.5    14.4    NaN    292.0
+sw15_090b     9.1    11.6   11.4    253.0
+sw15_091a     8.9     NaN   11.7    242.0
+sw15_091b    11.1     NaN   11.7    254.0
+sw15_100a     6.6    15.7    NaN     33.0
+sw15_100b     9.4    13.2    NaN    244.0
+stroke rate against the beat asleep: tags 8, difference +5.1 a minute (sd 2.2), rank correlation -0.24
+stroke rate against the beat glide: tags 7, difference +3.2 a minute (sd 2.2), rank correlation -0.31

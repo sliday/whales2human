@@ -1,0 +1,7 @@
+GAL acoustic days 123 visual survey days 74 candidate matches 52
+dropped (first failure) {'clan': 4}
+eligible 48 by year {1985: 7, 1987: 15, 1995: 7, 2013: 7, 2014: 12}
+eligible by clan {'FP': 2, 'PALI': 7, 'PO': 4, 'REG': 20, 'RI': 2, 'SH': 12, 'SI': 1}
+alternate selection and unordered-pair diversity match 48 days
+largest difference in five year rows 5.55e-17
+scalar solver mean losses 0.05855542 -> 0.06072538; null ge 130/199; plus-one p=0.655

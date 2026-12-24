@@ -9,6 +9,9 @@ That later hunt told more, 47 m per 100 m. The one just heard told nothing on th
 A cue that works better before it exists is not a cue.
 The other 47 dives have no later hunt to compare. There the hunt just heard did tell more than chance (54 m against 20 m, p = .003), so [this check cannot speak for them](#the-other-47-dives).
 
+*Added 2026-12-24 ([#2678](https://github.com/DenisSergeevitch/whales2human/pull/2678)):* [that argument is weaker than it looks](../current/unheard-control.md). Made-up whales that do listen, with a pull of 0.2, still have the next hunt ahead in 56% of worlds, because both whales share a drift.
+The *size* of the gap, which is rare even without listening, does speak against listening. With the drift in the model the pull on these ten dates is −0.07, but +0.19 without 2 March 2015. The verdict stays.
+
 **What is left is a depth the two whales share.** They go shallower or deeper together over the hours. Allow each day a steady drift and the latest hunt
 no longer stands out (p = .16). Food at a common depth, or whales that keep together below, would both do this. We cannot tell which.
 
@@ -56,13 +59,17 @@ All of this was chosen after the score.
 
 | Compared with the latest hunt | Dives | Latest | The other | Latest minus other, 95% over dates |
 | --- | ---: | ---: | ---: | ---: |
-| One hunt earlier | 122 | +0.27 | +0.10 | +0.02 to +0.39 |
-| **Next hunt, not begun when the listener left** | **90** | **−0.01** | **+0.47** | **−0.80 to −0.08** |
-| Of these, begun within 15 min | 47 | −0.17 | +0.44 | −1.14 to −0.12 |
-| Of these, begun later | 50 | +0.19 | +0.36 | −0.68 to +0.24 |
+| One hunt earlier | 122 | +0.27 | +0.10 | +0.01 to +0.43 |
+| **Next hunt, not begun when the listener left** | **90** | **−0.01** | **+0.47** | **−0.84 to −0.03** |
+| Of these, begun within 15 min | 47 | −0.17 | +0.44 | −1.16 to −0.09 |
+| Of these, begun later | 50 | +0.19 | +0.36 | −0.69 to +0.29 |
 
 The next hunt wins without any one date (+0.44 to +0.52, against −0.12 to +0.19 for the latest). Among hunts begun more than 15 minutes later the lead is smaller and could be chance.
 The rows overlap, because a listener can have several companions.
+
+**The intervals were a little too narrow** until 23 December 2026: a date drawn twice weighed as much as a date drawn once. @sergey-nechaev found this [in review](https://github.com/DenisSergeevitch/whales2human/pull/1369#issuecomment-7956065024). Before, the four rows read +0.02 to +0.39, −0.80 to −0.08, −1.14 to −0.12 and −0.68 to +0.24. The first three still lie on one side of zero.
+
+**What "not started" means here** (added 23 December 2026, [blind readers](../../experiments/plan-gaps/readers.md)). The companion had not left the surface for that hunt, and with several companions one is enough. If the hunt starts at its first click there are 103 dives, +0.13 for the latest and +0.49 for the next. If every companion must also qualify there are 86, +0.18 and +0.48. The next hunt tells more each time. We meant leaving the surface, but our plan uses "began" for the first click, so both readings are fair. How much the latest hunt tells depends on that: −1 m or +13 m per 100 m.
 
 <a id="the-other-47-dives"></a>**The other 47 dives point the other way.** @yesetsissenov noticed this [in review](https://github.com/DenisSergeevitch/whales2human/pull/1369), and we get the same. All of the planned slope sits where the companion had no later hunt that we could use.
 
@@ -101,6 +108,7 @@ and the same −0.009 and +0.471 for the 90 dives. The same agent wrote both.
 - **A small pull stays possible.** The test would miss 0.1 most of the time, 90 dives are few, and the other 47 lean towards a pull.
 - **Nobody measured hearing** or the distance between the whales.
 - **Drift is not explained.** Prey that moves through the day, the sea floor under a travelling group and whales that keep in touch below would look alike. [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257) finds neighbours at similar depths in the same minute on a different kind of recording. How long that lasts is not shown there.
+- **Sonar.** None of the 23 tags is among the 32 of this table [exposed to sonar](https://github.com/DenisSergeevitch/whales2human/pull/1953).
 - **Independence.** All dates are reused, and two of the whales each wore a tag on two dates.
 
 ## Keep this

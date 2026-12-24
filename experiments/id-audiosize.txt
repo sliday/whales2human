@@ -1,0 +1,16 @@
+correct purge full all omissions 18 (0.09144, 'drop_labels', '5727') (-0.11503, 'drop_labels', '5727')
+correct purge full same omissions 0 NA NA
+correct purge profile all omissions 18 (-0.37052, 'drop_winners', '5561') (-0.14534, 'drop_winners', '5561')
+correct purge profile same omissions 9 (-0.34566, 'drop_winners', '5561') (-0.12337, 'drop_omit', '5560')
+correct raw full all omissions 18 (0.0064, 'drop_labels', '5727') (0.0064, 'drop_day', '2005-02-18')
+correct raw full same omissions 0 NA NA
+correct raw profile all omissions 18 (-0.31826, 'drop_winners', '5561') (-0.14999, 'drop_winners', '5561')
+correct raw profile same omissions 9 (-0.36144, 'drop_winners', '5561') (-0.12949, 'drop_omit', '5560')
+known purge full all omissions 17 (-0.03544, 'drop_labels', '5703') (0.07199, 'drop_labels', '5703')
+known purge full same omissions 10 (-0.1456, 'drop_omit', '5560') (-0.06494, 'drop_omit', '5560')
+known purge profile all omissions 17 (-0.25279, 'drop_winners', '5561') (-0.06508, 'drop_winners', '5561')
+known purge profile same omissions 17 (-0.27677, 'drop_winners', '5561') (-0.15776, 'drop_omit', '5727')
+known raw full all omissions 17 (-0.07232, 'drop_labels', '5703') (-0.02222, 'drop_day', '2005-02-18')
+known raw full same omissions 10 (-0.13168, 'drop_omit', '5560') (-0.05761, 'drop_omit', '5560')
+known raw profile all omissions 17 (-0.27583, 'drop_winners', '5561') (-0.10095, 'drop_winners', '5561')
+known raw profile same omissions 17 (-0.35422, 'drop_winners', '5561') (-0.19497, 'drop_labels', '5561')

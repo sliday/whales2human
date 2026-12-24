@@ -1,0 +1,476 @@
+{
+ "classes": {
+  "median_gap_km": 1.676410287282996,
+  "narrow_away": 728,
+  "narrow_towards": 860,
+  "wide_away": 758,
+  "wide_towards": 827
+ },
+ "coefficients": {
+  "gap": -0.015536721675851281,
+  "intercept": 0.07150958749776214,
+  "neighbour_now": 0.0699807868194507,
+  "own_now": 0.20243069101332567
+ },
+ "days": [
+  {
+   "events": 20,
+   "slope_alone": -0.26639876405957735,
+   "slope_without": -0.016242806918607352,
+   "squared_error_base": 6.026913531941471,
+   "squared_error_gap": 6.098950324084475,
+   "station_day": "ble20180206"
+  },
+  {
+   "events": 8,
+   "slope_alone": null,
+   "slope_without": -0.015539964122910517,
+   "squared_error_base": 6.263002774571733,
+   "squared_error_gap": 6.2629203386677155,
+   "station_day": "ble20180217"
+  },
+  {
+   "events": 1,
+   "slope_alone": null,
+   "slope_without": -0.01596370761060816,
+   "squared_error_base": 2.5928980408626514,
+   "squared_error_gap": 2.637968892354736,
+   "station_day": "ble20180330"
+  },
+  {
+   "events": 28,
+   "slope_alone": -0.24147500028117805,
+   "slope_without": -0.014464020155504513,
+   "squared_error_base": 24.36429975336294,
+   "squared_error_gap": 24.25647843260205,
+   "station_day": "ble20180331"
+  },
+  {
+   "events": 4,
+   "slope_alone": null,
+   "slope_without": -0.01587073269024462,
+   "squared_error_base": 0.7408269439815125,
+   "squared_error_gap": 0.774121856172783,
+   "station_day": "ble20180410"
+  },
+  {
+   "events": 6,
+   "slope_alone": null,
+   "slope_without": -0.014824352252909359,
+   "squared_error_base": 5.171435145895471,
+   "squared_error_gap": 5.100028731530175,
+   "station_day": "ble20180430"
+  },
+  {
+   "events": 6,
+   "slope_alone": null,
+   "slope_without": -0.015969279164611713,
+   "squared_error_base": 5.055157410024078,
+   "squared_error_gap": 5.100086860395341,
+   "station_day": "ble20180710"
+  },
+  {
+   "events": 2,
+   "slope_alone": null,
+   "slope_without": -0.01625016911902608,
+   "squared_error_base": 1.7778633766152463,
+   "squared_error_gap": 1.85392948039604,
+   "station_day": "ble20180909"
+  },
+  {
+   "events": 664,
+   "slope_alone": 0.009837003672481635,
+   "slope_without": -0.013535894289872953,
+   "squared_error_base": 628.2881445375392,
+   "squared_error_gap": 627.8519130976761,
+   "station_day": "ble20180910"
+  },
+  {
+   "events": 279,
+   "slope_alone": -0.039121168307636414,
+   "slope_without": -0.012959262240031178,
+   "squared_error_base": 267.6386184759276,
+   "squared_error_gap": 267.36834801820044,
+   "station_day": "ble20180911"
+  },
+  {
+   "events": 57,
+   "slope_alone": 0.21339446702826304,
+   "slope_without": -0.021952071687003156,
+   "squared_error_base": 45.6491828551102,
+   "squared_error_gap": 46.57132360703431,
+   "station_day": "ble20181004"
+  },
+  {
+   "events": 52,
+   "slope_alone": 0.7657731301170173,
+   "slope_without": -0.014608914316198096,
+   "squared_error_base": 29.64371405056928,
+   "squared_error_gap": 29.53228338682628,
+   "station_day": "ble20181006"
+  },
+  {
+   "events": 8,
+   "slope_alone": null,
+   "slope_without": -0.015556085605169828,
+   "squared_error_base": 12.442310825508182,
+   "squared_error_gap": 12.443755781895982,
+   "station_day": "ble20200113"
+  },
+  {
+   "events": 11,
+   "slope_alone": null,
+   "slope_without": -0.014894437912941354,
+   "squared_error_base": 4.1246311963968605,
+   "squared_error_gap": 4.059374957275083,
+   "station_day": "ble20200126"
+  },
+  {
+   "events": 4,
+   "slope_alone": null,
+   "slope_without": -0.016034269710314387,
+   "squared_error_base": 1.7289584757973004,
+   "squared_error_gap": 1.7808121585485732,
+   "station_day": "ble20200315"
+  },
+  {
+   "events": 30,
+   "slope_alone": -0.8982683780621915,
+   "slope_without": -0.018245637065562717,
+   "squared_error_base": 18.962134106220088,
+   "squared_error_gap": 19.2680707103706,
+   "station_day": "ble20200317"
+  },
+  {
+   "events": 6,
+   "slope_alone": null,
+   "slope_without": -0.01761313326075994,
+   "squared_error_base": 11.005521183829028,
+   "squared_error_gap": 11.244091642459198,
+   "station_day": "ble20200324"
+  },
+  {
+   "events": 23,
+   "slope_alone": -0.024990375966524578,
+   "slope_without": -0.01628181187028019,
+   "squared_error_base": 4.570056594022563,
+   "squared_error_gap": 4.64370615599639,
+   "station_day": "ble20200415"
+  },
+  {
+   "events": 76,
+   "slope_alone": 0.27814064593480947,
+   "slope_without": -0.013810935946524034,
+   "squared_error_base": 38.87244595837684,
+   "squared_error_gap": 38.68585043771594,
+   "station_day": "ble20200503"
+  },
+  {
+   "events": 2,
+   "slope_alone": null,
+   "slope_without": -0.015647985303652728,
+   "squared_error_base": 0.5160501360289265,
+   "squared_error_gap": 0.5267696495516446,
+   "station_day": "ble20200520"
+  },
+  {
+   "events": 37,
+   "slope_alone": 0.07342037492881616,
+   "slope_without": -0.018904553745231156,
+   "squared_error_base": 24.685189926737785,
+   "squared_error_gap": 25.10161349772022,
+   "station_day": "ble20200607"
+  },
+  {
+   "events": 30,
+   "slope_alone": 0.10542455938927929,
+   "slope_without": -0.015382891617573391,
+   "squared_error_base": 25.70805062020596,
+   "squared_error_gap": 25.669983521773066,
+   "station_day": "ble20200608"
+  },
+  {
+   "events": 183,
+   "slope_alone": -0.030666715704999098,
+   "slope_without": -0.01066851723223259,
+   "squared_error_base": 165.6508615539831,
+   "squared_error_gap": 165.26993805674994,
+   "station_day": "ble20200609"
+  },
+  {
+   "events": 4,
+   "slope_alone": null,
+   "slope_without": -0.014719214379167688,
+   "squared_error_base": 3.396403790466401,
+   "squared_error_gap": 3.3156368923350477,
+   "station_day": "ble20200612"
+  },
+  {
+   "events": 276,
+   "slope_alone": -0.09771666800151717,
+   "slope_without": -0.023398349442295244,
+   "squared_error_base": 215.5014866608094,
+   "squared_error_gap": 216.78357907234832,
+   "station_day": "ble20200615"
+  },
+  {
+   "events": 7,
+   "slope_alone": null,
+   "slope_without": -0.015365411799128014,
+   "squared_error_base": 2.9156793998418165,
+   "squared_error_gap": 2.8971537217912178,
+   "station_day": "ble20200621"
+  },
+  {
+   "events": 656,
+   "slope_alone": -0.06252169328566792,
+   "slope_without": 0.007851453061856332,
+   "squared_error_base": 622.1750312572365,
+   "squared_error_gap": 623.446217341418,
+   "station_day": "ble20200626"
+  },
+  {
+   "events": 60,
+   "slope_alone": -0.3095515626465151,
+   "slope_without": -0.008978823878304737,
+   "squared_error_base": 41.48350632079689,
+   "squared_error_gap": 41.08320274143151,
+   "station_day": "ble20200703"
+  },
+  {
+   "events": 22,
+   "slope_alone": 0.25716268709603674,
+   "slope_without": -0.016352934870041008,
+   "squared_error_base": 8.063853936257006,
+   "squared_error_gap": 8.149701573678753,
+   "station_day": "ble20200704"
+  },
+  {
+   "events": 585,
+   "slope_alone": 0.006448229163434138,
+   "slope_without": -0.02654629231013203,
+   "squared_error_base": 402.5380733389113,
+   "squared_error_gap": 404.24348437025094,
+   "station_day": "ble20200706"
+  },
+  {
+   "events": 2,
+   "slope_alone": null,
+   "slope_without": -0.01564582151453574,
+   "squared_error_base": 2.1302666117821527,
+   "squared_error_gap": 2.1410278322855083,
+   "station_day": "ble20201024"
+  },
+  {
+   "events": 12,
+   "slope_alone": null,
+   "slope_without": -0.016907721135624963,
+   "squared_error_base": 10.661386442106839,
+   "squared_error_gap": 10.811911280553332,
+   "station_day": "chb20200808"
+  },
+  {
+   "events": 1,
+   "slope_alone": null,
+   "slope_without": -0.01571449585741028,
+   "squared_error_base": 0.6180342671561272,
+   "squared_error_gap": 0.6364453300071923,
+   "station_day": "sav20200412"
+  },
+  {
+   "events": 8,
+   "slope_alone": null,
+   "slope_without": -0.01665276343395636,
+   "squared_error_base": 2.5259228926621375,
+   "squared_error_gap": 2.6431335055996437,
+   "station_day": "sav20200817"
+  },
+  {
+   "events": 3,
+   "slope_alone": null,
+   "slope_without": -0.014791340124706977,
+   "squared_error_base": 3.197397176454699,
+   "squared_error_gap": 3.1229655606374735,
+   "station_day": "wil20180502"
+  }
+ ],
+ "days_alone": {
+  "positive": 8,
+  "with_20_events": 17
+ },
+ "event_ids_sha256": "20b67d8f138ce356ca4f7d6e856c27c21887f90853f10094b67c53a17eca1044",
+ "events": 3173,
+ "forecast": {
+  "gain": -0.0017725829487109657,
+  "squared_error_base": 2646.68530956799,
+  "squared_error_gap": 2651.376778818334
+ },
+ "inputs": {
+  "heading-pairs.csv": "3f813fd2ca99ec8a6b8b51ea6d26f0ac3798aaf2a638c1e89e55c101c33c205d",
+  "heading-windows.csv": "e27b557b5d8a9e1a8f9698ca66ad5d2ea6bf81600e83a1adbaffa6476a41426e",
+  "season-pairs.csv": "3cd95b5064347bed11f4fcf9c7438d0b5420ecd4bd12ed7f4a194430b5afb1f0",
+  "season-windows.csv": "3bf9c4681d8b36cad83f408a183c20fc38db1edcb81a79a0c5d183a96817ac44"
+ },
+ "interval": {
+  "high": 0.03543013234851572,
+  "low": -0.053339847819887806,
+  "resamples": 4000
+ },
+ "k_star": 0.18518518518518517,
+ "leave_one_out": {
+  "heaviest": [
+   "ble20180910",
+   "ble20200626"
+  ],
+  "highest": 0.007851453061856332,
+  "lowest": -0.02654629231013203,
+  "of": 35,
+  "positive": 1,
+  "without_two_heaviest": {
+   "events": 1853,
+   "high": 0.05258535172523841,
+   "low": -0.05307253845274362,
+   "slope": 0.00894898503730453
+  }
+ },
+ "listener_tracks": 450,
+ "ordered_pairs": 956,
+ "recordings": 155,
+ "rotations": {
+  "at_least_observed": 121,
+  "at_most_observed": 79,
+  "decoy_events_mean": 663.565,
+  "highest": 0.13712732989369694,
+  "lowest": -0.2071205684877867,
+  "mean": -0.0009111546511751874,
+  "n": 200,
+  "p_above": 0.6069651741293532,
+  "sd": 0.056655757905820975
+ },
+ "seasons": {
+  "2017-2018": {
+   "events": 1130,
+   "high": 0.09993238426673151,
+   "low": -0.0469947204791958,
+   "resamples": 4000,
+   "slope": 0.01893648589981085,
+   "station_days": 13
+  },
+  "2019-2020": {
+   "events": 2043,
+   "high": 0.04059591490857977,
+   "low": -0.06343549723137394,
+   "resamples": 4000,
+   "slope": -0.012577446903052101,
+   "station_days": 22
+  }
+ },
+ "sensitivity": {
+  "after_same_events_as_before": {
+   "events": 1926,
+   "high": 0.04045821583595328,
+   "low": -0.09743320895351672,
+   "resamples": 4000,
+   "slope": -0.04348865323349215,
+   "station_days": 24
+  },
+  "ahead_30_to_90s": {
+   "events": 2592,
+   "high": 0.037160562807494524,
+   "low": -0.07961189271250933,
+   "resamples": 4000,
+   "slope": -0.033380408698100675,
+   "station_days": 30
+  },
+  "ahead_30s": {
+   "events": 4155,
+   "high": 0.04944074114458119,
+   "low": -0.05053150321044982,
+   "resamples": 4000,
+   "slope": -0.006232480747357744,
+   "station_days": 36
+  },
+  "bearing_only": {
+   "events": 3173,
+   "high": -0.005178898840161846,
+   "low": -0.14681579566448164,
+   "resamples": 4000,
+   "slope": -0.06328314627042671,
+   "station_days": 35
+  },
+  "before_the_cue": {
+   "events": 3237,
+   "high": 0.07138083654211379,
+   "low": -0.041541121869522135,
+   "resamples": 4000,
+   "slope": -0.00042072252676958493,
+   "station_days": 35
+  },
+  "no_baseline": {
+   "events": 3173,
+   "high": 0.04407187198667398,
+   "low": -0.055324769339056015,
+   "resamples": 4000,
+   "slope": -0.015941320039840976,
+   "station_days": 35
+  },
+  "opposite_sides": {
+   "events": 1050,
+   "high": 0.0629346747504348,
+   "low": -0.0555060261945126,
+   "resamples": 4000,
+   "slope": -0.005765618394970121,
+   "station_days": 22
+  }
+ },
+ "sites": {
+  "ble": {
+   "events": 3149,
+   "high": 0.03314823889070002,
+   "low": -0.055638123791521096,
+   "resamples": 4000,
+   "slope": -0.017484790085804853,
+   "station_days": 31
+  },
+  "chb": {
+   "events": 12,
+   "station_days": 1
+  },
+  "sav": {
+   "events": 9,
+   "station_days": 2
+  },
+  "wil": {
+   "events": 3,
+   "station_days": 1
+  }
+ },
+ "sixty_seconds_ahead": {
+  "both_seasons_60s": {
+   "events": 3601,
+   "high": 0.04504477020621665,
+   "low": -0.04370676388579416,
+   "resamples": 4000,
+   "slope": -0.004478337594006775,
+   "station_days": 35
+  },
+  "event_ids_sha256": "3622764d49cd0861489f7c3f94a28c90037a84a325753bfdfbae9f80d1c22e86",
+  "season_2017_2018_60s": {
+   "events": 1558,
+   "high": 0.154140779993045,
+   "low": -0.0016359007117197426,
+   "resamples": 4000,
+   "slope": 0.037454344463147465,
+   "station_days": 13
+  }
+ },
+ "station_days": 35,
+ "thirds": {
+  "n": 1057,
+  "narrow_gap_below_km": 1.2585020400000004,
+  "narrow_mean_approach": 0.07459687795648061,
+  "wide_gap_above_km": 2.299615798148927,
+  "wide_mean_approach": 0.031674124881740776
+ },
+ "verdict": "REFUTED"
+}

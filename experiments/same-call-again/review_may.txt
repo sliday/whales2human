@@ -1,0 +1,7 @@
+all unanswered 97/142, answered 109/138
+sw140a unanswered 2/4, answered 17/20
+sw140b unanswered 54/75, answered 59/76
+sw143a unanswered 41/63, answered 33/42
+like with like: -6.4 points, p 0.202, 238 pairs in 16 boxes
+raw table, Fisher p 0.057
+like with like, 95% by redrawing pairs inside boxes: -15.1 to +2.5 points

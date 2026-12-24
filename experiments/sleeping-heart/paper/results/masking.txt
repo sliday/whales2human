@@ -1,0 +1,32 @@
+band 1 to 4.6 Hz
+   sw14_106a: off the whale 2.64 mg
+   sw14_106b: off the whale 1.13 mg
+   sw14_114b: off the whale 1.21 mg
+   sw14_119a: off the whale 1.91 mg
+   sw14_119b: off the whale 1.45 mg
+   sw15_078a: strength at rest 0.67 mg, off the whale 1.48 mg | pairs 30: beat (at the usual rate) in the rest alone 30 (27), off the whale alone 0 (0), rest added to off the whale 2 (0)
+   sw15_090b: strength at rest 0.49 mg, off the whale 1.66 mg | pairs 18: beat (at the usual rate) in the rest alone 9 (7), off the whale alone 0 (0), rest added to off the whale 0 (0)
+   sw15_090c: off the whale 2.01 mg
+   sw15_091a: off the whale 2.11 mg
+   sw15_091b: off the whale 1.53 mg
+   sw15_097a: off the whale 1.50 mg
+   sw15_100b: strength at rest 0.47 mg, off the whale 1.43 mg | pairs 27: beat (at the usual rate) in the rest alone 10 (10), off the whale alone 0 (0), rest added to off the whale 3 (1)
+   sw16_133a: off the whale 1.69 mg
+   windows off the whale, all 13 tags: with a beat 3 of 89
+   all pairs 75: rest alone 49 (44), off alone 0 (0), sum 5 (1)
+band 2 to 4.5 Hz
+   sw14_106a: off the whale 0.52 mg
+   sw14_106b: off the whale 0.35 mg
+   sw14_114b: off the whale 0.34 mg
+   sw14_119a: off the whale 0.40 mg
+   sw14_119b: off the whale 0.38 mg
+   sw15_078a: strength at rest 0.42 mg, off the whale 0.36 mg | pairs 30: beat (at the usual rate) in the rest alone 30 (30), off the whale alone 0 (0), rest added to off the whale 28 (28)
+   sw15_090b: strength at rest 0.29 mg, off the whale 0.38 mg | pairs 18: beat (at the usual rate) in the rest alone 3 (0), off the whale alone 0 (0), rest added to off the whale 1 (0)
+   sw15_090c: off the whale 0.36 mg
+   sw15_091a: off the whale 0.50 mg
+   sw15_091b: off the whale 0.35 mg
+   sw15_097a: off the whale 0.41 mg
+   sw15_100b: strength at rest 0.28 mg, off the whale 0.36 mg | pairs 27: beat (at the usual rate) in the rest alone 4 (1), off the whale alone 0 (0), rest added to off the whale 3 (1)
+   sw16_133a: off the whale 0.41 mg
+   windows off the whale, all 13 tags: with a beat 1 of 89
+   all pairs 75: rest alone 37 (31), off alone 0 (0), sum 32 (29)

@@ -1,0 +1,5 @@
+rests 31, 7.6 hours, jolts 74, in a rest [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 3, 4, 4, 4, 4, 4, 4, 5, 5, 5, 6, 9]
+jolts 1 times as frequent at the end as at the start: found 0.03
+jolts 2 times as frequent at the end as at the start: found 0.41
+jolts 3 times as frequent at the end as at the start: found 0.75
+jolts 5 times as frequent at the end as at the start: found 0.96

@@ -1,0 +1,17 @@
+clicks 5+6: west 7.2% (10 families or years, 7 of 171 calls); east 16.7% (16 families or years, 107 of 644 calls), one-sided p 0.0499
+  four other starts with 100,000 shuffles: p 0.0510, 0.0495, 0.0506, 0.0505
+each length alone, no vote
+clicks 5: west 3.5% (8 families or years, 3 of 111 calls); east 14.7% (16 families or years, 52 of 422 calls), one-sided p 0.0149
+clicks 6: west 22.2% (6 families or years, 4 of 49 calls); east 24.5% (11 families or years, 53 of 211 calls), one-sided p 0.4295
+clicks 7: west 8.3% (2 families or years, 1 of 11 calls); east 38.1% (11 families or years, 66 of 166 calls), one-sided p 0.0228
+clicks 8: too few groups on one side
+
+longest gap of eastern calls that open so: its place among the gaps, and median gaps in ms
+clicks 5, 52 calls: {3: 6, 4: 46}; 32 40 77 149
+clicks 6, 56 calls: {4: 5, 5: 51}; 29 39 84 161 220
+clicks 7, 69 calls: {4: 8, 5: 10, 6: 51}; 30 39 92 146 194 237
+clicks 8, 56 calls: {4: 1, 5: 2, 6: 10, 7: 43}; 31 37 81 138 176 197 222
+
+four clicks, east, types 47 and 49 by year and unit
+  2005 100 of 147; 2006 269 of 332; 2007 195 of 290; 2008 95 of 132; 2009 118 of 200; 2014 127 of 137; 2019 8 of 77
+  2005 Bestend 5 of 16; 2005 Chromo 17 of 18; 2005 Zak 78 of 113; 2006 Bestend 12 of 16; 2006 Chromo 41 of 62; 2006 Falasa 32 of 35; 2006 Ippolyti 29 of 35; 2006 KeriUNK 46 of 48; 2006 Kythira 13 of 20; 2006 Palaio 31 of 32; 2006 PylosUNK 32 of 35; 2006 PylosVeneti 33 of 49; 2007 Chromo 28 of 63; 2007 Keri 65 of 88; 2007 Kythira 32 of 65; 2007 Palaio 70 of 74; 2008 Antikythira 25 of 27; 2008 Chromo 24 of 38; 2008 Pylos 26 of 45; 2008 Zante 20 of 22; 2009 Bestend 11 of 17; 2009 Casper 3 of 34; 2009 Keri 37 of 46; 2009 Pylos 28 of 35; 2009 Zakpylos 39 of 68; 2014 Keri 127 of 137; 2019 Lakon 0 of 47; 2019 Zante 8 of 30

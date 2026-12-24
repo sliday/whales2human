@@ -1,0 +1,6 @@
+17 tags on eight dates. Silent for at least, from 250 m or deeper, of them not risen by more than 10, 30 and 100 m when that is known (tags)
+   30 s: 135, 22 (9), 39 (14), 135 (17)
+   60 s: 115, 10 (7), 10 (7), 99 (17)
+  120 s: 105, 2 (2), 2 (2), 3 (3)
+  240 s: 103, 0 (0), 0 (0), 0 (0)
+  480 s: 103, 0 (0), 0 (0), 0 (0)

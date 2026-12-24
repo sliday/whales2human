@@ -1,0 +1,8 @@
+Pacific: groups 7 (FP, PALI, PO, REG, RI, SH, SI), dates 191
+   speed: 0% found 0.05, 25% found 0.05, 50% found 0.15, 100% found 0.95
+   last: 0% found 0.00, 25% found 0.02, 50% found 0.20, 100% found 0.95
+   first: 0% found 0.03, 25% found 0.05, 50% found 0.22, 100% found 0.88
+Dominica: groups 8 (A, D, F, J, N, T, U, V), dates 83
+   speed: 0% found 0.05, 25% found 0.00, 50% found 0.05, 100% found 0.07
+   last: 0% found 0.00, 25% found 0.00, 50% found 0.03, 100% found 0.00
+   first: 0% found 0.02, 25% found 0.02, 50% found 0.00, 100% found 0.00

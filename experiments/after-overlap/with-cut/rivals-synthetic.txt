@@ -1,0 +1,32 @@
+
+independent clocks, 50 data sets
+  clocks chosen: {'0.4': 49, 'None': 1}
+  median beta +0.01, rho +0.06, joiner/opener rate x 1.04 (wearers x 1.00), rho 1-2 s -0.08
+  planned clocks: beta below 0 in 0, rho in 2
+  A not robust to sharper clocks: 50
+
+joiner held back, rate x 0.35, 50 data sets
+  clocks chosen: {'0.4': 50}
+  median beta -0.58, rho -1.30, joiner/opener rate x 0.42 (wearers x 0.41), rho 1-2 s -0.06
+  planned clocks: beta below 0 in 38, rho in 46
+  A not robust to sharper clocks: 14
+  a turn rule stays possible: 36
+
+independent clocks, each whale with its own steady pace, 50 data sets
+  clocks chosen: {'0.1': 50}
+  median beta +0.05, rho +0.07, joiner/opener rate x 1.06 (wearers x 1.06), rho 1-2 s +0.06
+  planned clocks: beta below 0 in 0, rho in 0
+  A not robust to sharper clocks: 50
+
+the same with a taste for joint starts, 50 data sets
+  clocks chosen: {'0.1': 50}
+  median beta +0.01, rho -0.17, joiner/opener rate x 0.86 (wearers x 0.89), rho 1-2 s -0.20
+  planned clocks: beta below 0 in 1, rho in 11
+  A not robust to sharper clocks: 50
+
+steady paces, joiner held back, rate x 0.35, 50 data sets
+  clocks chosen: {'0.1': 50}
+  median beta -0.27, rho -0.69, joiner/opener rate x 0.62 (wearers x 0.61), rho 1-2 s -0.03
+  planned clocks: beta below 0 in 14, rho in 26
+  A not robust to sharper clocks: 37
+  a turn rule stays possible: 13

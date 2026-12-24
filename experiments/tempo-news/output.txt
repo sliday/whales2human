@@ -1,0 +1,102 @@
+S19A codas 3573 disputed 109 left out {'no history or no cue': 830, 'cue has no history': 157, 'cue too old': 750, 'copy deaf': 5, 'same pair on another tag': 62, 'copy heard': 6}
+  deaf    329 {'061': 133, '078': 17, '085': 52, '090': 48, '091': 10, '097': 1, '100': 19, '103': 12, '106': 7, '114': 2, '115': 2, '119': 4, '133': 19, '134': 3}
+  partly  486 {'061': 213, '078': 28, '085': 59, '090': 44, '091': 21, '097': 9, '100': 35, '103': 12, '106': 21, '114': 8, '115': 4, '119': 8, '133': 20, '134': 4}
+  heard   948 {'061': 386, '078': 56, '085': 117, '090': 109, '091': 50, '097': 9, '100': 73, '103': 28, '106': 30, '114': 13, '115': 11, '119': 13, '133': 40, '134': 13}
+PLANNED                            n  948/329  heard +0.104 [+0.017, +0.211]  deaf +0.129 [+0.016, +0.326]  D -0.025 [-0.243, +0.092]
+  D without each date {'061': -0.102, '078': -0.014, '085': 0.024, '090': -0.036, '091': -0.027, '097': -0.042, '100': -0.031, '103': -0.028, '106': -0.005, '114': -0.028, '115': -0.028, '119': -0.03, '133': -0.009, '134': -0.022}
+VERDICT HEARING NOT NEEDED
+first gap only                     n  948/329  heard +0.165 [+0.019, +0.356]  deaf +0.201 [+0.085, +0.347]  D -0.035 [-0.305, +0.144]
+one kind                           n  499/169  heard +0.174 [+0.006, +0.337]  deaf +0.159 [+0.017, +0.535]  D +0.015 [-0.458, +0.227]
+wearer is A or B                   n  667/235  heard +0.054 [-0.020, +0.168]  deaf +0.152 [-0.073, +0.346]  D -0.098 [-0.305, +0.187]
+deaf at least 20 ms apart          n  948/297  heard +0.104 [+0.017, +0.211]  deaf +0.170 [-0.012, +0.367]  D -0.066 [-0.289, +0.120]
+copies at 10 ms                    n  933/326  heard +0.097 [+0.007, +0.206]  deaf +0.127 [+0.015, +0.323]  D -0.030 [-0.244, +0.084]
+heard within 2 s                   n  225/329  heard +0.216 [+0.057, +0.612]  deaf +0.129 [+0.016, +0.326]  D +0.087 [-0.070, +0.388]
+heard after 2 s                    n  723/329  heard +0.059 [-0.038, +0.122]  deaf +0.129 [+0.016, +0.326]  D -0.069 [-0.332, +0.066]
+partly heard against deaf          n  486/329  heard +0.070 [+0.020, +0.205]  deaf +0.129 [+0.016, +0.326]  D -0.059 [-0.208, +0.112]
+dates weighted equally             n  948/329  heard +0.131 [+0.001, +0.294]  deaf -0.123 [-0.570, +0.321]  D +0.254 [-0.192, +0.678]
+S01 codas 3483 disputed 109 left out {'no history or no cue': 779, 'cue too old': 726, 'cue has no history': 151, 'copy deaf': 5, 'same pair on another tag': 62, 'copy heard': 5}
+S01                                n  942/325  heard +0.079 [+0.021, +0.156]  deaf +0.155 [+0.092, +0.296]  D -0.075 [-0.258, +0.021]
+--- after.py
+1. News of A shuffled within date, 4,999 times
+   heard   k +0.104  shuffled mean +0.016  one-sided p 0.0052
+   partly  k +0.070  shuffled mean +0.010  one-sided p 0.1210
+   deaf    k +0.129  shuffled mean -0.006  one-sided p 0.0088
+2. Does A's coda improve a forecast of B's tempo on a date left out? Squared error, dates pooled
+   heard   without A 0.05080  with A 0.05041  change -0.8%  better on 9/14 dates
+   partly  without A 0.05859  with A 0.05876  change +0.3%  better on 11/14 dates
+   deaf    without A 0.03928  with A 0.03914  change -0.4%  better on 9/14 dates
+3. Deaf arm and verdict without each date
+   061  deaf +0.207 [-0.004, +0.370]  D -0.102 [-0.297, +0.119]  INCONCLUSIVE
+   078  deaf +0.118 [-0.015, +0.366]  D -0.014 [-0.279, +0.121]  INCONCLUSIVE
+   085  deaf +0.090 [-0.021, +0.252]  D +0.024 [-0.151, +0.138]  INCONCLUSIVE
+   090  deaf +0.123 [+0.007, +0.371]  D -0.036 [-0.310, +0.087]  HEARING NOT NEEDED
+   091  deaf +0.124 [+0.014, +0.325]  D -0.027 [-0.258, +0.095]  HEARING NOT NEEDED
+   097  deaf +0.148 [+0.047, +0.362]  D -0.042 [-0.301, +0.068]  HEARING NOT NEEDED
+   100  deaf +0.139 [+0.027, +0.358]  D -0.031 [-0.298, +0.109]  HEARING NOT NEEDED
+   103  deaf +0.103 [-0.018, +0.286]  D -0.028 [-0.264, +0.119]  INCONCLUSIVE
+   106  deaf +0.127 [+0.011, +0.332]  D -0.005 [-0.216, +0.120]  HEARING NOT NEEDED
+   114  deaf +0.129 [+0.015, +0.335]  D -0.028 [-0.257, +0.088]  HEARING NOT NEEDED
+   115  deaf +0.128 [+0.012, +0.329]  D -0.028 [-0.256, +0.089]  HEARING NOT NEEDED
+   119  deaf +0.132 [+0.020, +0.339]  D -0.030 [-0.257, +0.088]  HEARING NOT NEEDED
+   133  deaf +0.135 [+0.015, +0.332]  D -0.009 [-0.218, +0.116]  HEARING NOT NEEDED
+   134  deaf +0.129 [+0.017, +0.331]  D -0.022 [-0.241, +0.101]  HEARING NOT NEEDED
+4. The five deaf pairs that move k most (rows of the table)
+   A 656 B 657 date 061 apart 17 ms  moves k by -0.049
+   A 1355 B 1356 date 078 apart 13 ms  moves k by +0.031
+   A 3161 B 3162 date 103 apart 117 ms  moves k by +0.019
+   A 2840 B 2841 date 097 apart 52 ms  moves k by -0.019
+   A 1353 B 1354 date 078 apart 258 ms  moves k by -0.016
+   without them deaf +0.168 [+0.053, +0.336]  D -0.064 [-0.278, +0.092]  HEARING NOT NEEDED
+--- check.py
+codas 3573 disputed 109 {'heard': 948, 'deaf': 329, 'partly': 486}
+share of the news {'heard': 0.1037, 'deaf': 0.1288, 'partly': 0.07} D -0.0251
+heard 95% over dates 0.016 0.21
+deaf 95% over dates 0.014 0.321
+D 95% over dates -0.252 0.098
+--- review.py
+1. What each whale could still hear in the deaf pairs
+   B calls on after A's second click in 329 of 329, median 0.82 s
+   gaps of B that end after it 1284, that begin after it 955, of 1324
+   B's second click before A's last 326, after A's second 299, median margin 0.14 s
+2. Tempo of the first gap in the deaf pairs
+   all                          329  share +0.201 [+0.085, +0.347]  median margin 0.14 s
+   margin under 0.1 s           126  share +0.174 [-0.270, +0.315]  median margin 0.05 s
+   0 < margin < 0.1 s            96  share +0.329 [-0.005, +0.444]  median margin 0.06 s
+   starts under 0.1 s apart     118  share +0.155 [-0.085, +0.369]  median margin 0.06 s
+   starts 0.02 to 0.1 s apart    86  share +0.220 [+0.090, +0.418]  median margin 0.07 s
+   starts 0.1 s or more apart   211  share +0.108 [-0.032, +0.415]  median margin 0.21 s
+   one share, own level and history for each delay group +0.138
+3. How a kind is drawn
+   5 clicks, no long gap, labelled 1+1+3: 1846, mean ln gap -1.31
+   5 clicks, no long gap, labelled 5R: 701, mean ln gap -2.25
+   as planned                                     n 948/329  heard +0.104 [+0.017, +0.211]  deaf +0.129 [+0.016, +0.326]  D -0.025 [-0.243, +0.092]  HEARING NOT NEEDED
+   by shape: first two gaps over 1.1 x last two   n 948/329  heard +0.110 [+0.016, +0.236]  deaf +0.066 [-0.055, +0.186]  D +0.044 [-0.117, +0.173]  INCONCLUSIVE
+   by shape: first two gaps over 1.3 x last two   n 948/329  heard +0.120 [-0.003, +0.261]  deaf +0.098 [+0.007, +0.226]  D +0.022 [-0.200, +0.188]  INCONCLUSIVE
+   by shape: first two gaps over 1.5 x last two   n 948/329  heard +0.257 [+0.124, +0.454]  deaf +0.093 [-0.006, +0.270]  D +0.164 [-0.087, +0.355]  INCONCLUSIVE
+   by label: 1+1+3, 5R, other                     n 948/329  heard +0.301 [+0.133, +0.433]  deaf +0.102 [-0.010, +0.289]  D +0.199 [-0.149, +0.395]  INCONCLUSIVE
+   by label: 1+1+3, 5R1, 5R2, 5R3, other          n 948/329  heard +0.126 [+0.080, +0.183]  deaf +0.144 [+0.004, +0.358]  D -0.018 [-0.242, +0.122]  HEARING NOT NEEDED
+   no kinds, each label its own centre            n 948/329  heard +0.087 [+0.015, +0.222]  deaf +0.051 [-0.123, +0.264]  D +0.036 [-0.124, +0.193]  INCONCLUSIVE
+4. Near copies in the deaf arm
+   without gaps all within 10 ms (3 pairs)        n 948/326  heard +0.104 [+0.017, +0.211]  deaf +0.127 [+0.015, +0.323]  D -0.024 [-0.239, +0.092]  HEARING NOT NEEDED
+   without gaps all within 15 ms (12 pairs)       n 948/317  heard +0.104 [+0.017, +0.211]  deaf +0.114 [-0.010, +0.319]  D -0.010 [-0.240, +0.110]  INCONCLUSIVE
+   without gaps all within 20 ms (19 pairs)       n 948/310  heard +0.104 [+0.017, +0.211]  deaf +0.107 [-0.020, +0.318]  D -0.003 [-0.237, +0.121]  INCONCLUSIVE
+   copy rule at 15 ms in every arm                n 903/317  heard +0.066 [-0.031, +0.167]  deaf +0.114 [-0.010, +0.319]  D -0.048 [-0.273, +0.072]  INCONCLUSIVE
+   start at the same time under two labels 8, 4 couples of codas, each counted in both directions: rows [(876, 875), (875, 876), (1967, 1966), (1966, 1967), (2983, 2982), (2982, 2983), (3036, 3035), (3035, 3036)] largest gap difference, ms ['counts differ', 'counts differ', 28, 28, 57, 57, 33, 33]
+   without them                                   n 948/321  heard +0.104 [+0.017, +0.211]  deaf +0.134 [+0.023, +0.341]  D -0.030 [-0.260, +0.088]  HEARING NOT NEEDED
+5. Weight of the dates in the deaf arm
+   equal weight, 9 dates with 5 or more           n 889/317  heard +0.100 [-0.041, +0.302]  deaf +0.233 [+0.072, +0.371]  D -0.132 [-0.290, +0.060]  HEARING NOT NEEDED
+   the same dates, pairs weighted equally         n 889/317  heard +0.100 [-0.003, +0.210]  deaf +0.150 [+0.051, +0.358]  D -0.050 [-0.304, +0.057]  HEARING NOT NEEDED
+   own level for each date: deaf +0.139
+   061 alone: deaf +0.02 on 133
+   078 alone: deaf +0.22 on 17
+   085 alone: deaf +0.41 on 52
+   090 alone: deaf +0.13 on 48
+   091 alone: deaf -0.16 on 10
+   100 alone: deaf -0.12 on 19
+   103 alone: deaf +0.32 on 12
+   106 alone: deaf +0.36 on 7
+   133 alone: deaf +0.33 on 19
+6. When two cues start together, take the earlier row instead of the later
+   pairs {'heard': 949, 'partly': 486, 'deaf': 329}
+   other cue                                      n 949/329  heard +0.096 [+0.015, +0.210]  deaf +0.129 [+0.016, +0.326]  D -0.033 [-0.243, +0.084]  HEARING NOT NEEDED
+   other cue, heard within 2 s                    n 226/329  heard +0.179 [+0.019, +0.612]  deaf +0.129 [+0.016, +0.326]  D +0.050 [-0.097, +0.388]  INCONCLUSIVE

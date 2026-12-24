@@ -1,0 +1,12 @@
+1. another whale calls on within the minute: 24 of 28 silences
+   ten minute rule off: 30 of 40
+   telephone, the other side talks on: 158 of 775
+2. whale tags: 109 pauses of everyone longer than 60 s, 53 of them longer than ten minutes
+3. goodbye from both: silent 405 of 579 (69.9%)
+3. goodbye from only the other: silent 82 of 533 (15.4%)
+3. goodbye from only the listener: silent 109 of 335 (32.5%)
+3. goodbye from neither: silent 179 of 34189 (0.5%)
+4. G, x3, whale share, as it is    p <= .05 in  78/100, notices  76, full rule  73; on top [76  0  0  2]; median points [13.4 -0.3 -0.4 -1.6]; median silences 84 of 1380; median gain +0.0021
+4. G, x3, whale share, own kind out p <= .05 in 100/100, notices 100, full rule 100; on top [100   0   0   0]; median points [42.   2.6 -2.  -4.8]; median silences 84 of 1380; median gain +0.0230
+4. F, x3, whale share, as it is    p <= .05 in  85/100, notices  81, full rule  78; on top [ 1  3 78  3]; median points [-1.9 -1.3  6.5 -2.4]; median silences 84 of 1380; median gain +0.0029
+4. F, x3, whale share, own kind out p <= .05 in  86/100, notices  81, full rule  80; on top [ 1  4 78  3]; median points [-1.8 -1.4  6.5 -2.5]; median silences 84 of 1380; median gain +0.0032

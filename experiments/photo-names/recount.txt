@@ -1,0 +1,6 @@
+within 0.1 ms includes 0.1
+named and past the gate 39 | scored 32 | whale-days 23 | right 0.478 | middle error 0.0550
+p 0.0970
+within 0.1 ms leaves 0.1 out
+named and past the gate 38 | scored 30 | whale-days 21 | right 0.476 | middle error 0.0513
+p 0.0505

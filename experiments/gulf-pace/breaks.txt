@@ -1,0 +1,22 @@
+1. Could the program have taken one whale for the other where their angles cross?
+  as planned: +0.30 (+0.06 to +0.44), 527 moments, 149 whales, 19 days, 7.5%
+  never nearer than 0.03 in sine: +0.19 (-0.05 to +0.31), 441 moments, 127 whales, 18 days, 2.5%
+      changes of five minutes: +0.15 (-0.03 to +0.30), 294 steps, 176 whales, 14 days
+      the largest changes: +0.31 (+0.08 to +0.61), 72 steps, 85 whales, 8 days
+  never nearer than 0.05 in sine: +0.27 (-0.03 to +0.49), 369 moments, 107 whales, 15 days, 5.0%
+      changes of five minutes: +0.12 (-0.08 to +0.26), 236 steps, 146 whales, 12 days
+      the largest changes: +0.24 (-0.04 to +0.62), 54 steps, 70 whales, 8 days
+  never nearer than 0.08 in sine: +0.31 (-0.03 to +0.54), 279 moments, 85 whales, 11 days, 11.7%
+      changes of five minutes: +0.16 (-0.18 to +0.37), 169 steps, 113 whales, 9 days
+      the largest changes: +0.32 (-0.07 to +0.73), 41 steps, 54 whales, 5 days
+2. A longer past of its own
+  heard for 8 minutes or longer before: +0.34 (+0.11 to +0.45), 414 moments, 117 whales, 17 days, 11.7%
+  heard for 12 minutes or longer before: +0.32 (+0.05 to +0.44), 320 moments, 93 whales, 14 days, 9.5%
+  heard for 16 minutes or longer before: +0.32 (+0.05 to +0.46), 242 moments, 67 whales, 12 days, 24.3%
+3. The hour or the company? Whales of the same recording that had fallen silent 10 minutes or longer before
+  whales that are gone: +0.46 (+0.14 to +0.85), 646 moments, 169 whales, 26 days, 11.1%
+  whales that were gone before this one was heard: +0.45 (+0.12 to +0.86), 582 moments, 153 whales, 26 days, 11.1%
+   both in one forecast: those here now, those gone  +0.13 (-0.05 to +0.29), +0.44 (+0.15 to +0.66), 437 moments, 127 whales, 17 days
+4. Is it their latest pace that counts? Their pace in the last 4 minutes, and their pace before
+   both in one forecast: latest, before  +0.25 (+0.01 to +0.41), +0.18 (-0.12 to +0.35), 494 moments, 137 whales, 18 days
+  only their pace before: +0.23 (-0.09 to +0.43), 636 moments, 161 whales, 21 days, 1.3%

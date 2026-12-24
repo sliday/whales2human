@@ -1,0 +1,15 @@
+211b: 13 descents with a speed, 5 with a coda
+222a: 7 descents with a speed, 0 with a coda
+222b: 9 descents with a speed, 5 with a coda
+226a: 17 descents with a speed, 3 with a coda
+228a: 20 descents with a speed, 4 with a coda
+228b: 14 descents with a speed, 0 with a coda
+230a: 15 descents with a speed, 0 with a coda
+ALL: 17 with a coda, 9 slower, change -0.52, expected -0.04, chance 0.44169; turned: expected 0.04, chance 0.44786
+deals: C(13,5)=1287 x C(9,5)=126 x C(17,3)=680 x C(20,4)=4845
+without 211: 12 with a coda, 6 slower, change -0.19, expected -0.31, chance 0.50487; turned: expected -0.30, chance 0.49248
+without 222: 12 with a coda, 8 slower, change -1.43, expected 0.21, chance 0.35875; turned: expected 0.35, chance 0.37285
+without 226: 14 with a coda, 7 slower, change -0.55, expected -0.09, chance 0.45032; turned: expected 0.13, chance 0.44872
+without 228: 13 with a coda, 6 slower, change 0.05, expected 0.02, chance 0.50117; turned: expected -0.02, chance 0.53494
+without 230: 17 with a coda, 9 slower, change -0.52, expected -0.04, chance 0.44169; turned: expected 0.04, chance 0.44786
+DECISION: not held

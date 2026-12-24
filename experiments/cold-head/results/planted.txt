@@ -1,0 +1,4 @@
+shorter by 0.00% after a deep dive: mean +0.01%, found 0.01
+shorter by 0.25% after a deep dive: mean -0.23%, found 0.09
+shorter by 0.50% after a deep dive: mean -0.47%, found 0.26
+shorter by 1.00% after a deep dive: mean -1.00%, found 0.84

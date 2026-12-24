@@ -1,0 +1,1 @@
+ten dates of T-1369                hunts 200, with a cue 144 | pull -0.074, one-sided 95% bounds -0.27 and +0.13 | p 0.8980 | no listening: shared drift 84.2 over 2.0 h, own 21.8 over 0.5 h, noise 28.2

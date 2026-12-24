@@ -1,0 +1,4 @@
+1st clicks 58 days A F&U R 11 3 1 profile median 0.189899 0.249663
+Remote 12 days A F&U R 6 1 1 profile median 0.194444 0.416667
+matched first 12 days A F&U R 6 1 1 profile median 0.333333 0.666667
+systematic recordings 54 days A F&U R 9 2 1 profile median 0.390741 0.469753

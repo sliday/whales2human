@@ -1,0 +1,2 @@
+10 samples a second, 1 to 4.6 Hz: right within 10% in 33 of 41 stretches
+5 samples a second, 1 to 2.3 Hz: right within 10% in 33 of 41 stretches

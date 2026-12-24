@@ -1,0 +1,6 @@
+silence of 60 s: 11 exchanges, 934 calls, 5.13 clicks a call
+   first call -0.38 clicks against the others, chance reaches +0.70, above zero in 0 of 11, one-sided p 0.9932
+silence of 30 s: 20 exchanges, 1122 calls, 5.12 clicks a call
+   first call +0.01 clicks against the others, chance reaches +0.45, above zero in 1 of 20, one-sided p 0.4177
+silence of 15 s: 49 exchanges, 3129 calls, 5.15 clicks a call
+   first call +0.07 clicks against the others, chance reaches +0.29, above zero in 12 of 49, one-sided p 0.2789

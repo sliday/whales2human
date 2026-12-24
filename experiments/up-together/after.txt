@@ -1,0 +1,28 @@
+dealt so that no dive outlasts the next start        apart  30 by chance  23.5 (16 to 31) p 0.0695
+whole records slid by up to 40 min                   apart  30 by chance  20.0 (12 to 28) p 0.0098
+each whale's dive times moved along by 1 to 3 dives  apart  30 by chance  18.5 (11 to 26) p 0.0050
+
+by the gap between the starts, min: joint cases and chance
+   0 to 2: 10   6.5
+   2 to 5: 11   6.3
+   5 to 10:  8   4.6
+  10 to 15:  6   6.1
+  15 to 20: 11   5.0
+  20 to 30:  4   3.3
+  30 to more:  1   0.6
+
+30 cases begun apart are 25 occasions more than 5 min from the next
+the same, one vote for each occasion                 apart  25 by chance  17.5 (11 to 24) p 0.0220
+without 4400837                                      apart  12 by chance   7.4 (3 to 12) p 0.0600
+without 4405841                                      apart  14 by chance   8.7 (4 to 14) p 0.0440
+without 4405843                                      apart  24 by chance  14.8 (8 to 22) p 0.0140
+without 4405963                                      apart  10 by chance   8.0 (3 to 13) p 0.2710
+hours 3 to 9                                         apart   7 by chance   3.5 (0 to 7) p 0.0545
+hours 9 to 27                                        apart  15 by chance   8.0 (3 to 14) p 0.0115
+hours 27 to 53                                       apart   8 by chance   7.7 (3 to 13) p 0.5065
+
+who changes its dive? Minutes longer (+) or shorter (-) than the median of the six dives around it, in cases begun apart
+  the whale that went down first: +3.2, in cases by chance +2.2 (-0.3 to +4.6)
+  the whale that went down later: -2.2, in cases by chance -3.6 (-7.0 to -0.4)
+
+median gap of ends in the set of T-1434 with five other random seeds: 0.058, 0.053, 0.053, 0.038, 0.047

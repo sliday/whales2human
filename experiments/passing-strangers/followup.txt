@@ -1,0 +1,45 @@
+1. The planned variant 'direction only' under the plan's own decision rule. passing.py printed it without a verdict
+strangers +0.377 (+0.08 to +0.66)  companions +0.784 (+0.69 to +0.87)  difference +0.407 (+0.10 to +0.72)  half of companions +0.392  strangers without the longest meeting +0.156  COMPANY
+strangers, direction only, by meeting                       66 steps 29 pairs 13 blocks  +0.38 (-0.04 to +0.70)  p 0.0212
+the same without 2011                                       28 steps 23 pairs 12 blocks  +0.16 (-0.13 to +0.46)  p 0.1372
+
+2. Courses at most 30 and 90 degrees apart, companions at the strangers' distances
+strangers    52% 66%
+companions   75% 92%
+
+3. Were the strangers strangers? Joint days before the step
+within 20 km on some day of the past month: 43 of 66 steps, 12 of 29 pairs
+pairs within 20 km on any day before their first step as strangers: 15 of 29
+steps of whale 2505655 with unit A, a reunion by the project's report: 6 of 66, in 1 meeting(s) of [6] steps
+steps of 2505650 with 2505726, together for almost two weeks by the report: 0
+strangers without the reunion, by day                       60 steps 25 pairs 18 blocks  +0.56 (+0.27 to +0.79)  p 0.0005
+strangers without the reunion, by meeting                   60 steps 25 pairs 12 blocks  +0.56 (+0.04 to +0.79)  p 0.0080
+   the decision rule without the reunion: strangers +0.56 companions +0.86 difference +0.30 (+0.06 to +0.60) UNDECIDED
+never seen within 20 km before the first step, by meeting   24 steps 13 pairs  8 blocks  +0.65 (+0.24 to +0.82)  p 0.0017
+the same without 2011                                       15 steps 12 pairs  7 blocks  +0.58 (+0.04 to +0.87)  p 0.0115
+
+4. By distance: strangers and in-between pairs apart. Ties are searched among companion steps within 20 km. Days count one, blocks are weeks
+0 to 20 km: 0 stranger steps newly found to be tied
+  strangers                                                 66 steps 29 pairs 15 blocks  +0.59 (+0.23 to +0.79)  p 0.0005
+  strangers without 2011                                    28 steps 23 pairs 13 blocks  +0.43 (+0.03 to +0.73)  p 0.0125
+  in between (near on 25 to 50% of past days, or never far)  43 steps 13 pairs 12 blocks  +0.54 (+0.20 to +0.74)  p 0.0035
+20 to 40 km: 6 stranger steps newly found to be tied
+  strangers                                                 50 steps 33 pairs 19 blocks  +0.31 (+0.00 to +0.55)  p 0.0292
+  strangers without 2011                                    24 steps 22 pairs 14 blocks  +0.16 (-0.09 to +0.47)  p 0.1755
+  in between (near on 25 to 50% of past days, or never far)  63 steps 15 pairs 10 blocks  +0.62 (+0.44 to +0.74)  p 0.0005
+  planned variant 20 to 40 km, ties mended   strangers +0.32 (+0.06 to +0.56) 27 days  companions +0.42 (+0.08 to +0.70)  29 days  difference +0.11 (-0.32 to +0.49)  UNDECIDED
+40 to 80 km: 6 stranger steps newly found to be tied
+  strangers                                                251 steps 69 pairs 32 blocks  +0.08 (-0.11 to +0.24)  p 0.1862
+  strangers without 2011                                    75 steps 41 pairs 27 blocks  +0.12 (-0.11 to +0.35)  p 0.1785
+  in between (near on 25 to 50% of past days, or never far)  49 steps 24 pairs 13 blocks  +0.07 (-0.26 to +0.28)  p 0.2999
+80 to 160 km: 46 stranger steps newly found to be tied
+  strangers                                                592 steps 93 pairs 28 blocks  -0.04 (-0.18 to +0.12)  p 0.6741
+  strangers without 2011                                   147 steps 53 pairs 22 blocks  +0.00 (-0.20 to +0.22)  p 0.4969
+  in between (near on 25 to 50% of past days, or never far)  15 steps 13 pairs 11 blocks  -0.21 (-0.54 to +0.20)  p 0.8105
+
+5. Time run backwards: what the backward strangers are by the forward classes, same pair within a day
+91 steps: {'no forward step that day': 28, 'companions': 24, 'between': 18, 'strangers': 17, 'tied': 2, 'no past': 2}
+
+6. The verdict without each whale that is ever a stranger, and without each meeting of strangers
+whales: {'UNDECIDED': 26, 'PLACE': ['2805719']}
+meetings: {'UNDECIDED': 13}

@@ -1,0 +1,93 @@
+support Counter({'same_days': 1775, 'lost_day': 31}) lost_names 0 lost_class 0
+same_days refit 169 components {'removals': 1775, 'trials': 62668, 'missing': 21239, 'false': 2003, 'hits': 14394, 'wrong': 525, 'changes': 869, 'affected_trials': 91, 'affected_clips': 70, 'lost': 255, 'gained': 163, 'withdrawn': 125, 'new_false': 191, 'false_switch': 3, 'new_wrong': 5, 'resolved_wrong': 128, 'wrong_switch': 0}
+transitions [('false_switch', 3), ('hit_to_none', 254), ('hit_to_wrong', 1), ('new_false', 191), ('none_to_hit', 163), ('none_to_wrong', 4), ('withdrawn', 125), ('wrong_to_none', 128)]
+all lost opportunities 14394 events/trials/clips 255 24 22 top 10 304 leader_opportunities 136 top5 34 day 53 2005-02-03 query_days 4
+all withdrawn opportunities 2003 events/trials/clips 125 9 9 top 3 156/175/180/182/192 leader_opportunities 17/18/18/18/18 top5 15 day 25 2005-02-01 query_days 4
+all new_false opportunities 19236 events/trials/clips 191 25 25 top 15 306 leader_opportunities 125 top5 53 day 46 2005-01-23 query_days 6
+drop_2005-01-23 lost opportunities 6078 events/trials/clips 89 11 11 top 7 304 leader_opportunities 48 top5 16 day 25 2005-01-23 query_days 3
+drop_2005-01-23 withdrawn opportunities 1396 events/trials/clips 62 6 6 top 2 66/156/175/180/182/192 leader_opportunities 11/10/11/11/11/11 top5 10 day 19 2005-01-23 query_days 3
+drop_2005-01-23 new_false opportunities 12586 events/trials/clips 118 15 15 top 10 306 leader_opportunities 72 top5 30 day 46 2005-01-23 query_days 5
+drop_2005-01-26 lost opportunities 14016 events/trials/clips 254 23 21 top 10 304 leader_opportunities 133 top5 33 day 52 2005-02-03 query_days 3
+drop_2005-01-26 withdrawn opportunities 1855 events/trials/clips 124 8 8 top 3 156/175/180/182/192 leader_opportunities 17/17/17/17/17 top5 15 day 25 2005-02-01 query_days 3
+drop_2005-01-26 new_false opportunities 18074 events/trials/clips 179 24 24 top 15 306 leader_opportunities 117 top5 51 day 41 2005-01-23 query_days 5
+drop_2005-02-03 lost opportunities 12736 events/trials/clips 225 15 13 top 8 210 leader_opportunities 124 top5 26 day 53 2005-02-03 query_days 3
+drop_2005-02-03 withdrawn opportunities 1269 events/trials/clips 100 5 5 top 2 156/175/180/182/192/214/225 leader_opportunities 11/12/12/12/12/12/12 top5 10 day 20 2005-02-03 query_days 3
+drop_2005-02-03 new_false opportunities 14566 events/trials/clips 128 15 15 top 10 200 leader_opportunities 131 top5 38 day 31 2005-02-02 query_days 5
+drop_2005-02-07 lost opportunities 14025 events/trials/clips 255 24 22 top 10 304 leader_opportunities 133 top5 34 day 53 2005-02-03 query_days 4
+drop_2005-02-07 withdrawn opportunities 2003 events/trials/clips 125 9 9 top 3 156/175/180/182/192 leader_opportunities 17/18/18/18/18 top5 15 day 25 2005-02-01 query_days 4
+drop_2005-02-07 new_false opportunities 17712 events/trials/clips 164 23 23 top 13 306 leader_opportunities 113 top5 45 day 34 2005-01-23 query_days 5
+drop_2005-02-17 lost opportunities 14015 events/trials/clips 197 23 21 top 10 304 leader_opportunities 136 top5 30 day 46 2005-02-03 query_days 3
+drop_2005-02-17 withdrawn opportunities 1489 events/trials/clips 89 8 8 top 2 66/153/156/158/168/172/174/175/179/180/182/192/281/304/307/314/315/316/319/320 leader_opportunities 7/13/13/13/8/14/14/14/14/14/14/14/8/14/8/8/8/8/8/8 top5 10 day 20 2005-02-01 query_days 3
+drop_2005-02-17 new_false opportunities 17746 events/trials/clips 176 24 24 top 15 306 leader_opportunities 125 top5 50 day 41 2005-01-23 query_days 5
+drop_2005-02-18 lost opportunities 11100 events/trials/clips 255 24 22 top 10 304 leader_opportunities 109 top5 34 day 53 2005-02-03 query_days 4
+drop_2005-02-18 withdrawn opportunities 2003 events/trials/clips 125 9 9 top 3 156/175/180/182/192 leader_opportunities 17/18/18/18/18 top5 15 day 25 2005-02-01 query_days 4
+drop_2005-02-18 new_false opportunities 15496 events/trials/clips 190 24 24 top 15 306 leader_opportunities 97 top5 53 day 45 2005-01-23 query_days 5
+same_days gallery 169 components {'removals': 1775, 'trials': 62668, 'missing': 21239, 'false': 2003, 'hits': 14394, 'wrong': 525, 'changes': 252, 'affected_trials': 58, 'affected_clips': 51, 'lost': 98, 'gained': 28, 'withdrawn': 51, 'new_false': 40, 'false_switch': 0, 'new_wrong': 0, 'resolved_wrong': 35, 'wrong_switch': 0}
+transitions [('hit_to_none', 98), ('new_false', 40), ('none_to_hit', 28), ('withdrawn', 51), ('wrong_to_none', 35)]
+all lost opportunities 14394 events/trials/clips 98 19 17 top 8 210/304 leader_opportunities 124/136 top5 29 day 35 2005-02-03 query_days 3
+all withdrawn opportunities 2003 events/trials/clips 51 7 7 top 3 307/315/316 leader_opportunities 8/8/8 top5 13 day 18 2005-02-17 query_days 3
+all new_false opportunities 19236 events/trials/clips 40 17 17 top 12 306 leader_opportunities 125 top5 21 day 15 2005-02-17 query_days 5
+drop_2005-01-23 lost opportunities 6078 events/trials/clips 45 8 8 top 6 304 leader_opportunities 48 top5 15 day 18 2005-02-17 query_days 2
+drop_2005-01-23 withdrawn opportunities 1396 events/trials/clips 16 4 4 top 2 315/316 leader_opportunities 6/6 top5 7 day 9 2005-02-17 query_days 2
+drop_2005-01-23 new_false opportunities 12586 events/trials/clips 28 11 11 top 8 306 leader_opportunities 72 top5 15 day 9 2005-02-17 query_days 4
+drop_2005-01-26 lost opportunities 14016 events/trials/clips 98 19 17 top 8 210/304 leader_opportunities 121/133 top5 29 day 35 2005-02-03 query_days 3
+drop_2005-01-26 withdrawn opportunities 1855 events/trials/clips 51 7 7 top 3 307/315/316 leader_opportunities 7/7/7 top5 13 day 18 2005-02-17 query_days 3
+drop_2005-01-26 new_false opportunities 18074 events/trials/clips 39 16 16 top 12 306 leader_opportunities 117 top5 21 day 14 2005-02-17 query_days 4
+drop_2005-02-03 lost opportunities 12736 events/trials/clips 79 12 10 top 8 210 leader_opportunities 124 top5 18 day 35 2005-02-03 query_days 2
+drop_2005-02-03 withdrawn opportunities 1269 events/trials/clips 42 4 4 top 2 307 leader_opportunities 7 top5 6 day 12 2005-02-03 query_days 2
+drop_2005-02-03 new_false opportunities 14566 events/trials/clips 28 10 10 top 6 306 leader_opportunities 101 top5 15 day 9 2005-02-17 query_days 4
+drop_2005-02-07 lost opportunities 14025 events/trials/clips 98 19 17 top 8 210/304 leader_opportunities 121/133 top5 29 day 35 2005-02-03 query_days 3
+drop_2005-02-07 withdrawn opportunities 2003 events/trials/clips 51 7 7 top 3 307/315/316 leader_opportunities 8/8/8 top5 13 day 18 2005-02-17 query_days 3
+drop_2005-02-07 new_false opportunities 17712 events/trials/clips 27 15 15 top 10 306 leader_opportunities 113 top5 15 day 13 2005-02-17 query_days 4
+drop_2005-02-17 lost opportunities 14015 events/trials/clips 72 18 16 top 8 210/304 leader_opportunities 121/136 top5 28 day 28 2005-02-03/2005-02-17 query_days 2
+drop_2005-02-17 withdrawn opportunities 1489 events/trials/clips 44 6 6 top 3 307/315/316 leader_opportunities 8/8/8 top5 13 day 18 2005-02-17 query_days 2
+drop_2005-02-17 new_false opportunities 17746 events/trials/clips 38 16 16 top 12 306 leader_opportunities 125 top5 21 day 15 2005-02-17 query_days 4
+drop_2005-02-18 lost opportunities 11100 events/trials/clips 98 19 17 top 8 210/304 leader_opportunities 97/109 top5 29 day 35 2005-02-03 query_days 3
+drop_2005-02-18 withdrawn opportunities 2003 events/trials/clips 51 7 7 top 3 307/315/316 leader_opportunities 8/8/8 top5 13 day 18 2005-02-17 query_days 3
+drop_2005-02-18 new_false opportunities 15496 events/trials/clips 40 17 17 top 12 306 leader_opportunities 97 top5 21 day 15 2005-02-17 query_days 5
+lost_day refit 3 components {'removals': 31, 'trials': 1270, 'missing': 390, 'false': 43, 'hits': 317, 'wrong': 11, 'changes': 100, 'affected_trials': 91, 'affected_clips': 76, 'lost': 64, 'gained': 12, 'withdrawn': 5, 'new_false': 14, 'false_switch': 0, 'new_wrong': 3, 'resolved_wrong': 2, 'wrong_switch': 0}
+transitions [('hit_to_none', 64), ('new_false', 14), ('none_to_hit', 12), ('none_to_wrong', 3), ('withdrawn', 5), ('wrong_to_none', 2)]
+all lost opportunities 317 events/trials/clips 64 61 53 top 54 161 leader_opportunities 136 top5 64 day 54 2005-01-26 query_days 4
+all withdrawn opportunities 43 events/trials/clips 5 5 5 top 3 362 leader_opportunities 10 top5 5 day 3 2005-03-02 query_days 3
+all new_false opportunities 347 events/trials/clips 14 11 11 top 10 161 leader_opportunities 117 top5 14 day 10 2005-01-26 query_days 3
+drop_2005-01-23 lost opportunities 106 events/trials/clips 31 29 29 top 27 161 leader_opportunities 48 top5 31 day 27 2005-01-26 query_days 3
+drop_2005-01-23 withdrawn opportunities 28 events/trials/clips 4 4 4 top 2 161/362 leader_opportunities 10/8 top5 4 day 2 2005-01-26/2005-03-02 query_days 2
+drop_2005-01-23 new_false opportunities 187 events/trials/clips 4 2 2 top 2 329 leader_opportunities 61 top5 4 day 2 2005-02-18 query_days 2
+drop_2005-01-26 lost opportunities 311 events/trials/clips 64 61 53 top 54 161 leader_opportunities 136 top5 64 day 54 2005-01-26 query_days 4
+drop_2005-01-26 withdrawn opportunities 42 events/trials/clips 5 5 5 top 3 362 leader_opportunities 9 top5 5 day 3 2005-03-02 query_days 3
+drop_2005-01-26 new_false opportunities 338 events/trials/clips 14 11 11 top 10 161 leader_opportunities 117 top5 14 day 10 2005-01-26 query_days 3
+drop_2005-02-03 lost opportunities 284 events/trials/clips 62 59 51 top 54 161 leader_opportunities 121 top5 62 day 54 2005-01-26 query_days 3
+drop_2005-02-03 withdrawn opportunities 26 events/trials/clips 3 3 3 top 2 161 leader_opportunities 10 top5 3 day 2 2005-01-26 query_days 2
+drop_2005-02-03 new_false opportunities 248 events/trials/clips 11 10 10 top 9 161 leader_opportunities 76 top5 11 day 9 2005-01-26 query_days 2
+drop_2005-02-07 lost opportunities 311 events/trials/clips 64 61 53 top 54 161 leader_opportunities 133 top5 64 day 54 2005-01-26 query_days 4
+drop_2005-02-07 withdrawn opportunities 43 events/trials/clips 5 5 5 top 3 362 leader_opportunities 10 top5 5 day 3 2005-03-02 query_days 3
+drop_2005-02-07 new_false opportunities 323 events/trials/clips 14 11 11 top 10 161 leader_opportunities 105 top5 14 day 10 2005-01-26 query_days 3
+drop_2005-02-17 lost opportunities 310 events/trials/clips 61 60 52 top 53 161 leader_opportunities 133 top5 61 day 53 2005-01-26 query_days 3
+drop_2005-02-17 withdrawn opportunities 33 events/trials/clips 3 3 3 top 3 362 leader_opportunities 8 top5 3 day 3 2005-03-02 query_days 2
+drop_2005-02-17 new_false opportunities 321 events/trials/clips 13 10 10 top 10 161 leader_opportunities 105 top5 13 day 10 2005-01-26 query_days 2
+drop_2005-02-18 lost opportunities 263 events/trials/clips 38 35 27 top 28 161 leader_opportunities 109 top5 38 day 28 2005-01-26 query_days 3
+drop_2005-02-18 withdrawn opportunities 43 events/trials/clips 5 5 5 top 3 362 leader_opportunities 10 top5 5 day 3 2005-03-02 query_days 3
+drop_2005-02-18 new_false opportunities 318 events/trials/clips 14 11 11 top 10 161 leader_opportunities 116 top5 14 day 10 2005-01-26 query_days 3
+lost_day gallery 3 components {'removals': 31, 'trials': 1270, 'missing': 390, 'false': 43, 'hits': 317, 'wrong': 11, 'changes': 18, 'affected_trials': 18, 'affected_clips': 17, 'lost': 11, 'gained': 2, 'withdrawn': 5, 'new_false': 0, 'false_switch': 0, 'new_wrong': 0, 'resolved_wrong': 0, 'wrong_switch': 0}
+transitions [('hit_to_none', 11), ('none_to_hit', 2), ('withdrawn', 5)]
+all lost opportunities 317 events/trials/clips 11 11 10 top 4 329/362 leader_opportunities 91/90 top5 11 day 4 2005-02-18/2005-03-02 query_days 4
+all withdrawn opportunities 43 events/trials/clips 5 5 5 top 3 362 leader_opportunities 10 top5 5 day 3 2005-03-02 query_days 3
+all new_false opportunities 347 events/trials/clips 0 0 0 top 0 - leader_opportunities - top5 0 day 0 - query_days 0
+drop_2005-01-23 lost opportunities 106 events/trials/clips 5 5 5 top 2 161/362 leader_opportunities 48/36 top5 5 day 2 2005-01-26/2005-03-02 query_days 3
+drop_2005-01-23 withdrawn opportunities 28 events/trials/clips 4 4 4 top 2 161/362 leader_opportunities 10/8 top5 4 day 2 2005-01-26/2005-03-02 query_days 2
+drop_2005-01-23 new_false opportunities 187 events/trials/clips 0 0 0 top 0 - leader_opportunities - top5 0 day 0 - query_days 0
+drop_2005-01-26 lost opportunities 311 events/trials/clips 11 11 10 top 4 329/362 leader_opportunities 88/87 top5 11 day 4 2005-02-18/2005-03-02 query_days 4
+drop_2005-01-26 withdrawn opportunities 42 events/trials/clips 5 5 5 top 3 362 leader_opportunities 9 top5 5 day 3 2005-03-02 query_days 3
+drop_2005-01-26 new_false opportunities 338 events/trials/clips 0 0 0 top 0 - leader_opportunities - top5 0 day 0 - query_days 0
+drop_2005-02-03 lost opportunities 284 events/trials/clips 9 9 8 top 3 161/329/362 leader_opportunities 121/78/85 top5 9 day 3 2005-01-26/2005-02-18/2005-03-02 query_days 3
+drop_2005-02-03 withdrawn opportunities 26 events/trials/clips 3 3 3 top 2 161 leader_opportunities 10 top5 3 day 2 2005-01-26 query_days 2
+drop_2005-02-03 new_false opportunities 248 events/trials/clips 0 0 0 top 0 - leader_opportunities - top5 0 day 0 - query_days 0
+drop_2005-02-07 lost opportunities 311 events/trials/clips 11 11 10 top 4 329/362 leader_opportunities 88/90 top5 11 day 4 2005-02-18/2005-03-02 query_days 4
+drop_2005-02-07 withdrawn opportunities 43 events/trials/clips 5 5 5 top 3 362 leader_opportunities 10 top5 5 day 3 2005-03-02 query_days 3
+drop_2005-02-07 new_false opportunities 323 events/trials/clips 0 0 0 top 0 - leader_opportunities - top5 0 day 0 - query_days 0
+drop_2005-02-17 lost opportunities 310 events/trials/clips 10 10 9 top 4 329 leader_opportunities 88 top5 10 day 4 2005-02-18 query_days 3
+drop_2005-02-17 withdrawn opportunities 33 events/trials/clips 3 3 3 top 3 362 leader_opportunities 8 top5 3 day 3 2005-03-02 query_days 2
+drop_2005-02-17 new_false opportunities 321 events/trials/clips 0 0 0 top 0 - leader_opportunities - top5 0 day 0 - query_days 0
+drop_2005-02-18 lost opportunities 263 events/trials/clips 9 9 8 top 4 329/362 leader_opportunities 91/63 top5 9 day 4 2005-02-18/2005-03-02 query_days 3
+drop_2005-02-18 withdrawn opportunities 43 events/trials/clips 5 5 5 top 3 362 leader_opportunities 10 top5 5 day 3 2005-03-02 query_days 3
+drop_2005-02-18 new_false opportunities 318 events/trials/clips 0 0 0 top 0 - leader_opportunities - top5 0 day 0 - query_days 0

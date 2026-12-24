@@ -1,0 +1,6 @@
+shuffled inside tag and own last type cases 133
+   heard before: matches 75, excess +3.05, p 0.124
+   began after: matches 76, excess +1.78, p 0.228
+shuffled inside tag cases 133
+   heard before: matches 75, excess +11.52, p 0.001
+   began after: matches 76, excess +9.40, p 0.003

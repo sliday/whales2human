@@ -59,6 +59,25 @@ Data: [Sharma et al. dialogue table](../../SOURCES.md#s01-dominica-dialogues). D
 
 **Reading.** The frozen lead does not survive. When no other role has been marked yet, the frozen baseline assumes 60 s of quiet even if the marks began seconds ago, and the caller's own 30 s count then also measures how long the recording has been marked. Once the baseline knows when the marks began, the gain turns negative (−0.00049 on 2/7 dates, shuffle p = 0.72). [@lemonleks](https://github.com/lemonleks) found this in an [audit posted on this PR](https://github.com/DenisSergeevitch/whales2human/pull/255), made for [#343](https://github.com/DenisSergeevitch/whales2human/pull/343), and this independent rerun agrees.
 
+## How often the rule passes when no whale answers another
+
+*Added 2026-12-22 after the outcomes were known, [#1761](https://github.com/DenisSergeevitch/whales2human/pull/1761). It changes no score and no verdict.*
+
+**The published rule calls "support" in 11% or 34% of tables made without any effect. With the baseline that knows when the marks began it does so in none of 400.** [floor_holding_null.py](../../experiments/floor_holding_null.py) gives each role's codas new times inside every development recording, independent of the other roles, and scores each table with the code of this page. The rule asks for one false pass in 420.
+
+| Made tables, 200 of each kind | Baseline | Gain above 0 | Both controls p ≤ .05 | Support by the whole rule |
+| --- | --- | ---: | ---: | ---: |
+| Each role's runs of codas and pauses in a new order | as published | 194 | 141 | 67 (33.5%) |
+| | knows when the marks began | 40 | 5 | 0 |
+| Each role's codas turned round the recording | as published | 178 | 88 | 22 (11%) |
+| | knows when the marks began | 47 | 3 | 0 |
+
+- **Cause.** The one named above by [@lemonleks](https://github.com/lemonleks) in [#343](https://github.com/DenisSergeevitch/whales2human/pull/343). Telling the baseline when the marks began is the only change between the two rows.
+- **The controls do not catch it.** Shuffling and rotating the cue also break its link with the time since the marks began. So the p-values .0010 and .0060 above are not evidence of an effect.
+- **The two kinds differ threefold**, so neither rate is "the" false-pass rate of the real table.
+- **Two other tests of this series lose power when codas are missing:** see [T-256](interrupted-yields.md#what-this-cannot-settle) and [T-268](switch-contagion.md#what-this-cannot-settle).
+- **Zero of 400** leaves up to 0.9% possible (95%). How well the repaired rule finds a real effect was not measured here.
+
 ## Individual cases
 
 Held-out cases where adding the cue changed the loss most, at most one per date. Rows count the header as 1. Negative means a better forecast. Every role is a local label, so which animal called, and whether it heard the cue, is unresolved in all of them.

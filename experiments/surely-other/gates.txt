@@ -1,0 +1,12 @@
+entrance, three seasons
+  share of unanchored pairs that are the whale itself, and the slope this makes: 0% +0.000, 5% +0.050, 10% +0.096, 20% +0.185, 30% +0.267, 40% +0.343, 50% +0.402, 65% +0.491, 80% +0.561, 100% +0.630
+  1425 pairs can be swapped, 2000 worlds each, 500 draws of dates in each
+  1 null                                         refuted 0.0%, survives 0.1%, undecided 99.9%; slope -0.036
+  2 misreading makes a quarter of the finding    refuted 0.0%, survives 0.0%, undecided 100.0%; slope +0.035
+  3 half                                         refuted 34.9%, survives 0.0%, undecided 65.0%; slope +0.112
+  4 three quarters                               refuted 99.4%, survives 0.0%, undecided 0.6%; slope +0.186
+  5 all                                          refuted 100.0%, survives 0.0%, undecided 0.0%; slope +0.260
+  6 all, and a third of the anchored close too   refuted 0.0%, survives 0.0%, undecided 100.0%; slope +0.258
+  7 companions on one bearing, no link           refuted 0.0%, survives 0.0%, undecided 100.0%; slope -0.036
+  8 a true finding, no misreading                refuted 0.0%, survives 45.4%, undecided 54.6%; slope +0.262
+  9 the same, companions half as close           refuted 0.0%, survives 0.0%, undecided 100.0%; slope +0.264

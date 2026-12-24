@@ -1,0 +1,41 @@
+exact uniform 2.5199778 2.9394544 22.1034977
+exact structural 2.7351573 3.6784487 22.2014615
+structural mean p05 p50 p95
+caught_bad 2.7384644 2.1956451 3.1956451 3.3385023
+caught_lost 3.6802498 3.0028747 3.8965399 4.3120608
+final_errors 22.1958565 21.2894975 21.7219474 23.1261781
+mean_minus_exact +0.0033070 +0.0018011 -0.0056050
+uniform mean p05 p50 p95
+caught_bad 2.5226566 1.8766578 2.8076923 3.1662334
+caught_lost 2.9413105 2.0968396 2.9634777 3.8011940
+final_errors 22.0975168 21.0642228 21.8835211 23.1371499
+mean_minus_exact +0.0026788 +0.0018561 -0.0059809
+structural_minus_exact_uniform mean p05 p50 p95
+caught_bad 0.2184866 -0.3243326 0.6756674 0.8185245
+caught_lost 0.7407955 0.0634203 0.9570855 1.3726064
+final_errors 0.0923588 -0.8140002 -0.3815503 1.0226804
+bad 10055 50.275%
+bad_ties 0 0.000%
+lost 19777 98.885%
+lost_ties 0 0.000%
+errors 10055 50.275%
+errors_ties 0 0.000%
+both 10055 50.275%
+both_with_tie 0 0.000%
+all_three 10055 50.275%
+structural_minus_realized_uniform mean p05 p50 p95
+caught_bad 0.2158078 0.0403836 0.2177235 0.3534701
+caught_lost 0.7389393 0.3274960 0.7517435 1.1108256
+final_errors 0.0983397 -0.2227944 0.0953631 0.4299696
+bad 19516 97.580%
+bad_ties 25 0.125%
+lost 19999 99.995%
+lost_ties 0 0.000%
+errors 6422 32.110%
+errors_ties 27 0.135%
+both 19515 97.575%
+both_with_tie 25 0.125%
+all_three 6422 32.110%
+post hoc 197 before 200, beats uniform expectation for new names, fewer final errors, count
+False False False 9945
+True True True 10055

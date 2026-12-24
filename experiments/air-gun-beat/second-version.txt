@@ -1,0 +1,8 @@
+75537 recordings, 30809 with shots, 14880 with a whale and no shots, 14931 with shots in the click band
+recordings with shots and a whale: 3217 on 533 station days
+delay: heard +0.0093, deaf +0.0369 (1972), planted +0.1443 (1968). over deaf whales -0.0276 ± 0.0308 (z -0.90), over other whales with the same shots -0.0163 ± 0.0203 (z -0.80), planted over heard +0.1350 ± 0.0309 (z +4.37). By station stn13 -0.016, stn15 -0.025, stn17 -0.044, stn19 -0.028. Says no
+pause: heard +0.0419, deaf +0.0448 (1972), planted +0.1915 (1946). over deaf whales -0.0030 ± 0.0393 (z -0.08), over other whales with the same shots +0.0292 ± 0.0213 (z +1.37), planted over heard +0.1496 ± 0.0322 (z +4.64). By station stn13 +0.012, stn15 +0.041, stn17 -0.021, stn19 -0.029. Says no
+verdict: no
+shots 9 to 17 dB over the quiet between them: delay -0.0394 ± 0.0347, 1073 recordings
+shots 17 to 24 dB over the quiet between them: delay +0.0407 ± 0.0307, 1072 recordings
+shots 24 to 40 dB over the quiet between them: delay +0.0266 ± 0.0346, 1072 recordings

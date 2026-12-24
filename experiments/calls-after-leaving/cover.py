@@ -3,7 +3,7 @@
 cover.py S06 retag.csv          added in review; prints counts only
 
 Clocks: codas with equal click counts and intervals within 2 ms give the offset of two tags (at least five must agree).
-Windows: each stay at the surface is cut into two minutes from its end backwards, between the first and last 20 m of the tag.
+Windows: each stay at the surface is cut into two minutes from its end backwards, from the first to the last dive of the tag below 20 m.
 """
 import csv
 import re
@@ -15,6 +15,9 @@ import numpy as np
 from scipy.io import loadmat
 from scipy.stats import binomtest
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "listing-share"))
+from listing import worn
+
 SPAN = 120.0
 codas, depth = {}, {}
 with open(sys.argv[2], newline="", encoding="utf-8-sig") as f:
@@ -23,8 +26,7 @@ with open(sys.argv[2], newline="", encoding="utf-8-sig") as f:
 for f in sorted(Path(sys.argv[1]).glob("sw*prh*.mat")):
     m = loadmat(f, variable_names=["p", "fs"])
     p, fs = m["p"].ravel().astype(float), float(m["fs"].squeeze())
-    worn = np.flatnonzero(p > 20) / fs
-    depth[re.match(r"sw\d\d_(\d+[a-z])prh", f.name)[1]] = p, fs, worn[0], worn[-1]
+    depth[re.match(r"sw\d\d_(\d+[a-z])prh", f.name)[1]] = p, fs, *worn(p, fs)
 
 
 def offset(a, b):

@@ -1,0 +1,22 @@
+real depths, wider search: pull -0.074
+  companion's hunt finished        108 with a cue, pull -0.038
+  without the two printed clocks   103 with a cue, pull -0.074
+  without 2002-09-11               137 with a cue, pull -0.123
+  without 2010-08-10               131 with a cue, pull -0.087
+  without 2010-08-16               116 with a cue, pull -0.056
+  without 2014-04-29               134 with a cue, pull -0.101
+  without 2015-03-02               134 with a cue, pull +0.193
+  without 2015-03-19               118 with a cue, pull -0.154
+  without 2015-03-31               135 with a cue, pull -0.087
+  without 2015-04-01               130 with a cue, pull -0.068
+  without 2018-05-20               129 with a cue, pull -0.063
+  without 2021-08-03               132 with a cue, pull -0.036
+made-up pull 0.0: mean estimate +0.10, sd 0.11, as low as the real one in 6.7%
+made-up pull 0.1: mean estimate +0.18, sd 0.12, as low as the real one in 2.0%
+made-up pull 0.2: mean estimate +0.26, sd 0.12, as low as the real one in 0.3%
+made-up pull 0.3: mean estimate +0.37, sd 0.11, as low as the real one in 0.0%
+made-up pull 0.4: mean estimate +0.44, sd 0.11, as low as the real one in 0.0%
+T-1369's control at this drift: pull | latest | next | next beats latest | range below zero | gap as large as the real one
+  0.0 | +0.43 | +0.58 | 82% | 27% | 8%
+  0.2 | +0.56 | +0.58 | 56% | 4% | 0%
+  0.4 | +0.65 | +0.59 | 35% | 1% | 0%

@@ -1,0 +1,4 @@
+  true odds x1.00: found x1.00, called no effect in 86%, effect in 7%
+  true odds x1.15: found x1.16, called no effect in 22%, effect in 56%
+  true odds x1.25: found x1.25, called no effect in 2%, effect in 90%
+  true odds x1.50: found x1.51, called no effect in 0%, effect in 100%

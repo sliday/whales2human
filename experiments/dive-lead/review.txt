@@ -1,0 +1,57 @@
+1. Gaps, all joint dives. 'both' = record and score from these gaps only (the page's row); 'score only' = record from all dives
+  5 s or more, both, all joint dives                          62.2% of 378  ( 57.0 to  67.4)  p 0.0052  163 days
+  5 s or more, both, not read by T-2023                       64.9% of 198  ( 58.1 to  71.7)  p 0.0118  107 days
+  5 s or more, score only, all joint dives                    60.1% of 378  ( 54.8 to  65.3)  p 0.0098  163 days
+  5 s or more, score only, not read by T-2023                 61.6% of 198  ( 54.0 to  69.2)  p 0.0262  107 days
+  10 s or more, both, all joint dives                         58.6% of 191  ( 50.6 to  66.6)  p 0.1284  97 days
+  10 s or more, both, not read by T-2023                      67.0% of  97  ( 57.1 to  77.0)  p 0.0324  61 days
+  10 s or more, score only, all joint dives                   59.7% of 191  ( 51.5 to  67.8)  p 0.0502  97 days
+  10 s or more, score only, not read by T-2023                64.4% of  97  ( 54.2 to  74.7)  p 0.0256  61 days
+  20 s or more, both, all joint dives                         54.5% of  99  ( 45.6 to  63.5)  p 0.4995  56 days
+  20 s or more, both, not read by T-2023                      57.0% of  43  ( 42.4 to  71.6)  p 0.5037  32 days
+  20 s or more, score only, all joint dives                   59.6% of  99  ( 48.4 to  70.8)  p 0.1118  56 days
+  20 s or more, score only, not read by T-2023                72.1% of  43  ( 59.2 to  85.0)  p 0.0084  32 days
+  30 s or more, both, all joint dives                         61.3% of  75  ( 51.2 to  71.4)  p 0.1322  45 days
+  30 s or more, both, not read by T-2023                      62.1% of  33  ( 44.2 to  80.0)  p 0.3445  26 days
+  30 s or more, score only, all joint dives                   63.3% of  75  ( 50.7 to  76.0)  p 0.0462  45 days
+  30 s or more, score only, not read by T-2023                75.8% of  33  ( 61.3 to  90.2)  p 0.0076  26 days
+
+2. Joint dives not read by T-2023, without Rounder (5714) and Pinchy (5560)
+  taken out of record and score (the page's row)              58.4% of 179  ( 50.7 to  66.1)  p 0.1032  109 days
+  taken out of the score only                                 60.9% of 179  ( 53.3 to  68.5)  p 0.0292  109 days
+
+3. Is it who is photographed most?
+  the whale with more rows in the whole table went first, not read by T-2023: 45.8% of 301 (39.4 to 52.3)
+  the whale with more rows in the whole table went first, all joint dives: 48.9% of 605 (44.4 to 53.4)
+  one vote a pair, not read by T-2023: forecast right more often than wrong in 53 pairs, wrong in 24, even in 12; sign test p 0.0013
+  one vote a pair, all joint dives: forecast right more often than wrong in 104 pairs, wrong in 60, even in 40; sign test p 0.0007
+
+4. A family without an order: Oedipus 5978, Laius 5981, Jocasta 5987
+  all days: 5978 first 17 of 35 (-1/35); 5981 first 31 of 63 (-1/63); 5987 first 15 of 38 (-8/38); forecast right for joint dives of Jocasta 24 of 38, for the pair 5981 and 5987 9 of 17; not read only: 24 of 38 and 9 of 17
+  without the days of two clocks: 5978 first 16 of 32 (+0/32); 5981 first 26 of 56 (-4/56); 5987 first 15 of 33 (-3/33); forecast right for joint dives of Jocasta 9 of 33, for the pair 5981 and 5987 1 of 14; not read only: 9 of 33 and 1 of 14
+
+5. Quality of the first tail photograph (Q, higher is better), the worse of the two, joint dives not read by T-2023
+  the first row of that second counts
+    worse Q none, 0 or 1                                      72.0% of  25  ( 54.6 to  89.4)  p 0.0602  15 days
+    worse Q 2                                                 52.5% of  60  ( 36.2 to  68.8)  p 0.7800  44 days
+    worse Q 3                                                 72.5% of 120  ( 64.9 to  80.1)  p 0.0002  85 days
+    worse Q 4 to 6                                            51.5% of  98  ( 41.2 to  61.9)  p 0.8398  68 days
+    worse Q 4 to 6, all joint dives                           56.4% of 171  ( 48.8 to  64.1)  p 0.2106  101 days
+  the best row of that second counts
+    worse Q none, 0 or 1                                      64.3% of  14  ( 33.4 to  95.1)  p 0.4273  8 days
+    worse Q 2                                                 51.6% of  31  ( 28.0 to  75.2)  p 0.9410  24 days
+    worse Q 3                                                 70.6% of 131  ( 62.3 to  78.9)  p 0.0008  90 days
+    worse Q 4 to 6                                            54.7% of 127  ( 45.5 to  64.0)  p 0.4099  85 days
+    worse Q 4 to 6, all joint dives                           60.4% of 235  ( 53.7 to  67.1)  p 0.0234  126 days
+
+6. Plan rule 3 read to the letter: rows named UNID or XX and a number have no whale number and are left out
+  main test, all days                                       49 of  83 =  59.0%  ( 48.8 to  69.3)  p 0.1092  46 days
+    3920 dives, 687 joint dives; NEITHER
+  second test, all days                                       64.6% of 326  ( 58.9 to  70.3)  p 0.0008  153 days
+  main test, without the days of two clocks                 37 of  63 =  58.7%  ( 46.0 to  71.5)  p 0.1867  44 days
+    3663 dives, 605 joint dives; UNDECIDED
+  second test, without the days of two clocks                 62.3% of 302  ( 56.3 to  68.2)  p 0.0060  148 days
+
+7. Knife 5562 in the joint dives of T-2023's codes, 3 to 300 s apart
+  all: 5562 first 29 of 33 (+25/33)
+  only pairs seen on two days or more, as in T-2023's vote: 5562 first 26 of 30 (+22/30)

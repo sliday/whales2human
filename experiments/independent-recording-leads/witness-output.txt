@@ -1,0 +1,41 @@
+Witness 2024
+  acoustic: 22 entries; printed size counts={1: 13, 2: 4, 3: 5}
+  visual: 8 entries; printed size counts={1: 8}
+  same displayed day labels=4
+  same-day cross-product pairs=35 of which multi-click-train=21
+  exact displayed minute pairs=1; multi-click-train=1
+  within 60 displayed minutes pairs=9; multi-click-train=5
+  photo-ID table labels=3
+Witness 2026
+  acoustic aggregate=42; timestamp list not supplied in this table
+  visual=6 entries; printed size counts={1: 6}
+  visual table positive photo-ID statements=1
+Atlantic acoustic occurrence projection: 310 returned / 310 sperm-labelled / 310 occurrenceIDs
+  date labels=23 timestamp labels=127 months=6
+  acoustic-only remarks=310
+  nonempty organismID=0
+  nonempty individualCount=0
+  nonempty eventID=0
+  nonempty behavior=0
+  nonempty media=0
+  nonempty associatedMedia=0
+  nonempty associatedOccurrences=0
+  nonempty dynamicProperties=0
+  CC BY-NC 4.0=310
+Indian Ocean acoustic occurrence projection: 277 returned / 134 sperm-labelled / 134 occurrenceIDs
+  date labels=8 timestamp labels=118 months=1
+  acoustic-only remarks=134
+  nonempty organismID=0
+  nonempty individualCount=0
+  nonempty eventID=0
+  nonempty behavior=0
+  nonempty media=0
+  nonempty associatedMedia=0
+  nonempty associatedOccurrences=0
+  nonempty dynamicProperties=0
+  CC BY-NC 4.0=134
+Saya de Malha supplementary DOI 10.5281/zenodo.8285619
+  description specifies visually verified dolphin media: True
+  metadata sizes/formats: 0 0
+  CC BY 4.0: True
+Eligibility: no verified caller-A/time-aligned independent recipient-B future movement in supplied fields/tables. No behavior score.

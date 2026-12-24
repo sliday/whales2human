@@ -1,0 +1,24 @@
+2017-2018, this test: 77 pairs, 36 recordings, 15 station-days, 12 above 0
+  score +0.56 (+0.22 to +0.88). Equal days +0.59 (+0.22 to +0.90)
+  days differ 1.04 times as much as chance, p 0.4338, 8 days with more than one recording
+  strangers 95% below +0.23, p 0.0005
+Every unread day of both seasons: 189 pairs, 107 recordings, 44 station-days, 31 above 0
+  score +0.25 (+0.06 to +0.51). Equal days +0.31 (+0.07 to +0.54)
+  days differ 0.97 times as much as chance, p 0.5870, 23 days with more than one recording
+  strangers 95% below +0.14, p 0.0030
+2018-2019, the earlier test: 112 pairs, 71 recordings, 29 station-days, 19 above 0
+  score +0.06 (-0.12 to +0.32). Equal days +0.16 (-0.13 to +0.45)
+  days differ 0.81 times as much as chance, p 0.8755, 15 days with more than one recording
+  strangers 95% below +0.19, p 0.3088
+2018-2019, all days: 211 pairs, 130 recordings, 44 station-days, 31 above 0
+  score +0.27 (+0.07 to +0.48). Equal days +0.27 (+0.05 to +0.48)
+  days differ 0.97 times as much as chance, p 0.5756, 26 days with more than one recording
+  strangers 95% below +0.15, p 0.0015
+2019-2020, development: 132 pairs, 98 recordings, 44 station-days, 32 above 0
+  score +0.61 (+0.46 to +0.74). Equal days +0.37 (+0.14 to +0.59)
+  days differ 0.86 times as much as chance, p 0.8046, 22 days with more than one recording
+  strangers 95% below +0.21, p 0.0005
+All three seasons, all days: 420 pairs, 264 recordings, 103 station-days, 75 above 0
+  score +0.44 (+0.31 to +0.57). Equal days +0.36 (+0.21 to +0.51)
+  days differ 0.96 times as much as chance, p 0.6519, 56 days with more than one recording
+  strangers 95% below +0.11, p 0.0005

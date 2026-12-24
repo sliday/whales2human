@@ -1,0 +1,14 @@
+date group_size audio_files audio_sum sighting_span coda_label
+2024-07-18 11 18 03:29:20 05:46:00 1
+2024-07-19 12 11 02:15:47 03:36:02 1
+2024-07-27 1 16 02:21:36 03:11:54 0
+2024-07-30 1 24 03:59:55 05:52:59 0
+group dates 2 files 29 audio_sum 05:45:07 sighting_span_sum 09:22:02
+solitary dates 2 files 40 audio_sum 06:21:31 sighting_span_sum 09:04:53
+all dates 4 files 69 audio_sum 12:06:38 sighting_span_sum 18:26:55
+2025: one reported acoustic track, zero visual sperm-whale encounters
+2026 paper: 1 tagged solitary male, 1725 location messages, 57 days; same July 27 encounter
+map tree blobs 76 common audio/video suffix files 0 html bytes 25621864 blob verified True
+map layer literal counts 2 2 2
+map HTML media markers 0 0 0 0 0 0
+Eligibility: 0 verified caller-to-recipient movement groups; no biological outcome scored.

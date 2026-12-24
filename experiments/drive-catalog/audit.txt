@@ -1,0 +1,20 @@
+verified receiver-key scores incl shams 9360
+event | key | omit each receiver | largest sham | 76..83 intersection (27th)
+67 None C:None D:None 0.016209 -
+68 None C:None D:None 0.019050 -
+69 None C:None D:None 0.015826 -
+70 None C:None D:None 0.018825 -
+71 None C:None D:None 0.012990 -
+78 None A:None B:None C:None D:None 0.004905 [76, 77, 78, 79, 80, 81, 82, 83]
+79 None A:None B:None C:None D:None 0.004847 [76, 77, 78, 79, 80, 81, 82, 83]
+80 None A:None B:None C:None D:None 0.005346 [76, 77, 78, 79, 80, 81, 82, 83]
+81 None A:None B:None C:None D:None 0.004361 [76, 77, 78, 79, 80, 81, 82, 83]
+sham hits 0 positive controls 0 /5
+listed 0 /4
+plus two 0 /4
+unique 0 /4
+2023-11-27--21-44-25 => unresolved
+2023-11-27--21-49-28 => unresolved
+2023-11-27--21-52-35 => unresolved
+2023-11-27--21-55-17 => unresolved
+prediction inconclusive

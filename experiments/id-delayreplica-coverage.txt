@@ -1,0 +1,12 @@
+panel file late0 late1 eligible_edges nonreused_pairs
+channelcheck AMAR384.20181209T000618Z.flac 9 8 0 0
+channelcheck AMAR384.20190415T190618Z.flac 10 6 11 5
+channelcheck AMAR705.20200620T215958Z.flac 10 74 17 6
+channelcheck AMAR705.20200703T215956Z.flac 16 16 14 5
+channelcheck AMAR705.20200704T001958Z.flac 17 17 6 3
+channelcheck pairs 19 dates>=2 4
+delayreplicate AMAR384.20190131T000618Z.flac 24 9 20 7
+delayreplicate AMAR384.20190410T150618Z.flac 26 32 112 19
+delayreplicate AMAR705.20200612T205956Z.flac 11 2 0 0
+delayreplicate AMAR705.20200616T001958Z.flac 9 27 20 7
+delayreplicate pairs 33 dates>=2 3

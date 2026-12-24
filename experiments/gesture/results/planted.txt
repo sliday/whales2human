@@ -1,0 +1,7 @@
+51 bouts of 16 tags, 1013 calls, 20 types; median turn of the body from call to call 7 degrees
+the commonest type 0 degrees further round than the others: found in 2% of 200 sets
+the commonest type 5 degrees further round than the others: found in 12% of 200 sets
+the commonest type 10 degrees further round than the others: found in 78% of 200 sets
+the commonest type 15 degrees further round than the others: found in 99% of 200 sets
+the commonest type 20 degrees further round than the others: found in 100% of 200 sets
+the commonest type 30 degrees further round than the others: found in 100% of 200 sets

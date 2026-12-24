@@ -1,0 +1,28 @@
+15  fast 2020-01-22 -0.95  clicks [4, 5, 6, 7, 8]
+15  fast 2020-02-01 -0.96  clicks [5, 6, 7, 8]
+16  fast 2020-01-29 -0.69  clicks [5, 6, 7, 8]
+16  fast 2020-03-01 -0.59  clicks [5]
+16  fast 2020-03-12 -1.15  clicks [5, 6, 8]
+4   slow 2019-02-19 +0.44  clicks [4, 5, 6, 7, 8]
+4   slow 2019-04-02 +1.01  clicks [5, 6]
+4   slow 2020-02-14 +1.58  clicks [5]
+5   fast 2019-02-20 -1.42  clicks [4, 5, 6, 7, 8]
+5   fast 2019-04-03 -0.89  clicks [5, 6, 7, 8]
+K   slow 2012-06-02 +0.97  clicks [5, 6, 7, 8]
+K   slow 2012-06-03 +0.14  clicks [4, 5, 6, 7, 8]
+K   slow 2019-03-27 +1.74  clicks [5, 6]
+K   slow 2020-01-21 +0.83  clicks [5, 6]
+K   slow 2020-01-27 +1.41  clicks [5, 6]
+K   slow 2020-02-13 +1.37  clicks [5]
+P   slow 2008-04-24 +2.13  clicks [5, 6, 7]
+P   slow 2008-04-25 +1.00  clicks [4, 5, 6, 7, 8]
+P   slow 2011-03-05 +1.88  clicks [5, 6, 7, 8]
+X   slow 2018-03-30 +0.90  clicks [5, 6, 7]
+X   slow 2019-03-19 +1.09  clicks [5, 6, 7]
+new families, counts only:
+21  2020-02-26 calls 91 of 4, 60 of 5, 20 of 6, 14 of 7, 7 of 8, 4 of 10
+22  2020-03-05 calls 23 of 4, 51 of 5, 10 of 6
+3   2019-02-18 calls 3 of 4, 31 of 5, 5 of 6
+6   2019-02-26 calls 41 of 4, 85 of 5, 6 of 6, 4 of 7, 6 of 8, 9 of 9, 3 of 10
+EE  2016-04-12 calls 35 of 4, 173 of 5, 11 of 6, 5 of 10
+H   2018-05-11 calls 6 of 4, 277 of 5, 14 of 6, 11 of 7, 11 of 8, 5 of 9, 4 of 10

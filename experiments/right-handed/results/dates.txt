@@ -1,0 +1,2 @@
+all tags: 25 tags on 14 dates, by the left side 60.9% (95% over dates 57.7 to 64.0), over half on 13, exact two-sided p 0.00024; by date 106 59, 114 53, 119 55, 061 63, 078 58, 085 60, 090 69, 091 70, 097 50, 100 70, 103 59, 115 62, 133 67, 134 58
+without the three tags with a turned axis: 22 tags on 14 dates, by the left side 63.2% (95% over dates 60.1 to 66.0), over half on 13, exact two-sided p 0.00024; by date 106 70, 114 65, 119 64, 061 63, 078 58, 085 60, 090 69, 091 70, 097 50, 100 70, 103 59, 115 62, 133 67, 134 58

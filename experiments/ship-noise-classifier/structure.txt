@@ -1,0 +1,23 @@
+{"label": "audio", "codas": 1398, "noise": 476, "quiet": 922, "dates": 13, "tags": 21, "tags_with_both_labels": 14, "codas_on_them": 1281, "runs": 67, "segments": 123, "bouts": 111, "bouts_with_both": 11, "codas_in_them": 261, "stretches": 87, "next_coda_same_label": 0.9666, "codas_with_a_twin": 109}
+  2014-04-16 sw106a codas 50 noise 25 segments 6 in noise 3
+  2014-04-16 sw106b codas 35 noise 35 segments 4 in noise 4
+  2014-04-24 sw114a codas 1 noise 0 segments 1 in noise 0
+  2014-04-24 sw114b codas 28 noise 28 segments 4 in noise 4
+  2014-04-29 sw119a codas 59 noise 40 segments 6 in noise 3
+  2014-04-29 sw119b codas 54 noise 18 segments 5 in noise 2
+  2015-03-02 sw061b codas 407 noise 111 segments 26 in noise 8
+  2015-03-19 sw078a codas 70 noise 11 segments 5 in noise 1
+  2015-03-19 sw078b codas 14 noise 0 segments 2 in noise 0
+  2015-03-19 sw078c codas 22 noise 3 segments 3 in noise 1
+  2015-03-26 sw085a codas 199 noise 21 segments 16 in noise 4
+  2015-03-31 sw090a codas 142 noise 29 segments 14 in noise 2
+  2015-03-31 sw090b codas 41 noise 9 segments 6 in noise 2
+  2015-04-01 sw091a codas 56 noise 19 segments 5 in noise 1
+  2015-04-01 sw091b codas 54 noise 38 segments 4 in noise 2
+  2015-04-07 sw097a codas 15 noise 15 segments 2 in noise 2
+  2015-04-10 sw100a codas 25 noise 13 segments 3 in noise 1
+  2015-04-10 sw100b codas 55 noise 29 segments 3 in noise 2
+  2016-04-12 sw103a codas 47 noise 25 segments 5 in noise 3
+  2016-04-24 sw115b codas 7 noise 7 segments 1 in noise 1
+  2016-05-13 sw134a codas 17 noise 0 segments 2 in noise 0
+{"label": "either", "codas": 1398, "noise": 816, "quiet": 582, "dates": 13, "tags": 21, "tags_with_both_labels": 14, "codas_on_them": 1281, "runs": 59, "segments": 119, "bouts": 111, "bouts_with_both": 7, "codas_in_them": 134, "stretches": 87, "next_coda_same_label": 0.9724, "codas_with_a_twin": 109}

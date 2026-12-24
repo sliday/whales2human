@@ -1,0 +1,2 @@
+S02 verified, SHA-256 96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf
+types of different numbers of clicks: mean rank link of two maps +0.061 (chance -0.001), one-sided p 0.1259

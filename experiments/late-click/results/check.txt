@@ -1,0 +1,1 @@
+tags 148: a pause follows 2.4% of late gaps and 0.64% of others, median ratio 3.9 (3.5 to 4.7), above 1 in 146; late gaps are 23% of gaps and come before 53% of pauses

@@ -1,0 +1,24 @@
+2023
+  whales with usual clicks in the recording, and the share of recordings with slow clicks
+   1: 9.1% of 340  2: 11.1% of 425  3: 11.3% of 407  4: 7.8% of 344  5: 15.6% of 225  6+: 7.6% of 170
+  decides      odds for each other whale x0.90 (0.75 to 1.08), 228 recordings with 1.54 others, controls 1.63, 27 weeks  NO AUDIENCE EFFECT
+  60 degrees   odds for each other whale x0.91 (0.76 to 1.07), 228 recordings with 1.93 others, controls 2.03, 27 weeks
+  15 degrees   odds for each other whale x0.91 (0.77 to 1.04), 228 recordings with 2.59 others, controls 2.73, 27 weeks
+  1 hour only  odds for each other whale x0.90 (0.80 to 1.07), 177 recordings with 1.67 others, controls 1.73, 24 weeks
+  2 to 6 hours odds for each other whale x0.89 (0.74 to 1.07), 265 recordings with 1.45 others, controls 1.58, 28 weeks
+2024
+  whales with usual clicks in the recording, and the share of recordings with slow clicks
+   1: 9.6% of 322  2: 11.9% of 387  3: 13.5% of 362  4: 11.3% of 239  5: 12.1% of 132  6+: 17.3% of 98
+  decides      odds for each other whale x1.23 (0.90 to 1.60), 193 recordings with 1.37 others, controls 1.25, 20 weeks  undecided
+  60 degrees   odds for each other whale x1.20 (0.92 to 1.55), 193 recordings with 1.64 others, controls 1.51, 20 weeks
+  15 degrees   odds for each other whale x1.12 (0.93 to 1.35), 193 recordings with 2.39 others, controls 2.28, 20 weeks
+  1 hour only  odds for each other whale x1.37 (0.99 to 2.09), 146 recordings with 1.46 others, controls 1.24, 19 weeks
+  2 to 6 hours odds for each other whale x1.07 (0.88 to 1.31), 235 recordings with 1.33 others, controls 1.27, 23 weeks
+2022 and 2023 and 2024
+  whales with usual clicks in the recording, and the share of recordings with slow clicks
+   1: 10.7% of 1131  2: 12.0% of 1412  3: 11.7% of 1339  4: 9.9% of 936  5: 13.2% of 531  6+: 11.1% of 387
+  decides      odds for each other whale x0.99 (0.87 to 1.12), 704 recordings with 1.31 others, controls 1.32, 79 weeks  NO AUDIENCE EFFECT
+  60 degrees   odds for each other whale x0.96 (0.86 to 1.08), 704 recordings with 1.61 others, controls 1.65, 79 weeks
+  15 degrees   odds for each other whale x0.93 (0.85 to 1.02), 704 recordings with 2.33 others, controls 2.42, 79 weeks
+  1 hour only  odds for each other whale x1.00 (0.87 to 1.17), 556 recordings with 1.38 others, controls 1.37, 75 weeks
+  2 to 6 hours odds for each other whale x0.97 (0.87 to 1.07), 834 recordings with 1.24 others, controls 1.27, 83 weeks

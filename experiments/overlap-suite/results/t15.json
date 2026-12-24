@@ -1,0 +1,33 @@
+{
+  "task_id": "T15",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 121,
+  "n_cue0": 306,
+  "mixed_dates": 5,
+  "dev_base": 0.005596,
+  "dev_cue": 0.005692,
+  "dev_gain": -9.6e-05,
+  "dev_rel_pct": -1.718,
+  "full_beta": -0.001513,
+  "sign_folds": "5/7",
+  "jk_min": -0.000168,
+  "jk_max": -3.5e-05,
+  "p_rot": 0.6434,
+  "placebo_gain": 6e-06,
+  "placebo_beta": -0.010169,
+  "later_n": 93,
+  "later_c1": 28,
+  "later_mixed": 6,
+  "later_gain": -1.5e-05,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": false
+  },
+  "name": "vspeed_decel_5s"
+}

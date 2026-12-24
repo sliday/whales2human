@@ -1,0 +1,46 @@
+14 dates 22 tags 5 families
+
+A. Without any sound: plays a day, own call in 30 s, turn over 45, leaves in 120 s
+  quiet: 8.4, 0.3%, 6%, 8.4%
+  quiet, codas on every tag of the day: 8.5, 0.4%, 6%, 8.6%
+  soon: 8.7, 2.7%, 7%, 9.3%
+  clock: 7.5, 2.0%, 5%, 12.0%
+
+B. Days for 80%, one coda in three, no noise, every whole number of days tried: up to 8 plays, up to 6 plays; half of the codas, up to 6
+  quiet, codas on the played tag only (as programmed): call 11, 12, 9; turn 13, 14, 10; dive 18, 22, 14
+  quiet, codas on any tag of the day (as the plan says): call 11, 11, 9; turn 13, 15, 10; dive 17, 21, 14
+  soon: call 11, 13, 9; turn 16, 17, 11; dive 19, 21, 14
+  clock: call 12, 13, 9; turn 14, 15, 10; dive 24, 24, 15
+  quiet, five fresh tables, one in three: call up to 8: 11 10 10 11 11, up to 6: 12 12 12 12 12; turn up to 8: 13 12 12 13 12, up to 6: 14 14 15 15 15; dive up to 8: 19 17 17 18 17, up to 6: 22 21 20 22 21
+
+C. False yes in 100 at 14 days, quiet, up to 6 plays: nobody, any sound 33%
+  call: 0.0, 2.5
+  turn: 5.2, 4.7
+  dive: 0.9, 4.2
+
+D. The recommended design (call, quiet, up to 6 plays, 14 days): found in 100 when one coda in three is answered on average, and days for 80%
+  every family alike, all answers noticed (the page): 96, 11
+  half of the families answer two in three, half never: 62, 17
+  each sound cuts the next answer by 30%: 78, 15
+  own calls after 10% more plays: 73, 17
+  own calls after 20% more plays: 55, 22
+  only 35% of answers get into a table like this one (share at 0 to 2 m, T-1653): 15, 28
+  noise answered one in six: 21, 51
+
+E. Turns scored yes or no instead of by the mean angle, quiet, up to 6 plays: days at 33%, at 50%, false yes at 14 days
+  mean angle (the plan): 16, 10, 5.2
+  over 20 degrees: 18, 11, 0.1
+  over 30 degrees: 16, 11, 0.1
+  over 45 degrees: 16, 11, 0.0
+
+F. Different families met off Dominica in any three neighbouring years of the log
+   {2004: 8, 2005: 12, 2006: 17, 2007: 17, 2008: 18, 2009: 16, 2010: 15, 2014: 11, 2015: 14, 2016: 15, 2017: 14, 2018: 11, 2019: 7, 2020: 11, 2021: 10, 2022: 11} middle 13.0
+   one year with 14 or more: [2008]
+
+G. 14 days shared among fewer families. False yes about families in general when half prefer codas and half noises (33%), day as the case;
+   and found in 100 if all families answer one coda in three alike, days of a family averaged first
+   5 families: 13.5; 0
+   7 families: 9.6; 74
+   8 families: 6.7; 80
+   10 families: 5.5; 91
+   14 families: 3.1; 96

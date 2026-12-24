@@ -1,0 +1,13 @@
+four dates, sound compasses                          4 dates  companions +0.479  strangers +0.089  95% below +0.3384  p 0.00195  passes
+files as released                                    4 dates  companions +0.478  strangers +0.087  95% below +0.3330  p 0.00164  passes
+without sw15_078                                     3 dates  companions +0.569  strangers +0.089  95% below +0.4027  p 0.00180  passes
+without sw15_090                                     3 dates  companions +0.436  strangers +0.089  95% below +0.3639  p 0.01360  passes
+without sw15_091                                     3 dates  companions +0.474  strangers +0.089  95% below +0.3639  p 0.00542  passes
+without sw15_100                                     3 dates  companions +0.439  strangers +0.089  95% below +0.3639  p 0.01256  passes
+without the published posture                        4 dates  companions +0.478  strangers +0.091  95% below +0.3424  p 0.00249  passes
+T-1614's rule with photographs for clocks, as released 7 dates  companions +0.165  strangers +0.052  95% below +0.2317  p 0.15624  does not pass
+accelerometer on all three                           7 dates  companions +0.540  strangers +0.070  95% below +0.2696  p 0.00000  passes
+106b by the magnetometer                             7 dates  companions +0.478  strangers +0.077  95% below +0.2720  p 0.00008  passes
+119b by the magnetometer                             7 dates  companions +0.405  strangers +0.038  95% below +0.2385  p 0.00069  passes
+106b and 119b by the magnetometer                    7 dates  companions +0.343  strangers +0.044  95% below +0.2408  p 0.00480  passes
+magnetometer on all three                            7 dates  companions +0.257  strangers +0.057  95% below +0.2523  p 0.04583  passes

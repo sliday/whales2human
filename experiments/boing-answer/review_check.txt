@@ -1,0 +1,46 @@
+calls 223727 tracks 2162 shortest 12
+
+1. THE PLAN
+near 5-15 km, 4-19 s: heard 45773, days 217, observed 4366, due 4526.8, ratio 0.964 (0.901 to 1.007)
+far 45-90 km: heard 207208, days 281, observed 9015, due 9439.7, ratio 0.955 (0.927 to 0.976)
+near, slow listener: heard 37018, days 217, observed 1284, due 1616.0, ratio 0.795 (0.719 to 0.861)
+near, fast listener: heard 8755, days 88, observed 3082, due 2910.8, ratio 1.059 (1.013 to 1.090)
+near, not yet heard: heard 45773, days 217, observed 3420, due 4350.0, ratio 0.786 (0.729 to 0.834)
+lower end of the near range with 100 other random seeds: 0.8962 to 0.9053; above 0.90 (verdict 'no reaction of a tenth') in 53 of 100
+
+2. AFTER THE SCORE: slow with slow
+10-45 km, 10-30 s: heard 356120, days 321, observed 11643, due 17883.6, ratio 0.651 (0.623 to 0.679)
+seconds from arrival, 30 s steps, calls against the average of the same listeners 120-300 s away
+  10-20 km -300:0.87 -270:0.96 -240:1.04 -210:1.11 -180:1.09 -150:0.94 -120:0.87 -90:0.78 -60:0.56 -30:0.71 0:0.60 30:0.73 60:0.85 90:0.92 120:1.06 150:1.13 180:1.08 210:0.98 240:0.91 270:0.82
+  20-30 km -300:0.92 -270:0.98 -240:1.03 -210:1.09 -180:1.05 -150:1.00 -120:1.02 -90:0.81 -60:0.69 -30:0.76 0:0.66 30:0.86 60:1.01 90:1.00 120:1.07 150:1.08 180:1.03 210:0.98 240:0.91 270:0.85
+  30-45 km -300:0.97 -270:1.00 -240:1.01 -210:1.03 -180:1.02 -150:1.03 -120:1.06 -90:0.82 -60:0.91 -30:0.87 0:0.81 30:1.01 60:1.04 90:1.02 120:1.01 150:1.03 180:1.00 210:0.99 240:0.97 270:0.94
+10-30 s again, chance level = the whole 300 s either side of the arrival instead of 120-300 s
+  10-20 km: heard 53729, days 245, observed 1537, due 2652.4, ratio 0.579 (0.527 to 0.627)
+  20-30 km: heard 123381, days 288, observed 3697, due 5972.8, ratio 0.619 (0.584 to 0.654)
+  30-45 km: heard 179010, days 304, observed 6409, due 8390.0, ratio 0.764 (0.735 to 0.791)
+  10-45 km: heard 356120, days 321, observed 11643, due 17015.2, ratio 0.684 (0.657 to 0.711)
+first 5 s after arrival, observed / due
+  10-20 km: heard 53729, days 245, observed 622, due 736.2, ratio 0.845 (0.773 to 0.918)
+  20-30 km: heard 123381, days 288, observed 1402, due 1587.8, ratio 0.883 (0.834 to 0.931)
+  30-45 km: heard 179010, days 304, observed 2112, due 2147.0, ratio 0.984 (0.945 to 1.024)
+back to usual? 60 to 90 s after arrival
+  10-20 km: heard 53729, days 245, observed 3771, due 4417.0, ratio 0.854 (0.820 to 0.889)
+  20-30 km: heard 123381, days 288, observed 9615, due 9526.5, ratio 1.009 (0.983 to 1.035)
+  30-45 km: heard 179010, days 304, observed 13417, due 12881.9, ratio 1.042 (1.025 to 1.058)
+slow judged only by the 320 s BEFORE the arrival (3 calls or fewer), both whales
+  10-45 km, 10-30 s: heard 356574, days 320, observed 12003, due 17933.1, ratio 0.669 (0.638 to 0.699)
+
+3. GAPS: a call due 10-30 s after arrival (last call + usual gap) against due 180-300 s away; slow with slow, 10-45 km
+  early, under 0.95 of the usual gap: 0.393 against 0.391, difference +0.002 (-0.007 to +0.010)
+  on time, 0.95 to 1.05: 0.199 against 0.246, difference -0.047 (-0.055 to -0.040)
+  late, 1.05 to 1.5: 0.292 against 0.252, difference +0.040 (+0.033 to +0.048)
+  double, 1.6 to 2.4: 0.073 against 0.073, difference +0.001 (-0.004 to +0.006)
+
+4. MADE UP: no whale reacts, the FINDER loses calls. Tracks moved in time by up to 15 minutes each; a call is then lost with
+   chance 0.6 x the share of recorders that another whale's call reached 10 to 30 s earlier. 48 made-up recorders. Slow with slow, 10-60 km
+   all 48 recorders count
+   calls lost: 0.137
+   ratio by the speed of sound tried: 1:0.985 1.25:0.950 1.5:0.909 1.75:0.872 2:0.848 3:0.808 none:0.767
+   only the 4 recorders that hear the call first count
+   calls lost: 0.136
+   ratio by the speed of sound tried: 1:0.942 1.25:0.843 1.5:0.741 1.75:0.686 2:0.666 3:0.681 none:0.864

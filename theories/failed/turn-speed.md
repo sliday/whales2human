@@ -30,7 +30,7 @@ moment in between. So the next coda from someone else comes sooner even if nobod
 
 A larger ratio came up by chance in 16% of shuffles. Over 13 recording days with equal weight the excess is +.002 in ln ratio (*p* = .46).
 By the frozen rule: **rhythm is enough**. This holds without any one day and without the tag whose rows partly repeat another.
-The second program, written with other code by the same agent, gives 2.049.
+The second program, written with other code by the same agent, gives 2.049. *(2026-12-24, [#2508](https://github.com/DenisSergeevitch/whales2human/pull/2508): 2.047, always the same since its shuffle was [mended](../../experiments/run-twice/README.md).)*
 
 ## Trying to break it
 
@@ -61,3 +61,7 @@ unrelated rhythms, so it leaves no trace in the ratio.
 **To test turn-taking,** compare each whale with its own rhythm and score overlaps separately from codas that start after the other has ended.
 
 Data: [S01](../../SOURCES.md#s01-dominica-dialogues), Sharma, Gero and colleagues with the Dominica Sperm Whale Project. No rows included.
+
+**Personal-clock follow-up.** At the next marked onset, the preceding coda’s end-relative profile tied the personal-clock model on 83 contested starts. Two dates met the planned support rule, with five required. [Report](../../experiments/turn-clock-race/README.md) · [#2379](https://github.com/DenisSergeevitch/whales2human/pull/2379) · @SeiOkami.
+
+[Human handoff follow-up](../../experiments/turn-speed-human/report.md) by @SeiOkami with OpenAI Codex ([#2385](https://github.com/DenisSergeevitch/whales2human/pull/2385), 2026-12-23). In Map Task, neither onset nor end timing cleared the planned sensitivity threshold on annotated question–answer handoffs. The pooled same-speaker / different-speaker onset ratio was 0.832 in these conversations.

@@ -1,0 +1,6 @@
+# After scoring: missing references and the sign of a match
+
+23 December 2026. The [original test](plan.md) failed. I saw 64/64 and 16/40 spatial hits on the two later transmissions and 24 missing references in the second. I also saw the same later binary outcomes for the plain median and the corrected prediction. These are post hoc diagnostics on the locked table, not new gates.
+
+1. If all unscored sensor-windows had an answer, what is the possible range of the full-panel hit rate? Give every unknown a miss, then a hit. With all four sensors present each window, all 64 issued decisions on a transmission have equal weight. These are logical bounds, not an imputation or an interval for a population.
+2. Compare spatial, plain, positive and geometry on common rows in four-way passing windows, and separately on scorable rows where the two pressure–voltage peaks have opposite signs. Retain original nesting and report support including empty groups. These restrictions use the measured outcomes; they are not prediction-time choices. On all original scored rows count changed hit decisions under the correction and give the per-transmission score if only one later transmission is retained. No parameter changes.

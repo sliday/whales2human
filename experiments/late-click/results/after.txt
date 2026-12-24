@@ -1,0 +1,12 @@
+gain in log loss, thousandths of a nat per click   +0.911 (-0.009 to +1.733), above zero in 74% of tags
+rise of the area under the curve                   +0.023 (+0.001 to +0.044), above zero in 75% of tags
+area 0.713 to 0.736, right alarms 4.7% to 8.9%
+   Azores         tags 29, jitter of the beat 9.5%, area 0.708 to 0.708, right alarms 5% to 5%
+   Delaware       tags  7, jitter of the beat 6.7%, area 0.655 to 0.572, right alarms 5% to 8%
+   Dominica       tags 32, jitter of the beat 6.1%, area 0.745 to 0.768, right alarms 5% to 7%
+   GoM            tags 26, jitter of the beat 6.6%, area 0.723 to 0.764, right alarms 4% to 9%
+   Kaikoura       tags  6, jitter of the beat 6.4%, area 0.724 to 0.650, right alarms 7% to 24%
+   Mediterranean  tags  7, jitter of the beat 10.3%, area 0.708 to 0.588, right alarms 6% to 5%
+   Norway         tags  9, jitter of the beat 8.6%, area 0.693 to 0.777, right alarms 3% to 12%
+   not listed     tags 32, jitter of the beat 7.3%, area 0.697 to 0.782, right alarms 4% to 12%
+same tag, same length of the series and depth: a pause after a late gap is 4.4 times as likely (median of 148 tags), above 1 in 148

@@ -1,0 +1,47 @@
+MAIN: correlation of duration with turning, depth out: -0.21, rotations -0.01 (-0.33 to +0.42), one-sided p 0.1500
+READING: NOT SHOWN
+by tag: {'sw061b': '-0.32 (14)', 'sw078a': '+0.32 (6)', 'sw085a': '-0.26 (12)', 'sw090a': '-0.17 (8)'}
+
+reported, no verdict
+  jerk, depth out: -0.00, p 0.521
+  turning, depth left in: -0.22, p 0.092
+  jerk, depth left in: -0.02, p 0.429
+  own codas: -0.24, p 0.122, 34 pieces from 4 tags
+  codas of others: -0.29, p 0.102, 36 pieces from 4 tags
+  leave one out: {'sw061b': '-0.13', 'sw078a': '-0.27', 'sw085a': '-0.18', 'sw090a': '-0.21'}
+  depth against duration, level pieces: {'sw061b': '-0.05', 'sw078a': '+0.62', 'sw085a': '+0.88', 'sw090a': '+0.62'}
+  direction alone: rising +39%, level +16% against sinking
+  with turning: rising +39%, level +17% against sinking; turning twice as fast -1%
+  with turning, jerk and depth: rising +39%, level +20% against sinking; turning twice as fast +1%
+  mean turning, degrees a second: {'sinking': 3.6, 'rising': 2.9, 'level': 4.7} pieces [20 22 63]
+
+After the score: level at the surface (under 4 m) against hanging at 8 to 25 m, five-minute pieces of two codas or more, all tags
+all codas
+  061      surface 0.89 s (10)   hanging 1.02 s (6)
+  078      surface 0.91 s (4)   hanging 1.18 s (7)
+  085      surface 0.99 s (2)   hanging 1.21 s (11)
+  090+091  surface 1.05 s (10)   hanging 1.28 s (9)
+  097+100  surface 0.85 s (1)   hanging 1.30 s (1)
+  106      surface 0.95 s (2)   hanging -
+  119      surface -   hanging 1.32 s (4)
+  133+134  surface 0.84 s (1)   hanging -
+  hanging longer in 5 of 5 encounters, mean +27%
+own
+  061      surface 0.89 s (8)   hanging 1.06 s (5)
+  078      surface 0.80 s (2)   hanging 1.18 s (4)
+  085      surface 0.96 s (2)   hanging 1.25 s (10)
+  090+091  surface 1.03 s (5)   hanging 1.26 s (5)
+  097+100  surface 0.80 s (1)   hanging -
+  106      surface 0.97 s (2)   hanging -
+  119      surface -   hanging 1.32 s (3)
+  133+134  surface 0.84 s (1)   hanging -
+  hanging longer in 4 of 4 encounters, mean +29%
+others
+  061      surface 0.90 s (6)   hanging 1.03 s (4)
+  078      surface 0.95 s (3)   hanging 1.21 s (5)
+  085      surface 1.06 s (2)   hanging 1.18 s (10)
+  090+091  surface 1.07 s (9)   hanging 1.28 s (8)
+  097+100  surface 1.02 s (1)   hanging 1.30 s (1)
+  106      surface 1.02 s (1)   hanging -
+  119      surface -   hanging 1.27 s (4)
+  hanging longer in 5 of 5 encounters, mean +20%

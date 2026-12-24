@@ -1,0 +1,5 @@
+35 tags, 7811 rows; Azores 20, GoM 7, Norway 3, Mediterranean 2, not named 2, Kaikoura 1
+planted slope 0.00: found in 1% of 100 sets
+planted slope 0.02: found in 69% of 100 sets
+planted slope 0.04: found in 100% of 100 sets
+planted slope 0.06: found in 100% of 100 sets

@@ -1,0 +1,13 @@
+step,pairs,clips,components,episodes
+all,14706,172,138,11
+separated,14535,171,138,11
+episode,2113,169,136,9
+crop,2077,169,136,9
+type,791,153,126,9
+count,791,153,126,9
+detected,771,151,125,9
+duration,459,144,120,8
+all_pairs,459,144,120,8
+greedy,53,106,106,8
+named,448,133,112,8
+named_greedy,49,98,98,8

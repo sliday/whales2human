@@ -1,0 +1,56 @@
+$ content_test_review.py codas --data "$D"
+S19A codas listed 3933
+  no usable caller mark 157
+  unusable intervals 14
+  credited to two wearers 109
+  usable 3653
+  on a second tag of the date or on a date without a pair 647
+  in recordings without a pair 463
+  in the recordings scored 2543 in 75 recordings on 14 dates
+  of these answering a call, the pairs 897
+S04 codas listed 847
+  no usable caller mark 243
+  unusable intervals 0
+  clips left out, second views and doubted callers 205
+  credited to two wearers 9
+  usable 390
+  in recordings without a pair 32
+  in the recordings scored 358 in 13 recordings on 2 dates
+  of these answering a call, the pairs 157
+
+$ content_test_review.py order --data "$D" --people "$P"
+answers in 5.0% of calls: found in 33.0% of 200 samples
+answers in 10.0% of calls: found in 87.5% of 200 samples
+answers in 12.5% of calls: found in 97.5% of 200 samples
+answers in 15.0% of calls: found in 100.0% of 200 samples
+
+$ content_test_review.py missing --data "$D"
+answers in 10.0% of calls, 0% of codas missing: 865 pairs, found in 87.5% of 200 samples
+answers in 10.0% of calls, 11% of codas missing: 721 pairs, found in 81.5% of 200 samples
+answers in 10.0% of calls, 20% of codas missing: 610 pairs, found in 68.0% of 200 samples
+answers in 12.5% of calls, 0% of codas missing: 865 pairs, found in 97.5% of 200 samples
+answers in 12.5% of calls, 11% of codas missing: 721 pairs, found in 96.0% of 200 samples
+answers in 12.5% of calls, 20% of codas missing: 610 pairs, found in 83.5% of 200 samples
+(samples 5000 to 5399, answers in 12.5% of calls: found in 98.2%, 94.8% and 87.2%)
+
+$ content_test_check.py "$D" --people "$P"   (own reader, own samples)
+Map Task, 8 unused groups, 12425 runs, talking: 897 to 897 pairs, found in 192 of 200 samples (96.0%)
+Map Task, 8 unused groups, 12425 runs, strangers: 897 to 897 pairs, found in 16 of 200 samples (8.0%)
+ICSI, 75 unused groups, 90238 runs, talking: 897 to 897 pairs, found in 148 of 200 samples (74.0%)
+ICSI, 75 unused groups, 90238 runs, strangers: 897 to 897 pairs, found in 8 of 200 samples (4.0%)
+AMI, 18 unused groups, 32579 runs, talking: 897 to 897 pairs, found in 104 of 200 samples (52.0%)
+AMI, 18 unused groups, 32579 runs, strangers: 897 to 897 pairs, found in 8 of 200 samples (4.0%)
+
+$ content_test_review.py encounters --data "$D" --people "$P"
+S19A 14 dates, 11 encounters: 2015-03-02 379 pairs; 2015-03-19 63 pairs; 2015-03-26 148 pairs; 2015-03-31+2015-04-01 116 pairs; 2015-04-07+2015-04-10 69 pairs; 2016-04-12 30 pairs; 2014-04-16 27 pairs; 2014-04-24 17 pairs; 2016-04-24 11 pairs; 2014-04-29 11 pairs; 2016-05-12+2016-05-13 26 pairs
+S19A pairs 897 no copy, no habit p 0.2220 | across dates p 0.0705 | held-out bits p 0.0115 |
+S19A without its largest encounter pairs 518 no copy, no habit p 0.7760 | across dates p 0.0255 | held-out bits p 0.0310 |
+S04 2 dates, 1 encounters: 2018-05-20+2018-05-23 157 pairs
+S04 pairs 157 no copy, no habit p 0.1135 | across dates p 1.0000 | held-out bits p 1.0000 |
+S04 without its largest encounter nothing left
+map talking in 11 groups: found in 94.0% of 200 samples
+map strangers in 11 groups: found in 9.0% of 200 samples
+icsi talking in 11 groups: found in 72.0% of 200 samples
+icsi strangers in 11 groups: found in 5.0% of 200 samples
+ami talking in 11 groups: found in 46.0% of 200 samples
+ami strangers in 11 groups: found in 5.5% of 200 samples

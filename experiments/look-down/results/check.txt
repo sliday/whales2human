@@ -1,0 +1,2 @@
+11 tags, 3598 pairs: the train that points lower has the longer gap in 49.0%, over half on 4, one-sided sign test p 0.8867; median change from level to straight up +2%
+   16_126a 47 (776), 16_131a 45 (73), 16_135a 34 (201), 17_180a 58 (230), 17_182a 47 (146), 17_182b 25 (44), 17_184a 63 (187), 17_186a 60 (144), 17_186b 65 (667), 17_188a 45 (389), 17_191a 50 (741)

@@ -385,7 +385,8 @@ def compile_risks(contexts: list[Context], *, join_blocks: bool = False) -> Anal
                         row = list(hot[band])
                         own_t, own_old = count(own, t), count(own, left)
                         run_old = count(starts, t - 4 * S) - count(starts, left)
-                        row.extend((log_count[run_old], log_count[own_t - own_old]))
+                        # own starts strictly before t: a start at t is what the model predicts
+                        row.extend((log_count[run_old], log_count[count(own, t - 1) - own_old]))
                         if cohort == 2:
                             third_t = count(third, t)
                             n_third = third_t - count(third, left) - (own_t - own_old)

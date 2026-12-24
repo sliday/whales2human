@@ -1,0 +1,4 @@
+Cuvier's beaked whales, adult males tagged together, deep dives of 800 m
+                                                      cases days  wrong/100  gain, % of squared error        wrong forecasts fewer per 100
+after a companion's move                                368   28   54.3   +59.2 (+42.6 to +77.1)  p 0.010   +42.95 (+27.84 to +57.26)   HELPS
+  left out: {'this whale already in the new state': 1077, 'this whale or its next minutes unknown': 28}

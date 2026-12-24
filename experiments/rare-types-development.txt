@@ -1,0 +1,59 @@
+planted worlds, share of the 29 rare types' worlds above their own 95% chance line, and with the right parent and click
+  missed share 0.0  true 0.00  above line 0.04  right 0.05  matched by any 0.09
+  missed share 0.1  true 0.05  above line 0.06  right 0.22  matched by any 0.11
+  missed share 0.2  true 0.09  above line 0.12  right 0.33  matched by any 0.13
+  missed share 0.3  true 0.14  above line 0.16  right 0.39  matched by any 0.14
+  missed share 0.4  true 0.19  above line 0.19  right 0.45  matched by any 0.17
+  missed share 0.5  true 0.22  above line 0.29  right 0.46  matched by any 0.19
+  missed share 0.6  true 0.28  above line 0.31  right 0.51  matched by any 0.20
+  missed share 0.7  true 0.31  above line 0.37  right 0.55  matched by any 0.22
+  missed share 0.8  true 0.36  above line 0.39  right 0.55  matched by any 0.23
+  missed share 0.9  true 0.41  above line 0.42  right 0.55  matched by any 0.25
+  missed share 1.0  true 0.46  above line 0.46  right 0.57  matched by any 0.27
+  added  share 0.0  true 0.00  above line 0.03  right 0.04  matched by any 0.38
+  added  share 0.1  true 0.05  above line 0.04  right 0.17  matched by any 0.40
+  added  share 0.2  true 0.11  above line 0.10  right 0.22  matched by any 0.41
+  added  share 0.3  true 0.16  above line 0.13  right 0.31  matched by any 0.44
+  added  share 0.4  true 0.21  above line 0.14  right 0.38  matched by any 0.45
+  added  share 0.5  true 0.26  above line 0.19  right 0.45  matched by any 0.48
+  added  share 0.6  true 0.31  above line 0.23  right 0.52  matched by any 0.48
+  added  share 0.7  true 0.36  above line 0.27  right 0.56  matched by any 0.49
+  added  share 0.8  true 0.42  above line 0.33  right 0.59  matched by any 0.52
+  added  share 0.9  true 0.48  above line 0.33  right 0.64  matched by any 0.54
+  added  share 1.0  true 0.52  above line 0.41  right 0.64  matched by any 0.55
+one wrong click in every coda: share that lands nearest to a rare type
+  added  first 3502/22032 = 15.9%; at 5% of 22032 codas 175 rare rows
+  added  inner 6211/22032 = 28.2%; at 5% of 22032 codas 311 rare rows
+  added  last  3683/22032 = 16.7%; at 5% of 22032 codas 184 rare rows
+  missed first 3016/15991 = 18.9%; at 5% of 15991 codas 151 rare rows
+  missed inner 22999/68107 = 33.8%; at 5% of 15991 codas 270 rare rows
+  missed last  2397/15991 = 15.0%; at 5% of 15991 codas 120 rare rows
+    41 chance best missed 0.00 to 0.32  best added 0.05 to 0.55  power at full share 1.00 0.03
+   410 chance best missed 0.00 to 0.46  best added 0.97 to 1.00  power at full share 0.10 0.00
+    44 chance best missed 0.21 to 0.73  best added 0.82 to 0.98  power at full share 0.37 0.00
+    46 chance best missed 0.03 to 0.58  best added 0.80 to 0.97  power at full share 0.20 0.47
+    47 chance best missed 0.05 to 0.14  best added 0.41 to 0.53  power at full share 0.13 0.37
+    48 chance best missed 0.00 to 0.13  best added 0.52 to 0.79  power at full share 0.03 0.03
+    49 chance best missed 0.03 to 0.10  best added 0.36 to 0.72  power at full share 0.07 0.20
+   511 chance best missed 0.03 to 0.07  best added 0.14 to 0.19  power at full share 0.73 0.73
+   512 chance best missed 0.03 to 0.81  best added 0.26 to 0.75  power at full share 0.50 0.07
+   513 chance best missed 0.03 to 0.12  best added 0.16 to 0.30  power at full share 0.47 0.67
+   514 chance best missed 0.06 to 0.12  best added 0.28 to 0.60  power at full share 0.40 0.67
+    52 chance best missed 0.04 to 0.13  best added 0.24 to 0.36  power at full share 0.43 0.53
+    53 chance best missed 0.07 to 0.14  best added 0.27 to 0.37  power at full share 0.43 0.60
+    54 chance best missed 0.07 to 0.30  best added 0.23 to 0.42  power at full share 0.67 0.13
+    55 chance best missed 0.05 to 0.22  best added 0.16 to 0.34  power at full share 0.47 0.10
+    56 chance best missed 0.09 to 0.25  best added 0.30 to 0.53  power at full share 0.63 0.00
+    57 chance best missed 0.07 to 0.26  best added 0.26 to 0.42  power at full share 0.73 0.60
+    58 chance best missed 0.03 to 0.24  best added 0.17 to 0.53  power at full share 0.57 0.33
+   612 chance best missed 0.00 to 0.21  best added 0.00 to 0.04  power at full share 0.10 0.77
+    65 chance best missed 0.00 to 0.07  best added 0.00 to 0.00  power at full share 0.00 0.07
+    67 chance best missed 0.01 to 0.07  best added 0.05 to 0.11  power at full share 0.57 0.80
+    69 chance best missed 0.00 to 0.18  best added 0.00 to 0.29  power at full share 0.57 0.10
+   710 chance best missed 0.00 to 0.00  best added 0.01 to 0.07  power at full share 0.77 0.77
+   713 chance best missed 0.00 to 0.07  best added 0.05 to 0.38  power at full share 0.23 0.63
+   714 chance best missed 0.00 to 0.00  best added 0.00 to 0.13  power at full share 0.70 0.93
+    75 chance best missed 0.00 to 0.00  best added 0.00 to 0.00  power at full share 0.03 1.00
+    76 chance best missed 0.00 to 0.02  best added 0.01 to 0.06  power at full share 0.90 0.63
+    78 chance best missed 0.00 to 0.21  best added 0.04 to 0.61  power at full share 0.93 0.33
+    87 chance best missed 0.00 to 0.00  best added 0.00 to 0.03  power at full share 0.67 0.30

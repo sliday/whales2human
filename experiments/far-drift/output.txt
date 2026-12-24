@@ -1,0 +1,66 @@
+near, under 3 km     19 pair-days,  8 dates, 215 links: 883-910 4, 837-841 3, 837-963 3, 841-963 3, 829-910 2, 837-843 1, 841-843 1, 843-963 1, 829-883 1
+apart, 3 to 20 km    15 pair-days,  8 dates, 161 links: 883-910 7, 829-883 2, 837-841 1, 837-963 1, 829-910 1, 829-922 1, 883-922 1, 910-922 1
+far, over 20 km      13 pair-days,  5 dates, 134 links: 963-883 4, 963-910 4, 963-829 2, 883-910 2, 963-922 1
+
+THE SCORE
+near, under 3 km                                     19 pair-days  8 dates 215 links  +0.55 (chance +0.00) p 0.0001   each pair-day the same +0.37
+apart, 3 to 20 km                                    15 pair-days  8 dates 161 links  +0.21 (chance +0.00) p 0.1035   each pair-day the same +0.00
+far, over 20 km                                      13 pair-days  5 dates 134 links  -0.27 (chance -0.00) p 0.9815   each pair-day the same -0.16
+near minus apart +0.34, 95% by date +0.08 to +0.71
+By the plan: BEING TOGETHER
+
+IS IT THE TIME OF DAY? The partner comes from another date at the same clock time
+near, under 3 km, partner of another date            390 pair-days 20 dates 6466 links  -0.02 (chance -0.00) p 0.7805   each pair-day the same +0.02
+apart, 3 to 20 km, partner of another date           344 pair-days 20 dates 5628 links  -0.01 (chance +0.00) p 0.6085   each pair-day the same +0.01
+far, over 20 km, partner of another date             550 pair-days 20 dates 10218 links  -0.00 (chance -0.00) p 0.5445   each pair-day the same +0.02
+a whale and itself on another date                   164 pair-days 19 dates 3402 links  +0.02 (chance -0.00) p 0.2060   each pair-day the same +0.02
+   0 to  4 h local:   -8 m against the mean of the day, 8 whales
+   4 to  8 h local:  +15 m against the mean of the day, 6 whales
+   8 to 12 h local:   -7 m against the mean of the day, 5 whales
+  12 to 16 h local:  +34 m against the mean of the day, 6 whales
+  16 to 20 h local:   -4 m against the mean of the day, 8 whales
+  20 to 24 h local:  -15 m against the mean of the day, 8 whales
+
+CHECKS
+4405883 and 4405910, near, under 3 km                 4 pair-days  4 dates  20 links  -0.31 (chance +0.00) p 0.8676   each pair-day the same -0.22
+without that pair, near, under 3 km                  15 pair-days  5 dates 195 links  +0.56 (chance +0.00) p 0.0002   each pair-day the same +0.52
+4405883 and 4405910, apart, 3 to 20 km                7 pair-days  7 dates 122 links  +0.04 (chance -0.00) p 0.3572   each pair-day the same +0.02
+without that pair, apart, 3 to 20 km                  8 pair-days  3 dates  39 links  +0.35 (chance +0.00) p 0.1188   each pair-day the same -0.01
+4405883 and 4405910, far, over 20 km                  2 pair-days  2 dates  27 links  -0.21 (chance +0.01) p 0.7888   each pair-day the same -0.15
+without that pair, far, over 20 km                   11 pair-days  4 dates 107 links  -0.31 (chance -0.01) p 0.9824   each pair-day the same -0.17
+under 1 km                                           10 pair-days  4 dates 121 links  +0.57 (chance -0.00) p 0.0002   each pair-day the same +0.40
+1 to 5 km                                            18 pair-days 10 dates 139 links  +0.50 (chance +0.00) p 0.0002   each pair-day the same +0.15
+5 to 20 km                                           11 pair-days  6 dates 103 links  +0.12 (chance +0.00) p 0.2682   each pair-day the same -0.04
+overlap 1 min, near, under 3 km                      19 pair-days  8 dates 256 links  +0.53 (chance +0.00) p 0.0005   each pair-day the same +0.31
+overlap 1 min, apart, 3 to 20 km                     15 pair-days  8 dates 195 links  +0.19 (chance -0.00) p 0.1050   each pair-day the same -0.03
+overlap 1 min, far, over 20 km                       13 pair-days  5 dates 161 links  -0.27 (chance +0.00) p 0.9905   each pair-day the same -0.14
+overlap 20 min, near, under 3 km                      8 pair-days  4 dates  44 links  +0.65 (chance -0.01) p 0.0005   each pair-day the same +0.47
+overlap 20 min, apart, 3 to 20 km                     4 pair-days  3 dates  12 links  +0.14 (chance +0.07) p 0.4540   each pair-day the same +0.17
+overlap 20 min, far, over 20 km                       3 pair-days  2 dates  14 links  +0.25 (chance +0.00) p 0.2425   each pair-day the same -0.17
+log depth, near, under 3 km                          19 pair-days  8 dates 215 links  +0.53 (chance -0.00) p 0.0005   each pair-day the same +0.34
+log depth, apart, 3 to 20 km                         15 pair-days  8 dates 161 links  +0.22 (chance -0.00) p 0.0695   each pair-day the same +0.01
+log depth, far, over 20 km                           13 pair-days  5 dates 134 links  -0.24 (chance -0.00) p 0.9685   each pair-day the same -0.18
+a straight trend out of each whale-day, near, under 3 km 19 pair-days  8 dates 215 links  +0.53 (chance -0.00) p 0.0005   each pair-day the same +0.35
+a straight trend out of each whale-day, apart, 3 to 20 km 15 pair-days  8 dates 161 links  +0.21 (chance +0.00) p 0.1205   each pair-day the same +0.11
+a straight trend out of each whale-day, far, over 20 km 13 pair-days  5 dates 134 links  -0.03 (chance -0.00) p 0.5650   each pair-day the same +0.09
+near, under 3 km, without 2007-03-27                 13 pair-days  7 dates 175 links  +0.55 (chance -0.00) p 0.0005   each pair-day the same +0.22
+near, under 3 km, without 2007-03-28                 16 pair-days  7 dates 139 links  +0.49 (chance +0.00) p 0.0005   each pair-day the same +0.32
+near, under 3 km, without 2007-03-29                 16 pair-days  7 dates 149 links  +0.60 (chance -0.00) p 0.0005   each pair-day the same +0.33
+near, under 3 km, without 2007-04-02                 18 pair-days  7 dates 210 links  +0.55 (chance -0.00) p 0.0005   each pair-day the same +0.42
+near, under 3 km, without 2007-04-03                 16 pair-days  7 dates 201 links  +0.57 (chance +0.00) p 0.0005   each pair-day the same +0.43
+near, under 3 km, without 2007-04-06                 18 pair-days  7 dates 210 links  +0.56 (chance +0.00) p 0.0005   each pair-day the same +0.41
+near, under 3 km, without 2007-04-07                 18 pair-days  7 dates 211 links  +0.55 (chance -0.00) p 0.0005   each pair-day the same +0.36
+near, under 3 km, without 2007-04-08                 18 pair-days  7 dates 210 links  +0.55 (chance -0.00) p 0.0005   each pair-day the same +0.41
+apart, 3 to 20 km, without 2007-03-29                13 pair-days  7 dates 151 links  +0.02 (chance +0.00) p 0.4290   each pair-day the same -0.07
+apart, 3 to 20 km, without 2007-04-02                10 pair-days  7 dates 137 links  +0.21 (chance +0.01) p 0.1155   each pair-day the same +0.04
+apart, 3 to 20 km, without 2007-04-03                12 pair-days  7 dates 131 links  +0.24 (chance -0.00) p 0.0840   each pair-day the same +0.03
+apart, 3 to 20 km, without 2007-04-04                14 pair-days  7 dates 139 links  +0.28 (chance +0.00) p 0.0925   each pair-day the same +0.00
+apart, 3 to 20 km, without 2007-04-05                14 pair-days  7 dates 141 links  +0.23 (chance -0.00) p 0.0955   each pair-day the same +0.02
+apart, 3 to 20 km, without 2007-04-06                14 pair-days  7 dates 142 links  +0.23 (chance -0.00) p 0.0835   each pair-day the same +0.01
+apart, 3 to 20 km, without 2007-04-07                14 pair-days  7 dates 134 links  +0.20 (chance -0.00) p 0.1305   each pair-day the same -0.03
+apart, 3 to 20 km, without 2007-04-08                14 pair-days  7 dates 152 links  +0.21 (chance +0.00) p 0.1055   each pair-day the same +0.01
+far, over 20 km, without 2007-04-02                   9 pair-days  4 dates 105 links  -0.31 (chance -0.00) p 0.9880   each pair-day the same -0.30
+far, over 20 km, without 2007-04-03                  10 pair-days  4 dates 113 links  -0.10 (chance +0.00) p 0.7545   each pair-day the same -0.02
+far, over 20 km, without 2007-04-04                  10 pair-days  4 dates  92 links  -0.45 (chance +0.00) p 0.9975   each pair-day the same -0.20
+far, over 20 km, without 2007-04-05                  11 pair-days  4 dates 111 links  -0.27 (chance +0.00) p 0.9705   each pair-day the same -0.15
+far, over 20 km, without 2007-04-09                  12 pair-days  4 dates 115 links  -0.28 (chance +0.00) p 0.9815   each pair-day the same -0.17

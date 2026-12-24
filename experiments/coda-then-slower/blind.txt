@@ -1,0 +1,12 @@
+Descents, and those with a coda above 200 m: 211b 13 5, 222a 7 0, 222b 9 5, 226a 17 3, 228a 20 4, 228b 14 0, 230a 15 0,
+Any descent against the one before and the one after it, 25, 50 and 75%, per cent: [-6.4 -0.9  5.5]
+Codas dealt, speed after a coda times 1: held in 2.6% of 500
+Codas dealt, speed after a coda times 0.93: held in 23.8% of 500
+Codas dealt, speed after a coda times 0.88: held in 57.8% of 500
+Codas dealt, speed after a coda times 0.85: held in 79.8% of 500
+Codas dealt, speed after a coda times 0.8: held in 98.0% of 500
+Codas turned, speed after a coda times 1: held in 1.6% of 500
+Codas turned, speed after a coda times 0.93: held in 21.4% of 500
+Codas turned, speed after a coda times 0.88: held in 54.6% of 500
+Codas turned, speed after a coda times 0.85: held in 78.2% of 500
+Codas turned, speed after a coda times 0.8: held in 97.2% of 500

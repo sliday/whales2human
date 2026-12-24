@@ -1,0 +1,13 @@
+  drift of 3198 whales with company, degrees a minute, quartiles 0.10, 0.22, 0.45
+  whales around 10 km (spread 0.6), one course in 0% of recordings: +0.01 (-0.06 to +0.06), drift 0.29
+  whales around 10 km (spread 0.6), one course in 33% of recordings: +0.21 (+0.12 to +0.28), drift 0.29
+  whales around 10 km (spread 0.6), one course in 50% of recordings: +0.31 (+0.25 to +0.37), drift 0.29
+  whales around 10 km (spread 0.6), one course in 100% of recordings: +0.62 (+0.55 to +0.68), drift 0.29
+  whales around 10 km (spread 1.0), one course in 0% of recordings: +0.01 (-0.06 to +0.07), drift 0.30
+  whales around 10 km (spread 1.0), one course in 33% of recordings: +0.20 (+0.10 to +0.27), drift 0.30
+  whales around 10 km (spread 1.0), one course in 50% of recordings: +0.29 (+0.23 to +0.36), drift 0.30
+  whales around 10 km (spread 1.0), one course in 100% of recordings: +0.59 (+0.52 to +0.66), drift 0.30
+  whales around 15 km (spread 1.0), one course in 0% of recordings: +0.01 (-0.05 to +0.08), drift 0.23
+  whales around 15 km (spread 1.0), one course in 33% of recordings: +0.17 (+0.06 to +0.25), drift 0.23
+  whales around 15 km (spread 1.0), one course in 50% of recordings: +0.25 (+0.17 to +0.32), drift 0.23
+  whales around 15 km (spread 1.0), one course in 100% of recordings: +0.50 (+0.41 to +0.57), drift 0.23

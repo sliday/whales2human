@@ -1,0 +1,56 @@
+## count
+1920 hours, 146 visits, 65 usable
+122 open visits by dates, 46 usable; share by 1, 2, 3-4, 5+ dates: 0.00 0.33 0.30 0.76
+164 reserved visits, expected usable 54
+
+## development
+1920 hours, 146 visits, night 733, day 1033
+MAIN, share of slow hours: 65 visits, night higher in 16, lower in 36, mean -0.141 (-0.215 to -0.067), median -0.091, p 0.0002
+sun turned: -0.078 to +0.071, p 0.002
+GUARD, noise within 2 dB: 51 visits, night higher in 13, lower in 26, mean -0.119 (-0.204 to -0.033), median -0.018, p 0.0087
+slow from 0.7 s: 65 visits, night higher in 20, lower in 30, mean -0.082 (-0.150 to -0.016), median +0.000, p 0.0194
+slow from 0.9 s: 65 visits, night higher in 21, lower in 33, mean -0.110 (-0.184 to -0.039), median -0.011, p 0.0055
+log pace, all hours: 65 visits, night higher in 29, lower in 36, mean -0.067 (-0.127 to -0.009), median -0.022, p 0.0305
+log pace, fast hours only: 40 visits, night higher in 17, lower in 23, mean -0.015 (-0.054 to +0.024), median -0.023, p 0.4757
+log pace, slow hours only: 37 visits, night higher in 19, lower in 18, mean +0.042 (-0.006 to +0.092), median +0.035, p 0.1061
+hours with a slow pace, share of all hours: 76 visits, night higher in 13, lower in 54, mean -0.059 (-0.093 to -0.027), median -0.038, p 0.0006
+hours with a fast pace, share of all hours: 76 visits, night higher in 36, lower in 37, mean +0.016 (-0.011 to +0.044), median +0.000, p 0.2853
+noise, dB: 65 visits, night higher in 35, lower in 30, mean +0.235 (-0.401 to +0.870), median +0.093, p 0.4810
+described: log pace per dB of noise -0.0015 (-0.0070 to +0.0046), 146 visits
+GUARD, no trains steadier than 1%: 64 visits, night higher in 18, lower in 35, mean -0.133 (-0.212 to -0.057), median -0.087, p 0.0014
+machines left in: 65 visits, night higher in 16, lower in 36, mean -0.136 (-0.210 to -0.063), median -0.091, p 0.0004
+94 trains left out as machines, 26 of them slow, on 7 dates
+visits the first rule was made on: 19 visits, night higher in 5, lower in 9, mean -0.063 (-0.192 to +0.066), median +0.000, p 0.3533
+later visits: 46 visits, night higher in 11, lower in 27, mean -0.173 (-0.265 to -0.082), median -0.133, p 0.0005
+
+## power
+sun turned: spread of one visit 0.322
+40 visits, night lower by 0.00: p < .05 in 0.05, p < .025 in 0.02
+40 visits, night lower by 0.05: p < .05 in 0.17, p < .025 in 0.12
+40 visits, night lower by 0.08: p < .05 in 0.38, p < .025 in 0.28
+40 visits, night lower by 0.10: p < .05 in 0.53, p < .025 in 0.40
+40 visits, night lower by 0.12: p < .05 in 0.65, p < .025 in 0.55
+40 visits, night lower by 0.14: p < .05 in 0.78, p < .025 in 0.68
+40 visits, night lower by 0.17: p < .05 in 0.91, p < .025 in 0.84
+40 visits, night lower by 0.20: p < .05 in 0.96, p < .025 in 0.93
+54 visits, night lower by 0.00: p < .05 in 0.04, p < .025 in 0.02
+54 visits, night lower by 0.05: p < .05 in 0.23, p < .025 in 0.14
+54 visits, night lower by 0.08: p < .05 in 0.47, p < .025 in 0.36
+54 visits, night lower by 0.10: p < .05 in 0.63, p < .025 in 0.51
+54 visits, night lower by 0.12: p < .05 in 0.79, p < .025 in 0.70
+54 visits, night lower by 0.14: p < .05 in 0.89, p < .025 in 0.83
+54 visits, night lower by 0.17: p < .05 in 0.98, p < .025 in 0.94
+54 visits, night lower by 0.20: p < .05 in 0.99, p < .025 in 0.98
+70 visits, night lower by 0.00: p < .05 in 0.05, p < .025 in 0.02
+70 visits, night lower by 0.05: p < .05 in 0.27, p < .025 in 0.18
+70 visits, night lower by 0.08: p < .05 in 0.57, p < .025 in 0.45
+70 visits, night lower by 0.10: p < .05 in 0.77, p < .025 in 0.66
+70 visits, night lower by 0.12: p < .05 in 0.87, p < .025 in 0.81
+70 visits, night lower by 0.14: p < .05 in 0.95, p < .025 in 0.91
+70 visits, night lower by 0.17: p < .05 in 0.99, p < .025 in 0.98
+70 visits, night lower by 0.20: p < .05 in 1.00, p < .025 in 1.00
+0% of marks lost by night: 733 night hours left, 65 visits, shift moves by +0.000
+5% of marks lost by night: 559 night hours left, 58 visits, shift moves by +0.011
+10% of marks lost by night: 407 night hours left, 51 visits, shift moves by -0.007
+15% of marks lost by night: 266 night hours left, 38 visits, shift moves by +0.030
+20% of marks lost by night: 161 night hours left, 27 visits, shift moves by +0.000

@@ -1,0 +1,15 @@
+range-fix/test-whales.csv
+  course shared by close whales 0%: near less far -0.01 on average, 90% of runs -0.27 to +0.32, seen in 3%, the wrong way in 0.0% of 200 runs
+  course shared by close whales 40%: near less far +0.36 on average, 90% of runs +0.05 to +0.68, seen in 30%, the wrong way in 0.0% of 200 runs
+  pace   shared by close whales 0%: near less far +0.00 on average, 90% of runs -0.16 to +0.16, seen in 2%, the wrong way in 2.0% of 200 runs
+  pace   shared by close whales 40%: near less far +0.35 on average, 90% of runs +0.16 to +0.54, seen in 84%, the wrong way in 0.0% of 200 runs
+range-fix/development-whales.csv
+  course shared by close whales 0%: near less far +0.01 on average, 90% of runs -0.38 to +0.42, seen in 4%, the wrong way in 2.5% of 200 runs
+  course shared by close whales 40%: near less far +0.40 on average, 90% of runs -0.03 to +0.90, seen in 26%, the wrong way in 0.0% of 200 runs
+  pace   shared by close whales 0%: near less far -0.00 on average, 90% of runs -0.14 to +0.13, seen in 1%, the wrong way in 2.0% of 200 runs
+  pace   shared by close whales 40%: near less far +0.36 on average, 90% of runs +0.19 to +0.53, seen in 87%, the wrong way in 0.0% of 200 runs
+development-whales.csv
+  course shared by close whales 0%: near less far +0.01 on average, 90% of runs -0.36 to +0.37, seen in 3%, the wrong way in 1.5% of 200 runs
+  course shared by close whales 40%: near less far +0.37 on average, 90% of runs -0.05 to +0.88, seen in 26%, the wrong way in 0.0% of 200 runs
+  pace   shared by close whales 0%: near less far -0.00 on average, 90% of runs -0.14 to +0.14, seen in 1%, the wrong way in 2.0% of 200 runs
+  pace   shared by close whales 40%: near less far +0.36 on average, 90% of runs +0.19 to +0.53, seen in 86%, the wrong way in 0.0% of 200 runs

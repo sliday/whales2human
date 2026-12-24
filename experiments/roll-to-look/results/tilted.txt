@@ -1,0 +1,20 @@
+axes tilted, pitch and roll: 10 0
+VOTE 1, share of the turning toward back or belly: 56%, above one half on 18 of 22 tags, one-sided p over dates 0.00043
+VOTE 2, turning seen from above, on a side against upright: x1.16, above one on 16 of 22 tags, one-sided p over dates 0.00342
+   turning up and down, on a side against upright: x0.89, below one on 14 of 22, one-sided p for smaller 0.11700
+   on a side, net turning to one hand as a share of all turning seen from above: +30%
+axes tilted, pitch and roll: -10 0
+VOTE 1, share of the turning toward back or belly: 60%, above one half on 22 of 22 tags, one-sided p over dates 0.00006
+VOTE 2, turning seen from above, on a side against upright: x1.41, above one on 21 of 22 tags, one-sided p over dates 0.00006
+   turning up and down, on a side against upright: x0.87, below one on 17 of 22, one-sided p for smaller 0.05847
+   on a side, net turning to one hand as a share of all turning seen from above: +33%
+axes tilted, pitch and roll: 0 10
+VOTE 1, share of the turning toward back or belly: 59%, above one half on 22 of 22 tags, one-sided p over dates 0.00006
+VOTE 2, turning seen from above, on a side against upright: x1.27, above one on 20 of 22 tags, one-sided p over dates 0.00006
+   turning up and down, on a side against upright: x0.84, below one on 14 of 22, one-sided p for smaller 0.05109
+   on a side, net turning to one hand as a share of all turning seen from above: +32%
+axes tilted, pitch and roll: 0 -10
+VOTE 1, share of the turning toward back or belly: 58%, above one half on 22 of 22 tags, one-sided p over dates 0.00006
+VOTE 2, turning seen from above, on a side against upright: x1.26, above one on 20 of 22 tags, one-sided p over dates 0.00006
+   turning up and down, on a side against upright: x0.87, below one on 16 of 22, one-sided p for smaller 0.06421
+   on a side, net turning to one hand as a share of all turning seen from above: +34%

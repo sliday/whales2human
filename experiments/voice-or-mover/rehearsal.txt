@@ -1,0 +1,48 @@
+REHEARSAL: every call time below is made up
+
+                                                           calls  cases  came expected ratio (95% range, dates redrawn)
+MAIN same movement before and during, after the call         264    890    97   116.8   0.83 (0.66 to 1.01)  p 0.9425
+MIRROR the 120 s that end when the call begins               245    873    95    88.4   1.07 (0.95 to 1.21)  p 0.1357
+left out for fewer than 50 silent moments: 0 and 0
+after against before: ratio 0.83 and 1.07, p 0.9910
+without L2019: ratio 1.04, p 0.3602
+PLANNED ANSWER: no 
+
+no vote
+caller matched only on movement before the call              264    890    97   115.0   0.84 (0.65 to 1.04)  p 0.9148
+the same, mirror                                             245    873    95    96.2   0.99 (0.84 to 1.16)  p 0.5696
+forecast from other dates alone, movement before only        264    890    97   109.9   0.88 (0.69 to 1.14)  p 0.8073
+the same, silent moments                                    1089   3958   411   464.9   0.88 (0.67 to 1.09)  p 0.8423
+act: 15 m in any direction, as in T-2406                     264    890   108   129.6   0.83 (0.66 to 0.99)  p 0.9688
+the same, mirror                                             245    873   119    98.8   1.20 (1.02 to 1.41)  p 0.0327
+companion 5 to 15 m away                                     181    371    36    47.5   0.76 (0.51 to 1.01)  p 0.9535
+companion 15 to 30 m away                                    170    330    48    46.8   1.03 (0.86 to 1.22)  p 0.3914
+companion 30 to 50 m away                                    104    189    13    22.6   0.58 (0.27 to 1.01)  p 0.9478
+only HM2017                                                   60    135    26    28.1   0.93 (0.60 to 1.11)  p 0.7396
+only HM2019                                                   85    273    41    36.4   1.13 (0.85 to 1.60)  p 0.2472
+only L2019                                                   119    482    30    52.4   0.57 (0.38 to 0.75)  p 1.0000
+
+date      group   cases came expected | mirror cases came expected
+20170806  HM2017    32   11    10.1  |     23        7     6.5
+20170823  HM2017     2    0     0.1  |      1        0     0.0
+20170824  HM2017    34    7     7.4  |     27        1     1.9
+20170825  HM2017    44    4     5.3  |     54        9     5.9
+20170903  HM2017    16    1     3.1  |     16        2     1.0
+20170905  HM2017     7    3     2.1  |      9        3     2.5
+20190623  HM2019    48    9     9.3  |     34        6     6.7
+20190624  HM2019    51   10     9.9  |     52       10     8.5
+20190625  HM2019    12    3     3.2  |     10        2     1.6
+20190626  HM2019    13    2     1.9  |     15        0     0.8
+20190627  HM2019    44    6     1.6  |     56        4     3.3
+20190628  HM2019     2    0     0.1  |      3        0     0.1
+20190713  HM2019    56    5     4.2  |     60        5     3.8
+20190714  HM2019    19    1     3.6  |     21        0     0.3
+20190715  HM2019    25    3     1.5  |     25        3     2.1
+20190718  HM2019     3    2     0.9  |      0        0     0.0
+20190805  L2019    159    8     9.6  |    115        9     6.2
+20190806  L2019     89    5    10.4  |    106        7     7.0
+20190807  L2019     63    3    11.4  |     75        8    10.6
+20190808  L2019     48    6     7.0  |     37        7     6.3
+20190809  L2019     69    6     8.6  |     76        9     9.4
+20190811  L2019     26    1     2.6  |     28        1     2.1
+20190812  L2019     28    1     2.9  |     30        2     1.9

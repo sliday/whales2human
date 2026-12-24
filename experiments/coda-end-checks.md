@@ -2,6 +2,8 @@
 
 [Plan](coda-end-plan.md) · [scorer](coda_end.py) · [#1085](https://github.com/DenisSergeevitch/whales2human/pull/1085). Outputs are verbatim.
 
+**The outputs from here to the push times are the first ones, of 22 December, kept as they were.** Their column for the listener's own codas also counted the start it predicts. [The corrected outputs](#corrected-23-december-2026) are at the end.
+
 ## Gate, before scoring
 
 `python3 -I experiments/coda_end.py "$D" --gate`
@@ -250,3 +252,210 @@ while the coda runs at p <= 0.05, and share with a z as small as observed or sma
 ```
 
 The plan is `07deb528`; the code, gate and power table are `3cbd802f`.
+
+## Corrected, 23 December 2026
+
+[#1986](https://github.com/DenisSergeevitch/whales2human/pull/1986). The column "listener's own codas begun in the last 60 s" now stops just before the moment compared: `recent(own, t, HISTORY, JUST)` in the scorer, `count(own, t - 1)` in the recount. Nothing else changed. The gate prints the same as before. The plan's power table is not affected: in six simulated data sets, two worlds with three seeds each, no row of the column changed, because simulated starts do not fall on real ones.
+
+The start itself had been counted in 2,443 of 2,810 real starts by the scorer (rounding hid the other 367) and in all 2,810 by the recount. For the 213,877 silences compared with them it was never counted. The column's coefficient goes from +0.54 to −0.08.
+
+### Scored run
+
+`python3 -I experiments/coda_end.py "$D"`
+
+```text
+== Primary: three cohorts pooled, all labelled cue codas
+  pooled, end edge: z +1.1224 at 0.15 s to notice the end, p 0.5384; excess +5.1525 starts; z by delay +0.4413, +1.1224, +0.6213
+      HR by delay (date jackknife): 0.960646 (0.759402 to 1.215220), 1.243392 (0.825008 to 1.873949), 1.143837 (0.722166 to 1.811721)
+  pooled, release edge: z -2.1999 at 0.15 s to notice the end, p 0.0726; excess -9.7140 starts; z by delay -0.9513, -2.1999, +0.3484
+      HR by delay (date jackknife): 0.914623 (0.393767 to 2.124441), 0.790409 (0.397574 to 1.571397), 1.084285 (0.564919 to 2.081136)
+  wearer listens, end edge: z +1.3905 at 0.15 s to notice the end, p 0.3488; excess +5.4536 starts; z by delay +0.6975, +1.3905, +0.5856
+  wearer listens, release edge: z -2.2514 at 0.15 s to notice the end, p 0.0666; excess -7.3802 starts; z by delay -1.7186, -2.2514, -0.6431
+  others listen, end edge: z -0.3169 at 0 s to notice the end, p 0.9826; excess -0.8689 starts; z by delay -0.3169, -0.0852, +0.2746
+  others listen, release edge: z +1.1521 at 0.3 s to notice the end, p 0.5462; excess +3.3748 starts; z by delay +0.2558, -1.0186, +1.1521
+  without 2015-03-02, end edge: z -1.0270 at 0 s to notice the end, p 0.5964; excess -4.0185 starts; z by delay -1.0270, -0.4551, -0.5485
+  without 2015-03-02, release edge: z +1.1144 at 0.3 s to notice the end, p 0.5426; excess +3.9964 starts; z by delay -1.0661, -0.8741, +1.1144
+  worst case for merged labels: end edge z -1.2737 if all 11 repeated labels hid a start
+READING: the coda's start is enough
+== Reported, never in the reading
+  S19A wearer, end edge: z +2.1416 at 0.15 s to notice the end, p 0.0796; excess +6.9372 starts; z by delay +0.4990, +2.1416, +1.2448
+      HR by delay (date jackknife): 1.127407 (0.546007 to 2.327893), 2.036548 (1.148254 to 3.612030), 1.629948 (0.621863 to 4.272215)
+  S19A wearer, release edge: z -1.3206 at 0.15 s to notice the end, p 0.4122; excess -3.8307 starts; z by delay -1.1073, -1.3206, -0.4766
+      HR by delay (date jackknife): 1.118908 (0.507505 to 2.466881), 0.873792 (0.320251 to 2.384108), 1.021173 (0.406934 to 2.562565)
+  S04 wearer, end edge: z +0.6752 at 0 s to notice the end, p 0.7996; excess +1.6261 starts; z by delay +0.6752, -0.6184, -0.5806
+      HR by delay (date jackknife): 1.061330 (0.966528 to 1.165429), 0.762850 (0.151684 to 3.836539), 0.674483 (0.106137 to 4.286209)
+  S04 wearer, release edge: z -2.2257 at 0.15 s to notice the end, p 0.0630; excess -3.4867 starts; z by delay -1.4098, -2.2257, -0.5680
+      HR by delay (date jackknife): 0.522783 (0.440273 to 0.620757), 0.542676 (0.257962 to 1.141631), 0.914635 (0.209893 to 3.985636)
+  S19A others, end edge: z -0.3169 at 0 s to notice the end, p 0.9826; excess -0.8689 starts; z by delay -0.3169, -0.0852, +0.2746
+      HR by delay (date jackknife): 0.713637 (0.400535 to 1.271494), 0.860278 (0.546114 to 1.355173), 1.118504 (0.463338 to 2.700083)
+  S19A others, release edge: z +1.1521 at 0.3 s to notice the end, p 0.5462; excess +3.3748 starts; z by delay +0.2558, -1.0186, +1.1521
+      HR by delay (date jackknife): 0.838571 (0.238587 to 2.947358), 0.746232 (0.315421 to 1.765457), 1.155362 (0.475095 to 2.809674)
+  clear pulse intervals (1903 starts), end edge: z +1.3432 at 0.15 s to notice the end, p 0.3940; excess +4.4805 starts; z by delay -0.4946, +1.3432, -0.2308
+      HR by delay (date jackknife): 0.856587 (0.467453 to 1.569657), 1.301969 (0.773349 to 2.191926), 0.960012 (0.673468 to 1.368474)
+  clear pulse intervals (1903 starts), release edge: z +0.5592 at 0 s to notice the end, p 0.9104; excess +1.7348 starts; z by delay +0.5592, -0.0210, +0.0540
+      HR by delay (date jackknife): 1.122579 (0.632271 to 1.993108), 0.984138 (0.605415 to 1.599775), 1.058412 (0.744156 to 1.505377)
+  blocks of about 20 codas, end edge: z +1.3744 at 0.15 s to notice the end, p 0.3646; excess +7.4989 starts; z by delay +0.6297, +1.3744, +1.1180
+  blocks of about 20 codas, release edge: z -1.1343 at 0.15 s to notice the end, p 0.5338; excess -6.0614 starts; z by delay -0.3110, -1.1343, +0.7400
+  shuffled only between codas of equal click count, end edge: z +1.3278 at 0.15 s to notice the end, p 0.4056; excess +4.8029 starts; z by delay +0.1651, +1.3278, +0.7028
+  shuffled only between codas of equal click count, release edge: z -1.7996 at 0.15 s to notice the end, p 0.1920; excess -5.9717 starts; z by delay +0.1187, -1.7996, +0.4347
+```
+
+### Independent recount
+
+`python3 -I experiments/coda_end_check.py "$D"`
+
+```text
+S19A wearer: silences=1002 starts=959 risk_rows=100565 cue_codas=2302 blocks=230 duration_sd=0.390233 within_block_sd=0.242821
+S04 wearer: silences=244 starts=234 risk_rows=12406 cue_codas=241 blocks=25 duration_sd=0.427725 within_block_sd=0.299121
+S19A others: silences=1774 starts=1617 risk_rows=103716 cue_codas=1139 blocks=115 duration_sd=0.381292 within_block_sd=0.249898
+busiest_date=2015-03-02 starts=1169 shuffles=4999 seed=1085
+pooled
+  end delay=0.00 O=568 E=569.585596 excess=-1.585596 z=+0.423243
+  end delay=0.15 O=617 E=610.622532 excess=+6.377468 z=+1.102938
+  end delay=0.30 O=644 E=641.040920 excess=+2.959080 z=+0.594143
+  end chosen=0.15 p=0.5372
+  release delay=0.00 O=182 E=185.222608 excess=-3.222608 z=-0.962644
+  release delay=0.15 O=208 E=219.141358 excess=-11.141358 z=-2.212161
+  release delay=0.30 O=262 E=256.844134 excess=+5.155866 z=+0.340485
+  release chosen=0.15 p=0.0744
+wearer listens
+  end delay=0.00 O=299 E=296.191282 excess=+2.808718 z=+0.661810
+  end delay=0.15 O=327 E=318.981315 excess=+8.018685 z=+1.391724
+  end delay=0.30 O=340 E=337.241099 excess=+2.758901 z=+0.561081
+  end chosen=0.15 p=0.3486
+  release delay=0.00 O=83 E=84.705858 excess=-1.705858 z=-1.742425
+  release delay=0.15 O=96 E=102.780074 excess=-6.780074 z=-2.235977
+  release delay=0.30 O=121 E=121.506293 excess=-0.506293 z=-0.652758
+  release chosen=0.15 p=0.0670
+others listen
+  end delay=0.00 O=269 E=273.736449 excess=-4.736449 z=-0.304998
+  end delay=0.15 O=290 E=291.523480 excess=-1.523480 z=-0.071273
+  end delay=0.30 O=304 E=303.089025 excess=+0.910975 z=+0.280478
+  end chosen=0.00 p=0.9832
+  release delay=0.00 O=99 E=101.764558 excess=-2.764558 z=+0.280376
+  release delay=0.15 O=112 E=117.960676 excess=-5.960676 z=-1.025837
+  release delay=0.30 O=141 E=136.787206 excess=+4.212794 z=+1.121707
+  release chosen=0.30 p=0.5636
+without 2015-03-02
+  end delay=0.00 O=329 E=330.888129 excess=-1.888129 z=-1.063169
+  end delay=0.15 O=356 E=354.189928 excess=+1.810072 z=-0.447739
+  end delay=0.30 O=370 E=370.061723 excess=-0.061723 z=-0.552943
+  end chosen=0.00 p=0.5674
+  release delay=0.00 O=70 E=79.204703 excess=-9.204703 z=-1.093964
+  release delay=0.15 O=83 E=96.123385 excess=-13.123385 z=-0.870030
+  release delay=0.30 O=108 E=115.193067 excess=-7.193067 z=+1.131104
+  release chosen=0.30 p=0.5186
+S19A wearer alone
+  end delay=0.00 O=249 E=246.821408 excess=+2.178592 z=+0.456243
+  end delay=0.15 O=274 E=264.683139 excess=+9.316861 z=+2.116303
+  end delay=0.30 O=283 E=278.275270 excess=+4.724730 z=+1.215376
+  end chosen=0.15 p=0.0822
+  release delay=0.00 O=70 E=68.293454 excess=+1.706546 z=-1.108334
+  release delay=0.15 O=80 E=82.795741 excess=-2.795741 z=-1.321649
+  release delay=0.30 O=100 E=99.407066 excess=+0.592934 z=-0.491470
+  release chosen=0.15 p=0.4122
+S04 wearer alone
+  end delay=0.00 O=50 E=49.556839 excess=+0.443161 z=+0.683983
+  end delay=0.15 O=53 E=54.709351 excess=-1.709351 z=-0.619604
+  end delay=0.30 O=57 E=58.884750 excess=-1.884750 z=-0.575580
+  end chosen=0.00 p=0.8162
+  release delay=0.00 O=13 E=15.652753 excess=-2.652753 z=-1.412238
+  release delay=0.15 O=16 E=18.920380 excess=-2.920380 z=-2.205777
+  release delay=0.30 O=21 E=21.475931 excess=-0.475931 z=-0.552826
+  release chosen=0.15 p=0.0730
+Pooled HRs; jackknife dates=16
+  end delay=0.00 HR=0.960127 CI=[0.759593, 1.213602]
+    2014–2016 deletions only: CI=[0.775321, 1.188983]
+  end delay=0.15 HR=1.243312 CI=[0.825575, 1.872420]
+    2014–2016 deletions only: CI=[0.981094, 1.575612]
+  end delay=0.30 HR=1.143736 CI=[0.721880, 1.812117]
+    2014–2016 deletions only: CI=[0.848278, 1.542102]
+  release delay=0.00 HR=0.914515 CI=[0.394117, 2.122052]
+    2014–2016 deletions only: CI=[0.403242, 2.074032]
+  release delay=0.15 HR=0.790380 CI=[0.397842, 1.570225]
+    2014–2016 deletions only: CI=[0.402449, 1.552247]
+  release delay=0.30 HR=1.084339 CI=[0.565323, 2.079856]
+    2014–2016 deletions only: CI=[0.569343, 2.065172]
+same_label_1.6s=11 charged_end_z=-1.257353 delay=0.15
+Reading: the coda’s start is enough
+Reported only: clear IPIs, S19A
+pooled
+  end delay=0.00 O=284 E=286.935938 excess=-2.935938 z=-0.480656
+  end delay=0.15 O=312 E=307.964018 excess=+4.035982 z=+1.311725
+  end delay=0.30 O=324 E=324.480439 excess=-0.480439 z=-0.222740
+  end chosen=0.15 p=0.4064
+  release delay=0.00 O=132 E=129.659185 excess=+2.340815 z=+0.584498
+  release delay=0.15 O=147 E=147.399954 excess=-0.399954 z=-0.017882
+  release delay=0.30 O=170 E=168.058141 excess=+1.941859 z=+0.037701
+  release chosen=0.00 p=0.8936
+Reported only: neighbouring blocks joined
+pooled
+  end delay=0.00 O=568 E=571.661776 excess=-3.661776 z=+0.322398
+  end delay=0.15 O=617 E=611.930214 excess=+5.069786 z=+0.660116
+  end delay=0.30 O=644 E=641.954696 excess=+2.045304 z=-0.073314
+  end chosen=0.15 p=0.8380
+  release delay=0.00 O=182 E=183.677182 excess=-1.677182 z=+0.106141
+  release delay=0.15 O=208 E=217.148804 excess=-9.148804 z=-0.912611
+  release delay=0.30 O=262 E=254.476100 excess=+7.523900 z=+1.533315
+  release chosen=0.30 p=0.2972
+Reported only: shuffles by block and click count
+pooled
+  end delay=0.00 O=568 E=569.585596 excess=-1.585596 z=+0.048015
+  end delay=0.15 O=617 E=610.622532 excess=+6.377468 z=+1.305819
+  end delay=0.30 O=644 E=641.040920 excess=+2.959080 z=+0.694357
+  end chosen=0.15 p=0.4192
+  release delay=0.00 O=182 E=185.222608 excess=-3.222608 z=+0.105974
+  release delay=0.15 O=208 E=219.141358 excess=-11.141358 z=-1.748492
+  release delay=0.30 O=262 E=256.844134 excess=+5.155866 z=+0.454452
+  release chosen=0.15 p=0.2136
+```
+
+The largest relative difference between the two programs over the six pooled expected counts is 0.0036%. Before the correction it was 0.1133%.
+
+### How often would each simulated world look this flat?
+
+The seeds are those of the first run, so these are the same simulated data sets. Only the observed z they are compared with moved, from +0.9225 to +1.1224. They were run in slices of 100 seeds without a worker pool; with +0.9225 they give the first table again.
+
+```text
+observed end edge z +1.1224; share of 400 simulated data sets with a z that small or smaller
+  locked to the start, HR 1.9 then 0.73: 0.7250; 5th percentile of z -1.89, median +0.49
+  locked to the end, HR 1.9 then 0.73: 0.0000; 5th percentile of z +2.42, median +3.94
+  the same, the end noticed 0.3 s late: 0.0000; 5th percentile of z +2.17, median +3.57
+  joining locked to the end, no holding back: 0.0250; 5th percentile of z +1.39, median +2.82
+  joining locked to the start, holding back 0.73 to the end: 0.3200; 5th percentile of z -1.19, median +1.52
+```
+
+### The excess as it really is
+
+Expected starts printed by `python3 -I experiments/coda_end_posthoc.py "$D" --profile`. The worlds are fitted again with the corrected column, 400 data sets each with the same seeds, in slices as above. The last row of the first table, rerun this way with the old scorer, comes out the same.
+
+```text
+  wearer listens, 0-0.6 s after a cue coda began: 210 starts against 109.4 expected while it ran, 9 starts against 5.7 expected after it had ended
+  wearer listens, 0.6-1 s after a cue coda began: 71 starts against 39.7 expected while it ran, 21 starts against 12.2 expected after it had ended
+  others listen, 0-0.6 s after a cue coda began: 209 starts against 130.2 expected while it ran, 15 starts against 5.5 expected after it had ended
+  others listen, 0.6-1 s after a cue coda began: 44 starts against 38.7 expected while it ran, 7 starts against 8.1 expected after it had ended
+  both, 0-1 s after a cue coda began: 534 starts against 318.0 expected while it ran, 52 starts against 31.4 expected after it had ended
+observed end edge z +1.1224; share of 400 redrawn data sets per world with more starts
+while the coda runs at p <= 0.05, and share with a z as small as observed or smaller
+  1.9 while it runs: 0.7550 and 0.0200; median z +2.95
+  1.9 while it runs, then 0.73 for 2 s: 0.9625 and 0.0000; median z +4.00
+  every lag as observed, running or not: 0.0050 and 0.7850; median z -0.40
+  the excess of the first second as observed, but only while it runs: 0.3425 and 0.1725; median z +1.99
+  the same, and the shortage as observed for 2 s after its end: 0.5750 and 0.0575; median z +2.51
+```
+
+### What a listener could hear
+
+`python3 -I experiments/coda_end_posthoc.py "$D" --silence`
+
+```text
+  pooled, not over until 0.3 s of silence: z -0.4245, p 0.6810
+  pooled, not over until 0.45 s of silence: z +0.0423, p 0.9620
+  pooled, not over until 0.3 s of silence after three clicks: z +0.2241, p 0.8215
+  wearer listens, not over until 0.3 s of silence: z -0.1539, p 0.8780
+  wearer listens, not over until 0.45 s of silence: z -0.4683, p 0.6190
+  wearer listens, not over until 0.3 s of silence after three clicks: z +0.2703, p 0.7815
+  others listen, not over until 0.3 s of silence: z -0.4915, p 0.6185
+  others listen, not over until 0.45 s of silence: z +0.7628, p 0.4465
+  others listen, not over until 0.3 s of silence after three clicks: z +0.0412, p 0.9710
+```

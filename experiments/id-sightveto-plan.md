@@ -1,0 +1,7 @@
+# What does a day-end photo veto save?
+
+Sightfilter ffcb988c9 lost 47 correct and 42 wrong offers by requiring two surviving names. Sightprior changes the photo date. This test preserves the full #2333 decision and lets same-day presence veto it without requiring a second survivor. No replacement, fallback or query label in selection. No prospective claim.
+
+* Reproduce the pinned sightfilter screen and full chronological unit/type/count gallery, including its positive four-digit convention. Audit placeholder 9999 separately by treating it as unresolved and excluding it from historical lists. Use day-end S1663B nonmale positive IDs and the same exact uniform enumeration of size-matched subsets. Verify subset expectations against k/m for offered names.
+* Use squared-distance ties within 1e-12, unique nearest and strict half nearest-rival distance in the full gallery of at least two. Compare unrestricted, photo veto, photo two-survivor fixed-radius filter and corresponding random controls. Check the equivalence of fixed-radius and veto for every retained set with at least two. Record any numerical tie exceptions.
+* Report named, known, open and unresolved counts, retained singletons and errors, date and unit splits, early and late, equal-date query rates and single date or unit exclusions holding predictions fixed. Compare removal of hits and errors and retained hits versus random by both weightings. Full-day photos and retrospective identity assignments may share evidence.

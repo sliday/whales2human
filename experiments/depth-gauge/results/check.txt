@@ -1,0 +1,3 @@
+1+1+3 going down: 52 pairs, the deeper call is the longer one in 48%; 3 dates with 3 pairs, over half on 1, under on 1, Wilcoxon p nan
+1+1+3 going up: 86 pairs, the deeper call is the longer one in 52%; 6 dates with 3 pairs, over half on 4, under on 1, Wilcoxon p 0.625
+5R1 going down: 149 pairs, the deeper call is the longer one in 51%; 9 dates with 3 pairs, over half on 4, under on 4, Wilcoxon p 0.945

@@ -1,0 +1,49 @@
+overlapping pairs 965 {'two whales with alike intervals': 335, 'usable': 361, 'a whale with fewer than 3 codas heard alone': 269, 'second tag of the same date': 6}
+scored 355 pairs, 23 recordings, 10 dates, starts within 0.15 s 88
+  2014-04-16 sw106a 7 pairs 1 recordings 2 within 0.15 s
+  2014-04-24 sw114b 8 pairs 1 recordings 0 within 0.15 s
+  2015-03-02 sw061b 253 pairs 7 recordings 61 within 0.15 s
+  2015-03-19 sw078a 8 pairs 1 recordings 0 within 0.15 s
+  2015-03-26 sw085a 34 pairs 5 recordings 6 within 0.15 s
+  2015-03-31 sw090a 13 pairs 2 recordings 7 within 0.15 s
+  2015-04-01 sw091b 8 pairs 3 recordings 5 within 0.15 s
+  2015-04-10 sw100b 14 pairs 1 recordings 4 within 0.15 s
+  2016-04-12 sw103a 8 pairs 1 recordings 2 within 0.15 s
+  2016-05-12 sw133a 2 pairs 1 recordings 1 within 0.15 s
+lone codas of these whales: like herself 0.701, like the partner 0.084
+made-up worlds, 400 each
+A. one whale under two labels: share of worlds called clean / false / undecided
+  true 0.00        estimate -0.002 (-0.077 to +0.080)  clean 0.993  false 0.000  undecided 0.007
+  true 0.05        estimate +0.046 (-0.035 to +0.129)  clean 0.938  false 0.000  undecided 0.062
+  true 0.05 uneven estimate +0.047 (-0.041 to +0.183)  clean 0.805  false 0.000  undecided 0.195
+  true 0.10        estimate +0.101 (+0.026 to +0.196)  clean 0.713  false 0.000  undecided 0.287
+  true 0.10 uneven estimate +0.099 (-0.010 to +0.268)  clean 0.490  false 0.000  undecided 0.510
+  true 0.25        estimate +0.243 (+0.147 to +0.347)  clean 0.013  false 0.007  undecided 0.980
+  true 0.25 uneven estimate +0.250 (+0.093 to +0.444)  clean 0.015  false 0.015  undecided 0.970
+  true 0.40        estimate +0.397 (+0.286 to +0.499)  clean 0.000  false 0.598  undecided 0.403
+  true 0.40 uneven estimate +0.398 (+0.208 to +0.602)  clean 0.000  false 0.307  undecided 0.693
+  true 0.50        estimate +0.498 (+0.389 to +0.602)  clean 0.000  false 0.953  undecided 0.048
+  true 0.50 uneven estimate +0.490 (+0.286 to +0.692)  clean 0.000  false 0.693  undecided 0.307
+  true 0.70        estimate +0.701 (+0.589 to +0.820)  clean 0.000  false 1.000  undecided 0.000
+  true 0.70 uneven estimate +0.682 (+0.462 to +0.862)  clean 0.000  false 0.995  undecided 0.005
+B. no false voice, but 30% of overlapping codas give a nonsense reading
+   {'clean': 1.0}
+B2. readings drawn from the 5 lone codas nearest in time
+   true 0.00 {'undecided': 0.0925, 'clean': 0.9075} clicks {'clean': 1.0}
+   true 0.25 {'undecided': 0.9875, 'false': 0.0125} clicks {'clean': 0.9975, 'undecided': 0.0025}
+   true 0.50 {'false': 0.915, 'undecided': 0.085} clicks {'clean': 0.995, 'undecided': 0.005}
+B3. only starts within 0.15 s, cut at .45
+   true 0.00 {'undecided': 0.045, 'clean': 0.955}
+   true 0.20 {'clean': 0.3825, 'undecided': 0.6175}
+   true 0.45 {'clean': 0.0225, 'undecided': 0.97, 'false': 0.0075}
+   true 0.80 {'false': 0.545, 'undecided': 0.455}
+C. clicks filed under the wrong whale
+  true 0.000 estimate +0.0003 (-0.0028 to +0.0044)  clean 0.988  false 0.000  undecided 0.013
+  true 0.005 estimate +0.0040 (-0.0005 to +0.0097)  clean 0.787  false 0.000  undecided 0.212
+  true 0.020 estimate +0.0151 (+0.0086 to +0.0222)  clean 0.007  false 0.028  undecided 0.965
+  true 0.050 estimate +0.0367 (+0.0279 to +0.0462)  clean 0.000  false 0.975  undecided 0.025
+  true 0.100 estimate +0.0715 (+0.0589 to +0.0845)  clean 0.000  false 1.000  undecided 0.000
+D. the copied-rhythm screen: share called a copy
+  echo, marks jitter 0.5 ms: 1.000
+  echo with one click missing: 1.000
+  echo, marks jitter 1 ms: 0.968

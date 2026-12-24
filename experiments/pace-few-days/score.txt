@@ -1,0 +1,35 @@
+first set, 2018-2020: 3372 pairs, 113 station-days, 122 days in 6 seasons of 1 to 45 days. Score +0.485 (+0.360 to +0.596)
+    bell           s that gives this score: 0.50, allowed 0.39 to 0.60
+    long tails     s that gives this score: 0.50, allowed 0.38 to 0.63
+    days in a row  s that gives this score: 0.51, allowed 0.40 to 0.62
+    uneven days    s that gives this score: 0.50, allowed 0.36 to 0.65
+    very uneven    s that gives this score: 0.51, allowed 0.31 to 0.70
+    ALLOWED BY ANY KIND THAT COUNTS: 0.31 to 0.70
+test 1, Blake Escarpment: 1693 pairs, 31 station-days, 31 days in 2 seasons of 14 to 17 days. Score +0.244 (-0.186 to +0.602)
+    bell           s that gives this score: 0.26, allowed 0.06 to 0.48   does not count, its ranges are too narrow
+    long tails     s that gives this score: 0.27, allowed 0.05 to 0.55   does not count, its ranges are too narrow
+    days in a row  s that gives this score: 0.28, allowed 0.05 to 0.52   does not count, its ranges are too narrow
+    uneven days    s that gives this score: 0.27, allowed 0.00 to 0.57   does not count, its ranges are too narrow
+    very uneven    s that gives this score: 0.27, allowed 0.00 to 0.67   does not count, its ranges are too narrow
+    ALLOWED BY ANY KIND THAT COUNTS: no kind describes these days, no range
+test 2, Hatteras and Jacksonville: 54 pairs, 15 station-days, 15 days in 3 seasons of 2 to 9 days. Score +0.630 (+0.213 to +0.884)
+    bell           s that gives this score: 0.69, allowed 0.40 to 0.88
+    long tails     s that gives this score: 0.70, allowed 0.35 to 0.91
+    days in a row  s that gives this score: 0.72, allowed 0.41 to 0.90
+    uneven days    s that gives this score: 0.69, allowed 0.28 to 0.91
+    very uneven    s that gives this score: 0.69, allowed 0.13 to 0.94
+    ALLOWED BY ANY KIND THAT COUNTS: 0.13 to 0.94
+test 3, Savannah and Wilmington: 160 pairs, 30 station-days, 30 days in 6 seasons of 2 to 14 days. Score +0.594 (+0.367 to +0.766)
+    bell           s that gives this score: 0.66, allowed 0.43 to 0.81
+    long tails     s that gives this score: 0.66, allowed 0.39 to 0.84
+    days in a row  s that gives this score: 0.66, allowed 0.45 to 0.83
+    uneven days    s that gives this score: 0.66, allowed 0.37 to 0.85
+    very uneven    s that gives this score: 0.65, allowed 0.25 to 0.89
+    ALLOWED BY ANY KIND THAT COUNTS: 0.25 to 0.89
+the three tests together: 1907 pairs, 76 station-days, 76 days in 11 seasons of 2 to 17 days. Score +0.490 (+0.288 to +0.655)
+    bell           s that gives this score: 0.54, allowed 0.41 to 0.67   does not count, its ranges are too narrow
+    long tails     s that gives this score: 0.54, allowed 0.37 to 0.70
+    days in a row  s that gives this score: 0.56, allowed 0.41 to 0.69   does not count, its ranges are too narrow
+    uneven days    s that gives this score: 0.54, allowed 0.35 to 0.71
+    very uneven    s that gives this score: 0.54, allowed 0.26 to 0.76
+    ALLOWED BY ANY KIND THAT COUNTS: 0.26 to 0.76

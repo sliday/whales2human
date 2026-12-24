@@ -1,0 +1,4 @@
+Gulf of Mexico, new hours: 1010 whales on 99 days, 199 with nobody else at the same time on 91 days, others within half an hour [ 0.  9. 26.]
+Northeast Channel: 4992 whales on 437 days, others in the recording [((0), 2499), ((1), 1584), ((2), 651), ((3), 196), ((4), 50), ((5), 12)]
+Inside the Gulf of Maine: 1885 whales on 280 days, others in the recording [((0), 1150), ((1), 494), ((2), 168), ((3), 68), ((4), 5)]
+Off Virginia to Florida: 8459 whales on 714 days, others in the recording [((0), 2442), ((1), 1808), ((2), 1332), ((3), 928), ((4), 745), ((5), 402), ((6), 287), ((7), 515)]

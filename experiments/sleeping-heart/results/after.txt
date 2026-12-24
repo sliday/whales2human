@@ -1,0 +1,20 @@
+windows of 240 s: share with a beat (p < .01) and, of these, share within 10% of the rate asleep
+   sw15_078a: asleep 11.1 a minute | asleep 100%, 90% (n 10) | awake above 30 m 44%, 11% (n 64) | awake below 200 m 51%, 26% (n 93) | compass while asleep 0%, 0% (n 10)
+   sw14_114a: asleep 14.7 a minute | asleep 67%, 100% (n 3) | awake above 30 m 23%, 27% (n 97) | awake below 200 m 65%, 22% (n 62) | compass while asleep 0%, 0% (n 3)
+   sw15_078b: asleep 10.9 a minute | asleep 67%, 100% (n 9) | awake above 30 m 59%, 18% (n 29) | awake below 200 m 58%, 28% (n 31) | compass while asleep 0%, 0% (n 9)
+   sw15_085a: asleep 13.3 a minute | asleep 100%, 100% (n 7) | awake above 30 m 56%, 31% (n 70) | awake below 200 m 49%, 30% (n 61) | compass while asleep 0%, 0% (n 7)
+   sw15_090a: asleep 14.4 a minute | asleep 100%, 94% (n 16) | awake above 30 m 47%, 25% (n 51) | awake below 200 m 53%, 18% (n 83) | compass while asleep 6%, 0% (n 16)
+   sw15_090b: asleep 11.6 a minute | asleep 60%, 67% (n 15) | awake above 30 m 38%, 20% (n 39) | awake below 200 m 74%, 33% (n 74) | compass while asleep 7%, 0% (n 15)
+   sw15_100a: asleep 15.7 a minute | asleep 100%, 92% (n 25) | awake above 30 m 88%, 7% (n 17) | awake below 200 m 52%, 19% (n 31) | compass while asleep 0%, 0% (n 25)
+   sw15_100b: asleep 13.2 a minute | asleep 64%, 100% (n 14) | awake above 30 m 49%, 24% (n 43) | awake below 200 m 72%, 14% (n 79) | compass while asleep 0%, 0% (n 14)
+rate through a rest in five steps, against the usual of the tag: [1.013 1.029 1.024 1.    0.991] standard error [0.023 0.021 0.017 0.01  0.009]
+            rate   ipi     name
+sw15_078a  11.06  3.27     FORK
+sw14_114a  14.66  3.21     SOPH
+sw15_078b  10.88  3.89  NALGENE
+sw15_085a  13.30  3.32     FORK
+sw15_090a  14.37  3.44   PINCHY
+sw15_090b  11.59  3.32     FORK
+sw15_100a  15.66  3.15    LAIUS
+sw15_100b  13.18  3.24     SOPH
+rate against the pulse interval (size), 5 whales: rank correlation -0.70, p 0.19

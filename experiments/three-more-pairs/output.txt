@@ -1,0 +1,14 @@
+  PLANNED begun 3 to 15 min apart               5 cases   -2.6 min  chance  +0.1  effect  -2.6  p 0.0378
+  -> repeated
+each case, minutes against the whale's own other hunts: 14_106a -2.6, 14_106a -4.6, 14_114b -1.2, 15_100a -0.8, 15_100a -3.6
+checks, no decision
+  not ending within 2 min of the companion      5 cases   -2.6 min  chance  +0.1  effect  -2.7  p 0.0325
+  any start                                    11 cases   -0.9 min  chance  -0.0  effect  -0.8  p 0.1065
+  15 to 60 min apart                            6 cases   +0.6 min  chance  -0.1  effect  +0.7  p 0.7400
+  counted from 10 min before the silence        7 cases   -2.5 min  chance  +0.1  effect  -2.5  p 0.0370
+  listener began later                          4 cases   -2.1 min  chance  +0.0  effect  -2.1  p 0.1255
+  listener began earlier                        1 cases   -4.6 min  chance  -0.2  effect  -4.4  p 0.2085
+  hunts dealt without the rest                  5 cases   -2.6 min  chance  +0.0  effect  -2.6  p 0.0360
+  without sw14_106                              3 cases   -1.9 min  chance  +0.1  effect  -2.0  p 0.1595
+  without sw14_114                              4 cases   -2.9 min  chance  -0.0  effect  -2.9  p 0.0305
+  without sw15_100                              3 cases   -2.8 min  chance  +0.1  effect  -2.9  p 0.1020

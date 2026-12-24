@@ -1,0 +1,110 @@
+BY OWNER, both samples: tests, promised, passed
+  Danikanik            10   7.3   5
+  boris-timofeenko      9   7.0   3
+  abarsegov             8   6.3   3
+  yesetsissenov         5   4.4   1
+  ponikarovskii         5   4.4   1
+  kateryna-che          4   3.1   0
+  AndreyBobrov          2   1.1   1
+  whiterabbit74         2   1.2   0
+  Sindoatan             1   0.8   0
+  HiGal                 1   0.4   0
+  svetamorag            1   0.6   0
+
+BY PROMISE, both samples
+  0 to 0.5                          5 tests,  1.2 promised,  0 passed, chance of so few if independent 0.24; cut 0.00 (0.00 to 1.00)
+  0.5 to 0.8                       15 tests,  9.3 promised,  4 passed, chance of so few if independent 0.00473; cut 0.51 (0.16 to 0.90)
+  0.8 to 1                         28 tests, 26.1 promised, 10 passed, chance of so few if independent 1.92e-17; cut 0.34 (0.22 to 0.47)
+
+OTHER READINGS OF DOUBTFUL ROWS
+  as scored, main                  32 tests, 25.4 promised, 10 passed, chance of so few if independent 5.52e-13; cut 0.37 (0.23 to 0.52)
+  as scored, open                  16 tests, 11.3 promised,  4 passed, chance of so few if independent 3.94e-06; cut 0.35 (0.14 to 0.61)
+  as scored, both                  48 tests, 36.6 promised, 14 passed, chance of so few if independent 5.65e-18; cut 0.36 (0.25 to 0.49)
+  all of them towards a pass, main 32 tests, 25.4 promised, 12 passed, chance of so few if independent 2.92e-10; cut 0.43 (0.29 to 0.59)
+  all of them towards a pass, open 17 tests, 12.3 promised,  5 passed, chance of so few if independent 4.34e-06; cut 0.38 (0.18 to 0.64)
+  all of them towards a pass, both 49 tests, 37.6 promised, 17 passed, chance of so few if independent 3.75e-15; cut 0.41 (0.30 to 0.54)
+  all of them against, main        33 tests, 25.6 promised,  8 passed, chance of so few if independent 3.18e-16; cut 0.31 (0.18 to 0.46)
+  all of them against, open        18 tests, 12.9 promised,  3 passed, chance of so few if independent 4.32e-09; cut 0.26 (0.04 to 0.50)
+  all of them against, both        51 tests, 38.5 promised, 11 passed, chance of so few if independent 3.68e-24; cut 0.29 (0.18 to 0.42)
+
+ROWS THAT THE REVIEWS QUESTIONED
+  main, M12 by its printed output  32 tests, 25.4 promised, 10 passed, chance of so few if independent 4.08e-13; cut 0.37 (0.23 to 0.52)
+  main, M22 for the cases it got   32 tests, 25.0 promised, 10 passed, chance of so few if independent 1.37e-12; cut 0.37 (0.23 to 0.53)
+  main, without M27                31 tests, 24.4 promised, 10 passed, chance of so few if independent 1.18e-11; cut 0.39 (0.24 to 0.55)
+  main, all three                  31 tests, 24.0 promised, 10 passed, chance of so few if independent 2.23e-11; cut 0.40 (0.25 to 0.56)
+  open, without P10                15 tests, 10.5 promised,  4 passed, chance of so few if independent 1.64e-05; cut 0.40 (0.17 to 0.67)
+  both, without P10                47 tests, 35.9 promised, 14 passed, chance of so few if independent 2.31e-17; cut 0.38 (0.26 to 0.50)
+  both, without P10, all three     46 tests, 34.5 promised, 14 passed, chance of so few if independent 9.31e-16; cut 0.40 (0.28 to 0.53)
+  open, without P08                15 tests, 10.3 promised,  3 passed, chance of so few if independent 1.85e-06; cut 0.29 (0.06 to 0.59)
+  both, without P08                47 tests, 35.7 promised, 13 passed, chance of so few if independent 2.65e-18; cut 0.35 (0.23 to 0.48)
+
+WHAT I KNEW BEFOREHAND, column known
+  outcome not known, main          19 tests, 14.4 promised,  4 passed, chance of so few if independent 1.98e-10; cut 0.26 (0.08 to 0.47)
+  outcome not known, open          11 tests,  7.9 promised,  2 passed, chance of so few if independent 1.66e-06; cut 0.25 (0.00 to 0.52)
+  outcome not known, both          30 tests, 22.3 promised,  6 passed, chance of so few if independent 8.29e-16; cut 0.25 (0.12 to 0.41)
+  known or hinted at, main         13 tests, 10.9 promised,  6 passed, chance of so few if independent 0.000366; cut 0.49 (0.28 to 0.74)
+  known or hinted at, open          5 tests,  3.4 promised,  2 passed, chance of so few if independent 0.165; cut 0.65 (0.12 to 1.00)
+  known or hinted at, both         18 tests, 14.3 promised,  8 passed, chance of so few if independent 0.000142; cut 0.53 (0.33 to 0.75)
+
+WHERE THE SIZE WAS SEEN AND WHERE IT WAS TESTED, places.csv
+  elsewhere, main                  16 tests, 13.1 promised,  3 passed, chance of so few if independent 1.08e-11; cut 0.23 (0.03 to 0.41)
+  elsewhere, open                   7 tests,  5.1 promised,  0 passed, chance of so few if independent 8.32e-09; cut 0.00 (0.00 to 0.35)
+  elsewhere, both                  23 tests, 18.2 promised,  3 passed, chance of so few if independent 5.85e-19; cut 0.18 (0.00 to 0.32)
+  some new places, main             5 tests,  3.6 promised,  2 passed, chance of so few if independent 0.0724; cut 0.59 (0.09 to 1.00)
+  some new places, open             2 tests,  1.5 promised,  1 passed, chance of so few if independent 0.52; cut 0.57 (0.00 to 1.00)
+  some new places, both             7 tests,  5.1 promised,  3 passed, chance of so few if independent 0.0463; cut 0.59 (0.23 to 1.00)
+  same place, main                 11 tests,  8.6 promised,  5 passed, chance of so few if independent 0.00552; cut 0.53 (0.25 to 0.87)
+  same place, open                  7 tests,  4.7 promised,  3 passed, chance of so few if independent 0.136; cut 0.67 (0.23 to 1.00)
+  same place, both                 18 tests, 13.4 promised,  8 passed, chance of so few if independent 0.00193; cut 0.58 (0.35 to 0.86)
+  elsewhere, not known             16 tests, 12.1 promised,  1 passed, chance of so few if independent 2.67e-15; cut 0.08 (0.00 to 0.28)
+  some new places, not known        5 tests,  3.6 promised,  2 passed, chance of so few if independent 0.0837; cut 0.57 (0.11 to 1.00)
+  same place, not known             9 tests,  6.6 promised,  3 passed, chance of so few if independent 0.00275; cut 0.43 (0.12 to 0.81)
+  elsewhere, about another whale   13 tests,  9.6 promised,  0 passed, chance of so few if independent 2.02e-15; cut 0.00 (0.00 to 0.26)
+  elsewhere, about the whale itself 10 tests,  8.6 promised,  3 passed, chance of so few if independent 6.64e-06; cut 0.31 (0.10 to 0.58)
+  the nine of the review            9 tests,  7.6 promised,  2 passed, chance of so few if independent 3.09e-07; cut 0.24 (0.02 to 0.48)
+  all but these nine               39 tests, 29.0 promised, 12 passed, chance of so few if independent 1.45e-12; cut 0.40 (0.26 to 0.55)
+
+WITH THE PLANS FOUND LATE
+  these alone                       7 tests,  4.0 promised,  3 passed, chance of so few if independent 0.35; cut 0.78 (0.25 to 1.00)
+  main                             38 tests, 29.1 promised, 13 passed, chance of so few if independent 1.85e-11; cut 0.42 (0.28 to 0.57)
+  both                             55 tests, 40.6 promised, 17 passed, chance of so few if independent 1.86e-16; cut 0.40 (0.28 to 0.52)
+  both, M41 as its planned run     55 tests, 40.6 promised, 18 passed, chance of so few if independent 3.38e-15; cut 0.42 (0.30 to 0.54)
+  both, without P10                54 tests, 39.8 promised, 17 passed, chance of so few if independent 7.22e-16; cut 0.41 (0.30 to 0.54)
+  without M22, M42 and P10         52 tests, 38.5 promised, 17 passed, chance of so few if independent 6.18e-15; cut 0.42 (0.30 to 0.55)
+
+WHAT THE PROMISE COVERS, both samples
+  the limit on p alone             37 tests, 27.5 promised, 12 passed, chance of so few if independent 2.42e-11; cut 0.39 (0.25 to 0.55)
+  the whole rule                   11 tests,  9.2 promised,  2 passed, chance of so few if independent 2.19e-08; cut 0.28 (0.00 to 0.53)
+
+RANGE OF THE CUT WHEN TESTS ARE NOT TAKEN AS INDEPENDENT
+  main: owners drawn anew 0.23 to 0.52, plans drawn anew 0.20 to 0.54
+  open: owners drawn anew 0.00 to 0.50, plans drawn anew 0.10 to 0.67
+  both: owners drawn anew 0.23 to 0.47, plans drawn anew 0.23 to 0.51
+  both, without P10: owners drawn anew 0.23 to 0.48, plans drawn anew 0.24 to 0.52
+  main, outcome not known: owners drawn anew 0.14 to 0.49, plans drawn anew 0.06 to 0.48
+  both, outcome not known: owners drawn anew 0.16 to 0.37, plans drawn anew 0.10 to 0.43
+  both, tested elsewhere: owners drawn anew 0.00 to 0.28, plans drawn anew 0.00 to 0.35
+  both, same place: owners drawn anew 0.29 to 0.82, plans drawn anew 0.32 to 0.86
+
+WHICH FORECAST IS NEAREST ON THE OPEN PULL REQUESTS, mean squared error (Brier)
+  all 16: promised 0.406, at half 0.259, frozen cut 0.242, same for all 0.191
+  without P10: promised 0.393, at half 0.236, frozen cut 0.217, same for all 0.198
+
+NO PROMISE TAKEN ABOVE .9
+  main: 24.4 promised, 10 passed, chance of so few if independent 2.0e-09
+  open: 10.9 promised, 4 passed, chance of so few if independent 9.4e-05
+
+SIZES THAT CAME BACK, 46 tests, as parts of the size seen
+  mean 0.39 (0.25 to 0.52), true parts spread by 0.32 (0.20 to 0.48); one part for all is worse by 7.9 in log likelihood
+  the 15 sharpest, promise .95 or more: -0.17 -0.04 0.02 0.12 0.14 0.14 0.21 0.34* 0.36 0.56* 0.61* 0.86 0.89* 0.97* 1.07* (* passed)
+  passed: 14, median 0.88
+  no pass: 32, median 0.14
+
+WHAT A PROMISE FOR THE SIZE SEEN IS WORTH, limit .025 one-sided
+  promise   at half   at a third   at a quarter | half or more still there: before, after a miss, after a pass
+     50%       16%         10%            7%      |      37%      31%      71%
+     80%       29%         15%           10%      |      37%      25%      73%
+     90%       37%         19%           13%      |      37%      21%      73%
+     95%       44%         22%           14%      |      37%      18%      72%
+     99%       57%         30%           19%      |      37%      12%      70%
+  more data for 80% at half the size: x4, at a third: x9

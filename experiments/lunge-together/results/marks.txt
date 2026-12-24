@@ -1,0 +1,7 @@
+Bm190916-TDR14: 1973 calls, 42 possible calls, 29 interesting. The file says: Lunge Confidence: 3 - High, 2 - Likely, 1 - Maybe; Audit Code: 1 - Interesting, 2 - Call, 3 - Possible Call
+Bm190916-TDR15: 0 calls, 0 possible calls, 0 interesting. The file says: Lunge Confidence: 3 - High, 2 - Likely, 1 - Maybe; Audit Code: 1 - Interesting, 2 - Call, 3 - Possible Call
+Bm160716-A20: the file has no field for marks of sound
+Bm160717-A21: the file has no field for marks of sound
+Bm200916-TDR15: 0 calls, 3 possible calls, 5 interesting. The file says: Lunge Confidence: 3 - High, 2 - Likely, 1 - Maybe; Audit Code: 1 - Interesting, 2 - Call, 3 - Possible Call
+Bm200916-TDR18: 2361 calls, 46 possible calls, 19 interesting. The file says: Lunge Confidence: 3 - High, 2 - Likely, 1 - Maybe; Audit Code: 1 - Interesting, 2 - Call, 3 - Possible Call
+Bm190916-TDR14, both companions tagged from 2019-09-16 16:00:00 to 2019-09-19 15:06:24, tag time: 43 of 1973 calls, the first at 2019-09-17 00:12:14, the last at 2019-09-19 03:00:10

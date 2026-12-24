@@ -1,0 +1,2 @@
+2 tags, 106 pairs: slope of the turning on the speed -0.48 (error 0.37 over tags); the faster train turns more in 42%
+   16_126a -0.10 (48), 17_191a -0.85 (58)

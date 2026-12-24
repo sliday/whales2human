@@ -1,0 +1,17 @@
+#791   smoother minus descending, 10 dates: +3.45 points. 2016-04-12: +46.3. Mean of the others: -1.32
+#1802  all clips        5560/5561: 67 of 95 known clips named rightly, 71%, goal 25%
+#1802  all clips        5560/5703: 24 of 90 known clips named rightly, 27%, goal 25%
+#1802  all clips        5560/5727: 37 of 76 known clips named rightly, 49%, goal 25%
+#1802  all clips        5561/5703: 17 of 61 known clips named rightly, 28%, goal 25%
+#1802  all clips        5561/5727: 21 of 47 known clips named rightly, 45%, goal 25%
+#1802  all clips        5703/5727: 42 of 42 known clips named rightly, 100%, goal 25%
+#1802  without overlaps 5560/5561: 31 of 46 known clips named rightly, 67%, goal 25%
+#1802  without overlaps 5560/5703: 18 of 57 known clips named rightly, 32%, goal 25%
+#1802  without overlaps 5560/5727: 13 of 41 known clips named rightly, 32%, goal 25%
+#1802  without overlaps 5561/5703: 9 of 41 known clips named rightly, 22%, goal 25%
+#1802  without overlaps 5561/5727: 11 of 25 known clips named rightly, 44%, goal 25%
+#1802  without overlaps 5703/5727: 36 of 36 known clips named rightly, 100%, goal 25%
+#1244  calls of fewer than 41 clicks with a value in ICI40 (row, tag, clicks, seconds): [(3608, 'sw119b', '5', '6.95')]
+       calls of 42 clicks or more (row, tag, clicks): [(396, 'sw061b', '54')]
+#1479  Pacific days scored: 196, calls without a type on them: 766
+#1244  flags of the calls counted as disputed: {'': 1, '1': 109} blank flags in the file: [('396', 'sw061b')]

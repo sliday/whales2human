@@ -1,0 +1,30 @@
+judged.csv: 833 tracks, 483 of them with few quick clicks; 2023, 2024, basin2023, georges2022, georges2023, georges2024, jordan2023, wilkinson2024
+time
+  all                read as one 231, neither 18, as two 9: 3.9% (1.6% to 6.6%) on 144 dates
+  entrance           read as one 127, neither 11, as two 7: 5.5% (1.7% to 10.3%) on 92 dates
+    2023             read as one 76, neither 7, as two 4: 5.3% (1.2% to 11.6%) on 54 dates
+    2024 to 2025     read as one 51, neither 4, as two 3: 5.9% (0.0% to 14.3%) on 38 dates
+  inside the Gulf    read as one 104, neither 7, as two 2: 1.9% (0.0% to 4.1%) on 52 dates
+  minutes between the middles of the parts: median 3.3, largest 6.2
+  under 3 minutes    read as one 76, neither 8, as two 4: 5.3% (1.2% to 11.3%) on 71 dates
+  3 to 4             read as one 82, neither 5, as two 2: 2.4% (0.0% to 6.1%) on 66 dates
+  4 or more          read as one 73, neither 5, as two 3: 4.1% (0.0% to 9.7%) on 63 dates
+  quick clicks let in read as one 333, neither 53, as two 27: 8.1% (5.3% to 11.6%) on 182 dates
+loudness
+  all                read as one 242, neither 11, as two 2: 0.8% (0.0% to 2.2%) on 140 dates
+  entrance           read as one 136, neither 9, as two 1: 0.7% (0.0% to 2.5%) on 88 dates
+    2023             read as one 80, neither 6, as two 0: 0.0% (0.0% to 0.0%) on 46 dates
+    2024 to 2025     read as one 56, neither 3, as two 1: 1.8% (0.0% to 6.2%) on 42 dates
+  inside the Gulf    read as one 106, neither 2, as two 1: 0.9% (0.0% to 3.5%) on 52 dates
+mixed
+  all                read as one 430, neither 0, as two 0: 0.0% (0.0% to 0.0%) on 197 dates
+  entrance           read as one 257, neither 0, as two 0: 0.0% (0.0% to 0.0%) on 122 dates
+    2023             read as one 153, neither 0, as two 0: 0.0% (0.0% to 0.0%) on 72 dates
+    2024 to 2025     read as one 104, neither 0, as two 0: 0.0% (0.0% to 0.0%) on 50 dates
+  inside the Gulf    read as one 173, neither 0, as two 0: 0.0% (0.0% to 0.0%) on 75 dates
+whole tracks of two recordings 12 to 27 minutes apart, both with no other whale within 25 degrees
+  all but 2022             under 3 degrees: one 85, neither 12, two 16; 3 to 6 degrees: one 40, neither 10, two 5; 6 to 12 degrees: one 32, neither 10, two 16; 12 to 25 degrees: one 17, neither 7, two 24; over 25 degrees: one 15, neither 48, two 124
+  entrance, 2023 to 2025   under 3 degrees: one 46, neither 9, two 10; 3 to 6 degrees: one 19, neither 7, two 3; 6 to 12 degrees: one 15, neither 6, two 12; 12 to 25 degrees: one 1, neither 3, two 16; over 25 degrees: one 5, neither 28, two 61
+    2023                   under 3 degrees: one 30, neither 3, two 6; 3 to 6 degrees: one 11, neither 4, two 3; 6 to 12 degrees: one 8, neither 3, two 8; 12 to 25 degrees: one 1, neither 2, two 10; over 25 degrees: one 2, neither 16, two 35
+    2024 to 2025           under 3 degrees: one 16, neither 6, two 4; 3 to 6 degrees: one 8, neither 3, two 0; 6 to 12 degrees: one 7, neither 3, two 4; 12 to 25 degrees: one 0, neither 1, two 6; over 25 degrees: one 3, neither 12, two 26
+  entrance, 2022           under 3 degrees: one 21, neither 6, two 3; 3 to 6 degrees: one 21, neither 3, two 2; 6 to 12 degrees: one 9, neither 4, two 4; 12 to 25 degrees: one 9, neither 4, two 16; over 25 degrees: one 16, neither 34, two 53

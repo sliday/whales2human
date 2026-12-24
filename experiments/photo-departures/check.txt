@@ -1,0 +1,33 @@
+            events  joint  two_times
+day                                 
+2014-04-16       2      0          0
+2014-04-24       6      2          0
+2014-04-29       5      4          0
+2015-03-02       9      3          5
+2015-03-19      15      8         11
+2015-03-26       9      3          7
+2015-03-31      15      3          0
+2015-04-01       1      0          0
+2015-04-07       2      0          0
+2015-04-10       7      4          0
+2016-05-12       4      3          0
+2016-05-13       4      0          0
+events 79, new 49, of these with one time 31
+
+new events, 5 min against earlier moments, leaving x1 as often: found in 0.09
+new events, 5 min against earlier moments, leaving x0.5 as often: found in 0.32
+new events, 5 min against earlier moments, leaving x0.28 as often: found in 0.51
+
+Made-up calls in bouts, no effect. Found by mistake (5% is right): turned in a ring, against earlier moments
+last 1 of 15 min,  20 departures: 0.047  0.046
+last 1 of 15 min,  50 departures: 0.061  0.057
+last 1 of 15 min, 100 departures: 0.070  0.053
+last 1 of 15 min, 200 departures: 0.090  0.063
+last 5 of 15 min,  20 departures: 0.097  0.075
+last 5 of 15 min,  50 departures: 0.149  0.090
+last 5 of 15 min, 100 departures: 0.267  0.097
+last 5 of 15 min, 200 departures: 0.397  0.088
+
+new events, 5 min against earlier moments, leaving x0.115 as often: found in 0.69
+new events, 5 min against earlier moments, leaving x0.017 as often: found in 0.84
+new events, 5 min against earlier moments, leaving x0.457 as often: found in 0.35

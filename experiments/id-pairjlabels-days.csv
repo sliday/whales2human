@@ -1,0 +1,6 @@
+day,id,tag,rec,photo,other_photo,tags_on_day,calls,agree,timing,complementary,double,unlinked,disputed,near,same_tag,other_tag,other_named,early_near,early_equal,consistent
+2014-04-24,5987,sw114b,4,1,1,2,19,19,0,0,0,19,0,0,0,0,0,0,0,19
+2015-04-10,5979,sw100b,3,1,2,2,37,37,0,0,0,37,0,0,0,0,0,1,0,37
+2015-04-10,5981,sw100a,4,1,1,2,25,25,0,0,0,25,0,0,0,0,0,0,0,25
+2016-05-12,5987,sw133a,2,1,1,2,9,9,0,0,0,1,0,8,0,8,0,0,0,9
+2016-05-13,5981,sw134a,2,1,1,1,14,14,0,0,0,14,0,0,0,0,0,0,0,14

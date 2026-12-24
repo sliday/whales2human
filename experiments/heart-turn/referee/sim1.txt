@@ -1,0 +1,16 @@
+078a 4039 real score 0.85
+078a 5667 real score 0.75
+078a 7292 real score 0.85
+085a 5839 real score 1.11
+085a 7282 real score 1.29
+085a 15190 real score 1.09
+085a 16251 real score 0.75
+090a 13494 real score 0.87
+090a 15104 real score 0.58
+090a 16542 real score 0.73
+090a 18086 real score 0.79
+090a 19728 real score 0.74
+0 3 score 0.72 err by block median [-0.05  0.04 -0.14  0.  ] sd [0.15 0.25 0.16 0.14] step err med/sd [-0.08  0.29]
+0 4.5 score 1.02 err by block median [-0.01  0.04 -0.04 -0.03] sd [0.13 0.16 0.1  0.11] step err med/sd [-0.1   0.19]
+0.1 3 score 0.67 err by block median [-0.01 -0.03  0.01 -0.  ] sd [0.16 0.56 0.15 0.14] step err med/sd [-0.02  0.61]
+0.1 4.5 score 0.94 err by block median [-0.1  -0.01 -0.04 -0.11] sd [0.17 0.24 0.15 0.11] step err med/sd [-0.04  0.31]

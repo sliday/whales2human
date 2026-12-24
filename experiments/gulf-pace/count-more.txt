@@ -1,0 +1,8 @@
+new hours
+1010 whales on 99 days. At once: 1598 pairs, 662 whales, 30 days, the heaviest 20180711 has 12% of the weight
+steps of 5 minutes: 393, 211 whales, 15 days
+15 minutes ahead: 527 moments, 149 whales, 19 days
+new days
+1010 whales on 99 days. At once: 109 pairs, 99 whales, 12 days, the heaviest 20180726 has 19% of the weight
+steps of 5 minutes: 9, 10 whales, 3 days
+15 minutes ahead: 12 moments, 8 whales, 5 days

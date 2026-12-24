@@ -1,0 +1,4 @@
+all seas: link +0.0297, p 0.5540, days 167, blocks 64
+Pacific: link -0.0052, p 0.9315, days 106, blocks 37
+Caribbean and Greece: link +0.1710, p 0.0640, days 61, blocks 27
+one click apart: link +0.3583, p 0.0005, days 174, blocks 64

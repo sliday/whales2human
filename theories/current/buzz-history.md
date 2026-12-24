@@ -133,3 +133,5 @@ on 11 September 2002. Three tags overlapped for more than 11 hours
 in one encounter. The published summaries leave clock drift, stroke
 counts and coverage of buzz starts unresolved. No new forecasts were
 scored. The original result remains inconclusive.
+
+[T01 · Earlier feeding clicks](../failed/buzz-advance.md) · The five-point adjustment raised error on three of four pairs. See the [replay](../failed/buzz-advance.md#replay).

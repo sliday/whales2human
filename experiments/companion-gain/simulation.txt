@@ -1,0 +1,11 @@
+200 made-up seas of each kind, 99 moved copies, 1,000 redraws of the dates
+made-up sea                 help seen  HELPS LITTLE TOO SMALL UNDEC.   gain % (middle 90%)      half range  wrong fewer/100  own wrong/100  cases
+no link, cycles dealt            1.5%     0%     2%       98%     0%    +0.1 ( -0.5 to  +0.7)      0.8       +0.01          16.4        1189
+no link, order kept              0.0%     0%     0%      100%     0%    -0.0 ( -0.6 to  +0.6)      0.9       -0.02          15.9        1191
+no link, shared rests            4.5%     0%     2%       86%    11%    +1.1 ( -0.2 to  +3.0)      2.1       -0.19          18.9        1114
+no link, shared long dives       1.5%     0%     2%       98%     0%    +0.2 ( -0.4 to  +1.0)      1.0       +0.05          16.7        1219
+answers 1 in 4                  73.0%     0%    59%       24%    16%    +2.2 ( +1.0 to  +3.6)      1.7       +0.76          22.4        1528
+answers 1 in 3                  91.0%     5%    38%        6%    51%    +3.2 ( +1.6 to  +5.0)      2.0       +1.16          23.0        1595
+answers 1 in 2                  99.0%    44%     5%        0%    51%    +4.8 ( +3.0 to  +6.5)      2.4       +2.18          23.9        1697
+in step 1 in 2                  35.5%     1%    13%       51%    35%    +2.2 ( +0.6 to  +4.1)      2.5       +0.57          21.8        1203
+in step always                 100.0%   100%     0%        0%     0%   +23.2 (+18.5 to +27.6)      7.8       +6.16          27.9        1235

@@ -1,0 +1,11 @@
+1396 wearer codas with depth, 22 tags; without depth {}; credited twice 102
+1001 targets with two earlier own codas in the file, 14 whales, 11 days: sw061 375, sw078 79, sw085 153, sw090 125, sw091 70, sw100 62, sw103 25, sw106 43, sw114 19, sw119 30, sw133 20
+phase of targets: {'up+': 72, 'down-': 77, 'down+': 176, 'shallow+': 545, 'up-': 35, 'deep-': 53, 'deep+': 31, 'shallow-': 12} ; phase differs from the last coda in 39
+10 kinds
+without phase: last coda only 1.307 bits, with older codas 1.232; gain +0.0749 [+0.0267, +0.1231], 9/11 days; chosen weight of older codas [0.3, 0.3, 0.3, 0.3, 0.3, 1, 1, 0.3, 0.3, 0.3, 0.3]
+with phase: last coda only 1.227 bits, with older codas 1.161; gain +0.0658 [+0.0169, +0.1146], 10/11 days; chosen weight of older codas [0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3, 0.3]
+by day: sw061 +0.088 +0.094, sw078 -0.023 -0.083, sw085 +0.031 +0.022, sw090 +0.089 +0.081, sw091 +0.075 +0.014, sw100 -0.059 +0.020, sw103 +0.121 +0.153, sw106 +0.059 +0.118, sw114 +0.125 +0.104, sw119 +0.124 +0.034, sw133 +0.194 +0.167
+leaving out each day, gain with phase: +0.063 +0.081 +0.070 +0.064 +0.071 +0.070 +0.057 +0.061 +0.062 +0.069 +0.056
+VERDICT: NOT ABSORBED
+without the largest day, sw061: gain without phase +0.0736 [+0.0196, +0.1276], with phase +0.0630 [+0.0086, +0.1173] NOT ABSORBED
+phase lowers the gain by +0.0091; phase from elsewhere on the tag -0.0186, p 0.005 of 200

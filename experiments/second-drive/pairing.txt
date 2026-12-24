@@ -1,0 +1,11 @@
+external drive keys 76..83; rows 78..81. Support out of 16.
+identical drive cuts at listed keys 1 1 1 1
+C 78 0 0 0 0 16 0 0 0 shift True multiple>=12 False
+C 79 0 0 0 0 0 16 0 0 shift True multiple>=12 False
+C 80 0 0 0 0 0 0 0 0 shift False multiple>=12 False
+C 81 0 0 0 0 0 0 0 0 shift False multiple>=12 False
+B 78 0 0 0 0 16 0 0 0 shift True multiple>=12 False
+B 79 0 0 0 0 0 16 0 0 shift True multiple>=12 False
+B 80 0 0 0 0 0 0 0 0 shift False multiple>=12 False
+B 81 0 0 0 0 0 0 0 0 shift False multiple>=12 False
+full shift False

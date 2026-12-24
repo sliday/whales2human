@@ -1,0 +1,13 @@
+noise,loudness,planted,pair,pair_first_rule,alone
+"spring, no whale",under 18 dB,56,45,51,27
+"spring, no whale",18 to 20 dB,63,60,61,37
+"spring, no whale",20 to 24 dB,67,66,67,39
+"spring, no whale",over 24 dB,66,63,63,45
+"spring, whales or knocking",under 18 dB,16,11,12,2
+"spring, whales or knocking",18 to 20 dB,10,6,6,3
+"spring, whales or knocking",20 to 24 dB,14,9,9,1
+"spring, whales or knocking",over 24 dB,14,13,13,5
+"autumn, no whale by the first rule",under 18 dB,57,50,53,30
+"autumn, no whale by the first rule",18 to 20 dB,61,57,57,38
+"autumn, no whale by the first rule",20 to 24 dB,66,62,63,36
+"autumn, no whale by the first rule",over 24 dB,68,62,62,42

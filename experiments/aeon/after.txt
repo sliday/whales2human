@@ -1,0 +1,16 @@
+  shared course                                        +0.07  95% [-0.03, +0.20]  1050 pairs, 206 station-days, 70 weeks
+    shared pace                                  +0.35  95% [+0.26, +0.45]  850 pairs, 186 station-days, 67 weeks
+    shared pace, number of whales taken out      +0.35  95% [+0.26, +0.44]  850 pairs, 186 station-days, 67 weeks
+    shared pace, number, noise, loudness, clock out +0.21  95% [+0.13, +0.29]  850 pairs, 186 station-days, 67 weeks
+    shared pace, whales 20 degrees apart or more +0.30  95% [+0.19, +0.41]  704 pairs, 175 station-days, 64 weeks
+    shared pace, both slower than 0.45 s         +0.29  95% [+0.19, +0.40]  623 pairs, 164 station-days, 62 weeks
+  near minus far                                 +0.26  95% [+0.10, +0.42]  543 and 307 pairs, 64 and 46 weeks
+    same day, other recording                    +0.30  95% [+0.20, +0.40]  8121 pairs, 122 station-days, 53 weeks
+    the same, up to 1.5 hours apart              +0.42  95% [+0.32, +0.53]  2638 pairs, 98 station-days, 47 weeks
+    the same, 1.5 to 6 hours apart               +0.23  95% [+0.11, +0.34]  2705 pairs, 71 station-days, 37 weeks
+    the same, more than 6 hours apart            +0.02  95% [-0.09, +0.14]  2778 pairs, 67 station-days, 31 weeks
+  one recording minus same day                   +0.05  95% [-0.03, +0.14]  850 and 8121 pairs, 67 and 53 weeks
+  one recording minus same day within 1.5 hours  -0.07  95% [-0.14, +0.00]  850 and 2638 pairs, 67 and 47 weeks
+    level with level, whales heard in both halves +0.36  95% [+0.20, +0.52]  289 pairs, 113 station-days, 50 weeks
+    change with change, the same whales          +0.03  95% [-0.08, +0.13]  289 pairs, 113 station-days, 50 weeks
+  middle difference in pace: 17% in one recording, 23% for whales of other days. Middle pace 0.52 s

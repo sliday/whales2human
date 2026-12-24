@@ -1,0 +1,15 @@
+floor distance: quantiles [0.1 0.2 0.2 0.3 0.5] | step between clicks, 95%: 0.001 | gap medians [0.28 0.36 0.48]
+0.015 to 0.03 Hz                   gaps  71685 wave  0.20% (moved 0.17) longest at 10
+0.03 to 0.05 Hz                    gaps  70516 wave  0.26% (moved 0.16) longest at 0
+0.05 to 0.08 Hz                    gaps  69440 wave  0.37% (moved 0.18) longest at 341
+0.08 to 0.12 Hz                    gaps  69939 wave  1.62% (moved 0.29) longest at 5
+0.12 to 0.16 Hz                    gaps  70197 wave  2.92% (moved 0.37) longest at 20
+0.16 to 0.2 Hz                     gaps  69568 wave  3.40% (moved 0.38) longest at 21
+0.2 to 0.3 Hz                      gaps  66229 wave  3.06% (moved 0.34) longest at 18
+0.3 to 0.5 Hz                      gaps  51325 wave  1.18% (moved 0.25) longest at 9
+way down                           gaps  18700 wave  3.69% (moved 0.49) longest at 17
+level                              gaps  45731 wave  6.63% (moved 0.46) longest at 15
+way up                             gaps   5823 wave  0.29% (moved 0.75) longest at 38
+usual gap 0.2 to 0.35 s            gaps  32189 wave  8.15% (moved 0.60) longest at 12
+usual gap 0.35 to 0.6 s            gaps  35935 wave  3.17% (moved 0.36) longest at 22
+usual gap 0.6 to 2.5 s             gaps   2130 wave  0.46% (moved 1.18) longest at 239

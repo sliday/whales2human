@@ -1,0 +1,28 @@
+PEERS UNDER THE QUIET RULE: 17 cases on 12 dates, no hunting for 10 min 4/17 = 0.235
+   matched: 0.235 against 0.268 dates 12, difference 0.033, se 0.118, p 0.42288 (signs 0.39297, luck 0.42288)
+   same date: 0.250 against 0.201 dates 12, difference 0.074, se 0.088, p 0.20909 (signs 0.20332, luck 0.20909)
+   model: 0.235 against 0.239 dates 12, difference 0.063, se 0.128, p 0.31511 (signs 0.31511, luck 0.29669)
+   back in 10-35 min, matched: 0.176 against 0.194 dates 12, difference 0.066, se 0.117, p 0.32213 (signs 0.29363, luck 0.32213)
+   peers per case, median 240.0 and 9.0 of the same date
+the same without 17 and 19 March 2017: 17 cases on 12 dates, no hunting for 10 min 4/17 = 0.235
+   matched: 0.235 against 0.266 dates 12, difference 0.034, se 0.118, p 0.41598 (signs 0.38711, luck 0.41598)
+   same date: 0.250 against 0.201 dates 12, difference 0.074, se 0.088, p 0.20909 (signs 0.20332, luck 0.20909)
+   model: 0.235 against 0.239 dates 12, difference 0.063, se 0.128, p 0.31511 (signs 0.31511, luck 0.29669)
+   back in 10-35 min, matched: 0.176 against 0.193 dates 12, difference 0.067, se 0.117, p 0.31958 (signs 0.29094, luck 0.31958)
+   peers per case, median 237.0 and 9.0 of the same date
+without 17 and 19 March 2017: 17 cases on 12 dates, no hunting for 10 min 4/17 = 0.235
+   matched: 0.235 against 0.200 dates 12, difference 0.097, se 0.133, p 0.23920 (signs 0.23920, luck 0.18564)
+   same date: 0.235 against 0.160 dates 12, difference 0.106, se 0.096, p 0.14865 (signs 0.14865, luck 0.13594)
+   model: 0.235 against 0.239 dates 12, difference 0.063, se 0.128, p 0.31511 (signs 0.31511, luck 0.29669)
+   back in 10-35 min, matched: 0.176 against 0.142 dates 12, difference 0.115, se 0.130, p 0.19079 (signs 0.17525, luck 0.19079)
+dates outside the visits shared with #1651 and #1673: 7 cases on 5 dates, no hunting for 10 min 2/7 = 0.286
+   matched: 0.286 against 0.218 dates 5, difference 0.105, se 0.201, p 0.39394 (signs 0.39394, luck 0.26384)
+   same date: 0.286 against 0.151 dates 5, difference 0.152, se 0.126, p 0.27273 (signs 0.27273, luck 0.14344)
+   model: 0.286 against 0.213 dates 5, difference 0.110, se 0.194, p 0.39394 (signs 0.39394, luck 0.25849)
+   back in 10-35 min, matched: 0.143 against 0.158 dates 5, difference 0.060, se 0.197, p 0.52492 (signs 0.51515, luck 0.52492)
+dates in those visits: 10 cases on 7 dates, no hunting for 10 min 2/10 = 0.200
+   matched: 0.200 against 0.198 dates 7, difference 0.085, se 0.192, p 0.39593 (signs 0.32558, luck 0.39593)
+   same date: 0.200 against 0.166 dates 7, difference 0.074, se 0.145, p 0.47523 (signs 0.37984, luck 0.47523)
+   model: 0.200 against 0.258 dates 7, difference 0.029, se 0.182, p 0.52487 (signs 0.45736, luck 0.52487)
+   back in 10-35 min, matched: 0.200 against 0.139 dates 7, difference 0.151, se 0.186, p 0.25581 (signs 0.25581, luck 0.21769)
+same date: too few cases

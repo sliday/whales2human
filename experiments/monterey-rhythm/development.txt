@@ -1,0 +1,69 @@
+## count
+1939 hours, 147 visits, 65 usable
+122 open visits by dates, 46 usable; share by 1, 2, 3-4, 5+ dates: 0.00 0.33 0.30 0.76
+164 reserved visits, expected usable 54
+
+## development
+1939 hours, 147 visits, night 733, day 1052
+MAIN, share of slow hours: 65 visits, night higher in 16, lower in 36, mean -0.136 (-0.210 to -0.063), median -0.091, p 0.0004
+sun turned: -0.075 to +0.072, p 0.002
+GUARD, noise within 2 dB: 51 visits, night higher in 13, lower in 26, mean -0.113 (-0.196 to -0.028), median -0.018, p 0.0112
+slow from 0.7 s: 65 visits, night higher in 21, lower in 29, mean -0.078 (-0.146 to -0.012), median +0.000, p 0.0271
+slow from 0.9 s: 65 visits, night higher in 21, lower in 33, mean -0.108 (-0.181 to -0.037), median -0.011, p 0.0058
+log pace, all hours: 65 visits, night higher in 29, lower in 36, mean -0.063 (-0.122 to -0.007), median -0.022, p 0.0363
+log pace, fast hours only: 41 visits, night higher in 18, lower in 23, mean -0.010 (-0.049 to +0.030), median -0.016, p 0.6304
+log pace, slow hours only: 38 visits, night higher in 19, lower in 19, mean +0.034 (-0.016 to +0.084), median +0.010, p 0.2081
+hours with a slow pace, share of all hours: 77 visits, night higher in 13, lower in 55, mean -0.060 (-0.093 to -0.027), median -0.039, p 0.0005
+hours with a fast pace, share of all hours: 77 visits, night higher in 36, lower in 38, mean +0.010 (-0.016 to +0.039), median +0.000, p 0.4673
+noise, dB: 65 visits, night higher in 34, lower in 31, mean +0.223 (-0.413 to +0.859), median +0.034, p 0.5014
+described: log pace per dB of noise -0.0015 (-0.0071 to +0.0047), 147 visits
+GUARD, no trains steadier than 1%: 64 visits, night higher in 18, lower in 35, mean -0.133 (-0.212 to -0.057), median -0.087, p 0.0014
+visits the first rule was made on: 19 visits, night higher in 5, lower in 9, mean -0.063 (-0.192 to +0.066), median +0.000, p 0.3533
+later visits: 46 visits, night higher in 11, lower in 27, mean -0.166 (-0.257 to -0.077), median -0.133, p 0.0006
+
+## power
+sun turned: spread of one visit 0.318
+40 visits, night lower by 0.00: p < .05 in 0.03, p < .025 in 0.01
+40 visits, night lower by 0.05: p < .05 in 0.18, p < .025 in 0.12
+40 visits, night lower by 0.08: p < .05 in 0.39, p < .025 in 0.29
+40 visits, night lower by 0.10: p < .05 in 0.52, p < .025 in 0.39
+40 visits, night lower by 0.12: p < .05 in 0.66, p < .025 in 0.54
+40 visits, night lower by 0.14: p < .05 in 0.83, p < .025 in 0.75
+40 visits, night lower by 0.17: p < .05 in 0.91, p < .025 in 0.86
+40 visits, night lower by 0.20: p < .05 in 0.97, p < .025 in 0.95
+54 visits, night lower by 0.00: p < .05 in 0.05, p < .025 in 0.02
+54 visits, night lower by 0.05: p < .05 in 0.26, p < .025 in 0.17
+54 visits, night lower by 0.08: p < .05 in 0.44, p < .025 in 0.33
+54 visits, night lower by 0.10: p < .05 in 0.70, p < .025 in 0.57
+54 visits, night lower by 0.12: p < .05 in 0.82, p < .025 in 0.72
+54 visits, night lower by 0.14: p < .05 in 0.91, p < .025 in 0.85
+54 visits, night lower by 0.17: p < .05 in 0.99, p < .025 in 0.96
+54 visits, night lower by 0.20: p < .05 in 1.00, p < .025 in 0.99
+70 visits, night lower by 0.00: p < .05 in 0.06, p < .025 in 0.03
+70 visits, night lower by 0.05: p < .05 in 0.32, p < .025 in 0.20
+70 visits, night lower by 0.08: p < .05 in 0.61, p < .025 in 0.50
+70 visits, night lower by 0.10: p < .05 in 0.80, p < .025 in 0.71
+70 visits, night lower by 0.12: p < .05 in 0.90, p < .025 in 0.84
+70 visits, night lower by 0.14: p < .05 in 0.96, p < .025 in 0.92
+70 visits, night lower by 0.17: p < .05 in 1.00, p < .025 in 0.99
+70 visits, night lower by 0.20: p < .05 in 1.00, p < .025 in 1.00
+0% of marks lost by night: 733 night hours left, 65 visits, shift moves by +0.000
+5% of marks lost by night: 559 night hours left, 58 visits, shift moves by +0.006
+10% of marks lost by night: 407 night hours left, 51 visits, shift moves by -0.011
+15% of marks lost by night: 266 night hours left, 38 visits, shift moves by +0.030
+20% of marks lost by night: 161 night hours left, 27 visits, shift moves by +0.000
+
+## slow
+787 days: 8553 runs, 6864 with the marks of each minute at random times
+1 521 391
+2 689 389
+3 781 550
+4 606 424
+5 279 249
+6 762 722
+7 294 284
+8 1117 894
+9 714 754
+10 775 665
+11 870 628
+12 1145 914

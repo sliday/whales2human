@@ -1,0 +1,28 @@
+strip,kind,stop_utc,answer,why
+000,run,2022-01-18T21:13:02Z,slow,regular 4.7 s pulses below 3 kHz with echo
+001,random,2022-12-27T05:24:53Z,other,no pulses at marks; humpback song and tones
+002,run,2022-01-28T04:24:18Z,slow,ringing 2.8 kHz clangs; fourth mark masked
+003,other pulses,2020-12-25T22:43:30Z,other,marks sit in dense fast click train
+004,other pulses,2020-01-04T17:55:59Z,other,faint pulses inside dense fast click train
+005,random,2023-03-27T11:50:51Z,other,marks miss broadband clicks 1.7 s apart
+006,run,2019-11-13T04:49:45Z,other,song units and pulse trains not clangs
+007,other pulses,2022-01-28T03:13:37Z,other,broadband song units; no ringing pulse
+008,run,2021-02-05T19:31:36Z,slow,identical ringing 2.6 kHz pulses every 7 s
+009,run,2018-03-03T11:22:15Z,slow,strong ringing 2 and 3.1 kHz with echo
+010,run,2022-01-08T07:26:23Z,slow,isolated 2 kHz pulses every 7 s
+011,random,2017-02-25T07:14:07Z,other,no pulse at marks; faint fast clicks
+012,run,2023-01-30T23:08:46Z,slow,ringing 2.6 kHz pulses every 4 s
+013,random,2021-03-05T21:42:44Z,other,dense fast click train; nothing distinct marked
+014,run,2018-01-12T19:44:29Z,slow,identical 1.8 and 2.6 kHz pulses every 5 s
+015,other pulses,2016-11-15T18:18:08Z,other,marks on ordinary clicks in dense train
+016,run,2021-03-05T23:47:30Z,other,only first mark rings; rest dense train
+017,run,2018-03-05T17:20:02Z,slow,ringing 2.9 kHz pulses every 6.6 s
+018,run,2023-02-01T16:28:25Z,slow,isolated 1.9 kHz pulses every 6.2 s
+019,run,2018-01-12T18:40:13Z,slow,same 2.6 kHz ringing pulse every 4.8 s
+020,random,2019-12-23T23:10:59Z,other,no pulse at any mark
+021,run,2018-03-03T13:18:48Z,slow,2 and 3.2 kHz pulses with echoes
+022,run,2019-02-23T22:06:15Z,slow,regular ringing 2.8 kHz pulses every 5 s
+023,other pulses,2023-01-24T03:44:43Z,other,dense fast click train; nothing distinct marked
+024,run,2022-01-28T03:11:54Z,slow,identical 1.8 and 2.6 kHz pulses every 4.7 s
+025,run,2022-01-28T05:18:57Z,slow,same ringing 2.5 kHz pulse every 4.6 s
+026,run,2022-01-28T04:51:15Z,slow,1.8 and 2.8 kHz pulses at every mark

@@ -1,0 +1,147 @@
+same place on another day (the comparison)
+  Azores               -0.01   10472 pairs of steps, 235 days
+  Bahamas              +0.05   778 pairs of steps, 55 days
+  Gulf of California   -0.01   4433 pairs of steps, 78 days
+  Gulf of Mexico       +0.07   12590 pairs of steps, 390 days
+
+by season
+  Azores 2024                                  same time +0.54   beyond the comparison +0.55 (+0.28 to +0.74)   21 days
+  Bahamas 2009                                 same time +0.98   beyond the comparison +0.97 (+0.90 to +0.99)   9 days
+  Bahamas 2012                                 same time +0.97   beyond the comparison +0.97 (+0.91 to +0.99)   7 days
+  Bahamas 2013                                 same time +0.93   beyond the comparison +0.92 (+0.85 to +0.96)   22 days
+  Gulf of California 2007                      same time +0.88   beyond the comparison +0.88 (+0.72 to +0.95)   17 days
+  Gulf of California 2008                      same time +0.85   beyond the comparison +0.85 (+0.66 to +0.94)   16 days
+  Gulf of Mexico 2002                          same time +0.83   beyond the comparison +0.81 (+0.65 to +0.90)   45 days
+  Gulf of Mexico 2003                          same time +0.67   beyond the comparison +0.63 (+0.40 to +0.78)   28 days
+  Gulf of Mexico 2011                          same time +0.87   beyond the comparison +0.85 (+0.78 to +0.90)   41 days
+  Gulf of Mexico 2013                          same time +0.97   beyond the comparison +0.96 (+0.90 to +0.99)   32 days
+
+VERDICT UNDECIDED
+outside the Gulf of Mexico, 6 seasons: average +0.90 (+0.71 to +0.97), spread 0.51 on the z scale, a new season -0.08 to +1.00
+Gulf of Mexico, where the day-long rule was first used, 4 seasons: average +0.85 (+0.41 to +0.97), spread 0.48 on the z scale, a new season -0.79 to +1.00
+all 10 seasons: average +0.88 (+0.76 to +0.94), spread 0.48 on the z scale, a new season +0.21 to +0.99
+
+each season against the range that the other seasons give for it
+  Azores 2024              +0.55   expected +0.32 to +0.99   inside
+  Bahamas 2009             +0.97   expected -0.08 to +0.99   inside
+  Bahamas 2012             +0.97   expected -0.01 to +0.99   inside
+  Bahamas 2013             +0.92   expected +0.01 to +0.99   inside
+  Gulf of California 2007  +0.88   expected -0.03 to +0.99   inside
+  Gulf of California 2008  +0.85   expected -0.00 to +0.99   inside
+  Gulf of Mexico 2002      +0.81   expected +0.08 to +0.99   inside
+  Gulf of Mexico 2003      +0.63   expected +0.26 to +0.99   inside
+  Gulf of Mexico 2011      +0.85   expected +0.08 to +0.99   inside
+  Gulf of Mexico 2013      +0.96   expected -0.02 to +0.99   inside
+
+planned variants, none decides
+without the Gulf of California                 UNDECIDED: outside the Gulf of Mexico average +0.92 (+0.42 to +0.99), spread 0.67 on the z scale, a new season -0.93 to +1.00
+without the Bahamas                            TOO FEW
+without the Azores                             GENERAL: outside the Gulf of Mexico average +0.93 (+0.82 to +0.97), spread 0.29 on the z scale, a new season +0.51 to +0.99
+by archive instead of by season
+  Azores all                                   same time +0.45   beyond the comparison +0.46 (+0.19 to +0.67)   25 days
+  Bahamas all                                  same time +0.95   beyond the comparison +0.94 (+0.90 to +0.97)   40 days
+  Gulf of California all                       same time +0.87   beyond the comparison +0.87 (+0.75 to +0.93)   33 days
+  Gulf of Mexico new                           same time +0.91   beyond the comparison +0.90 (+0.86 to +0.93)   73 days
+  Gulf of Mexico old                           same time +0.74   beyond the comparison +0.71 (+0.58 to +0.80)   78 days
+  five archives: average +0.83 (+0.52 to +0.95), spread 0.48 on the z scale, a new season -0.45 to +0.99
+within 10 km at the start                      GENERAL: outside the Gulf of Mexico average +0.93 (+0.83 to +0.97), spread 0.38 on the z scale, a new season +0.46 to +0.99
+steps of 0.8 to 1.3 days                       UNDECIDED: outside the Gulf of Mexico average +0.93 (+0.69 to +0.98), spread 0.68 on the z scale, a new season -0.42 to +1.00
+steps of 0.4 to 0.8 days                       GENERAL: outside the Gulf of Mexico average +0.88 (+0.70 to +0.95), spread 0.42 on the z scale, a new season +0.10 to +0.99
+without the coarsest satellite positions       UNDECIDED: outside the Gulf of Mexico average +0.95 (+0.71 to +0.99), spread 0.82 on the z scale, a new season -0.61 to +1.00
+time backwards: near at the end of the step    GENERAL: outside the Gulf of Mexico average +0.90 (+0.72 to +0.97), spread 0.45 on the z scale, a new season +0.08 to +0.99
+direction only, speed ignored                  UNDECIDED: outside the Gulf of Mexico average +0.77 (+0.46 to +0.91), spread 0.39 on the z scale, a new season -0.21 to +0.98
+the same whales a day apart (all seasons, days of meetings weighted alike)
+  other whale -1 day, Gulf of Mexico           same time +0.08   beyond the comparison +0.08 (-0.07 to +0.22)   94 days
+  other whale -1 day, elsewhere                same time -0.03   beyond the comparison -0.03 (-0.18 to +0.13)   75 days
+  other whale +0 day, Gulf of Mexico           same time +0.78   beyond the comparison +0.78 (+0.72 to +0.83)   151 days
+  other whale +0 day, elsewhere                same time +0.78   beyond the comparison +0.78 (+0.71 to +0.84)   97 days
+  other whale +1 day, Gulf of Mexico           same time +0.04   beyond the comparison +0.04 (-0.10 to +0.18)   97 days
+  other whale +1 day, elsewhere                same time +0.01   beyond the comparison +0.01 (-0.15 to +0.17)   82 days
+by distance at the start, all days weighted alike, nothing taken away
+  0 to 5 km, Gulf of Mexico                    same time +0.92   beyond the comparison +0.92 (+0.87 to +0.95)   112 days
+  0 to 5 km, elsewhere                         same time +0.95   beyond the comparison +0.95 (+0.91 to +0.97)   56 days
+  5 to 10 km, Gulf of Mexico                   same time +0.85   beyond the comparison +0.85 (+0.77 to +0.90)   78 days
+  5 to 10 km, elsewhere                        same time +0.87   beyond the comparison +0.87 (+0.77 to +0.93)   43 days
+  10 to 20 km, Gulf of Mexico                  same time +0.76   beyond the comparison +0.76 (+0.67 to +0.83)   73 days
+  10 to 20 km, elsewhere                       same time +0.65   beyond the comparison +0.65 (+0.51 to +0.76)   50 days
+  20 to 40 km, Gulf of Mexico                  same time +0.47   beyond the comparison +0.47 (+0.29 to +0.61)   73 days
+  20 to 40 km, elsewhere                       same time +0.34   beyond the comparison +0.34 (+0.09 to +0.55)   39 days
+  40 to 80 km, Gulf of Mexico                  same time +0.01   beyond the comparison +0.01 (-0.14 to +0.16)   95 days
+  40 to 80 km, elsewhere                       same time +0.00   beyond the comparison +0.00 (-0.22 to +0.23)   41 days
+  80 to 160 km, Gulf of Mexico                 same time -0.09   beyond the comparison -0.09 (-0.21 to +0.04)   115 days
+  80 to 160 km, elsewhere                      same time +0.02   beyond the comparison +0.02 (-0.22 to +0.26)   53 days
+Bahamas by the archive's sex of the two whales
+  MM, 11 pairs                                 same time +0.95   beyond the comparison +0.95 (+0.91 to +0.97)   20 days
+  FF, 12 pairs                                 same time +0.95   beyond the comparison +0.95 (+0.91 to +0.97)   20 days
+  FM, 4 pairs                                  same time +0.68   beyond the comparison +0.68 (+0.14 to +0.91)   4 days
+every meeting: season, day of the year, days, steps, pairs, mean distance at the start, agreement at the same time
+  Azores 2023-08-09  3   3  2  14 km +0.23
+  Azores 2023-09-05  1   1  1  16 km +0.10
+  Azores 2024-07-05  5   7  2  14 km +0.60
+  Azores 2024-07-13  2   2  1  17 km -0.49
+  Azores 2024-07-22  6   9  3  12 km +0.16
+  Azores 2024-08-03  1   1  1   7 km +0.73
+  Azores 2024-08-09  2   3  1   7 km +0.36
+  Azores 2024-08-13  2   3  1  12 km +0.47
+  Azores 2024-08-19  3   6  1  13 km +0.82
+  Bahamas 2009-05-06  9  12  1   4 km +0.98
+  Bahamas 2011-06-09  2   2  1   6 km +0.98
+  Bahamas 2012-04-28  7  38  6   6 km +0.97
+  Bahamas 2013-05-05  8  11  1  10 km +0.93
+  Bahamas 2013-06-03  5   7  4   5 km +0.93
+  Bahamas 2013-06-20  9  72 14   7 km +0.93
+  Gulf of California 2007-03-27  3  34  9   4 km +0.89
+  Gulf of California 2007-04-02 14  54 15   5 km +0.88
+  Gulf of California 2008-04-20 13  61 20   5 km +0.80
+  Gulf of California 2008-06-28  3   8  3   3 km +0.97
+  Gulf of Mexico 2002-07-03  2   2  2   1 km +0.96
+  Gulf of Mexico 2002-07-16  2   3  3  10 km +0.78
+  Gulf of Mexico 2002-07-28  1   6  6   9 km +0.93
+  Gulf of Mexico 2002-08-09  9  30 13  10 km +0.86
+  Gulf of Mexico 2002-08-18  1   1  1  14 km +0.47
+  Gulf of Mexico 2002-08-18  2   2  1   8 km +0.97
+  Gulf of Mexico 2002-08-21  8  18  8   6 km +0.74
+  Gulf of Mexico 2002-08-24  1   1  1   5 km +0.77
+  Gulf of Mexico 2002-08-27  4   5  1   9 km +0.95
+  Gulf of Mexico 2002-08-29  1   2  1   6 km +0.95
+  Gulf of Mexico 2002-09-03  9  27 11   8 km +0.94
+  Gulf of Mexico 2002-09-04  1   1  1   0 km +1.00
+  Gulf of Mexico 2002-09-11  1   1  1   8 km +0.75
+  Gulf of Mexico 2002-10-01  1   4  4  12 km +0.79
+  Gulf of Mexico 2002-11-21  1   1  1   5 km -0.94
+  Gulf of Mexico 2003-01-22  1   1  1   5 km +0.31
+  Gulf of Mexico 2003-07-03  1   1  1   1 km -0.99
+  Gulf of Mexico 2003-07-07  1   1  1   8 km +0.47
+  Gulf of Mexico 2003-07-10  1   1  1   2 km +0.66
+  Gulf of Mexico 2003-08-06  1   1  1  15 km +0.97
+  Gulf of Mexico 2003-08-09  1   1  1  10 km +0.91
+  Gulf of Mexico 2003-08-09  1   1  1   2 km +0.99
+  Gulf of Mexico 2003-08-15  1   1  1   2 km +1.00
+  Gulf of Mexico 2003-08-18  1   4  4   2 km +0.99
+  Gulf of Mexico 2003-08-18  1   1  1  14 km +0.76
+  Gulf of Mexico 2003-08-30  1   3  3  12 km +0.85
+  Gulf of Mexico 2003-08-30  1   1  1   6 km -0.36
+  Gulf of Mexico 2003-09-05  1   3  3   4 km -0.45
+  Gulf of Mexico 2003-09-20  1   1  1  10 km -0.59
+  Gulf of Mexico 2003-10-02  1   1  1   5 km +0.80
+  Gulf of Mexico 2003-10-05  1   1  1  19 km +0.98
+  Gulf of Mexico 2003-10-08  2   4  4   8 km +0.91
+  Gulf of Mexico 2003-10-20  1   1  1   1 km +0.99
+  Gulf of Mexico 2003-10-26  1   2  2  13 km +0.93
+  Gulf of Mexico 2003-10-29  1   5  5   9 km +0.90
+  Gulf of Mexico 2003-11-25  2   2  1   6 km +0.95
+  Gulf of Mexico 2003-12-01  1   1  1  12 km +0.98
+  Gulf of Mexico 2003-12-04  1   1  1   7 km +0.56
+  Gulf of Mexico 2003-12-07  1   3  3  12 km +0.38
+  Gulf of Mexico 2003-12-16  1   1  1  16 km +1.00
+  Gulf of Mexico 2004-04-02  1   1  1   7 km -0.28
+  Gulf of Mexico 2004-05-09  1   1  1   3 km +0.78
+  Gulf of Mexico 2004-08-12  1   1  1   2 km -0.24
+  Gulf of Mexico 2005-06-27  1   1  1   2 km +0.98
+  Gulf of Mexico 2005-07-05  1   1  1  20 km -0.78
+  Gulf of Mexico 2005-07-16  1   1  1   2 km +1.00
+  Gulf of Mexico 2005-07-25  1   1  1  20 km -0.32
+  Gulf of Mexico 2011-07-11  6  14  3  11 km +0.55
+  Gulf of Mexico 2011-07-17 35 326 17   7 km +0.89
+  Gulf of Mexico 2013-07-14 14  31  1   2 km +0.99
+  Gulf of Mexico 2013-08-03 18  52  4   4 km +0.93

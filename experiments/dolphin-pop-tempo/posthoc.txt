@@ -1,0 +1,72 @@
+1. following measured in other ways
+   as planned
+      strict: +0.415, chance median +0.215, 95% +0.538, p 0.1315
+      mates: +0.449, chance median +0.230, 95% +0.479, p 0.0770
+      loose: +0.415, chance median +0.159, 95% +0.478, p 0.0892
+   seconds instead of logs
+      strict: +0.386, chance median +0.171, 95% +0.447, p 0.0975
+      mates: +0.428, chance median +0.218, 95% +0.472, p 0.0897
+      loose: +0.386, chance median +0.111, 95% +0.410, p 0.0665
+   trains of 5 or more intervals
+      strict: +0.348, chance median +0.248, 95% +0.590, p 0.2864
+      mates: +0.386, chance median +0.231, 95% +0.527, p 0.2074
+      loose: +0.348, chance median +0.171, 95% +0.527, p 0.2039
+   trains of 5 or more intervals, each counts the same
+      strict: +0.377, chance median +0.240, 95% +0.601, p 0.2592
+      mates: +0.447, chance median +0.300, 95% +0.690, p 0.2727
+      loose: +0.377, chance median +0.227, 95% +0.593, p 0.2514
+   trains of 3 or more: does the slope of the train agree?
+      strict: +0.745, chance median +0.103, 95% +0.570, p 0.0105
+      mates: +0.729, chance median +0.070, 95% +0.527, p 0.0030
+      loose: +0.745, chance median +0.089, 95% +0.516, p 0.0032
+
+2. each pair of males alone, following against strict
+   RR: +0.25, chance median +0.18, 95% +0.54, p 0.3754
+   KS: +0.53, chance median +0.18, 95% +0.64, p 0.1175
+   PB: +0.58, chance median +0.08, 95% +0.77, p 0.1402
+   SB: +0.66, chance median +0.21, 95% +0.68, p 0.0585
+   AC: +0.04, chance median +0.35, 95% +0.90, p 0.7263
+
+3. is the mean tempo of the two males closer than one for one requires? (distance in logs, low = close)
+   all trains
+      strict: +0.051, chance median +0.095, 5% +0.068, p 0.0025
+      mates: +0.056, chance median +0.099, 5% +0.070, p 0.0052
+      loose: +0.051, chance median +0.157, 5% +0.114, p 0.0002
+   without RR: strict p 0.1410, mates p 0.1867, loose p 0.0055
+   without KS: strict p 0.0070, mates p 0.0155, loose p 0.0002
+   without PB: strict p 0.0015, mates p 0.0080, loose p 0.0002
+   without SB: strict p 0.0002, mates p 0.0005, loose p 0.0002
+   without AC: strict p 0.0017, mates p 0.0050, loose p 0.0002
+
+4. is it rare that two trains go one for one? Share of steps that change animal while both pop
+   real: 205 of 216 steps; 13 of 17 trains one for one throughout
+   lone trains laid over each other at random: share of steps median 82.7%, 95% 89.4%, real 94.9%, p 0.0005
+   trains one for one throughout: chance median 4, 95% 7, real 13, p 0.0002
+
+5. partners from the same pair of males, but from another of their trains, one for one
+   trains used: 18 {'PB': 3, 'SB': 3, 'KS': 3, 'RR': 9}
+   published r: +0.918, chance median +0.823, 95% +0.886, p 0.0027
+   following: +0.457, chance median +0.293, 95% +0.533, p 0.1370
+   distance of mean tempo: +0.057, chance median +0.115, 5% +0.085, p 0.0002
+
+6. would the planned rule notice males who share only the slow trend of a train? 500 made-up tables each
+   male 2 takes 100% of the trend: FOLLOW 25.0%, NOT SHOWN 20.4%, UNDECIDED 54.6%; median following +0.59, median agreement of slopes +1.00
+   male 2 takes 70% of the trend: FOLLOW 13.8%, NOT SHOWN 36.8%, UNDECIDED 49.4%; median following +0.52, median agreement of slopes +0.92
+
+7. does a cleaner one-for-one order explain the close mean tempo? No two pops nearer than a set time
+   time to the next pop in all 3668 steps of trains of two males: 1% 2 ms, 5% 5 ms, median 53 ms
+   10 ms, lone males, 21 trains: distance +0.051 against +0.093, p 0.0030 | following +0.415 against +0.210, p 0.0990 | published r +0.913 against +0.862, p 0.1042
+   10 ms, mates, 19 trains: distance +0.056 against +0.097, p 0.0072 | following +0.449 against +0.238, p 0.0782 | published r +0.914 against +0.801, p 0.0167
+   20 ms, lone males, 21 trains: distance +0.051 against +0.073, p 0.0402 | following +0.415 against +0.186, p 0.0607 | published r +0.913 against +0.887, p 0.2204
+   20 ms, mates, 19 trains: distance +0.056 against +0.076, p 0.0807 | following +0.449 against +0.241, p 0.0755 | published r +0.914 against +0.851, p 0.0675
+   30 ms, lone males, 21 trains: distance +0.051 against +0.058, p 0.2387 | following +0.415 against +0.152, p 0.0342 | published r +0.913 against +0.890, p 0.2499
+   30 ms, mates, 13 trains: distance +0.053 against +0.075, p 0.0832 | following +0.631 against +0.290, p 0.0127 | published r +0.899 against +0.761, p 0.0362
+
+8. the program's strict rule has a line that the plan does not name: the last pop of male 2 comes less than one interval
+   of male 1 after his last pop. With and without that line, five fresh pools of 1,500 each, 4,000 tables a pool
+   program, published r: share as far out 0.098 (pools 0.079 to 0.111), median +0.863, limit +0.923
+   program, following: share as far out 0.118 (pools 0.108 to 0.134), median +0.221, limit +0.509
+   program, distance of mean tempo: share as far out 0.002 (pools 0.001 to 0.003), median +0.095, limit +0.069
+   plan as written, published r: share as far out 0.040 (pools 0.031 to 0.050), median +0.835, limit +0.909
+   plan as written, following: share as far out 0.122 (pools 0.116 to 0.126), median +0.217, limit +0.517
+   plan as written, distance of mean tempo: share as far out 0.000 (pools 0.000 to 0.000), median +0.112, limit +0.080

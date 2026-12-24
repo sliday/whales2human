@@ -1,0 +1,11 @@
+10 dB recovered 10 / 171 still quiet 10 / 168
+  source angles qualify 81 original 0 steered 10
+16 dB recovered 25 / 171 still quiet 3 / 23
+  source angles qualify 81 original 5 steered 24
+after 5 / 57
+forward hits at line/A/B 419/5/4 1092/1/2 1179/1/0 1248/0/1 2994/0/1
+matched rotated hits 8 / 393
+prior: 5/52 vs 0.95202 expected, net +0.07785 [+0.00900, +0.16396], equal date +0.09342
+  omit one date +0.05976 to +0.08346
+  omit one deployment +0.02789 to +0.09873
+before 26 / 29

@@ -1,0 +1,34 @@
+A. off the whale: tags 13, windows 89, with a beat 2 (2%), median height 0.09
+   sw15_078a: asleep height 0.47 at 11.1 a minute; off the whale heights 0.07 0.10 0.08 0.06 0.06 0.02 0.08 0.11 0.13 0.06, at the rate asleep and half as high 0 of 10
+   sw15_090b: asleep height 0.24 at 11.6 a minute; off the whale heights 0.13 0.14 0.09 0.11 0.15 0.04, at the rate asleep and half as high 0 of 6
+   sw15_100b: asleep height 0.23 at 13.2 a minute; off the whale heights 0.10 0.16 0.05 0.11 0.13 0.13 0.09 0.09 0.09, at the rate asleep and half as high 0 of 9
+   beats found off the whale, a minute: 14_106b 12.6 (0.31), 14_106b 12.9 (0.29)
+B. glides 27 on 7 tags, with a beat 22 (81%)
+   sw14_119a at   6772 s,  386 s,  290 m, -1.4 m/s:  14.8 a minute, height 0.36 beat
+   sw14_119a at  10258 s,  146 s,  438 m, -1.5 m/s:  12.2 a minute, height 0.52 beat
+   sw14_119a at  10421 s,  227 s,  146 m, -1.3 m/s:  15.1 a minute, height 0.45 beat
+   sw14_119b at   4773 s,  395 s,  310 m, -1.3 m/s:  12.4 a minute, height 0.35 beat
+   sw14_119b at   8757 s,  131 s,  436 m, -1.3 m/s:  11.0 a minute, height 0.40 beat
+   sw14_119b at  12674 s,  419 s,  351 m, -1.6 m/s:  11.9 a minute, height 0.24 beat
+   sw14_119b at  16904 s,  206 s,  445 m, -1.4 m/s:  10.5 a minute, height 0.34 beat
+   sw14_119b at  17127 s,  181 s,  128 m, -1.4 m/s:  16.2 a minute, height 0.15
+   sw14_119b at  20847 s,  268 s,  402 m, -1.4 m/s:  10.8 a minute, height 0.21 beat
+   sw15_078a at  11764 s,  347 s,  276 m, -1.6 m/s:  11.2 a minute, height 0.37 beat, asleep 11.1
+   sw15_078a at  15160 s,  378 s,  294 m, -1.5 m/s:  11.3 a minute, height 0.35 beat, asleep 11.1
+   sw15_078a at  18673 s,  325 s,  252 m, -1.6 m/s:  12.3 a minute, height 0.44 beat, asleep 11.1
+   sw15_085a at   4591 s,  350 s,  255 m, -1.4 m/s:  11.9 a minute, height 0.41 beat, asleep 13.3
+   sw15_085a at  12357 s,  343 s,  240 m, -1.4 m/s:  12.3 a minute, height 0.34 beat, asleep 13.3
+   sw15_085a at  19613 s,  308 s,  279 m, -1.6 m/s:  12.7 a minute, height 0.31 beat, asleep 13.3
+   sw15_085a at  24638 s,  312 s,  243 m, -1.5 m/s:  12.3 a minute, height 0.44 beat, asleep 13.3
+   sw15_085a at  27899 s,  322 s,  261 m, -1.5 m/s:  12.1 a minute, height 0.38 beat, asleep 13.3
+   sw15_085a at  31044 s,  316 s,  245 m, -1.5 m/s:  14.2 a minute, height 0.28 beat, asleep 13.3
+   sw15_085a at  33984 s,  185 s,  328 m, -1.5 m/s:  15.5 a minute, height 0.11, asleep 13.3
+   sw15_090b at   2657 s,  335 s,  272 m, -1.5 m/s:  11.4 a minute, height 0.26 beat, asleep 11.6
+   sw15_090b at   6787 s,  372 s,  274 m, -1.4 m/s:  14.8 a minute, height 0.64 beat, asleep 11.6
+   sw15_090b at  10618 s,  249 s,  395 m, -1.2 m/s:  10.8 a minute, height 0.12, asleep 11.6
+   sw15_090b at  22363 s,  327 s,  277 m, -1.4 m/s:   5.7 a minute, height 0.12, asleep 11.6
+   sw15_090b at  31232 s,  177 s,  385 m, -1.3 m/s:  10.1 a minute, height 0.24, asleep 11.6
+   sw15_091a at   6512 s,  191 s,  521 m, -1.4 m/s:  11.7 a minute, height 0.50 beat
+   sw15_091b at   8455 s,  285 s,  388 m, -1.4 m/s:  11.7 a minute, height 0.20 beat
+   sw15_091b at  11944 s,  269 s,  447 m, -1.4 m/s:  10.3 a minute, height 0.17 beat
+   push in 11 glides against the push of the same tag asleep r 0.48, of other tags 0.35, one-sided p 0.0660

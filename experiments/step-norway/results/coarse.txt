@@ -1,0 +1,3 @@
+20 s apart: 22 tags, 9988 stretches, slope of log(turn + 3 degrees) on the log gap -0.70 (95% over tags -0.88 to -0.52), below zero on 20
+40 s apart: 21 tags, 3129 stretches, slope of log(turn + 3 degrees) on the log gap -0.72 (95% over tags -1.08 to -0.38), below zero on 18
+60 s apart: 17 tags, 1041 stretches, slope of log(turn + 3 degrees) on the log gap -1.16 (95% over tags -1.63 to -0.67), below zero on 15

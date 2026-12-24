@@ -1,0 +1,7 @@
+20 tags, 13 dates, 2674 windows of 20 s; gap of the clicks 0.50 s, spread within a tag 10%; turning 1.3 degrees a second, spread 38%
+planted slope +0.0: found in 4% of 200 sets, measured +0.02
+planted slope -0.1: found in 22% of 200 sets, measured -0.06
+planted slope -0.2: found in 64% of 200 sets, measured -0.17
+planted slope -0.3: found in 94% of 200 sets, measured -0.27
+planted slope -0.5: found in 100% of 200 sets, measured -0.47
+planted slope -1.0: found in 100% of 200 sets, measured -0.96

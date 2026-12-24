@@ -1,0 +1,70 @@
+# T-1685 follow-up · area/year conditional null
+
+**Owner:** @SeiOkami · **Draft:** [#2313](https://github.com/DenisSergeevitch/whales2human/pull/2313) · **Source:** S02 Pacific v2, SHA-256 `96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf`.
+
+Both frozen pre-score plan commits are ancestors of this result: [initial plan `16555e9b734a225fd3af067b324b64d8f57027ed`](https://github.com/SeiOkami/whales2human/commit/16555e9b734a225fd3af067b324b64d8f57027ed) and [additive clarification `663ce5adabf932c98b41bf9139b3d20a54f3fe97`](https://github.com/SeiOkami/whales2human/commit/663ce5adabf932c98b41bf9139b3d20a54f3fe97). The replay programs were added in [code commit `32d46ce9e81e8f73a1ee56ab5c6b4f71965657a3`](https://github.com/SeiOkami/whales2human/commit/32d46ce9e81e8f73a1ee56ab5c6b4f71965657a3).
+
+The frozen row gate retains 22,793 calls, forming 293 `(loc, year, nclicks)` blocks. 101 blocks (17,954 rows) contain at least two clans and types. All seven clans are represented. The complete-case T-1685 rule yields 194 used clan × type entries in 50 clan × click-count cells; 44 of the 56 clan × click-count cells contain at least two used types.
+
+The primary score is mean log nearest same-clan type distance. Its observed value is `−1.229016701011`. Across 20,000 NumPy blockwise clan-label permutations (seed 20261223), the conditional null mean is `−1.263695128921`; ratio `1.03528674`, with a 95% randomization band `[0.97502297, 1.02637537]` and two-sided add-one Monte Carlo `p = 0.00909955` (MC SE `0.00067144`). This points slightly toward contrast under the conditional null, opposite T-1685's 0.88 global-shuffle style result.
+
+The independent standard-library implementation used 5,000 new permutations (seed 20261224). It exactly reproduced the retained-row, block, clan × click-count used-type and nearest-term counts and the observed score. Its null mean was `−1.263505008318`, ratio `1.03508993`, 95% band `[0.97542902, 1.02590264]`, `p = 0.00879824` (MC SE `0.00132067`). Verdict categories agree; the p difference is `0.00030131`, below four combined MC standard errors (`≈0.00593`). Monte Carlo realizations are not expected to match draw-for-draw.
+
+Under the frozen null, removing FP from the score summary gives a ratio of 0.99581949. Other omission ratios range from 1.02521281 to 1.04847917. These are same-draw influence diagnostics without separate p-values. The frozen null allows clan–type eligibility counts to change, while T-1685 preserves type-incidence margins. The contrast-direction full-panel ratio is conditional on that difference in design. The post-score sensitivity below examines the effect of capping eligible types.
+
+This is an exploratory reanalysis of the same heavily reused one-ocean catalogue. The conditional randomization fixes area, year, click count, clan counts and type counts within blocks, but not date-specific clan/type associations. Seven named clans do not establish a population effect. Type labels and catalogue construction are shared with T-1685; no independent source assignment, listener, hearing, function or meaning is tested. S02's separate dataset license was not apparent; only derived aggregates are reported and no source rows or recordings are redistributed.
+
+Implementation checks
+
+An early diagnostic compared a type histogram with itself. Both programs now check the preserved margins against the original blocks. The first support summary counted seven clans instead of the 44 eligible clan-by-click-count cells. We corrected the count and the support check and repeated both runs with the original rules and seeds. Both counts cleared the minimum of two. The observed score, conditional ratios and Monte Carlo tails were unchanged.
+
+## Post-score type-count sensitivity
+
+24 December 2026 · @SeiOkami with OpenAI Codex · [Owner review](https://github.com/DenisSergeevitch/whales2human/pull/2313#pullrequestreview-6489267209) · [Original T-1685](https://github.com/DenisSergeevitch/whales2human/pull/1685)
+
+T-1685 permutes a binary incidence table separately at each click count and preserves both margins. The #2313 frozen null shuffles call-level clan labels within area, year and click count and recomputes the eligibility of every clan–type entry. Adding eligible neighbours can only reduce or leave unchanged the nearest distance of an existing type. The overall score also changes when new types or cells enter its denominator. The same observed #2313 score, −1.229016701011, enters every comparison below. The frozen test and arithmetic remain on record.
+
+The post-score sensitivity uses the same input hash, rows, global type coordinates, eligibility thresholds and area/year/click-count permutation. For each clan × click-count cell, limit that draw’s eligible types to the observed number in the cell. Keep every candidate if too few qualify, and report shortfalls. Where candidates exceed the cap, choose either a uniform subset without replacement from sorted types or the most frequent types by shuffled call count, with ties resolved by ascending text type code. Cells with fewer than two selected types contribute no nearest-neighbour terms. The two capped methods use the same 2,000 NumPy default_rng label draws (seed 20261230). Uniform type selection uses a separate stream (20261231). Keep an uncapped comparator on those same draws, and draw a second uncapped comparator shuffling within click count only (20270101). The ratios, randomization bands and two-sided add-one tails follow the frozen summary formula. Omission ratios use the same draws. The independent standard-library calculation uses the separate frozen reader, rebuilds eligibility and distances, and draws 1,000 fresh permutations and subsets (20270102 and 20270103).
+
+| Post-score null | Mean selected clan–type entries | Mean nearest terms | Distance ratio | Two-sided Monte Carlo p |
+| --- | ---: | ---: | ---: | ---: |
+| Area/year, uncapped | 245.70 | 240.74 | 1.0349 | .01099 |
+| Area/year, uniform cap | 184.32 | 178.36 | 0.9087 | .00250 |
+| Area/year, frequency cap | 184.32 | 178.36 | 0.9442 | .00050 |
+| Click count only, uncapped | 344.75 | 341.72 | 1.1179 | .00050 |
+
+The observed repertoire has 194 used clan–type entries and 188 nearest terms. Uncapped area/year draws average 42.85 FP entries and 31.72 REG entries versus 30 and 20 observed. Under either cap, the actual total ranges from 179 to 189, with an average of 8.04 cells below quota. No draw exactly matches the observed per-cell counts. Both capped methods give ratios below one after omitting each clan in turn (uniform 0.8765–0.9422, frequency 0.8939–0.9817). The independent run gives 0.9094 and 0.9446, with similar shortages. These are sensitivities to the choice and size of the eligible sets, including a residual count imbalance. T-1685’s fixed clan and type margins are not reproduced. The comparisons cannot isolate geography or establish independent biological replication. Dependence within dates and the catalogue’s own clan and type assignments remain unresolved.
+
+Aggregate replay, NumPy
+
+~~~
+calls 22793 blocks 293 observed -1.229016701011 used_types 194 nearest_terms 188 estimable_cells 44
+observed_types_by_clan FP 30; PALI 32; PO 22; REG 20; RI 35; SH 37; SI 18
+draws 2000 seeds area_year 20261230 uniform_types 20261231 click_only 20270101
+area_year_uncapped null_mean -1.263294578429 ratio 1.03487213 band [0.97485970,1.02616465] p_two_sided 0.01099450 tail 21/2000
+  selected_types 245.700 [232,261]; nearest_terms 240.740 [228,256]; estimable_cells 42.129 [41,44]
+  types_by_clan FP 42.850 [39,48]; PALI 38.626 [35,42]; PO 28.805 [26,33]; REG 31.718 [28,35]; RI 39.365 [33,48]; SH 44.623 [40,48]; SI 19.713 [16,24]
+  omit_clan FP 0.99541644; PALI 1.04798460; PO 1.04447733; REG 1.04754742; RI 1.04355528; SH 1.03925199; SI 1.02491175
+uniform_cap null_mean -1.133258662118 ratio 0.90868386 band [0.94076863,1.06305973] p_two_sided 0.00249875 tail 4/2000
+  selected_types 184.323 [179,189]; nearest_terms 178.357 [174,184]; estimable_cells 41.121 [40,43]
+  types_by_clan FP 29.557 [29,30]; PALI 31.910 [31,32]; PO 19.979 [19,22]; REG 18.125 [18,20]; RI 32.459 [29,35]; SH 36.924 [35,37]; SI 15.370 [15,17]
+  under_cap_cells 8.039 [4,13]; exact_cap_draws 0; mean_type_deficit 9.677
+  omit_clan FP 0.87649949; PALI 0.91382722; PO 0.91362606; REG 0.94223620; RI 0.91074860; SH 0.89673678; SI 0.90566890
+frequency_cap null_mean -1.171597159876 ratio 0.94419786 band [0.97057339,1.03363867] p_two_sided 0.00049975 tail 0/2000
+  selected_types 184.323 [179,189]; nearest_terms 178.357 [174,184]; estimable_cells 41.121 [40,43]
+  types_by_clan FP 29.557 [29,30]; PALI 31.910 [31,32]; PO 19.979 [19,22]; REG 18.125 [18,20]; RI 32.459 [29,35]; SH 36.924 [35,37]; SI 15.370 [15,17]
+  under_cap_cells 8.039 [4,13]; exact_cap_draws 0; mean_type_deficit 9.677
+  omit_clan FP 0.89387539; PALI 0.94842224; PO 0.95809209; REG 0.98167824; RI 0.94750995; SH 0.93108374; SI 0.94673128
+click_only_uncapped null_mean -1.340466988783 ratio 1.11789817 band [0.97391809,1.02702286] p_two_sided 0.00049975 tail 0/2000
+  selected_types 344.750 [330,360]; nearest_terms 341.720 [324,357]; estimable_cells 41.698 [40,44]
+  types_by_clan FP 51.234 [45,58]; PALI 56.026 [49,63]; PO 56.075 [50,63]; REG 46.466 [43,50]; RI 56.256 [48,66]; SH 44.092 [38,51]; SI 34.600 [29,43]
+  omit_clan FP 1.07398031; PALI 1.11809964; PO 1.15420830; REG 1.16012861; RI 1.08329837; SH 1.15532727; SI 1.08298804
+~~~
+
+Aggregate independent replay, standard library
+
+~~~
+observed_score -1.229016701011; used_types 194; nearest_terms 188; draws 1000; seeds 20270102, 20270103; exact_cap_draws 0
+uniform_cap null_mean -1.134073025874; ratio 0.90942416; p_two_sided 0.00099900; tail 0/1000; mean_selected 184.276; mean_nearest_terms 178.267; mean_under_cap_cells 8.116
+frequency_cap null_mean -1.171973291442; ratio 0.94455307; p_two_sided 0.00199800; tail 1/1000; mean_selected 184.276; mean_nearest_terms 178.267; mean_under_cap_cells 8.116
+~~~

@@ -1,0 +1,68 @@
+A. The planned score
+{(2016, 'two or more'): 12, (2016, 'named'): 38, (2016, 'adults'): 4, (2015, 'two or more'): 18, (2015, 'named'): 24, (2015, 'no tail'): 2, (2016, 'no number'): 1, (2015, 'adults'): 1, (2016, 'no tail'): 4, (2015, 'wrong time'): 1} | named 62
+past the gate 39 | scored 32 | whales 9 | whale-days 23 | dates 16
+named right 0.478, shuffled 0.299, p 0.0840 (10000 shuffles)
+same, a whale never twice on one date: p 0.0854
+middle error 0.0550 | rule {'refused': 28, 'wrong': 3, 'right': 1}
+intervals rounded to 0.01 ms first: dives 32 right 0.478 p 0.0802 | rule {'refused': 23, 'wrong': 6, 'right': 3}
+B. Planned side lines, 'within 0.1 ms' exact and inclusive
+gate 0.3         dives 44 right 0.539 shuffled 0.272 p 0.0025 {'refused': 36, 'right': 6, 'wrong': 2}
+gate 0.5         dives 21 right 0.547 shuffled 0.347 p 0.1010 {'refused': 20, 'right': 1}
+no gate          dives 56 right 0.421 shuffled 0.282 p 0.0536 {'refused': 43, 'wrong': 5, 'right': 8}
+same year        dives 26 right 0.520 shuffled 0.353 p 0.1322 {'refused': 23, 'wrong': 2, 'right': 1}
+autocorrelation  dives 24 right 0.167 shuffled 0.322 p 0.9058 {'refused': 20, 'wrong': 4}
+C. Leave one out as test cases, with p (3000 shuffles, 20000 for families)
+without whale 5560: right 0.450 shuffled 0.300 p 0.1373
+without whale 5586: right 0.500 shuffled 0.298 p 0.0766
+without whale 5712: right 0.476 shuffled 0.292 p 0.0870
+without whale 5722: right 0.500 shuffled 0.298 p 0.0900
+without whale 5732: right 0.429 shuffled 0.300 p 0.1646
+without whale 5759: right 0.429 shuffled 0.303 p 0.1676
+without whale 5979: right 0.500 shuffled 0.291 p 0.0510
+without whale 5981: right 0.524 shuffled 0.295 p 0.0340
+without whale 5987: right 0.500 shuffled 0.300 p 0.0746
+without family A: right 0.500 shuffled 0.288 p 0.0824
+without family F&U: right 0.471 shuffled 0.320 p 0.1827
+without family J: right 0.600 shuffled 0.286 p 0.0180
+without family R: right 0.368 shuffled 0.295 p 0.2976
+without date 2015-03-19: right 0.477 shuffled 0.297 p 0.0830
+without date 2015-03-21: right 0.476 shuffled 0.305 p 0.1043
+without date 2015-03-23: right 0.429 shuffled 0.290 p 0.1420
+without date 2015-03-25: right 0.524 shuffled 0.294 p 0.0423
+without date 2015-03-26: right 0.455 shuffled 0.303 p 0.1400
+without date 2015-03-31: right 0.477 shuffled 0.295 p 0.0826
+without date 2015-04-07: right 0.455 shuffled 0.298 p 0.1140
+without date 2015-04-08: right 0.500 shuffled 0.304 p 0.0810
+without date 2015-04-10: right 0.524 shuffled 0.297 p 0.0463
+without date 2016-04-08: right 0.455 shuffled 0.292 p 0.1126
+without date 2016-04-22: right 0.429 shuffled 0.286 p 0.1466
+without date 2016-04-26: right 0.524 shuffled 0.299 p 0.0467
+without date 2016-04-30: right 0.500 shuffled 0.299 p 0.0700
+without date 2016-05-12: right 0.455 shuffled 0.292 p 0.0996
+without date 2016-05-13: right 0.476 shuffled 0.288 p 0.0620
+without date 2016-05-16: right 0.500 shuffled 0.304 p 0.0736
+D. How alike are the whales of one family? Clicks of the table against codas credited to tag wearers (S19A)
+A [('5586', 2.98, 3.092), ('5712', 3.035, 3.176)] | spread clicks 0.039 codas 0.060
+F&U [('5151', 3.22, 3.317), ('5560', 3.308, 3.442)] | spread clicks 0.062 codas 0.088
+J [('5979', 3.195, 3.231), ('5981', 3.138, 3.167), ('5987', 3.255, 3.475)] | spread clicks 0.059 codas 0.162
+R [('5759', 2.9, 2.917)] 
+pooled over the same whales: clicks 0.055, codas 0.127 ms
+E. The 2015 clock: names when another whole-minute shift is taken
+178 min: named in 2015 22 | other name than at 180: 0 | dives 32 right 0.478 p 0.079 | J 2015: 0 of 7
+180 min: named in 2015 24 | other name than at 180: 0 | dives 32 right 0.478 p 0.078 | J 2015: 0 of 7
+182 min: named in 2015 20 | other name than at 180: 0 | dives 27 right 0.400 p 0.240 | J 2015: 2 of 6
+183 min: named in 2015 16 | other name than at 180: 0 | dives 22 right 0.389 p 0.158 | J 2015: 0 of 5
+2015 first click after the tail, s: quartiles [191, 218, 232]
+2016 first click after the tail, s: quartiles [217, 257, 283]
+F. Jocasta (5987), every named file: [(3.255, 0.44, 'in'), (3.25, 0.77, 'in'), (3.28, 0.32, 'fails the gate'), (3.54, 0.45, 'in'), (3.01, 0.19, 'fails the gate'), (3.315, 0.33, 'fails the gate'), (3.51, 0.28, 'fails the gate')]
+G. Power on made-up whales (200 rounds, 199 shuffles; noise .03, 10% bad readings)
+tight, spread 0.27 (plan)          right 0.73 | MARK 0.92 | rule per 32 dives {'right': 11.1, 'refused': 20.3, 'wrong': 0.6}
+tight, spread of the clicks        right 0.60 | MARK 0.65 | rule per 32 dives {'refused': 25.8, 'right': 5.4, 'wrong': 0.8}
+loose 0.10, spread 0.27 (plan)     right 0.58 | MARK 0.48 | rule per 32 dives {'right': 4.9, 'refused': 24.8, 'wrong': 2.3}
+loose 0.10, spread of the clicks   right 0.41 | MARK 0.09 | rule per 32 dives {'refused': 26.4, 'wrong': 3.0, 'right': 2.6}
+loose 0.15, spread of the clicks   right 0.38 | MARK 0.09 | rule per 32 dives {'refused': 26.3, 'right': 2.3, 'wrong': 3.4}
+H. The table's sheets are not all one family. Units after the Social Unit column of Konrad and others 2018, GeneticData_byInd.xlsx, Zenodo 4932377: sheet F&U = F and U, sheet R holds TBB (5759) of unit S
+whales at least 0.1 ms from every other of their own unit: {'A': ['6088'], 'F': [], 'J': [], 'R': ['5732', '5731'], 'S': [], 'U': ['6058', '5562', '5151']} = 6 of 14
+spread inside a unit, units weighted alike: 0.117 ms
+planned score with candidates of the whale's own unit only: dives 29 right 0.476 shuffled 0.435 p 0.3493 | rule {'refused': 25, 'wrong': 4}
+sheet R, dives by whale: {'5731': '0 of 0', '5732': '2 of 2', '5759': '3 of 3'}

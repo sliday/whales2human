@@ -1,0 +1,8 @@
+11_244a: 320 s, 38 long, 61 m, pitch -20, 3.8 mg; 1388 s, 30 long, 28 m, pitch -15, 2.7 mg; 3372 s, 30 long, 28 m, pitch -29, 2.8 mg; 4278 s, 49 long, 27 m, pitch -14, 2.9 mg; 8057 s, 43 long, 40 m, pitch -5, 2.3 mg; 8508 s, 43 long, 58 m, pitch -10, 2.6 mg; 8587 s, 36 long, 60 m, pitch -6, 2.4 mg; 9322 s, 84 long, 55 m, pitch -6, 11.6 mg; 9438 s, 38 long, 74 m, pitch -5, 6.9 mg
+11_244b: 1332 s, 57 long, 15 m, pitch -11, 5.6 mg; 2286 s, 66 long, 89 m, pitch -54, 8.3 mg; 3431 s, 82 long, 115 m, pitch -45, 6.9 mg; 3859 s, 241 long, 59 m, pitch -82, 2.5 mg
+on the whale 12 stretches of 2 tags, 596 s; hanging free 1
+on the whale: test 1, mean height over chance +1.10 spreads, p 0.0020; test 2, common rate +8.20, p 0.0020
+   11_244a: common rate 21.6 a minute (p 0.002); 13.5 (p 0.739), 16.4 (p 0.948), 21.6 (p 0.014), 18.8 (p 0.335), 22.5 (p 0.044), 20.8 (p 0.002), 21.6 (p 0.447), 22.1 (p 0.002), 11.7 (p 0.339)
+   11_244b: common rate 10.4 a minute (p 0.226); 16.1 (p 0.709), 12.2 (p 0.437), 12.7 (p 0.168)
+hanging free: test 1, mean height over chance +1.64 spreads, p 0.0679; test 2, common rate +0.00, p 0.0040
+   11_244b: common rate 21.2 a minute (p 0.184); 21.2 (p 0.068)

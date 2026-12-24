@@ -1,0 +1,58 @@
+SHARED COURSE, two whales of one recording, at least two minutes at once
+  as planned                                                 +0.16 (+0.16 to +0.16)  22 pairs, 2 station-days, 1 weeks
+    aeon4                                                    +0.16 (+0.16 to +0.16)  22 pairs, 2 station-days, 1 weeks
+    without aeon4                                            0 pairs
+  20 degrees apart or more                                   +0.03 (+0.03 to +0.03)  18 pairs, 2 station-days, 1 weeks
+  30 degrees apart or more                                   +0.31 (+0.31 to +0.31)  13 pairs, 2 station-days, 1 weeks
+  45 degrees apart or more                                   +0.02 (+0.02 to +0.02)  11 pairs, 1 station-days, 1 weeks
+  both drifts 1 errors or more                               +0.17 (+0.17 to +0.17)  9 pairs, 1 station-days, 1 weeks
+  both drifts 2 errors or more                               +0.19 (+0.19 to +0.19)  3 pairs, 1 station-days, 1 weeks
+  every station-day once: +0.01, above 0 on 1 of 2 days
+  without any one station-day: -0.16 to +0.17
+  vertical wrong by 10 degrees, six ways: +0.27 +0.13 +0.06 +0.07 +0.35 +0.09
+  without echoes and trains with too few steady clicks       +0.57 (+0.57 to +0.57)  18 pairs, 2 station-days, 1 weeks
+  middle drift 0.14 degrees a minute
+WHALES OF DIFFERENT RECORDINGS, 12 degrees apart or more
+  up to 1.5 hours, later whale behind                        -0.30 (-0.99 to -0.30)  113 pairs, 4 station-days, 2 weeks
+  up to 1.5 hours, later whale ahead, maybe the same         +0.38 (+0.23 to +0.91)  155 pairs, 8 station-days, 4 weeks
+  1.5 to 5 hours                                             +0.09 (-0.16 to +0.16)  585 pairs, 7 station-days, 4 weeks
+  5 to 7.5 hours, the tide turned round                      +0.01 (+0.00 to +0.62)  360 pairs, 8 station-days, 5 weeks
+  11 to 14 hours, the tide back again                        -0.03 (-0.93 to -0.02)  248 pairs, 4 station-days, 2 weeks
+  1 to 3 days                                                +0.13 (-0.05 to +0.54)  959 pairs, 6 station-days, 3 weeks
+  three days apart or more, same phase of the tide           +0.02 (-0.05 to +0.08)  1525 pairs, 25 station-days, 15 weeks
+  three days apart or more, opposite phase                   -0.05 (-0.15 to +0.08)  1185 pairs, 24 station-days, 16 weeks
+
+All eight recorders inside the Gulf
+SHARED COURSE, two whales of one recording, at least two minutes at once
+  as planned                                                 +0.36 (+0.23 to +0.53)  260 pairs, 43 station-days, 26 weeks
+    aeon2                                                    +0.51 (+0.46 to +0.98)  37 pairs, 10 station-days, 5 weeks
+    without aeon2                                            +0.33 (+0.20 to +0.53)  223 pairs, 33 station-days, 21 weeks
+    aeon2-ecs                                                +0.38 (+0.10 to +0.78)  43 pairs, 16 station-days, 11 weeks
+    without aeon2-ecs                                        +0.35 (+0.22 to +0.54)  217 pairs, 27 station-days, 16 weeks
+    aeon3-geb                                                1 pairs
+    without aeon3-geb                                        +0.36 (+0.23 to +0.53)  259 pairs, 42 station-days, 25 weeks
+    aeon4                                                    +0.16 (+0.16 to +0.16)  22 pairs, 2 station-days, 1 weeks
+    without aeon4                                            +0.37 (+0.24 to +0.56)  238 pairs, 41 station-days, 25 weeks
+    aeon4-job                                                +0.36 (+0.20 to +0.62)  153 pairs, 11 station-days, 7 weeks
+    without aeon4-job                                        +0.35 (+0.17 to +0.54)  107 pairs, 32 station-days, 19 weeks
+    aeon5-wib                                                -1.00 (-1.00 to -1.00)  4 pairs, 3 station-days, 2 weeks
+    without aeon5-wib                                        +0.37 (+0.24 to +0.54)  256 pairs, 40 station-days, 25 weeks
+  20 degrees apart or more                                   +0.36 (+0.24 to +0.56)  215 pairs, 37 station-days, 22 weeks
+  30 degrees apart or more                                   +0.32 (+0.14 to +0.58)  163 pairs, 33 station-days, 21 weeks
+  45 degrees apart or more                                   +0.29 (+0.04 to +0.54)  113 pairs, 27 station-days, 21 weeks
+  both drifts 1 errors or more                               +0.40 (+0.26 to +0.60)  121 pairs, 32 station-days, 21 weeks
+  both drifts 2 errors or more                               +0.42 (+0.21 to +0.69)  64 pairs, 19 station-days, 14 weeks
+  every station-day once: +0.27, above 0 on 30 of 43 days
+  without any one station-day: +0.30 to +0.42
+  vertical wrong by 10 degrees, six ways: +0.37 +0.35 +0.35 +0.31 +0.37 +0.37
+  without echoes and trains with too few steady clicks       +0.37 (+0.22 to +0.54)  225 pairs, 39 station-days, 23 weeks
+  middle drift 0.20 degrees a minute
+WHALES OF DIFFERENT RECORDINGS, 12 degrees apart or more
+  up to 1.5 hours, later whale behind                        +0.02 (-0.10 to +0.17)  1219 pairs, 77 station-days, 43 weeks
+  up to 1.5 hours, later whale ahead, maybe the same         +0.39 (+0.34 to +0.46)  1774 pairs, 99 station-days, 53 weeks
+  1.5 to 5 hours                                             +0.10 (+0.03 to +0.21)  5867 pairs, 108 station-days, 53 weeks
+  5 to 7.5 hours, the tide turned round                      -0.09 (-0.16 to +0.04)  3295 pairs, 90 station-days, 45 weeks
+  11 to 14 hours, the tide back again                        -0.03 (-0.16 to +0.05)  1879 pairs, 64 station-days, 32 weeks
+  1 to 3 days                                                -0.02 (-0.13 to +0.04)  15551 pairs, 136 station-days, 49 weeks
+  three days apart or more, same phase of the tide           -0.01 (-0.03 to +0.01)  77736 pairs, 250 station-days, 85 weeks
+  three days apart or more, opposite phase                   +0.01 (-0.01 to +0.02)  75869 pairs, 250 station-days, 86 weeks

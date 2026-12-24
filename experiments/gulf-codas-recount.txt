@@ -1,0 +1,71 @@
+1. FIRST LOOK
+  call: 72 cards, share judged yes 0.229, by both 0.181
+  sham: 47 cards, share judged yes 0.000, by both 0.000
+  hidden: 24 cards, share judged yes 0.958, by both 0.917
+  share of real calls 0.239 (judge A 0.212, judge B 0.264, both must agree 0.197)
+2. TESTS 1 AND 2
+  table 9577 rows; echo rule drops 707 (0 at zero offset); among codas and runs 593 of 8253
+  the same rule with originals 10-18 s earlier would drop 429, 30-38 s earlier 392
+  after echo rule and clear: 2654 calls, 242 runs, 40 hours, 36 encounters
+  pairs at 0.15-1 s: 120, at 1-3 s: 241, C = 1.174 (97.5%: 0.946 to 1.457)
+  callers moved apart, 1,000 sets: median 0.993, 98.75% point 1.305
+  C without one encounter: 1.110 (without 14) to 1.209 (without 18)
+  reading 1: Undetermined ('does not transfer' by the numbers, withheld: share of real calls < 0.8)
+  run/coda pairs at 0.15-10 s: 155, run first in 86 = 0.555 (97.5%: 0.473 to 0.637); control 10-60 s: 0.559 of 746; without one encounter 0.541 to 0.574
+  reading 2: Undetermined
+  Variants
+   no echo rule: 2856 calls, 271 runs; 152/333, C 1.076 (0.872 to 1.327); run first 126/254 = 0.496 (0.424 to 0.569), control 0.545
+   echo offset free, 3 ms window: 2574 calls, 229 runs; 106/213, C 1.174 (0.919 to 1.499); run first 76/129 = 0.589 (0.493 to 0.685), control 0.564
+   echo offset later in time only: 2664 calls, 242 runs; 121/246, C 1.160 (0.931 to 1.445); run first 87/157 = 0.554 (0.472 to 0.637), control 0.559
+   echo originals only codas and runs: 2696 calls, 242 runs; 127/257, C 1.165 (0.931 to 1.458); run first 88/163 = 0.540 (0.457 to 0.623), control 0.561
+   literal kinds of the plan: 2648 calls, 235 runs; 119/241, C 1.164 (0.938 to 1.445); run first 86/154 = 0.558 (0.477 to 0.640), control 0.553
+   check on 7 July (plan: 9/17, C 1.28 (0.21 to 7.87); 0.42 of 31, control 0.38): 9/17, C 1.28 (0.20 to 8.15); 0.42 of 31, control 0.38
+3. TEST 3
+  all runs after the echo rule: 646 runs, 185 qualify on 26 dates, 44 of 80 forecasts right
+    matched 29 on 12 dates, right 13, peers give 7.00, gain +0.207
+    95% interval -0.006 to +0.420 (with t: -0.032 to +0.446); without any one date +0.148 to +0.272
+    equal weight per date: gain +0.274 (-0.043 to +0.591)
+    reading 3: Undetermined
+    accepted by 2: 2 matched, right 0, peers 0.50, excess -0.50, per forecast -0.250
+    accepted by 1: 6 matched, right 3, peers 2.00, excess +1.00, per forecast +0.167
+    accepted by 0: 21 matched, right 10, peers 4.50, excess +5.50, per forecast +0.262
+  without gaps 1.8-2.2 times the one before: 646 runs, 185 qualify on 26 dates, 33 of 57 forecasts right
+    matched 17 on 11 dates, right 8, peers give 3.50, gain +0.265
+    95% interval -0.024 to +0.553 (with t: -0.063 to +0.593); without any one date +0.200 to +0.322
+    equal weight per date: gain +0.295 (-0.069 to +0.660)
+    reading 3: Undetermined
+  only runs accepted by both, peers too: 50 runs, 40 qualify on 18 dates, 5 of 12 forecasts right
+    matched 2 on 2 dates, right 0, peers give 0.00, gain +0.000
+  no echo rule: 720 runs, 201 qualify on 27 dates, 47 of 86 forecasts right
+    matched 32 on 14 dates, right 16, peers give 8.17, gain +0.245
+    95% interval +0.041 to +0.448 (with t: +0.021 to +0.469); without any one date +0.194 to +0.306
+    equal weight per date: gain +0.343 (+0.054 to +0.633)
+    reading 3: Holds
+  rows of any kind: 8870 runs, 190 qualify on 26 dates, 45 of 83 forecasts right
+    matched 30 on 12 dates, right 14, peers give 7.67, gain +0.211
+    95% interval -0.048 to +0.470 (with t: -0.080 to +0.502); without any one date +0.123 to +0.274
+    equal weight per date: gain +0.265 (-0.054 to +0.585)
+    reading 3: Undetermined
+  literal kinds: 627 runs, 182 qualify on 26 dates, 43 of 76 forecasts right
+    matched 26 on 12 dates, right 13, peers give 6.67, gain +0.244
+    95% interval +0.011 to +0.476 (with t: -0.018 to +0.505); without any one date +0.181 to +0.325
+    equal weight per date: gain +0.293 (-0.002 to +0.588)
+    reading 3: Holds
+  7 July (plan: 22 runs, 5 of 6, matched 5 of 5 against 3.00): 38 runs, 22 qualify on 1 dates, 5 of 6 forecasts right
+    matched 5 on 1 dates, right 5, peers give 3.00, gain +0.400
+4. SECOND LOOK (accepted by both / one / none)
+  loud calls: 101 / 53 / 342 of 496
+  runs of test 3: 40 / 31 / 116 of 187
+  sham: 0 / 0 / 40 of 40
+  hidden at 16 dB: 11 / 2 / 7 of 20
+  hidden at 20 dB: 17 / 1 / 2 of 20
+  rows without exactly one call in the table: 0
+5. CONFIRMED CALLS (both judges)
+  confirmed 133 (Counter({'coda': 82, 'run': 51})); after echo rule, clear, 4+ clicks: 106 in 20 hours; joins 3, waits 6
+  confirmed codas 82 in 14 hours (81 after the echo rule):
+   2018-07-09T10:55:00 35 (35), 2018-06-28T10:49:44 15 (15), 2018-07-04T00:52:24 11 (10), 2018-08-02T06:06:23 4 (4), 2018-09-09T22:24:54 3 (3), 2018-09-18T06:28:53 3 (3), 2018-09-19T10:29:27 3 (3), 2018-05-21T15:31:38 2 (2), 2018-06-15T13:43:34 1 (1), 2018-07-05T07:53:01 1 (1), 2018-07-13T14:57:00 1 (1), 2018-07-28T01:03:54 1 (1), 2018-08-06T03:08:15 1 (1), 2018-09-18T05:28:52 1 (1)
+6. RHYTHM: codas of exactly four clicks with gaps 36-65, 215-300, 170-290 ms
+  forty hours: 24 of 1705 four-click codas, in 5 of 40 hours
+   2018-07-09T10:55:00 13/58, 2018-06-28T10:49:44 8/23, 2018-05-25T10:33:27 1/49, 2018-07-04T00:52:24 1/37, 2018-07-04T11:52:37 1/6
+  7 July: 29 of 136 four-click codas, in 2 of 2 hours
+   2018-07-07T09:54:01 17/77, 2018-07-07T10:54:02 12/59

@@ -1,0 +1,94 @@
+NO NAME
+calls 2454 runs 1634 blocks 480 nights 60
+
+1 STRICT TEST: share right 0.5198, chance 0.4999 (sd 0.0173), p 0.1050; without 3 p 0.2350  not shown
+   bat 1: 0.534 against 0.501, p 0.165, weight 303
+   bat 2: 0.514 against 0.498, p 0.330, weight 289
+   bat 3: 0.535 against 0.500, p 0.150, weight 281
+   bat 4: 0.497 against 0.500, p 0.525, weight 281
+   background before the voice: 0.4954, p 0.6450; voice over background p 0.1500
+
+2 ACROSS CALLERS: share right 0.4958, chance 0.5029 (sd 0.0169), p 0.6950; without 4 p 0.8450  not shown
+   bat 1: 0.512 against 0.505, p 0.390, weight 303
+   bat 2: 0.484 against 0.503, p 0.755, weight 289
+   bat 3: 0.460 against 0.503, p 0.945, weight 281
+   bat 4: 0.527 against 0.501, p 0.100, weight 281
+
+3 LEARNED IN THE SLEEPING CLUSTER, TESTED ELSEWHERE: share right 0.4882, chance 0.5003 (sd 0.0232), p 0.7100; without 2 p 0.8350  not shown
+   bat 1: 0.468 against 0.500, p 0.755, weight 81
+   bat 2: 0.523 against 0.498, p 0.295, weight 94
+   bat 3: 0.459 against 0.502, p 0.830, weight 105
+   bat 4: 0.504 against 0.501, p 0.480, weight 93
+
+4 THE LISTENER'S OWN VOICE IN THE CALL: share right 0.5060, chance 0.4992 (sd 0.0137), p 0.3050; without 4 p 0.5850  not shown
+   bat 1: 0.474 against 0.499, p 0.825, weight 303
+   bat 2: 0.483 against 0.502, p 0.775, weight 289
+   bat 3: 0.531 against 0.499, p 0.135, weight 281
+   bat 4: 0.536 against 0.497, p 0.045, weight 281
+
+5 PUBLISHED-STYLE, three commonest partners, share right in each class averaged: 0.3407, free deal 0.3302, p 0.210
+  same, labels dealt again inside the night: 0.3407 against 0.3220, p 0.065
+
+A SIGN OF ITS OWN FOR EVERY CALLER AND PARTNER
+calls 2454 runs 1634 blocks 480 nights 60
+
+1 STRICT TEST: share right 0.9775, chance 0.4994 (sd 0.0172), p 0.0050; without 3 p 0.0050  YES
+   bat 1: 0.982 against 0.502, p 0.005, weight 303
+   bat 2: 0.968 against 0.496, p 0.005, weight 289
+   bat 3: 0.985 against 0.500, p 0.005, weight 281
+   bat 4: 0.975 against 0.500, p 0.005, weight 281
+   background before the voice: 0.4954, p 0.6450; voice over background p 0.0050
+
+2 ACROSS CALLERS: share right 0.4787, chance 0.5026 (sd 0.0178), p 0.9100; without 1 p 1.0000  not shown
+   bat 1: 0.569 against 0.504, p 0.005, weight 303
+   bat 2: 0.437 against 0.502, p 0.995, weight 289
+   bat 3: 0.488 against 0.504, p 0.710, weight 281
+   bat 4: 0.421 against 0.500, p 1.000, weight 281
+
+3 LEARNED IN THE SLEEPING CLUSTER, TESTED ELSEWHERE: share right 0.9743, chance 0.5002 (sd 0.0238), p 0.0050; without 3 p 0.0050  YES
+   bat 1: 0.975 against 0.498, p 0.005, weight 81
+   bat 2: 0.968 against 0.500, p 0.005, weight 94
+   bat 3: 0.989 against 0.502, p 0.005, weight 105
+   bat 4: 0.966 against 0.500, p 0.005, weight 93
+
+4 THE LISTENER'S OWN VOICE IN THE CALL: share right 0.5213, chance 0.4998 (sd 0.0137), p 0.0650; without 3 p 0.2700  not shown
+   bat 1: 0.514 against 0.499, p 0.305, weight 303
+   bat 2: 0.477 against 0.504, p 0.860, weight 289
+   bat 3: 0.551 against 0.499, p 0.025, weight 281
+   bat 4: 0.543 against 0.497, p 0.040, weight 281
+
+5 PUBLISHED-STYLE, three commonest partners, share right in each class averaged: 0.8091, free deal 0.3299, p 0.005
+  same, labels dealt again inside the night: 0.8091 against 0.3254, p 0.005
+
+ONE SIGN FOR A PARTNER, USED BY ALL
+calls 2454 runs 1634 blocks 480 nights 60
+
+1 STRICT TEST: share right 0.9769, chance 0.5001 (sd 0.0169), p 0.0050; without 1 p 0.0050  YES
+   bat 1: 0.982 against 0.502, p 0.005, weight 303
+   bat 2: 0.976 against 0.499, p 0.005, weight 289
+   bat 3: 0.971 against 0.500, p 0.005, weight 281
+   bat 4: 0.978 against 0.501, p 0.005, weight 281
+   background before the voice: 0.4954, p 0.6450; voice over background p 0.0050
+
+2 ACROSS CALLERS: share right 0.9839, chance 0.5024 (sd 0.0168), p 0.0050; without 2 p 0.0050  YES
+   bat 1: 0.987 against 0.505, p 0.005, weight 303
+   bat 2: 0.989 against 0.501, p 0.005, weight 289
+   bat 3: 0.986 against 0.503, p 0.005, weight 281
+   bat 4: 0.974 against 0.500, p 0.005, weight 281
+
+3 LEARNED IN THE SLEEPING CLUSTER, TESTED ELSEWHERE: share right 0.9747, chance 0.5009 (sd 0.0236), p 0.0050; without 2 p 0.0050  YES
+   bat 1: 0.980 against 0.501, p 0.005, weight 81
+   bat 2: 0.980 against 0.499, p 0.005, weight 94
+   bat 3: 0.969 against 0.503, p 0.005, weight 105
+   bat 4: 0.970 against 0.500, p 0.005, weight 93
+
+4 THE LISTENER'S OWN VOICE IN THE CALL: share right 0.4162, chance 0.4998 (sd 0.0144), p 1.0000; without 3 p 1.0000  not shown
+   bat 1: 0.389 against 0.499, p 1.000, weight 303
+   bat 2: 0.381 against 0.504, p 1.000, weight 289
+   bat 3: 0.508 against 0.500, p 0.370, weight 281
+   bat 4: 0.386 against 0.496, p 1.000, weight 281
+
+5 PUBLISHED-STYLE, three commonest partners, share right in each class averaged: 0.8322, free deal 0.3302, p 0.005
+  same, labels dealt again inside the night: 0.8322 against 0.3240, p 0.005
+
+toy checks passed

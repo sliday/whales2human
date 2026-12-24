@@ -1,0 +1,22 @@
+MPLTM538-2012 p38 CB  call  bars  28  distance from the middle of a day: sd 0.12
+MPLTM546-2013 p60 CB  call  bars  58  distance from the middle of a day: sd 0.10
+MPLTM546-2013 p59 CB  click bars 150  distance from the middle of a day: sd 0.14
+MPLTM546-2013 p60 PT  call  bars   8  distance from the middle of a day: sd 0.11
+MPLTM546-2013 p59 PT  click bars  76  distance from the middle of a day: sd 0.11
+MPLTM551-2014 p76 CB  call  bars  68  distance from the middle of a day: sd 0.15
+MPLTM551-2014 p70 CB  click bars  40  distance from the middle of a day: sd 0.16
+MPLTM551-2014 p76 PT  call  bars  27  distance from the middle of a day: sd 0.15
+MPLTM551-2014 p74 PT  call  bars   1  distance from the middle of a day: sd 0.00
+MPLTM551-2014 p70 PT  click bars  50  distance from the middle of a day: sd 0.19
+MPLTM551-2014 p76 QN  call  bars  36  distance from the middle of a day: sd 0.18
+MPLTM551-2014 p70 QN  click bars  61  distance from the middle of a day: sd 0.20
+MPLTM646-2020 p39 CB  call  bars 135  distance from the middle of a day: sd 0.28
+MPLTM646-2020 p39 KOA call  bars  25  distance from the middle of a day: sd 0.30
+MPLTM535-2012 p47 QC  call  bars  22  distance from the middle of a day: sd 0.13
+MPLTM535-2012 p47 QC  click bars  20  distance from the middle of a day: sd 0.08
+MPLTM542-2013 p49 QC  call  bars  17  distance from the middle of a day: sd 0.08
+MPLTM542-2013 p49 QC  click bars  37  distance from the middle of a day: sd 0.08
+MPLTM550-2014 p52 QC  call  bars  16  distance from the middle of a day: sd 0.10
+MPLTM550-2014 p51 QC  click bars  11  distance from the middle of a day: sd 0.07
+MPLTM550-2014 p51 QC  click bars   2  distance from the middle of a day: sd 0.01
+exact times from pictures and file names: 44 fall on a bar of the same day and hour, 11 lie in a drawn period without a bar, 22 in periods without a drawing

@@ -1,0 +1,17 @@
+beyond 135 degrees, all: by the left, southern 71% (4 tags, 85), northern 38% (12 tags, 213), difference +32 points, exact two-sided p 0.0093 of 1820
+beyond 135 degrees, without 10_264m: by the left, southern 64% (3 tags, 75), northern 38% (12 tags, 213), difference +26 points, exact two-sided p 0.0440 of 455
+beyond 135 degrees, 2010 only: by the left, southern 68% (2 tags, 55), northern 34% (2 tags, 60), difference +34 points, exact two-sided p 0.3333 of 6
+beyond 135 degrees, males: by the left, southern 60% (2 tags, 68), northern 37% (7 tags, 115), difference +23 points, exact two-sided p 0.2778 of 36
+beyond 135 degrees, females: by the left, southern 81% (2 tags, 17), northern 40% (5 tags, 98), difference +41 points, exact two-sided p 0.0476 of 21
+beyond 90 degrees, all: by the left, southern 67% (4 tags, 114), northern 37% (15 tags, 408), difference +30 points, exact two-sided p 0.0116 of 3876
+beyond 90 degrees, without 10_264m: by the left, southern 60% (3 tags, 104), northern 37% (15 tags, 408), difference +23 points, exact two-sided p 0.0735 of 816
+beyond 90 degrees, 2010 only: by the left, southern 67% (2 tags, 72), northern 23% (3 tags, 156), difference +44 points, exact two-sided p 0.1000 of 10
+beyond 90 degrees, males: by the left, southern 57% (2 tags, 95), northern 39% (10 tags, 205), difference +18 points, exact two-sided p 0.2879 of 66
+beyond 90 degrees, females: by the left, southern 78% (2 tags, 19), northern 34% (5 tags, 203), difference +44 points, exact two-sided p 0.0476 of 21
+full turns, all: by the left, southern 86% (3 tags, 26), northern 58% (8 tags, 55), difference +28 points, exact two-sided p 0.1273 of 165
+full turns, without 10_264m: by the left, southern 88% (2 tags, 16), northern 58% (8 tags, 55), difference +30 points, exact two-sided p 0.1778 of 45
+full turns, 2010 only: by the left, southern 78% (2 tags, 23), northern 61% (2 tags, 19), difference +18 points, exact two-sided p 0.3333 of 6
+full turns, males: by the left, southern 88% (2 tags, 16), northern 66% (5 tags, 28), difference +22 points, exact two-sided p 0.3333 of 21
+full turns, females: by the left, southern 80% (1 tags, 10), northern 45% (3 tags, 27), difference +35 points, exact two-sided p 0.5000 of 4
+southern median depth below 5 m 21 m, share of time below 5 m 0.21, rolls beyond 90 degrees an hour 4.0
+northern median depth below 5 m 23 m, share of time below 5 m 0.44, rolls beyond 90 degrees an hour 3.4

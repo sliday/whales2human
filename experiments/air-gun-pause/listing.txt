@@ -1,0 +1,6 @@
+$ python3 listing.py recordings.csv.gz TABLES
+test: 79871 recordings, 756 GB, last changed in the archive on 2026-03-02
+  SHA-256 of all names and MD5: 53bd44516368d766906c97f6d3bd495f62dc98c9764a326228da0e3e6a0c6a48
+  the same recordings as in the tables: True
+development: 24192 recordings, 217 GB, last changed in the archive on 2026-03-02
+  SHA-256 of all names and MD5: 197b5a2434b745bbb9b9f33fd04c159c3b86a74d937c2735665db17228729f4c

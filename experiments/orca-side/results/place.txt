@@ -1,0 +1,10 @@
+lean of the tag, degrees, plus to the right flank (how far it moved): 09_234a +62 (1), 09_235a +59 (0), 09_237c -74 (0), 09_237d -58 (11), 09_239a -43 (0), 09_240a -71 (5), 09_244a +57 (5), 09_245b +63 (11), 09_247a -74 (0), 10_256a +84 (23), 10_261a +21 (0), 10_261m +58 (0), 10_264m -38 (0), 10_265a +68 (0), 10_265m +23 (0), 11_224a -54 (0), 11_224b +79 (0), 11_244a -60 (35), 11_244b -70 (0), 11_245a +64 (6), 11_246a +36 (70), 11_248a -49 (0), 11_248b -41 (0), 14_263m +49 (7), 14_264m +27 (0)
+frames that are not mirrored between tag and whale: 25 of 25
+beyond 135 degrees, 16 tags (no lean for []): lean against the share by the left side r +0.10, two-sided p 0.718
+   tags on the left flank: 5, by the left side 43%, from 12 to 90
+   tags on the right flank: 11, by the left side 48%, from 20 to 74
+   spread of the tags with the lean taken out 17.7 points, dives dealt anew 14.1, p 0.0290
+beyond 90 degrees, 19 tags (no lean for []): lean against the share by the left side r -0.05, two-sided p 0.847
+   tags on the left flank: 6, by the left side 46%, from 8 to 90
+   tags on the right flank: 13, by the left side 43%, from 15 to 70
+   spread of the tags with the lean taken out 19.7 points, dives dealt anew 11.7, p 0.0003

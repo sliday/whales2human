@@ -1,0 +1,3 @@
+8 pairs on 7 days, 46 hunts that overlap: [('sw14_119a', 'b', 4), ('sw15_061b', 'c', 5), ('sw15_078a', 'c', 7), ('sw15_078c', 'd', 7), ('sw15_090a', 'b', 6), ('sw15_091a', 'b', 6), ('sw18_140a', 'b', 7), ('sw02_254a', 'c', 4)]
+NO VOTE. Paces of two whales from hunt to hunt: r +0.56, one-sided p 0.0004
+    pair by pair: sw14_119a/b -0.58, sw15_061b/c +0.40, sw15_078a/c +0.72, sw15_078c/d +0.79, sw15_090a/b -0.26, sw15_091a/b +0.88, sw18_140a/b +0.72, sw02_254a/c +0.87

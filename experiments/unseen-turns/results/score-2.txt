@@ -1,0 +1,18 @@
+all three seasons (the planned score)          +0.026 (-0.093 to +0.182)  358 recordings, 50 encounters
+  tracks mirrored by a coin, 1,000 times: 95% within -0.164 to +0.177, 37.8% as high as the real one
+planned attempts to break it
+  bearings at least 15 degrees apart           -0.033 (-0.251 to +0.179)  278 recordings, 41 encounters
+  without ble20190826                          +0.047 (-0.128 to +0.223)  350 recordings, 49 encounters
+  without ble20190826, ble20180909             +0.022 (-0.170 to +0.263)  313 recordings, 48 encounters
+  2017-2018 alone                              -0.066 (-0.458 to +0.162)  87 recordings, 15 encounters
+  2018-2019 alone                              -0.026 (-0.140 to +0.032)  161 recordings, 21 encounters
+  2019-2020 alone                              +0.504 (+0.050 to +1.234)  110 recordings, 14 encounters
+  both whales within 2.5 km                    +0.065 (-0.097 to +0.284)  189 recordings, 39 encounters
+  same side of the recorder                    +0.022 (-0.105 to +0.181)  344 recordings, 49 encounters
+  opposite sides                               +0.025 (-0.491 to +0.267)  78 recordings, 19 encounters
+described, not judged
+  every neighbour, not only the nearest        -0.014 (-0.145 to +0.075)  358 recordings, 50 encounters
+  a turn copied 0 s later                      -0.024 (-0.306 to +0.187)  358 recordings, 50 encounters
+  a turn copied 120 s later                    +0.008 (-0.142 to +0.278)  358 recordings, 50 encounters
+  a turn copied 240 s later                    +0.117 (-0.190 to +0.362)  358 recordings, 50 encounters
+  without allowing for a common bearing error     +0.026;  common bearing error itself +0.011

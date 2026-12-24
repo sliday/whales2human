@@ -1,0 +1,14 @@
+clip detail
+227 2005-02-03 5560 5R2 5 1 0 0 4 4 0 0
+251 2005-02-03 5561 5R2 5 1 0 0 4 4 0 0
+overlap 227/251 [{'clip': 227, 'other': 251, 'before': 61772, 'after': 61331}]
+marks, unmasked, context intact, clean 1275 1237 1237 692
+stage clips same-day-type-pairs cross-type-pairs transitions
+original 231 7 1 2
+pulse 225 7 1 2
+intact 225 7 1 2
+clean 112 5 0 0
+final 79 5 0 0
+extra raw matches, all matches outside 231 136 136
+context fully repeated 227 251 4 4
+context fully repeated 251 227 4 4

@@ -1,0 +1,44 @@
+1. HOW WRONG IS THE CHART UNDER THE GROUP?
+the greatest depth of the dive is below the charted floor in 53 of 219 hunts: by more than 50 m in 22, more than 100 m in 11, more than 200 m in 4, at most by 327 m
+of the hunts below the chart, median 33 m below
+
+2. DATE BY DATE AND WHALE BY WHALE
+date 2007-03-27:  44 hunts, charted floor median  424 m (313 to 852), within a whale and date the floor changes by 122 m and the hunting depth by  83 m, room median   72 m, at the floor  27 (61%), below the chart 10
+date 2007-03-28:  91 hunts, charted floor median  528 m (261 to 1034), within a whale and date the floor changes by 187 m and the hunting depth by 171 m, room median   61 m, at the floor  55 (60%), below the chart 26
+date 2007-03-29:  84 hunts, charted floor median  874 m (424 to 1008), within a whale and date the floor changes by 121 m and the hunting depth by 185 m, room median  283 m, at the floor  24 (29%), below the chart 17
+whale 4400837:  70 hunts, charted floor median  612 m (348 to 1034), within a whale and date the floor changes by 162 m and the hunting depth by 154 m, room median  149 m, at the floor  27 (39%), below the chart 14
+whale 4405841:  73 hunts, charted floor median  611 m (266 to 1019), within a whale and date the floor changes by 154 m and the hunting depth by 157 m, room median  124 m, at the floor  33 (45%), below the chart 15
+whale 4405843:  11 hunts, charted floor median  396 m (327 to 644), within a whale and date the floor changes by  82 m and the hunting depth by  53 m, room median   57 m, at the floor   8 (73%), below the chart  2
+whale 4405963:  65 hunts, charted floor median  642 m (261 to 1024), within a whale and date the floor changes by 149 m and the hunting depth by 191 m, room median   43 m, at the floor  38 (58%), below the chart 22
+
+3. ARE COMPANIONS OVER THE SAME FLOOR?
+matched whales are 0.7 km apart in the median, a tenth over 2.3 km
+the charted floors of two matched whales agree at +0.91; by date 03-27 +0.83, 03-28 +0.97, 03-29 +0.76
+their hunting depths at +0.57; by date 03-27 +0.68, 03-28 +0.63, 03-29 +0.50
+
+4. THE SAME WHALE AND FLOOR, HUNTS WELL ABOVE THE FLOOR AND HUNTS AT IT
+hunts with 100 m of room or more       113 hunts                                                 follow +0.58 (chance +0.00) p 0.0010 | slope +0.49 | agreement +0.64, floor out +0.53, drop +0.11 (chance +0.02) p 0.0255
+hunts with 200 m of room or more        80 hunts                                                 follow +0.61 (chance +0.00) p 0.0005 | slope +0.53 | agreement +0.67, floor out +0.57, drop +0.10 (chance +0.02) p 0.0315
+hunts at the floor or below the chart  106 hunts                                                 follow +0.85 (chance +0.00) p 0.0005 | slope +0.90 | agreement +0.78, floor out +0.60, drop +0.19 (chance +0.02) p 0.0020
+
+5. COULD A WRONG CHART HIDE THE FLOOR? Made-up seas where the floor is all there is, 120 each, memory 1 h
+real result for comparison: follow +0.45, the floor takes out 17%, 24% of dives below the chart, 5% by more than 100 m, 2% by more than 200 m, median room 111 m
+place off 0.5 km, chart wrong   0 m: agreement +0.56, follow +0.79, floor takes out 101%, dives below the chart  6%, by more than 100 m  0%, 200 m  0%, median room 129 m | takes out 17% or less in  0% of seas | rule: THE SEA FLOOR 100%
+place off 1.0 km, chart wrong 100 m: agreement +0.56, follow +0.67, floor takes out  50%, dives below the chart 18%, by more than 100 m  5%, 200 m  1%, median room 138 m | takes out 17% or less in  1% of seas | rule: UNDECIDED 50%, THE SEA FLOOR 48%, NOT THE SEA FLOOR 2%
+place off 1.0 km, chart wrong 150 m: agreement +0.62, follow +0.61, floor takes out  28%, dives below the chart 23%, by more than 100 m 10%, 200 m  3%, median room 141 m | takes out 17% or less in 18% of seas | rule: UNDECIDED 55%, NOT THE SEA FLOOR 42%, THE SEA FLOOR 2%
+place off 1.0 km, chart wrong 200 m: agreement +0.67, follow +0.54, floor takes out  16%, dives below the chart 27%, by more than 100 m 14%, 200 m  7%, median room 143 m | takes out 17% or less in 64% of seas | rule: NOT THE SEA FLOOR 88%, UNDECIDED 12%
+place off 1.0 km, chart wrong 300 m: agreement +0.75, follow +0.44, floor takes out   6%, dives below the chart 33%, by more than 100 m 22%, 200 m 14%, median room 143 m | takes out 17% or less in 98% of seas | rule: NOT THE SEA FLOOR 100%
+place off 2.0 km, chart wrong 300 m: agreement +0.68, follow +0.36, floor takes out   6%, dives below the chart 33%, by more than 100 m 22%, 200 m 15%, median room 149 m | takes out 17% or less in 95% of seas | rule: NOT THE SEA FLOOR 99%, UNDECIDED 1%
+
+6. NO CHART NEEDED: THE SAME PLACE AT ANOTHER HOUR. If the floor sets the depth, two hunts at one place are alike whenever they happen
+same place (under 0.5 km), same time, two whales        45 pairs of hunts, 10 of the 10 whales and dates: depths differ by  81 m in the median, chance 138 m, p 0.0335. Charted floors differ by   7 m
+same place, 1 to 6 h apart, two whales                  19 pairs of hunts,  6 of the 10 whales and dates: depths differ by 214 m in the median, chance 197 m, p 0.6055. Charted floors differ by  18 m
+same place, over 6 h apart, two whales                   9 pairs of hunts,  6 of the 10 whales and dates: depths differ by 205 m in the median, chance 176 m, p 0.6720. Charted floors differ by   2 m
+same place, over 6 h apart, one whale                   4 pairs of hunts, too few
+same place (under 1 km), over 6 h apart, any whales     46 pairs of hunts,  7 of the 10 whales and dates: depths differ by 202 m in the median, chance 170 m, p 0.7425. Charted floors differ by  10 m
+over 3 km away, same time, two whales                   17 pairs of hunts,  7 of the 10 whales and dates: depths differ by 114 m in the median, chance 138 m, p 0.3655. Charted floors differ by 111 m
+over 3 km away, over 6 h apart, two whales           13045 pairs of hunts, 10 of the 10 whales and dates: depths differ by 153 m in the median, chance 146 m, p 0.9985. Charted floors differ by 253 m
+
+7. A SECOND CHART: SRTM15+ v1 (Sandwell, Becker and Smith), the chart the authors of the tags used
+under the 219 hunts the two charts differ by 20 m in the median and by more than 100 m under 6. By the second chart the floor is at 594 m in the median, 107 hunts are at the floor and 47 below the chart
+the March group, second chart                  follow +0.46 (chance +0.01) p 0.0155 | slope +0.45 | agreement +0.57, floor out +0.48, drop +0.09 (chance +0.02) p 0.0425

@@ -1,0 +1,2 @@
+378 beats; gap before: short 0.90 s (132), long 1.29 s (128)
+THE VOTE: stretch 1.09, shift -0.01 s, likeness 0.48; exponent +0.24 (95% +0.07 to +0.83) -> undecided

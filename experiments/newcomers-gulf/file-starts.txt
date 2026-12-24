@@ -1,0 +1,39 @@
+69 of 1365 usable tracks begin within a minute of the start of a file
+42 of 655 newcomers begin within ten minutes of it, 0 within two
+without these newcomers
+first whales of other days give +0.008 (sd 0.030) every newcomer alike, +0.008 (sd 0.025) every pair alike, +0.006 (sd 0.066) every day alike
+1635 pairs, 613 newcomers, 32 days
+1. The newcomer takes up the pace of the first whale, less chance
+  every newcomer alike   -0.019 (-0.069 to +0.018)
+  every pair alike       -0.012 (-0.056 to +0.010)
+  every day alike        -0.079 (-0.177 to +0.009)
+   without the heaviest day, 20180917
+  every newcomer alike   -0.028 (-0.080 to +0.016)
+  every pair alike       -0.024 (-0.068 to +0.005)
+  every day alike        -0.082 (-0.179 to +0.008)
+2. The same newcomers and whales that had fallen silent up to two hours before, less chance
+  every newcomer alike   -0.018 (-0.040 to +0.001)
+  every pair alike       -0.010 (-0.030 to +0.000)
+  every day alike        -0.038 (-0.120 to +0.039)
+   the whale heard now less the silent one, newcomers that have both
+  every newcomer alike   +0.003 (-0.049 to +0.044)
+  every pair alike       -0.001 (-0.038 to +0.020)
+  every day alike        -0.038 (-0.153 to +0.084)
+1: NOT SHOWN, taking over 10% excluded | 2: NOT SHOWN
+Without a vote
+  2018: 1594 pairs
+  every newcomer alike   -0.008 (-0.062 to +0.030)
+  every pair alike       -0.010 (-0.058 to +0.012)
+  every day alike        -0.091 (-0.201 to +0.012)
+  2018, files drawn first: 520 pairs
+  every newcomer alike   +0.033 (-0.032 to +0.127)
+  every pair alike       +0.022 (-0.041 to +0.092)
+  every day alike        +0.043 (-0.205 to +0.270)
+  2018, the others: 1074 pairs
+  every newcomer alike   -0.030 (-0.088 to +0.022)
+  every pair alike       -0.028 (-0.075 to +0.005)
+  every day alike        -0.134 (-0.226 to -0.047)
+  2019: 41 pairs
+  every newcomer alike   -0.088 (-0.175 to +0.004)
+  every pair alike       -0.038 (-0.129 to +0.051)
+  every day alike        -0.014 (-0.126 to +0.112)

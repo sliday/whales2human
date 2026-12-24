@@ -1,0 +1,10 @@
+snapshot rows: 313 case-folded labels: 89
+snapshot dates: 23
+video references: 75 multi-label references: 29
+snapshot-time groups: 267 multi-label groups: 38
+multi-label snapshot dates: 12
+flight rows: 914 unique paths: 914
+flight days: 31 listed duration hours: 77.664
+exact case-insensitive clip basename overlaps: 0
+tree blobs: 66 common audio/video extension blobs: 0
+No aligned acoustic file, verified caller, or continuous recipient tracking tested.

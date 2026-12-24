@@ -1,0 +1,1 @@
+departures 24 pairs 63 effect 0.55 (-0.24 to 1.33) p=0.0750

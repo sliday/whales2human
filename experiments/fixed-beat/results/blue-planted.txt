@@ -1,0 +1,4 @@
+385 beats
+true exponent 0: found +0.00, spread 0.000
+true exponent 0.2: found +0.20, spread 0.000
+true exponent 0.5: found +0.50, spread 0.005

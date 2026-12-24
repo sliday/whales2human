@@ -1,0 +1,6 @@
+3140 pairs of visits at least a day apart, 2522 by two different whales, 618 by one whale; 782 different hours, 235 blocks, 15 whales
+  the place makes 0% of the news: found in 6% of 150 seas, agreement then +0.00
+  the place makes 20% of the news: found in 100% of 150 seas, agreement then +0.21
+  the place makes 30% of the news: found in 100% of 150 seas, agreement then +0.31
+  the place makes 50% of the news: found in 100% of 150 seas, agreement then +0.50
+  the place makes 70% of the news: found in 100% of 150 seas, agreement then +0.64

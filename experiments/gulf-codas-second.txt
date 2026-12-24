@@ -1,0 +1,20 @@
+accepted by both, by one, by none of two judges
+  loud/both: 496 cards, 101 / 53 / 342
+  run/both: 187 cards, 40 / 31 / 116
+  sham: 40 cards, 0 / 0 / 40
+  hidden 16 dB: 20 cards, 11 / 2 / 7
+  hidden 20 dB: 20 cards, 17 / 1 / 2
+confirmed by both: 108 calls with a clear spacing, 26 of them runs, in 20 hours, 19 encounters
+  joins and waits 3/6, ratio 1.27 (0.23 to 6.89)
+  run first 0.875 ± 0.000 of 3
+accepted by one or both: 169 calls with a clear spacing, 39 of them runs, in 31 hours, 30 encounters
+  joins and waits 3/6, ratio 1.27 (0.22 to 7.18)
+  run first 0.875 ± 0.000 of 3
+W01, runs confirmed: 40 on 18 dates, forecasts 12, right 5; matched 2, right 0, peers 0.00
+W01, runs judges differ: 31 on 13 dates, forecasts 17, right 9; matched 1, right 1, peers 0.00
+W01, runs rejected: 116 on 22 dates, forecasts 53, right 31; matched 19, right 9, peers 4.67
+W01, runs all: 187 on 26 dates, forecasts 82, right 45; matched 31, right 15, peers 7.00
+W01, where the gain of test 3 comes from: 2 judges yes: 2 matched, -0.50 right over peers; 1 judges yes: 6 matched, +1.00 right over peers; 0 judges yes: 23 matched, +7.50 right over peers
+rhythm of a close pair and two wide gaps, no judge needed: that rhythm / all four-click calls
+  7 July: 29 / 136; 07-07T09:54 17 / 77, 07-07T10:54 12 / 59
+  40 hours: 24 / 1705; 05-25T10:33 1 / 49, 06-28T10:49 8 / 23, 07-04T00:52 1 / 37, 07-04T11:52 1 / 6, 07-09T10:55 13 / 58

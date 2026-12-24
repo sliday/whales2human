@@ -1,0 +1,10 @@
+list sizes [(0, 2), (10, 65)]
+model rule marks full doubles calls correct singles
+S04 first 304.0 17.0 5.0 28.0 4.0 2.0
+S04 uniform 279.7 4.1 1.5 35.4 1.3 10.6
+S04 maximum 280.0 1.0 1.0 50.0 1.0 18.0
+uniform probability at or below observed full sets 0.057512721532114223
+Remote first 304.0 17.0 5.0 23.0 3.0 2.0
+Remote uniform 279.7 4.1 1.5 30.2 1.1 10.3
+Remote maximum 282.0 1.0 1.0 49.0 1.0 18.0
+uniform probability at or below observed full sets 0.057512721532114223

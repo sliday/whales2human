@@ -1,0 +1,11 @@
+sample,rule,noise,files,hours,false_trains
+spring,first,no whale and no dense sound,67,111,2
+spring,first,dense sound that is no whale,13,21.7,9
+autumn,first,no whale and no dense sound,365,608,108
+autumn,first,dense sound that is no whale,84,140,48
+spring,corrected,no whale and no dense sound,62,103,0
+spring,corrected,dense sound that is no whale,16,26.7,14
+autumn,corrected,no whale and no dense sound,386,643,59
+autumn,corrected,dense sound that is no whale,128,213,77
+third,corrected,no whale and no dense sound,105,173,17
+third,corrected,dense sound that is no whale,32,53,57

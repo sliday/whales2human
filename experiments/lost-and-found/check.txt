@@ -1,0 +1,64 @@
+1. The planned counts and the planned comparison (own code, own draws)
+   all losses                                         losses 117  watched  719  meetings  38  by accident  27.3 (10.4 to 46.5)  ratio 1.39  p 0.132
+   lasting losses                                     losses  53  watched  341  meetings  13  by accident  11.7 (0.0 to 28.8)  ratio 1.11  p 0.385
+   season by season (post hoc): all  meetings 38, by accident 18.9 (6.2 to 62.5), p 0.060
+   season by season (post hoc): lasting  meetings 13, by accident 5.9 (0.0 to 13.9), p 0.044
+
+2. Something the plan leaves open: whose calendar day makes the joint day (it matters only near midnight)
+   day of the second whale instead of the first       losses 117  watched  718  meetings  38  by accident  26.5 (10.2 to 45.7)  ratio 1.44  p 0.113
+
+3. How much of the archive the chance is made of
+   2002: true clock losses 41, watched 282, meetings 7; moved clocks, mean of a draw: losses 3.8, watched 19.8, meetings 0.00; draws with no watched day 3%; pairs that ever give a moved meeting 0
+      no moved meeting at all in 173 watched days: the rate by accident is unknown here, up to about 1.7 per 100 days (rule of three), 4.9 meetings
+   2003: true clock losses 50, watched 262, meetings 23; moved clocks, mean of a draw: losses 23.4, watched 120.8, meetings 5.22; draws with no watched day 0%; pairs that ever give a moved meeting 21
+   2005: true clock losses 12, watched 60, meetings 1; moved clocks, mean of a draw: losses 3.2, watched 8.4, meetings 0.49; draws with no watched day 7%; pairs that ever give a moved meeting 4
+   2011: true clock losses 14, watched 115, meetings 7; moved clocks, mean of a draw: losses 5.3, watched 35.7, meetings 1.10; draws with no watched day 1%; pairs that ever give a moved meeting 9
+
+4. Do the 38 meetings happen one by one? Meetings of one season on days at most 2 apart that share a whale are one reunion
+   38 pair meetings are 28 separate reunions; by season {2002: 5, 2003: 17, 2005: 1, 2011: 5} ; sizes [3, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+5. Is the test able to say yes? Meetings of each draw multiplied, BOTH planned lines required (main p .025, lasting p .05)
+   times 1: main line alone 2%, lasting line alone 5%, both, as the decision asks 1%
+   times 2: main line alone 62%, lasting line alone 41%, both, as the decision asks 32%
+   times 3: main line alone 89%, lasting line alone 67%, both, as the decision asks 64%
+   and able to say no? share of draws, all by accident, with a ratio of 1.25 or less: 76%
+
+6. Positions that need an impossible speed (over 10 km/h to and from both neighbours at least 1 h away), archive of 2002 to 2005
+   0 of 3164 positions dropped
+   without them, all losses                           losses 117  watched  719  meetings  38  by accident  27.4 (10.2 to 47.9)  ratio 1.39  p 0.147
+   without them, lasting losses                       losses  53  watched  341  meetings  13  by accident  11.6 (0.0 to 28.4)  ratio 1.12  p 0.386
+   steps between positions that break the speed limit printed in the SWSS Synthesis Report (6 or 3.5 km/h after 11.5 km of slack for each position): 4 of 3113
+
+7. Other clock steps, seven clocks each, all losses. Most tags report every 4th day, so 16, 20 and 24 fit them as 12 does
+   step 8 days                                        losses 117  watched  719  meetings  38  by accident  35.7 (11.2 to 63.4)  ratio 1.07  p 0.416
+      season by season: meetings 38, by accident 31.1 (2.9 to 74.9), p 0.287
+   step 10 days                                       losses 117  watched  719  meetings  38  by accident  26.8 (0.0 to 60.8)  ratio 1.42  p 0.213
+      season by season: meetings 38, by accident 23.0 (0.0 to 102.8), p 0.197
+   step 14 days                                       losses 117  watched  719  meetings  38  by accident  26.2 (0.0 to 66.6)  ratio 1.45  p 0.207
+      season by season: meetings 38, by accident 20.4 (0.0 to 63.7), p 0.124
+   step 16 days                                       losses 117  watched  719  meetings  38  by accident  34.6 (0.0 to 78.2)  ratio 1.10  p 0.400
+      season by season: meetings 38, by accident 34.1 (3.7 to 104.1), p 0.361
+   step 20 days                                       losses 117  watched  719  meetings  38  by accident  25.8 (0.0 to 71.9)  ratio 1.47  p 0.231
+      season by season: meetings 38, by accident 25.4 (0.0 to 287.4), p 0.253
+   step 24 days                                       losses 117  watched  719  meetings  38  by accident  33.1 (10.0 to 63.2)  ratio 1.15  p 0.329
+      season by season: meetings 38, by accident 16.6 (4.3 to 44.8), p 0.040
+
+8. The same pairs in the same weeks: after each true loss, how often is the other whale's track within 16 km when moved by 12 to 72 days?
+   all losses, 2002: true 7 in 282 days, moved 11 in 848 days = 3.7 expected
+   all losses, 2003: true 23 in 262 days, moved 113 in 2326 days = 12.7 expected
+   all losses, 2005: true 1 in 60 days, moved 11 in 293 days = 2.3 expected
+   all losses, 2011: true 7 in 115 days, moved 6 in 413 days = 1.7 expected
+   all losses, sum: 38 against 20.3 expected (no p value: the moved copies are not independent)
+   lasting losses, 2002: true 1 in 138 days, moved 3 in 473 days = 0.9 expected
+   lasting losses, 2003: true 12 in 153 days, moved 70 in 1523 days = 7.0 expected
+   lasting losses, 2005: true 0 in 28 days, moved 0 in 142 days = 0.0 expected
+   lasting losses, 2011: true 0 in 22 days, moved 0 in 37 days = 0.0 expected
+   lasting losses, sum: 13 against 7.9 expected (no p value: the moved copies are not independent)
+
+9. The most frequent pair: days from the loss to each meeting, and the largest distance in between
+   2800843 2805719  32 days, up to 106 km
+   2800843 2805719  39 days, up to 398 km
+   2800843 2805719  27 days, up to 235 km
+   2800843 2805719  33 days, up to 176 km
+   2800843 2805719  45 days, up to 71 km
+   2800843 2805719  14 days, up to 137 km

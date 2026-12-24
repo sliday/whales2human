@@ -1,0 +1,19 @@
+2019-2020: 1711 resident-minutes in 245 recordings on 54 station-days, 237 with an arrival on 24 station-days, 13.0% leave in the next minute
+  arrivals farther than the resident 148, nearer 89
+  odds of leaving, newcomer farther than the resident  0.88 (0.45-1.56), 148 cases
+  odds of leaving, newcomer nearer                     0.50 (0.19-1.00), 89 cases
+  odds of leaving, any newcomer                        0.73 (0.44-1.18), 237 cases
+  nearer over farther 0.57 (0.18-1.37), above 1 in 9.6% of draws
+  move in depth in the next minute, any newcomer +1.7 m (-3.3 to +4.2), 212 cases
+  dealt out again: leaving, farther  p low 0.5285, high 0.4720, median 0.86
+  dealt out again: leaving, nearer   p low 0.0305, high 0.9700, median 1.02
+  dealt out again: leaving, any      p low 0.1600, high 0.8405, median 0.92
+  dealt out again: depth, any        p low 0.6225, high 0.3780, median +1.2 m
+READING: UNDETERMINED | NO SHIFT OF 10 M A MINUTE
+
+Reported, never in a reading: without one of the five days with most arrivals
+  odds farther 0.93, nearer 0.53, any 0.77, depth +0.4 m
+  odds farther 0.70, nearer 0.55, any 0.65, depth +1.0 m
+  odds farther 1.04, nearer 0.56, any 0.85, depth +2.8 m
+  odds farther 0.92, nearer 0.43, any 0.73, depth +1.2 m
+  odds farther 0.90, nearer 0.50, any 0.75, depth +1.4 m

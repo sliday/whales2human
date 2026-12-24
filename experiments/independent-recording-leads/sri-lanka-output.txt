@@ -1,0 +1,33 @@
+Mir 2013 survey; printed observation notes
+  day 12: 2 clock labels
+  day 14: 7 clock labels
+  day 15: 2 clock labels
+  day 16: 2 clock labels
+  printed first clang to male sighting (minutes): 466
+  printed male sighting to later jaw-clap sighting (minutes): 32
+  first figure 3 counts (manual transcription; compare OCR):
+  count sum: 111 percent sum: 101.8
+  common compatible denominators 1..10000: [109]
+  nominal polling fraction (5 min / 30 min): 0.166667
+  newsletter references Mir and Sri Lanka: True True
+Odyssey 2003 survey
+  sperm visual group sightings / summed individual estimate: 10 128
+  acoustic stations / hours / sperm detections: 1106 624 126
+  sperm acoustic detection/station fraction: 0.113924
+Odyssey PBS audio excerpt inventory
+  2spermwhale_clicks_mp3.mp3: mp3 32000 Hz 2 channels, 34.488s, format tags=0
+  spermwhale_coda_mp3.mp3: mp3 32000 Hz 2 channels, 23.328s, format tags=0
+  spermwhale_group_mp3.mp3: mp3 32000 Hz 2 channels, 29.232s, format tags=0
+  Bismarck Sea group label present: True
+GBIF exact-species geographic/date search, complete pages
+  early: rows=1; organismID=0; media=0; behavior=0
+    datasets: {'821cc27a-e3bb-4bc5-ac34-89ada245069d': 1}
+    basis-of-record: {'HUMAN_OBSERVATION': 1}
+  odyssey: rows=0; organismID=0; media=0; behavior=0
+    datasets: {}
+    basis-of-record: {}
+  mir: rows=0; organismID=0; media=0; behavior=0
+    datasets: {}
+    basis-of-record: {}
+Watkins converted metadata: records=15254; regional name/note hits=0; regional coordinate hits=0
+Gate: no verified aligned A-specific cue and independently tracked B history and future motion. No eligible group or score.

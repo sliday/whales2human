@@ -1,0 +1,56 @@
+ 2358  clusters with a dive of a named adult
+  347  adults 2, no calf
+ 1625  adults 1, no calf
+   22  out: number of adults unsure
+  104  adults 1, with calf
+   14  out: number of calves unsure
+   59  adults 3, no calf
+   46  out: mature male, or males not counted
+   57  adults 2, with calf
+   21  adults 4 or more, no calf
+   30  adults 4 or more, with calf
+    4  out: no calf counted but a calf photographed
+    4  adults 0, with calf
+    4  out: cluster number on two days
+   20  adults 3, with calf
+    1  adults 0, no calf
+main set, calf 0: 406 cases, 200 days, 320 with a family name
+main set, calf 1: 77 cases, 50 days, 59 with a family name
+no calf here, first diver with a calf elsewhere that day: 102
+all cases together, 2 adults: all gone in 60 s 0.663 of 404
+all cases together, 3 adults: all gone in 60 s 0.342 of 79
+by year {2005: (63, 1), 2006: (8, 0), 2007: (11, 0), 2008: (60, 7), 2009: (20, 2), 2010: (68, 20), 2011: (31, 7), 2012: (22, 1), 2014: (21, 1), 2015: (85, 26), 2016: (17, 12)}
+adults 1 calf 0: cases 1625 days 337  all gone 1625  a second gone   1
+adults 1 calf 1: cases 104 days  59  all gone 104  a second gone   4
+adults 2 calf 0: cases 347 days 185  all gone 239  a second gone 239
+adults 2 calf 1: cases  57 days  38  all gone  29  a second gone  29
+adults 3 calf 0: cases  59 days  50  all gone  25  a second gone  42
+adults 3 calf 1: cases  20 days  17  all gone   2  a second gone   7
+adults 4+ calf 0: cases  21 days  17  all gone   2  a second gone  13
+adults 4+ calf 1: cases  30 days  23  all gone   0  a second gone   8
+main: calf beside them, all adults gone in 60 s          -0.182  (-0.292 to -0.072)  p 0.0012  77 against 406, 220 days
+same whale: calf here against calf elsewhere that day    -0.107  (-0.250 to +0.035)  p 0.1409  77 against 102, 103 days
+company of calves: calf elsewhere against none           -0.040  (-0.150 to +0.070)  p 0.4798  102 against 304, 200 days
+three or more adults: does a second one follow           -0.432  (-0.607 to -0.256)  p 0.0000  50 against 80, 89 days
+VERDICT YES
+
+planned side checks of the main row
+two adults only                                          -0.174  (-0.306 to -0.043)  p 0.0095  57 against 347, 201 days
+three adults only                                        -0.240  (-0.462 to -0.019)  p 0.0337  20 against 59, 66 days
+window 30 s                                              -0.172  (-0.289 to -0.055)  p 0.0039  77 against 406, 220 days
+window 120 s                                             -0.187  (-0.296 to -0.077)  p 0.0008  77 against 406, 220 days
+window 300 s                                             -0.197  (-0.304 to -0.090)  p 0.0003  77 against 406, 220 days
+no photograph of the calf or of nursing                  -0.148  (-0.270 to -0.026)  p 0.0177  65 against 406, 217 days
+without calves that dived too                            -0.205  (-0.317 to -0.093)  p 0.0003  73 against 406, 220 days
+without 2015 (two cameras)                               -0.274  (-0.418 to -0.130)  p 0.0002  51 against 321, 188 days
+without family ?                                         -0.154  (-0.276 to -0.033)  p 0.0129  59 against 320, 176 days
+without family A                                         -0.184  (-0.301 to -0.067)  p 0.0021  64 against 365, 202 days
+without family F                                         -0.178  (-0.303 to -0.053)  p 0.0053  65 against 315, 172 days
+without family J                                         -0.176  (-0.287 to -0.066)  p 0.0018  75 against 355, 203 days
+without family N                                         -0.184  (-0.294 to -0.073)  p 0.0012  76 against 404, 219 days
+without family R                                         -0.223  (-0.338 to -0.108)  p 0.0001  67 against 376, 208 days
+without family S                                         -0.179  (-0.293 to -0.065)  p 0.0021  76 against 367, 202 days
+without family T                                         -0.166  (-0.275 to -0.057)  p 0.0029  71 against 383, 212 days
+without family U                                         -0.174  (-0.301 to -0.047)  p 0.0072  63 against 369, 212 days
+calf elsewhere only earlier that day                     -0.041  (-0.173 to +0.091)  p 0.5451  47 against 304, 180 days
+calf elsewhere only later that day                       +0.006  (-0.149 to +0.161)  p 0.9386  46 against 304, 178 days

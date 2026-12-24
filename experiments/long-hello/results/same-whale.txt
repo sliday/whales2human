@@ -1,0 +1,2 @@
+the whale that begins, first call against its own later ones: 101 cases on 14 dates, +0.98 clicks (95% over dates +0.40 to +1.59), above zero on 10; one-sided p 0.0002 with calls dealt anew, 0.0040 by sign flips over dates; mean over cases +1.10
+a whale that joins, first call against its own later ones: 122 cases on 14 dates, +0.45 clicks (95% over dates -0.24 to +1.30), above zero on 8; one-sided p 0.1592 with calls dealt anew, 0.1794 by sign flips over dates; mean over cases +0.21

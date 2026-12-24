@@ -1,0 +1,2 @@
+80 measures: 3256 calls, 979 blocks, share right 0.5679, chance 0.4997, p 0.001
+three loudness numbers: 3256 calls, 979 blocks, share right 0.5139, chance 0.5001, p 0.238

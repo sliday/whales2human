@@ -1,0 +1,28 @@
+1368 1369 -> 1483 1484 double-tolerance matches 1 lags_us -49.8000 -11281.8000 other exact matches 2 0
+ row 1368 1483 index 4 clock_us offset err max_other -2466828401.8000 12505.8000 748.6000 delta_IPI_ms n median max 0.3583337 4 1.7875000 1.8250003
+ row 1369 1484 index 3 clock_us offset err max_other -2466827152.9500 24.9500 547.0500 delta_IPI_ms n median max 3E-7 4 0.02916665 0.0333337
+2721 2722 -> 2630 2631 double-tolerance matches 1 lags_us -50.0000 14.4000 other exact matches 1 1
+ row 2721 2630 index 3 clock_us offset err max_other 2000243870.2500 465.3500 129.7500 delta_IPI_ms n median max 0.1583333 4 0.07083335 0.1250000
+ row 2722 2631 index 1 clock_us offset err max_other 2000243324.0500 1075.9500 5.3500 delta_IPI_ms n median max 0.1583333 4 0.04583335 0.0750000
+2041 2042 -> 2326 2327 double-tolerance matches 1 lags_us 53.3000 48.9000 other exact matches 1 0
+ row 2041 2326 index 5 clock_us offset err max_other -1449805140.9000 3452.1000 40.9000 delta_IPI_ms n median max 0.0583333 4 0.1250000 0.1583333
+ row 2042 2327 index 4 clock_us offset err max_other -1449804517.8000 2824.6000 17.8000 delta_IPI_ms n median max 0.0583333 4 0.5625000 1.1666667
+2060 2061 -> 2345 2346 double-tolerance matches 1 lags_us -40.9000 -6.3000 other exact matches 0 2
+ row 2060 2345 index 3 clock_us offset err max_other -1449805712.5000 -4.2000 22.3000 delta_IPI_ms n median max 0.0166667 4 0.025 0.0333333
+ row 2061 2346 index 2 clock_us offset err max_other -1449805711.1500 29.0500 11.1500 delta_IPI_ms n median max 0.0166667 4 0.0500000 0.0583333
+2094 2095 -> 2379 2380 double-tolerance matches 1 lags_us -14.9000 9613.0000 other exact matches 0 0
+ row 2094 2379 index 4 clock_us offset err max_other -1449765955.0000 -9567.0000 245.0000 delta_IPI_ms n median max 0.1250000 4 0.04166665 0.075
+ row 2095 2380 index 3 clock_us offset err max_other -1449765866.0000 -28.1000 66.0000 delta_IPI_ms n median max 0.0750000 4 0.06249995 0.0916666
+2168 2169 -> 2455 2456 double-tolerance matches 1 lags_us 37.0000 -66.8000 other exact matches 0 0
+ row 2168 2455 index 12 clock_us offset err max_other -1449671002.5500 2488.4500 349.0500 delta_IPI_ms n median max 1.6750000 14 1.00416665 1.2583333
+ row 2169 2456 index 2 clock_us offset err max_other -1449668654.3500 36.4500 54.3500 delta_IPI_ms n median max 1.6750000 8 0.0166667 0.1333333
+2203 2204 -> 2490 2491 double-tolerance matches 1 lags_us -28.9000 -7.8000 other exact matches 0 0
+ row 2203 2490 index 4 clock_us offset err max_other -1449669720.5000 -53.5000 94.3000 delta_IPI_ms n median max 2.4000000 4 0.04166665 0.0750000
+ row 2204 2491 index 2 clock_us offset err max_other -1449669856.1000 103.2000 156.1000 delta_IPI_ms n median max 2.4000000 4 0.0333333 0.0333333
+2225 2226 -> 2512 2513 double-tolerance matches 1 lags_us 16.7000 -10.2000 other exact matches 2 0
+ row 2225 2512 index 4 clock_us offset err max_other -1449665704.5500 6.3500 9.8500 delta_IPI_ms n median max 0.0833333 4 0.05416665 0.0666667
+ row 2226 2513 index 2 clock_us offset err max_other -1449665807.1500 82.0500 592.8500 delta_IPI_ms n median max 0.0833333 4 0.03333335 0.0583333
+attempts verified 64
+crop 1224 err_frames -1.0000000000240000 rounded_gate True
+crop 1251 err_frames -0.2320000 rounded_gate True
+relaxed_alignment [21180] frame_separation [-1141]

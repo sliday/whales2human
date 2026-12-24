@@ -1,0 +1,355 @@
+{
+  "against": "zero only",
+  "loud_cut": 18.6,
+  "primary": {
+    "delay": {
+      "verdict": "no",
+      "both": false,
+      "valid": true,
+      "stations": {
+        "stn13": {
+          "count": 557,
+          "weeks": 19,
+          "value": -0.003163023409858474,
+          "error": 0.027330904970304434,
+          "value_over_error": -0.11573065045944
+        },
+        "stn15": {
+          "count": 2002,
+          "weeks": 39,
+          "value": 0.004041890085151627,
+          "error": 0.01168860947670565,
+          "value_over_error": 0.3457973416946431
+        },
+        "stn17": {
+          "count": 1977,
+          "weeks": 38,
+          "value": 0.007615744908970669,
+          "error": 0.00838506143740713,
+          "value_over_error": 0.9082515334945056
+        },
+        "stn19": {
+          "count": 3429,
+          "weeks": 44,
+          "value": -0.004781800420760074,
+          "error": 0.005265825166270115,
+          "value_over_error": -0.90808188076383
+        }
+      },
+      "statistics": {
+        "whales that heard shots − zero": {
+          "weeks": 48,
+          "value": 0.0005989085070405983,
+          "error": 0.003830539441090029,
+          "value_over_error": 0.15635095689555703
+        },
+        "planted reaction − zero": {
+          "weeks": 48,
+          "value": 0.0709577931704545,
+          "error": 0.0045400355798673525,
+          "value_over_error": 15.629347374526017
+        },
+        "planted reaction − (whales that heard shots − zero)": {
+          "weeks": 48,
+          "value": 0.0703588846634139,
+          "error": 0.007411657274008184,
+          "value_over_error": 9.49300299005383
+        }
+      }
+    },
+    "pause": {
+      "verdict": "no",
+      "both": false,
+      "valid": true,
+      "stations": {
+        "stn13": {
+          "count": 557,
+          "weeks": 19,
+          "value": -0.00593660222724282,
+          "error": 0.012920082217796934,
+          "value_over_error": -0.4594864124831474
+        },
+        "stn15": {
+          "count": 2002,
+          "weeks": 39,
+          "value": -0.006501530954387158,
+          "error": 0.0073443299314650415,
+          "value_over_error": -0.8852449461090914
+        },
+        "stn17": {
+          "count": 1977,
+          "weeks": 38,
+          "value": -0.00016191462293336806,
+          "error": 0.0049891703342105935,
+          "value_over_error": -0.03245321608346868
+        },
+        "stn19": {
+          "count": 3429,
+          "weeks": 44,
+          "value": 0.001469205269496439,
+          "error": 0.007498033153890004,
+          "value_over_error": 0.19594542186496072
+        }
+      },
+      "statistics": {
+        "whales that heard shots − zero": {
+          "weeks": 48,
+          "value": -0.0014569934402628214,
+          "error": 0.004137664218415097,
+          "value_over_error": -0.35212945356424125
+        },
+        "planted reaction − zero": {
+          "weeks": 48,
+          "value": 0.02863598029550227,
+          "error": 0.0029071522751488625,
+          "value_over_error": 9.850182441522072
+        },
+        "planted reaction − (whales that heard shots − zero)": {
+          "weeks": 48,
+          "value": 0.030092973735765093,
+          "error": 0.004867814333783356,
+          "value_over_error": 6.182029895206844
+        }
+      }
+    },
+    "combined": "no",
+    "counts": {
+      "heard": 7965,
+      "deaf": 0
+    }
+  },
+  "louder": {
+    "delay": {
+      "verdict": "no",
+      "both": false,
+      "valid": true,
+      "stations": {
+        "stn13": {
+          "count": 17,
+          "weeks": 8,
+          "value": -0.041335628953812466,
+          "error": 0.06295325038663989,
+          "value_over_error": -0.6566083355496577
+        },
+        "stn15": {
+          "count": 1514,
+          "weeks": 38,
+          "value": -0.004344779033244641,
+          "error": 0.013212910289265,
+          "value_over_error": -0.32882831549795755
+        },
+        "stn17": {
+          "count": 679,
+          "weeks": 27,
+          "value": 0.009732773741708708,
+          "error": 0.015402624095993746,
+          "value_over_error": 0.6318906233802215
+        },
+        "stn19": {
+          "count": 1842,
+          "weeks": 42,
+          "value": -0.004022023738313694,
+          "error": 0.008620174725739293,
+          "value_over_error": -0.46658262347098217
+        }
+      },
+      "statistics": {
+        "whales that heard shots − zero": {
+          "weeks": 48,
+          "value": -0.0019319093428664628,
+          "error": 0.006162246519943134,
+          "value_over_error": -0.31350731208401744
+        },
+        "planted reaction − zero": {
+          "weeks": 48,
+          "value": 0.07001704115774533,
+          "error": 0.007351919821165338,
+          "value_over_error": 9.52364047227151
+        },
+        "planted reaction − (whales that heard shots − zero)": {
+          "weeks": 48,
+          "value": 0.0719489505006118,
+          "error": 0.012508697169373197,
+          "value_over_error": 5.7519140104194495
+        }
+      }
+    },
+    "pause": {
+      "verdict": "no",
+      "both": false,
+      "valid": true,
+      "stations": {
+        "stn13": {
+          "count": 17,
+          "weeks": 8,
+          "value": -0.03061213000114819,
+          "error": 0.07104117423168017,
+          "value_over_error": -0.4309068696037542
+        },
+        "stn15": {
+          "count": 1514,
+          "weeks": 38,
+          "value": -0.0015881653779474436,
+          "error": 0.008682876604430317,
+          "value_over_error": -0.18290774478323282
+        },
+        "stn17": {
+          "count": 679,
+          "weeks": 27,
+          "value": 0.0062374432529344725,
+          "error": 0.01081757046861228,
+          "value_over_error": 0.5766029693111522
+        },
+        "stn19": {
+          "count": 1842,
+          "weeks": 42,
+          "value": 0.006384163772954195,
+          "error": 0.01012883546221983,
+          "value_over_error": 0.6302959305407698
+        }
+      },
+      "statistics": {
+        "whales that heard shots − zero": {
+          "weeks": 48,
+          "value": 0.0032255589946426915,
+          "error": 0.005709104392492016,
+          "value_over_error": 0.5649851137570002
+        },
+        "planted reaction − zero": {
+          "weeks": 48,
+          "value": 0.03272439735456266,
+          "error": 0.0034322550180507653,
+          "value_over_error": 9.534372353586765
+        },
+        "planted reaction − (whales that heard shots − zero)": {
+          "weeks": 48,
+          "value": 0.02949883835991997,
+          "error": 0.0073188594036672034,
+          "value_over_error": 4.030523983715169
+        }
+      }
+    },
+    "combined": "no",
+    "counts": {
+      "heard": 4052,
+      "deaf": 0
+    }
+  },
+  "leak": {
+    "delay": {
+      "verdict": "no",
+      "both": false,
+      "valid": true,
+      "stations": {
+        "stn13": {
+          "count": 335,
+          "weeks": 12,
+          "value": -0.050735915916297,
+          "error": 0.017207079628497785,
+          "value_over_error": -2.9485489119414483
+        },
+        "stn15": {
+          "count": 1091,
+          "weeks": 26,
+          "value": 0.006574100747320237,
+          "error": 0.011200681651112087,
+          "value_over_error": 0.5869375589893238
+        },
+        "stn17": {
+          "count": 813,
+          "weeks": 23,
+          "value": 0.005187238953466566,
+          "error": 0.01706617219822387,
+          "value_over_error": 0.30394858865929053
+        },
+        "stn19": {
+          "count": 2847,
+          "weeks": 36,
+          "value": 0.018736404420105816,
+          "error": 0.007397838261964831,
+          "value_over_error": 2.5326864087360454
+        }
+      },
+      "statistics": {
+        "whales that heard shots − zero": {
+          "weeks": 47,
+          "value": 0.009394514938509003,
+          "error": 0.005617665149408445,
+          "value_over_error": 1.67231664555483
+        },
+        "planted reaction − zero": {
+          "weeks": 47,
+          "value": 0.05746268851607181,
+          "error": 0.006303036864474293,
+          "value_over_error": 9.116667052980103
+        },
+        "planted reaction − (whales that heard shots − zero)": {
+          "weeks": 47,
+          "value": 0.04806817357756281,
+          "error": 0.009793512044357923,
+          "value_over_error": 4.908165054563348
+        }
+      }
+    },
+    "pause": {
+      "verdict": "yes",
+      "both": false,
+      "valid": true,
+      "stations": {
+        "stn13": {
+          "count": 335,
+          "weeks": 12,
+          "value": -0.01639408215952903,
+          "error": 0.013593208576949286,
+          "value_over_error": -1.2060494817485057
+        },
+        "stn15": {
+          "count": 1091,
+          "weeks": 26,
+          "value": 0.013529781921490918,
+          "error": 0.012240374063748203,
+          "value_over_error": 1.1053405599393813
+        },
+        "stn17": {
+          "count": 813,
+          "weeks": 23,
+          "value": 0.05439823390137071,
+          "error": 0.040076157543798126,
+          "value_over_error": 1.357371495556189
+        },
+        "stn19": {
+          "count": 2847,
+          "weeks": 36,
+          "value": 0.031213442419057866,
+          "error": 0.011281422082921273,
+          "value_over_error": 2.7668003368397405
+        }
+      },
+      "statistics": {
+        "whales that heard shots − zero": {
+          "weeks": 47,
+          "value": 0.027990446182024512,
+          "error": 0.009367727456488591,
+          "value_over_error": 2.9879654710318055
+        },
+        "planted reaction − zero": {
+          "weeks": 47,
+          "value": 0.01683920558104427,
+          "error": 0.0027392778558774583,
+          "value_over_error": 6.147315630984159
+        },
+        "planted reaction − (whales that heard shots − zero)": {
+          "weeks": 47,
+          "value": -0.011151240600980241,
+          "error": 0.010786011744679512,
+          "value_over_error": -1.0338613442063873
+        }
+      }
+    },
+    "combined": "yes",
+    "counts": {
+      "heard": 5086,
+      "deaf": 0
+    }
+  }
+}

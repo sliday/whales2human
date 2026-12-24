@@ -1,0 +1,32 @@
+A the course that lasts, neighbour / itself, 100,000 draws
+  first score (2017-2018, 2019-2020)                   +0.736  (+0.503 to +1.004), jackknife (+0.434 to +1.037), 30 units
+    encounters counted from their first day            +0.736  (+0.471 to +0.948), jackknife (+0.497 to +0.975), 35 units
+    up to two minutes ahead                            +0.638  (+0.421 to +0.909), jackknife (+0.342 to +0.934), 29 units
+    more than two minutes ahead                        +0.869  (+0.620 to +1.181), jackknife (+0.573 to +1.166), 26 units
+    without ble20200606, heaviest by weight 1/(range x +0.871  (+0.691 to +1.055), jackknife (+0.686 to +1.056), 29 units
+    without ble20200703, heaviest by that times cosine +0.673  (+0.451 to +0.958), jackknife (+0.354 to +0.993), 29 units
+    without ble20200703, heaviest by number of rows    +0.673  (+0.451 to +0.958), jackknife (+0.354 to +0.993), 29 units
+    rows by site: ble 99.0%, chb 0.2%, sav 0.7%, wil 0.0%
+    neighbour taken from another recording of the same encounter: +0.09 on average of 50 draws, highest +0.37
+  third score (2018-2019)                              +0.737  (+0.621 to +1.035), jackknife (+0.556 to +0.918), 26 units
+    encounters counted from their first day            +0.737  (+0.528 to +0.958), jackknife (+0.533 to +0.941), 29 units
+    up to two minutes ahead                            +0.700  (+0.604 to +1.009), jackknife (+0.533 to +0.867), 26 units
+    more than two minutes ahead                        +0.826  (+0.653 to +1.198), jackknife (+0.609 to +1.042), 22 units
+    without ble20191028, heaviest by weight 1/(range x +0.799  (+0.592 to +1.116), jackknife (+0.438 to +1.159), 25 units
+    without ble20191028, heaviest by that times cosine +0.799  (+0.592 to +1.116), jackknife (+0.438 to +1.159), 25 units
+    without ble20181218, heaviest by number of rows    +0.742  (+0.631 to +1.095), jackknife (+0.534 to +0.950), 25 units
+    rows by site: ble 97.5%, sav 2.4%, wil 0.1%
+    neighbour taken from another recording of the same encounter: +0.14 on average of 50 draws, highest +0.45
+  all three seasons                                    +0.721  (+0.585 to +0.910), jackknife (+0.548 to +0.894), 56 units
+    encounters counted from their first day            +0.721  (+0.561 to +0.872), jackknife (+0.566 to +0.876), 64 units
+    up to two minutes ahead                            +0.660  (+0.532 to +0.838), jackknife (+0.503 to +0.817), 55 units
+    more than two minutes ahead                        +0.823  (+0.663 to +1.036), jackknife (+0.625 to +1.020), 48 units
+    without ble20191028, heaviest by weight 1/(range x +0.742  (+0.570 to +0.958), jackknife (+0.514 to +0.970), 55 units
+    without ble20191028, heaviest by that times cosine +0.742  (+0.570 to +0.958), jackknife (+0.514 to +0.970), 55 units
+    without ble20200703, heaviest by number of rows    +0.686  (+0.557 to +0.876), jackknife (+0.523 to +0.848), 55 units
+    rows by site: ble 98.3%, chb 0.1%, sav 1.5%, wil 0.1%
+    neighbour taken from another recording of the same encounter: +0.14 on average of 50 draws, highest +0.40
+B the common turn, 100,000 draws
+  second score                                         +0.026  (-0.097 to +0.181), jackknife (-0.101 to +0.153), 50 units
+    encounters counted from their first day            +0.026  (-0.128 to +0.215), jackknife (-0.125 to +0.177), 55 units
+    weight by site: ble 91.4%, chb 1.2%, sav 6.7%, wil 0.8%

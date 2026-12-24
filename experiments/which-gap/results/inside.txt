@@ -1,0 +1,32 @@
+inside western recording groups, each about its own middle; the east has 201 ms after an opening of 58 ms
+three and one, types 41 43 46: 46 groups, 1511 calls; slope 0.68 (0.55 to 0.79), error on both sides 1.08, r 0.64; pause 104 ms (86 to 130), with the other slope 51 ms
+type 41: 21 groups, 361 calls; slope 0.45 (0.30 to 0.56), error on both sides 1.65, r 0.37; pause 192 ms (152 to 265), with the other slope 15 ms
+type 43: 29 groups, 840 calls; slope 0.31 (0.29 to 0.34), error on both sides 0.32, r 0.84; pause 183 ms (173 to 190), with the other slope 180 ms
+type 46: 16 groups, 253 calls; slope 0.80 (0.53 to 1.13), error on both sides 4.44, r 0.38; pause 76 ms (49 to 109), with the other slope 1 ms
+last gap longest: 54 groups, 2135 calls; slope 0.50 (0.40 to 0.60), error on both sides 0.63, r 0.69; pause 141 ms (118 to 169), with the other slope 111 ms
+last gap at least 1.3 times the others: 53 groups, 1928 calls; slope 0.48 (0.37 to 0.60), error on both sides 0.58, r 0.72; pause 149 ms (120 to 182), with the other slope 125 ms
+slope that would lead from the western middle (337 + 342 ms) to the east: 0.30
+
+western calls whose last gap is at least 1.3 times the others, by opening; medians, groups equal
+opening   0 to 100 ms:   13 calls in  2 groups, pause 198 ms; types 49 10, 47 3; type 43 alone none
+opening 100 to 150 ms:   50 calls in 14 groups, pause 172 ms; types 43 28, 46 12, 44 10; type 43 alone 247 ms
+opening 150 to 200 ms:  126 calls in 23 groups, pause 239 ms; types 43 66, 46 55, 44 5; type 43 alone 260 ms
+opening 200 to 250 ms:  190 calls in 27 groups, pause 272 ms; types 43 110, 46 80; type 43 alone 277 ms
+opening 250 to 300 ms:  292 calls in 30 groups, pause 295 ms; types 43 223, 46 69; type 43 alone 296 ms
+opening 300 to 350 ms:  240 calls in 30 groups, pause 309 ms; types 43 207, 46 20, 48 6, 42 3; type 43 alone 312 ms
+opening 350 to 400 ms:  211 calls in 34 groups, pause 329 ms; types 43 144, 41 31, 42 26, 45 6; type 43 alone 329 ms
+opening 400 to 500 ms:  567 calls in 51 groups, pause 394 ms; types 41 261, 42 182, 43 90, 45 34; type 43 alone 349 ms
+opening 500 to 600 ms:  256 calls in 44 groups, pause 451 ms; types 41 109, 45 76, 42 71; type 43 alone none
+opening 600 to 900 ms:   25 calls in 16 groups, pause 442 ms; types 45 13, 42 9, 41 3; type 43 alone none
+
+type 43 in the west, more closely
+openings: least 111, middle 80% 196 to 400, most 481 ms
+slopes of the 19 groups with 15 calls or more: 0.20 0.23 0.24 0.27 0.27 0.29 0.29 0.31 0.32 0.33 0.33 0.33 0.34 0.37 0.38 0.40 0.42 0.42 0.48
+without any one year: 0.30 to 0.33
+flag of the authors not set: none (flags are ['clean', 'contam'])
+probability .8 or more: slope 0.30, 620 calls
+
+the same inside eastern recording groups, last gap longest
+opening over 200 ms: 18 groups, 230 calls; slope 0.76 (0.54 to 1.05), r 0.75; spread inside a group: opening times or divided by 1.18, pause 1.19; pause carried on to 58 ms: 63 ms (35 to 99)
+over 200 ms and last gap at least 1.3 times the others: 8 groups, 120 calls; slope 0.75 (0.61 to 1.19), r 0.66; spread inside a group: opening times or divided by 1.11, pause 1.12; pause carried on to 58 ms: 78 ms (33 to 102)
+opening under 100 ms: 34 groups, 925 calls; slope -0.09 (-0.35 to 0.18), r -0.04; spread inside a group: opening times or divided by 1.16, pause 1.44; pause carried on to 58 ms: 181 ms (178 to 183)

@@ -1,0 +1,2 @@
+common turn: +0.026 (-0.108 to +0.171), 50 encounters, 1223 whales with a nearest neighbour, 358 recordings
+lasting course 2018-2019, neighbour / itself: +0.737 (+0.625 to +1.053), 26 encounters, 20935 triples

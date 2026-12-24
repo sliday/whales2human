@@ -1,0 +1,9 @@
+glides: pieces 131 glides 23 tags 7 names {'sw14_119a': 'SALLY', 'sw14_119b': 'TBB', 'sw15_078a': 'FORK', 'sw15_085a': 'FORK', 'sw15_090b': 'FORK', 'sw15_091a': 'TBB', 'sw15_091b': 'SAM'}
+   0 to 100 m: 15.4 a minute (mean of tags), pieces 12, tags 3, lowest 13.5
+   100 to 200 m: 13.7 a minute (mean of tags), pieces 26, tags 5, lowest 12.2
+   200 to 300 m: 12.6 a minute (mean of tags), pieces 24, tags 5, lowest 11.3
+   300 to 400 m: 11.4 a minute (mean of tags), pieces 26, tags 6, lowest 10.2
+   400 to 600 m: 11.2 a minute (mean of tags), pieces 42, tags 7, lowest 9.0
+inside a glide: rate per 100 m deeper -7.2%, slower with depth in 6 of 7 tags, sign flips over tags p 0.047
+inside a rest, from start to end: -2.5%, pieces 541
+top third of a glide against bottom third: 13.8 and 10.9 a minute, faster near the surface in 14 of 14 glides

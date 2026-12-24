@@ -1,0 +1,70 @@
+listener units: {'COO': (2, 2), 'KS-1': (6, 4), 'KS-2': (3, 2), 'PD': (5, 6), 'SMO': (2, 3), 'URC': (2, 2)} mixed: ['PB2']
+callers: {'BIG': (1, 1), 'CEB': (1, 2), 'COO': (2, 2), 'DEE': (3, 0), 'DNG': (2, 1), 'MOG': (1, 2), 'NAT': (2, 2), 'PAS': (0, 2), 'PON': (2, 2), 'RID': (1, 3), 'SMO': (2, 1), 'URC': (2, 2), 'WAB': (1, 0)}
+playback 1 of the day: 17 team mate, 10 other ally
+playback 2 of the day: 3 team mate, 10 other ally
+with a female: 3 team mate, 6 other ally
+trial pairs in which the other ally was at least as close a companion: 4 of 400; other-ally trials involved: ['PB6', 'PB8']
+1. PUBLISHED NUMBERS
+  team mate: any reaction 20/20, turned to source 18/20, voice 2, seconds mean 48.7, metres mean 20.9, delay mean 2.60 s (n 20)
+  other ally: any reaction 15/20, turned to source 12/20, voice 0, seconds mean 15.5, metres mean 6.7, delay mean 2.60 s (n 15)
+  model, seconds: start -7.6 (SE 15.9, t -0.5); type +60.4 (SE 13.5, t 4.5); sri -20.6 (SE 40.7, t -0.5); consort -0.8 (SE 0.5, t -1.5); order +17.0 (SE 9.8, t 1.7)
+  model, metres: start -1.9 (SE 8.0, t -0.2); type +20.5 (SE 6.3, t 3.2); sri -6.5 (SE 19.1, t -0.3); consort -0.1 (SE 0.2, t -0.6); order +6.2 (SE 5.1, t 1.2)
+2. PLANNED TEST, seconds of reaction
+  G1 same whistle, team mates minus other allies: +32.72 s (95% range +9.61 to +55.83), 8 of 9 positive, p = 0.0059
+     CEB +55.00, COO +30.00, DNG +20.00, MOG +14.00, NAT +46.50, PON +90.00, RID -7.50, SMO +45.00, URC +1.50
+  G2 same listeners, team mate minus other ally: +28.69 s (95% range +11.90 to +45.49), 6 of 6 positive, p = 0.0156
+     COO +17.50, KS-1 +26.75, KS-2 +36.50, PD +52.92, SMO +6.50, URC +32.00
+  G3 as G1, first playback of the day only: +36.50 s (95% range +7.47 to +65.53), 6 of 7 positive, p = 0.0156
+     COO +25.00, MOG +20.00, NAT +50.00, PON +90.00, RID -7.50, SMO +55.00, URC +23.00
+  half of the published plain difference: 16.5 s
+  VERDICT: YES
+3. THE SAME FOR THE OTHER MEASURES (no verdict)
+  metres G1: +11.80 (95% range +0.98 to +22.62), 7 of 10 positive, p = 0.0234
+     BIG -8.00, CEB -2.00, COO +24.00, DNG +4.00, MOG +16.00, NAT +30.00, PON +22.00, RID -8.00, SMO +32.00, URC +8.00
+  metres G2: +11.44 (95% range +1.15 to +21.73), 5 of 5 positive, p = 0.0312
+     COO +8.00, KS-1 +9.33, KS-2 +4.67, PD +25.87, SMO +9.33
+  metres G3: +20.29 (95% range +7.63 to +32.94), 6 of 7 positive, p = 0.0156
+     COO +24.00, MOG +16.00, NAT +32.00, PON +22.00, RID -8.00, SMO +32.00, URC +24.00
+  turned G1: +0.28 (95% range -0.09 to +0.65), 5 of 10 positive, p = 0.0781
+     BIG +0.00, CEB +0.50, COO +1.00, DNG +0.00, MOG +0.00, NAT +0.50, PON +0.50, RID -0.67, SMO +1.00, URC +0.00
+  turned G2: +0.19 (95% range -0.04 to +0.42), 3 of 6 positive, p = 0.1250
+     COO +0.00, KS-1 +0.50, KS-2 +0.00, PD +0.30, SMO +0.33, URC +0.00
+  turned G3: +0.57 (95% range +0.01 to +1.13), 5 of 7 positive, p = 0.0469
+     COO +1.00, MOG +0.00, NAT +1.00, PON +0.50, RID -0.50, SMO +1.00, URC +1.00
+  any G1: +0.30 (95% range +0.05 to +0.55), 5 of 10 positive, p = 0.0312
+     BIG +0.00, CEB +0.50, COO +0.00, DNG +0.00, MOG +0.00, NAT +0.50, PON +0.50, RID +0.00, SMO +1.00, URC +0.50
+  any G2: +0.18 (95% range -0.04 to +0.40), 3 of 6 positive, p = 0.1250
+     COO +0.50, KS-1 +0.25, KS-2 +0.00, PD +0.33, SMO +0.00, URC +0.00
+  any G3: +0.50 (95% range +0.04 to +0.96), 4 of 7 positive, p = 0.0625
+     COO +0.00, MOG +0.00, NAT +1.00, PON +0.50, RID +0.00, SMO +1.00, URC +1.00
+4. PLANNED CHECKS, seconds
+  missing values filled against the claim: G1 +19.2 (n 10, p 0.095); G2 +18.6 (n 6, p 0.047); G3 +32.9 (n 7, p 0.031) -> UNDECIDED
+  no female present: G1 +19.4 (n 7, p 0.047); G2 +21.7 (n 6, p 0.016); G3 +15.1 (n 4, p 0.125) -> UNDECIDED
+  one male only: G1 +22.2 (n 5, p 0.094); G2 +23.5 (n 6, p 0.016); G3 +11.8 (n 3, p 0.250) -> UNDECIDED
+  without listeners COO: G1 +32.3 (n 9, p 0.004); G2 +30.9 (n 5, p 0.031); G3 +33.4 (n 6, p 0.031) -> YES
+  without listeners KS-1: G1 +29.8 (n 8, p 0.031); G2 +29.1 (n 5, p 0.031); G3 +42.5 (n 4, p 0.125) -> UNDECIDED
+  without listeners KS-2: G1 +37.2 (n 8, p 0.008); G2 +27.1 (n 5, p 0.031); G3 +40.1 (n 7, p 0.016) -> YES
+  without listeners PD: G1 +25.3 (n 5, p 0.031); G2 +23.9 (n 5, p 0.031); G3 +22.7 (n 3, p 0.125) -> UNDECIDED
+  without listeners SMO: G1 +32.2 (n 7, p 0.047); G2 +33.1 (n 5, p 0.031); G3 +40.0 (n 5, p 0.062) -> UNDECIDED
+  without listeners URC: G1 +33.2 (n 9, p 0.006); G2 +28.0 (n 5, p 0.031); G3 +39.2 (n 6, p 0.031) -> YES
+  without caller BIG: G1 +32.7 (n 9, p 0.006); G2 +30.6 (n 6, p 0.016); G3 +36.5 (n 7, p 0.016) -> YES
+  without caller CEB: G1 +29.9 (n 8, p 0.012); G2 +26.2 (n 6, p 0.016); G3 +36.5 (n 7, p 0.016) -> YES
+  without caller COO: G1 +33.1 (n 8, p 0.012); G2 +26.6 (n 6, p 0.031); G3 +38.4 (n 6, p 0.031) -> YES
+  without caller DEE: G1 +32.7 (n 9, p 0.006); G2 +31.1 (n 6, p 0.016); G3 +36.5 (n 7, p 0.016) -> YES
+  without caller DNG: G1 +34.3 (n 8, p 0.012); G2 +30.1 (n 6, p 0.016); G3 +36.5 (n 7, p 0.016) -> YES
+  without caller MOG: G1 +35.1 (n 8, p 0.012); G2 +29.5 (n 5, p 0.031); G3 +39.2 (n 6, p 0.031) -> YES
+  without caller NAT: G1 +31.0 (n 8, p 0.012); G2 +29.5 (n 6, p 0.016); G3 +34.2 (n 6, p 0.031) -> YES
+  without caller PAS: G1 +32.7 (n 9, p 0.006); G2 +33.3 (n 6, p 0.016); G3 +36.5 (n 7, p 0.016) -> YES
+  without caller PON: G1 +25.6 (n 8, p 0.012); G2 +24.5 (n 6, p 0.016); G3 +27.6 (n 6, p 0.031) -> YES
+  without caller RID: G1 +37.8 (n 8, p 0.004); G2 +29.4 (n 6, p 0.031); G3 +43.8 (n 6, p 0.016) -> YES
+  without caller SMO: G1 +31.2 (n 8, p 0.012); G2 +22.2 (n 5, p 0.094); G3 +33.4 (n 6, p 0.031) -> UNDECIDED
+  without caller URC: G1 +36.6 (n 8, p 0.008); G2 +35.2 (n 6, p 0.016); G3 +38.8 (n 6, p 0.031) -> YES
+  without caller WAB: G1 +32.7 (n 9, p 0.006); G2 +24.3 (n 6, p 0.016); G3 +36.5 (n 7, p 0.016) -> YES
+  mean seconds by listeners' team (rows) and caller's team (columns)
+    KS: KS 52.0 (n 9), PD 29.0 (n 3), RR 15.0 (n 3)
+    PD: KS 8.8 (n 4), PD 61.2 (n 4), RR 7.5 (n 2)
+    RR: KS 21.6 (n 5), PD 2.5 (n 2), RR 32.6 (n 5)
+  two playbacks on one day (row before is the first), second minus other, by which came first
+    team mate first: n 8, mean +16.8 s
+    other ally first: n 3, mean +47.3 s
+  bond 0.12 to 0.20: team mates n 10 mean 52.3, other allies n 5 mean 20.0

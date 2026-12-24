@@ -1,0 +1,12 @@
+SHA-256: a8ab6dc750250f63f71e0a0c337c34cf6d69a374a028a389065751292385ffda
+rows, distinct dates, timestamps: 49 5 13
+per-date row counts: [5, 6, 10, 13, 15]
+organismID values, unique coordinate pairs: 20 20
+IDs assigned exactly one coordinate pair: 20
+coordinate pairs with exactly one ID: 20
+IDs occurring at multiple timestamps: 12
+timestamp groups by distinct ID count: [(2, 3), (3, 3), (4, 2), (5, 4), (6, 1)]
+repeated ID within timestamp groups: 0
+eventDate clock minus eventTime (seconds modulo 86400): [(68400, 49)]
+populated candidate fields: [('eventID', 0), ('individualCount', 0), ('behavior', 0), ('media', 0), ('samplingProtocol', 0), ('organismRemarks', 0), ('associatedMedia', 0)]
+No independent animal movement established; no behavior score.

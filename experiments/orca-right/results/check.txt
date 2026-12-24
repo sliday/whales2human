@@ -1,0 +1,10 @@
+share of dives mostly on the right side (dives with 3 windows or more on a side):
+   A113: 3 of 3, mean share 83%
+   D21: 8 of 9, mean share 76%
+   D26: 2 of 6, mean share 63%
+   I107: 32 of 40, mean share 75%
+   I129: 0 of 2, mean share 27%
+   I145: 10 of 10, mean share 80%
+   L87: 5 of 11, mean share 52%
+   L88: 0 of 1, mean share 0%
+8 whales, mean 57%, one-sided p 0.2582

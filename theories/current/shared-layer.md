@@ -3,6 +3,9 @@
 **Undecided.** Whales that we took for companions drift in hunting depth together (agreement +.36, where 1 is full and 0 is none, p = .015). For whales that are apart this is not shown (+.10, p = .30).
 But the pairs apart are too few to say that the two groups differ.
 
+**Corrected on 23 December 2026 in [#2040](https://github.com/DenisSergeevitch/whales2human/pull/2040): nine of these tags were on whales exposed to sonar**, and the page did not say so. They are all of our tags off Norway: 241a/b, which holds 73% of the weight of +.36, and every pair with a measured distance.
+Without them the companions still agree (+.55), but no pair at a known distance is left. **So the question of the title was not tested here on whales without known sonar** ([below](#without-the-whales-exposed-to-sonar)). We then asked it of [other whales, with GPS](far-drift.md): a group agrees again (+.55), and whales kilometres apart do not (+.02 in April).
+
 **In warm water the agreement is stronger: +.55 on 14 pairs (p = .0001).** One pair off Norway holds 73% of the weight of +.36 and hides this.
 
 **On the way we found a trap.** Whales in warm water hunt shallower and shallower as the tag record goes on, by about 13 m per hour, on 11 of 13 dates (p = .023). So two whales
@@ -21,17 +24,38 @@ agree when near and not when apart.
 | Pairs, by [click times and depths](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) | Agreement | p | By date |
 | --- | ---: | ---: | --- |
 | Together, 15 pairs, 11 dates | **+.36** | .015 | 95% +.29 to +.77 |
-| of these, 241a/b off Norway | +.29 | .12 | one date, 73% of the weight |
+| of these, 241a/b off Norway, exposed to sonar | +.29 | .12 | one date, 73% of the weight |
 | of these, 14 pairs in warm water | **+.55** | .0001 | |
 | Apart, 7 of 10 pairs, 4 dates | +.10 | .30 | +.87, +.05, +.14, +.02 |
+| of these, 4 pairs off Norway, 5 to 65 km apart, exposed to sonar | +.07 | .36 | +.14, +.02, 96% of the weight |
+| of these, 3 pairs in warm water, distance not measured | +.80 | .015 | +.87, +.05 |
 | Difference | | | 95% -.43 to +.67 |
 
-The four dates apart are 24 April 2014, 19 March 2015, 5 July 2017 and 12 September 2019. The last two hold 96% of the weight. The program also prints an interval for Apart, +.02 to +.80. It cannot reach zero, because all four dates are above it, so do not read it as evidence.
+The four dates apart are 24 April 2014, 19 March 2015, 5 July 2017 and 12 September 2019. The last two hold 96% of the weight. Weight on this page is always a pair's or a date's share of the divisor of the score. The program also prints an interval for Apart, +.02 to +.80. It cannot reach zero, because all four dates are above it, so do not read it as evidence.
 
 Each hunt is compared with its own whale's mean of the day, for hunts of two whales that overlap by five minutes or more. Chance turns each whale's depths round within its day. The plan asked for a clear difference to say "together" and for a
 yes in Apart to say "a wide layer". Neither happened.
 
+**Within one region these pairs do not show that being together adds agreement.** Off Norway the pair together has +.29 and the four pairs apart +.07. In warm water it is the other way round: +.55 on 14 pairs together, +.80 on three apart. We made no test of the difference by region, and one pair and three pairs could not decide one. @sergey-nechaev pointed to the regions [in review](https://github.com/DenisSergeevitch/whales2human/pull/1401#issuecomment-7956066739). Our first wording said that pairs together do not agree more in either region, which is false off Norway, as @siriusfreak [found](https://github.com/DenisSergeevitch/whales2human/pull/2040#issuecomment-7988403812). So +.55 says that warm-water whales of one day agree. It does not say that being near matters.
+
+**The divisor.** The plan says "the same sum of sizes". The program divides, for each pair, by the root of the product of the two weighted sums of squares. With the plain sum of the sizes of the products the score is +.41 (p .04) and +.18 (p .29), and the verdict is the same.
+
 **A weak no.** If two distant whales had half of their drift in common, Apart would have passed in 54 to 60% of tries. Three of its ten pairs had fewer than three matched hunts.
+
+## Without the whales exposed to sonar
+
+The click table holds 32 tags of whales that were exposed to sonar at some time while they wore the tag, and does not mark them. @siriusfreak and @boris-timofeenko found this ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953)).
+We took their list and did not read the authors' own table again. One sonar can move two whales at once, and our score would call that a shared depth. We wrote a [plan](../../experiments/shared-layer/sonar-plan.md) and [recounted](../../experiments/shared-layer/no_sonar.txt).
+
+| Pairs without an exposed tag | Agreement | p | Each pair the same |
+| --- | ---: | ---: | ---: |
+| Together, 14 pairs, 10 dates | **+.55** | .0001 | +.52 |
+| Apart, 3 pairs, 2 dates | +.80 | .015 | +.39 (p .11) |
+| Difference, 95% by date | -.25 | | -.53 to +.69 |
+
+- **By the letter of our first rule this reads "a wide layer".** We do not take it. The three pairs were known before this recount, nobody measured their distance, and the result is one pair: without 114a/b it is +.05 (p .46), and without the course of the day +.69 (p .06).
+- **241a/b tells little without sonar.** The first run of 29 August 2019 began at 16:43 UTC ([S164F](../../SOURCES.md#s164f-double-deployments), Table 3.4). Of its 25 matches 21 lie wholly after that (+.31, p .10) and three before (+.19, p .39).
+- **This shows no effect of sonar.** The exposed whales are males of another sea and other years. An unmarked tag means that no exposure is known.
 
 ## Were the companions near each other?
 
@@ -54,7 +78,7 @@ share no more clicks than 60 wrong clocks give ([count](../../experiments/shared
 All chosen after the score.
 
 - **Every pair counted the same.** Together gives +.50 (p .0002), pairs 5 to 65 km apart +.03 (p .42).
-- **Three warm-water pairs with few shared sounds gave +.80 (p .018), but that is one pair.** 114a/b has +.87 on 6 hunts. The other two rest on the 3 hunts of 078b.
+- **Three warm-water pairs with few shared sounds gave +.80, but that is one pair.** 114a/b has +.87 on 6 hunts. The other two rest on the 3 hunts of 078b.
 - **The course of the day does not explain the companions.** We took out what whales of other dates do at the same time after tag-on. Together in warm water stays at +.56 (it was +.55).
 - **A straight trend taken out of each whale** leaves Together at +.23 (p .10). With so few hunts per whale this also removes slow drift that two whales really share.
 - **Without any one date** Together stays between +.33 and +.55, p at most .04.
@@ -71,7 +95,7 @@ Time of day and getting used to the tag would both do this, and we did not separ
 
 - **Nothing about communication.** T-1369 could not show that a whale uses the depth at which it heard another one.
 - **Distance, sex and place are mixed.** The pairs known to be far apart are males off Norway. Most near pairs are from warm water. For the other pairs apart nobody measured the distance.
-- **Sonar.** Distant whales off Norway may have heard the same sonar. Leaving out hunts after the first active sonar of 2017 changes nothing (+.09). For 2019 we had no exposure times.
+- **Sonar.** All pairs known to be far apart were in [sonar trials](#without-the-whales-exposed-to-sonar). Leaving out hunts after the first active sonar of 2017 changes nothing (+.09), but that keeps the hunts of 2019 after sonar.
 - [#1257](https://github.com/DenisSergeevitch/whales2human/pull/1257) finds similar depths in the same minute on seafloor recordings, between whales near one lander. It has no far pairs either.
 
-**What would settle it:** more pairs tagged on one day in warm water, a known distance of several kilometres apart.
+**What would settle it:** more pairs tagged on one day in warm water, a known distance of several kilometres apart. [A second test](far-drift.md) had such pairs in the Gulf of California, but tagged a week after the group they are compared with.

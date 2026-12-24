@@ -78,3 +78,5 @@ A separate script refilters each earlier history directly, uses a count identity
 These overlapping historical calls supply codes. Attribution, global label construction, recording context and repeated animals may explain the gains. H3 conditions on a label that may use duration. No caller identification, independent transfer, hearing, directed reply or meaning follows. Date omissions are sensitivity checks, without an independence assumption.
 
 **Next test.** Repeat on new dates from other units with independently checked attribution and types fixed in advance.
+
+[Within-type caller-code follow-up](../../experiments/paired-id-shape/README.md) ([#2455](https://github.com/DenisSergeevitch/whales2human/pull/2455)): within a shared excerpt on both dates, normalized rhythm matched supplied codes at 67.22% by unit. The date-swap tail and date-omission checks failed.

@@ -1,0 +1,13 @@
+Widened interval from runs with 40 other seeds: middle, lowest and highest lower end, middle upper end, seeds that leave out 0
+  course 2017-2018                lower end +0.297 (+0.289 to +0.305), upper end +0.720, leaves out 0 in 40 of 40
+  course 2019-2020                lower end -0.083 (-0.096 to -0.069), upper end +0.347, leaves out 0 in 0 of 40
+  side by side 2019-2020          lower end -0.665 (-0.672 to -0.658), upper end -0.116, leaves out 0 in 40 of 40
+  depth 2017-2018                 lower end +0.121 (+0.114 to +0.126), upper end +0.816, leaves out 0 in 40 of 40
+  depth 2018-2019                 lower end +0.006 (-0.022 to +0.031), upper end +0.689, leaves out 0 in 29 of 40
+  depth 2019-2020                 lower end -0.431 (-0.467 to -0.405), upper end +1.099, leaves out 0 in 0 of 40
+  forecast beside own movement    lower end +0.085 (+0.074 to +0.092), upper end +0.348, leaves out 0 in 40 of 40
+  forecast and older course       lower end +0.028 (+0.022 to +0.031), upper end +0.185, leaves out 0 in 40 of 40
+  DAYS ALIKE course 2017-2018     lower end +0.065 (+0.046 to +0.081), upper end +1.012, leaves out 0 in 40 of 40
+  DAYS ALIKE depth, three seasons lower end +0.113 (+0.106 to +0.116), upper end +0.468, leaves out 0 in 40 of 40
+  DAYS ALIKE forecast beside own  lower end +0.281 (+0.270 to +0.291), upper end +0.857, leaves out 0 in 40 of 40
+  DAYS ALIKE forecast and older   lower end -0.006 (-0.022 to +0.006), upper end +0.656, leaves out 0 in 5 of 40

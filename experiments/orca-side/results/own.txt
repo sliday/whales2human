@@ -1,0 +1,6 @@
+beyond 135 degrees: 16 tags, 298 rolls in 198 dives; spread of the tags 18.3 points, dives dealt at random 12.8, p 0.0045
+   every other dive against the rest, 13 tags: r +0.72, one-sided p 0.0028
+   first half of the rolls against the second, 13 tags: r +0.50, one-sided p 0.0390
+beyond 90 degrees: 19 tags, 522 rolls in 261 dives; spread of the tags 19.7 points, dives dealt at random 11.4, p 0.0002
+   every other dive against the rest, 16 tags: r +0.53, one-sided p 0.0192
+   first half of the rolls against the second, 16 tags: r +0.64, one-sided p 0.0072

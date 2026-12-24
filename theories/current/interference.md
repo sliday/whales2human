@@ -15,6 +15,10 @@ clicks had identical positive values in their respective inter-pulse
 interval (IPI) fields. The tables share observations. Whether two distinct clicks reached the
 recorder remains an open question.
 
+**Later, 2026-12-24.** [T-2524](second-voice.md) ([#2524](https://github.com/DenisSergeevitch/whales2human/pull/2524)) sees the same in all
+965 overlapping pairs of S19A. Of 276 mark pairs less than 0.1 ms apart, 275
+have the same IPI in both rows.
+
 [Plan](../../experiments/interference-plan.md) ·
 [Analysis](../../experiments/interference.py) ·
 [Post-result plan](../../experiments/interference-audit.md) ·

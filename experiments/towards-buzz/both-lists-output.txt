@@ -1,0 +1,11 @@
+   sw03_253a and 253b: 2 at the true clock, [0, 0, 0, 0] at wrong ones
+   sw03_253a and 253c: 0 at the true clock, [0, 0, 1, 0] at wrong ones
+   sw03_253b and 253c: 0 at the true clock, [0, 0, 1, 0] at wrong ones
+   sw18_140a and 140b: 14 at the true clock, [10, 11, 3, 7] at wrong ones
+   sw19_241a and 241b: 5 at the true clock, [8, 9, 12, 10] at wrong ones
+   sw21_215a and 215b: 0 at the true clock, [0, 0, 0, 0] at wrong ones
+   sw05_199a and 199b: 0 at the true clock, [0, 0, 0, 0] at wrong ones
+   sw05_199a and 199c: 0 at the true clock, [0, 0, 0, 0] at wrong ones
+   sw05_199b and 199c: 0 at the true clock, [0, 0, 0, 0] at wrong ones
+   sw19_255b and 255c: 14 at the true clock, [12, 12, 19, 4] at wrong ones
+   sw19_259a and 259b: 10 at the true clock, [6, 17, 6, 11] at wrong ones

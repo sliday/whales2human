@@ -1,0 +1,4 @@
+all: 104 exchanges, first call +1.27 clicks; dates 14, mean +1.02, above zero on 10, exact one-sided p over dates 0.0016
+silence of 60 s on record: 87 exchanges, first call +1.15 clicks; dates 12, mean +0.63, above zero on 9, exact one-sided p over dates 0.0100
+the same, clicks above 10 counted as 10: 87 exchanges, first call +0.72 clicks; dates 12, mean +0.42, above zero on 9, exact one-sided p over dates 0.0198
+first exchange of a tag: 17 exchanges, first call +1.86 clicks; dates 12, mean +1.91, above zero on 8, exact one-sided p over dates 0.0156

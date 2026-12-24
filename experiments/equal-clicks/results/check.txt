@@ -1,0 +1,2 @@
+43 tags; rank correlation with length: time -0.09 (p 0.5627), number +0.16 (p 0.3010), time for one click -0.11 (p 0.4962)
+larger half against smaller half: length +24%, time -1%, number +15%, time for one click -4%

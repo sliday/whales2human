@@ -1,0 +1,24 @@
+3173 events, 956 ordered pairs, 450 listener tracks, 155 recordings, 35 station-days
+approach per km of gap, given own and neighbour's movement now: -0.0155 m/s per km (-0.0533 to +0.0354); place keeping within 1.5 h needs 0.1852
+decoy neighbours from other recordings, 200 rotations: -0.0009, sd 0.0567, 121 as high, p 0.6070
+each station-day left out: -0.0265 to +0.0079, 1 of 35 above 0; without ble20180910, ble20200626: +0.0089 (-0.0531 to +0.0526)
+station-days with 20 events or more, alone: 8 of 17 above 0
+forecast of each station-day from the others: squared error 2646.685 without the gap, 2651.377 with it, gain -0.177%
+2019-2020: -0.0126 (-0.0634 to +0.0406), 2043 events on 22 station-days
+2017-2018: +0.0189 (-0.0470 to +0.0999), 1130 events on 13 station-days
+ble: -0.0175 (-0.0556 to +0.0331), 3149 events on 31 station-days
+chb: too few, 12 events on 1 station-days
+sav: too few, 9 events on 2 station-days
+wil: too few, 3 events on 1 station-days
+gap above the median (1.676 km): towards 827, away 758; at or below: towards 860, away 728
+mean approach, m/s: narrowest third +0.0746, widest third +0.0317 (1057 events each)
+no_baseline: -0.0159 (-0.0553 to +0.0441), 3173 events on 35 station-days
+bearing_only: -0.0633 (-0.1468 to -0.0052), 3173 events on 35 station-days
+ahead_30s: -0.0062 (-0.0505 to +0.0494), 4155 events on 36 station-days
+ahead_30_to_90s: -0.0334 (-0.0796 to +0.0372), 2592 events on 30 station-days
+opposite_sides: -0.0058 (-0.0555 to +0.0629), 1050 events on 22 station-days
+before_the_cue: -0.0004 (-0.0415 to +0.0714), 3237 events on 35 station-days
+after_same_events_as_before: -0.0435 (-0.0974 to +0.0405), 1926 events on 24 station-days
+both_seasons_60s: -0.0045 (-0.0437 to +0.0450), 3601 events on 35 station-days
+season_2017_2018_60s: +0.0375 (-0.0016 to +0.1541), 1558 events on 13 station-days
+verdict: REFUTED

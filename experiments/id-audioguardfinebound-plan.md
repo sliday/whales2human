@@ -1,0 +1,7 @@
+# Can joint alignment choices defeat the zero broad error count?
+
+Local exploratory #2540 audit for @alitsvin. Audioguardfineties abdae3c5f tested single changes. Audioguardrecal feb924400 enumerated joint integer lags. Here bound all fractional historical cutoffs without assuming independent choices on repeated crops.
+
+Use the same tied sets, screened earlier member triples, two-date rule, exclusions, slots and inclusive distance gate. For each historical triple enumerate all three-role fractional lag assignments and bound its nearest distance. Pass minima and maxima separately through medians within each calibration date and across dates. Enumerate each evaluation triple and both interval endpoints. A fixed nearest winner is issued or withheld monotonically as the cutoff grows, so the union covers every intermediate outcome. Report guaranteed and unexcluded hits, errors, refusals and issues for both panels, days and clip 283. Shared calibration clips can prevent simultaneous extrema. Never interpret outer counts as attainable.
+
+Check baseline and all single substitutions against audioguardfine and audioguardfineties and verify containment. If any broad error is not excluded, test every pair of alternative sets on distinct clips with a single consistent choice across all roles, recalculating exact historical thresholds and decisions. Record concrete error witnesses or the lack of a two-change witness. No tuning or extrapolation to caller identity.

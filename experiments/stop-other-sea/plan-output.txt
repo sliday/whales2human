@@ -1,0 +1,8 @@
+from hour 0: hunts {'4405963': (58, 27.6, 7.6), '4405841': (71, 20.2, 6.5), '4405843': (22, 16.0, 5.1), '4400837': (82, 14.7, 4.8)} cases by chance 107.4
+from hour 6: hunts {'4405963': (48, 30.1, 6.8), '4405841': (63, 19.5, 6.6), '4405843': (13, 15.6, 4.7), '4400837': (73, 14.2, 4.4)} cases by chance 85.7
+from hour 12: hunts {'4405963': (41, 30.6, 7.0), '4405841': (53, 18.9, 6.9), '4400837': (62, 13.6, 4.4)} cases by chance 55.5
+   0% of listeners stop within 3 min: effect +0.0 min, found in 4%
+   10% of listeners stop within 3 min: effect -0.8 min, found in 46%
+   20% of listeners stop within 3 min: effect -1.6 min, found in 84%
+   30% of listeners stop within 3 min: effect -2.4 min, found in 98%
+   50% of listeners stop within 3 min: effect -3.7 min, found in 100%

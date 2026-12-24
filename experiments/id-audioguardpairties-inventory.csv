@@ -1,0 +1,4 @@
+panel,clips,ambiguous,lag_changes,combinations,trajectories
+all,101,33,11,2048,64
+no_cross,83,25,11,2048,64
+unmixed,47,16,8,256,192

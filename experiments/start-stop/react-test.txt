@@ -1,0 +1,26 @@
+PACE, 2307 starts and 2269 stops of another whale, 237 weeks. Longer gaps or louder clicks are positive. 97.5% intervals
+  after a start  +0.34% (-0.52 to +1.15)
+  after a stop   +0.38% (-0.44 to +1.26)
+  company        -0.02% (-0.65 to +0.57)
+  -> NO REACTION beyond the limit
+     BLE: company +0.08 (-0.80 to +0.79), 1091 cases, 34 weeks
+     HAT: company +0.96 (-0.86 to +2.77), 220 cases, 39 weeks
+     JAX: company +1.12 (-1.60 to +4.45), 81 cases, 10 weeks
+     NEC: company -0.35 (-1.22 to +0.48), 2222 cases, 58 weeks
+     SAV: company +0.63 (-1.59 to +3.42), 99 cases, 22 weeks
+     VAC: company +0.22 (-1.21 to +1.57), 773 cases, 39 weeks
+     WIL: company +2.06 (-2.28 to +5.40), 69 cases, 26 weeks
+LOUDNESS, 11309 starts and 11027 stops of another whale, 617 weeks. Longer gaps or louder clicks are positive. 97.5% intervals
+  after a start  +0.05 dB (-0.01 to +0.11)
+  after a stop   -0.01 dB (-0.07 to +0.04)
+  company        +0.03 dB (-0.01 to +0.08)
+  -> NO REACTION beyond the limit
+     AE2: company -0.02 (-0.41 to +0.36), 262 cases, 22 weeks
+     BLE: company +0.04 (-0.02 to +0.12), 4483 cases, 58 weeks
+     CHB: company +0.06 (-0.10 to +0.23), 2218 cases, 76 weeks
+     HAT: company +0.03 (-0.13 to +0.18), 908 cases, 76 weeks
+     JAX: company +0.06 (-0.05 to +0.19), 2142 cases, 83 weeks
+     NEC: company +0.07 (-0.03 to +0.17), 4143 cases, 69 weeks
+     SAV: company +0.05 (-0.13 to +0.25), 547 cases, 48 weeks
+     VAC: company +0.03 (-0.06 to +0.12), 5063 cases, 68 weeks
+     WIL: company -0.08 (-0.15 to -0.01), 2570 cases, 117 weeks

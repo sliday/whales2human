@@ -1,0 +1,37 @@
+Summer 2018, S1, S3 and S7
+  other place, same hour                                         +0.14 (+0.01 to +0.28), 537 pairs, 453 trains, 28 weeks
+  other place, 3.1 to 12 h apart                                 +0.09 (+0.02 to +0.15), 8561 pairs, 1475 trains, 55 weeks
+  other place, 12 to 24 h apart                                  +0.07 (+0.01 to +0.13), 11262 pairs, 1732 trains, 55 weeks
+  other place, 24 to 72 h apart                                  +0.04 (-0.02 to +0.10), 36561 pairs, 1987 trains, 56 weeks
+  other place, 72 to 240 h apart                                 +0.01 (-0.03 to +0.05), 112710 pairs, 1987 trains, 57 weeks
+  other place, same hour less 1 to 3 days apart                  +0.10 (-0.04 to +0.25), 537 pairs, 453 trains, 28 weeks
+  same hour, S1 and S3                                           +0.16 (+0.05 to +0.28), 339 pairs, 295 trains, 14 weeks
+  same hour, S1 and S7                                           +0.17 (-0.26 to +0.55), 121 pairs, 120 trains, 10 weeks
+Summer 2018 with the development recorder S6
+  other place, same hour                                         +0.00 (-0.05 to +0.07), 1845 pairs, 1422 trains, 45 weeks
+  other place, 3.1 to 12 h apart                                 -0.01 (-0.05 to +0.03), 29487 pairs, 3600 trains, 76 weeks
+  other place, 12 to 24 h apart                                  -0.01 (-0.04 to +0.02), 39515 pairs, 3718 trains, 77 weeks
+  other place, 24 to 72 h apart                                  -0.01 (-0.04 to +0.02), 152130 pairs, 3889 trains, 78 weeks
+  other place, 72 to 240 h apart                                 +0.00 (-0.01 to +0.02), 501693 pairs, 3889 trains, 76 weeks
+  other place, same hour less 1 to 3 days apart                  +0.02 (-0.04 to +0.08), 1845 pairs, 1422 trains, 45 weeks
+  same hour, S1 and S3                                           +0.16 (+0.04 to +0.28), 339 pairs, 295 trains, 14 weeks
+  same hour, S1 and S6                                           -0.05 (-0.14 to +0.14), 505 pairs, 479 trains, 15 weeks
+  same hour, S1 and S7                                           +0.17 (-0.22 to +0.56), 121 pairs, 120 trains, 10 weeks
+  same hour, S3 and S6                                           -0.03 (-0.15 to +0.08), 675 pairs, 567 trains, 14 weeks
+  same hour, S6 and S7                                           -0.07 (-0.43 to +0.13), 128 pairs, 122 trains, 12 weeks
+Test recorders
+  other place, same hour                                         +0.01 (-0.02 to +0.05), 6110 pairs, 4799 trains, 177 weeks
+  other place, 3.1 to 12 h apart                                 +0.02 (-0.01 to +0.04), 99302 pairs, 10671 trains, 303 weeks
+  other place, 12 to 24 h apart                                  +0.00 (-0.02 to +0.02), 125370 pairs, 10982 trains, 304 weeks
+  other place, 24 to 72 h apart                                  +0.01 (-0.00 to +0.03), 461172 pairs, 12063 trains, 327 weeks
+  other place, 72 to 240 h apart                                 +0.01 (-0.00 to +0.02), 1523878 pairs, 12173 trains, 331 weeks
+  other place, same hour less 1 to 3 days apart                  -0.00 (-0.04 to +0.04), 6110 pairs, 4799 trains, 177 weeks
+  same hour, S1 and S3                                           +0.05 (-0.10 to +0.23), 409 pairs, 460 trains, 31 weeks
+  same hour, S1 and S6                                           -0.04 (-0.11 to +0.02), 772 pairs, 781 trains, 26 weeks
+  same hour, S1 and S9                                           +0.05 (-0.06 to +0.19), 694 pairs, 741 trains, 37 weeks
+  same hour, S3 and S6                                           +0.04 (-0.06 to +0.14), 1091 pairs, 1068 trains, 38 weeks
+  same hour, S3 and S7                                           -0.04 (-0.22 to +0.14), 202 pairs, 210 trains, 24 weeks
+  same hour, S3 and S9                                           -0.04 (-0.11 to +0.03), 884 pairs, 948 trains, 48 weeks
+  same hour, S6 and S7                                           -0.11 (-0.25 to +0.17), 256 pairs, 232 trains, 20 weeks
+  same hour, S6 and S9                                           +0.02 (-0.05 to +0.10), 1441 pairs, 1303 trains, 33 weeks
+  same hour, S7 and S9                                           +0.08 (-0.06 to +0.24), 278 pairs, 287 trains, 27 weeks

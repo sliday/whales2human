@@ -1,0 +1,5 @@
+share of the time below 100 m spent upside down 23%
+rolls over by the positive side: come back by the same side 273, go on round 639 (70%)
+rolls over by the negative side: come back by the same side 238, go on round 338 (59%)
+first half of the rolls of a tag: 64.0% positive, 17 of 17 whales, p 0.0000
+second half: 60.8% positive, 15 of 17 whales, p 0.0063

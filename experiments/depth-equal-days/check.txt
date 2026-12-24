@@ -1,0 +1,14 @@
+Published values again: tables as published, every pair-minute alike, real less strangers
+  2017-2018                                    1690 minutes  24 days  +0.227 (+0.161 to +0.571)
+    pairs 1340, pair-minutes 1730, with strangers 1690; days with 10 or more 10
+  2018-2019                                    1962 minutes  37 days  +0.416 (+0.205 to +0.641)
+    pairs 2120, pair-minutes 2020, with strangers 1962; days with 10 or more 19
+  2019-2020                                    1764 minutes  26 days  +0.136 (-0.121 to +0.551)
+    pairs 834, pair-minutes 1818, with strangers 1764; days with 10 or more 12
+Made-up seasons, 200 each: how often the lower end lies above 0
+  share   mean     primary  no heavy days  minutes alike  2017-2018  2018-2019  2019-2020
+  0.0   +0.010            5          6         10         11          5          4
+  0.1   +0.105           56         58        151         45         36         15
+  0.2   +0.203          149        148        199         67        106         47
+  0.3   +0.288          192        192        200        123        166         74
+  0.4   +0.389          200        200        200        170        191        136

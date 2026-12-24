@@ -1,0 +1,8 @@
+over onto the back by the LEFT: a share of 0.5 is found in 2%
+over onto the back by the LEFT: a share of 0.6 is found in 24%
+over onto the back by the LEFT: a share of 0.65 is found in 44%
+over onto the back by the LEFT: a share of 0.7 is found in 65%
+lying on the RIGHT side: a share of 0.5 is found in 3%
+lying on the RIGHT side: a share of 0.6 is found in 81%
+lying on the RIGHT side: a share of 0.65 is found in 99%
+lying on the RIGHT side: a share of 0.7 is found in 100%

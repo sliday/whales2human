@@ -17,6 +17,10 @@ once on the May 2018 tags (S04, 248 starts).
 [`ec374e61`](https://github.com/DenisSergeevitch/whales2human/pull/865/commits/ec374e612ad722e4375e7b099f8fdf90526c67ab) ·
 Owner @YevgeniyMovsesov, [PR #865](https://github.com/DenisSergeevitch/whales2human/pull/865).
 
+**Range audit, 22 December 2026.** The lead of the heard onset is [fragile](lead-placebo-interval.md): its range widens from 1.12–2.19 to 1.02–2.39, a sensitivity range and not a calibrated 95% one, and chance reaches a lead this clear in 3 to 6% of planted worlds where dates or whales differ ([#1705](https://github.com/DenisSergeevitch/whales2human/pull/1705)). The frozen verdict below is kept as scored.
+
+**What the placebo can tell, 23 December 2026.** Other whales may have heard the *wearer*, so a coda after its start is not free of hearing. In planted worlds where whales only answer each other, this model gives 1.33 (1.12 to 1.57) for the coda not yet heard and a ratio of 1.07 (0.85 to 1.37). A ratio near 1 therefore does not separate answers in both directions from co-timing. Starts within 0.15 s do, and there answering alone [is rejected on these tags, though not confirmed in other years](../failed/answering-alone.md) ([#2357](https://github.com/DenisSergeevitch/whales2human/pull/2357)). The frozen verdict is unchanged.
+
 **In short.** On S19A the heard onset beat the placebo (HR ratio 1.57, 1.12–2.19), but an unheard
 onset still carried most of the association. On May 2018 the frozen comparison was
 **inconclusive** (1.76, 0.82–3.69). The post hoc S19A story (symmetric bunching within 0.5 s plus
@@ -133,7 +137,7 @@ Our S19A 0.2–1 s hazard ratio (1.73, below) agrees with its first result.
 | --- | ---: |
 | Primary | 1.57 (1.12–2.19) |
 | Both windows 0.2–1 s from t | 1.73 (1.18–2.54) |
-| Shared-click screen (#737) | 1.38 (1.04–1.85) |
+| Shared-click screen (#737); *later:* 1.40 with as many codas left out that share no click, 1.51 with the shared clicks deleted ([T-2538](double-marks.md)) | 1.38 (1.04–1.85) |
 | Without the dominant tag sw061b (378 of 959 starts) | 1.38 (**0.94**–2.01) |
 | D1, both windows within 0.5 s (post hoc) | 1.04 (0.80–1.34) |
 

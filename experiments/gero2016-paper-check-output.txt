@@ -1,0 +1,51 @@
+S24G/gero2016_identity_cues_ici.xlsx: OK
+
+Results, section 3 (page 4): paper / workbook
+  codas attributed to units: 4116 / 4116 rows
+  excluded as noise: 243 / 240 NOISE rows (4116 - 3876 = 240)
+  typed codas: 3876 / 3876; types: 21 / 21
+  1+1+3: 0.390 / 0.390 (1512 of 3876)
+  5R1: 0.260 / 0.260 (1007 of 3876)
+  1+1+3 and 5R1 together: 0.650 / 0.650
+  years with recordings: 5 / 5 [2005, 2007, 2008, 2009, 2010]
+
+Figure 1 (page 5): paper / workbook
+  typed codas per type: 21 of 21 types equal
+  unit 1 = A: codas, days, years (244, 8, 4) / (244, 8, 4)
+  unit 2 = D: codas, days, years (310, 10, 3) / (310, 10, 3)
+  unit 3 = F: codas, days, years (1107, 27, 4) / (1107, 27, 4)
+  unit 4 = J: codas, days, years (490, 8, 4) / (490, 8, 4)
+  unit 5 = N: codas, days, years (293, 4, 2) / (293, 4, 2)
+  unit 6 = R: codas, days, years (286, 5, 1) / (286, 5, 1)
+  unit 7 = T: codas, days, years (380, 12, 2) / (380, 12, 2)
+  unit 8 = U: codas, days, years (265, 7, 3) / (265, 7, 3)
+  unit 9 = V: codas, days, years (501, 6, 1) / (501, 6, 1)
+  units equal on codas, days and years: 9 of 9
+  days, calendar / summed over units: (78, 87) / (78, 87)
+
+Caller labels: Figure 3 (F) and supplementary Figures S4 (J), S5 (U)
+  rows with a WhaleID: 1701 = 1602 typed codas + 99 NOISE rows; labels 17
+  F Fingers (A): 281 / 281 codas, WhaleID 5722
+  F Scar (JM): 197 / 197 codas, WhaleID 5727
+  F Pinchy (A): 143 / 143 codas, WhaleID 5560
+  F calves merged (C, 2 whales): 142 / 142 codas, WhaleID 6070/6068
+  F Mysterio (A): 131 / 131 codas, WhaleID 5561
+  F Thumb (C): 50 / 50 codas, WhaleID 5703
+  F Puzzle (A): 28 / 28 codas, WhaleID 5130
+  F Quasi (A): 16 / 16 codas, WhaleID 5563
+  unit F: 988 codas in the figure / 988 in the workbook
+  J Oedipus (A): 132 / 132 codas, WhaleID 5978
+  J Sophocles (A): 95 / 95 codas, WhaleID 5979
+  J Laius (A): 77 / 77 codas, WhaleID 5981
+  J Jocasta (A): 64 / 64 codas, WhaleID 5987
+  J Antigone (C): 3 / 3 codas, WhaleID 59871
+  unit J: 371 codas in the figure / 371 in the workbook
+  U Knife (A): 76 / 76 codas, WhaleID 5562
+  U Spoon (C): 73 / 73 codas, WhaleID 6035
+  U Canopener (A): 59 / 59 codas, WhaleID 6058
+  U Fork (A): 35 / 35 codas, WhaleID 5151
+  unit U: 243 codas in the figure / 243 in the workbook
+  supplement IDs (Tables S3-S5): Fingers #5722 = 5722, Jocasta #5987 = 5987, Pinchy #5560 = 5560
+  sum of the three figures: 1602 codas, 17 columns, 18 whales (the merged column counted as two)
+  Results text: 1502 codas, 18 individuals; gap to the figures 100 codas
+  single groups (by label, year, unit-year, label-year, coda type, click count) holding exactly 100 typed labelled codas or 199 labelled rows: none

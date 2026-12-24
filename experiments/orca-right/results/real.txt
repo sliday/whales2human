@@ -1,0 +1,5 @@
+130 dives of 11 whales; with 10 windows or more on a side below 30 m: A113 83, D21 420, D26 47, I107 1795, I129 17, I145 604, L87 219
+THE VOTE, 45 to 135 degrees: on the RIGHT side 72% (7 whales, over half in 6), exact one-sided p 0.0234; A113 92 (83), D21 86 (420), D26 53 (47), I107 90 (1795), I129 29 (17), I145 80 (604), L87 74 (219)
+60 to 120 degrees: on the RIGHT side 77% (7 whales, over half in 6), exact one-sided p 0.0156; A113 91 (57), D21 92 (305), D26 53 (19), I107 91 (1302), I129 50 (10), I145 86 (417), L87 79 (169)
+30 to 150 degrees: on the RIGHT side 70% (7 whales, over half in 6), exact one-sided p 0.0156; A113 83 (129), D21 77 (566), D26 56 (100), I107 85 (2270), I129 45 (31), I145 74 (762), L87 70 (310)
+deeper than 100 m: on the RIGHT side 84% (7 whales, over half in 6), exact one-sided p 0.0156; A113 97 (38), D21 85 (356), D26 83 (12), I107 96 (1094), I129 36 (11), I145 93 (229), L87 98 (51)

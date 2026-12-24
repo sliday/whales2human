@@ -1,0 +1,16 @@
+paces as planned
+  A +0.40 (+0.12 to +0.62), 693 pairs, 283 whales, 17 days
+  C +0.20 (+0.04 to +0.28), 243 moments, 70 whales, 11 days, 7.2%
+pace of a whale against how well it was heard, coefficient of correlation: missed +0.19, halves +0.05, level -0.14, noise +0.08
+  together they explain 4.6% of the spread
+less what follows from how well a whale was heard
+  A +0.40 (+0.20 to +0.58), 693 pairs, 283 whales, 17 days
+  C +0.17 (+0.01 to +0.25), 243 moments, 70 whales, 11 days, 6.0%
+only whales with at most 20% double and 15% half intervals
+  A +0.52 (+0.09 to +0.69), 228 pairs, 135 whales, 12 days
+  C +0.26 (-0.01 to +0.34), 123 moments, 32 whales, 8 days, 10.9%
+paces cut off at 0.41 and 0.67 s
+  A +0.39 (+0.12 to +0.62), 693 pairs, 283 whales, 17 days
+  C +0.19 (+0.02 to +0.29), 243 moments, 70 whales, 11 days, 6.5%
+ranks in place of paces
+  A +0.37 (+0.10 to +0.58), 693 pairs, 283 whales, 17 days

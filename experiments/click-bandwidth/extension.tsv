@@ -1,0 +1,5 @@
+date_utc	site	object	bytes	md5_b64	label_start_utc	label_end_utc	offset_s	duration_s
+2009-11-06	SOCAL-R	dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091106_222845.x.flac	291048978	gbWa7P1l/HV75hF0RL96Ag==	2009-11-06T22:12:59	2009-11-06T22:44:08	0	600
+2009-11-08	SOCAL-R	dclde/2015/audio/dclde_2015_socal-r_35_1_hf/audio/SOCAL35R_sitR_091108_224500.x.flac	280920713	R6gSeqeWjh3tNTZfogTnJQ==	2009-11-08T22:38:38	2009-11-08T22:52:02.5	0	420
+2010-04-18	SOCAL-R	dclde/2015/audio/dclde_2015_socal-r_38_2_hf/audio/SOCAL38R_DL29_100418_005615.x.flac	294941229	bGnSV0Itkpg5HJgOIlp3Hw==	2010-04-18T00:27:39	2010-04-18T01:07:52	0	600
+2013-03-11	DCPP-C	dclde/2015/audio/dclde_2015_dcpp-c_01_3_hf/audio/DCPP01C_DL67_130311_021500.x.flac	301463280	KZMeY6ec6MsJptbGhheQLw==	2013-03-11T02:27:13	2013-03-11T02:42:49	735	600

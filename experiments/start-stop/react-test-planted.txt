@@ -1,0 +1,10 @@
+planted pace 0.01 loudness 0.5 dB
+  company        +0.83% (+0.20 to +1.42)
+  -> REACTION
+  company        +0.21 dB (+0.17 to +0.25)
+  -> REACTION
+planted pace -0.01 loudness -0.5 dB
+  company        -0.87% (-1.50 to -0.29)
+  -> REACTION
+  company        -0.15 dB (-0.20 to -0.11)
+  -> REACTION

@@ -1,0 +1,290 @@
+{
+ "counts": {
+  "candidate_tags": 20,
+  "search_windows_all": 11658,
+  "search_windows_kept": 1784,
+  "dropped_only_buzz_or_pause": 9436,
+  "dropped_only_few_clicks": 0,
+  "dropped_both": 438,
+  "tags_with_40_search_windows": 18,
+  "search_windows_in_those_tags": 1742,
+  "search_windows_per_tag": {
+   "sw14_106a": 78,
+   "sw14_114a": 114,
+   "sw14_119a": 162,
+   "sw15_061b": 72,
+   "sw15_061c": 126,
+   "sw15_078a": 129,
+   "sw15_078b": 96,
+   "sw15_078c": 81,
+   "sw15_085a": 63,
+   "sw15_090a": 126,
+   "sw15_090b": 68,
+   "sw15_091a": 102,
+   "sw15_091b": 51,
+   "sw15_097a": 131,
+   "sw15_100a": 25,
+   "sw15_100b": 96,
+   "sw16_103a": 44,
+   "sw16_115b": 17,
+   "sw16_133a": 157,
+   "sw16_134a": 46
+  },
+  "speed_tags": 9,
+  "speed_dates": 8,
+  "speed_dives": 43,
+  "speed_windows": 314,
+  "speed_windows_with_both_halves": 310,
+  "windows_and_raw_slope_per_tag": {
+   "sw14_106a": [
+    30,
+    -0.704
+   ],
+   "sw14_119a": [
+    52,
+    -0.148
+   ],
+   "sw15_061c": [
+    32,
+    0.191
+   ],
+   "sw15_078a": [
+    44,
+    -0.455
+   ],
+   "sw15_078b": [
+    27,
+    -1.147
+   ],
+   "sw15_090a": [
+    28,
+    -0.368
+   ],
+   "sw15_091a": [
+    29,
+    -0.173
+   ],
+   "sw15_097a": [
+    45,
+    -0.704
+   ],
+   "sw15_100b": [
+    27,
+    -0.173
+   ]
+  }
+ },
+ "scores": {
+  "speed_slope": -0.438445,
+  "speed_slope_lo95": -0.669164,
+  "speed_slope_hi95": -0.153558,
+  "speed_slope_undivided": -0.404102,
+  "speed_slope_undivided_lo95": -0.616749,
+  "speed_slope_undivided_hi95": -0.14153,
+  "trust_of_speed": 0.921671,
+  "trust_dive_means_only": 0.937456,
+  "median_speed_m_s": 1.481687,
+  "scatter_log_speed_within_dives": 0.318617,
+  "gap_slope": 0.082255,
+  "gap_slope_lo95": -0.960521,
+  "gap_slope_hi95": 1.454979,
+  "bootstrap_draws": 20000,
+  "steeper_30_main": {
+   "tags": 1,
+   "dates": 1,
+   "dives": 5,
+   "windows": 25,
+   "median_speed": 1.459002,
+   "scatter": 0.186243,
+   "trust": 0.952568,
+   "raw": 0.120333,
+   "raw_lo": 0.120333,
+   "raw_hi": 0.120333,
+   "slope": 0.126325,
+   "lo": 0.126325,
+   "hi": 0.126325,
+   "gap_slope": 1.311836,
+   "vote": "a mixture"
+  },
+  "steeper_40_main": null,
+  "neighbour_speeds_main": null,
+  "side_runs": {
+   "alt: halves in limits": {
+    "tags": 9,
+    "dates": 8,
+    "dives": 43,
+    "windows": 310,
+    "median_speed": 1.491514,
+    "scatter": 0.297774,
+    "trust": 0.921671,
+    "raw": -0.323452,
+    "raw_lo": -0.555244,
+    "raw_hi": -0.049373,
+    "slope": -0.350941,
+    "lo": -0.602432,
+    "hi": -0.053569,
+    "gap_slope": -0.040276,
+    "vote": "the speed does not set the turning"
+   },
+   "alt: place in bottom": {
+    "tags": 9,
+    "dates": 8,
+    "dives": 43,
+    "windows": 314,
+    "median_speed": 1.481687,
+    "scatter": 0.318617,
+    "trust": 0.919322,
+    "raw": -0.417342,
+    "raw_lo": -0.638532,
+    "raw_hi": -0.145811,
+    "slope": -0.453968,
+    "lo": -0.694568,
+    "hi": -0.158607,
+    "gap_slope": 0.08917,
+    "vote": "the speed does not set the turning"
+   },
+   "alt: no 40 rule": {
+    "tags": 9,
+    "dates": 8,
+    "dives": 43,
+    "windows": 314,
+    "median_speed": 1.481687,
+    "scatter": 0.318617,
+    "trust": 0.921671,
+    "raw": -0.404102,
+    "raw_lo": -0.616749,
+    "raw_hi": -0.14153,
+    "slope": -0.438445,
+    "lo": -0.669164,
+    "hi": -0.153558,
+    "gap_slope": 0.082255,
+    "vote": "the speed does not set the turning"
+   },
+   "alt: 091a moved": {
+    "tags": 9,
+    "dates": 8,
+    "dives": 43,
+    "windows": 310,
+    "median_speed": 1.485701,
+    "scatter": 0.31815,
+    "trust": 0.922284,
+    "raw": -0.40249,
+    "raw_lo": -0.616708,
+    "raw_hi": -0.134882,
+    "slope": -0.436405,
+    "lo": -0.668675,
+    "hi": -0.146248,
+    "gap_slope": 0.31714,
+    "vote": "the speed does not set the turning"
+   },
+   "alt: gaps wholly inside": {
+    "tags": 19,
+    "dates": 13,
+    "dives": 118,
+    "windows": 1130,
+    "median_speed": 1.536415,
+    "scatter": 0.315353,
+    "trust": 0.918042,
+    "raw": -0.128164,
+    "raw_lo": -0.252931,
+    "raw_hi": -0.001169,
+    "slope": -0.139606,
+    "lo": -0.275511,
+    "hi": -0.001273,
+    "gap_slope": -0.52625,
+    "vote": "the speed does not set the turning"
+   },
+   "  same, halves in limits": {
+    "tags": 19,
+    "dates": 13,
+    "dives": 117,
+    "windows": 1108,
+    "median_speed": 1.545007,
+    "scatter": 0.2849,
+    "trust": 0.91812,
+    "raw": -0.066895,
+    "raw_lo": -0.188551,
+    "raw_hi": 0.059131,
+    "slope": -0.072861,
+    "lo": -0.205366,
+    "hi": 0.064404,
+    "gap_slope": -0.495584,
+    "vote": "the speed does not set the turning"
+   },
+   "  same, steep30": {
+    "tags": 12,
+    "dates": 10,
+    "dives": 67,
+    "windows": 454,
+    "median_speed": 1.561892,
+    "scatter": 0.241595,
+    "trust": 0.921467,
+    "raw": 0.110998,
+    "raw_lo": -0.107961,
+    "raw_hi": 0.386251,
+    "slope": 0.120458,
+    "lo": -0.117162,
+    "hi": 0.419169,
+    "gap_slope": -0.309701,
+    "vote": "the speed does not set the turning"
+   },
+   "  same, steep40": {
+    "tags": 2,
+    "dates": 2,
+    "dives": 10,
+    "windows": 58,
+    "median_speed": 1.651658,
+    "scatter": 0.190097,
+    "trust": 0.91578,
+    "raw": 0.643311,
+    "raw_lo": -0.191841,
+    "raw_hi": 1.56983,
+    "slope": 0.702474,
+    "lo": -0.209484,
+    "hi": 1.7142,
+    "gap_slope": -0.167005,
+    "vote": "undecided"
+   },
+   "  same, neighbour speeds": {
+    "tags": 14,
+    "dates": 11,
+    "dives": 96,
+    "windows": 550,
+    "median_speed": 1.591144,
+    "scatter": 0.220882,
+    "trust": 0.907254,
+    "raw": 0.211616,
+    "raw_lo": -0.196175,
+    "raw_hi": 0.573709,
+    "slope": 0.233249,
+    "lo": -0.21623,
+    "hi": 0.632357,
+    "gap_slope": -0.206276,
+    "vote": "the speed does not set the turning"
+   }
+  },
+  "side_search_gaps_wholly_inside": {
+   "tally": {
+    "all": 11658,
+    "kept": 3404,
+    "only_gap": 7816,
+    "only_few": 397,
+    "both": 41
+   },
+   "tags40": 19,
+   "windows40": 3371
+  },
+  "check_slope_on_gap_alone_main_windows": -1.028437,
+  "check_slope_on_gap_alone_gaps_inside": -0.962142
+ },
+ "verdict": "the speed does not set the turning. A gaze on one thing and a curved path are both out as the reason for the even step.",
+ "verdict_reason": "The 95% interval of the slope on the speed (-0.669 to -0.154) lies below 1 and reaches below 0. It lies wholly below 0, which the plan does not foresee as a case of its own. All side readings with the plan's 20 degree limit give the same vote.",
+ "linked_used": [
+  "experiments__scan-step__plan.md: definition of a dive (below 200 m), bottom part (70% of greatest depth, 300 s), windows without gaps, 8 clicks, 40 windows a tag, gaps below 0.25 s or above 4 s within 20 s, smoothing below 0.08 Hz, median gap, place in the dive straight and squared, tags with a faulty axis left out",
+  "theories__current__scan-step.md: sideways turning is measured in true degrees of the sphere with the tilt taken out",
+  "experiments__scan-step__plan-2.md: names the three tags left out (106b, 114b, 119b)",
+  "sources.md: sw16_134a joins with the click list sw16_134ad"
+ ],
+ "blocked": null,
+ "saw_published_result": false
+}

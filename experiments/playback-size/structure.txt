@@ -1,0 +1,31 @@
+date, unit | tag: hours in the playing time, at the surface, stays, own codas listed in them
+2014-04-16 A   | sw14_106a: 2.9 h, 0.3 h, 4 stays, 0 own codas
+2014-04-16 A   | sw14_106b: 2.1 h, 1.4 h, 2 stays, 0 own codas
+2014-04-24 J   | sw14_114a: 3.6 h, 1.6 h, 3 stays, 0 own codas
+2014-04-24 J   | sw14_114b: 3.3 h, 0.5 h, 4 stays, 1 own codas
+2014-04-29 S   | sw14_119a: 6.2 h, 1.1 h, 7 stays, 0 own codas
+2014-04-29 S   | sw14_119b: 5.8 h, 1.0 h, 5 stays, 0 own codas
+2015-03-02 A   | sw15_061b: 5.2 h, 1.6 h, 7 stays, 141 own codas
+2015-03-19 F   | sw15_078a: 8.7 h, 2.7 h, 8 stays, 21 own codas
+2015-03-19 F   | sw15_078b: 4.0 h, 1.7 h, 3 stays, 0 own codas
+2015-03-19 F   | sw15_078c: 7.0 h, 2.0 h, 7 stays, 0 own codas
+2015-03-26 U   | sw15_085a: 7.6 h, 3.9 h, 5 stays, 91 own codas
+2015-03-31 U   | sw15_090a: 7.6 h, 3.5 h, 5 stays, 55 own codas
+2015-03-31 U   | sw15_090b: 7.2 h, 3.4 h, 5 stays, 5 own codas
+2015-04-01 S   | sw15_091a: 7.7 h, 1.9 h, 9 stays, 15 own codas
+2015-04-01 S   | sw15_091b: 5.7 h, 1.0 h, 6 stays, 0 own codas
+2015-04-07 S   | sw15_097a: 5.4 h, 0.9 h, 6 stays, 0 own codas
+2015-04-10 J   | sw15_100a: 4.6 h, 3.2 h, 3 stays, 2 own codas
+2015-04-10 J   | sw15_100b: 8.4 h, 3.6 h, 6 stays, 26 own codas
+2016-04-12 ZZZ | sw16_103a: 4.4 h, 1.1 h, 5 stays, 0 own codas
+2016-04-24 A   | sw16_115b: 0.0 h, 0.0 h, 0 stays, 0 own codas
+2016-05-12 J   | sw16_133a: 5.1 h, 0.8 h, 6 stays, 1 own codas
+2016-05-13 J   | sw16_134a: 2.7 h, 0.4 h, 3 stays, 0 own codas
+one tags, clock: plays a day 7.5, middle day 6.4, days with fewer than two 1 of 14  by day 5 6 6 9 9 15 12 9 5 14 7 0 5 3
+one tags, soon : plays a day 8.8, middle day 7.4, days with fewer than two 1 of 14  by day 7 7 6 12 11 16 16 10 6 16 8 0 6 3
+one tags, quiet: plays a day 8.5, middle day 7.4, days with fewer than two 1 of 14  by day 7 7 6 9 11 16 15 9 6 16 8 0 6 3
+one tags, talk : plays a day 1.1, middle day 0.2, days with fewer than two 11 of 14  by day 0 0 0 4 0 4 4 1 0 1 0 0 1 0
+all tags, clock: plays a day 9.6, middle day 9.7, days with fewer than two 1 of 14; two or more tagged whales up at 34% of plays  by day 8 11 10 9 16 15 15 14 5 16 7 0 5 3
+all tags, soon : plays a day 10.8, middle day 12.3, days with fewer than two 1 of 14; two or more tagged whales up at 29% of plays  by day 10 13 13 12 16 16 16 16 6 16 8 0 6 3
+all tags, quiet: plays a day 10.6, middle day 11.3, days with fewer than two 1 of 14; two or more tagged whales up at 27% of plays  by day 10 13 13 9 16 16 16 16 6 16 8 0 6 3
+all tags, talk : plays a day 1.5, middle day 1.0, days with fewer than two 8 of 14; two or more tagged whales up at 42% of plays  by day 0 1 0 4 2 4 4 3 0 2 0 0 1 0

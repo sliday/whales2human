@@ -1,0 +1,15 @@
+held-out.csv: 587 whales, 364 with company
+  whales heard together                      +0.53  95% [+0.32, +0.74]  1762 pairs, 21 days (16 above 0), 10 encounters
+  whales of other encounters                 +0.04  95% below +0.17, p 0.0005
+  both faster than 1.2 s                     +0.58  95% [+0.39, +0.75]  1757 pairs, 21 days (17 above 0), 10 encounters
+  PASC                                       +0.50  95% [+0.15, +0.91]  1621 pairs, 5 days (3 above 0), 4 encounters
+  CCES                                       +0.55  95% [+0.35, +0.75]  141 pairs, 16 days (13 above 0), 6 encounters
+  noise and loudness taken out               +0.38  95% [+0.23, +0.60]  1762 pairs, 21 days (15 above 0), 10 encounters
+  whales with a clear pulse spacing: 220 whales, 10 encounters, spacing 2.8 to 5.5 ms
+    length alone                 slope +0.36  95% [+0.21, +0.67]
+    neighbours alone             slope +0.58  95% [+0.30, +0.80]
+    neighbours beyond length     slope +0.42  95% [+0.14, +0.56]
+  of these, large ones, over 6 ms: 12 whales, 5 encounters, spacing 6.6 to 8.6 ms
+    length alone                 slope -0.27  95% [-1.50, +0.63]
+    neighbours alone             slope -0.03  95% [-0.33, +0.40]
+    neighbours beyond length     slope -0.06  95% [-0.30, +0.42]

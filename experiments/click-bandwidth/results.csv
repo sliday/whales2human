@@ -1,0 +1,10 @@
+date,site,file,rate_hz,blocks,level,edge,local,phase,no_reference,opportunities,hits_11k,absent_11k,first_miss_11k,hits_7k,absent_7k,first_miss_7k
+2009-04-23,SOCAL-E,SOCAL32E_sitE_090423_123500.x.flac,200000,480,459,0,0,0,20,1,1,0,,0,0,13793938/470/430
+2009-11-10,SOCAL-R,SOCAL35R_sitR_091110_060000.x.flac,200000,480,294,0,9,0,175,2,2,0,,1,1,1017089/1309/absent
+2013-02-05,DCPP-C,DCPP01C_DL67_130205_100730.x.flac,200000,480,454,0,1,0,24,1,1,0,,1,0,
+2013-02-06,DCPP-C,DCPP01C_DL67_130206_135730.x.flac,200000,480,445,0,0,0,18,17,17,0,,17,0,
+undated,Svalbard,buzz_clicks_in_suppl_FigureC13.wav,32768,13,1,0,2,0,10,0,0,0,,0,0,
+undated,Svalbard,slow_clicks_in_suppl_FigureC11.wav,32768,89,82,0,0,0,7,0,0,0,,0,0,
+undated,Svalbard,slow_clicks_in_suppl_FigureC12.wav,32768,179,172,0,1,0,6,0,0,0,,0,0,
+undated,Svalbard,usual_clicks_in_suppl_FigureC7.wav,32768,89,57,0,3,0,29,0,0,0,,0,0,
+undated,Svalbard,usual_clicks_in_suppl_FigureC8.wav,32768,90,67,0,1,0,21,1,1,0,,1,0,

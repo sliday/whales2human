@@ -1,0 +1,22 @@
+raw J target calls Counter({'rows': 68, 'repeat': 1}) early roster calls 282
+rows complete >=4 tags dates tag-pairs 3933 3919 3863 23 14 10
+primary metadata and views [(('agree', 'incomplete'), 8), (('agree', 'single_view'), 59)]
+primary ID / type [(('5981', '1+1+3', '1+1+3'), 39), (('5987', '1+1+3', '1+1+3'), 28)]
+primary Date levels / pure 4 4
+primary Tag levels / pure 4 4
+primary REC levels / pure 12 12
+primary linked clusters 67
+other metadata and views [(('agree', 'single_view'), 37)]
+other ID / type [(('5979', '1+1+3', '1+1+3'), 37)]
+other Date levels / pure 1 1
+other Tag levels / pure 1 1
+other REC levels / pure 3 3
+other linked clusters 37
+late counterpart tag, focal flag, local role, IDN, S01 IDN [(('sw133b', '', '2', '0', '0'), 8)]
+deployment names outside focal rows
+sw100a ['LAIUS'] 22
+sw114b ['JOCASTA'] 22
+sw133a ['JOCASTA'] 21
+sw134a ['LAIUS'] 25
+primary day(gallery overlap) 0
+gallery days/calls by ID [('5978', 6, 130), ('5979', 3, 54), ('5981', 6, 76), ('5987', 2, 22)]

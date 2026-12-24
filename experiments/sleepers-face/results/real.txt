@@ -1,0 +1,43 @@
+sw15_078a FORK     rest at  4039: back to   71 degrees, steadiness R 0.53, turned  +119 degrees from start to end
+sw15_078a FORK     rest at  5667: back to   34 degrees, steadiness R 0.40, turned  -314 degrees from start to end
+sw15_078a FORK     rest at  7292: back to   40 degrees, steadiness R 0.39, turned  -216 degrees from start to end
+sw14_114a SOPH     rest at  6263: back to   65 degrees, steadiness R 0.60, turned  +161 degrees from start to end
+sw15_078b NALGENE  rest at  4506: back to   31 degrees, steadiness R 0.48, turned  -415 degrees from start to end
+sw15_078b NALGENE  rest at  6366: back to   28 degrees, steadiness R 0.96, turned   -90 degrees from start to end
+sw15_078b NALGENE  rest at  8561: back to  241 degrees, steadiness R 0.63, turned  +101 degrees from start to end
+sw15_085a FORK     rest at  5839: back to  267 degrees, steadiness R 0.38, turned   -80 degrees from start to end
+sw15_085a FORK     rest at  7282: back to  123 degrees, steadiness R 0.52, turned  -258 degrees from start to end
+sw15_085a FORK     rest at 15190: back to  307 degrees, steadiness R 0.65, turned  -124 degrees from start to end
+sw15_085a FORK     rest at 16251: back to  293 degrees, steadiness R 0.69, turned   -54 degrees from start to end
+sw15_090a PINCHY   rest at 13494: back to  274 degrees, steadiness R 0.30, turned   +81 degrees from start to end
+sw15_090a PINCHY   rest at 15104: back to  309 degrees, steadiness R 0.39, turned  +352 degrees from start to end
+sw15_090a PINCHY   rest at 16542: back to  306 degrees, steadiness R 0.66, turned   -60 degrees from start to end
+sw15_090a PINCHY   rest at 18086: back to  268 degrees, steadiness R 0.73, turned  +298 degrees from start to end
+sw15_090a PINCHY   rest at 19728: back to  270 degrees, steadiness R 0.53, turned  +341 degrees from start to end
+sw15_090b FORK     rest at 12053: back to  333 degrees, steadiness R 0.25, turned  +309 degrees from start to end
+sw15_090b FORK     rest at 13652: back to  300 degrees, steadiness R 0.36, turned  +277 degrees from start to end
+sw15_090b FORK     rest at 15099: back to  246 degrees, steadiness R 0.30, turned  +264 degrees from start to end
+sw15_090b FORK     rest at 16636: back to    8 degrees, steadiness R 0.74, turned  +407 degrees from start to end
+sw15_090b FORK     rest at 18272: back to  320 degrees, steadiness R 0.45, turned  -154 degrees from start to end
+sw15_100a LAIUS    rest at  4065: back to  337 degrees, steadiness R 0.93, turned   -56 degrees from start to end
+sw15_100a LAIUS    rest at  5741: back to   36 degrees, steadiness R 0.94, turned   -30 degrees from start to end
+sw15_100a LAIUS    rest at 13440: back to   60 degrees, steadiness R 0.78, turned  -153 degrees from start to end
+sw15_100a LAIUS    rest at 15487: back to   25 degrees, steadiness R 0.98, turned    -7 degrees from start to end
+sw15_100a LAIUS    rest at 17188: back to  207 degrees, steadiness R 0.21, turned  +721 degrees from start to end
+sw15_100a LAIUS    rest at 19070: back to  299 degrees, steadiness R 0.88, turned  +102 degrees from start to end
+sw15_100b SOPH     rest at 10683: back to  130 degrees, steadiness R 0.32, turned  -605 degrees from start to end
+sw15_100b SOPH     rest at 12748: back to  329 degrees, steadiness R 0.93, turned    +4 degrees from start to end
+sw15_100b SOPH     rest at 14429: back to   10 degrees, steadiness R 0.80, turned   -94 degrees from start to end
+sw15_100b SOPH     rest at 16324: back to  331 degrees, steadiness R 0.91, turned   +33 degrees from start to end
+   PINCHY and FORK at 13494: angle between the backs   34, steadiness 0.31
+   PINCHY and FORK at 15104: angle between the backs  324, steadiness 0.62
+   PINCHY and FORK at 16542: angle between the backs  133, steadiness 0.08
+   PINCHY and FORK at 18086: angle between the backs  272, steadiness 0.47
+   PINCHY and FORK at 19728: angle between the backs   11, steadiness 0.38
+   LAIUS and SOPH at 13440: angle between the backs  322, steadiness 0.46
+   LAIUS and SOPH at 15487: angle between the backs   55, steadiness 0.98
+   LAIUS and SOPH at 17188: angle between the backs  206, steadiness 0.32
+   LAIUS and SOPH at 19070: angle between the backs  328, steadiness 0.77
+1. companion: likeness of the angle over common rests 0.46, other matchings 0.62, p 0.9368 of 2880
+2. compass, tags: one way 0.67 toward 350, one axis 0.06 along 5, p 0.0449
+2. compass, whales: one way 0.84 toward 347, one axis 0.51 along 175, p 0.0381

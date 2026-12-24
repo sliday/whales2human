@@ -1,0 +1,44 @@
+42 still stretches of 60 s or more; beats by the authors' way 394, gap 6.5 to 16.3 s, median 10.0
+  2.7 min,   98 s: authors' way  4.8 a minute (5.0 beats), method of T-1773  4.8, height 0.51, p 0.002  within 10%
+  7.4 min,  207 s: authors' way  5.0 a minute (14.0 beats), method of T-1773  6.3, height 0.26, p 0.006
+ 15.6 min,   71 s: authors' way  4.7 a minute (5.0 beats), method of T-1773  4.9, height 0.62, p 0.002  within 10%
+ 17.0 min,   85 s: authors' way  5.8 a minute (7.0 beats), method of T-1773  5.5, height 0.60, p 0.002  within 10%
+ 20.9 min,   65 s: authors' way  7.6 a minute (8.0 beats), method of T-1773  7.5, height 0.36, p 0.012  within 10%
+ 22.3 min,   67 s: authors' way  8.8 a minute (9.0 beats), method of T-1773  9.1, height 0.46, p 0.002  within 10%
+ 25.4 min,  109 s: authors' way  4.7 a minute (9.0 beats), method of T-1773  4.6, height 0.45, p 0.002  within 10%
+ 27.4 min,   77 s: authors' way  5.1 a minute (7.0 beats), method of T-1773  5.1, height 0.63, p 0.002  within 10%
+ 29.1 min,   93 s: authors' way  7.4 a minute (10.0 beats), method of T-1773  6.8, height 0.26, p 0.050  within 10%
+ 31.0 min,  136 s: authors' way  6.9 a minute (16.0 beats), method of T-1773  6.5, height 0.43, p 0.002  within 10%
+ 36.6 min,  109 s: authors' way  4.2 a minute (7.0 beats), method of T-1773  4.3, height 0.64, p 0.002  within 10%
+ 38.9 min,   60 s: authors' way  4.7 a minute (5.0 beats), method of T-1773  4.6, height 0.68, p 0.002  within 10%
+ 40.1 min,   78 s: authors' way  6.4 a minute (8.0 beats), method of T-1773  6.3, height 0.49, p 0.002  within 10%
+ 41.8 min,  212 s: authors' way  6.5 a minute (21.0 beats), method of T-1773  6.6, height 0.34, p 0.002  within 10%
+ 47.9 min,   66 s: authors' way  4.1 a minute (4.0 beats), method of T-1773  4.3, height 0.54, p 0.002  within 10%
+ 49.3 min,   66 s: authors' way  4.7 a minute (5.0 beats), method of T-1773  4.6, height 0.75, p 0.002  within 10%
+ 50.7 min,   60 s: authors' way  5.3 a minute (5.0 beats), method of T-1773  5.3, height 0.67, p 0.002  within 10%
+ 52.0 min,  112 s: authors' way  6.0 a minute (10.0 beats), method of T-1773  6.2, height 0.40, p 0.002  within 10%
+ 54.2 min,  162 s: authors' way  6.3 a minute (17.0 beats), method of T-1773  6.8, height 0.26, p 0.008  within 10%
+ 57.1 min,   94 s: authors' way  8.2 a minute (10.0 beats), method of T-1773  8.4, height 0.23, p 0.098  within 10%
+ 61.8 min,   97 s: authors' way  4.3 a minute (6.0 beats), method of T-1773  4.3, height 0.71, p 0.002  within 10%
+ 64.0 min,  118 s: authors' way  6.2 a minute (12.0 beats), method of T-1773  5.5, height 0.48, p 0.002
+ 67.5 min,   61 s: authors' way  6.5 a minute (7.0 beats), method of T-1773  6.7, height 0.40, p 0.014  within 10%
+ 68.5 min,   81 s: authors' way  7.0 a minute (10.0 beats), method of T-1773  7.0, height 0.58, p 0.002  within 10%
+ 73.6 min,  114 s: authors' way  4.6 a minute (9.0 beats), method of T-1773  4.6, height 0.65, p 0.002  within 10%
+ 75.8 min,   69 s: authors' way  4.0 a minute (5.0 beats), method of T-1773  4.0, height 0.22, p 0.251  within 10%
+ 77.4 min,   96 s: authors' way  6.2 a minute (9.0 beats), method of T-1773  6.6, height 0.13, p 0.551  within 10%
+ 80.1 min,  140 s: authors' way  7.3 a minute (16.0 beats), method of T-1773  7.2, height 0.53, p 0.002  within 10%
+ 85.2 min,  126 s: authors' way  3.7 a minute (6.0 beats), method of T-1773  4.9, height 0.39, p 0.002
+ 87.6 min,   78 s: authors' way  7.8 a minute (9.0 beats), method of T-1773  5.2, height 0.40, p 0.004
+ 89.1 min,   61 s: authors' way  5.8 a minute (6.0 beats), method of T-1773  6.7, height 0.38, p 0.008
+ 90.4 min,  140 s: authors' way  6.7 a minute (16.0 beats), method of T-1773  7.2, height 0.32, p 0.002  within 10%
+ 93.0 min,   67 s: authors' way  9.3 a minute (9.0 beats), method of T-1773  8.0, height 0.25, p 0.132
+ 96.9 min,  104 s: authors' way  5.0 a minute (8.0 beats), method of T-1773  5.1, height 0.68, p 0.002  within 10%
+ 99.0 min,   77 s: authors' way  6.2 a minute (8.0 beats), method of T-1773  5.8, height 0.55, p 0.002  within 10%
+100.5 min,   60 s: authors' way  6.8 a minute (6.0 beats), method of T-1773  7.8, height 0.25, p 0.208
+103.4 min,  154 s: authors' way  7.6 a minute (20.0 beats), method of T-1773  6.9, height 0.31, p 0.002
+108.9 min,   85 s: authors' way  4.7 a minute (7.0 beats), method of T-1773  4.8, height 0.65, p 0.002  within 10%
+110.5 min,   77 s: authors' way  5.5 a minute (8.0 beats), method of T-1773  5.4, height 0.49, p 0.004  within 10%
+112.6 min,   89 s: authors' way  5.9 a minute (8.0 beats), method of T-1773  6.0, height 0.26, p 0.052  within 10%
+114.4 min,  214 s: authors' way  7.3 a minute (24.0 beats), method of T-1773  6.8, height 0.14, p 0.182  within 10%
+THE VOTE: rate within 10% in 33 of 41 (80%)
+beside it: a beat by the rule of T-1773 (p < .01) in 31 of 41, of these within 10% 25

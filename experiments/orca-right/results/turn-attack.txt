@@ -1,0 +1,8 @@
+as is: right -4.4 (4 of 16 to the right)  left +2.0 (14 of 16 to the right)
+body axis pitched +15: right -4.5 (4 of 16 to the right)  left +2.0 (14 of 16 to the right)
+body axis pitched -15: right -4.3 (3 of 16 to the right)  left +1.7 (13 of 16 to the right)
+roll zero +15: right -4.5 (4 of 18 to the right)  left -0.7 (7 of 15 to the right)
+roll zero -15: right -3.9 (3 of 15 to the right)  left +3.2 (14 of 16 to the right)
+3 s from the edge of a spell: right -3.4 (2 of 14 to the right)  left +0.4 (9 of 11 to the right)
+below 100 m: right -5.7 (2 of 14 to the right)  left +2.6 (6 of 8 to the right)
+roll 70 to 110: right -4.9 (1 of 15 to the right)  left +1.3 (8 of 12 to the right)

@@ -1,0 +1,9 @@
+windows heard 34525 with a steady row 1480 | share by window 6_9 0.050 9_12 0.048 12_15 0.042 18_20 0.040 20_22 0.035 22_24 0.042
+pieces with a pace 768 below 0.8 s 576
+site-days by half 427 by day 228 evening 199 weeks 264 | all paces 558
+  wake    windows 6661, with a row 342, by day 46, evening 37
+  saipan  windows 12541, with a row 492, by day 99, evening 97
+  phr     windows 11257, with a row 593, by day 80, evening 59
+  kauai   windows 4066, with a row 53, by day 3, evening 6
+spread of log pace: all 0.131, inside deployments 0.120
+percentiles of the interval [0.44 0.5  0.54 0.6  0.8  1.05 1.25]

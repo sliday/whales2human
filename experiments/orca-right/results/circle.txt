@@ -1,0 +1,3 @@
+14 tags 111 dives; net turn of the bottom -2.04 degrees a second, to the left on 12, p 0.0376 {'09_235a': -0.3, '09_237d': -3.2, '09_240a': -3.6, '09_244a': -1.4, '10_256a': -7.1, '10_265a': -5.0, '10_265m': -0.9, '11_224a': -1.3, '11_244a': -0.1, '11_244b': -0.6, '11_245a': -8.5, '11_246a': -1.8, '14_263m': 0.5, '14_264m': 4.7}
+turns a bottom: median -0.37, more than one full turn to the left 44, to the right 5 of 111
+net turn against (right side - left side) time, over dives r -0.36

@@ -1,0 +1,5 @@
+129 exchanges of 22 tags on 14 dates; calls in one: median 21, a quarter above 38, one call alone 6; places {'surface': 59, 'down': 43, 'up or level': 27}; first call of 6 clicks or more 40%
+THE VOTE: each click more in the first call goes with an exchange +1.7% longer (chance from -11.5 to +13.5), two-sided p 0.8108; one date left out -3.2 to +4.5
+   surface: first call of 5 clicks or fewer, median 27 calls (40); 6 or more, 37 (19)
+   down: first call of 5 clicks or fewer, median 13 calls (14); 6 or more, 18 (29)
+   up or level: first call of 5 clicks or fewer, median 12 calls (24); 6 or more, 2 (3)

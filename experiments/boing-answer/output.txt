@@ -1,0 +1,19 @@
+VERDICT: undecided
+near 5-15 km, 4-19 s after arrival: observed 4366, due 4526.8, ratio 0.964 (0.899 to 1.004)
+without the day that moves it most (2015-11-24): 0.948 (0.881 to 0.990)
+far 45-90 km: observed 9015, due 9439.7, ratio 0.955 (0.927 to 0.978); near over far 0.940 to 1.062
+near, neither has heard the other: observed 3420, due 4350.0, ratio 0.786 (0.731 to 0.833)
+planned rows that do not decide:
+  fast listeners (8 or more calls within 320 s either side): heard 8755, days 88, observed 3082, due 2910.8, ratio 1.059 (1.015 to 1.091)
+  slow listeners: heard 37018, days 217, observed 1284, due 1616.0, ratio 0.795 (0.720 to 0.860)
+  0-4 s after arrival (masking possible): heard 45773, days 217, observed 1190, due 1210.5, ratio 0.983 (0.936 to 1.035)
+  19-34 s after arrival: heard 45773, days 217, observed 4068, due 4514.0, ratio 0.901 (0.854 to 0.929)
+  3-5 km (one whale split in two possible): heard 1631, days 77, observed 257, due 238.9, ratio 1.076 (0.701 to 1.183)
+  15-30 km: heard 254100, days 296, observed 14178, due 16269.2, ratio 0.871 (0.826 to 0.906)
+  30-45 km: heard 262042, days 304, observed 12597, due 13804.4, ratio 0.913 (0.885 to 0.937)
+  season ending 2013: heard 1205, days 4, observed 69, due 68.6, ratio 1.005 (0.377 to 1.074)
+  season ending 2014: heard 3731, days 16, observed 526, due 478.9, ratio 1.098 (0.746 to 1.178)
+  season ending 2015: heard 11533, days 83, observed 926, due 1007.8, ratio 0.919 (0.770 to 0.990)
+  season ending 2016: heard 17341, days 54, observed 2319, due 2289.1, ratio 1.013 (0.935 to 1.051)
+  season ending 2017: heard 11963, days 60, observed 526, due 682.3, ratio 0.771 (0.645 to 0.876)
+  without the pair that moves it most: heard 44883, days 217, observed 4035, due 4231.6, ratio 0.954 (0.892 to 0.994)

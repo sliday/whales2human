@@ -1,0 +1,13 @@
+  all      1002 whales on their way down on 166 days, 379 pairs in one file on 50 days
+  ble705   367 whales on their way down on 44 days, 172 pairs in one file on 18 days
+  ble508   315 whales on their way down on 18 days, 160 pairs in one file on 9 days
+  ble501   103 whales on their way down on 27 days, 20 pairs in one file on 9 days
+  wil504   42 whales on their way down on 12 days, 5 pairs in one file on 4 days
+  wil532   39 whales on their way down on 11 days, 11 pairs in one file on 3 days
+  wil379   48 whales on their way down on 15 days, 2 pairs in one file on 2 days
+  wil511   9 whales on their way down on 6 days, 0 pairs in one file on 0 days
+  sav509   44 whales on their way down on 13 days, 8 pairs in one file on 4 days
+  sav679   15 whales on their way down on 10 days, 1 pairs in one file on 1 days
+  sav505   11 whales on their way down on 6 days, 0 pairs in one file on 0 days
+  sav510   3 whales on their way down on 1 days, 0 pairs in one file on 0 days
+  chb706   6 whales on their way down on 3 days, 0 pairs in one file on 0 days

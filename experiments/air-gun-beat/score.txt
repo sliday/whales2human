@@ -1,0 +1,34 @@
+75537 recordings, 30809 with shots, 14880 with a whale and no shots, 14931 with shots in the click band
+recordings with shots and a whale: 3217 on 533 station days
+delay: no
+  heard: +0.0093 (3217 scores, 533 station days)
+  heard, with others: +0.0093 (3217 scores, 533 station days)
+  others: +0.0255 (64340 scores, 533 station days)
+  planted on top: +0.1030 (64340 scores, 533 station days)
+  deaf: +0.0450 (4927 scores, 589 station days)
+  planted in deaf: +0.1322 (4933 scores, 589 station days)
+  heard over deaf: -0.0357 ± 0.0284, -1.26 errors
+  heard over others: -0.0163 ± 0.0275, -0.59 errors
+  what the planted reaction adds, over heard over deaf: +0.1294 ± 0.0305, +4.24 errors
+  planted in deaf over heard: +0.1229 ± 0.0284, +4.32 errors
+  heard over deaf by station: stn13 -0.024, stn15 -0.033, stn17 -0.052, stn19 -0.036
+pause: undecided
+  heard: +0.0419 (3217 scores, 334 station days)
+  heard, with others: +0.0419 (3217 scores, 334 station days)
+  others: +0.0126 (64340 scores, 333 station days)
+  planted on top: +0.1311 (64287 scores, 512 station days)
+  deaf: +0.0338 (4927 scores, 349 station days)
+  planted in deaf: +0.1837 (4881 scores, 443 station days)
+  heard over deaf: +0.0081 ± 0.0386, +0.21 errors
+  heard over others: +0.0292 ± 0.0329, +0.89 errors
+  what the planted reaction adds, over heard over deaf: +0.0811 ± 0.0466, +1.74 errors
+  planted in deaf over heard: +0.1418 ± 0.0360, +3.94 errors
+  heard over deaf by station: stn13 +0.023, stn15 +0.052, stn17 -0.009, stn19 -0.018
+verdict: undecided
+delay score of the whales that heard shots, by thirds. Decides nothing
+  8.9 to 17.3 dB of the shots over the quiet between them: -0.0387 ± 0.0348, 1072 recordings
+  17.3 to 23.6 dB of the shots over the quiet between them: +0.0404 ± 0.0307, 1072 recordings
+  23.7 to 40.2 dB of the shots over the quiet between them: +0.0260 ± 0.0346, 1073 recordings
+  6.0 to 9.9 s between shots: +0.0695 ± 0.0321, 1072 recordings
+  9.9 to 10.7 s between shots: -0.0703 ± 0.0353, 1072 recordings
+  10.7 to 15.4 s between shots: +0.0285 ± 0.0318, 1073 recordings

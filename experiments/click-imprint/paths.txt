@@ -1,0 +1,134 @@
+chains 50 lengths 12 61 edge names b a
+elapsed seconds A 50.503633 B 51.086975
+ms 5 ppm 100 min increase 0.553182611 s same wearer needs >= 7.325821807 m/s forces b-a at 5,15: True False
+ms 10 ppm 200 min increase 0.523023566 s same wearer needs >= 6.908278493 m/s forces b-a at 5,15: True False
+max speed order: tag A, tag B, source B, source A, third
+c 1400 p 30 max shift ms 4.385417 translation 230.153702
+paired max m/s 4.681755 4.510012 1.092712 1.040849 4.672268 home max 5.0159 third min 29.9384 err ns 0.0073 PASS
+receiver 0 extra depths 92 peak vertical 0.914251 m/s
+receiver 1 extra depths 60 peak vertical 1.985537 m/s
+all    max m/s 4.685693 4.525174 1.092712 1.040849 4.672268 home max 5.0159 third min 29.9384 err ns 0.0073 PASS
+continuous near max 5.015887 third lower bound 22.868366 m PASS distance
+c 1400 p 20 max shift ms 4.385417 translation 220.547094
+paired max m/s 4.492023 4.327041 1.092712 1.040849 4.473766 home max 5.0152 third min 19.9707 err ns 0.0073 PASS
+all    max m/s 4.497467 4.346636 1.092712 1.040849 4.473766 home max 5.0152 third min 19.9707 err ns 0.0073 PASS
+continuous near max 5.015227 third lower bound 17.517656 m PASS distance
+c 1400 p 50 max shift ms 4.385417 translation 249.366917
+paired max m/s 5.061335 4.877106 1.092712 1.040849 5.069392 home max 5.0172 third min 49.8661 err ns 0.0073 FAIL tagA,third
+all    max m/s 5.063183 4.883942 1.092712 1.040849 5.069392 home max 5.0172 third min 49.8661 err ns 0.0073 FAIL capacity-0=1,tagA,third
+continuous near max 5.017206 third lower bound 31.349416 m PASS distance
+c 1500 p 30 max shift ms 4.385417 translation 245.437288
+paired max m/s 4.976195 4.809169 1.093629 1.021405 4.962813 home max 5.0159 third min 29.9384 err ns 0.0073 PASS
+all    max m/s 4.977922 4.817493 1.093629 1.021405 4.962813 home max 5.0159 third min 29.9384 err ns 0.0073 PASS
+continuous near max 5.015863 third lower bound 22.836054 m PASS distance
+c 1500 p 20 max shift ms 4.385417 translation 235.795222
+paired max m/s 4.785702 4.624894 1.093629 1.021405 4.764783 home max 5.0153 third min 19.9706 err ns 0.0073 PASS
+all    max m/s 4.788843 4.637373 1.093629 1.021405 4.764783 home max 5.0152 third min 19.9706 err ns 0.0073 PASS
+continuous near max 5.015243 third lower bound 17.505080 m PASS distance
+c 1500 p 50 max shift ms 4.385417 translation 264.721421
+paired max m/s 5.357278 5.178677 1.093629 1.021405 5.358974 home max 5.0171 third min 49.8666 err ns 0.0073 FAIL tagA,tagB,third
+all    max m/s 5.360412 5.188007 1.093629 1.021405 5.358974 home max 5.0171 third min 49.8667 err ns 0.0073 FAIL capacity-0=1,capacity-1=1,tagA,tagB,third
+continuous near max 5.017104 third lower bound 31.264262 m PASS distance
+c 1400 p 30 max shift ms 0.000000 translation 224.606813
+paired max m/s 4.603853 4.373779 1.094797 0.922280 4.567179 home max 5.0156 third min 29.9396 err ns 0.0000 PASS
+receiver 0 extra depths 92 peak vertical 0.914422 m/s
+receiver 1 extra depths 60 peak vertical 1.984580 m/s
+all    max m/s 4.608401 4.392211 1.094797 0.922280 4.567179 home max 5.0156 third min 29.9397 err ns 0.0000 PASS
+continuous near max 5.015581 third lower bound 22.854597 m PASS distance
+c 1400 p 20 max shift ms 0.000000 translation 215.015611
+paired max m/s 4.414471 4.191405 1.094797 0.922280 4.368471 home max 5.0149 third min 19.9713 err ns 0.0000 PASS
+all    max m/s 4.420553 4.214414 1.094797 0.922280 4.368471 home max 5.0149 third min 19.9713 err ns 0.0000 PASS
+continuous near max 5.014924 third lower bound 17.512297 m PASS distance
+c 1400 p 50 max shift ms 0.000000 translation 243.789218
+paired max m/s 4.982737 4.739785 1.094797 0.922280 4.964724 home max 5.0169 third min 49.8686 err ns 0.0000 PASS
+all    max m/s 4.984416 4.749648 1.094797 0.922280 4.964724 home max 5.0169 third min 49.8687 err ns 0.0000 PASS
+continuous near max 5.016895 third lower bound 31.313141 m PASS distance
+c 1500 p 30 max shift ms 0.000000 translation 239.514524
+paired max m/s 4.892617 4.663580 1.095829 0.910271 4.849987 home max 5.0156 third min 29.9396 err ns 0.0000 PASS
+all    max m/s 4.894957 4.675166 1.095829 0.910271 4.849987 home max 5.0156 third min 29.9396 err ns 0.0000 PASS
+continuous near max 5.015561 third lower bound 22.823121 m PASS distance
+c 1500 p 20 max shift ms 0.000000 translation 229.886298
+paired max m/s 4.702442 4.479833 1.095829 0.910271 4.651783 home max 5.0149 third min 19.9712 err ns 0.0000 PASS
+all    max m/s 4.706220 4.495703 1.095829 0.910271 4.651783 home max 5.0149 third min 19.9712 err ns 0.0000 PASS
+continuous near max 5.014943 third lower bound 17.500047 m PASS distance
+c 1500 p 50 max shift ms 0.000000 translation 258.770977
+paired max m/s 5.273068 5.032121 1.095829 0.910271 5.246505 home max 5.0168 third min 49.8691 err ns 0.0000 FAIL tagA,tagB,third
+all    max m/s 5.275842 5.037423 1.095829 0.910271 5.246505 home max 5.0168 third min 49.8692 err ns 0.0000 FAIL capacity-0=1,capacity-1=1,tagA,tagB,third
+continuous near max 5.016798 third lower bound 31.230151 m PASS distance
+c 1400 exact p 30 PASS o -0.32 q -15 ppm
+all    max m/s 4.019489 4.972686 1.094802 0.911972 4.577694 home max 5.0136 third min 29.9472 err ns 0.0000 PASS
+continuous near max 5.013600 third lower bound 22.822545 m PASS distance
+c 1400 exact p 30 PASS o -0.30 q -15 ppm
+all    max m/s 4.572495 4.437060 1.095657 0.918426 4.572733 home max 5.0155 third min 29.9401 err ns 0.0000 PASS
+continuous near max 5.015464 third lower bound 22.850895 m PASS distance
+c 1400 exact p 30 PASS o -0.22 q -20 ppm
+all    max m/s 4.528910 4.482531 1.095922 0.916787 4.574882 home max 5.0153 third min 29.9406 err ns 0.0000 PASS
+continuous near max 5.015319 third lower bound 22.847969 m PASS distance
+c 1400 exact p 30 clocks 27 {'capacity-1=1,tagB': 12, 'PASS': 3, 'capacity-0=1,tagA': 12}
+c 1500 exact p 30 PASS o -0.30 q -15 ppm
+all    max m/s 4.856508 4.723281 1.096753 0.907282 4.855916 home max 5.0154 third min 29.9401 err ns 0.0000 PASS
+continuous near max 5.015442 third lower bound 22.819644 m PASS distance
+c 1500 exact p 30 PASS o -0.22 q -20 ppm
+all    max m/s 4.809826 4.772072 1.097044 0.906086 4.858185 home max 5.0153 third min 29.9406 err ns 0.0000 PASS
+continuous near max 5.015296 third lower bound 22.816896 m PASS distance
+c 1500 exact p 30 clocks 27 {'capacity-1=1,tagB': 13, 'PASS': 2, 'capacity-0=1,tagA': 12}
+ms 5 ppm 100 tag cap 2 one source needs >= 5.623347613 m/s
+ms 5 ppm 100 tag cap 2.5 one source needs >= 5.123353687 m/s
+ms 5 ppm 100 tag cap 3 one source needs >= 4.623357817 m/s
+ms 5 ppm 100 tag cap 5 one source needs >= 2.623354887 m/s
+ms 10 ppm 200 tag cap 2 one source needs >= 5.207729626 m/s
+ms 10 ppm 200 tag cap 2.5 one source needs >= 4.707734605 m/s
+ms 10 ppm 200 tag cap 3 one source needs >= 4.207737745 m/s
+ms 10 ppm 200 tag cap 5 one source needs >= 2.207731918 m/s
+Two outside sources, max speed 2, last column uses faster of two
+c 1400 p 30 max shift ms 0.000000 translation 0.000000
+paired max m/s 0.950761 1.991424 1.094797 0.922280 1.178581 home max 5.0016 third min 29.9938 err ns 0.0000 PASS
+receiver 0 extra depths 92 peak vertical 0.914422 m/s
+receiver 1 extra depths 60 peak vertical 1.984580 m/s
+all    max m/s 0.950761 1.991424 1.094797 0.922280 1.178581 home max 5.0016 third min 29.9938 err ns 0.0000 PASS
+continuous near max 5.006693 third lower bound 22.854597 m PASS distance
+c 1500 p 30 max shift ms 0.000000 translation 0.000000
+paired max m/s 0.936454 2.000442 1.095829 0.910271 1.174243 home max 5.0015 third min 29.9940 err ns 0.0000 FAIL tagB
+all    max m/s 0.936454 2.000442 1.095829 0.910271 1.174243 home max 5.0015 third min 29.9940 err ns 0.0000 FAIL capacity-1=1,tagB
+continuous near max 5.006106 third lower bound 22.823121 m PASS distance
+c 1400 exact p 30 PASS o -0.32 q -15 ppm
+all    max m/s 0.938220 1.995826 1.094802 0.911972 1.184937 home max 5.0015 third min 29.9941 err ns 0.0000 PASS
+continuous near max 5.006086 third lower bound 22.822545 m PASS distance
+c 1400 exact p 30 PASS o -0.30 q -15 ppm
+all    max m/s 0.946517 1.992732 1.095657 0.918426 1.179833 home max 5.0016 third min 29.9940 err ns 0.0000 PASS
+continuous near max 5.006575 third lower bound 22.850895 m PASS distance
+c 1400 exact p 30 PASS o -0.28 q -15 ppm
+all    max m/s 0.957692 1.989770 1.096416 0.927453 1.175373 home max 5.0020 third min 29.9924 err ns 0.0000 PASS
+continuous near max 5.007131 third lower bound 22.849056 m PASS distance
+c 1400 exact p 30 PASS o -0.26 q -20 ppm
+all    max m/s 1.181691 1.999678 1.094105 0.906315 1.191711 home max 5.0015 third min 29.9942 err ns 0.0000 PASS
+continuous near max 5.005593 third lower bound 22.794972 m PASS distance
+c 1400 exact p 30 PASS o -0.26 q -15 ppm
+all    max m/s 1.324599 1.987137 1.097094 0.940187 1.171443 home max 5.0039 third min 29.9851 err ns 0.0000 PASS
+continuous near max 5.007768 third lower bound 22.820913 m PASS distance
+c 1400 exact p 30 PASS o -0.24 q -20 ppm
+all    max m/s 0.936710 1.996524 1.095071 0.910673 1.185723 home max 5.0015 third min 29.9941 err ns 0.0000 PASS
+continuous near max 5.006023 third lower bound 22.819947 m PASS distance
+c 1400 exact p 30 PASS o -0.22 q -20 ppm
+all    max m/s 0.944637 1.993371 1.095922 0.916787 1.180547 home max 5.0015 third min 29.9940 err ns 0.0000 PASS
+continuous near max 5.006506 third lower bound 22.847969 m PASS distance
+c 1400 exact p 30 PASS o -0.20 q -20 ppm
+all    max m/s 0.955326 1.990325 1.096676 0.925366 1.176028 home max 5.0018 third min 29.9930 err ns 0.0000 PASS
+continuous near max 5.007056 third lower bound 22.851271 m PASS distance
+c 1400 exact p 30 PASS o -0.18 q -20 ppm
+all    max m/s 1.283365 1.987571 1.097350 0.937489 1.172048 home max 5.0037 third min 29.9856 err ns 0.0000 PASS
+continuous near max 5.007685 third lower bound 22.822879 m PASS distance
+c 1400 exact p 30 clocks 27 {'capacity-0=1,capacity-1=2,tagA,tagB': 10, 'PASS': 9, 'capacity-1=1,tagB': 3, 'capacity-0=1,capacity-1=1,tagA,tagB': 3, 'capacity-0=1,capacity-1=6,tagA,tagB': 1, 'capacity-0=3,capacity-1=12,tagA,tagB,sourceA,third': 1}
+c 1500 exact p 30 PASS o -0.28 q -15 ppm
+all    max m/s 0.940989 1.998333 1.097463 0.913245 1.171345 home max 5.0020 third min 29.9924 err ns 0.0000 PASS
+continuous near max 5.006511 third lower bound 22.817917 m PASS distance
+c 1500 exact p 30 PASS o -0.26 q -15 ppm
+all    max m/s 1.386343 1.994203 1.098097 0.921990 1.167657 home max 5.0039 third min 29.9850 err ns 0.0000 PASS
+continuous near max 5.007109 third lower bound 22.791491 m PASS distance
+c 1500 exact p 30 PASS o -0.20 q -20 ppm
+all    max m/s 0.939164 1.999211 1.097750 0.911677 1.172002 home max 5.0018 third min 29.9930 err ns 0.0000 PASS
+continuous near max 5.006438 third lower bound 22.819997 m PASS distance
+c 1500 exact p 30 PASS o -0.18 q -20 ppm
+all    max m/s 1.341896 1.995006 1.098380 0.919923 1.168267 home max 5.0037 third min 29.9856 err ns 0.0000 PASS
+continuous near max 5.007029 third lower bound 22.793336 m PASS distance
+c 1500 exact p 30 clocks 27 {'capacity-0=1,capacity-1=2,tagA,tagB': 9, 'capacity-1=1,tagB': 7, 'capacity-1=2,tagB': 1, 'PASS': 4, 'capacity-0=1,capacity-1=1,tagA,tagB': 4, 'capacity-0=1,capacity-1=3,tagA,tagB': 1, 'capacity-0=1,capacity-1=7,tagA,tagB,third': 1}

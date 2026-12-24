@@ -1,0 +1,12 @@
+T-1862, all tags, a hunt ends after 4 min of silence: 87 tags, 884 rests, slope +0.17 (95% -0.03 to +0.43), one-sided p 0.0060
+T-1862, all tags, a hunt ends after 6 min of silence: 87 tags, 884 rests, slope +0.15 (95% -0.03 to +0.43), one-sided p 0.0090
+T-1862, all tags, a hunt ends after 8 min of silence: 87 tags, 875 rests, slope -0.07 (95% -0.29 to +0.19), one-sided p 0.7542
+T-1862, all tags, a hunt ends after 9 min of silence: 83 tags, 759 rests, slope -0.16 (95% -0.45 to +0.15), one-sided p 0.9101
+T-1862, listed tags, a hunt ends after 4 min of silence: 63 tags, 551 rests, slope +0.11 (95% -0.17 to +0.52), one-sided p 0.1269
+T-1862, listed tags, a hunt ends after 6 min of silence: 63 tags, 551 rests, slope +0.10 (95% -0.16 to +0.50), one-sided p 0.1409
+T-1862, listed tags, a hunt ends after 8 min of silence: 63 tags, 548 rests, slope +0.11 (95% -0.19 to +0.53), one-sided p 0.1578
+T-1862, listed tags, a hunt ends after 9 min of silence: 61 tags, 516 rests, slope -0.04 (95% -0.39 to +0.39), one-sided p 0.5984
+T-1862, tags not listed, a hunt ends after 4 min of silence: 24 tags, 333 rests, slope +0.23 (95% -0.01 to +0.60), one-sided p 0.0020
+T-1862, tags not listed, a hunt ends after 6 min of silence: 24 tags, 333 rests, slope +0.16 (95% -0.03 to +0.48), one-sided p 0.0400
+T-1862, tags not listed, a hunt ends after 8 min of silence: 24 tags, 327 rests, slope -0.38 (95% -0.75 to -0.08), one-sided p 0.9940
+T-1862, tags not listed, a hunt ends after 9 min of silence: 22 tags, 243 rests, slope -0.47 (95% -1.10 to -0.03), one-sided p 0.9760

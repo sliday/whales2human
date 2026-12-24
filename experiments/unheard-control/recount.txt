@@ -1,0 +1,2 @@
+228 hunts, 224 with a cue | pull +0.335 | root +1.16 | one-sided p 0.1227
+200 hunts, 144 with a cue | pull -0.100 | root -0.00 | one-sided p 0.5000

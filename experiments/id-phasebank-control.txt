@@ -1,0 +1,36 @@
+next 20240512 wave spectrum both same 0 0 0 0
+fixed wave agreements absent from frozen spectrum 0
+wave matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+spectrum matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+scrambled matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+local wave agreements absent from frozen spectrum 0
+wave matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+spectrum matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+scrambled matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+next 20240613 wave spectrum both same 21 37 21 21
+fixed wave agreements absent from frozen spectrum 0
+wave matched agreements, original within 1 ms, shifts 21.0 11 [0, 0, 0, 0]
+spectrum matched agreements, original within 1 ms, shifts 19.0 16 [0, 0, 0, 0]
+scrambled matched agreements, original within 1 ms, shifts 6 1 [0, 0, 0, 0]
+local wave agreements absent from frozen spectrum 0
+wave matched agreements, original within 1 ms, shifts 21.0 21 [0, 0, 0, 0]
+spectrum matched agreements, original within 1 ms, shifts 19.0 28 [0, 0, 0, 0]
+scrambled matched agreements, original within 1 ms, shifts 6 4 [0, 0, 0, 0]
+later 20240512 wave spectrum both same 0 36 0 0
+fixed wave agreements absent from frozen spectrum 0
+wave matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+spectrum matched agreements, original within 1 ms, shifts 0 1 [0, 0, 0, 0]
+scrambled matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+local wave agreements absent from frozen spectrum 0
+wave matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+spectrum matched agreements, original within 1 ms, shifts 0 1 [0, 0, 0, 0]
+scrambled matched agreements, original within 1 ms, shifts 0 0 [0, 0, 0, 0]
+later 20240613 wave spectrum both same 19 28 16 16
+fixed wave agreements absent from frozen spectrum 3
+wave matched agreements, original within 1 ms, shifts 19.0 18 [0, 0, 0, 0]
+spectrum matched agreements, original within 1 ms, shifts 17.0 23 [0, 0, 0, 0]
+scrambled matched agreements, original within 1 ms, shifts 3 3 [0, 0, 0, 0]
+local wave agreements absent from frozen spectrum 3
+wave matched agreements, original within 1 ms, shifts 19.0 18 [0, 0, 0, 0]
+spectrum matched agreements, original within 1 ms, shifts 17.0 26 [0, 0, 0, 0]
+scrambled matched agreements, original within 1 ms, shifts 3 3 [0, 0, 0, 0]

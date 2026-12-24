@@ -3,11 +3,12 @@
 Draws every likely coda of california_codas.py for a review by eye, shuffled with as many planted codas and as many runs
 that only failed the rhythm rule, under numbers alone. The sheets go to DATA_DIR/PART-review/, the key stays in key.csv
 beside them. Write marks.csv (number, mark: coda, unsure or no), then --score opens the key, prints the review and
-one line per encounter. Needs numpy, scipy and matplotlib.
+one line per encounter. Both steps refuse a part of which a listed file is missing. Needs numpy, scipy and matplotlib.
 """
 
 import argparse
 import csv
+import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -24,7 +25,7 @@ ENOUGH = 4  # clips marked coda that make an encounter one with codas
 def gather(data, part):
     """Likely codas, planted codas and rhythm failures as (kind, file, row, clip, first click s, last click s in clip)."""
     likely, planted, failed = [], [], []
-    for path in sorted((data / part).glob("*.npz")):
+    for path in ca.tables(data, part):
         with np.load(path) as z:
             for i, q in enumerate(z["codas"]):
                 item = (path.stem, i, z[f"clip{i}"], min(q[0], ca.CLIP), min(q[0], ca.CLIP) + q[1] - q[0])
@@ -77,6 +78,7 @@ def usable(key, marks):
 
 
 def score(data, part, out):
+    paths = ca.tables(data, part)
     key = {r["number"]: r for r in csv.DictReader((out / "key.csv").open())}
     marks = {r["number"]: r["mark"] for r in csv.DictReader((out / "marks.csv").open())}
     if set(key) != set(marks):
@@ -88,7 +90,7 @@ def score(data, part, out):
         print("review unusable by the plan: no encounter qualifies")
     given = {(key[n]["file"], int(key[n]["row"])): m for n, m in marks.items() if key[n]["kind"] == "likely"}
     rows, trials = defaultdict(Counter), []
-    for path in sorted((data / part).glob("*.npz")):
+    for path in paths:
         with np.load(path) as z:
             row = rows[int(path.stem[:2])]
             row["files"] += 1
@@ -120,6 +122,10 @@ def self_test():
     for planted, failed, good in ((8, 1, True), (7, 1, False), (8, 2, False)):
         marks = {i: "coda" if i < planted or 10 <= i < 10 + failed else "no" for i in key}
         assert usable(key, marks) == good
+    with tempfile.TemporaryDirectory() as folder:  # an empty folder: 621 and 997 listed files are missing
+        for part, n in (("development", 621), ("held-out", 997)):
+            for step in ((gather, Path(folder), part), (score, Path(folder), part, Path(folder))):
+                assert ca.refusal(*step).startswith(f"{n} of {n} {part} files are missing")
     print("self-test passed")
 
 
@@ -138,8 +144,8 @@ def main():
     if args.score:
         score(args.data, args.part, out)
         return
-    out.mkdir(exist_ok=True)
     items = gather(args.data, args.part)
+    out.mkdir(exist_ok=True)
     with (out / "key.csv").open("w", newline="") as f:
         rows = csv.writer(f, lineterminator="\n")
         rows.writerow(["number", "kind", "file", "row"])

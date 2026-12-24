@@ -1,0 +1,37 @@
+last of the dive among typed buzzes: A 60/1346 = 0.0446, B 112/1142 = 0.0981
+whale only                                                 last buzzes 172  B  112  expected   76.5  excess +20.6 points  lowest without one +18.1  positive 19/20  p 0.000002
+PRIMARY: state before the buzz                             last buzzes 172  B  112  expected   87.4  excess +14.3 points  lowest without one +13.3  positive 14/20  p 0.001108
+state before and after the buzz                            last buzzes 172  B  112  expected  103.3  excess  +5.0 points  lowest without one  +4.1  positive 11/20  p 0.067886
+clean dives only                                           last buzzes 158  B  101  expected   79.4  excess +13.7 points  lowest without one +12.6  positive 15/20  p 0.002277
+VERDICT: MORE THAN THE STATE BEFORE THE BUZZ EXPLAINS
+
+whale  last  B minus expected  link
+W002     24   +4.62   +3.07
+W005     20   +2.08   +3.70
+W017     20   +2.51   +1.14
+W007     12   +1.55   +2.63
+W001     11   +1.51   +0.68
+W015      9   +2.88   +2.71
+W018      9   +0.60   +0.68
+W004      8   +0.74   -0.24
+W011      7   -0.07   +0.36
+W008      7   +1.35   +0.47
+W013      6   +1.23   +0.96
+W012      6   -0.25   -0.78
+W014      5   +1.11   +1.35
+W009      5   +1.16   +0.93
+W006      5   +0.93   -0.13
+W003      5   +1.30   +0.59
+W020      4   +0.28   -0.04
+W016      4   +0.49   -0.15
+W019      3   +0.79   +0.14
+W010      2   -0.15   -0.35
+refitted without each whale: excess +12.7 to +15.4 points
+
+fixed checks
+dives without a gap in the buzz numbers                    last buzzes 152  B  102  expected   78.7  excess +15.3 points  lowest without one +14.1  positive 16/20  p 0.000434
+every complete buzz (3488), nearer corner                  last buzzes 225  B  147  expected  120.4  excess +11.8 points  lowest without one +11.1  positive 16/20  p 0.000183
+same buzzes, only: ramp-up above the median                last buzzes 225  B  150  expected  118.0  excess +14.2 points  lowest without one +12.8  positive 16/20  p 0.000284
+same buzzes, only: speed above the median                  last buzzes 225  B  135  expected  115.7  excess  +8.6 points  lowest without one  +7.0  positive 15/20  p 0.004738
+deployment as the unit, 1,000,000 random patterns          last buzzes 172  B  112  expected   87.3  excess +14.4 points  lowest without one +13.6  positive 25/32  p 0.000029
+no later click before surfacing, as the ending             last buzzes  32  B   29  expected   18.8  excess +31.8 points  lowest without one +29.8  positive 15/20

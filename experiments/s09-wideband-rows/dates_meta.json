@@ -1,0 +1,476 @@
+{
+  "2023-11-30": {
+    "date": "2023-11-30",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 932,
+    "n_sw_tracks": 6,
+    "n_sw_clicks": 257
+  },
+  "2023-12-01": {
+    "date": "2023-12-01",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 1205,
+    "n_sw_tracks": 12,
+    "n_sw_clicks": 1047
+  },
+  "2023-12-03": {
+    "date": "2023-12-03",
+    "ref_buoy": "C",
+    "other_buoys": [
+      "D"
+    ],
+    "buoys": {
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 695,
+    "n_sw_tracks": 10,
+    "n_sw_clicks": 383
+  },
+  "2023-12-07": {
+    "date": "2023-12-07",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 76,
+    "n_sw_tracks": 0,
+    "n_sw_clicks": 0
+  },
+  "2023-12-11": {
+    "date": "2023-12-11",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 619,
+    "n_sw_tracks": 3,
+    "n_sw_clicks": 146
+  },
+  "2023-12-14": {
+    "date": "2023-12-14",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      }
+    },
+    "n_coh": 137,
+    "n_sw_tracks": 3,
+    "n_sw_clicks": 66
+  },
+  "2023-12-18": {
+    "date": "2023-12-18",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 1771,
+    "n_sw_tracks": 4,
+    "n_sw_clicks": 660
+  },
+  "2023-12-19": {
+    "date": "2023-12-19",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 1225,
+    "n_sw_tracks": 8,
+    "n_sw_clicks": 1133
+  },
+  "2023-12-22": {
+    "date": "2023-12-22",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 330,
+    "n_sw_tracks": 0,
+    "n_sw_clicks": 0
+  },
+  "2023-12-24": {
+    "date": "2023-12-24",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 1064,
+    "n_sw_tracks": 6,
+    "n_sw_clicks": 498
+  },
+  "2023-12-28": {
+    "date": "2023-12-28",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 1508,
+    "n_sw_tracks": 0,
+    "n_sw_clicks": 0
+  },
+  "2023-12-29": {
+    "date": "2023-12-29",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 1208,
+    "n_sw_tracks": 18,
+    "n_sw_clicks": 914
+  },
+  "2024-01-01": {
+    "date": "2024-01-01",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 1138,
+    "n_sw_tracks": 8,
+    "n_sw_clicks": 463
+  },
+  "2024-01-02": {
+    "date": "2024-01-02",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 726,
+    "n_sw_tracks": 5,
+    "n_sw_clicks": 306
+  },
+  "2024-01-04": {
+    "date": "2024-01-04",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 489,
+    "n_sw_tracks": 3,
+    "n_sw_clicks": 129
+  },
+  "2024-01-05": {
+    "date": "2024-01-05",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 186,
+    "n_sw_tracks": 2,
+    "n_sw_clicks": 61
+  },
+  "2024-01-08": {
+    "date": "2024-01-08",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 249,
+    "n_sw_tracks": 2,
+    "n_sw_clicks": 161
+  },
+  "2024-01-11": {
+    "date": "2024-01-11",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 1368,
+    "n_sw_tracks": 21,
+    "n_sw_clicks": 946
+  },
+  "2024-01-12": {
+    "date": "2024-01-12",
+    "ref_buoy": "B",
+    "other_buoys": [
+      "C",
+      "A",
+      "D"
+    ],
+    "buoys": {
+      "B": {
+        "array_depth_m": 19.1
+      },
+      "C": {
+        "array_depth_m": 19.4
+      },
+      "A": {
+        "array_depth_m": 10.2
+      },
+      "D": {
+        "array_depth_m": 9.6
+      }
+    },
+    "n_coh": 146,
+    "n_sw_tracks": 1,
+    "n_sw_clicks": 22
+  }
+}

@@ -1,0 +1,51 @@
+2017-2018 and 2019-2020
+course   15 to 180 degrees, as published                    +0.50 (+0.29 to +0.73)  263 pairs, 38 weeks
+course   15 to 180 degrees, heard together for two minutes  +0.67 (+0.44 to +0.93)  143 pairs, 31 weeks
+course   15 to 180 degrees, never heard together            +0.10 (-0.36 to +0.52)  84 pairs, 19 weeks
+course   12 to  30 degrees, as published                    +0.55 (+0.33 to +0.80)  165 pairs, 35 weeks
+course   12 to  30 degrees, heard together for two minutes  +0.61 (+0.35 to +0.88)  92 pairs, 28 weeks
+course   12 to  30 degrees, never heard together            +0.22 (-0.26 to +0.76)  53 pairs, 11 weeks
+course   30 to  60 degrees, as published                    +0.78 (+0.55 to +1.09)  97 pairs, 21 weeks
+course   30 to  60 degrees, heard together for two minutes  +0.92 (+0.62 to +1.25)  58 pairs, 19 weeks
+course   30 to  60 degrees, never heard together            +0.43 (+0.18 to +0.77)  29 pairs, 6 weeks
+course   60 to 180 degrees, as published                    +0.51 (-0.23 to +1.25)  43 pairs, 14 weeks
+course   60 to 180 degrees, heard together for two minutes  +0.84 (+0.48 to +1.65)  20 pairs, 9 weeks
+course   60 to 180 degrees, never heard together            -0.10 (-1.51 to +2.14)  14 pairs, 11 weeks
+pace     15 to 180 degrees, as published                    +0.65 (+0.26 to +1.18)  182 pairs, 35 weeks
+pace     15 to 180 degrees, heard together for two minutes  +0.48 (+0.19 to +0.91)  114 pairs, 29 weeks
+pace     15 to 180 degrees, never heard together            +1.13 (+0.30 to +2.30)  49 pairs, 18 weeks
+pace     12 to  30 degrees, as published                    +0.59 (+0.24 to +0.99)  112 pairs, 31 weeks
+pace     12 to  30 degrees, heard together for two minutes  +0.41 (+0.21 to +0.61)  74 pairs, 27 weeks
+pace     12 to  30 degrees, never heard together            +1.17 (+0.21 to +2.48)  31 pairs, 11 weeks
+pace     30 to  60 degrees, as published                    +0.35 (+0.17 to +0.53)  70 pairs, 21 weeks
+pace     30 to  60 degrees, heard together for two minutes  +0.35 (+0.16 to +0.55)  49 pairs, 19 weeks
+pace     30 to  60 degrees, never heard together            +0.47 (+0.14 to +0.72)  14 pairs, 5 weeks
+pace     60 to 180 degrees, as published                    +0.70 (-0.11 to +2.26)  36 pairs, 13 weeks
+pace     60 to 180 degrees, heard together for two minutes  +0.96 (-0.04 to +3.11)  15 pairs, 8 weeks
+pace     60 to 180 degrees, never heard together            +0.83 (-0.24 to +2.75)  13 pairs, 10 weeks
+
+2018-2019
+course   15 to 180 degrees, as published                    +0.27 (+0.03 to +0.51)  273 pairs, 19 weeks
+course   15 to 180 degrees, heard together for two minutes  +0.22 (-0.04 to +0.48)  187 pairs, 17 weeks
+course   15 to 180 degrees, never heard together            +0.22 (-0.21 to +0.78)  44 pairs, 11 weeks
+course   12 to  30 degrees, as published                    +0.36 (+0.10 to +0.60)  125 pairs, 16 weeks
+course   12 to  30 degrees, heard together for two minutes  +0.30 (+0.04 to +0.55)  80 pairs, 16 weeks
+course   12 to  30 degrees, never heard together            +0.38 (-0.14 to +0.86)  25 pairs, 11 weeks
+course   30 to  60 degrees, as published                    +0.30 (-0.06 to +0.66)  80 pairs, 13 weeks
+course   30 to  60 degrees, heard together for two minutes  +0.28 (-0.15 to +0.67)  63 pairs, 13 weeks
+course   30 to  60 degrees, never heard together            7 pairs, 4 weeks, too few
+course   60 to 180 degrees, as published                    +0.07 (-0.49 to +0.86)  96 pairs, 13 weeks
+course   60 to 180 degrees, heard together for two minutes  +0.31 (-0.33 to +0.88)  59 pairs, 9 weeks
+course   60 to 180 degrees, never heard together            -0.37 (-0.96 to +1.69)  20 pairs, 7 weeks
+pace     15 to 180 degrees, as published                    +0.26 (+0.10 to +0.46)  220 pairs, 16 weeks
+pace     15 to 180 degrees, heard together for two minutes  +0.28 (+0.12 to +0.47)  159 pairs, 15 weeks
+pace     15 to 180 degrees, never heard together            +0.16 (+0.00 to +0.34)  32 pairs, 10 weeks
+pace     12 to  30 degrees, as published                    +0.39 (+0.17 to +0.67)  101 pairs, 16 weeks
+pace     12 to  30 degrees, heard together for two minutes  +0.38 (+0.17 to +0.67)  71 pairs, 16 weeks
+pace     12 to  30 degrees, never heard together            +0.18 (-0.18 to +0.58)  16 pairs, 9 weeks
+pace     30 to  60 degrees, as published                    +0.16 (+0.01 to +0.29)  70 pairs, 11 weeks
+pace     30 to  60 degrees, heard together for two minutes  +0.17 (+0.01 to +0.31)  56 pairs, 11 weeks
+pace     30 to  60 degrees, never heard together            5 pairs, 4 weeks, too few
+pace     60 to 180 degrees, as published                    +0.11 (-0.07 to +0.26)  72 pairs, 10 weeks
+pace     60 to 180 degrees, heard together for two minutes  +0.19 (-0.03 to +0.40)  47 pairs, 9 weeks
+pace     60 to 180 degrees, never heard together            +0.15 (-0.09 to +0.48)  15 pairs, 7 weeks

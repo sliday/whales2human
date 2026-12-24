@@ -1,0 +1,5 @@
+push of 0.5 mg: found at p < .01 in 6%, rate right in 12% of 33 pieces
+push of 1 mg: found at p < .01 in 12%, rate right in 27% of 33 pieces
+push of 1.5 mg: found at p < .01 in 24%, rate right in 61% of 33 pieces
+push of 2 mg: found at p < .01 in 33%, rate right in 85% of 33 pieces
+push of 3 mg: found at p < .01 in 94%, rate right in 97% of 33 pieces

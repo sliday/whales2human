@@ -1,0 +1,15 @@
+1010 whales on 99 days, 1598 pairs on 30 days
+pace of whales heard at once: +0.52 (+0.30 to +0.69)
+the same with the sound taken out: +0.54 (+0.31 to +0.72)
+TEST  how much goes: -0.03 (-0.07 to +0.01)
+  -> NOT THE SOUND: less than half goes
+squared error taken off by the sound, each day foretold without itself: -3.6%
+interval between clicks with regular pulses against without: +0% (-6 to +10), 191 whales on 15 days
+  20-60            rank correlation with the interval: +0.07 (-0.04 to +0.18)
+  60-120           rank correlation with the interval: +0.09 (-0.03 to +0.20)
+  120-300          rank correlation with the interval: +0.13 (+0.00 to +0.22)
+  300-600          rank correlation with the interval: +0.11 (-0.01 to +0.21)
+  600-1000         rank correlation with the interval: +0.07 (-0.05 to +0.19)
+  1000-1800        rank correlation with the interval: +0.03 (-0.11 to +0.18)
+  regular pulses   rank correlation with the interval: -0.19 (-0.36 to +0.02)
+  height of pulses rank correlation with the interval: -0.18 (-0.35 to +0.04)

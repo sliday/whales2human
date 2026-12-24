@@ -1,0 +1,50 @@
+sw14_119a screen {'full': 1112, 'wear': 66, 'sparse': 294, 'fault': 5, 'middle': 5} calibration [293, 449]
+half 0 exclude {'short': 5, 'infeasible': 12, 'few close': 166, 'span': 11} first imperfect start, index, hits, marks (4530, 1, 26, 76)
+half 1 exclude {'short': 18, 'few close': 237, 'infeasible': 22, 'span': 19} first imperfect start, index, hits, marks (19860, 1, 16, 68)
+windows 252 marks, hits, purity hits, tied marks [28662. 17995. 14510. 13746. 13454. 14764. 23220. 22986. 23319. 23861.    70.] copy, single, invalid windows [ 13.   0. 120.]
+sw15_061b screen {'full': 852, 'wear': 132, 'sparse': 248, 'middle': 5} calibration [245, 222]
+half 0 exclude {'short': 18, 'infeasible': 35, 'few close': 26, 'span': 4} first imperfect start, index, hits, marks (4560, 1, 44, 110)
+half 1 exclude {'short': 10, 'few close': 61, 'span': 7, 'infeasible': 18} first imperfect start, index, hits, marks (19080, 3, 71, 73)
+windows 288 marks, hits, purity hits, tied marks [30697. 19566. 16486. 15245. 14748. 16027. 25531. 25295. 24745. 25653.    38.] copy, single, invalid windows [  9.   0. 118.]
+sw15_090a screen {'full': 1129, 'wear': 52, 'sparse': 509, 'middle': 5} calibration [268, 295]
+half 0 exclude {'short': 12, 'few close': 45, 'span': 10, 'infeasible': 28} first imperfect start, index, hits, marks (2460, 4, 93, 102)
+half 1 exclude {'short': 11, 'few close': 45, 'infeasible': 34, 'span': 4} first imperfect start, index, hits, marks (21600, 1, 14, 58)
+windows 374 marks, hits, purity hits, tied marks [37571. 19769. 18337. 19141. 17352. 19061. 29438. 29635. 29580. 29963.    76.] copy, single, invalid windows [ 12.   0. 189.]
+sw15_091a screen {'full': 1050, 'wear': 247, 'skip': 3, 'sparse': 175, 'middle': 5} calibration [275, 345]
+half 0 exclude {'span': 11, 'short': 21, 'infeasible': 36, 'few close': 55} first imperfect start, index, hits, marks (8040, 1, 16, 65)
+half 1 exclude {'infeasible': 24, 'span': 19, 'few close': 112, 'short': 42} first imperfect start, index, hits, marks (19530, 1, 51, 74)
+windows 300 marks, hits, purity hits, tied marks [29275. 21586. 13593. 14761. 15037. 16067. 24337. 23719. 23337. 24096.    60.] copy, single, invalid windows [ 13.   0. 158.]
+sw15_078a screen {'full': 671, 'wear': 65, 'sparse': 262, 'fault': 5, 'middle': 5} calibration [36, 298]
+half 0 exclude {'few close': 30, 'short': 4, 'span': 2} first imperfect start, index, hits, marks None
+half 1 exclude {'infeasible': 12, 'few close': 135, 'span': 18, 'short': 20} first imperfect start, index, hits, marks (11130, 1, 114, 115)
+windows 113 marks, hits, purity hits, tied marks [1.2318e+04 6.9510e+03 6.0820e+03 6.0720e+03 6.0120e+03 6.2400e+03 1.0129e+04 9.9990e+03 1.0147e+04 1.0210e+04 1.2000e+01] copy, single, invalid windows [ 0.  0. 43.]
+all
+windows marks, fractions A, -17, +17, timing only, single, purities A -17 +17 timing
+252 28662 [0.6278348 0.5062452 0.4795897 0.469402  0.5151071 0.8101319 0.8019678 0.8135859 0.832496 ]
+288 30697 [0.6373913 0.5370557 0.4966283 0.4804378 0.5221031 0.8317099 0.8240219 0.8061048 0.8356843]
+374 37571 [0.5261771 0.4880626 0.5094621 0.4618456 0.5073328 0.7835299 0.7887733 0.7873094 0.7975034]
+300 29275 [0.7373527 0.4643211 0.5042186 0.5136465 0.5488301 0.8313237 0.8102135 0.7971648 0.8230914]
+113 12318 [0.5642962 0.493749  0.4929372 0.4880662 0.5065757 0.8222926 0.8117389 0.8237539 0.8288683]
+equal dates [0.6186104 0.4978867 0.4965672 0.4826796 0.5199898 0.8157976 0.8073431 0.8055838 0.8235287]
+090/091 together [0.6153218 0.5033104 0.4939989 0.481413  0.5179669 0.8178903 0.8093055 0.8089204 0.8268365]
+gain [0.1349173 0.1205492 0.0274148 0.2530828 0.0709531] omissions [0.118     0.121592  0.1448756 0.0884586 0.133991 ] flips 1 of 32
+no five-mark copy
+windows marks, fractions A, -17, +17, timing only, single, purities A -17 +17 timing
+239 27270 [0.6303997 0.5000733 0.4787679 0.4790979 0.5155849 0.8147048 0.8084342 0.8206087 0.830363 ]
+279 29701 [0.637992  0.5358069 0.4932494 0.4732164 0.5228107 0.8305781 0.8233056 0.8049897 0.8341807]
+362 36473 [0.5284183 0.4866614 0.5143805 0.4615743 0.5074713 0.7801387 0.7855126 0.7849094 0.7937927]
+287 28195 [0.7416209 0.4727079 0.5021103 0.5169002 0.5496719 0.8300763 0.8099663 0.799468  0.8185494]
+113 12318 [0.5642962 0.493749  0.4929372 0.4880662 0.5065757 0.8222926 0.8117389 0.8237539 0.8288683]
+equal dates [0.6205454 0.4977997 0.496289  0.483771  0.5204229 0.8155581 0.8077915 0.8067459 0.8211508]
+090/091 together [0.6169269 0.5023285 0.4933    0.4824044 0.5183857 0.8181707 0.8103045 0.8103853 0.8248958]
+gain [0.1409791 0.1234639 0.0278973 0.2542117 0.0709531] omissions [0.1191315 0.1235103 0.1474019 0.0908233 0.136638 ] flips 1 of 32
+early fit to late
+windows marks, fractions A, -17, +17, timing only, single, purities A -17 +17 timing
+153 17072 [0.6373008 0.5341495 0.4983599 0.4834817 0.5110122 0.8134958 0.8044166 0.8257381 0.823395 ]
+126 13215 [0.6746879 0.5972002 0.4802876 0.4690125 0.5238744 0.8489595 0.8475218 0.8180855 0.8479001]
+201 19980 [0.5276777 0.4972472 0.5054054 0.4711211 0.5090591 0.7793794 0.7871371 0.7794294 0.7982983]
+148 14796 [0.7301298 0.4756691 0.4924304 0.5423763 0.5481211 0.836983  0.8194107 0.8077183 0.8356988]
+113 12318 [0.5642962 0.493749  0.4929372 0.4880662 0.5065757 0.8222926 0.8117389 0.8237539 0.8288683]
+equal dates [0.6268185 0.519603  0.4938841 0.4908116 0.5197285 0.820222  0.814045  0.810945  0.8268321]
+090/091 together [0.6262971 0.5278892 0.4926256 0.4868273 0.5175131 0.8232323 0.8167378 0.8152878 0.8292905]
+gain [0.1210462 0.135944  0.0263514 0.24608   0.0709531] omissions [0.1198321 0.1161077 0.1435058 0.0885736 0.1323554] flips 1 of 32

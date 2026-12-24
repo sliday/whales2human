@@ -1,0 +1,16 @@
+1. within 10% 80%; with the true rates dealt anew 26% (highest of 20,000 54%), p 0.00005; rank correlation of the two rates +0.90
+2. blue whale: usual movement 1 to 4.6 Hz 0.69 thousandths of g, strongest 5% 2.96
+      sw15_078a at rest: 0.69, 2.13
+      sw14_114a at rest: 0.51, 1.17
+      sw15_078b at rest: 0.75, 2.28
+      sw15_085a at rest: 0.69, 1.77
+      sw15_090a at rest: 0.58, 1.48
+      sw15_090b at rest: 0.50, 1.30
+      sw15_100a at rest: 0.71, 1.97
+      sw15_100b at rest: 0.47, 1.14
+3. 13 bare tags, usual movement 1.54
+      noise of 0.25 thousandths of g added: within 10% in 80% of the stretches
+      noise of 0.5 thousandths of g added: within 10% in 76% of the stretches
+      noise of 1 thousandths of g added: within 10% in 63% of the stretches
+      noise of 2 thousandths of g added: within 10% in 30% of the stretches
+4. the noise by itself: within 10% of the true rate in 10%

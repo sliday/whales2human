@@ -1,0 +1,30 @@
+world | Q1 mean odds ratio | Q1 yes | Q1 no | Q2 yes | Q3 mean | Q3 yes | rule yes | rule no | females Q1 yes | males Q1 yes | females Q3 yes | males Q3 yes
+no link, block rates kept | 0.99 | 2.1% | 52.9% | 1.4% | 0.99 | 2.0% | 0.3% | 52.9% | 2.3% | 2.7% | 1.9% | 3.2%
+no link, both wander (memory 0.9) | 0.99 | 2.4% | 49.8% | 2.9% | 0.99 | 2.7% | 0.2% | 49.8% | 2.7% | 3.0% | 1.9% | 2.4%
+no link, both wander (memory 0.5) | 0.99 | 2.6% | 56.3% | 2.2% | 0.99 | 2.6% | 0.1% | 56.3% | 2.3% | 1.9% | 1.9% | 2.3%
+whistle helps, half size (1.56) | 1.57 | 52.3% | 2.3% | 33.3% | 1.57 | 33.0% | 17.0% | 2.3% | 28.3% | 28.3% | 6.7% | 23.2%
+whistle helps, published size (2.44) | 2.45 | 97.5% | 0.1% | 83.5% | 2.47 | 80.8% | 72.0% | 0.1% | 75.7% | 75.8% | 20.5% | 65.7%
+same, whistles in the gap counted | 1.13 | 2.4% | 19.7% | 1.2% | 0.56 | 0.0% | 0.0% | 19.7% | 0.4% | 11.6% | 0.0% | 2.6%
+artefact: slow mood (memory 0.95) | 1.43 | 29.0% | 6.2% | 4.1% | 1.47 | 19.2% | 2.2% | 6.2% | 16.2% | 16.5% | 5.5% | 14.5%
+artefact: mood (memory 0.8) | 2.13 | 91.5% | 0.0% | 16.2% | 2.17 | 70.4% | 15.3% | 0.0% | 64.9% | 62.1% | 24.3% | 51.2%
+artefact: mood of one trial (memory 0) | 2.88 | 100.0% | 0.0% | 98.2% | 2.89 | 96.2% | 95.0% | 0.0% | 95.2% | 91.8% | 48.5% | 83.6%
+artefact: whistle marks that both came | 1.96 | 73.7% | 0.0% | 43.2% | 1.00 | 3.3% | 3.0% | 0.0% | 70.0% | 22.2% | 2.6% | 3.4%
+
+last whistle against first press, whistles that ignore the presses
+pair | whistles per s | trial ends | last whistle after press one: failures | successes | chi-square
+males | 0.1 | second press | 35% | 10% | 20.8
+males | 0.1 | 1 s after press one | 20% | 10% | 5.4
+males | 0.3 | second press | 49% | 14% | 51.7
+males | 0.3 | 1 s after press one | 31% | 14% | 15.0
+males | 0.6 | second press | 66% | 22% | 77.0
+males | 0.6 | 1 s after press one | 46% | 22% | 26.6
+males | 1.0 | second press | 81% | 32% | 85.8
+males | 1.0 | 1 s after press one | 64% | 32% | 38.3
+females | 0.1 | second press | 48% | 9% | 35.8
+females | 0.1 | 1 s after press one | 21% | 9% | 5.5
+females | 0.3 | second press | 62% | 14% | 77.2
+females | 0.3 | 1 s after press one | 31% | 14% | 13.7
+females | 0.6 | second press | 76% | 21% | 94.2
+females | 0.6 | 1 s after press one | 46% | 21% | 23.8
+females | 1.0 | second press | 87% | 30% | 93.5
+females | 1.0 | 1 s after press one | 64% | 30% | 34.5

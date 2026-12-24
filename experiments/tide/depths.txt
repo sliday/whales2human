@@ -1,0 +1,15 @@
+  217 m  long axis 0.44 m/s, strongest at 3.97 h
+  170 m  long axis 0.64 m/s, strongest at 4.33 h
+  133 m  long axis 0.60 m/s, strongest at 4.67 h
+  103 m  long axis 0.53 m/s, strongest at 4.70 h
+   81 m  long axis 0.48 m/s, strongest at 4.71 h
+   63 m  long axis 0.45 m/s, strongest at 4.69 h
+   49 m  long axis 0.44 m/s, strongest at 4.68 h
+   39 m  long axis 0.43 m/s, strongest at 4.69 h
+   30 m  long axis 0.43 m/s, strongest at 4.70 h
+   23 m  long axis 0.42 m/s, strongest at 4.71 h
+   18 m  long axis 0.42 m/s, strongest at 4.71 h
+   13 m  long axis 0.42 m/s, strongest at 4.71 h
+    9 m  long axis 0.42 m/s, strongest at 4.72 h
+    5 m  long axis 0.42 m/s, strongest at 4.72 h
+    2 m  long axis 0.42 m/s, strongest at 4.73 h

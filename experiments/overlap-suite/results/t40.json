@@ -1,0 +1,33 @@
+{
+  "task_id": "T40",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 121,
+  "n_cue0": 306,
+  "mixed_dates": 5,
+  "dev_base": 0.193669,
+  "dev_cue": 0.194638,
+  "dev_gain": -0.000969,
+  "dev_rel_pct": -0.5,
+  "full_beta": -0.25185,
+  "sign_folds": "7/7",
+  "jk_min": -0.005196,
+  "jk_max": 0.00581,
+  "p_rot": 0.224775,
+  "n_rot": 1000,
+  "placebo_gain": null,
+  "placebo_beta": null,
+  "later_n": 93,
+  "later_c1": 28,
+  "later_mixed": 6,
+  "later_gain": 0.001703,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5b": true
+  },
+  "name": "rev_roll_odba"
+}

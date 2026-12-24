@@ -1,0 +1,24 @@
+1. 17 of 30 days have whales of the first files too, 59% of the weight of A
+   A on the other days: +0.53 (+0.31 to +0.76), 610 pairs, 275 whales, 13 days
+   C on the other days: +0.12 (-0.20 to +0.32), 212 moments, 59 whales, 7 days, 0.2% of the squared error
+2. Days left out one by one
+   most pairs: 20180917, 300
+   most moments of C: 20180917, 154
+   A is lowest without 20180917: +0.43 (+0.26 to +0.60), 1298 pairs, 603 whales, 29 days
+   C is lowest without 20180917: +0.23 (-0.00 to +0.38), 373 moments, 120 whales, 18 days, 3.6% of the squared error
+   lower end of C above 0 in 18 of 19 cases
+   without 20180917: A +0.43 (+0.26 to +0.60), 1298 pairs, 603 whales, 29 days
+   without 20180917: C +0.23 (-0.00 to +0.38), 373 moments, 120 whales, 18 days, 3.6% of the squared error
+     without 20180917, 10 minutes ahead: itself +0.30 (+0.08 to +0.61), companion +0.33 (+0.14 to +0.58), difference -0.03 (-0.14 to +0.08), 113 whales, 18 days
+3. A when the mean of the day is taken off every whale
+   +0.11 (+0.02 to +0.21), 1598 pairs, 662 whales, 30 days
+4. Rules of the pairs
+   as scored: +0.52 (+0.30 to +0.69), 1598 pairs, 662 whales, 30 days
+   without the limit for repeats, as the plan reads: +0.60 (+0.35 to +0.77), 1638 pairs, 666 whales, 31 days
+   pairs without a value for the echo left out: +0.52 (+0.30 to +0.71), 1451 pairs, 620 whales, 29 days
+5. Whales that had fallen silent, for the same moments as whales heard now
+   those heard now alone: +0.27 (+0.04 to +0.47), 372 moments, 107 whales, 16 days, 6.4% of the squared error
+   those silent alone: +0.40 (+0.19 to +0.60), 372 moments, 107 whales, 16 days, 11.8% of the squared error
+6. C by whether the day has a scored pair in the first files, asked for by @DenisSergeevitch
+   with: +0.47 (+0.26 to +0.60), 312 moments, 87 whales, 11 days, 20.0% of the squared error
+   without: +0.07 (-0.23 to +0.25), 215 moments, 62 whales, 8 days, -2.7% of the squared error

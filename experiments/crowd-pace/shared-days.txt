@@ -1,0 +1,5 @@
+27 of 52 test days of 2018 have whales of the first files too, 64% of the whales of that season, 56% of all
+  as scored, 95% bounds                                          -3.18% (-4.45 to -2.10), 1010 whales, 99 days
+  without the shared dates                                       -4.13% (-6.01 to -2.87), 449 whales, 72 days
+  without the shared dates, nobody else at the same time         -6.46% (-10.80 to -2.06), 124 whales, 67 days
+  the shared dates alone                                         -2.33% (-4.12 to -0.69), 561 whales, 27 days

@@ -1,0 +1,11 @@
+as many clicks removed at random, whole shift: p <= .05 in 17.4 of 23 recordings (mean of 10 draws)
+clean clicks, bearings shuffled inside 10 s: turns 3199 against 3242; real labels give more (p <= .05) in 0, fewer in 1 of 23
+near shift on those shuffled clean clicks: p <= .05 in 10.6 of 23
+one whale whose bearing jumps between two values: near shift says turns in 98%, whole shift in 64%
+planted whales, 44% of bearings failed, share of 200 with p <= .05: published test on all clicks, on clean clicks; more turns than shuffled bearings, all, clean
+  one whale alone: 44%, 0%, 4%, 0%
+  two that ignore each other: 76%, 0%, 1%, 0%
+  two, one answers 80%: 88%, 100%, 10%, 56%
+median level of clicks at +-90 degrees 160.6 dB, of the others 160.6 dB
+next click also at +-90: after such a click 45%, after another 43%
+clicks between 85 and 89.99 degrees: 1177 of 20939

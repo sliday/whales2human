@@ -1,0 +1,79 @@
+inputs verified: 220 files
+Timing {'pair': 56, 'isolated': 39, 'covered': 29, 'disjoint': 29}
+Exclusions [('copy', 0), ('constant', 0), ('clipped', 2), ('repeated', 0)]
+Retained 27 Counter({'OW': 21, 'WO': 6}) absolute rho [0.75847256 0.9347797  0.99235118]
+support 27 [0, 1, 2, 5]
+splits 127
+spectrum 0 {'both': 9, 'same_wrong': 1}
+spectrum 1 {'both': 2}
+spectrum 2 {'both': 8, 'second': 1}
+spectrum 5 {'both': 6}
+spectrum pooled {'both': 25, 'same_wrong': 1, 'second': 1} mean 0.947222 both / agreements 25 26
+level 0 {'both': 10}
+level 1 {'both': 2}
+level 2 {'both': 7, 'first': 1, 'same_wrong': 1}
+level 5 {'same_wrong': 1, 'both': 4, 'different_wrong': 1}
+level pooled {'both': 23, 'first': 1, 'same_wrong': 2, 'different_wrong': 1} mean 0.861111 both / agreements 23 25
+background 0 {'same_wrong': 8, 'different_wrong': 2}
+background 1 {'different_wrong': 1, 'same_wrong': 1}
+background 2 {'same_wrong': 7, 'different_wrong': 2}
+background 5 {'different_wrong': 2, 'same_wrong': 4}
+background pooled {'same_wrong': 20, 'different_wrong': 7} mean 0.0 both / agreements 0 20
+omit gains vs level then background [[0.14815 0.11481 0.07778 0.0037 ]
+ [0.96296 0.92963 0.96667 0.92963]]
+splits 35
+spectrum 0 {'both': 9, 'same_wrong': 1}
+spectrum 1 {'both': 2}
+spectrum 2 {'both': 9}
+spectrum 5 {'both': 6}
+spectrum pooled {'both': 26, 'same_wrong': 1} mean 0.975 both / agreements 26 27
+level 0 {'both': 10}
+level 1 {'both': 2}
+level 2 {'both': 9}
+level 5 {'both': 5, 'different_wrong': 1}
+level pooled {'both': 26, 'different_wrong': 1} mean 0.958333 both / agreements 26 26
+background 0 {'different_wrong': 3, 'same_wrong': 7}
+background 1 {'same_wrong': 1, 'different_wrong': 1}
+background 2 {'different_wrong': 3, 'same_wrong': 5, 'first': 1}
+background 5 {'different_wrong': 5, 'same_wrong': 1}
+background pooled {'different_wrong': 12, 'same_wrong': 14, 'first': 1} mean 0.0 both / agreements 0 14
+omit gains vs level then background [[ 0.05556  0.02222  0.02222 -0.03333]
+ [ 1.       0.96667  0.96667  0.96667]]
+absolute rho below .99
+support 26 [0, 1, 2, 5]
+splits 127
+spectrum 0 {'both': 9, 'same_wrong': 1}
+spectrum 1 {'both': 2}
+spectrum 2 {'both': 7, 'second': 1}
+spectrum 5 {'both': 6}
+spectrum pooled {'both': 24, 'same_wrong': 1, 'second': 1} mean 0.94375 both / agreements 24 25
+level 0 {'both': 10}
+level 1 {'both': 2}
+level 2 {'both': 6, 'first': 1, 'same_wrong': 1}
+level 5 {'same_wrong': 1, 'both': 4, 'different_wrong': 1}
+level pooled {'both': 22, 'first': 1, 'same_wrong': 2, 'different_wrong': 1} mean 0.854167 both / agreements 22 24
+background 0 {'same_wrong': 8, 'different_wrong': 2}
+background 1 {'different_wrong': 1, 'same_wrong': 1}
+background 2 {'same_wrong': 6, 'different_wrong': 2}
+background 5 {'different_wrong': 2, 'same_wrong': 4}
+background pooled {'same_wrong': 19, 'different_wrong': 7} mean 0.0 both / agreements 0 19
+omit gains vs level then background [[0.15278 0.11944 0.07778 0.00833]
+ [0.95833 0.925   0.96667 0.925  ]]
+splits 35
+spectrum 0 {'both': 9, 'same_wrong': 1}
+spectrum 1 {'both': 2}
+spectrum 2 {'both': 8}
+spectrum 5 {'both': 6}
+spectrum pooled {'both': 25, 'same_wrong': 1} mean 0.975 both / agreements 25 26
+level 0 {'both': 10}
+level 1 {'both': 2}
+level 2 {'both': 8}
+level 5 {'both': 5, 'different_wrong': 1}
+level pooled {'both': 25, 'different_wrong': 1} mean 0.958333 both / agreements 25 25
+background 0 {'different_wrong': 3, 'same_wrong': 7}
+background 1 {'same_wrong': 1, 'different_wrong': 1}
+background 2 {'different_wrong': 3, 'same_wrong': 4, 'first': 1}
+background 5 {'different_wrong': 5, 'same_wrong': 1}
+background pooled {'different_wrong': 12, 'same_wrong': 13, 'first': 1} mean 0.0 both / agreements 0 13
+omit gains vs level then background [[ 0.05556  0.02222  0.02222 -0.03333]
+ [ 1.       0.96667  0.96667  0.96667]]

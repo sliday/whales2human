@@ -1,0 +1,7 @@
+12 pairs and dates, 3 dates, 182 matches, 10 whales and dates, 226 hunts, 219 with a floor
+agreement on all hunts +0.5697
+charted floor median 611 m, hunting depth median 362 m, greatest depth median 397 m, room median 111 m, a quarter under 3 m
+at the floor 106 of 219, below the chart 53
+follow +0.4480  slope +0.4510  agreement +0.5694  floor out +0.4709  on 12 pairs and dates, 182 matches: the floor takes out 17.3%
+999 shifted floors: p of follow 0.025, p of the drop 0.041
+rule: NOT THE SEA FLOOR

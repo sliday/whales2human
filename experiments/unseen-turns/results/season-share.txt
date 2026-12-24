@@ -1,0 +1,10 @@
+2018-2019 (the planned score)                neighbour +0.192 (+0.102 to +0.339)  itself +0.261 (+0.137 to +0.414)  ratio +0.74 (+0.62 to +1.04)  20935 rows, 26 units
+whales of other encounters instead: ratio -0.04 on average, 95% of 200 draws -0.40 to +0.30, 0.0% as high as the real one
+planned attempts to break it
+  at least 15 degrees apart                  neighbour +0.165 (+0.069 to +0.297)  itself +0.246 (+0.120 to +0.393)  ratio +0.67 (+0.43 to +1.05)  14594 rows, 21 units
+  without ble20191028                        neighbour +0.167 (+0.089 to +0.415)  itself +0.210 (+0.117 to +0.416)  ratio +0.80 (+0.60 to +1.12)  16872 rows, 25 units
+  without ble20191028, ble20191003           neighbour +0.183 (+0.079 to +0.610)  itself +0.190 (+0.100 to +0.569)  ratio +0.96 (+0.72 to +1.19)  12900 rows, 24 units
+  whale and neighbour within 2.5 km range    neighbour +0.206 (+0.116 to +0.388)  itself +0.287 (+0.162 to +0.432)  ratio +0.72 (+0.58 to +1.07)  12478 rows, 22 units
+  days as units                              neighbour +0.192 (+0.088 to +0.331)  itself +0.261 (+0.160 to +0.394)  ratio +0.74 (+0.44 to +0.95)  20935 rows, 40 units
+described, not judged: all three seasons
+  2017 to 2020                               neighbour +0.240 (+0.164 to +0.336)  itself +0.333 (+0.231 to +0.437)  ratio +0.72 (+0.59 to +0.91)  43129 rows, 56 units

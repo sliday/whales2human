@@ -1,0 +1,57 @@
+1. sonar starts whose first minute is on another tag of the day, 50% or more
+   sw061b, 56% on sw061c
+   sw090a, 100% on sw090b
+   sw090a, 97% on sw090b
+   sw090a, 100% on sw090b
+   sw090b, 100% on sw090a
+   sw090b, 99% on sw090a
+   sw091a, 98% on sw091b
+   sw091a, 100% on sw091b
+   sw091b, 100% on sw091a
+   sw091b, 100% on sw091a
+   sw119a, 100% on sw119b
+   sw119b, 100% on sw119a
+   12 of 114; the next highest share is 37%
+   on sw090a the other tag already lists a run of clicks in the minute before
+2. the score
+   as scored: 114 dives
+      another whale, same tag: 82 dives in 12 strata, 19 after a call; -8 s (-48 to +26), later p 0.6138
+      another whale, same tag and own calling: 51 dives in 10 strata, 13 after a call; +3 s (-30 to +38), later p 0.4428
+      own coda, same tag: 87 dives in 13 strata, 18 after a call; -77 s (-124 to -40), two-sided p 0.0004
+      own coda, without depth: 87 dives in 13 strata, 18 after a call; -27 s (-72 to +14), two-sided p 0.3418
+   without starts on two tags: 102 dives
+      another whale, same tag: 65 dives in 11 strata, 16 after a call; -12 s (-58 to +26), later p 0.6279; found if the delay is 40 s 29%, 60 s 56%, 90 s 96%
+      another whale, same tag and own calling: 27 dives in 6 strata, 7 after a call; +13 s (-26 to +58), later p 0.2950; found if the delay is 40 s 48%, 60 s 78%, 90 s 100%
+      own coda, same tag: 66 dives in 11 strata, 14 after a call; -49 s (-98 to -12), two-sided p 0.0370
+      own coda, without depth: 66 dives in 11 strata, 14 after a call; +6 s (-44 to +48), two-sided p 0.7724
+   without the shared starts that begin on both tags: 103 dives
+      another whale, same tag: 66 dives in 11 strata, 17 after a call; -10 s (-58 to +26), later p 0.6179
+      another whale, same tag and own calling: 28 dives in 6 strata, 8 after a call; +15 s (-20 to +54), later p 0.2447
+      own coda, same tag: 66 dives in 11 strata, 14 after a call; -49 s (-98 to -12), two-sided p 0.0370
+      own coda, without depth: 66 dives in 11 strata, 14 after a call; +6 s (-44 to +48), two-sided p 0.7724
+   only the shared start of sw119a left out: 113 dives
+      another whale, same tag: 82 dives in 12 strata, 19 after a call; -8 s (-48 to +26), later p 0.6138
+      another whale, same tag and own calling: 51 dives in 10 strata, 13 after a call; +3 s (-30 to +38), later p 0.4428
+      own coda, same tag: 79 dives in 12 strata, 17 after a call; -70 s (-118 to -28), two-sided p 0.0028
+      own coda, without depth: 79 dives in 12 strata, 17 after a call; -20 s (-68 to +26), two-sided p 0.5144
+   only the shared start of sw119b left out: 113 dives
+      another whale, same tag: 82 dives in 12 strata, 19 after a call; -8 s (-48 to +26), later p 0.6138
+      another whale, same tag and own calling: 51 dives in 10 strata, 13 after a call; +3 s (-30 to +38), later p 0.4428
+      own coda, same tag: 79 dives in 12 strata, 17 after a call; -50 s (-90 to -16), two-sided p 0.0146
+      own coda, without depth: 79 dives in 12 strata, 17 after a call; -8 s (-50 to +28), two-sided p 0.7936
+3. tags left out
+   078c, pressure cut at 16346 s, as scored: clicks and depth disagree by 12.9 m
+   078c, pressure whole: clicks and depth disagree by 0.3 m
+   078c: 61% of its clicks come after the cut
+   078c whole adds 9 dives, 0 after another whale's coda, 0 after its own
+   with 078c whole: 123 dives
+      another whale, same tag: 82 dives in 12 strata, 19 after a call; -8 s (-48 to +26), later p 0.6138
+      another whale, same tag and own calling: 51 dives in 10 strata, 13 after a call; +3 s (-30 to +38), later p 0.4428
+      own coda, same tag: 87 dives in 13 strata, 18 after a call; -77 s (-124 to -40), two-sided p 0.0004
+      own coda, without depth: 87 dives in 13 strata, 18 after a call; -27 s (-72 to +14), two-sided p 0.3418
+   with 078c whole, without starts on two tags: 111 dives
+      another whale, same tag: 65 dives in 11 strata, 16 after a call; -12 s (-58 to +26), later p 0.6279
+      another whale, same tag and own calling: 27 dives in 6 strata, 7 after a call; +13 s (-26 to +58), later p 0.2950
+      own coda, same tag: 66 dives in 11 strata, 14 after a call; -49 s (-98 to -12), two-sided p 0.0370
+      own coda, without depth: 66 dives in 11 strata, 14 after a call; +6 s (-44 to +48), two-sided p 0.7724
+   114a has 1 listed coda, `Focal` 1; the listed click nearest to it, 3 s away, was made below 200 m, with sonar on in the minute before: True

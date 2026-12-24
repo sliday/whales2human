@@ -1,0 +1,32 @@
+jan support/16 16 16 16 sham/16 0 0 0
+drive same 0 24 max 0.050378
+drive cross 0 48 max 0.049570
+verified scores and decisions 264
+nov26 support/16 16 16 16 16 16 sham/16 0 0 0 0 0
+drive same 0 40 max 0.044862
+drive cross 0 160 max 0.047121
+verified scores and decisions 680
+four raw bound 0.283055 7 160 alarms 4 80 0 40
+four equal bound 0.283055 37 160 alarms 4 80 0 40
+four weak bound 0.283055 4 160 alarms 4 80 1 40
+two raw bound 0.186440 14 160 alarms 4 80 1 40
+two equal bound 0.186440 38 160 alarms 4 80 2 40
+two weak bound 0.186440 8 160 alarms 4 80 1 40
+nov27 support/16 0 0 0 0 sham/16 0 0 0 0
+drive same 0 32 max 0.048276
+drive cross 0 96 max 0.049184
+verified scores and decisions 448
+four raw bound 0.225108 13 96 alarms 0 64 1 32
+four equal bound 0.225826 26 96 alarms 0 64 1 32
+four weak bound 0.185574 7 96 alarms 1 64 1 32
+two raw bound 0.167070 5 96 alarms 0 64 1 32
+two equal bound 0.167883 9 96 alarms 0 64 1 32
+two weak bound 0.138210 6 96 alarms 1 64 1 32
+equal dates: sensitivity, single alarm, same alarm, rectangle rate
+four raw 0.446875 0.134375 0.253125 0.504167
+four equal 0.730208 0.134375 0.293750 0.760417
+four weak 0.215625 0.134375 0.181250 0.175000
+two raw 0.495833 0.167187 0.393750 0.339583
+two equal 0.793750 0.167187 0.450000 0.591667
+two weak 0.309375 0.167187 0.265625 0.131250
+support False digital gate False four added value False

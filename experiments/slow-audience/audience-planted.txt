@@ -1,0 +1,2 @@
+2023: 5400 rows of slow clicks planted, 88% found. By others in the recording: 0: 80% of 160, 1: 91% of 1376, 2: 89% of 1401, 3: 88% of 1112, 4: 87% of 732, 5: 84% of 379, 6+: 85% of 240
+2024: 5400 rows of slow clicks planted, 89% found. By others in the recording: 0: 67% of 178, 1: 91% of 1490, 2: 88% of 1536, 3: 90% of 1136, 4: 90% of 612, 5: 90% of 282, 6+: 90% of 166

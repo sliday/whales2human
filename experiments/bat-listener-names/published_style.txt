@@ -1,0 +1,19 @@
+bat 205 situation all: partners 218 (303) 203 (27), right 80%, free deal 50%, p 0.01
+tests 1 mean right 79.8% ; sleeping cluster alone 79.8%
+
+bat 207 situation 12: partners 215 (40) 220 (31), right 80%, free deal 50%, p 0.01
+bat 208 situation 12: partners 221 (21) 216 (11), right 56%, free deal 50%, p 0.30
+bat 210 situation 12: partners 207 (76) 215 (38), right 47%, free deal 52%, p 0.78
+bat 211 situation 12: partners 208 (153) 221 (94), right 60%, free deal 50%, p 0.01
+bat 215 situation 11: partners 207 (12) 220 (11), right 44%, free deal 51%, p 0.63
+bat 215 situation 12: partners 220 (239) 207 (218), right 64%, free deal 49%, p 0.01
+bat 216 situation 12: partners 221 (119) 208 (114), right 51%, free deal 49%, p 0.43
+bat 220 situation 12: partners 207 (57) 215 (43), right 69%, free deal 49%, p 0.01
+bat 230 situation 12: partners 207 (248) 220 (146), right 61%, free deal 50%, p 0.01
+bat 230 situation 2: partners 207 (22) 215 (16), right 45%, free deal 49%, p 0.66
+bat 231 situation 11: partners 208 (27) 221 (13), right 45%, free deal 48%, p 0.63
+bat 231 situation 12: partners 208 (246) 221 (180), right 56%, free deal 50%, p 0.04
+tests 12 mean right 56.5% ; sleeping cluster alone 60.5%
+
+partners dealt again before scoring:
+tests 12 mean right 52.7% ; sleeping cluster alone 48.8%

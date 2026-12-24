@@ -1,0 +1,8 @@
+FP: 516 calls, order takes +0.048 bits (z 2.1)
+PALI: 777 calls, order takes +0.022 bits (z 1.3)
+PO: 860 calls, order takes +0.004 bits (z 0.3)
+REG: 2118 calls, order takes +0.000 bits (z 0.0)
+RI: 621 calls, order takes -0.004 bits (z -0.2)
+SH: 1605 calls, order takes +0.059 bits (z 3.7)
+SI: 482 calls, order takes +0.071 bits (z 2.7)
+seven clans: +0.029 bits, z 4.0, reached by 0 of 200

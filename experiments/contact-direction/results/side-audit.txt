@@ -1,0 +1,16 @@
+Source hashes verified 240
+Movement rows 351 test dates 9 max absolute MSE difference 4.55e-13
+Rebuilt stereo cases 8 all row IDs, corrections and error differences agree
+MSE history, directional, automatic 74.944761 115.665585 101.694118
+Track windows 290 separating 76 all geometry means agree
+With 2 m per point 88 remain, 16 separating
+season 9 dates, 269 trials, induced effect 0.021881
+heading 16 dates, 663 trials, induced effect 0.074842
+fixed wearer 9 of 62
+fixed other 12 of 54
+omit_chunk wearer 10 of 62
+omit_chunk other 14 of 54
+Original rows under omitted chunk {'same': 7, 'uncertain': 1, 'reversed': 0}
+row 8 of 256 beat both, fewest flips 3
+chunk 0 of 8 beat both, fewest flips None
+Every positive step through 45 degrees loses on the measured sides

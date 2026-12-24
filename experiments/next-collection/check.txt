@@ -1,0 +1,13 @@
+Azores     2024  +0.542  21 days   beyond the comparison +0.551
+Bahamas    2009  +0.975  9 days   beyond the comparison +0.972
+Bahamas    2012  +0.973  7 days   beyond the comparison +0.970
+Bahamas    2013  +0.930  22 days   beyond the comparison +0.923
+California 2007  +0.878  17 days   beyond the comparison +0.879
+California 2008  +0.847  16 days   beyond the comparison +0.849
+Mexico     2002  +0.833  45 days   beyond the comparison +0.810
+Mexico     2003  +0.666  28 days   beyond the comparison +0.625
+Mexico     2011  +0.870  41 days   beyond the comparison +0.852
+Mexico     2013  +0.969  32 days   beyond the comparison +0.964
+comparison: {'Mexico': 0.071, 'California': -0.007, 'Bahamas': 0.054, 'Azores': -0.013}
+outside the Gulf of Mexico, 6 seasons: average +0.901 (+0.707 to +0.969), spread 0.51, a new season -0.084 to +0.995
+Gulf of Mexico, 4 seasons: average +0.849 (+0.412 to +0.968), spread 0.48, a new season -0.791 to +0.998

@@ -1,0 +1,2 @@
+clocks off by up to 1 min: 28 cases begun apart (20 to 31), p at most .025 in 33% and at most .05 in 55% of 60 draws
+clocks off by up to 2 min: 24 cases begun apart (16 to 31), p at most .025 in 20% and at most .05 in 30% of 60 draws

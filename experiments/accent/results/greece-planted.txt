@@ -1,0 +1,4 @@
+groups: Bestend (3 dates), Casper (3 dates), Chromo (6 dates), Keri (5 dates), Kythira (3 dates), Palaio (2 dates), Pylos (4 dates), Zak (2 dates), Zakpylos (2 dates)
+   speed: moved toward the namesake by 0 found 0.03, 0.5 found 0.78, 1 found 1.00
+   last: moved toward the namesake by 0 found 0.06, 0.5 found 0.59, 1 found 1.00
+   first: moved toward the namesake by 0 found 0.03, 0.5 found 0.46, 1 found 1.00

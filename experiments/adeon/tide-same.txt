@@ -1,0 +1,2 @@
+heading-windows.csv: whales of one recording at BLE +0.167 (+0.039 to +0.259), 24 station-days
+season-windows.csv: whales of one recording at BLE +0.412 (+0.321 to +0.487), 23 station-days

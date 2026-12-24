@@ -1,0 +1,1815 @@
+program,tables,class,where,standing_pages,first_class
+experiments/acceleration.py,S01,wearer,line 57 line 60,2,wearer
+experiments/acceleration_lull.py,S19A,wearer,line 78,0,wearer
+experiments/acceleration_masks.py,S19A,wearer,experiments/acceleration_lull.py:78,0,wearer
+experiments/activity_switch.py,S01,wearer,line 242,0,wearer
+experiments/address_memory.py,S01,follow,line 100 line 105,0,wearer
+experiments/adeon/others.py,S01+S19A,follow,experiments/shape-risk/run.py:104 experiments/shape-risk/run.py:399,1,follow
+experiments/adeon/strangers.py,S01+S19A,follow,experiments/shape-risk/run.py:104 experiments/shape-risk/run.py:399,1,follow
+experiments/adult_practice.py,S01+S19A,wearer,line 34,1,wearer
+experiments/after-overlap/check.py,S19A,follow,line 100 line 104,1,follow
+experiments/after-overlap/check_notes.py,S19A,follow,line 106 line 121,1,follow
+experiments/after-overlap/duration-risk-check.py,S19A,unused,,5,unused
+experiments/after-overlap/duration-risk.py,S19A,unused,,5,unused
+experiments/after-overlap/rivals.py,S19A,unused,,1,unused
+experiments/after-overlap/score.py,S19A,unused,,1,unused
+experiments/age_spectrum.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,1,follow
+experiments/agreement_scale.py,S01,follow,line 161 line 163,2,follow
+experiments/agreement_scale_check.py,not named,follow,line 39 line 63,1,-
+experiments/alert-limits/counterexample.py,S01,follow,experiments/alert-limits/panel.py:71,0,follow
+experiments/alert-limits/panel.py,S01,follow,line 71,0,follow
+experiments/alert-limits/refit.py,S01,follow,experiments/alert-limits/panel.py:71,0,follow
+experiments/alert-limits/release.py,S01,follow,experiments/alert-limits/panel.py:71,0,follow
+experiments/alert-limits/steps.py,S01,follow,experiments/alert-limits/panel.py:71,0,follow
+experiments/alignment.py,S01+S19A,wearer,line 57,0,wearer
+experiments/alternating-cadence/score.py,S01+S19A,group,line 52,1,group
+experiments/alternating_voices.py,S01+S19A,follow,line 71 line 83,1,follow
+experiments/alternation_exact.py,S01,group,line 80,0,group
+experiments/alternation_runs.py,S01,group,line 30,0,group
+experiments/anticipated-ending/check_ending.py,not named,group,experiments/second-gap-surprise/check_surprise.py:32,0,-
+experiments/anticipated-ending/check_structure.py,not named,group,experiments/second-gap-surprise/check_surprise.py:32,0,-
+experiments/anticipated-ending/ending.py,S01+S19A,follow,line 196 line 48,0,follow
+experiments/anticipated-ending/forecast.py,S01+S19A,follow,line 79 experiments/second-gap-surprise/surprise.py:108,0,follow
+experiments/anticipated-ending/test_ending.py,S01+S19A,follow,experiments/anticipated-ending/ending.py:196 experiments/anticipated-ending/ending.py:48,0,follow
+experiments/approach_independent.py,S01,follow,line 131 line 132,0,follow
+experiments/approach_three.py,S01+S19A,follow,line 138 line 168,0,follow
+experiments/april_marks.py,S01+S19A,follow,experiments/spectral_change.py:318 experiments/two_tag_order.py:254,2,follow
+experiments/april_training.py,S19A,wearer,experiments/vowel_move.py:86 experiments/vowel_move.py:90,0,wearer
+experiments/arrival_bank.py,S01+S19A,wearer,line 48 experiments/entry_motion.py:231,1,wearer
+experiments/arrows.py,S19A,follow,line 67,1,follow
+experiments/arrows_check.py,S19A,unused,,1,unused
+experiments/atwood-cadence/check.py,S01+S19A,group,line 58,0,unused
+experiments/atwood-cadence/run.py,S01+S19A,follow,line 113 line 135,0,unused
+experiments/atwood-return-level/check.py,S01+S19A,group,line 32 experiments/atwood-return-level/inputs.py:41,1,group
+experiments/atwood-return-level/clock_shift.py,S01+S19A,group,line 12 line 14,1,group
+experiments/atwood-return-level/gain_guard.py,S01+S19A,follow,experiments/atwood-return-level/replay.py:111,1,follow
+experiments/atwood-return-level/inputs.py,S01+S19A,group,line 41,1,group
+experiments/atwood-return-level/may_windows.py,S01+S19A,group,experiments/atwood-return-level/inputs.py:41,1,group
+experiments/atwood-return-level/movement.py,S01+S19A,group,experiments/atwood-return-level/inputs.py:41,1,group
+experiments/atwood-return-level/other_wearers.py,S01+S19A,group,line 45 line 50,1,group
+experiments/atwood-return-level/paired_case.py,S01+S19A,follow,line 76 line 78,1,follow
+experiments/atwood-return-level/receiver_motion_rivals.py,S01+S19A,group,line 21 experiments/atwood-return-level/inputs.py:41,1,group
+experiments/atwood-return-level/replay.py,S01+S19A,follow,line 111,1,follow
+experiments/atwood-return-level/return_clock.py,S01+S19A,follow,experiments/atwood-return-level/replay.py:111,1,follow
+experiments/atwood-return-level/same_dive.py,S01+S19A,follow,line 27,1,follow
+experiments/atwood-return-level/same_dive_inventory.py,S01+S19A,group,line 30 line 32,1,group
+experiments/atwood-return-level/timbre_and_pair.py,S01+S19A,follow,line 46,1,follow
+experiments/atwood-return-level/two_adults.py,S01+S19A,group,experiments/atwood-return-level/inputs.py:41,1,group
+experiments/audience_identity.py,S19A,follow,line 198 line 478,1,follow
+experiments/audience_identity_check.py,S19A,group,line 201,1,group
+experiments/audio_ipi.py,S19A,group,line 328,2,group
+experiments/audio_ipi_bound_t176.py,S01+S19A,follow,experiments/alternating_voices.py:71 experiments/alternating_voices.py:83,0,follow
+experiments/audio_ipi_bound_t297.py,S01+S19A,wearer,experiments/pair_range.py:58,0,wearer
+experiments/audio_ipi_cases.py,S19A,group,experiments/audio_ipi.py:328,2,group
+experiments/axis_memory.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/azores_turn.py,S01+S19A,wearer,line 82,0,wearer
+experiments/backchannel.py,S01,wearer,line 33,1,wearer
+experiments/background_tempo.py,S01+S19A,follow,line 49 line 55,0,follow
+experiments/backtrack/check.py,not named,wearer,line 33,0,-
+experiments/before-answer/check.py,S01+S19A,wearer,line 30,1,wearer
+experiments/before-answer/score.py,S01+S19A,group,line 50 line 62,1,group
+experiments/before-joining/check.py,S19A,unused,,0,unused
+experiments/before_both.py,S01+S19A,follow,line 177,0,group
+experiments/before_both_checks.py,S01+S19A,follow,experiments/before_both.py:177,0,group
+experiments/before_both_verify.py,S01,group,line 50,0,group
+experiments/before_final.py,S01,wearer,experiments/activity_switch.py:242,0,wearer
+experiments/before_final_audio.py,S01,wearer,experiments/activity_switch.py:242,0,wearer
+experiments/before_joining.py,S19A,follow,line 71,0,follow
+experiments/bend.py,S01,follow,line 80,1,follow
+experiments/borrow.py,S19A,follow,line 135 line 137,0,follow
+experiments/borrow_audit.py,S19A,follow,experiments/contact_signals.py:165,0,follow
+experiments/borrow_recount.py,S19A,unused,,0,unused
+experiments/both_return.py,S19A,follow,line 110 line 114,0,follow
+experiments/bout-exit/check.py,not named,follow,line 27 line 30,0,-
+experiments/bout-exit/score.py,S01,follow,line 66 line 67,0,follow
+experiments/bout_opening_repeat.py,S01+S19A,talk,line 207,1,talk
+experiments/bout_opening_repeat_check.py,S19A,follow,line 64,1,unused
+experiments/bridge.py,S19A,wearer,experiments/third_gap.py:46,0,wearer
+experiments/buzz-after-buzz/after.py,S19A,unused,,0,unused
+experiments/buzz-after-buzz/more_dates.py,S19A,unused,,0,unused
+experiments/buzz-after-buzz/surface.py,S19A,unused,,0,unused
+experiments/cadence_check.py,S01+S19A,follow,experiments/deep_cadence.py:205,0,follow
+experiments/calf_path.py,S01+S19A,group,line 152,1,group
+experiments/calf_posture.py,S01,wearer,line 114 line 60,1,wearer
+experiments/calf_practice.py,S01+S19A,wearer,line 28,1,wearer
+experiments/calf_stay.py,not named,wearer,line 45,1,-
+experiments/california_second_look.py,S19A,group,line 64,1,group
+experiments/california_second_look_around.py,S19A,group,experiments/california_second_look.py:64,1,group
+experiments/california_second_look_trains.py,S19A,group,experiments/california_second_look.py:64,1,group
+experiments/call-entropy/attack.py,not named,follow,experiments/call-entropy/score.py:75,1,-
+experiments/call-entropy/miscount.py,not named,follow,experiments/call-entropy/score.py:75,2,-
+experiments/call-entropy/score.py,not named,follow,line 75,2,-
+experiments/call-entropy/seeds.py,not named,follow,line 29 experiments/call-entropy/score.py:75,1,-
+experiments/call_memory.py,S01,follow,line 222 line 249,0,follow
+experiments/call_memory_check.py,not named,follow,line 124 line 156,0,-
+experiments/caller_acceleration.py,S01+S19A,follow,line 101 line 397,0,follow
+experiments/caller_acceleration_check.py,S01,group,line 29,0,group
+experiments/caller_audio.py,S19A,group,experiments/audio_ipi.py:328,4,group
+experiments/caller_check.py,S01+S19A,wearer,line 95,0,wearer
+experiments/caller_replies.py,S01+S19A,follow,line 54,0,follow
+experiments/caller_retrieval.py,S01+S19A,wearer,experiments/caller_transfer.py:52,0,wearer
+experiments/caller_state_score.py,S01+S19A,follow,line 48 experiments/masked.py:185,1,follow
+experiments/caller_transfer.py,S19A,wearer,line 52,0,wearer
+experiments/category_age.py,S19A,group,experiments/category_source.py:130,2,group
+experiments/category_check.py,S19A,group,experiments/category_source.py:130,2,group
+experiments/category_power.py,S19A,group,experiments/category_source.py:130,2,group
+experiments/category_source.py,S19A,group,line 130,2,group
+experiments/category_spacing.py,S19A,group,experiments/category_source.py:130,2,group
+experiments/change_following.py,S01,follow,line 273 line 71,0,follow
+experiments/change_following_check.py,not named,follow,line 30 line 62,0,-
+experiments/check_dialogue/check_motion.py,S01,wearer,line 34 line 44,0,wearer
+experiments/check_dialogue/independent.py,S01+S19A,follow,line 72 line 79,0,follow
+experiments/check_follower_age.py,S19A,group,line 22,1,group
+experiments/check_matched.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/check_pair_partitions.py,S19A,follow,experiments/pair_partitions.py:103 experiments/pair_partitions.py:116,0,follow
+experiments/check_three_click_acceleration.py,S01,group,line 26,0,group
+experiments/choice-of-ending/choices.py,S01+S19A,group,experiments/choice-of-ending/refit.py:32,0,group
+experiments/choice-of-ending/refit.py,S01+S19A,group,line 32,0,group
+experiments/choice-of-ending/review.py,S01+S19A,group,experiments/choice-of-ending/refit.py:32,0,group
+experiments/chorus_join.py,S19A,unused,,1,unused
+experiments/claims-multiplicity/readers.py,S01,unused,,0,unused
+experiments/claims-multiplicity/w01.py,S01,follow,line 119 line 121,0,follow
+experiments/claims-multiplicity/w04.py,S01,follow,line 105 line 110,0,follow
+experiments/clan_change.py,S01+S19A,follow,line 25 line 50,0,wearer
+experiments/clan_coverage.py,S01+S19A,follow,line 68,0,follow
+experiments/clan_depth.py,S01+S19A,wearer,line 118,0,wearer
+experiments/clan_depth_check.py,S01,unused,,0,unused
+experiments/clan_pause.py,S01+S19A,wearer,experiments/local_turn.py:101 experiments/local_turn.py:102,0,wearer
+experiments/clan_pause_check.py,S01,follow,line 137,0,wearer
+experiments/clarification-repeat/check.py,S19A,follow,line 136 line 150,1,follow
+experiments/clarification-repeat/repair.py,S19A,follow,line 122 line 154,1,follow
+experiments/clash.py,S01,wearer,line 29,1,wearer
+experiments/click-bend/bend.py,not named,follow,line 145 line 261,0,-
+experiments/click-bend/fingerprint.py,S19A,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,follow
+experiments/click-bend/position.py,S19A,follow,line 91,0,follow
+experiments/click-bend/recount.py,not named,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,-
+experiments/click-bend/test_bend.py,not named,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,-
+experiments/click-bend/test_fingerprint.py,S19A,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,follow
+experiments/click-bend/test_position.py,S19A,follow,experiments/click-bend/position.py:91,0,follow
+experiments/click-bend/test_recount.py,not named,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,-
+experiments/click-bend/test_views.py,S19A,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,follow
+experiments/click-bend/views.py,S19A,follow,line 87 experiments/click-bend/bend.py:145,0,follow
+experiments/click-edge/check.py,S19A,unused,,0,unused
+experiments/click-horizon/check.py,S19A,wearer,line 70,0,wearer
+experiments/click-maker/apply.py,not named,unused,,1,-
+experiments/click-maker/missed.py,not named,unused,,1,-
+experiments/click_order.py,S01,unused,,0,unused
+experiments/click_pressure.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/clock-recovery/ceiling.py,not named,follow,experiments/clock-recovery/recover.py:185 experiments/clock-recovery/recover.py:189,0,-
+experiments/clock-recovery/check.py,not named,follow,line 102 line 104,0,-
+experiments/clock-recovery/recover.py,not named,follow,line 185 line 189,0,-
+experiments/clock-recovery/test_ceiling.py,not named,follow,experiments/clock-recovery/recover.py:185 experiments/clock-recovery/recover.py:189,0,-
+experiments/clock-recovery/test_check.py,not named,follow,experiments/clock-recovery/check.py:102 experiments/clock-recovery/check.py:104,0,-
+experiments/clock-recovery/test_recover.py,not named,follow,experiments/clock-recovery/recover.py:185 experiments/clock-recovery/recover.py:189,0,-
+experiments/close-start-precision/check.py,S01,follow,line 28,0,follow
+experiments/close-start-precision/score.py,S01,follow,line 32,0,follow
+experiments/closing-support/field.py,S01+S19A,wearer,experiments/closing-support/pairs.py:54,1,wearer
+experiments/closing-support/guards.py,S01+S19A,wearer,experiments/closing-support/pairs.py:54,1,wearer
+experiments/closing-support/matching.py,S01+S19A,wearer,experiments/closing-support/pairs.py:54,1,wearer
+experiments/closing-support/pairs.py,S01+S19A,wearer,line 54,1,wearer
+experiments/closing-support/selection.py,S01+S19A,wearer,experiments/closing-support/pairs.py:54,1,wearer
+experiments/closing-support/strict.py,S01+S19A,wearer,experiments/closing-support/pairs.py:54,1,wearer
+experiments/closing-support/summary.py,S01+S19A,wearer,experiments/closing-support/pairs.py:54,1,wearer
+experiments/closing_audio.py,S01+S19A,follow,line 355,1,follow
+experiments/co_onset.py,S01,follow,line 100 line 111,2,follow
+experiments/coda-boundary/check.py,not named,follow,line 70,0,-
+experiments/coda-boundary/score.py,S19A,follow,line 107 line 136,0,follow
+experiments/coda-boundary/test_score.py,S19A,follow,experiments/coda-boundary/score.py:107 experiments/coda-boundary/score.py:136,0,follow
+experiments/coda-midpoint/pair.py,S01+S19A,wearer,experiments/pair_range.py:58,0,wearer
+experiments/coda-roll/recount.py,not named,wearer,line 44,0,-
+experiments/coda_1095.py,S19A,follow,line 103 line 83,1,follow
+experiments/coda_1095_check.py,S19A,unused,,1,unused
+experiments/coda_1389.py,S01,follow,line 108 line 123,1,follow
+experiments/coda_1389_check.py,S01,unused,,1,unused
+experiments/coda_1440.py,S01+S19A,follow,line 121 line 129,1,follow
+experiments/coda_1440_check.py,not named,unused,,1,-
+experiments/coda_1485.py,S01,follow,line 97,0,follow
+experiments/coda_1485_check.py,S01,unused,,0,unused
+experiments/coda_1518.py,S01,follow,line 105 line 86,0,follow
+experiments/coda_1518_check.py,S01,unused,,0,unused
+experiments/coda_1549.py,S01,follow,line 101 line 124,0,follow
+experiments/coda_1549_check.py,S01,unused,,0,unused
+experiments/coda_1580.py,S01,follow,line 107 line 121,0,follow
+experiments/coda_1580_check.py,S01,unused,,0,unused
+experiments/coda_807.py,S19A,wearer,line 100,1,wearer
+experiments/coda_807_check.py,S19A,unused,,0,unused
+experiments/coda_809.py,S19A,wearer,line 100,0,wearer
+experiments/coda_809_check.py,S19A,unused,,0,unused
+experiments/coda_809_revise.py,S19A,wearer,experiments/coda_809.py:100,0,wearer
+experiments/coda_813.py,S19A,follow,line 161 line 170,0,group
+experiments/coda_813_revise.py,S19A,follow,line 111 line 116,0,follow
+experiments/coda_814.py,S19A,wearer,line 100,0,wearer
+experiments/coda_814_check.py,S19A,unused,,0,unused
+experiments/coda_814_revise.py,S19A,wearer,experiments/coda_814.py:100,0,wearer
+experiments/coda_816.py,S19A,follow,line 149 line 151,0,follow
+experiments/coda_819.py,S19A,follow,line 32,0,follow
+experiments/coda_819_check.py,S19A,unused,,0,unused
+experiments/coda_819_revise.py,S19A,follow,experiments/coda_819.py:32,0,follow
+experiments/coda_clock.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/coda_context.py,S19A,follow,line 135 line 39,0,follow
+experiments/coda_context_check.py,not named,follow,line 66,0,-
+experiments/coda_depth.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/coda_end.py,S19A,follow,experiments/join_cycle.py:92,0,follow
+experiments/coda_end_check.py,S19A,follow,line 108,0,follow
+experiments/coda_end_posthoc.py,S19A,follow,experiments/join_cycle.py:92,0,follow
+experiments/coda_exit_contour.py,S01,wearer,line 110 line 115,1,wearer
+experiments/coda_exit_contour_verify.py,S01,wearer,line 111 line 96,1,wearer
+experiments/coda_order.py,S01,wearer,line 60 line 77,2,wearer
+experiments/coda_order_reversibility.py,S19A,group,line 946,1,group
+experiments/coda_order_reversibility_check.py,S19A,unused,,1,unused
+experiments/coda_order_reversibility_diagnostics.py,S19A,group,line 650 line 655,1,group
+experiments/companion-stop/checks.py,S19A,unused,,1,-
+experiments/companion_links.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/company-below/after_score.py,not named,unused,,0,-
+experiments/company-below/company_below.py,not named,unused,,0,-
+experiments/company-below/departure.py,not named,unused,,0,-
+experiments/competing_voices.py,S19A,follow,line 124 line 166,1,follow
+experiments/complement_rhythm.py,S01+S19A,follow,line 113,0,follow
+experiments/complementary/check.py,S01,group,line 26,0,group
+experiments/conductor.py,S01,follow,line 62 line 76,1,wearer
+experiments/confirmed.py,S01+S19A,group,line 43,0,group
+experiments/confirmed_check.py,S01+S19A,group,experiments/confirmed.py:43,0,group
+experiments/confirmed_roles.py,S01+S19A,group,experiments/confirmed.py:43,0,group
+experiments/contact_checks.py,S19A,wearer,line 129,1,-
+experiments/contact_duet.py,S19A,follow,experiments/contact_signals.py:165,1,follow
+experiments/contact_longest.py,S19A,follow,experiments/contact_signals.py:165,1,follow
+experiments/contact_signals.py,S19A,follow,line 165,1,follow
+experiments/context.py,S01+S19A,follow,line 113 line 148,0,follow
+experiments/context_check.py,S01+S19A,follow,line 110,0,follow
+experiments/continuation.py,S01,group,line 35,1,group
+experiments/continuation_calibration.py,S01+S19A,follow,experiments/continuation_time.py:103 experiments/continuation_time.py:110,0,follow
+experiments/continuation_class.py,S01+S19A,follow,experiments/continuation_time.py:103 experiments/continuation_time.py:110,0,follow
+experiments/continuation_clearance.py,S01+S19A,group,line 80,0,group
+experiments/continuation_s05_labels.py,S01,group,experiments/continuation.py:35,0,group
+experiments/continuation_time.py,S01+S19A,follow,line 103 line 110,0,follow
+experiments/continuation_time_test.py,S01+S19A,follow,experiments/continuation_time.py:103 experiments/continuation_time.py:110,0,follow
+experiments/contrary_openings.py,S19A,follow,line 106 line 107,0,follow
+experiments/convergence.py,S01+S19A,wearer,line 175 line 186,3,wearer
+experiments/copied_mark.py,S01,wearer,line 64,0,wearer
+experiments/copy_verdict.py,S19A,follow,line 63,1,follow
+experiments/count-surprise/check.py,S01,wearer,line 59 line 71,2,wearer
+experiments/count-surprise/score.py,S01,wearer,line 102 line 117,2,wearer
+experiments/count-surprise/transfer.py,S01+S19A,wearer,line 73 line 74,2,wearer
+experiments/count-surprise/transfer_audio.py,S01+S19A,group,experiments/count-surprise/transfer_check.py:41,2,group
+experiments/count-surprise/transfer_check.py,S01+S19A,group,line 41,2,group
+experiments/count.py,S01,wearer,line 55 line 75,0,wearer
+experiments/count_convergence.py,S19A,follow,line 112 line 144,0,follow
+experiments/count_convergence_check.py,S19A,follow,line 107 line 108,0,group
+experiments/count_direction.py,S01,follow,line 270 line 71,0,follow
+experiments/count_direction_check.py,not named,follow,line 29 line 61,0,-
+experiments/count_order.py,S01+S19A,wearer,line 101,0,wearer
+experiments/count_order_audit.py,S01+S19A,wearer,experiments/count_order.py:101,0,wearer
+experiments/count_order_release.py,S01+S19A,wearer,line 49 experiments/count_order.py:101,0,wearer
+experiments/count_order_repeats.py,S01+S19A,wearer,experiments/count_order.py:101,0,wearer
+experiments/cross_transition.py,S01,follow,line 266 line 71,0,follow
+experiments/cross_transition_check.py,not named,follow,line 27 line 69,0,-
+experiments/crowd_pause.py,S19A,follow,line 20 line 26,0,follow
+experiments/crowd_pause_check.py,S19A,follow,line 19 line 36,0,unused
+experiments/cue-timing/clock_audit.py,S01,follow,line 30 line 62,1,follow
+experiments/cue-timing/restriction.py,S01,follow,line 38,0,follow
+experiments/cue-timing/samples.py,S01+S19A,follow,line 103,0,follow
+experiments/cue-timing/simple.py,S01+S19A,follow,experiments/cue-timing/samples.py:103,0,follow
+experiments/cue-timing/study.py,S01+S19A,follow,line 46 experiments/cue-timing/clock_audit.py:30,0,follow
+experiments/cue-timing/tests.py,S01+S19A,follow,experiments/cue-timing/clock_audit.py:30 experiments/cue-timing/clock_audit.py:62,0,follow
+experiments/cue_envelope.py,S19A,wearer,line 53 line 54,1,wearer
+experiments/cue_sources.py,S19A,wearer,experiments/cue_envelope.py:53 experiments/cue_envelope.py:54,1,wearer
+experiments/cumulative_turn.py,S01,follow,line 111 line 367,0,follow
+experiments/cutoff_join_cycle.py,S19A,follow,experiments/join_cycle.py:92,0,follow
+experiments/cycle-surprise/check.py,S01+S19A,group,line 71,0,group
+experiments/cycle-surprise/run.py,S01+S19A,group,line 76,0,group
+experiments/date-weights/after.py,S19A,wearer,experiments/same-call/same_call.py:43,1,wearer
+experiments/date-weights/moves.py,S19A,wearer,experiments/same-call/same_call.py:43,1,wearer
+experiments/date-weights/replies.py,S19A,wearer,experiments/same-call/same_call.py:43,1,wearer
+experiments/deep_cadence.py,S01+S19A,follow,line 205,0,follow
+experiments/deep_rise.py,S01+S19A,wearer,line 133 line 210,2,wearer
+experiments/deep_rise_check.py,S01+S19A,wearer,line 130 line 131,1,wearer
+experiments/deferral/check.py,S01+S19A,follow,line 114 experiments/masked.py:185,0,follow
+experiments/deferral/verify.py,S01,wearer,line 19,0,wearer
+experiments/delayed_motion.py,S01+S19A,wearer,line 87,0,wearer
+experiments/delayed_motion_check.py,S01+S19A,unused,,0,unused
+experiments/depth-context/compare.py,S01+S19A,follow,experiments/caller_state_score.py:48 experiments/masked.py:185,1,follow
+experiments/depth-retrace.py,S01+S19A,follow,line 54,0,follow
+experiments/depth_order.py,S01+S19A,follow,line 96,0,follow
+experiments/depth_order_audit.py,S01+S19A,follow,experiments/depth_order.py:96,0,follow
+experiments/depth_order_check.py,S01+S19A,follow,line 113,0,follow
+experiments/depth_surprise.py,S01+S19A,wearer,experiments/pair_range.py:58,0,wearer
+experiments/depth_trail.py,S01+S19A,wearer,experiments/recipient_sex.py:90,0,wearer
+experiments/depthband.py,S19A,wearer,line 58,0,wearer
+experiments/depthcurve.py,S19A,wearer,line 59,0,wearer
+experiments/depthflow.py,S19A,wearer,line 59,0,wearer
+experiments/depthreach.py,S19A,wearer,line 59,0,wearer
+experiments/depthsign.py,S19A,wearer,line 59,0,wearer
+experiments/dialect_clock.py,S01,wearer,line 106,0,wearer
+experiments/dialect_clock_check.py,S01,wearer,line 83,0,wearer
+experiments/dialect_turn.py,S01+S19A,wearer,line 160 line 193,0,wearer
+experiments/dialogue-return/return.py,S19A,wearer,line 56,1,wearer
+experiments/dialogue_audit.py,S01+S19A,follow,experiments/dialogue_unit.py:138 experiments/dialogue_unit.py:146,0,follow
+experiments/dialogue_history.py,S19A,follow,line 144 line 152,0,follow
+experiments/dialogue_unit.py,S01+S19A,follow,line 138 line 146,0,follow
+experiments/discovery-numbers/recount.py,S01+S19A,follow,line 198,0,follow
+experiments/discovery-numbers/smooth_starts.py,S01,follow,experiments/w04_tail_transfer.py:101,1,follow
+experiments/dive-memory/checks.py,not named,unused,,1,-
+experiments/dive-memory/dive_memory.py,not named,unused,,1,-
+experiments/dive-memory/strangers.py,not named,unused,,1,-
+experiments/dive.py,S01,wearer,line 64,35,wearer
+experiments/dive_anchored.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/divergent_clock.py,S01+S19A,follow,line 19 line 20,1,group
+experiments/dominica_order_gap_check.py,S01,unused,,0,unused
+experiments/double_gap_midpoint.py,S01+S19A,follow,line 28,1,follow
+experiments/double_order.py,S19A,follow,line 113 line 116,0,follow
+experiments/down-again/checks.py,not named,unused,,0,-
+experiments/down-again/depth_first_try.py,not named,unused,,0,-
+experiments/down-again/down_again.py,not named,unused,,0,-
+experiments/duet.py,S01,wearer,line 266,0,wearer
+experiments/duet/check.py,not named,follow,line 304 experiments/duet/duet.py:145,1,-
+experiments/duet/duet.py,not named,follow,line 145 line 154,1,-
+experiments/duet/stress.py,not named,follow,line 42 experiments/duet/duet.py:145,1,-
+experiments/duet/test_duet.py,not named,follow,line 69 experiments/duet/check.py:304,1,-
+experiments/duet/test_stress.py,not named,follow,experiments/duet/duet.py:145 experiments/duet/duet.py:154,1,-
+experiments/duet_5r1.py,S01+S19A,wearer,experiments/duet.py:266,0,wearer
+experiments/duet_check.py,S01,wearer,line 166 line 212,0,wearer
+experiments/duet_days.py,S01,wearer,experiments/duet.py:266,0,wearer
+experiments/duet_history.py,S01+S19A,wearer,experiments/azores_turn.py:82 experiments/early_entry.py:60,0,wearer
+experiments/duet_shape.py,S19A,follow,line 106 line 109,0,follow
+experiments/duet_shape_check.py,S19A,follow,line 62 line 83,0,follow
+experiments/duration_before_entry.py,not named,follow,line 156 line 185,0,-
+experiments/duration_boundaries.py,S01+S19A,follow,line 108 line 87,0,follow
+experiments/duration_cycle.py,S01,wearer,line 28,0,wearer
+experiments/early_clocks.py,S19A,wearer,experiments/vowel_move.py:86 experiments/vowel_move.py:90,0,wearer
+experiments/early_entry.py,S01+S19A,wearer,line 60,1,wearer
+experiments/early_travel.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/echo-or-pair/limits.py,S19A,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,follow
+experiments/echo-or-pair/rough.py,S19A,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,follow
+experiments/echo-or-pair/test_bound.py,S19A,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,follow
+experiments/echo-or-pair/test_rough.py,S19A,follow,experiments/click-bend/bend.py:145 experiments/click-bend/bend.py:261,0,follow
+experiments/elastic-return/check.py,S01+S19A,unused,,0,unused
+experiments/elastic-return/score.py,S01+S19A,group,line 39 line 45,0,group
+experiments/elastic-return/test_score.py,S01+S19A,group,experiments/elastic-return/score.py:39 experiments/elastic-return/score.py:45,0,group
+experiments/end-lock/carry.py,not named,follow,line 58 experiments/end-lock/rounds.py:150,1,-
+experiments/end-lock/check.py,not named,follow,line 121 line 219,1,-
+experiments/end-lock/rounds.py,not named,follow,line 150 line 157,1,-
+experiments/end-lock/specificity.py,not named,follow,experiments/end-lock/carry.py:58 experiments/end-lock/rounds.py:150,1,-
+experiments/end-lock/tags.py,not named,follow,line 41 line 58,1,-
+experiments/end-lock/test_carry.py,not named,follow,experiments/end-lock/carry.py:58 experiments/end-lock/rounds.py:150,0,-
+experiments/end-lock/test_check.py,not named,follow,experiments/end-lock/carry.py:58 experiments/end-lock/check.py:121,0,-
+experiments/end-lock/test_rounds.py,not named,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,-
+experiments/end-lock/test_specificity.py,not named,follow,experiments/end-lock/carry.py:58 experiments/end-lock/rounds.py:150,0,-
+experiments/end-lock/test_tags.py,not named,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,-
+experiments/ending-change/check.py,not named,follow,line 63 line 66,0,-
+experiments/ending-change/move.py,S19A,follow,experiments/ending-change/score.py:116 experiments/ending-change/score.py:118,0,unused
+experiments/ending-change/same_distance.py,S19A,follow,line 28 experiments/ending-change/score.py:116,0,unused
+experiments/ending-change/score.py,S19A,follow,line 116 line 118,1,unused
+experiments/ending_controls.py,S01,follow,line 107 experiments/ending_interval_audit.py:107,1,follow
+experiments/ending_following.py,S01,follow,line 267 line 71,0,follow
+experiments/ending_following_check.py,not named,follow,line 28 line 63,0,-
+experiments/ending_interval_audit.py,S01,follow,line 107 line 178,1,follow
+experiments/ending_layers.py,S01,follow,line 24 line 350,1,follow
+experiments/ending_silence_audit_s01.py,S01,follow,line 154 line 233,0,follow
+experiments/ending_silence_audit_s01_check.py,S01,follow,line 145 line 156,0,follow
+experiments/endings_floor.py,S01,unused,,1,unused
+experiments/endings_followup.py,S01,follow,line 31 line 37,1,follow
+experiments/entry.py,S01+S19A,follow,line 289,1,follow
+experiments/entry_context.py,S01,follow,line 38 line 57,0,follow
+experiments/entry_deferral.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,0,follow
+experiments/entry_exposure.py,S01,follow,line 116 line 119,0,follow
+experiments/entry_exposure_check.py,S01,group,line 52,0,group
+experiments/entry_exposure_review.py,S01,follow,line 67 line 79,0,follow
+experiments/entry_exposure_review_check.py,S01,group,line 25,0,group
+experiments/entry_exposure_source_duplicate_audit.py,S01,follow,line 17,0,follow
+experiments/entry_half.py,S01,follow,line 38 line 48,0,follow
+experiments/entry_motion.py,S01+S19A,wearer,line 231 line 47,2,wearer
+experiments/entry_phase.py,S01+S19A,follow,line 30,1,follow
+experiments/even_pitch.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/exchange_core.py,S19A,follow,line 124 line 126,0,follow
+experiments/expected_entry.py,not named,wearer,line 67,0,-
+experiments/expected_entry_check.py,S01+S19A,group,line 280,0,wearer
+experiments/expected_turn.py,S01,follow,line 119 line 267,1,follow
+experiments/expected_turn_check.py,S19A,follow,line 120,1,follow
+experiments/extra-click/check.py,S01+S19A,follow,line 158 line 176,1,follow
+experiments/extra-click/score.py,S01+S19A,follow,line 138 line 220,1,follow
+experiments/faint_groups.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/faint_groups_check.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/fair-chance-replay/reach.py,S01+S19A,talk,line 125 line 151,1,follow
+experiments/fair-chance-replay/replay.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:256,1,follow
+experiments/fast-call-deeper/rehearse.py,not named,group,line 17,1,-
+experiments/fast_invites.py,S01,follow,line 269 line 71,0,follow
+experiments/fast_invites_check.py,not named,follow,line 28 line 60,0,-
+experiments/feed-and-stay/checks.py,not named,unused,,0,-
+experiments/feed-and-stay/feed_and_stay.py,not named,unused,,0,-
+experiments/fifth_rank.py,not named,wearer,line 153,0,-
+experiments/final-gap-bend/audit.py,S19A,unused,,1,unused
+experiments/final-gap-bend/check.py,S19A,unused,,1,unused
+experiments/final-gap-latency/check.py,S19A,follow,line 108 line 143,0,follow
+experiments/final-gap-latency/score.py,S19A,follow,line 123 line 174,0,follow
+experiments/final_slowdown.py,S01,follow,line 55 line 66,0,follow
+experiments/final_slowdown_check.py,S01,follow,line 20,0,follow
+experiments/finish_lead.py,S19A,follow,line 111 line 139,0,follow
+experiments/finish_order.py,S19A,follow,line 118 line 94,0,follow
+experiments/first_beat.py,S19A,follow,line 106 line 139,2,follow
+experiments/first_beat_alarm.py,S19A,follow,experiments/first_beat.py:106 experiments/first_beat.py:139,1,follow
+experiments/first_beat_audit.py,S19A,follow,experiments/first_beat.py:106 experiments/first_beat.py:139,0,follow
+experiments/first_beat_control.py,S19A,follow,line 20 experiments/first_beat.py:106,0,follow
+experiments/first_beat_due.py,S19A,follow,experiments/first_beat.py:106 experiments/first_beat.py:139,0,follow
+experiments/first_beat_examples.py,S19A,follow,line 34 experiments/first_beat.py:106,0,follow
+experiments/first_beat_match.py,S19A,follow,experiments/first_beat.py:106 experiments/first_beat.py:139,0,follow
+experiments/first_beat_phase.py,S19A,follow,experiments/first_beat.py:106 experiments/first_beat.py:139,0,follow
+experiments/first_beat_phase_check.py,S19A,follow,experiments/first_beat_recount.py:60 experiments/first_beat_recount.py:70,0,follow
+experiments/first_beat_recount.py,S19A,follow,line 60 line 70,0,follow
+experiments/first_click_clock.py,S01+S19A,group,line 107 line 115,0,group
+experiments/five-brackets/audit.py,S19A,follow,line 129,0,follow
+experiments/five-brackets/check.py,S19A,follow,line 54,0,follow
+experiments/five-click-scaling.py,S01,follow,line 113 line 79,0,follow
+experiments/five-switch/check.py,S01+S19A,wearer,line 38,0,wearer
+experiments/fixed_roles.py,S01+S19A,follow,line 147 line 159,0,follow
+experiments/fixed_starts.py,S01,follow,line 76,0,group
+experiments/floor-transfer/bounds.py,not named,follow,line 75 experiments/floor-transfer/handoff.py:102,0,-
+experiments/floor-transfer/handoff.py,not named,follow,line 102 line 104,1,-
+experiments/floor-transfer/test_bounds.py,not named,follow,experiments/floor-transfer/bounds.py:75 experiments/floor-transfer/handoff.py:102,0,-
+experiments/floor-transfer/test_handoff.py,not named,follow,experiments/floor-transfer/handoff.py:102 experiments/floor-transfer/handoff.py:104,0,-
+experiments/floor-transfer/test_verify.py,not named,follow,experiments/floor-transfer/handoff.py:102 experiments/floor-transfer/handoff.py:104,0,-
+experiments/floor-transfer/test_waits.py,not named,follow,experiments/floor-transfer/handoff.py:102 experiments/floor-transfer/handoff.py:104,0,-
+experiments/floor-transfer/verify.py,not named,follow,line 109 line 124,0,-
+experiments/floor-transfer/waits.py,not named,follow,line 100 line 102,0,-
+experiments/floor_holding.py,S01+S19A,follow,line 273 line 71,0,follow
+experiments/floor_holding_check.py,not named,follow,line 67 line 70,0,-
+experiments/floor_holding_null.py,S01+S19A,follow,line 51 experiments/floor_holding.py:273,0,follow
+experiments/floor_windows.py,S01+S19A,follow,line 227 line 80,1,follow
+experiments/focal_band.py,not named,follow,line 83,0,-
+experiments/focal_band_check.py,not named,group,line 54,0,-
+experiments/follow_gap.py,S01+S19A,follow,line 91 experiments/yield_turn.py:133,0,follow
+experiments/follow_gap_check.py,S01,group,experiments/yield_turn_check.py:50,0,group
+experiments/follow_gap_controls.py,S01+S19A,follow,experiments/follow_gap.py:91 experiments/own_start.py:193,0,follow
+experiments/follower_age.py,S19A,follow,line 109 line 124,1,follow
+experiments/forecast-limits/audit.py,S01+S19A,follow,line 21 experiments/third_click.py:194,0,follow
+experiments/forecast-limits/controls.py,S01+S19A,group,experiments/listener.py:57,0,group
+experiments/forecast-limits/test_limits.py,S01+S19A,group,experiments/listener.py:57,0,group
+experiments/fourth-return/check.py,S01+S19A,group,line 260 line 319,1,wearer
+experiments/fourth-return/extra.py,S01+S19A,group,experiments/fourth-return/run.py:39 experiments/fourth-return/run.py:43,1,group
+experiments/fourth-return/run.py,S01+S19A,group,line 39 line 43,2,group
+experiments/fourth-return/views.py,S01+S19A,group,experiments/fourth-return/run.py:39 experiments/fourth-return/run.py:43,1,group
+experiments/fourth_budget.py,S01,group,line 38,0,group
+experiments/fourth_cross.py,S19A,wearer,line 62 line 63,1,wearer
+experiments/fourth_cross_alternate.py,S19A,group,experiments/fourth_cross_check.py:28 experiments/fourth_cross_check.py:29,1,group
+experiments/fourth_cross_check.py,S19A,group,line 28 line 29,1,group
+experiments/fourth_cross_order.py,S19A,wearer,experiments/fourth_cross.py:62 experiments/fourth_cross.py:63,1,wearer
+experiments/fourth_cross_order_check.py,S19A,group,experiments/fourth_cross_check.py:28 experiments/fourth_cross_check.py:29,1,group
+experiments/fourth_library.py,S19A,group,experiments/fourth_cross_check.py:28 experiments/fourth_cross_check.py:29,1,group
+experiments/fourth_return.py,S01+S19A,follow,line 165 line 168,1,follow
+experiments/fourth_tail.py,S19A,group,experiments/fourth_cross_check.py:28 experiments/fourth_cross_check.py:29,1,group
+experiments/from-words/rebuilt/W02/rebuild.py,not named,wearer,line 37 line 44,0,-
+experiments/from-words/rebuilt/W03/rebuild.py,not named,follow,line 37 line 42,0,-
+experiments/from-words/trace.py,not named,wearer,line 31,3,-
+experiments/galapagos-ocean/extensions/dominica.py,S01+S19A,follow,line 319 line 328,3,follow
+experiments/galapagos-ocean/extensions/rebuild.py,S01+S19A,follow,experiments/galapagos-ocean/extensions/dominica.py:319 experiments/galapagos-ocean/extensions/dominica.py:328,0,follow
+experiments/gap-order/audit.py,S01+S19A,follow,line 57 line 58,0,follow
+experiments/gap-order/check.py,S01+S19A,follow,line 112 line 40,0,follow
+experiments/gap-order/score.py,S01+S19A,follow,line 115 line 150,0,follow
+experiments/gap-order/test_gap.py,S01+S19A,follow,experiments/gap-order/score.py:115 experiments/gap-order/score.py:150,0,follow
+experiments/gap-reordering/check.py,S01,group,line 31 experiments/gap-reordering/score.py:137,0,group
+experiments/gap-reordering/score.py,S01,group,line 137,0,group
+experiments/gap-size/check.py,S01,wearer,line 31 line 32,0,unused
+experiments/gap-size/follow.py,S01+S19A,wearer,line 25 line 37,0,wearer
+experiments/gap-size/score.py,S01,wearer,line 103 line 34,0,wearer
+experiments/gap-size/verify_follow.py,S01+S19A,wearer,line 32 line 36,0,unused
+experiments/gap_activity.py,S01+S19A,wearer,experiments/pair_range.py:58,0,wearer
+experiments/gap_change.py,S01,follow,line 36 line 88,0,follow
+experiments/gap_clock.py,S01+S19A,wearer,experiments/pair_range.py:58 experiments/vowel_move.py:86,0,wearer
+experiments/gap_domains.py,S19A,wearer,line 71 line 72,0,wearer
+experiments/gap_domains_check.py,S19A,group,line 49 line 50,0,group
+experiments/gap_payback.py,S01,follow,line 47 line 84,0,follow
+experiments/gap_payback_check.py,S01,follow,experiments/gap_payback.py:47 experiments/gap_payback.py:84,0,follow
+experiments/gap_position.py,S01+S19A,follow,experiments/partner_shape.py:110 experiments/partner_shape.py:193,0,follow
+experiments/gap_position_check.py,S01+S19A,follow,experiments/partner_shape.py:110 experiments/partner_shape.py:193,0,follow
+experiments/gap_position_motion.py,S01+S19A,follow,experiments/partner_shape.py:110 experiments/partner_shape.py:193,0,follow
+experiments/gap_transfer.py,S19A,wearer,line 52 line 53,1,wearer
+experiments/gate_brier.py,S01+S19A,follow,experiments/next_click_mark.py:128 experiments/next_click_mark.py:139,1,follow
+experiments/gate_mae.py,S01+S19A,follow,experiments/opening_contour.py:239,1,follow
+experiments/gate_positions.py,S01+S19A,follow,experiments/next_click_mark.py:128 experiments/next_click_mark.py:139,1,follow
+experiments/good-hunt/checks.py,not named,unused,,0,-
+experiments/good-hunt/good_hunt.py,not named,unused,,0,-
+experiments/good-hunt/limits.py,not named,unused,,0,-
+experiments/good-hunt/opposite.py,not named,unused,,0,-
+experiments/good-hunt/review.py,not named,unused,,0,-
+experiments/half-second/score.py,S19A,wearer,line 47,1,wearer
+experiments/head_hold.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,1,follow
+experiments/heading_audit.py,S01+S19A,group,experiments/recipient_turn.py:250 experiments/recipient_turn.py:49,0,group
+experiments/heard_coda.py,S01+S19A,follow,line 119 line 126,1,follow
+experiments/hidden_beat_check.py,S19A,group,experiments/miscredit_check.py:590,1,group
+experiments/hidden_turn_checks.py,S01+S19A,follow,line 103 line 148,0,wearer
+experiments/hidden_turns.py,S01+S19A,follow,line 139 line 206,0,wearer
+experiments/hydroaxis.py,S19A,wearer,line 60,0,wearer
+experiments/hydrocue.py,S19A,wearer,line 59,0,wearer
+experiments/hydrotime.py,S19A,wearer,line 60,0,wearer
+experiments/id_audiocost_raw.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,0,follow
+experiments/id_axisview.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,0,follow
+experiments/id_bearingpool.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,0,follow
+experiments/id_block.py,S19A,wearer,experiments/spectral_entry.py:74,1,wearer
+experiments/id_candidates.py,S19A,wearer,experiments/shortlist.py:37,0,wearer
+experiments/id_cepstrum_march.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,1,follow
+experiments/id_eighthtag.py,S19A,group,line 62,0,group
+experiments/id_partitiontag.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,1,follow
+experiments/id_partitiontag_control.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,1,follow
+experiments/id_pulse_nonlinear.py,S19A,wearer,experiments/spectral_entry.py:74,1,wearer
+experiments/id_runtransfer.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,0,follow
+experiments/id_sequence.py,not named,follow,experiments/lead-runs/runs.py:175 experiments/lead-runs/runs.py:192,0,-
+experiments/id_sequence_control.py,not named,follow,experiments/lead-runs/runs.py:175 experiments/lead-runs/runs.py:192,0,-
+experiments/id_stereo.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,0,follow
+experiments/id_stream.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,1,follow
+experiments/id_transfer.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,1,follow
+experiments/id_transfer_suppression.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,0,follow
+experiments/identified_floor.py,S19A,group,line 156 line 182,0,group
+experiments/identified_floor_check.py,S19A,follow,line 149,0,wearer
+experiments/identity_reply.py,S19A,follow,line 139 line 148,0,wearer
+experiments/identity_reply_check.py,S19A,follow,line 102 line 112,0,follow
+experiments/idle_roles.py,S19A,follow,line 100 line 103,1,follow
+experiments/in_step.py,S19A,follow,experiments/join_cycle.py:92,0,follow
+experiments/in_step_check.py,S19A,follow,experiments/join_cycle.py:92,0,follow
+experiments/in_step_posthoc.py,S19A,follow,experiments/join_cycle.py:92,0,follow
+experiments/incoming/check.py,S19A,group,line 48,0,group
+experiments/incoming/score.py,S19A,wearer,line 51,1,wearer
+experiments/individual-check/balance.py,S19A,wearer,experiments/individual-check/check.py:45,0,-
+experiments/individual-check/check.py,S19A,wearer,line 45,0,-
+experiments/individual_followup.py,S19A,wearer,experiments/individual_sound.py:85,0,wearer
+experiments/individual_sound.py,S19A,wearer,line 85,0,wearer
+experiments/injected_response.py,S01,follow,experiments/rhythm_disruption.py:144 experiments/rhythm_disruption.py:148,1,follow
+experiments/injected_response_check.py,S01+S19A,follow,experiments/rhythm_disruption.py:144 experiments/rhythm_disruption.py:148,1,follow
+experiments/injected_response_check_report.py,S01+S19A,follow,experiments/rhythm_disruption.py:144 experiments/rhythm_disruption.py:148,0,follow
+experiments/inside_marks.py,S19A,follow,line 77 line 79,0,follow
+experiments/inside_opening.py,not named,follow,line 165,0,-
+experiments/instability.py,S01,follow,line 56,0,follow
+experiments/interference.py,S01+S19A,follow,line 134 line 322,1,follow
+experiments/interference_audit.py,S01+S19A,follow,experiments/interference.py:134 experiments/interference.py:322,1,follow
+experiments/interleaved.py,S01,follow,line 150 line 70,1,wearer
+experiments/interleaved_check.py,S01,wearer,line 57,0,wearer
+experiments/interrupted_yields.py,S01,follow,line 146 line 276,0,follow
+experiments/interrupted_yields_check.py,not named,follow,line 61 line 71,0,-
+experiments/intervening-call/check.py,S01+S19A,group,line 100 line 52,1,group
+experiments/intervening-call/exact.py,not named,wearer,experiments/intervening-call/run.py:32,1,-
+experiments/intervening-call/run.py,not named,wearer,line 32,1,-
+experiments/intervening-call/third-role-check.py,S01+S19A,follow,line 125 line 57,1,follow
+experiments/intervening-call/third-role-replay.py,S01+S19A,follow,line 145 line 64,1,follow
+experiments/intervening.py,S19A,follow,line 112 line 113,0,follow
+experiments/intervening_check.py,S19A,follow,line 104,0,follow
+experiments/ipi-reference-date/all_pairs.py,S19A,group,experiments/ipi-reference-date/score.py:47,1,group
+experiments/ipi-reference-date/score.py,S19A,group,line 47,1,group
+experiments/ipi_clarity.py,S19A,follow,line 550 line 551,0,group
+experiments/ipi_clarity_check.py,S19A,follow,line 671 line 672,0,group
+experiments/ipi_roles.py,S01+S19A,group,line 134,3,group
+experiments/irregular-count-repeat/check.py,S01,group,line 30,0,group
+experiments/irregular-count-repeat/score.py,S01,wearer,line 124 line 156,0,wearer
+experiments/jocasta.py,S01+S19A,wearer,line 95 line 96,0,wearer
+experiments/jocasta_check.py,S01,wearer,line 20 line 21,0,wearer
+experiments/join_advance.py,S19A,follow,experiments/join_pulse.py:135,0,follow
+experiments/join_audio.py,S19A,follow,experiments/join_pulse.py:135,0,follow
+experiments/join_cycle.py,S19A,follow,line 92,3,follow
+experiments/join_cycle_check.py,S19A,follow,line 175 line 40,1,follow
+experiments/join_cycle_opportunity_cap.py,S19A,follow,experiments/join_cycle.py:92,1,follow
+experiments/join_margin.py,not named,follow,experiments/join_order.py:112,1,-
+experiments/join_may.py,S19A,follow,experiments/join_pulse.py:135,0,follow
+experiments/join_order.py,not named,follow,line 112,1,-
+experiments/join_order_check.py,S19A,follow,line 49,1,follow
+experiments/join_pulse.py,S19A,follow,line 135,0,follow
+experiments/join_stereo.py,S19A,follow,experiments/before_joining.py:71,0,follow
+experiments/join_views.py,S19A,follow,experiments/join_pulse.py:135,0,follow
+experiments/joiner_tempo.py,S19A,follow,line 149 line 40,1,follow
+experiments/joiner_tempo_check.py,S19A,follow,line 23 line 31,1,unused
+experiments/joining_when_busy_check.py,S19A,follow,line 53,1,follow
+experiments/joint_quiet_posthoc.py,S19A,wearer,line 156 experiments/recount_quiet.py:48,1,wearer
+experiments/joint_quiet_posthoc2.py,S19A,group,experiments/joint_quiet_recheck.py:67,1,group
+experiments/joint_quiet_posthoc3.py,S19A,group,experiments/joint_quiet_recheck.py:67,1,group
+experiments/joint_quiet_recheck.py,S19A,group,line 67,1,group
+experiments/joint_quiet_thirdparty.py,S19A,group,experiments/joint_quiet_recheck.py:67,1,group
+experiments/joint_switch.py,S01,follow,line 118 line 126,1,follow
+experiments/joint_switch_check.py,S01,follow,line 28,1,follow
+experiments/joint_switch_size.py,S01,follow,line 47 experiments/agreement_scale.py:161,1,follow
+experiments/keep-five/check.py,S19A,follow,line 179,1,follow
+experiments/keep-five/score.py,S19A,follow,line 227,1,follow
+experiments/known-stop/audit.py,not named,unused,,0,-
+experiments/label-dispute.py,S01+S19A,follow,line 54,0,follow
+experiments/label-motion.py,S01+S19A,follow,line 54,0,follow
+experiments/label_order.py,S01,unused,,1,unused
+experiments/last-gap/habit.py,not named,follow,line 66,1,-
+experiments/last-gap/score.py,S19A,follow,line 198 line 201,1,-
+experiments/last-word/check.py,not named,follow,line 57,0,-
+experiments/last-word/score.py,S19A,follow,line 64 line 68,0,-
+experiments/last_voice.py,S19A,follow,line 59 line 74,0,follow
+experiments/late_click_load.py,S19A,wearer,line 68,0,wearer
+experiments/late_surprise.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,0,follow
+experiments/later-returns/check.py,S01+S19A,group,line 36,0,group
+experiments/later-returns/run.py,S01+S19A,group,line 46 line 67,0,group
+experiments/later_motion.py,S01+S19A,wearer,line 41 line 43,0,wearer
+experiments/lead-runs/april.py,not named,follow,line 128 line 27,0,-
+experiments/lead-runs/audio.py,not named,follow,experiments/lead-runs/runs.py:175 experiments/lead-runs/runs.py:192,0,-
+experiments/lead-runs/before.py,not named,follow,experiments/lead-runs/clocks.py:130 experiments/lead-runs/clocks.py:136,0,-
+experiments/lead-runs/calibration.py,not named,follow,experiments/lead-runs/clocks.py:130 experiments/lead-runs/clocks.py:136,0,-
+experiments/lead-runs/chain.py,not named,follow,experiments/lead-runs/runs.py:175 experiments/lead-runs/runs.py:192,0,-
+experiments/lead-runs/checks/challenge.py,not named,follow,line 82,0,-
+experiments/lead-runs/checks/grid.py,not named,follow,line 29 experiments/lead-runs/clocks.py:130,0,-
+experiments/lead-runs/checks/recount.py,not named,unused,,0,-
+experiments/lead-runs/clocks.py,not named,follow,line 130 line 136,0,-
+experiments/lead-runs/context.py,not named,follow,experiments/lead-runs/leadership.py:117 experiments/lead-runs/runs.py:175,1,-
+experiments/lead-runs/direction.py,not named,follow,line 25 line 54,0,-
+experiments/lead-runs/leadership.py,not named,follow,line 117 experiments/lead-runs/runs.py:175,0,-
+experiments/lead-runs/march.py,not named,follow,experiments/lead-runs/runs.py:175 experiments/lead-runs/runs.py:192,0,-
+experiments/lead-runs/may.py,not named,follow,line 148 line 152,0,-
+experiments/lead-runs/mismatch.py,not named,follow,experiments/lead-runs/runs.py:175 experiments/lead-runs/runs.py:192,0,-
+experiments/lead-runs/paths.py,not named,follow,line 32 experiments/lead-runs/runs.py:175,0,-
+experiments/lead-runs/phase.py,not named,follow,line 230 line 52,0,-
+experiments/lead-runs/prefix.py,not named,follow,line 19 line 22,0,-
+experiments/lead-runs/quality.py,not named,follow,experiments/lead-runs/clocks.py:130 experiments/lead-runs/clocks.py:136,0,-
+experiments/lead-runs/runs.py,not named,follow,line 175 line 192,0,-
+experiments/lead-runs/sensors.py,not named,follow,experiments/lead-runs/runs.py:175 experiments/lead-runs/runs.py:192,0,-
+experiments/lead-runs/state.py,not named,follow,experiments/lead-runs/runs.py:175 experiments/lead-runs/runs.py:192,0,-
+experiments/lead-runs/suffix.py,not named,follow,line 131 line 163,0,-
+experiments/lead-runs/views.py,not named,follow,line 102 experiments/lead-runs/runs.py:175,0,-
+experiments/level_pitch.py,S01+S19A,wearer,experiments/recipient_sex.py:90,0,wearer
+experiments/level_pitch_check.py,S01,follow,line 31,0,follow
+experiments/linked-answers/count_history.py,S01+S19A,follow,experiments/other_count.py:128,1,follow
+experiments/listener-map/gap.py,not named,unused,,2,-
+experiments/listener-power.py,S01+S19A,follow,experiments/gap_change.py:36 experiments/gap_change.py:88,0,follow
+experiments/listener.py,S01,group,line 57,3,group
+experiments/listener_ceiling.py,S01,follow,line 132 line 172,0,group
+experiments/listener_ceiling_review.py,S01+S19A,follow,experiments/listener_ceiling.py:132 experiments/listener_ceiling.py:172,0,group
+experiments/listener_clock.py,S01+S19A,follow,line 179,0,follow
+experiments/listener_dive.py,S01,group,experiments/listener.py:57,2,group
+experiments/listener_dive_check.py,S01,group,experiments/listener.py:57,2,group
+experiments/listener_identity.py,S01,wearer,line 106 line 157,1,wearer
+experiments/listener_identity_check.py,S01,wearer,line 110 line 112,0,wearer
+experiments/listener_ridge_check.py,S01,group,experiments/listener.py:57,1,group
+experiments/listener_rule_addendum.py,S19A,follow,line 87 line 93,1,unused
+experiments/listener_rule_check.py,S19A,follow,line 507 line 528,1,wearer
+experiments/listener_rule_posthoc.py,S19A,follow,experiments/listener_rule_addendum.py:87 experiments/listener_rule_addendum.py:93,1,unused
+experiments/local_contrasts.py,S19A,wearer,line 62 line 63,1,wearer
+experiments/local_contrasts_check.py,S19A,wearer,experiments/local_contrasts.py:62 experiments/local_contrasts.py:63,1,wearer
+experiments/local_motion.py,S19A,wearer,line 51 experiments/vowel_move.py:86,0,wearer
+experiments/local_turn.py,S01+S19A,wearer,line 101 line 102,1,wearer
+experiments/local_turn_audit.py,S01+S19A,wearer,line 38,0,wearer
+experiments/lone_check.py,S19A,wearer,line 36,0,wearer
+experiments/long-hello/join.py,not named,unused,,1,-
+experiments/long-hello/join_check.py,not named,follow,line 15,1,-
+experiments/long-hello/same_whale.py,not named,unused,,1,-
+experiments/long_coda_long_pause.py,S01+S19A,follow,line 100 line 272,0,follow
+experiments/long_coda_long_pause_check.py,S01,follow,line 45 line 57,0,follow
+experiments/long_gap_support.py,S01,wearer,line 29 line 54,1,wearer
+experiments/long_return.py,S01+S19A,wearer,line 74,0,wearer
+experiments/louder/measure.py,not named,unused,,1,-
+experiments/louder/stereo_level_sensitivity.py,S19A,unused,,1,unused
+experiments/lull-timing/check.py,not named,wearer,line 58,0,-
+experiments/lull-timing/origins.py,not named,wearer,experiments/lull-timing/score.py:59,0,-
+experiments/lull-timing/score.py,not named,wearer,line 59,0,-
+experiments/margin_model.py,S19A,unused,,1,unused
+experiments/margin_pair.py,S19A,unused,,1,unused
+experiments/margin_score.py,S19A,unused,,1,unused
+experiments/mark-quality/alt.py,S19A,wearer,line 48 line 50,0,wearer
+experiments/mark-quality/april_trace.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/mark-quality/audit_tolerance.py,S19A,wearer,experiments/mark-quality/alt.py:48 experiments/mark-quality/alt.py:50,0,wearer
+experiments/mark-quality/class_mix.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/mark-quality/click_agreement.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/mark-quality/noise_agreement.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/mark-quality/selection_tolerance.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/mark-quality/visibility.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/mark-quality/visibility_check.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/mark-quality/visibility_diagnostics.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/mark_recount.py,S01,follow,line 43,0,follow
+experiments/mark_tests.py,S01+S19A,follow,experiments/next_click_mark.py:128 experiments/next_click_mark.py:139,0,follow
+experiments/masked.py,S01+S19A,follow,line 185 line 80,4,follow
+experiments/masked_audit.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,0,follow
+experiments/masked_check.py,S01+S19A,follow,line 43,0,follow
+experiments/masked_columns.py,S01+S19A,follow,line 100 line 87,0,follow
+experiments/masked_selection.py,S01+S19A,follow,experiments/masked_columns.py:100 experiments/masked_columns.py:87,0,follow
+experiments/matched_phase.py,S01+S19A,follow,experiments/caller_state_score.py:48 experiments/masked.py:185,2,follow
+experiments/matched_repeats.py,S01,follow,line 269 line 71,0,follow
+experiments/matched_repeats_check.py,not named,follow,line 66 line 72,0,-
+experiments/matched_settling.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/matched_start.py,S19A,follow,line 21 experiments/exchange_core.py:124,0,follow
+experiments/matched_start_check.py,S19A,follow,line 19 line 41,0,unused
+experiments/matched_turn.py,S01+S19A,wearer,line 65,0,wearer
+experiments/may_opening.py,S01,wearer,experiments/next_gap.py:59,0,wearer
+experiments/midpoint.py,S01,wearer,line 107 line 122,0,wearer
+experiments/midpoint_check.py,S01+S19A,follow,line 32 line 71,1,follow
+experiments/midpoint_recovery.py,S01+S19A,follow,line 152 line 78,0,follow
+experiments/minimal_vowel_check.py,S19A,wearer,line 59 experiments/spectral_entry.py:74,1,wearer
+experiments/minimal_vowels.py,S19A,wearer,experiments/spectral_entry.py:74,1,wearer
+experiments/mirror-window/check.py,S19A,wearer,experiments/mirror-window/run.py:80,0,wearer
+experiments/mirror-window/run.py,S19A,wearer,line 80,0,wearer
+experiments/mirror_rhythm.py,S01+S19A,follow,line 117,0,follow
+experiments/miscredit_check.py,S19A,group,line 590,1,group
+experiments/miscredit_direction.py,S19A,follow,experiments/miscredit.py:230 experiments/stereo_caller_label.py:191,1,follow
+experiments/mismatch-risk/check.py,S01,group,line 29,0,group
+experiments/mismatch-risk/history.py,S01+S19A,group,experiments/mismatch-risk/score.py:28,0,group
+experiments/mismatch-risk/history_check.py,S01,follow,line 54 line 67,0,unused
+experiments/mismatch-risk/score.py,S01+S19A,group,line 28,0,group
+experiments/mismatch-risk/transfer.py,S01+S19A,group,experiments/mismatch-risk/score.py:28,0,group
+experiments/missed_beat.py,S19A,follow,line 112 line 127,1,follow
+experiments/missed_click_slope.py,S01+S19A,follow,experiments/ornament_agreement.py:234,1,follow
+experiments/motion-axis/check.py,S19A,wearer,experiments/motion-axis/run.py:80,0,wearer
+experiments/motion-axis/run.py,S19A,wearer,line 80,0,wearer
+experiments/motion_context.py,S19A,wearer,experiments/motion_context_windows.py:54 experiments/motion_context_windows.py:55,1,wearer
+experiments/motion_context_check.py,S19A,wearer,experiments/motion_context_windows.py:54 experiments/motion_context_windows.py:55,1,wearer
+experiments/motion_context_windows.py,S19A,wearer,line 54 line 55,0,wearer
+experiments/motion_links.py,S19A,wearer,line 56 line 57,0,wearer
+experiments/motion_links_check.py,S19A,wearer,experiments/motion_links.py:56 experiments/motion_links.py:57,0,wearer
+experiments/motion_transfer_test.py,S01+S19A,wearer,experiments/motion_transfer_test_windows.py:54 experiments/motion_transfer_test_windows.py:55,1,wearer
+experiments/motion_transfer_test_check.py,S01+S19A,wearer,experiments/motion_transfer_test_windows.py:54 experiments/motion_transfer_test_windows.py:55,1,wearer
+experiments/motion_transfer_test_windows.py,S01+S19A,wearer,line 54 line 55,0,wearer
+experiments/moved_boundary.py,S01,follow,line 39,2,follow
+experiments/moved_boundary_check.py,S01,follow,line 143 line 145,2,follow
+experiments/moved_boundary_independent.py,S01,follow,line 171 line 172,2,follow
+experiments/near_overlap.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/next-move-again/again.py,S19A,unused,,0,-
+experiments/next-move-again/checks.py,S19A,unused,,0,-
+experiments/next-move-again/held.py,S19A,unused,,0,-
+experiments/next-move-again/power.py,S19A,unused,,0,-
+experiments/next-move-again/rests.py,S19A,unused,,0,-
+experiments/next-move-again/why.py,S19A,unused,,0,-
+experiments/next-move/april.py,S19A,unused,,1,-
+experiments/next-move/gap.py,S19A,unused,,1,-
+experiments/next-move/review.py,S19A,unused,,1,-
+experiments/next_click_mark.py,S01+S19A,follow,line 128 line 139,0,follow
+experiments/next_gap.py,S01,wearer,line 59,0,wearer
+experiments/next_role.py,S01,wearer,line 138 line 170,0,wearer
+experiments/next_role_agreement.py,S01+S19A,follow,line 157,0,follow
+experiments/next_role_april.py,S01+S19A,follow,line 53,0,wearer
+experiments/next_role_recount.py,S01+S19A,follow,line 133,0,follow
+experiments/next_role_sensitivity.py,S01,wearer,experiments/next_role.py:138 experiments/next_role.py:170,0,wearer
+experiments/next_role_transfer.py,S01,wearer,line 235 line 266,0,wearer
+experiments/next_turn.py,S19A,follow,line 105 line 62,0,group
+experiments/noise_carry.py,S01,wearer,line 68 line 88,0,wearer
+experiments/noise_gaps.py,S01,wearer,line 56 line 72,0,wearer
+experiments/noise_runs.py,S01,wearer,line 68,1,wearer
+experiments/ntp_rangefinder_controls.py,S01,group,line 173 line 181,1,group
+experiments/null-bench/measure.py,S01,group,line 54,0,group
+experiments/null-bench/recount.py,S01,group,line 42,0,group
+experiments/obs403.py,S01+S19A,group,line 148 line 88,0,group
+experiments/observed_tail_opening.py,S01,follow,line 35,0,follow
+experiments/observed_tail_opening_check.py,S01,follow,line 23,0,follow
+experiments/observed_tail_opening_review.py,S01,follow,experiments/observed_tail_opening.py:35,0,follow
+experiments/off-beat-audit/audit.py,S19A,group,experiments/off-beat/score.py:80,0,group
+experiments/off-beat-audit/check.py,not named,unused,,0,-
+experiments/off-beat/challenge.py,S19A,group,experiments/off-beat/score.py:80,1,group
+experiments/off-beat/check.py,S19A,group,line 82,1,group
+experiments/off-beat/score.py,S19A,group,line 80,2,group
+experiments/off-beat/simulate.py,S19A,group,experiments/off-beat/score.py:80,1,group
+experiments/offbeat.py,S19A,wearer,line 66,0,wearer
+experiments/offset-effort/geometry.py,S01+S19A,follow,experiments/offset.py:284,1,follow
+experiments/offset-effort/replay.py,S01+S19A,follow,experiments/offset.py:284,1,follow
+experiments/offset-effort/subsets.py,S01+S19A,follow,experiments/offset.py:284,1,follow
+experiments/offset-effort/validate.py,S01,wearer,line 53,1,wearer
+experiments/offset-effort/validate_subsets.py,S01,wearer,experiments/offset-effort/validate.py:53,1,wearer
+experiments/offset.py,S01,follow,line 284,2,follow
+experiments/older-rhythm/check.py,S01,follow,line 35,0,follow
+experiments/older_call.py,S19A,wearer,line 73 line 74,0,wearer
+experiments/older_call_check.py,S19A,group,line 49 line 50,0,group
+experiments/one-sonar/checks.py,not named,unused,,0,-
+experiments/one-sonar/phase.py,not named,unused,,0,-
+experiments/one-sonar/score.py,not named,unused,,0,-
+experiments/one_click_edit.py,S01+S19A,follow,line 132 experiments/role_audit.py:167,1,follow
+experiments/one_whale_ranges_check.py,S19A,follow,line 51,1,follow
+experiments/ongoing_rhythm.py,S01+S19A,wearer,line 123,2,wearer
+experiments/online_pace.py,S19A,wearer,line 74 line 75,0,wearer
+experiments/online_pace_check.py,S19A,group,line 50 line 51,0,group
+experiments/onset-and-form.py,S19A,wearer,line 36,0,wearer
+experiments/onset-order/advance.py,S01+S19A,group,experiments/onset-order/score.py:39,1,group
+experiments/onset-order/check.py,not named,unused,,0,-
+experiments/onset-order/lead.py,S01+S19A,group,experiments/onset-order/score.py:39,0,group
+experiments/onset-order/phrase.py,S01+S19A,group,experiments/onset-order/score.py:39,0,group
+experiments/onset-order/score.py,S01+S19A,group,line 39,0,group
+experiments/onset-order/shape.py,S01+S19A,group,experiments/onset-order/score.py:39,0,group
+experiments/onset.py,S01+S19A,wearer,line 102,1,wearer
+experiments/onset_check.py,not named,unused,,0,-
+experiments/opener_invites.py,S01,follow,line 275 line 71,0,follow
+experiments/opener_invites_check.py,not named,follow,line 70,0,-
+experiments/opening-effort/calibrate.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/challenge.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/copies.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/coverage.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34,1,wearer
+experiments/opening-effort/replay.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/robustness.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/simulate.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/tables.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/threshold.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/validate.py,S01+S19A,wearer,line 34,1,wearer
+experiments/opening-effort/variation.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-effort/weak.py,S01+S19A,wearer,experiments/opening-effort/validate.py:34 experiments/paired_opening.py:106,1,wearer
+experiments/opening-vertical-speed.py,S01,follow,line 113 line 79,0,follow
+experiments/opening-voice/check.py,S01+S19A,group,line 152,0,group
+experiments/opening_contour.py,S01+S19A,follow,line 239,1,follow
+experiments/opening_contour_recount.py,S01+S19A,follow,experiments/opening_contour.py:239,0,follow
+experiments/opening_end.py,S01,wearer,line 46,0,wearer
+experiments/opening_end_check.py,S01,wearer,experiments/opening_end.py:46,0,wearer
+experiments/opening_end_replay.py,S01,follow,experiments/opening_memory.py:32 experiments/opening_memory.py:35,0,follow
+experiments/opening_memory.py,S01,follow,line 32 line 35,2,follow
+experiments/opening_pause_invites.py,S01,follow,line 268 line 71,0,follow
+experiments/opening_pause_invites_check.py,not named,follow,line 72,0,-
+experiments/opening_wait.py,S01+S19A,follow,line 66,2,follow
+experiments/opening_width.py,S19A,follow,line 135 line 87,1,follow
+experiments/order_arrow.py,S01,group,line 47,0,group
+experiments/order_arrow_transfer.py,S01,group,experiments/order_arrow.py:47,0,group
+experiments/ordered-motion/align.py,S01+S19A,follow,line 34 experiments/ordered-motion/run.py:53,0,follow
+experiments/ordered-motion/check.py,S01+S19A,group,line 54,0,group
+experiments/ordered-motion/context.py,S01+S19A,follow,line 24 experiments/ordered-motion/run.py:53,0,follow
+experiments/ordered-motion/resolution.py,S01+S19A,follow,experiments/ordered-motion/run.py:53,0,follow
+experiments/ordered-motion/run.py,S01+S19A,follow,line 53,0,follow
+experiments/ornament_agreement.py,S01,follow,line 234,1,follow
+experiments/ornament_audit.py,S01,follow,line 137,1,follow
+experiments/ornament_change.py,S01,follow,line 117 line 168,1,follow
+experiments/ornament_change_posthoc.py,S01,follow,line 61 line 87,1,follow
+experiments/ornament_change_review.py,S01,follow,experiments/ornament_change.py:117 experiments/ornament_change.py:168,1,follow
+experiments/ornament_choices.py,S01+S19A,follow,experiments/ornament_time.py:38,1,follow
+experiments/ornament_time.py,S01,follow,line 38,1,follow
+experiments/ornament_views.py,S01+S19A,follow,experiments/ornament_time.py:38,1,follow
+experiments/other_count.py,S01+S19A,follow,line 128,1,follow
+experiments/other_count_audit.py,S01+S19A,follow,experiments/other_count.py:128,0,follow
+experiments/other_count_frequency.py,S01+S19A,follow,experiments/other_count.py:128,0,follow
+experiments/other_count_release.py,S01+S19A,follow,line 46 experiments/other_count.py:128,0,follow
+experiments/other_role.py,S19A,wearer,line 44 line 45,1,wearer
+experiments/other_role_check.py,S19A,wearer,line 45 line 50,1,wearer
+experiments/other_shape.py,S01+S19A,follow,line 37 experiments/other_count.py:128,0,follow
+experiments/other_shortage.py,S19A,follow,experiments/join_cycle.py:92,1,follow
+experiments/other_shortage_check.py,S19A,follow,line 122,1,follow
+experiments/other_shortage_posthoc.py,S19A,follow,experiments/join_cycle.py:92,1,follow
+experiments/other_voice_strokes.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/overdue.py,S01,follow,line 32 line 70,1,follow
+experiments/overdue_beat.py,S01+S19A,follow,line 127 line 164,0,follow
+experiments/overdue_beat_audit.py,S01+S19A,follow,experiments/overdue_beat.py:127 experiments/overdue_beat.py:164,0,follow
+experiments/overdue_recount.py,S01+S19A,follow,line 100 line 79,0,follow
+experiments/overdue_return.py,S01+S19A,follow,line 114 line 115,0,follow
+experiments/overdue_tests.py,S01+S19A,follow,experiments/overdue_recount.py:100 experiments/overdue_recount.py:79,0,follow
+experiments/overhang.py,not named,wearer,line 62,0,-
+experiments/overhang_audit.py,not named,wearer,line 54,0,-
+experiments/overlap-suite/core.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/iter02/score.py,S01+S19A,group,line 1006,0,unused
+experiments/overlap-suite/iter03/score.py,S01+S19A,group,line 1031,0,unused
+experiments/overlap-suite/iter04/score.py,S01+S19A,group,line 1043,0,unused
+experiments/overlap-suite/iter05/score.py,S01+S19A,group,line 1059,0,unused
+experiments/overlap-suite/iter06/score.py,S01+S19A,group,line 1096,0,unused
+experiments/overlap-suite/iter07/score.py,S01+S19A,group,line 1040,0,unused
+experiments/overlap-suite/iter08/score.py,S19A,unused,,0,unused
+experiments/overlap-suite/iter09/score.py,S19A,unused,,0,unused
+experiments/overlap-suite/iter10/score.py,S19A,unused,,0,unused
+experiments/overlap-suite/iter11/score.py,S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t01.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t02.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t03.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t04.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t05.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t06.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t07.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t08.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t09.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t10.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t11.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t12.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t13.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t14.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t15.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t16.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t17.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t18.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t19.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t20.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t21.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t22.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t23.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t24.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t25.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t26.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t27.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t28.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t29.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t30.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t31.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t32.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t33.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t34.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t35.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t36.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t37.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t38.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t39.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t40.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t41.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t42.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t43.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t44.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t45.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t46.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t47.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t48.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t49.py,S01+S19A,unused,,0,unused
+experiments/overlap-suite/tasks/t50.py,S01+S19A,unused,,0,unused
+experiments/overlap.py,not named,group,line 238 line 58,2,-
+experiments/overlap_audit.py,S01,group,experiments/overlap.py:238 experiments/overlap.py:58,0,group
+experiments/overlap_boundaries.py,S01+S19A,follow,line 133 line 158,1,follow
+experiments/overlap_ending.py,S01,follow,line 212 line 243,0,follow
+experiments/overlap_phase_reset.py,S01+S19A,wearer,line 149 line 194,0,wearer
+experiments/overlap_phase_reset_check.py,S01+S19A,wearer,line 89 line 95,0,wearer
+experiments/overlap_repeat.py,S01,wearer,line 84,2,wearer
+experiments/overlap_reversal.py,S19A,follow,line 206,1,follow
+experiments/overlap_turn.py,S01+S19A,group,line 810,0,unused
+experiments/own_start.py,S01,wearer,line 96,2,wearer
+experiments/own_start_checks.py,S01,wearer,experiments/own_start.py:96,0,wearer
+experiments/pace-reset/check.py,S01+S19A,wearer,line 45,1,wearer
+experiments/pace-reset/run.py,S01+S19A,wearer,line 33,1,wearer
+experiments/pace-stability/check.py,not named,wearer,line 109,1,-
+experiments/pace-stability/run.py,S01+S19A,wearer,line 129,1,wearer
+experiments/pace-triangles/check.py,not named,group,line 89,0,-
+experiments/pace_adjustment.py,S01,wearer,experiments/paired_descent.py:60,0,wearer
+experiments/pace_choice.py,S01,follow,line 25 experiments/third_click.py:194,0,follow
+experiments/pace_following.py,S01,group,line 87,1,group
+experiments/pace_following_check.py,S01,group,line 104 line 240,1,group
+experiments/pace_stability.py,S01+S19A,follow,experiments/next_click_mark.py:128 experiments/next_click_mark.py:139,0,follow
+experiments/pace_stability_check.py,S01,follow,experiments/mark_recount.py:43,0,follow
+experiments/pair_depth_boundary.py,S01+S19A,wearer,experiments/convergence.py:175 experiments/convergence.py:186,1,wearer
+experiments/pair_motion.py,S01,wearer,experiments/own_start.py:96,2,wearer
+experiments/pair_partitions.py,S19A,follow,line 103 line 116,0,follow
+experiments/pair_range.py,S01+S19A,wearer,line 58,4,wearer
+experiments/pair_voice.py,S01+S19A,wearer,experiments/pair_range.py:58,3,wearer
+experiments/pair_voice_check.py,S01+S19A,group,line 59,1,group
+experiments/pair_voice_neighbours.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/paired-changes/check.py,not named,follow,line 177 line 200,0,-
+experiments/paired-turn-cue/check.py,S19A,wearer,line 46,1,wearer
+experiments/paired-turn-cue/turn.py,S01+S19A,wearer,line 62,1,wearer
+experiments/paired_bank.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_bearing.py,S19A,group,experiments/paired_swing.py:57,1,group
+experiments/paired_bearing_check.py,S19A,group,line 24 line 25,1,group
+experiments/paired_clock.py,S19A,group,line 49,1,group
+experiments/paired_clocks.py,S19A,follow,line 113 line 124,1,follow
+experiments/paired_coincidence.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_coverage.py,S01,wearer,experiments/paired_descent.py:60,1,wearer
+experiments/paired_descent.py,S01,wearer,line 60,4,wearer
+experiments/paired_descent_sources.py,S01+S19A,follow,line 128 line 130,1,group
+experiments/paired_ending.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/paired_evenness.py,S19A,group,experiments/paired_swing.py:57,1,group
+experiments/paired_interruption.py,S19A,follow,line 128 line 182,1,follow
+experiments/paired_opening.py,not named,wearer,line 106,3,-
+experiments/paired_path.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_pitch_rhythm.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_plane.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_posture.py,S19A,group,experiments/paired_swing.py:57,1,group
+experiments/paired_quiet.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_response.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_reversal.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_smooth.py,S19A,group,experiments/paired_swing.py:57,1,group
+experiments/paired_span.py,S01+S19A,follow,line 133,0,follow
+experiments/paired_span_check.py,S01+S19A,follow,experiments/paired_span.py:133,0,follow
+experiments/paired_span_stream.py,S01+S19A,follow,experiments/paired_span.py:133,0,follow
+experiments/paired_speed_change.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/paired_stay.py,S01+S19A,wearer,line 271 line 94,1,wearer
+experiments/paired_stay_check.py,S01+S19A,wearer,line 332 line 468,0,wearer
+experiments/paired_swing.py,S19A,group,line 57,3,group
+experiments/paired_swing_check.py,S19A,wearer,line 21,0,wearer
+experiments/paired_turns.py,S01+S19A,wearer,line 276,1,wearer
+experiments/paired_wait.py,S19A,wearer,line 122,0,wearer
+experiments/paired_wait_base.py,S19A,wearer,experiments/paired_wait.py:122,0,wearer
+experiments/paired_wait_clock.py,S19A,wearer,experiments/paired_wait.py:122,0,wearer
+experiments/paired_wait_controls.py,S19A,wearer,experiments/paired_wait.py:122,0,wearer
+experiments/partner-loss.py,S01,follow,line 78 line 79,0,follow
+experiments/partner-power.py,S01,follow,experiments/partner-loss.py:78 experiments/partner-loss.py:79,0,follow
+experiments/partner-step.py,S01,follow,line 113 line 163,0,follow
+experiments/partner_bits.py,S01+S19A,follow,line 133,0,follow
+experiments/partner_bits_audit.py,S01+S19A,follow,experiments/partner_bits.py:133,0,follow
+experiments/partner_bits_marks.py,S01+S19A,follow,line 43,0,follow
+experiments/partner_bits_release.py,S01+S19A,follow,experiments/partner_bits.py:133,0,follow
+experiments/partner_ending.py,S01+S19A,follow,line 100 line 54,0,follow
+experiments/partner_ending_check.py,S01,group,experiments/yield_turn_check.py:50,0,group
+experiments/partner_ending_controls.py,S01+S19A,follow,experiments/own_start.py:193 experiments/partner_ending.py:100,0,follow
+experiments/partner_gap.py,S01,follow,line 100 line 65,1,follow
+experiments/partner_shape.py,S01,follow,line 110 line 193,1,follow
+experiments/partner_shape_audit.py,S01,follow,line 47 experiments/partner_shape.py:110,0,follow
+experiments/partner_shape_release.py,S01+S19A,follow,line 147 line 151,0,follow
+experiments/partner_shape_release_check.py,S01,follow,line 188,0,follow
+experiments/partner_switch.py,S19A,follow,line 144 line 174,1,follow
+experiments/path_rivals.py,S19A,wearer,line 55 line 56,0,wearer
+experiments/path_rivals_check.py,S19A,wearer,experiments/path_rivals.py:55 experiments/path_rivals.py:56,0,wearer
+experiments/pause-after-repeats.py,S01,follow,line 113 line 79,0,follow
+experiments/pause-and-role.py,S19A,follow,line 81 line 82,2,follow
+experiments/pause-coverage/check.py,S01+S19A,wearer,experiments/pause-coverage/windows.py:119,0,wearer
+experiments/pause-coverage/next.py,S19A,wearer,experiments/pause-coverage/windows.py:119,0,wearer
+experiments/pause-coverage/review.py,S01+S19A,wearer,experiments/pause-coverage/windows.py:119,0,wearer
+experiments/pause-coverage/run.py,S19A,wearer,experiments/pause-coverage/windows.py:119,0,wearer
+experiments/pause-coverage/startup.py,S19A,wearer,experiments/pause-coverage/windows.py:119,0,wearer
+experiments/pause-coverage/views.py,S19A,wearer,experiments/pause-coverage/windows.py:119,0,wearer
+experiments/pause-coverage/windows.py,S19A,wearer,line 119,0,wearer
+experiments/pause_across_tags.py,S19A,follow,line 106,1,unused
+experiments/pause_anchor.py,S19A,follow,line 117 line 132,0,follow
+experiments/pause_floor.py,S19A,follow,line 118 line 123,1,follow
+experiments/pause_phase.py,S19A,follow,line 148 experiments/pause_floor.py:118,0,follow
+experiments/peak_returns.py,S19A,wearer,line 55 line 56,1,wearer
+experiments/peak_returns_check.py,S19A,group,line 52 line 53,1,group
+experiments/period-change/check.py,not named,group,line 33,0,-
+experiments/period-change/review.py,S01+S19A,group,experiments/period-change/run.py:21,0,group
+experiments/period-change/run.py,S01+S19A,group,line 21,0,group
+experiments/personal-cycle/check.py,S01+S19A,group,line 71,0,group
+experiments/personal-cycle/run.py,S01+S19A,wearer,line 293 line 33,0,wearer
+experiments/personal_pause.py,S01+S19A,follow,line 100 line 101,0,follow
+experiments/personal_pause_check.py,S01+S19A,follow,line 89 experiments/personal_pause.py:100,0,follow
+experiments/phase-echo/echo.py,not named,follow,line 55 experiments/end-lock/rounds.py:150,0,-
+experiments/phase-echo/grid.py,S01,follow,line 47 experiments/end-lock/rounds.py:150,0,follow
+experiments/phase-echo/margin.py,not named,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,-
+experiments/phase-echo/scope.py,not named,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,-
+experiments/phase-echo/test_echo.py,not named,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,-
+experiments/phase-echo/test_grid.py,S01,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,follow
+experiments/phase-echo/test_margin.py,not named,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,-
+experiments/phase-echo/test_scope.py,not named,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,-
+experiments/phase-echo/test_verify.py,not named,follow,experiments/end-lock/rounds.py:150 experiments/end-lock/rounds.py:157,0,-
+experiments/phase-echo/verify.py,not named,follow,line 36 experiments/end-lock/rounds.py:150,0,-
+experiments/phase-forecast.py,S19A,follow,line 123,0,group
+experiments/phase-return/check.py,not named,group,line 26,0,-
+experiments/phase_clock_power.py,S19A,group,experiments/phase_clock_roster.py:128,1,group
+experiments/phase_clock_roster.py,S19A,group,line 128,1,group
+experiments/phase_entry.py,S01,wearer,line 45,0,wearer
+experiments/phase_geometry.py,S19A,wearer,line 59 line 60,0,wearer
+experiments/phase_geometry_check.py,S19A,wearer,experiments/phase_geometry.py:59 experiments/phase_geometry.py:60,0,wearer
+experiments/phase_landing.py,S19A,wearer,line 65 line 66,0,wearer
+experiments/phase_landing_check.py,S19A,group,line 42 line 43,0,group
+experiments/phase_recount.py,S01+S19A,group,line 53,0,group
+experiments/phase_response.py,S01+S19A,group,line 55 line 74,0,group
+experiments/phase_response_check.py,S01+S19A,group,line 61,0,group
+experiments/phase_tests.py,S01+S19A,follow,experiments/within_gap_phase.py:162,0,follow
+experiments/phase_witness.py,S01,follow,line 81,0,follow
+experiments/pitch_continuity.py,S19A,wearer,line 111,0,wearer
+experiments/pitch_cycles.py,S19A,wearer,line 53 line 54,0,wearer
+experiments/pitch_labels.py,S19A,wearer,line 368 experiments/vowel_move.py:86,0,wearer
+experiments/plan-gaps/blind/A-01.py,S01,follow,line 17,0,-
+experiments/plan-gaps/blind/B-01.py,S01,wearer,line 119 line 20,0,-
+experiments/plan-gaps/blind/C-01.py,S01,wearer,line 12 line 24,0,-
+experiments/plan-gaps/readers_check.py,S01,unused,,0,-
+experiments/plan-gaps/readers_packets.py,S01+S19A,wearer,experiments/dive.py:64,0,wearer
+experiments/plan-only/blind/04.py,S01+S19A,wearer,line 24,0,-
+experiments/plan-only/blind/06.py,S19A,follow,line 170 line 58,0,follow
+experiments/plan-only/blind/18.py,S01+S19A,follow,line 55 line 61,0,follow
+experiments/plan-only/blind/26.py,S01+S19A,follow,line 112 line 78,0,follow
+experiments/prefix-order/analyze.py,S01+S19A,follow,experiments/prefix-order/cohort.py:84 experiments/prefix-order/screen.py:127,1,follow
+experiments/prefix-order/benchmark.py,S01+S19A,follow,experiments/prefix-order/cohort.py:84 experiments/prefix-order/screen.py:127,1,follow
+experiments/prefix-order/cohort.py,S01+S19A,follow,line 84 experiments/prefix-order/screen.py:127,1,follow
+experiments/prefix-order/guards.py,S01+S19A,follow,experiments/prefix-order/cohort.py:84 experiments/prefix-order/screen.py:127,1,follow
+experiments/prefix-order/independent.py,S01+S19A,follow,line 161 line 93,1,follow
+experiments/prefix-order/screen.py,S01+S19A,follow,line 127,1,follow
+experiments/prefix-order/test.py,S01+S19A,follow,experiments/prefix-order/cohort.py:84 experiments/prefix-order/screen.py:127,1,follow
+experiments/prefix-order/verify.py,S01+S19A,follow,experiments/prefix-order/cohort.py:84 experiments/prefix-order/screen.py:127,1,follow
+experiments/prefix-overlap/audit.py,S01,follow,experiments/prefix-overlap/query.py:66 experiments/risk-availability/quick.py:158,0,follow
+experiments/prefix-overlap/check.py,S01,follow,line 69 line 79,0,follow
+experiments/prefix-overlap/coverage_check.py,S01+S19A,follow,experiments/prefix-overlap/query.py:66 experiments/risk-availability/quick.py:158,0,follow
+experiments/prefix-overlap/query.py,S01,follow,line 66 experiments/risk-availability/quick.py:158,0,follow
+experiments/prefix-transitions/audit.py,S19A,follow,line 131 line 247,0,follow
+experiments/prefix-transitions/forecast.py,S19A,follow,line 117 line 120,0,follow
+experiments/prefix-transitions/test_forecast.py,S19A,follow,experiments/prefix-transitions/forecast.py:117 experiments/prefix-transitions/forecast.py:120,0,follow
+experiments/prefix_audit.py,not named,wearer,experiments/paired_opening.py:106,2,-
+experiments/prefix_timing.py,S01,follow,line 30 line 34,0,follow
+experiments/previous_cue.py,S01,follow,line 56,1,follow
+experiments/previous_cue_check.py,S01,group,experiments/recipient_turn.py:250 experiments/recipient_turn.py:49,1,group
+experiments/prior_delay.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/projected-beat.py,S19A,follow,line 101,0,follow
+experiments/prolong.py,S19A,follow,line 95,1,follow
+experiments/prolong_check.py,S19A,group,line 183,1,group
+experiments/prolong_review.py,S19A,follow,experiments/prolong.py:95,1,follow
+experiments/pulse_check.py,S19A,group,line 30,0,group
+experiments/pulse_range.py,S19A,wearer,line 36,0,wearer
+experiments/pulse_range_check.py,S19A,wearer,line 47,0,wearer
+experiments/pulse_range_test.py,not named,unused,,0,-
+experiments/pulse_repeat.py,S01+S19A,follow,line 142 line 178,0,follow
+experiments/pulse_slip.py,S19A,group,line 30,0,group
+experiments/pulse_slip_check.py,S19A,wearer,line 40 line 42,0,wearer
+experiments/pulse_trim.py,S19A,wearer,line 105,0,wearer
+experiments/pulse_trim_check.py,S19A,wearer,line 76,0,wearer
+experiments/pulse_turn_5s.py,S01+S19A,follow,line 118 line 191,1,follow
+experiments/pulse_verify.py,S19A,wearer,line 40 line 42,0,wearer
+experiments/pulse_views.py,S19A,follow,line 80,1,follow
+experiments/punctuation/check.py,not named,wearer,line 26,0,-
+experiments/quarter_step.py,S01,follow,line 121 line 204,0,follow
+experiments/quick_answer_quick_return.py,S01+S19A,follow,line 271 line 71,0,follow
+experiments/quick_answer_quick_return_check.py,not named,group,line 44,0,-
+experiments/quiet-clock/check.py,S01,group,line 22,0,group
+experiments/quiet_offsets.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,1,wearer
+experiments/quietjoin_anchor.py,S01+S19A,follow,experiments/quietjoin_transfer.py:74 experiments/sensor_shape.py:95,1,follow
+experiments/quietjoin_audio.py,S01+S19A,follow,experiments/quietjoin_transfer.py:74 experiments/sensor_shape.py:95,1,follow
+experiments/quietjoin_audit.py,S19A,wearer,line 30 line 31,1,wearer
+experiments/quietjoin_calibration.py,S01+S19A,follow,experiments/quietjoin_transfer.py:74 experiments/sensor_shape.py:95,2,follow
+experiments/quietjoin_donor.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,0,wearer
+experiments/quietjoin_edges.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_envelope.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_joint.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_limits.py,S01+S19A,wearer,experiments/quietjoin_pairs.py:55,1,wearer
+experiments/quietjoin_march.py,S01+S19A,follow,experiments/quietjoin_transfer.py:74 experiments/sensor_shape.py:95,1,follow
+experiments/quietjoin_offset.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_order.py,S01+S19A,follow,experiments/quietjoin_transfer.py:74 experiments/sensor_shape.py:95,1,follow
+experiments/quietjoin_outside.py,S01+S19A,follow,experiments/quietjoin_transfer.py:74 experiments/sensor_shape.py:95,1,follow
+experiments/quietjoin_pairs.py,S01+S19A,wearer,line 55,1,wearer
+experiments/quietjoin_pairs_check.py,S19A,unused,,1,unused
+experiments/quietjoin_precursor.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_receiver.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_relative.py,S01+S19A,follow,experiments/quietjoin_transfer.py:74 experiments/sensor_shape.py:95,1,follow
+experiments/quietjoin_return.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_return_check.py,S01+S19A,follow,experiments/quietjoin_transfer.py:74 experiments/sensor_shape.py:95,1,follow
+experiments/quietjoin_rival.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_slide.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_tail.py,S19A,wearer,experiments/quietjoin_transfer.py:56 experiments/quietjoin_transfer.py:58,1,wearer
+experiments/quietjoin_transfer.py,S19A,wearer,line 56 line 58,1,wearer
+experiments/rare_answers_rare.py,S01,follow,line 267 line 71,0,follow
+experiments/rare_answers_rare_check.py,not named,group,line 49,0,-
+experiments/rare_invites.py,S01,follow,line 269 line 71,1,follow
+experiments/rare_invites_check.py,not named,group,line 48,0,-
+experiments/rare_turn.py,S01+S19A,wearer,line 153 line 164,0,wearer
+experiments/rare_turn_check.py,S01+S19A,wearer,line 131 line 187,0,wearer
+experiments/rare_types.py,S01+S19A,follow,experiments/ornament_agreement.py:234,0,follow
+experiments/rear_transfer.py,S19A,wearer,line 51 line 52,0,wearer
+experiments/rear_transfer_check.py,S19A,group,line 29 line 30,0,group
+experiments/received_run.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/receiver_bound.py,S01,wearer,line 61,0,wearer
+experiments/receiver_flex.py,S01,wearer,experiments/receiver_bound.py:61,0,wearer
+experiments/receiver_sample.py,S19A,wearer,line 24 experiments/vowel_move.py:86,2,wearer
+experiments/recent-starts/check.py,S19A,follow,line 67,0,unused
+experiments/recent_source.py,S19A,follow,line 191,0,follow
+experiments/recipient-depth-trend.py,S01+S19A,wearer,line 147 line 156,0,wearer
+experiments/recipient/__main__.py,S01+S19A,follow,experiments/recipient/comparison.py:67 experiments/recipient/forecast.py:117,0,follow
+experiments/recipient/comparison.py,S01+S19A,follow,line 67 experiments/recipient/forecast.py:117,0,follow
+experiments/recipient/forecast.py,S01+S19A,follow,line 117,1,follow
+experiments/recipient/movement.py,S01+S19A,follow,experiments/recipient/forecast.py:117,0,follow
+experiments/recipient/omissions.py,S01+S19A,follow,experiments/recipient/forecast.py:117,1,follow
+experiments/recipient/related.py,S01+S19A,follow,line 48 experiments/recipient/forecast.py:117,2,follow
+experiments/recipient/selection.py,S01+S19A,follow,experiments/recipient/forecast.py:117,0,follow
+experiments/recipient/spectra.py,S01+S19A,follow,experiments/recipient/forecast.py:117,1,follow
+experiments/recipient/test_omissions.py,S01+S19A,follow,experiments/recipient/forecast.py:117,0,follow
+experiments/recipient/test_timing.py,S01+S19A,follow,experiments/recipient/forecast.py:117,0,follow
+experiments/recipient/timing.py,S01+S19A,follow,experiments/recipient/forecast.py:117,0,follow
+experiments/recipient/wham.py,S01+S19A,follow,experiments/recipient/forecast.py:117,4,follow
+experiments/recipient_audit.py,S01+S19A,unused,,0,unused
+experiments/recipient_checks.py,S01+S19A,follow,line 31 experiments/recipient_clock.py:125,1,group
+experiments/recipient_clock.py,S01+S19A,follow,line 125 line 127,1,group
+experiments/recipient_forecast.py,S01+S19A,follow,line 28 line 30,1,group
+experiments/recipient_latency.py,S01,follow,line 122 line 134,0,follow
+experiments/recipient_pace.py,S01+S19A,follow,line 238 line 385,2,follow
+experiments/recipient_pitch.py,S01+S19A,wearer,line 72,0,wearer
+experiments/recipient_sex.py,S01+S19A,wearer,line 90,1,wearer
+experiments/recipient_sex_check.py,S01,wearer,line 38,1,wearer
+experiments/recipient_side.py,S01+S19A,wearer,experiments/paired_descent.py:60,0,wearer
+experiments/recipient_turn.py,S01,group,line 250 line 49,5,group
+experiments/reciprocal.py,S01,follow,line 110 line 115,0,group
+experiments/reciprocity.py,S01+S19A,follow,line 108 line 171,1,follow
+experiments/recount_quiet.py,S19A,wearer,line 48 line 50,1,wearer
+experiments/recurrence_input.py,S19A,unused,,1,unused
+experiments/regional_rhythm.py,S01+S19A,wearer,line 126,0,wearer
+experiments/regular_invites.py,S01,follow,line 268 line 71,0,follow
+experiments/regular_invites_check.py,not named,group,line 47,0,-
+experiments/regularity.py,S01+S19A,follow,line 241 line 37,1,follow
+experiments/regularity_following.py,S01,follow,line 267 line 71,0,follow
+experiments/regularity_following_check.py,not named,group,line 50,0,-
+experiments/reinforcement.py,S01,wearer,line 109 line 135,1,wearer
+experiments/reinforcement_analogues.py,S01,wearer,experiments/reinforcement.py:109 experiments/reinforcement.py:135,1,wearer
+experiments/reinforcement_bounds.py,S01,unused,,1,unused
+experiments/reinforcement_calibration.py,S01,wearer,experiments/reinforcement.py:109 experiments/reinforcement.py:135,1,wearer
+experiments/reinforcement_clock.py,S01,wearer,experiments/reinforcement.py:109 experiments/reinforcement.py:135,1,wearer
+experiments/reinforcement_data.py,S01,unused,,2,unused
+experiments/reinforcement_match.py,S01,unused,,1,unused
+experiments/reinforcement_opposite.py,S01,wearer,experiments/reinforcement.py:109 experiments/reinforcement.py:135,1,wearer
+experiments/reinforcement_overlap.py,S01,unused,,1,unused
+experiments/reinforcement_speed.py,S01,wearer,experiments/reinforcement.py:109 experiments/reinforcement.py:135,1,wearer
+experiments/relative-role/check.py,not named,group,line 27,0,-
+experiments/release_check.py,S01+S19A,wearer,experiments/overlap_repeat.py:84,2,wearer
+experiments/remote-rhythm-vertical/check.py,S19A,follow,line 41 experiments/remote-rhythm-vertical/score.py:119,0,follow
+experiments/remote-rhythm-vertical/score.py,S19A,follow,line 119 line 141,0,follow
+experiments/repair_turn.py,S01+S19A,follow,line 24 line 28,0,follow
+experiments/repeat-dynamics/check.py,not named,follow,line 98,0,-
+experiments/repeat_bounds.py,S01+S19A,wearer,experiments/overlap_repeat.py:84,2,wearer
+experiments/repeat_direction.py,S01,wearer,line 33,0,wearer
+experiments/repeat_dose.py,S19A,follow,line 20 line 24,0,follow
+experiments/repeat_dose_check.py,S19A,follow,line 19 line 37,0,unused
+experiments/repeat_emphasis.py,S01+S19A,follow,line 104 line 116,0,follow
+experiments/repeat_transfer.py,S19A,follow,line 125 line 166,0,follow
+experiments/reply-length/score.py,S01,wearer,line 48 line 56,0,wearer
+experiments/reply-onset/check.py,not named,wearer,line 13,0,-
+experiments/reply-onset/score.py,S19A,follow,line 90,0,follow
+experiments/reply-tempo/score.py,S01,follow,line 78,1,follow
+experiments/reply_direction.py,S01+S19A,group,experiments/ipi_roles.py:134,2,group
+experiments/reply_direction_2018.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/reply_gap_anchor.py,S01,follow,line 55,1,follow
+experiments/reply_gap_anchor_check.py,S01,unused,,1,unused
+experiments/reply_gap_audio.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/reply_gap_audio_check.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/reply_peak.py,S01+S19A,follow,experiments/reply_gap_anchor.py:55,1,follow
+experiments/reply_peak_check.py,S19A,group,line 61,1,group
+experiments/reply_peak_test.py,S01+S19A,follow,experiments/reply_gap_anchor.py:55,1,follow
+experiments/reply_power_check.py,S01,group,line 25,1,group
+experiments/reply_sensitivity.py,S01,group,line 34,0,group
+experiments/reply_shortening.py,S01,follow,line 169 line 555,0,follow
+experiments/reply_shortening_review.py,S01,follow,line 27 line 70,0,follow
+experiments/reply_window.py,S01+S19A,wearer,experiments/early_entry.py:60,0,wearer
+experiments/response/audit.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,0,follow
+experiments/response/dialogue.py,S01+S19A,follow,line 27 line 31,0,follow
+experiments/response/may.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,0,follow
+experiments/restart_wait.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/resurfacing.py,S01+S19A,wearer,line 156 line 176,0,wearer
+experiments/return_at_two.py,S01+S19A,follow,line 101 line 106,0,follow
+experiments/return_at_two_check.py,S01+S19A,follow,line 112 line 118,0,follow
+experiments/return_bounds.py,S19A,wearer,line 61 line 62,1,wearer
+experiments/return_bounds_check.py,S19A,group,line 28 line 29,1,group
+experiments/return_clock.py,S01+S19A,wearer,line 36 line 90,2,wearer
+experiments/return_competition.py,S01+S19A,follow,line 105 line 106,0,follow
+experiments/return_competition_check.py,S01+S19A,follow,line 82,0,follow
+experiments/return_competition_tests.py,S01+S19A,follow,experiments/return_competition.py:105 experiments/return_competition.py:106,0,follow
+experiments/return_deadline.py,S01+S19A,follow,line 115 line 85,0,follow
+experiments/return_deadline_check.py,S01+S19A,follow,line 66 line 79,0,follow
+experiments/return_deadline_tests.py,S01+S19A,follow,experiments/return_deadline.py:115 experiments/return_deadline.py:85,0,follow
+experiments/return_history.py,S01+S19A,follow,line 144 line 145,1,group
+experiments/return_history_audit.py,S01+S19A,unused,,1,unused
+experiments/return_history_checks.py,S01+S19A,follow,line 104 experiments/return_history.py:144,1,group
+experiments/return_shape.py,S19A,wearer,experiments/gap_transfer.py:52 experiments/gap_transfer.py:53,0,wearer
+experiments/return_views.py,S19A,follow,line 198 line 74,0,follow
+experiments/returning_partner.py,S19A,follow,line 114 line 131,0,follow
+experiments/returning_partner_audit.py,S19A,follow,line 101 line 108,0,follow
+experiments/returning_partner_check.py,S19A,follow,experiments/returning_partner.py:114 experiments/returning_partner.py:124,0,follow
+experiments/reunion/check.py,not named,follow,experiments/reunion/reunion.py:113 experiments/reunion/reunion.py:183,0,-
+experiments/reunion/destinations.py,not named,follow,line 114 line 157,0,-
+experiments/reunion/reunion.py,not named,follow,line 113 line 183,0,-
+experiments/reunion/test_reunion.py,not named,follow,experiments/reunion/check.py:115 experiments/reunion/check.py:133,0,-
+experiments/reversal.py,not named,follow,line 308 line 310,0,-
+experiments/reversal_check.py,S01+S19A,follow,experiments/risk-availability/quick.py:158 experiments/risk-availability/quick.py:192,0,follow
+experiments/reverse_pace.py,S01,follow,line 172 line 189,1,follow
+experiments/reverse_pace_check.py,S01,group,line 35,0,group
+experiments/review_window_roles_check.py,S01,group,line 47,2,group
+experiments/rhythm-bend.py,S01+S19A,follow,line 40,1,follow
+experiments/rhythm-bursts/score.py,S01+S19A,follow,line 152 line 47,0,follow
+experiments/rhythm-choice/score.py,S01,follow,line 73,0,follow
+experiments/rhythm-peak-change/check.py,S19A,wearer,experiments/rhythm-peak-change/spectrum.py:103,0,wearer
+experiments/rhythm-peak-change/spectrum.py,S19A,wearer,line 103,0,wearer
+experiments/rhythm-roles/check.py,S19A,group,line 87,0,group
+experiments/rhythm-roles/movement.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/rhythm_audio.py,S01+S19A,follow,experiments/rhythm_return.py:112 experiments/rhythm_return.py:130,1,follow
+experiments/rhythm_disruption.py,S01,follow,line 144 line 148,1,follow
+experiments/rhythm_disruption_check.py,S01,follow,line 60,0,follow
+experiments/rhythm_evidence.py,S01+S19A,wearer,line 54 line 61,1,wearer
+experiments/rhythm_exchange.py,S01+S19A,follow,line 100 line 38,1,follow
+experiments/rhythm_return.py,S01+S19A,follow,line 112 line 130,1,follow
+experiments/rhythm_sex.py,S01+S19A,wearer,line 355 line 365,0,wearer
+experiments/rhythm_sex_check.py,S01,wearer,line 176 line 185,0,wearer
+experiments/rhythm_source.py,S01+S19A,follow,experiments/rhythm_return.py:112 experiments/rhythm_return.py:130,1,follow
+experiments/rhythm_specificity.py,S01+S19A,follow,line 39 experiments/masked.py:185,0,follow
+experiments/rhythm_stability.py,S01+S19A,wearer,line 34,1,wearer
+experiments/righting.py,not named,group,line 36 line 81,0,-
+experiments/risk-availability/challenge.py,S01,follow,experiments/risk-availability/samples.py:92,0,follow
+experiments/risk-availability/check_binary.py,S01,follow,experiments/risk-availability/samples.py:92,0,follow
+experiments/risk-availability/curves.py,S01,follow,experiments/risk-availability/samples.py:92,0,follow
+experiments/risk-availability/forecast.py,S01,follow,experiments/risk-availability/samples.py:92,0,follow
+experiments/risk-availability/levels.py,S01,follow,experiments/risk-availability/samples.py:92,0,follow
+experiments/risk-availability/overlap.py,S01,follow,line 54 experiments/third_click.py:194,0,follow
+experiments/risk-availability/quick.py,S01,follow,experiments/third_click.py:194 experiments/third_click.py:89,0,follow
+experiments/risk-availability/reference.py,S01,follow,experiments/risk-availability/samples.py:92 experiments/risk_bound.py:124,1,follow
+experiments/risk-availability/run.py,S01,follow,experiments/risk-availability/samples.py:92,0,follow
+experiments/risk-availability/samples.py,S01,follow,line 92,0,follow
+experiments/risk-availability/tests.py,S01,follow,experiments/risk-availability/samples.py:92,0,follow
+experiments/risk-availability/transport.py,S01,follow,experiments/risk-availability/samples.py:92,0,follow
+experiments/risk_bound.py,S01,follow,line 124 line 43,0,follow
+experiments/role_arrival.py,S01,follow,experiments/two_tag_order.py:254,2,follow
+experiments/role_audit.py,S01,follow,line 167 line 189,1,follow
+experiments/role_clocks.py,S19A,follow,line 101 line 103,1,follow
+experiments/role_clocks_check.py,S19A,follow,line 63 line 65,1,group
+experiments/role_delta/compare.py,S01+S19A,follow,line 123 line 163,0,follow
+experiments/role_delta/tests.py,S01+S19A,follow,experiments/role_delta/compare.py:123 experiments/role_delta/compare.py:163,0,follow
+experiments/role_free.py,S01,follow,line 107 line 134,1,follow
+experiments/role_history.py,S19A,wearer,line 75 line 77,1,wearer
+experiments/role_history_check.py,S19A,wearer,line 33 line 34,1,wearer
+experiments/role_holdout.py,S01+S19A,group,line 244 line 257,1,group
+experiments/role_holdout_check.py,S01+S19A,group,experiments/role_holdout.py:244 experiments/role_holdout.py:257,1,group
+experiments/role_horizon.py,S19A,wearer,line 76 line 78,1,wearer
+experiments/role_horizon_check.py,S19A,wearer,line 74 line 75,1,wearer
+experiments/role_neighbours.py,S19A,wearer,line 53 line 54,1,wearer
+experiments/role_neighbours_check.py,S19A,wearer,experiments/role_neighbours.py:53 experiments/role_neighbours.py:54,1,wearer
+experiments/role_permutation.py,S19A,follow,line 81,0,follow
+experiments/role_position_rank.py,S01,follow,line 101 line 102,1,follow
+experiments/role_position_rank_check.py,S01,group,line 25,1,group
+experiments/role_recovery.py,S19A,follow,line 105 line 128,1,follow
+experiments/role_recovery_views.py,S19A,follow,experiments/role_recovery.py:105 experiments/role_recovery.py:128,1,follow
+experiments/role_recovery_views_check.py,S19A,follow,line 108 line 109,1,follow
+experiments/role_renaming.py,S19A,follow,line 62,1,follow
+experiments/role_transfer.py,S19A,follow,line 91 line 94,1,follow
+experiments/role_transfer_check.py,S19A,follow,experiments/role_transfer.py:91 experiments/role_transfer.py:94,1,follow
+experiments/roll.py,S01,group,line 60,0,group
+experiments/roll_return.py,S01+S19A,follow,line 148 line 261,0,follow
+experiments/roll_shuffle.py,S01+S19A,follow,experiments/roll_return.py:148 experiments/roll_return.py:261,0,follow
+experiments/row_splice.py,S19A,group,line 285,0,group
+experiments/rubato.py,S19A,follow,line 69 line 84,0,follow
+experiments/rubato_bound.py,S01,follow,line 52 line 58,0,follow
+experiments/rubato_check.py,S19A,group,line 38,0,group
+experiments/rubato_overlap.py,S01,follow,line 128 line 237,0,follow
+experiments/rubato_overlap_check.py,S01,follow,line 101,0,follow
+experiments/run-boundaries/check.py,S01+S19A,group,line 72,0,group
+experiments/run-boundaries/run.py,S01+S19A,group,line 143,0,group
+experiments/runs/2026-12-20-spectral-selection/audit.py,S19A,wearer,line 45,1,wearer
+experiments/s01_later_dates.py,S01,follow,experiments/final_slowdown.py:55 experiments/final_slowdown.py:66,0,follow
+experiments/s07_ambient_context.py,S19A,group,line 167 line 169,0,unused
+experiments/s07_ambient_context_check.py,S19A,group,line 48,0,group
+experiments/s07_pulse_shape.py,S19A,group,line 108 line 45,1,unused
+experiments/s07_window_edge.py,S19A,follow,line 111,1,unused
+experiments/s07_window_edge_check.py,S19A,follow,line 55,1,unused
+experiments/same-call/check.py,S19A,wearer,line 31,0,-
+experiments/same-call/same_call.py,S19A,wearer,line 43,0,wearer
+experiments/scheduled_copy.py,S01+S19A,follow,line 132 line 61,0,follow
+experiments/scheduled_copy_check.py,S01+S19A,follow,line 43,0,follow
+experiments/second-gap-surprise/check_rhythm.py,not named,group,experiments/second-gap-surprise/check_surprise.py:32,0,-
+experiments/second-gap-surprise/check_surprise.py,not named,group,line 32,0,-
+experiments/second-gap-surprise/rhythm.py,S01+S19A,follow,line 113 experiments/second-gap-surprise/surprise.py:108,0,follow
+experiments/second-gap-surprise/surprise.py,S01+S19A,follow,line 108 line 181,0,follow
+experiments/second-gap-surprise/test_rhythm.py,S01+S19A,follow,experiments/second-gap-surprise/rhythm.py:113 experiments/second-gap-surprise/surprise.py:108,0,follow
+experiments/second-gap-surprise/test_surprise.py,S01+S19A,follow,experiments/second-gap-surprise/surprise.py:108 experiments/second-gap-surprise/surprise.py:181,0,follow
+experiments/second_attempt.py,S01,follow,line 132,0,follow
+experiments/second_call.py,S01,wearer,line 102 line 67,0,wearer
+experiments/second_recount.py,S01,group,line 17,0,group
+experiments/second_return.py,S19A,group,line 260,1,group
+experiments/second_return_check.py,S19A,follow,line 88,1,follow
+experiments/second_return_marks.py,S19A,group,experiments/second_return.py:260,1,group
+experiments/section_forecast.py,S19A,group,experiments/section_motion.py:200,0,group
+experiments/section_limit.py,S19A,group,experiments/section_roster.py:48,1,group
+experiments/section_motion.py,S19A,group,line 200,0,group
+experiments/section_roster.py,S19A,group,line 48,1,group
+experiments/separation.py,S01,follow,line 170 line 230,0,follow
+experiments/sequence-cue/check.py,S01+S19A,group,line 71,0,group
+experiments/sequence-cue/credits.py,S01+S19A,group,experiments/sequence-cue/run.py:49,0,group
+experiments/sequence-cue/run.py,S01+S19A,group,line 49,0,group
+experiments/sequence_heldout.py,S19A,follow,line 154 line 163,0,wearer
+experiments/sequence_heldout_check.py,S19A,follow,line 165 line 184,0,wearer
+experiments/sequence_heldout_explore.py,S19A,follow,line 43 line 89,0,wearer
+experiments/series_missing_codas.py,S01+S19A,follow,line 28 line 29,0,follow
+experiments/settling_nearby.py,S19A,wearer,experiments/two_listeners.py:65 experiments/two_listeners.py:77,0,wearer
+experiments/settling_overlap.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/shape-return.py,S01+S19A,follow,line 54,0,follow
+experiments/shape-risk/calls.py,S01,follow,line 108 line 109,0,follow
+experiments/shape-risk/check.py,S01,follow,line 54 experiments/shape-risk/run.py:104,0,follow
+experiments/shape-risk/features.py,S01,follow,experiments/risk-availability/quick.py:158 experiments/risk-availability/quick.py:192,0,follow
+experiments/shape-risk/models.py,S01,follow,experiments/risk-availability/quick.py:158 experiments/risk-availability/quick.py:192,0,follow
+experiments/shape-risk/other.py,S01+S19A,follow,experiments/shape-risk/run.py:104 experiments/shape-risk/run.py:399,0,follow
+experiments/shape-risk/pins.py,S01,follow,experiments/third_click.py:194 experiments/third_click.py:89,0,follow
+experiments/shape-risk/run.py,S01,follow,line 85,0,group
+experiments/shape-risk/search.py,S01,follow,experiments/risk-availability/quick.py:158 experiments/risk-availability/quick.py:192,0,follow
+experiments/shape-risk/tests.py,S01,follow,experiments/shape-risk/run.py:85,0,group
+experiments/shape-risk/variants.py,S01,follow,experiments/risk-availability/quick.py:158 experiments/risk-availability/quick.py:192,0,follow
+experiments/shared-activity/check.py,not named,group,line 62,0,-
+experiments/shared-activity/review.py,S01+S19A,group,experiments/shared-activity/run.py:60,0,group
+experiments/shared-activity/run.py,S01+S19A,group,line 60,0,group
+experiments/shared_drift.py,S19A,follow,line 114 line 129,0,follow
+experiments/shared_error.py,S01+S19A,wearer,line 105 line 96,0,wearer
+experiments/shared_pause.py,S19A,follow,line 85 line 89,2,follow
+experiments/shared_pause_check.py,S19A,follow,line 202 line 203,1,follow
+experiments/shared_pause_posthoc.py,S19A,follow,experiments/shared_pause.py:85 experiments/shared_pause.py:89,1,follow
+experiments/ship_noise.py,S19A,follow,line 133,1,group
+experiments/ship_noise_vowel_audit.py,not named,unused,,1,-
+experiments/short_pulse_age_check.py,not named,wearer,experiments/short_pulses.py:61,0,-
+experiments/short_pulse_recount.py,not named,follow,line 143,0,-
+experiments/short_pulses.py,not named,wearer,line 61,0,-
+experiments/short_return.py,S01+S19A,follow,line 107 line 127,0,follow
+experiments/shorter-rest/calibrate.py,not named,unused,,0,-
+experiments/shortlist.py,S19A,wearer,line 37,0,wearer
+experiments/shortlist_check.py,S19A,wearer,line 45,0,wearer
+experiments/shortlist_history.py,S19A,wearer,experiments/shortlist.py:37,0,wearer
+experiments/side_roll.py,S01+S19A,follow,experiments/three_click_pitch.py:234,1,follow
+experiments/silence-or-schedule/checks.py,not named,unused,,1,-
+experiments/silence-or-schedule/silence_or_schedule.py,not named,unused,,1,-
+experiments/silent_repeat.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,1,follow
+experiments/sixth.py,S01,follow,line 144 line 155,0,follow
+experiments/sixth_alignment.py,S19A,wearer,experiments/sixth_transfer.py:57,1,wearer
+experiments/sixth_alignment_check.py,S19A,wearer,experiments/sixth_transfer.py:57 experiments/sixth_transfer_check.py:48,1,wearer
+experiments/sixth_nested.py,S19A,wearer,experiments/sixth_transfer.py:57 experiments/sixth_transfer_check.py:48,1,wearer
+experiments/sixth_opening.py,S01,group,line 35,0,group
+experiments/sixth_transfer.py,S19A,wearer,line 57,1,wearer
+experiments/sixth_transfer_check.py,S19A,wearer,line 48,1,wearer
+experiments/size_wait.py,S01+S19A,follow,line 160 line 174,0,group
+experiments/size_wait_posthoc.py,S01+S19A,follow,experiments/size_wait.py:160 experiments/size_wait.py:174,0,group
+experiments/skipped-check/recount.py,S19A,follow,line 130 line 131,1,follow
+experiments/skipped.py,S19A,follow,line 109 line 111,1,follow
+experiments/skipped_audit.py,S01+S19A,follow,line 66 line 81,0,follow
+experiments/skipped_levels.py,S19A,follow,experiments/skipped.py:109 experiments/skipped.py:111,0,follow
+experiments/skipped_overlap.py,S19A,follow,experiments/skipped.py:109 experiments/skipped.py:111,0,follow
+experiments/skipped_paths.py,S19A,follow,experiments/skipped.py:109 experiments/skipped.py:111,0,follow
+experiments/skipped_phase.py,S19A,follow,experiments/skipped.py:109 experiments/skipped.py:111,0,follow
+experiments/skipped_score.py,S19A,follow,experiments/skipped.py:109 experiments/skipped.py:111,0,follow
+experiments/skipped_turn.py,S01,follow,line 63 line 65,1,wearer
+experiments/slips/check.py,not named,unused,,0,-
+experiments/slips/runs.py,not named,follow,experiments/slips/score.py:37,0,-
+experiments/slips/score.py,not named,follow,line 37,0,-
+experiments/slower_restatement.py,S01+S19A,follow,line 140 line 176,0,follow
+experiments/slower_retries.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,1,follow
+experiments/small_caller_rise_posthoc.py,S19A,follow,line 93,0,follow
+experiments/source_replay.py,S01,follow,line 167 line 99,2,follow
+experiments/spacing_change.py,S01,follow,line 51,1,follow
+experiments/spectral_entry.py,S19A,wearer,line 74,2,wearer
+experiments/spectral_glide.py,S19A,wearer,line 103 line 108,0,wearer
+experiments/spectral_imitation.py,S01+S19A,follow,experiments/masked.py:185 experiments/masked.py:80,1,follow
+experiments/spectral_order_turn.py,S19A,wearer,experiments/spectral_glide.py:103 experiments/spectral_glide.py:108,0,wearer
+experiments/spectrum_depth.py,S01+S19A,follow,experiments/caller_state_score.py:48 experiments/masked.py:185,1,follow
+experiments/spectrum_phase.py,S01+S19A,follow,experiments/caller_state_score.py:48 experiments/masked.py:185,0,follow
+experiments/spectrum_posture.py,S01+S19A,follow,experiments/caller_state_score.py:48 experiments/masked.py:185,0,follow
+experiments/speedup_invites.py,S01,follow,line 162 line 269,0,follow
+experiments/speedup_invites_check.py,S01+S19A,group,line 44,0,group
+experiments/splice-slot.py,S19A,follow,line 57,0,follow
+experiments/splice-slot_check.py,S19A,follow,line 48,0,follow
+experiments/split_switch.py,S01,follow,line 102 line 216,1,follow
+experiments/split_switch_check.py,S01,follow,line 162,1,follow
+experiments/stage_check.py,not named,wearer,line 32 line 35,0,-
+experiments/stage_lull.py,not named,wearer,line 321 line 52,0,-
+experiments/stale_gap.py,S01,group,line 71 line 72,1,group
+experiments/start-before-turn/check.py,S19A,wearer,line 37,0,wearer
+experiments/stay-for-food/checks.py,not named,unused,,0,-
+experiments/stay-for-food/pauses.py,not named,unused,,0,-
+experiments/stay-for-food/stay_for_food.py,not named,unused,,0,-
+experiments/stay_witness.py,S01,wearer,line 182 line 245,0,wearer
+experiments/steering/score.py,S01+S19A,wearer,experiments/alignment.py:57,0,wearer
+experiments/step_radius.py,S19A,wearer,experiments/step_windows.py:54 experiments/step_windows.py:55,1,wearer
+experiments/step_radius_check.py,S19A,wearer,experiments/step_windows.py:54 experiments/step_windows.py:55,1,wearer
+experiments/step_windows.py,S19A,wearer,line 54 line 55,1,wearer
+experiments/stereo-band-stability/review.py,S19A,group,experiments/stereo-band-stability/run.py:58,0,group
+experiments/stereo-band-stability/run.py,S19A,group,line 58,0,group
+experiments/stereo-lead.py,S01+S19A,follow,line 37,1,follow
+experiments/stereo-tail-steering/check.py,S19A,group,experiments/stereo-tail-steering/run.py:109,1,unused
+experiments/stereo-tail-steering/run.py,S19A,group,line 109,1,unused
+experiments/stereo_band_input.py,S19A,group,line 135,0,group
+experiments/stereo_band_rotation.py,not named,follow,line 237,0,-
+experiments/stereo_bands.py,S19A,follow,experiments/stereo_band_rotation.py:237,1,follow
+experiments/stereo_caller_label.py,S19A,follow,line 191 line 69,6,follow
+experiments/stereo_caller_label_check.py,S19A,group,line 47,1,group
+experiments/stereo_caller_label_posthoc.py,S19A,follow,line 214 experiments/stereo_caller_label.py:191,1,follow
+experiments/stereo_swing.py,S19A,follow,experiments/stereo_caller_label.py:191 experiments/stereo_caller_label.py:69,0,follow
+experiments/stereo_swing_check.py,S19A,group,line 38,0,group
+experiments/stereotyped_run.py,S01,follow,line 162 line 269,0,follow
+experiments/stereotyped_run_check.py,S01+S19A,group,line 41,0,group
+experiments/stillness_check.py,S19A,wearer,line 67,1,wearer
+experiments/strangers/checks.py,not named,unused,,1,-
+experiments/strangers/replay_1351.py,not named,unused,,1,-
+experiments/strangers/strangers.py,not named,unused,,1,-
+experiments/stretch.py,S01+S19A,follow,line 52 line 53,1,follow
+experiments/subdivision/check.py,not named,follow,line 182 line 191,0,-
+experiments/subdivision/meter.py,not named,follow,line 120 line 136,0,-
+experiments/subdivision/test_meter.py,not named,follow,experiments/subdivision/meter.py:120 experiments/subdivision/meter.py:136,0,-
+experiments/subdivision/test_transfer.py,not named,follow,experiments/subdivision/meter.py:120 experiments/subdivision/meter.py:136,0,-
+experiments/subdivision/transfer.py,not named,follow,experiments/subdivision/meter.py:120 experiments/subdivision/meter.py:136,0,-
+experiments/sudden_move.py,S01+S19A,wearer,line 204 line 92,1,wearer
+experiments/sudden_move_check.py,S01+S19A,wearer,line 368 line 64,0,wearer
+experiments/suffix-scaling/score.py,S19A,unused,,0,unused
+experiments/surface_pairs.py,S01,wearer,line 53,1,wearer
+experiments/swing.py,S01+S19A,unused,,1,unused
+experiments/swing_check.py,S01,unused,,1,unused
+experiments/switch_contagion.py,S01,follow,line 273 line 71,0,follow
+experiments/switch_contagion_check.py,S01+S19A,group,line 46,0,group
+experiments/switch_flag.py,S01+S19A,follow,line 140 experiments/alternating_voices.py:71,1,follow
+experiments/switch_review.py,S01+S19A,follow,experiments/alternating_voices.py:71 experiments/alternating_voices.py:83,1,follow
+experiments/switch_transfer.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/sync_buildup.py,S01,group,line 180,0,group
+experiments/sync_buildup_review.py,S01,group,experiments/sync_buildup.py:180,0,group
+experiments/tail_voice.py,S01+S19A,follow,line 192 line 221,2,follow
+experiments/tail_voice_check.py,S19A,group,line 90,2,group
+experiments/target_clock.py,S01+S19A,wearer,line 52,0,wearer
+experiments/tempo-agreement-scale/check.py,S01+S19A,follow,line 101 line 125,2,follow
+experiments/tempo-agreement-scale/posthoc_falsify.py,S01+S19A,follow,line 46 line 47,2,follow
+experiments/tempo-agreement-scale/score.py,S01+S19A,follow,line 288 line 384,2,follow
+experiments/tempo-agreement-windows/check.py,S01+S19A,follow,line 115 line 272,2,follow
+experiments/tempo-agreement-windows/score.py,S01+S19A,follow,line 317 line 339,2,follow
+experiments/tempo-before-onset/recount.py,S01,follow,line 105 line 166,0,follow
+experiments/tempo-before-onset/score.py,S01,follow,line 108 line 175,0,follow
+experiments/tempo-drift-convergence/check.py,S01,group,line 34,0,group
+experiments/tempo-drift-convergence/run.py,S01,follow,line 48,0,follow
+experiments/tempo-news/after.py,S01+S19A,follow,experiments/tempo-news/score.py:159 experiments/tempo-news/score.py:72,0,follow
+experiments/tempo-news/check.py,S19A,follow,line 28 line 61,0,follow
+experiments/tempo-news/review.py,S01+S19A,follow,experiments/tempo-news/score.py:159 experiments/tempo-news/score.py:72,0,follow
+experiments/tempo-news/score.py,S01+S19A,follow,line 159 line 72,0,follow
+experiments/tempo-roles/check.py,S19A,follow,line 36,1,follow
+experiments/tempo-roles/diagnostics.py,S19A,wearer,line 31 line 32,1,wearer
+experiments/tempo-roles/run.py,S19A,group,line 45,1,group
+experiments/tempo_controls.py,S01,follow,line 168 line 282,1,follow
+experiments/tempo_following.py,S01+S19A,follow,line 274 line 72,2,follow
+experiments/tempo_following_check.py,S01+S19A,group,line 42,1,group
+experiments/tempo_forecast.py,S01,group,line 105,2,group
+experiments/tempo_loop.py,S01,follow,line 56 line 71,1,wearer
+experiments/tempo_midpoint.py,S19A,wearer,line 71 line 72,0,wearer
+experiments/tempo_midpoint_check.py,S19A,group,line 49 line 50,0,group
+experiments/tempo_overlap.py,S01+S19A,follow,experiments/recipient_pace.py:238 experiments/recipient_pace.py:385,0,follow
+experiments/tempo_shape.py,S01,group,experiments/tempo_forecast.py:105,0,group
+experiments/tempo_sign_bridge.py,S01,unused,,0,unused
+experiments/tempo_sign_bridge_check.py,S01,follow,line 30,0,follow
+experiments/tempo_tag_sensitivity.py,S01,group,experiments/tempo_forecast.py:105,0,group
+experiments/tempo_tag_verify.py,S01,group,line 32 line 67,0,group
+experiments/tempo_turn.py,S19A,follow,line 117 line 148,0,follow
+experiments/tempo_verify.py,S01,group,line 106,0,group
+experiments/tempo_view_agreement.py,S01,follow,line 160 line 168,2,group
+experiments/tempo_window.py,S01+S19A,follow,line 129 line 134,0,follow
+experiments/tempo_window_check.py,S19A,group,line 31,0,group
+experiments/tempoalias.py,S19A,follow,line 67,1,follow
+experiments/tempoalias_check.py,S19A,unused,,1,unused
+experiments/test_alternating_voices.py,S01+S19A,follow,experiments/alternating_voices.py:71 experiments/alternating_voices.py:83,1,follow
+experiments/test_axis_memory.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_count_order.py,S01+S19A,wearer,experiments/count_order.py:101,0,wearer
+experiments/test_count_order_release.py,S01+S19A,wearer,experiments/count_order.py:101 experiments/count_order_release.py:49,0,wearer
+experiments/test_dialogue_unit.py,S01+S19A,follow,experiments/dialogue_unit.py:138 experiments/dialogue_unit.py:146,0,follow
+experiments/test_inputs.py,S01+S19A,follow,experiments/endings_followup.py:31 experiments/endings_followup.py:37,1,follow
+experiments/test_interference.py,S01+S19A,follow,experiments/interference.py:134 experiments/interference.py:322,1,follow
+experiments/test_interference_audit.py,S01+S19A,follow,experiments/interference.py:134 experiments/interference.py:322,1,follow
+experiments/test_join_advance.py,S19A,follow,experiments/join_pulse.py:135,0,follow
+experiments/test_join_order.py,not named,follow,experiments/join_order.py:112,1,-
+experiments/test_matched_settling.py,S19A,wearer,experiments/recount_quiet.py:48 experiments/recount_quiet.py:50,0,wearer
+experiments/test_obs403.py,S01+S19A,group,experiments/obs403.py:148 experiments/obs403.py:88,0,group
+experiments/test_other_count.py,S01+S19A,follow,experiments/other_count.py:128,0,follow
+experiments/test_other_shape.py,S01+S19A,follow,experiments/other_count.py:128 experiments/other_shape.py:37,0,follow
+experiments/test_overdue_beat.py,S01+S19A,follow,experiments/overdue_beat.py:127 experiments/overdue_beat.py:164,0,follow
+experiments/test_paired_bank.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_paired_bearing.py,S19A,group,experiments/paired_swing.py:57,1,group
+experiments/test_paired_coincidence.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_paired_evenness.py,S19A,group,experiments/paired_swing.py:57,1,group
+experiments/test_paired_path.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_paired_pitch_rhythm.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_paired_plane.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_paired_posture.py,S19A,group,experiments/paired_swing.py:57,1,group
+experiments/test_paired_quiet.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_paired_reversal.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_paired_smooth.py,S19A,group,experiments/paired_swing.py:57,1,group
+experiments/test_paired_span.py,S01+S19A,follow,experiments/paired_span.py:133,0,follow
+experiments/test_paired_speed_change.py,S19A,group,experiments/paired_swing.py:57,0,group
+experiments/test_partner_bits.py,S01+S19A,follow,experiments/partner_bits.py:133,0,follow
+experiments/test_partner_bits_release.py,S01+S19A,follow,experiments/partner_bits.py:133,0,follow
+experiments/test_partner_gap.py,S01,follow,experiments/partner_gap.py:100 experiments/partner_gap.py:65,0,follow
+experiments/test_partner_shape.py,S01,follow,experiments/partner_shape.py:110 experiments/partner_shape.py:193,0,follow
+experiments/test_partner_shape_release.py,S01+S19A,follow,experiments/partner_shape.py:110 experiments/partner_shape.py:193,0,follow
+experiments/test_pause_across_tags.py,S19A,follow,experiments/pause_across_tags.py:106,1,unused
+experiments/test_pause_floor.py,S19A,follow,experiments/pause_floor.py:118 experiments/pause_floor.py:123,1,follow
+experiments/test_pause_phase.py,S19A,follow,experiments/pause_floor.py:118 experiments/pause_floor.py:123,0,follow
+experiments/test_pulse_repeat.py,S01+S19A,follow,experiments/pulse_repeat.py:142 experiments/pulse_repeat.py:178,0,follow
+experiments/test_reciprocity.py,S01+S19A,follow,experiments/reciprocity.py:108 experiments/reciprocity.py:171,1,follow
+experiments/test_release_check.py,S01+S19A,wearer,experiments/overlap_repeat.py:84,2,wearer
+experiments/test_repeat_bounds.py,S01+S19A,wearer,experiments/overlap_repeat.py:84,2,wearer
+experiments/test_rhythm_exchange.py,S01+S19A,follow,experiments/reciprocity.py:108 experiments/reciprocity.py:171,1,follow
+experiments/test_role_recovery.py,S19A,follow,experiments/role_recovery.py:105 experiments/role_recovery.py:128,1,follow
+experiments/test_role_recovery_views.py,S19A,follow,experiments/role_recovery.py:105 experiments/role_recovery.py:128,1,follow
+experiments/third-shape/assess.py,S01+S19A,follow,experiments/third_click.py:194 experiments/third_click.py:89,0,follow
+experiments/third-shape/inputs.py,S01+S19A,follow,experiments/third_click.py:194 experiments/third_click.py:89,0,follow
+experiments/third-shape/stress.py,S01+S19A,follow,experiments/third_click.py:194 experiments/third_click.py:89,0,follow
+experiments/third_click.py,S01,follow,line 194 line 89,0,follow
+experiments/third_click_transfer.py,S01+S19A,follow,line 148 line 182,2,follow
+experiments/third_contour.py,S01+S19A,follow,line 69 line 84,1,follow
+experiments/third_contour_bounds.py,S01+S19A,follow,experiments/third_contour.py:69 experiments/third_contour.py:84,1,follow
+experiments/third_contour_grid.py,S19A,follow,line 23 line 25,1,follow
+experiments/third_gap.py,S19A,wearer,line 46,0,wearer
+experiments/third_pull.py,S01,follow,line 35,0,unused
+experiments/thirdvoice.py,S01,follow,line 107 line 111,0,follow
+experiments/thirdvoice_component_audit.py,S01,follow,experiments/thirdvoice.py:107 experiments/thirdvoice.py:111,0,follow
+experiments/thirdvoice_component_check.py,S01,group,line 35 line 42,0,group
+experiments/thirty/a1.py,not named,unused,,0,-
+experiments/thirty/a2.py,not named,unused,,0,-
+experiments/thirty/a3.py,not named,unused,,0,-
+experiments/thirty/a4.py,not named,unused,,0,-
+experiments/thirty/a5.py,not named,unused,,0,-
+experiments/thirty/a6.py,not named,unused,,0,-
+experiments/thirty/b1.py,S19A,unused,,0,unused
+experiments/thirty/b2.py,S19A,unused,,0,unused
+experiments/thirty/b3.py,S19A,unused,,0,unused
+experiments/thirty/b4.py,not named,unused,,0,-
+experiments/thirty/b5.py,not named,unused,,0,-
+experiments/thirty/b6.py,not named,unused,,0,-
+experiments/thirty/c1.py,S19A,unused,,0,unused
+experiments/thirty/c2.py,S19A,unused,,0,unused
+experiments/thirty/c3.py,S19A,unused,,0,unused
+experiments/thirty/c4.py,not named,unused,,0,-
+experiments/thirty/c4_bottom.py,not named,unused,,0,-
+experiments/thirty/c5.py,not named,unused,,0,-
+experiments/thirty/c6.py,not named,unused,,0,-
+experiments/thirty/common.py,not named,unused,,0,-
+experiments/thirty/d1.py,not named,unused,,0,-
+experiments/thirty/d2.py,not named,unused,,0,-
+experiments/thirty/d3.py,not named,unused,,0,-
+experiments/thirty/d4.py,not named,unused,,0,-
+experiments/thirty/d5.py,not named,unused,,0,-
+experiments/thirty/d6.py,not named,unused,,0,-
+experiments/thirty/e1.py,not named,unused,,0,-
+experiments/thirty/e2.py,not named,unused,,0,-
+experiments/thirty/e3.py,not named,unused,,0,-
+experiments/thirty/e4.py,not named,unused,,0,-
+experiments/thirty/e5.py,not named,unused,,0,-
+experiments/thirty/e6.py,not named,unused,,0,-
+experiments/thirty/test_common.py,not named,unused,,0,-
+experiments/three-cadence/check.py,not named,group,line 28,0,-
+experiments/three-cadence/queue-check.py,not named,group,line 26,0,-
+experiments/three-order/coordination.py,S01+S19A,follow,line 231 line 232,1,group
+experiments/three-order/coordination_check.py,S01+S19A,follow,experiments/three-order/coordination.py:231 experiments/three-order/coordination.py:232,1,group
+experiments/three-order/missing_voices.py,S01+S19A,follow,line 103 line 51,1,follow
+experiments/three-order/missing_voices_check.py,S19A,follow,line 47,1,follow
+experiments/three-order/review_check.py,S01+S19A,follow,line 63 line 97,1,follow
+experiments/three_click_acceleration.py,S01,wearer,line 100 line 101,0,wearer
+experiments/three_click_pitch.py,S01+S19A,follow,line 234,1,follow
+experiments/threshold_transfer.py,S19A,wearer,line 51 line 52,1,wearer
+experiments/threshold_transfer_check.py,S19A,group,line 28 line 29,1,group
+experiments/tilt-mismatch/check.py,S19A,wearer,line 45,0,wearer
+experiments/tilt_side.py,S19A,wearer,experiments/tilt_side_windows.py:53 experiments/tilt_side_windows.py:54,0,wearer
+experiments/tilt_side_check.py,S19A,wearer,experiments/tilt_side_windows.py:53 experiments/tilt_side_windows.py:54,0,wearer
+experiments/tilt_side_windows.py,S19A,wearer,line 53 line 54,0,wearer
+experiments/timely.py,S19A,wearer,experiments/third_gap.py:46,1,wearer
+experiments/timing_links.py,not named,wearer,line 97,0,-
+experiments/timing_risk.py,S01,follow,line 53 experiments/third_click.py:194,0,follow
+experiments/towards-buzz/after.py,not named,group,line 53,0,-
+experiments/towards-buzz/heard.py,not named,unused,,0,-
+experiments/track_clock.py,S19A,unused,,1,unused
+experiments/track_credit.py,S19A,unused,,1,unused
+experiments/track_input.py,S19A,unused,,1,unused
+experiments/track_refit.py,S19A,unused,,1,unused
+experiments/track_roles.py,S19A,unused,,1,unused
+experiments/transfer_check.py,S19A,follow,line 101 line 108,1,follow
+experiments/translator/replay.py,S01+S19A,wearer,line 247,3,-
+experiments/trio_check.py,S01+S19A,follow,line 62 line 74,0,unused
+experiments/trio_links.py,S01,unused,,0,unused
+experiments/trio_replies.py,S01+S19A,follow,line 119 line 146,0,follow
+experiments/turn-continuity/check.py,S19A,wearer,line 55,1,wearer
+experiments/turn-excess/check.py,S19A,group,line 35,0,group
+experiments/turn-reversal-placebo/check.py,S19A,group,line 59,0,group
+experiments/turn-reversal-placebo/score.py,S19A,wearer,experiments/turn_reversal.py:57 experiments/turn_reversal.py:58,0,wearer
+experiments/turn_displacement.py,S19A,wearer,line 71 line 72,0,wearer
+experiments/turn_displacement_check.py,S19A,group,line 49 line 50,0,group
+experiments/turn_length.py,S01,follow,line 103 line 134,0,follow
+experiments/turn_length_check.py,S01+S19A,wearer,experiments/paired-turn-cue/turn.py:62,0,wearer
+experiments/turn_length_labels.py,S01+S19A,follow,line 112 line 93,0,follow
+experiments/turn_memory.py,S01+S19A,follow,line 114 line 121,0,wearer
+experiments/turn_reversal.py,S19A,wearer,line 57 line 58,0,wearer
+experiments/turn_screen.py,S19A,wearer,line 24 line 26,1,unused
+experiments/turn_screen_check.py,S19A,wearer,line 35 line 37,1,unused
+experiments/turn_sign.py,S01+S19A,wearer,line 208 line 209,0,wearer
+experiments/turn_sources.py,S01+S19A,follow,experiments/cumulative_turn.py:111 experiments/cumulative_turn.py:367,0,follow
+experiments/turn_speed.py,S01,follow,line 136,0,follow
+experiments/turn_speed_check.py,S01,follow,line 74 experiments/turn_speed.py:136,0,follow
+experiments/turn_timing.py,S01,follow,experiments/bend.py:80,0,follow
+experiments/turn_timing_check.py,S01,wearer,line 45,0,wearer
+experiments/turn_window.py,S19A,wearer,line 52 line 53,1,wearer
+experiments/turn_window_check.py,S19A,wearer,line 23,0,wearer
+experiments/turns_boundaries.py,S01+S19A,follow,line 101 line 112,1,follow
+experiments/turns_boundaries_check.py,S01+S19A,follow,line 22,1,follow
+experiments/turns_long.py,S01+S19A,follow,experiments/turns_motion.py:130 experiments/turns_motion.py:131,1,follow
+experiments/turns_long_check.py,S01+S19A,group,experiments/turns_motion_check.py:93,1,group
+experiments/turns_motion.py,S19A,follow,line 130 line 131,0,follow
+experiments/turns_motion_check.py,not named,group,line 93,0,-
+experiments/turns_onset.py,S19A,follow,line 119 experiments/turns_motion.py:130,1,follow
+experiments/turns_onset_check.py,S19A,follow,line 45,1,group
+experiments/turns_rhythm.py,S19A,follow,line 149 line 62,1,follow
+experiments/turns_rhythm_check.py,S19A,follow,line 37 line 48,1,group
+experiments/twin_start.py,S19A,wearer,line 51,1,wearer
+experiments/twin_start_check.py,S19A,wearer,line 25,1,wearer
+experiments/two-animals-tempo/check.py,S19A,unused,,1,unused
+experiments/two-animals-tempo/posthoc.py,S01+S19A,follow,experiments/two-animals-tempo/score.py:143 experiments/two-animals-tempo/score.py:189,1,group
+experiments/two-animals-tempo/scale.py,S01+S19A,follow,experiments/two-animals-tempo/score.py:143 experiments/two-animals-tempo/score.py:189,1,group
+experiments/two-animals-tempo/scale_check.py,S19A,unused,,1,unused
+experiments/two-animals-tempo/score.py,S01+S19A,follow,line 143 line 189,1,group
+experiments/two-before/audit.py,S19A,follow,line 255,0,group
+experiments/two-before/check.py,S19A,group,line 79,0,unused
+experiments/two-before/surface.py,S19A,follow,experiments/two-before/audit.py:255,0,group
+experiments/two_listeners.py,S19A,wearer,line 65 line 77,2,wearer
+experiments/two_listeners_check.py,S01+S19A,wearer,line 84,1,wearer
+experiments/two_opening_changes.py,S19A,wearer,line 40 line 41,0,wearer
+experiments/two_tag_audio.py,S01,follow,experiments/sensor_shape.py:95 experiments/two_tag_order.py:254,4,follow
+experiments/two_tag_order.py,S01,follow,line 254,2,follow
+experiments/two_tag_pause.py,S19A,wearer,line 45,2,wearer
+experiments/two_tag_pause_check.py,S19A,wearer,line 37,1,wearer
+experiments/two_view_pulses.py,S01+S19A,follow,experiments/alternating_voices.py:71 experiments/alternating_voices.py:83,0,follow
+experiments/type_switch.py,S01,follow,line 128 line 156,0,wearer
+experiments/typical-pace/check.py,S01,follow,line 39,1,follow
+experiments/typical-pace/run.py,S19A,wearer,line 133,1,wearer
+experiments/uneven-return/check.py,S01,group,line 28,1,group
+experiments/uneven-return/extra.py,S01,follow,line 39 line 49,1,follow
+experiments/uneven-return/run.py,S01,group,line 56,1,group
+experiments/unfamiliar_blocks.py,S01+S19A,wearer,experiments/recipient_pace.py:87 experiments/unfamiliar_turns.py:66,0,wearer
+experiments/unfamiliar_tags.py,S19A,wearer,line 45,0,wearer
+experiments/unfamiliar_turns.py,S01+S19A,wearer,line 66 experiments/recipient_pace.py:87,0,wearer
+experiments/variety_next.py,S01+S19A,follow,line 191 line 330,1,follow
+experiments/variety_sex.py,S01+S19A,wearer,line 556 line 568,0,wearer
+experiments/variety_sex_check.py,S01,wearer,line 216 line 218,0,wearer
+experiments/vertical-persistence/crossing.py,S01+S19A,wearer,experiments/vertical-persistence/landmarks.py:76,0,wearer
+experiments/vertical-persistence/landmarks.py,S01+S19A,wearer,line 76,0,wearer
+experiments/vertical-persistence/reverse.py,S01+S19A,wearer,experiments/vertical-persistence/landmarks.py:76,0,wearer
+experiments/vertical-persistence/review.py,S01+S19A,wearer,line 20 experiments/vertical-persistence/landmarks.py:76,0,wearer
+experiments/vertical-persistence/score.py,S01+S19A,wearer,experiments/vertical-persistence/landmarks.py:76,0,wearer
+experiments/vertical_pace.py,S01+S19A,wearer,line 142 line 143,0,wearer
+experiments/vertical_path.py,S01+S19A,wearer,experiments/pair_range.py:58,1,wearer
+experiments/veto.py,S01,follow,line 37,0,unused
+experiments/veto_check.py,S01,follow,line 13 experiments/risk-availability/quick.py:158,0,follow
+experiments/voice-id/calibrate.py,not named,follow,experiments/voice-id/voice.py:171 experiments/voice-id/voice.py:224,0,-
+experiments/voice-id/check.py,not named,follow,line 119 experiments/voice-id/voice.py:171,0,-
+experiments/voice-id/may.py,not named,follow,experiments/voice-id/voice.py:171 experiments/voice-id/voice.py:224,0,-
+experiments/voice-id/shortcut.py,not named,follow,experiments/voice-id/voice.py:171 experiments/voice-id/voice.py:224,0,-
+experiments/voice-id/test_calibrate.py,not named,follow,experiments/voice-id/voice.py:171 experiments/voice-id/voice.py:224,0,-
+experiments/voice-id/test_check.py,S19A,follow,experiments/voice-id/check.py:119 experiments/voice-id/voice.py:171,0,follow
+experiments/voice-id/test_may.py,not named,follow,experiments/voice-id/voice.py:171 experiments/voice-id/voice.py:224,0,-
+experiments/voice-id/test_shortcut.py,not named,follow,experiments/voice-id/voice.py:171 experiments/voice-id/voice.py:224,0,-
+experiments/voice-id/test_voice.py,not named,follow,experiments/voice-id/voice.py:171 experiments/voice-id/voice.py:224,0,-
+experiments/voice-id/voice.py,not named,follow,line 171 line 224,0,-
+experiments/voice_context.py,S19A,follow,line 70 experiments/partner_switch.py:144,0,follow
+experiments/voice_dependence.py,S01,group,line 301,1,group
+experiments/voice_dependence_posthoc.py,S01,group,experiments/voice_dependence.py:301,1,group
+experiments/voice_dependence_review.py,S01,group,experiments/voice_dependence.py:301,1,group
+experiments/voice_quorum.py,S01+S19A,group,experiments/ipi_roles.py:134,0,group
+experiments/voice_reply.py,S19A,follow,line 617,0,follow
+experiments/voice_stability.py,S01+S19A,follow,line 42 experiments/masked.py:185,0,follow
+experiments/vowel-pairs/check.py,S19A,wearer,experiments/spectral_entry.py:74,1,wearer
+experiments/vowel-pairs/limits.py,S19A,wearer,experiments/spectral_entry.py:74,0,wearer
+experiments/vowel-pairs/neighbors.py,S19A,wearer,experiments/spectral_entry.py:74,0,wearer
+experiments/vowel-pairs/prefix.py,S19A,wearer,experiments/spectral_entry.py:74,0,wearer
+experiments/vowel-pairs/run.py,S19A,wearer,experiments/spectral_entry.py:74,1,wearer
+experiments/vowel-pairs/transfer.py,S19A,wearer,experiments/spectral_entry.py:74,0,wearer
+experiments/vowel-shake/check.py,S19A,wearer,experiments/vowel-shake/run.py:80,0,wearer
+experiments/vowel-shake/run.py,S19A,wearer,line 80,0,wearer
+experiments/vowel.py,S19A,wearer,line 93,0,wearer
+experiments/vowel_move.py,S19A,wearer,line 86 line 90,5,wearer
+experiments/vowel_move_check.py,S19A,wearer,line 20 line 21,0,wearer
+experiments/w01_listener_start.py,S01,follow,line 201,0,follow
+experiments/w01_listener_start_check.py,S01,group,line 53,0,group
+experiments/w01_overlap.py,S01+S19A,follow,line 57,1,follow
+experiments/w01_preconfirmation.py,S01,follow,line 113 line 194,0,follow
+experiments/w01_preconfirmation_check.py,S01,group,line 34,0,group
+experiments/w02-steward/convert_public.py,S01+S19A,wearer,line 86,0,wearer
+experiments/w02-steward/self_test.py,S01+S19A,wearer,line 330 experiments/dive.py:64,0,wearer
+experiments/w02_companions.py,S01,wearer,line 207 line 216,2,wearer
+experiments/w02_cycle_memory.py,S01,wearer,line 123,0,wearer
+experiments/w02_cycle_memory_check.py,S01,wearer,line 120,0,wearer
+experiments/w02_later.py,S01+S19A,wearer,line 143 line 146,1,wearer
+experiments/w02_later_check.py,not named,wearer,line 111 line 148,1,-
+experiments/w02_later_posthoc.py,S01+S19A,wearer,experiments/dive.py:64 experiments/w02_later.py:143,1,wearer
+experiments/w02_later_review2.py,S01+S19A,follow,line 163 line 193,1,group
+experiments/w02_measurement.py,S01+S19A,wearer,experiments/dive.py:64 experiments/paired_descent.py:60,5,wearer
+experiments/w02_overlap.py,S01+S19A,follow,line 170 line 184,5,follow
+experiments/w02_right_edge.py,S01+S19A,wearer,line 118 line 96,5,wearer
+experiments/w02_right_edge_check.py,S01+S19A,wearer,line 40 experiments/dive.py:64,5,wearer
+experiments/w03-history-audit/score.py,S01,follow,line 117 line 229,1,follow
+experiments/w03-part1-funnels.py,not named,follow,line 131 line 240,3,-
+experiments/w03-part2-geography.py,not named,follow,line 191 line 197,2,-
+experiments/w03-part5-date-split.py,S01,follow,line 87,3,follow
+experiments/w03_delayed_pick.py,S01,follow,line 27,1,follow
+experiments/w03_dialogue_control.py,S01,follow,line 58 line 60,1,follow
+experiments/w03_onset_grid.py,not named,group,line 22,1,-
+experiments/w03_onset_grid_check.py,not named,group,line 16,1,-
+experiments/w03_shared_marks.py,S01+S19A,group,line 44,1,group
+experiments/w03_shared_marks_check.py,S01+S19A,group,experiments/w03_shared_marks.py:44,1,group
+experiments/w03_short_gap.py,S01,group,line 34,1,group
+experiments/w03_voices.py,S01+S19A,unused,,2,unused
+experiments/w04_fifth_click_check.py,not named,follow,line 74,1,-
+experiments/w04_recent_lengths.py,S01,follow,line 100,1,follow
+experiments/w04_recent_lengths_check.py,S01,group,line 33,1,group
+experiments/w04_recent_lengths_posthoc.py,S01,follow,experiments/w04_recent_lengths.py:100,1,follow
+experiments/w04_tail_opening.py,S01,group,line 120,1,group
+experiments/w04_tail_opening_check.py,not named,follow,line 45,1,-
+experiments/w04_tail_repeat.py,S01,follow,line 113 line 30,1,unused
+experiments/w04_tail_repeat_check.py,not named,group,line 29,1,-
+experiments/w04_tail_transfer.py,S01,follow,line 101,1,follow
+experiments/w04_tail_transfer_check.py,not named,follow,line 50,1,-
+experiments/wait-count-power/check_power.py,S01+S19A,follow,experiments/wait-count/check.py:86 experiments/wait-count/check.py:89,1,wearer
+experiments/wait-count-power/power.py,S01+S19A,follow,experiments/wait-count/score.py:111 experiments/wait-count/score.py:113,1,follow
+experiments/wait-count/check.py,S01+S19A,follow,line 86 line 89,0,wearer
+experiments/wait-count/diagnose.py,S01+S19A,follow,experiments/wait-count/score.py:111 experiments/wait-count/score.py:113,0,follow
+experiments/wait-count/score.py,S01+S19A,follow,line 111 line 113,0,follow
+experiments/wait-count/test_score.py,S01+S19A,follow,experiments/wait-count/score.py:111 experiments/wait-count/score.py:113,0,follow
+experiments/warning_clock.py,S19A,wearer,experiments/warning_expiry.py:57,1,wearer
+experiments/warning_expiry.py,S19A,wearer,line 57,1,wearer
+experiments/warning_recount.py,S19A,wearer,line 45 line 64,1,wearer
+experiments/warning_tests.py,S19A,wearer,experiments/warning_expiry.py:57 experiments/warning_recount.py:45,1,wearer
+experiments/wearer-pace-persistence.py,S19A,follow,line 108 line 146,1,unused
+experiments/wearer_physics.py,S19A,group,line 1095,0,group
+experiments/wearer_physics_check.py,not named,group,line 140,0,-
+experiments/wearer_physics_stereo_diag.py,not named,group,line 96,0,-
+experiments/wearer_transfer.py,S01+S19A,wearer,experiments/wearer_transfer_windows.py:54 experiments/wearer_transfer_windows.py:55,0,wearer
+experiments/wearer_transfer_check.py,S01+S19A,wearer,experiments/wearer_transfer_windows.py:54 experiments/wearer_transfer_windows.py:55,0,wearer
+experiments/wearer_transfer_windows.py,S01+S19A,wearer,line 54 line 55,0,wearer
+experiments/whalers_checks.py,not named,unused,,1,-
+experiments/whalers_limits.py,not named,unused,,1,-
+experiments/when_known.py,S01+S19A,wearer,line 64,1,wearer
+experiments/when_known_review.py,S01+S19A,wearer,experiments/when_known.py:64,1,wearer
+experiments/who-is-missing/audit.py,S01+S19A,wearer,experiments/who-is-missing/grid.py:39,0,wearer
+experiments/who-is-missing/grid.py,S01+S19A,wearer,line 39,0,wearer
+experiments/who-is-missing/review.py,S01+S19A,wearer,experiments/who-is-missing/grid.py:39,0,wearer
+experiments/who-is-missing/score.py,S01+S19A,wearer,experiments/who-is-missing/grid.py:39,0,wearer
+experiments/who-is-missing/stress.py,S01+S19A,wearer,experiments/who-is-missing/grid.py:39,0,wearer
+experiments/who-is-missing/verify.py,S01,wearer,line 124,0,wearer
+experiments/who-next/choose.py,not named,follow,line 142 line 153,0,-
+experiments/who-next/rotate.py,not named,follow,experiments/who-next/choose.py:142 experiments/who-next/choose.py:153,0,-
+experiments/who-next/streak.py,not named,follow,experiments/who-next/choose.py:142 experiments/who-next/choose.py:153,0,-
+experiments/who-next/test_choose.py,not named,follow,experiments/who-next/choose.py:142 experiments/who-next/choose.py:153,0,-
+experiments/who-next/test_rotate.py,not named,follow,experiments/who-next/choose.py:142 experiments/who-next/choose.py:153,0,-
+experiments/who-next/test_streak.py,not named,follow,experiments/who-next/choose.py:142 experiments/who-next/choose.py:153,0,-
+experiments/who-next/test_verify.py,not named,follow,experiments/who-next/choose.py:142 experiments/who-next/choose.py:153,0,-
+experiments/who-next/verify.py,not named,follow,line 246 line 275,0,-
+experiments/whole-turns/challenge.py,not named,group,experiments/whole-turns/turns.py:233,0,-
+experiments/whole-turns/test_challenge.py,not named,group,experiments/whole-turns/turns.py:233,0,-
+experiments/whole-turns/test_turns.py,not named,group,experiments/whole-turns/turns.py:233,0,-
+experiments/whole-turns/test_verify.py,not named,group,experiments/whole-turns/turns.py:233 experiments/whole-turns/verify.py:233,0,-
+experiments/whole-turns/turns.py,not named,group,line 233,0,-
+experiments/whole-turns/verify.py,not named,group,line 233 experiments/whole-turns/turns.py:233,0,-
+experiments/width-library.py,S19A,follow,line 53,1,follow
+experiments/width-library_check.py,S19A,wearer,line 42,1,wearer
+experiments/width_library_repair.py,S19A,follow,experiments/width-library.py:53,1,follow
+experiments/width_library_repair_check.py,S19A,follow,line 68,1,follow
+experiments/width_library_transfer.py,S19A,follow,experiments/width-library.py:53,1,follow
+experiments/within_gap_phase.py,S01+S19A,follow,line 162,0,follow
+experiments/within_rhythm.py,S01+S19A,wearer,line 179,1,wearer
+experiments/witness_recount.py,S01,follow,line 36 line 52,0,follow
+experiments/yield_turn.py,S01+S19A,follow,line 133 line 166,1,follow
+experiments/yield_turn_check.py,S01,group,line 50,1,group
+experiments/young_check.py,not named,wearer,line 147 line 154,0,-
+experiments/young_clock.py,S01+S19A,unused,,0,unused
+experiments/young_depth.py,S01+S19A,follow,line 289,0,follow
+experiments/young_tilt.py,not named,follow,line 108,1,-
+experiments/young_tilt_check.py,not named,follow,line 187,1,-
+tools/check_corpus_hygiene.py,S01+S19A,wearer,line 277,0,wearer
+tools/check_replays.py,S01+S19A,wearer,experiments/dive.py:64 experiments/paired_opening.py:106,0,wearer
+tools/run_checks.py,S01+S19A,follow,experiments/endings_followup.py:31 experiments/endings_followup.py:37,0,follow
+tools/test_corpus_hygiene.py,S01+S19A,wearer,tools/check_corpus_hygiene.py:277,0,wearer
+tools/test_cutoff_check.py,S19A,follow,experiments/join_cycle.py:92,0,follow
+tools/test_replays.py,S01+S19A,wearer,experiments/dive.py:64 experiments/paired_opening.py:106,0,wearer
+tools/test_run_checks.py,S01+S19A,follow,experiments/endings_followup.py:31 experiments/endings_followup.py:37,0,follow

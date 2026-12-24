@@ -1,0 +1,69 @@
+== planned counts, 1994/95 and 2015/16 left out
+sperm   strandings   340 pairs of beaches   4643 near   19 chance   15.3 p 0.1704 reference    58 c 0.258 R 1.29 extra +0.012
+baleen  strandings  1118 pairs of beaches  31261 near  110 chance  100.7 p 0.1479 reference   440 c 0.212 R 1.19 extra +0.015
+beaked  strandings   566 pairs of beaches   5394 near   49 chance   29.5 p 0.0020 reference    95 c 0.191 R 2.71 extra +0.055
+pilot   strandings  1222 pairs of beaches 130067 near  360 chance  305.1 p 0.0010 reference  1256 c 0.227 R 1.26 extra +0.061
+  90% interval R sperm           +0.816 to +1.869
+  90% interval R ratio           +0.705 to +1.581
+  90% interval extra sperm       -0.009 to +0.034
+  90% interval extra baleen      +0.000 to +0.029
+  90% interval extra difference  -0.026 to +0.020
+  north-west Europe: strandings 187 near 16 reference 45 R 1.49
+  Mediterranean and USA: strandings 153 near 3 reference 13 R 0.84
+  both known winters put back: strandings 360 near 20 chance 16.3 p 0.1840 extra +0.010
+  sperm whale strandings of winter 1994/1995: 13 near pairs 1
+  sperm whale strandings of winter 2015/2016: 7 near pairs 0
+
+== after the score: the near pairs of sperm whales one by one (review point 4 of @DenisSergeevitch)
+   1 d   56 km | nmnh 1981-04-15 40.6,-74.0 sex=Male n=1 records=1 | nmnh 1981-04-16 40.6,-73.3 sex=Male n=1 records=1
+   6 d  197 km | nmnh 1986-07-27 33.9,-78.0 sex=Female n=1 records=1 | nmnh 1986-08-02 34.9,-76.2 sex=Female n=1 records=1
+   1 d  238 km | uk 1988-02-26 59.3,-2.6 sex=- n=1 records=1 | uk 1988-02-27 58.4,-6.4 sex=- n=1 records=1
+   1 d  265 km | uk 1988-03-24 55.2,-4.9 sex=- n=1 records=1 | uk 1988-03-25 57.1,-7.4 sex=- n=1 records=1
+   5 d   67 km | uk 1989-07-27 60.8,-0.8 sex=- n=1 records=1 | uk 1989-08-01 60.3,-1.5 sex=- n=1 records=1
+   6 d  216 km | uk 1989-07-27 60.8,-0.8 sex=- n=1 records=1 | uk 1989-08-02 59.2,-3.0 sex=- n=1 records=1
+   1 d  149 km | uk 1989-08-01 60.3,-1.5 sex=- n=1 records=1 | uk 1989-08-02 59.2,-3.0 sex=- n=1 records=1
+   8 d  227 km | uk 1990-07-13 58.2,-7.0 sex=- n=1 records=1 | uk 1990-07-21 59.0,-3.4 sex=- n=1 records=1
+   3 d   51 km | uk 1993-11-21 56.8,-5.7 sex=- n=1 records=1 | uk 1993-11-24 57.3,-6.1 sex=- n=1 records=1
+   4 d   67 km | nmnh 1996-09-16 35.2,-75.7 sex=Female n=1 records=1 | nmnh 1996-09-20 35.8,-75.5 sex=Female n=1 records=1
+  10 d  245 km | uk 1997-03-28 58.4,-6.6 sex=- n=1 records=1 | uk 1997-04-07 59.2,-2.6 sex=- n=1 records=1
+   1 d  172 km | nl 1997-11-27 52.2,4.4 sex=Male n=1 records=1 | nl 1997-11-28 53.5,5.8 sex=Male n=1 records=4
+   6 d  291 km | nl 1997-11-27 52.2,4.4 sex=Male n=1 records=1 | uk 1997-12-03 53.1,0.4 sex=- n=1 records=1
+   0 d   54 km | uk 1997-12-03 53.1,0.4 sex=- n=1 records=1 | uk 1997-12-03 53.6,0.1 sex=- n=1 records=2
+   4 d  119 km | uk 1998-03-16 56.5,-6.3 sex=- n=1 records=1 | uk 1998-03-20 57.4,-7.4 sex=- n=1 records=1
+   6 d  126 km | uk 1998-08-20 58.7,-3.1 sex=- n=1 records=1 | uk 1998-08-26 57.7,-2.1 sex=- n=1 records=1
+   7 d  231 km | fr 2003-03-27 51.0,2.0 sex=- n=- records=1 | uk 2003-04-03 53.0,0.9 sex=- n=1 records=1
+   2 d   76 km | uk 2006-02-04 53.6,0.1 sex=- n=1 records=1 | uk 2006-02-06 52.9,0.2 sex=- n=1 records=2
+   5 d  239 km | uk 2006-12-10 57.7,-3.5 sex=- n=1 records=1 | uk 2006-12-15 57.6,-7.5 sex=- n=1 records=1
+  strandings in a near pair: 33
+
+== after the score: series instead of pairs (review point 1)
+  sperm   near pairs   19, series 15, sizes {4: 1, 3: 1, 2: 13}, further strandings (size minus one) 18
+  baleen  near pairs  110, series 73, sizes {6: 1, 4: 2, 3: 18, 2: 52}, further strandings (size minus one) 99
+  beaked  near pairs   49, series 29, sizes {5: 1, 4: 2, 3: 3, 2: 23}, further strandings (size minus one) 39
+  pilot   near pairs  360, series 176, sizes {11: 1, 9: 1, 7: 3, 6: 7, 5: 2, 4: 9, 3: 43, 2: 110}, further strandings (size minus one) 302
+
+== after the score: dates that look like placeholders
+  sperm   on the 1st 10 and the 15th 17 of 340; 11.2 expected on each; 1 January 0
+  baleen  on the 1st 37 and the 15th 38 of 1118; 36.7 expected on each; 1 January 1
+  beaked  on the 1st 21 and the 15th 17 of 566; 18.6 expected on each; 1 January 2
+  pilot   on the 1st 37 and the 15th 45 of 1222; 40.1 expected on each; 1 January 2
+
+== after the score: other limits for distance and days, sperm and baleen (near, chance, p)
+  50-300 km sperm     19   15.3 0.181
+  50-300 km baleen   110  100.7 0.166
+  30-300 km sperm     21   16.5 0.132
+  30-300 km baleen   122  108.6 0.081
+  50-200 km sperm     11    8.6 0.218
+  50-200 km baleen    68   59.1 0.111
+  50-500 km sperm     36   26.9 0.034
+  50-500 km baleen   163  150.0 0.112
+  100-300 km sperm     13   11.5 0.367
+  100-300 km baleen    87   78.7 0.148
+
+== after the score: ratio to the season level by lag (near = window, reference 61-120 days)
+   0- 5 days sperm near 12 R 2.90 baleen near 57 R 1.26
+   0-10 days sperm near 19 R 2.11 baleen near 110 R 1.23
+  11-20 days sperm near 14 R 1.98 baleen near 101 R 1.14
+  21-30 days sperm near 15 R 2.58 baleen near 98 R 1.15
+   0-30 days sperm near 48 R 2.15 baleen near 309 R 1.17
+  31-60 days sperm near 29 R 1.31 baleen near 241 R 0.97

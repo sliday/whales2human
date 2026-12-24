@@ -1,0 +1,15 @@
+9 0 144 34 median_true median_wrong rank1 outside 0.26407 0.21253 7.0 0
+9 0 288 34 median_true median_wrong rank1 outside 0.27053 0.22662 6.0 9
+9 1 144 44 median_true median_wrong rank1 outside 0.39942 0.3159 4.0 0
+9 1 288 44 median_true median_wrong rank1 outside 0.39942 0.3178 4.0 1
+9 slopes per file, second MAE extrapolated median background [ -1.31355  -0.72698  17.6915  110.      162.5    ]
+11 0 144 34 median_true median_wrong rank1 outside 0.37987 0.28564 7.0 0
+11 0 288 34 median_true median_wrong rank1 outside 0.37987 0.28564 7.0 0
+11 1 144 19 median_true median_wrong rank1 outside 0.39471 0.33704 2.0 0
+11 1 288 19 median_true median_wrong rank1 outside 0.39471 0.33704 2.0 0
+11 slopes per file, second MAE extrapolated median background [-0.63438  0.      84.8739  43.       7.     ]
+15 0 144 33 median_true median_wrong rank1 outside 0.64513 0.31319 28.0 0
+15 0 288 33 median_true median_wrong rank1 outside 0.64513 0.31602 28.0 0
+15 1 144 30 median_true median_wrong rank1 outside 0.75002 0.41663 29.0 0
+15 1 288 30 median_true median_wrong rank1 outside 0.75002 0.41663 29.0 0
+15 slopes per file, second MAE extrapolated median background [ -0.23632  -0.24976  69.35123  56.      126.     ]

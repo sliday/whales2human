@@ -1,0 +1,128 @@
+Plan public at 2026-12-23T20:31:16Z (e548f5ad9), scores after that.
+
+$ recheck.py clall.txt good --plan
+  as merged              35 tags, 29 dates, 379 whole hunts, 21 tags off Norway
+    covers 75% of the usual change after the best hunt: found in 57% of 200
+    covers 50% of the usual change after the best hunt: found in 100% of 200
+  without exposed tags   17 tags, 14 dates, 155 whole hunts, 3 tags off Norway
+    covers 75% of the usual change after the best hunt: found in 26% of 200
+    covers 50% of the usual change after the best hunt: found in 87% of 200
+  without all of Norway  14 tags, 11 dates, 118 whole hunts, 0 tags off Norway
+    covers 75% of the usual change after the best hunt: found in 27% of 200
+    covers 50% of the usual change after the best hunt: found in 70% of 200
+
+$ recheck.py clall.txt memory --plan
+  as merged              43 tags, 421 dives, 15 tags off Norway
+    true likeness of neighbours 0.2: found in 45% of 200
+    true likeness of neighbours 0.3: found in 84% of 200
+  without exposed tags   32 tags, 310 dives, 4 tags off Norway
+    true likeness of neighbours 0.2: found in 36% of 200
+    true likeness of neighbours 0.3: found in 78% of 200
+  without all of Norway  28 tags, 264 dives, 0 tags off Norway
+    true likeness of neighbours 0.2: found in 34% of 200
+    true likeness of neighbours 0.3: found in 71% of 200
+
+$ recheck.py clall.txt strangers --plan
+  as merged              50 tags, 527 hunts, 16 tags off Norway
+  without exposed tags   38 tags, 394 hunts, 4 tags off Norway
+  without all of Norway  34 tags, 342 hunts, 0 tags off Norway
+
+$ recheck.py clall.txt good
+  as merged              35 tags, 29 dates, 379 whole hunts, 21 tags off Norway
+    next hunt    -0.176 over 29 dates, one-sided p 0.9968  -> not shown
+    hunt before  -0.081 over 29 dates, one-sided p 0.8786
+  without exposed tags   17 tags, 14 dates, 155 whole hunts, 3 tags off Norway
+    next hunt    -0.108 over 14 dates, one-sided p 0.8660  -> not shown
+    hunt before  -0.096 over 14 dates, one-sided p 0.8226
+  without all of Norway  14 tags, 11 dates, 118 whole hunts, 0 tags off Norway
+    next hunt    -0.138 over 11 dates, one-sided p 0.8990  -> not shown
+    hunt before  -0.099 over 11 dates, one-sided p 0.7960
+
+$ recheck.py clall.txt memory
+  as merged              43 tags, 421 dives, 15 tags off Norway
+    length  -0.078, random order -0.162, p 0.0524  -> not shown
+    pause   +0.056, random order -0.163, p 0.0002  -> the last dive counts more
+    depth   +0.136, random order -0.164, p 0.0002  -> the last dive counts more
+  without exposed tags   32 tags, 310 dives, 4 tags off Norway
+    length  -0.124, random order -0.160, p 0.2728  -> not shown
+    pause   +0.069, random order -0.161, p 0.0006  -> the last dive counts more
+    depth   +0.224, random order -0.161, p 0.0002  -> the last dive counts more
+  without all of Norway  28 tags, 264 dives, 0 tags off Norway
+    length  -0.141, random order -0.162, p 0.3726  -> not shown
+    pause   +0.112, random order -0.162, p 0.0002  -> the last dive counts more
+    depth   +0.265, random order -0.161, p 0.0002  -> the last dive counts more
+
+$ recheck.py clall.txt strangers 10
+  as merged              50 tags, 527 hunts, 16 tags off Norway
+  without exposed tags   38 tags, 394 hunts, 4 tags off Norway
+                    same minutes      start together     stop after stop          same depth  nearer in one dive
+   scatter          56.7%  35.0%        14.5%   4.3%        11.8%   2.9%         2.5%   0.1%         5.1%   0.9%
+   shuffle           6.7%   1.4%         6.0%   1.4%         6.5%   1.4%         6.0%   0.9%         8.3%   1.8%
+   slide            32.0%  11.2%        14.0%   4.8%        10.2%   2.6%         3.0%   0.2%        11.6%   3.2%
+   short            33.0%  13.6%        15.2%   4.9%        10.3%   3.0%         9.8%   2.1%        16.9%   6.8%
+  without all of Norway  34 tags, 342 hunts, 0 tags off Norway
+
+$ recheck.py clall.txt strangers 180
+  as merged              50 tags, 527 hunts, 16 tags off Norway
+  without exposed tags   38 tags, 394 hunts, 4 tags off Norway
+                    same minutes      start together     stop after stop          same depth  nearer in one dive
+   scatter          12.2%   5.1%         5.1%   0.7%         8.5%   2.3%         3.2%   0.7%         1.6%   0.2%
+   shuffle           8.3%   2.8%         5.2%   1.2%         7.0%   1.5%         5.4%   1.6%         3.8%   0.9%
+   slide             8.8%   2.7%         5.1%   1.3%         7.4%   1.7%         3.7%   0.8%         5.1%   1.4%
+   short            10.2%   3.3%         5.0%   1.4%         8.1%   2.1%         6.2%   1.7%         9.8%   3.6%
+  without all of Norway  34 tags, 342 hunts, 0 tags off Norway
+
+$ without.py --new clall.txt
+alone only without the exposed: sw19_253b
+alone only without the exposed: sw19_259a
+
+$ without.py ../good-hunt/opposite.py clall.txt
+[without.py left out 32 of 32 exposed tags]
+  buzzes per hour, nearness of the next hunt                     -0.108, two-sided p 0.2704, below zero on 10 of 14 dates
+    with depth of the hunt taken out                             -0.163, two-sided p 0.0896, below zero on 10 of 14 dates
+    with depth and length of the hunt taken out                  -0.190, two-sided p 0.0500, below zero on 10 of 12 dates
+    number of buzzes instead of the rate                         -0.120, two-sided p 0.2198, below zero on 9 of 14 dates
+    nearness as a share of the usual distance                    -0.106, two-sided p 0.2794, below zero on 9 of 14 dates
+    plain change of depth, sign reversed                         -0.129, two-sided p 0.1860, below zero on 9 of 14 dates
+    plain change of depth, distance from the median taken out    -0.160, two-sided p 0.0972, below zero on 9 of 14 dates
+  buzzes per hour, going deeper next                             -0.059, two-sided p 0.5554, below zero on 7 of 14 dates
+  buzzes per hour, depth of the same hunt                        +0.153, two-sided p 0.1192, below zero on 4 of 14 dates
+  buzzes per hour, length of the same hunt                       +0.064, two-sided p 0.5018, below zero on 5 of 14 dates
+  buzzes per hour of the next hunt, nearness to it               -0.063, two-sided p 0.5360, below zero on 8 of 14 dates
+
+$ without.py ../good-hunt/recount.py clall.txt
+[without.py left out 32 of 32 exposed tags]
+17 tags, 155 whole hunts
+-0.093 over 14 dates, as high in 1219 of 1500, as low in 281
+
+$ without.py ../dive-memory/recount.py clall.txt
+[without.py left out 32 of 32 exposed tags]
+34 tags, 322 dives
+length  -0.108, random order -0.165, as high in 362 of 2000
+pause   +0.069, random order -0.166, as high in 0 of 2000
+depth   +0.211, random order -0.163, as high in 0 of 2000
+
+After the review by @siriusfreak
+
+$ good-hunt/review.py clall.txt   (as it is)
+  neighbours also cut short    depth of usual clicks  -0.176, one-sided p 0.9968, two-sided 0.006
+  neighbours also cut short    depth of all clicks    -0.114, one-sided p 0.9558, two-sided 0.088
+  neighbours whole hunts only  depth of usual clicks  -0.130, one-sided p 0.9702, two-sided 0.060
+  neighbours whole hunts only  depth of all clicks    -0.065, one-sided p 0.8180, two-sided 0.364
+
+$ without.py good-hunt/review.py clall.txt
+[without.py left out 32 of 32 exposed tags]
+  neighbours also cut short    depth of usual clicks  -0.108, one-sided p 0.8660, two-sided 0.268
+  neighbours also cut short    depth of all clicks    +0.019, one-sided p 0.4136, two-sided 0.827
+  neighbours whole hunts only  depth of usual clicks  -0.148, one-sided p 0.9114, two-sided 0.177
+  neighbours whole hunts only  depth of all clicks    +0.025, one-sided p 0.4098, two-sided 0.820
+
+$ subsets.py clall.txt
+T-1387, opposite sign: 14 of 29 dates are left without the exposed
+  14 dates at random, 1,000 times: two-sided p above .05 in 58%, median p 0.066; as large as .27 in 9%
+  the 16 dates of exposed tags alone -0.215, two-sided p 0.0120
+  exposed minus others, by date -0.087, marks dealt out again p 0.387
+T-1376: 32 of 43 tags are left
+  length  32 tags at random, 500 times: p above .05 in 67%, as large as without the exposed in 8%; exposed minus others +0.189, p 0.169
+  pause   32 tags at random, 500 times: p above .05 in 0%, as large as without the exposed in 100%; exposed minus others -0.040, p 0.785
+  depth   32 tags at random, 500 times: p above .05 in 0%, as large as without the exposed in 100%; exposed minus others -0.332, p 0.031

@@ -1,0 +1,37 @@
+1. another whale's codas, listing clock, last minute | one to five minutes
+   before leaving:    0 against 4.91, p 0.0012 | 3 against 8.00, p 0.0050
+   after coming up:   4 against 5.33, p 0.3252 | 3 against 8.05, p 0.0032
+2. other shares listed above 0.5 m, 0.5-1 m, 1-2 m, deeper
+   [0.02, 0.5, 0.85, 0.96]: 0 against 4.98, p 0.0020 | 3 against 7.18, p 0.0162 -> silence starts long before leaving
+   [0.05, 0.5, 0.85, 0.96]: 0 against 5.12, p 0.0010 | 3 against 7.89, p 0.0075 -> silence starts long before leaving
+   [0.2, 0.5, 0.85, 0.96]: 0 against 4.58, p 0.0027 | 3 against 8.06, p 0.0052 -> silence starts long before leaving
+   [0.4, 0.6, 0.85, 0.96]: 0 against 4.02, p 0.0077 | 3 against 7.88, p 0.0072 -> silence starts long before leaving
+   [1, 1, 1, 1]: 0 against 3.29, p 0.0160 | 3 against 7.36, p 0.0217 -> silence starts long before leaving
+   090b listing 86% at the surface, as T-1487 counts: 0 against 4.70, p 0.0012 | 3 against 8.02, p 0.0057 -> silence starts long before leaving
+3. rest ends at the 10 m crossing
+   1 against 6.66, p 0.0015 | 3 against 9.26, p 0.0015 -> silence starts long before leaving
+4. one tag for each date (the one with most rests)
+   15 rests: 0 against 4.03, p 0.0050 | 3 against 6.46, p 0.0267 -> silence starts long before leaving
+5. windows before leaving, seconds
+   30 to 0: 0 against 4.16, p 0.0045
+   120 to 0: 0 against 6.20, p 0.0002
+   300 to 0: 3 against 9.00, p 0.0012
+   120 to 60: 0 against 4.69, p 0.0025
+   180 to 60: 0 against 5.98, p 0.0002
+   600 to 60: 15 against 13.83, p 0.9318
+   600 to 300: 14 against 10.52, p 0.9968
+6. does the last minute add anything while the exchange is alive? chance to leave by time since another whale's coda
+   up to 1 min :  0 departures in  108.8 min of rest, 0.00 for each 10 min
+   1 to 5 min  :  3 departures in  111.6 min of rest, 0.27 for each 10 min
+   5 to 10 min : 12 departures in   79.8 min of rest, 1.50 for each 10 min
+   over 10 min :  4 departures in  367.7 min of rest, 0.11 for each 10 min
+   within 5 min of a coda: 0 of 3 departures came in the first minute, which holds 49% of that time; p 0.130
+7. the wearer's own codas, and what a second tag lists
+   own codas, 14 rests: 0 against 3.38, p 0.0152 | 3 against 5.44, p 0.0972 -> only the last minute is short of codas
+8. tags: sw061b 2, sw085a 2, sw090a 3, sw090b 4, sw091a 2, sw100a 1, sw100b 1, sw103a 1, sw106b 1, sw133a 1, sw134a 1
+9. is the pile of departures 5 to 10 min after the last coda a clock? the same count at the other end of the rest
+   rests with a coda last 17.2 min (median; 11.7 to 60.9)
+   last coda 5 to 10 min before leaving: 12 of 19 on 6 dates, by chance 5.43, one-sided p 0.0002
+   first coda 5 to 10 min after coming up: 8 of 19 on 3 dates, by chance 5.24, one-sided p 0.0977
+10. rests of the same tags without any listed coda: is the silence before leaving just an ordinary pause between dives?
+   47 rests, median 9.9 min (9.0 to 12.2); 51% last 5 to 10 min

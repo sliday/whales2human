@@ -1,0 +1,26 @@
+Ellipse of the tide, long axis m/s, short over long (sign: sense), hour of the strongest flow after 2020-01-01 00:00 UTC, within half a period
+  model   0.59  -0.34  4.47
+  whales 2022  -  -0.07  3.74
+  whales 2023  -  -0.14  3.38
+  whales 2024  -  -0.20  3.95
+
+How strong? Share of the spread of drifts explained by any current of the period M2
+  2022: found 2.5%. Whales at 1.2 m/s in random directions, carried by 100% of the current 7.5%, 50% of the current 1.9%, 25% of the current 0.5%
+  2023: found 3.8%. Whales at 1.2 m/s in random directions, carried by 100% of the current 4.2%, 50% of the current 1.1%, 25% of the current 0.5%
+  2024: found 1.9%. Whales at 1.2 m/s in random directions, carried by 100% of the current 6.5%, 50% of the current 1.7%, 25% of the current 0.5%
+
+Northeast Channel: 5762 whales, 1804 pairs in one recording
+  one recording, as measured: +0.093 (+0.011 to +0.178)
+  one recording, without the steady part: +0.087 (+0.006 to +0.170)
+  one recording, without the five tides too: +0.036 (-0.050 to +0.119)
+  the same fit with the hours of every day moved at random: +0.069 (95% +0.054 to +0.083), as low as with the true hours in 0.0%
+  three days apart or more, as measured: same phase of the tide +0.0345, opposite phase -0.0325
+  three days apart or more, without the five tides: same phase of the tide -0.0044, opposite phase +0.0016
+
+Inside the Gulf of Maine: 1976 whales, 409 pairs in one recording
+  one recording, as measured: +0.223 (+0.041 to +0.381)
+  one recording, without the steady part: +0.218 (+0.043 to +0.375)
+  one recording, without the five tides too: +0.089 (-0.073 to +0.251)
+  the same fit with the hours of every day moved at random: +0.094 (95% +0.043 to +0.153), as low as with the true hours in 43.7%
+  three days apart or more, as measured: same phase of the tide -0.0099, opposite phase +0.0053
+  three days apart or more, without the five tides: same phase of the tide -0.0154, opposite phase +0.0072

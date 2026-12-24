@@ -1,0 +1,32 @@
+used 4608 64
+mixed 0 3738 56
+mixed 1 870 8
+peer 0 2308 43
+peer 1 2300 24
+photos both 2333 25
+photos none 570 5
+photos other_only 46 2
+photos same_only 1659 34
+photo_mixed 0 2233 39
+photo_mixed 1 2375 25
+mixed_cluster 0 2927 53
+mixed_cluster 1 1681 11
+focal  3060 57
+focal 0.0 1548 7
+tag agreement Counter({(True, '0.0', '0'): 1548})
+restore 613 18
+mixed 0 537 15
+mixed 1 76 3
+peer 0 578 15
+peer 1 35 3
+photos both 263 11
+photos none 24 1
+photos other_only 39 1
+photos same_only 287 5
+photo_mixed 0 311 6
+photo_mixed 1 302 12
+mixed_cluster 0 488 13
+mixed_cluster 1 125 5
+focal  582 17
+focal 0.0 31 1
+tag agreement Counter({(True, '0.0', '0'): 31})

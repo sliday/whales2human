@@ -1,0 +1,23 @@
+20 s, as run: 22 tags, 9988 stretches, slope -0.70, median tag -0.65, below zero on 20
+   14_106a +0.10 (445), 14_114a -0.53 (482), 14_119a -1.28 (661), 15_061b -0.61 (468), 15_078a -0.63 (622), 15_078b -1.54 (265), 15_078c -0.25 (558), 15_085a +0.10 (420), 15_090a -0.66 (591), 15_090b -0.32 (512), 15_090c -0.46 (430), 15_091a -1.21 (533), 15_091b -0.74 (506), 15_097a -1.37 (536), 15_100a -0.94 (204), 15_100b -0.91 (532), 16_103a -1.15 (476), 16_115b -0.32 (90), 16_133a -0.49 (552), 16_134a -0.47 (306), 15_061a -0.96 (331), 15_061c -0.68 (468)
+20 s, heading and pitch as in the files, not smoothed: 22 tags, 9988 stretches, slope -0.72, median tag -0.67, below zero on 21
+20 s, 70% of the greatest depth: 22 tags, 8564 stretches, slope -0.89, median tag -1.00, below zero on 20
+20 s, no buzz or pause within 20 s: 21 tags, 3405 stretches, slope -0.83, median tag -1.00, below zero on 20
+20 s, turn times the cosine of the tilt: 22 tags, 9988 stretches, slope -0.75, median tag -0.77, below zero on 22
+20 s, log(turn + 1 degree): 22 tags, 9988 stretches, slope -0.83, median tag -0.79, below zero on 20
+20 s, log(turn + 10 degrees): 22 tags, 9988 stretches, slope -0.48, median tag -0.40, below zero on 20
+40 s, as run: 21 tags, 3129 stretches, slope -0.72, median tag -0.62, below zero on 18
+   14_106a -0.60 (142), 14_114a +0.15 (162), 14_119a -1.23 (216), 15_061b +1.07 (151), 15_078a -0.45 (191), 15_078b -2.24 (95), 15_078c -0.65 (165), 15_085a -0.10 (135), 15_090a -1.00 (185), 15_090b +0.25 (158), 15_090c -0.05 (123), 15_091a -1.08 (168), 15_091b -1.43 (148), 15_097a -1.54 (176), 15_100a -0.62 (57), 15_100b -0.51 (170), 16_103a -0.86 (136), 16_133a -0.46 (194), 16_134a -2.62 (89), 15_061a -0.96 (104), 15_061c -0.25 (164)
+40 s, heading and pitch as in the files, not smoothed: 21 tags, 3129 stretches, slope -0.86, median tag -0.58, below zero on 16
+40 s, 70% of the greatest depth: 21 tags, 2611 stretches, slope -0.90, median tag -0.88, below zero on 14
+40 s, no buzz or pause within 20 s: 9 tags, 493 stretches, slope -0.67, median tag -0.77, below zero on 7
+40 s, turn times the cosine of the tilt: 21 tags, 3129 stretches, slope -0.79, median tag -0.71, below zero on 20
+40 s, log(turn + 1 degree): 21 tags, 3129 stretches, slope -0.81, median tag -0.73, below zero on 18
+40 s, log(turn + 10 degrees): 21 tags, 3129 stretches, slope -0.55, median tag -0.50, below zero on 18
+60 s, as run: 17 tags, 1041 stretches, slope -1.16, median tag -1.44, below zero on 15
+   14_106a -1.86 (52), 14_114a -1.10 (67), 14_119a -0.48 (87), 15_061b -0.23 (62), 15_078a -0.47 (72), 15_078b -1.74 (42), 15_078c +0.72 (62), 15_085a +0.22 (53), 15_090a -2.41 (67), 15_090b -1.44 (53), 15_091a -2.24 (57), 15_097a -1.85 (66), 15_100b -1.76 (68), 16_103a -2.74 (40), 16_133a -0.19 (84), 15_061a -0.13 (43), 15_061c -2.02 (66)
+60 s, heading and pitch as in the files, not smoothed: 17 tags, 1041 stretches, slope -1.03, median tag -1.18, below zero on 13
+60 s, 70% of the greatest depth: 12 tags, 645 stretches, slope -1.50, median tag -1.10, below zero on 9
+60 s, turn times the cosine of the tilt: 17 tags, 1041 stretches, slope -1.32, median tag -1.59, below zero on 15
+60 s, log(turn + 1 degree): 17 tags, 1041 stretches, slope -1.32, median tag -1.72, below zero on 15
+60 s, log(turn + 10 degrees): 17 tags, 1041 stretches, slope -0.87, median tag -0.85, below zero on 15

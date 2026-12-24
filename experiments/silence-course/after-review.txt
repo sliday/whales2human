@@ -1,0 +1,16 @@
+1 headings of 106b and 114b as published: 11274 moments, the companion falls silent 24 times. stopped clicking, 1 min +1.7 degrees (-10.8 to +14.2), one-sided p 0.5990; clicking now +3.8 degrees (-3.2 to +10.8), one-sided p 0.1535
+2 sw14_106a: record ends 30625 s, last listed click 27395 s, after it 54 min, of them 43 min below 200 m, deepest 504 m
+2 sw14_106b: record ends 32120 s, last listed click 32184 s, after it -1 min, of them 0 min below 200 m, deepest 0 m
+2 sw14_114a: record ends 40875 s, last listed click 27463 s, after it 224 min, of them 2 min below 200 m, deepest 361 m
+2 sw14_114b: record ends 23360 s, last listed click 23420 s, after it -1 min, of them 0 min below 200 m, deepest 0 m
+2 sw15_100a: record ends 21049 s, last listed click 12245 s, after it 147 min, of them 4 min below 200 m, deepest 520 m
+2 sw15_100b: record ends 33920 s, last listed click 33960 s, after it -1 min, of them 0 min below 200 m, deepest 0 m
+2 with 106a cut 120 s after its last listed click: 10652 moments, the companion falls silent 23 times. stopped clicking, 1 min -2.5 degrees (-13.3 to +8.2), one-sided p 0.3250; clicking now -0.4 degrees (-8.6 to +7.7), one-sided p 0.5190
+3 24 silences: the silent one rises 100 m or more in the next three minutes after 21, median 256 m; the listener does after 1, both after 1
+4 14_106a/b: courses alike +0.66, with one clock moved by -60, -45, -30, 30, 45, 60 min +0.40, +0.59, +0.45, +0.46, +0.40, +0.55
+4 14_114a/b: courses alike +0.46, with one clock moved by -60, -45, -30, 30, 45, 60 min +0.31, +0.46, +0.56, +0.44, +0.37, +0.15
+4 15_100a/b: courses alike +0.58, with one clock moved by -60, -45, -30, 30, 45, 60 min -0.01, +0.20, +0.19, +0.60, +0.75, +0.60
+5 114a and 100a cut where their tags came off: 11166 moments, the companion falls silent 24 times. stopped clicking, 1 min -3.5 degrees (-14.0 to +7.0), one-sided p 0.2528; clicking now -3.7 degrees (-10.5 to +3.1), one-sided p 0.8596
+5   sw14_114 alone: 4317 moments, the companion falls silent 9 times. stopped clicking, 1 min -5.3 degrees (-22.9 to +12.4), one-sided p 0.2915; clicking now +6.4 degrees (-5.3 to +18.1), one-sided p 0.1590
+5   sw15_100 alone: 3460 moments, the companion falls silent 7 times. stopped clicking, 1 min +1.5 degrees (-21.4 to +24.4), one-sided p 0.5290; clicking now -6.5 degrees (-24.8 to +11.7), one-sided p 0.7610
+5   the magnetometer blamed: 11166 moments, the companion falls silent 24 times. stopped clicking, 1 min +3.8 degrees (-7.2 to +14.8), one-sided p 0.7540; clicking now -0.4 degrees (-8.2 to +7.3), one-sided p 0.5345

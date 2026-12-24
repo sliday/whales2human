@@ -1,0 +1,96 @@
+A. counts
+   shared trains 21, pairs of intervals 96; lone trains 279, intervals 2413
+   published r +0.9127, following +0.4153
+
+B. the planned decision
+   strict 21 trains: following +0.415, chance middle +0.213, 95% +0.492, 97.5% +0.561, p 0.1055 | r +0.913, chance middle +0.833, p 0.0355
+   mates  19 trains: following +0.449, chance middle +0.206, 95% +0.438, 97.5% +0.486, p 0.0445 | r +0.914, chance middle +0.714, p 0.0012
+   loose  21 trains: following +0.415, chance middle +0.166, 95% +0.491, 97.5% +0.561, p 0.0960 | r +0.913, chance middle +0.750, p 0.0057
+   NOT SHOWN
+   share of random pairs of lone trains that go one for one to the end: 2 intervals 53.7%, 3 intervals 36.5%, 5 intervals 20.2%, 6 intervals 16.5%, 7 intervals 12.9%, 8 intervals 10.3%, 13 intervals 3.7%
+
+C. one odd interval
+   pair RR, train 14 of 21, interval 2 of male 2: 0.1203 s; his others there 0.0602 to 0.0648 s
+   this train holds 36% of all changes of male 2 (sum of squares), in 7 of 96 pairs
+   lone trains with an interval over 1.6 times their middle one: 2 of 279
+   without this train
+   strict 20 trains: following +0.544, chance middle +0.212, 95% +0.515, 97.5% +0.585, p 0.0397 | r +0.930, chance middle +0.828, p 0.0072
+   mates  18 trains: following +0.606, chance middle +0.297, 95% +0.512, 97.5% +0.545, p 0.0080 | r +0.934, chance middle +0.746, p 0.0002
+   loose  20 trains: following +0.544, chance middle +0.163, 95% +0.491, 97.5% +0.557, p 0.0312 | r +0.930, chance middle +0.744, p 0.0007
+      -> UNDECIDED
+   without this one pair of intervals (train cut there, the longer part kept)
+   strict 21 trains: following +0.540, chance middle +0.214, 95% +0.480, 97.5% +0.567, p 0.0310 | r +0.931, chance middle +0.831, p 0.0080
+   mates  19 trains: following +0.600, chance middle +0.285, 95% +0.500, 97.5% +0.539, p 0.0050 | r +0.935, chance middle +0.751, p 0.0007
+   loose  21 trains: following +0.540, chance middle +0.165, 95% +0.505, 97.5% +0.573, p 0.0340 | r +0.931, chance middle +0.751, p 0.0002
+      -> UNDECIDED
+   interval halved, as if one pop was missed
+   strict 21 trains: following +0.538, chance middle +0.213, 95% +0.483, 97.5% +0.559, p 0.0310 | r +0.933, chance middle +0.834, p 0.0062
+   mates  19 trains: following +0.598, chance middle +0.250, 95% +0.471, 97.5% +0.517, p 0.0045 | r +0.936, chance middle +0.747, p 0.0002
+   loose  21 trains: following +0.538, chance middle +0.167, 95% +0.503, 97.5% +0.576, p 0.0405 | r +0.933, chance middle +0.751, p 0.0005
+      -> UNDECIDED
+   each train left out in turn, 2,000 tables:
+      NOT SHOWN: without train 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 21
+      UNDECIDED: without train 7, 14
+
+D. one dolphin or two
+   SB from row 2: 15 pops, turns 14/14, ratio 4.46 against 1.48 two
+   SB from row 18: 14 pops, turns 10/13, ratio 2.35 against 1.53 two
+   SB from row 33: 12 pops, turns 11/11, ratio 3.68 against 1.55 two
+   AC from row 46: 39 pops, turns 33/38, ratio 2.07 against 1.25 two
+   PB from row 86: 8 pops, turns 6/7, ratio 1.99 against 1.78 two
+   PB from row 101: 7 pops, turns 4/6, ratio 0.97 against 1.90 not told apart
+   KS from row 109: 13 pops, turns 12/12, ratio 15.33 against 1.54 two
+   KS from row 123: 32 pops, turns 25/31, ratio 2.58 against 1.29 two
+   RR from row 156: 18 pops, turns 17/17, ratio 12.21 against 1.42 two
+   RR from row 175: 14 pops, turns 13/13, ratio 2.93 against 1.53 two
+   RR from row 190: 15 pops, turns 14/14, ratio 1.80 against 1.48 two
+   RR from row 206: 8 pops, turns 7/7, ratio 1.17 against 1.78 not told apart
+   RR from row 215: 7 pops, turns 6/6, ratio 53.88 against 1.90 two
+   RR from row 223: 8 pops, turns 7/7, ratio 43.55 against 1.78 two
+   RR from row 232: 7 pops, turns 6/6, ratio 16.67 against 1.90 two
+   RR from row 240: 8 pops, turns 7/7, ratio 45.42 against 1.78 two
+   RR from row 249: 7 pops, turns 6/6, ratio 15.25 against 1.90 two
+   RR from row 257: 8 pops, turns 7/7, ratio 25.77 against 1.78 two
+   two animals in 16 of 18 longer trains; one for one throughout in 13 of 18
+
+E. the published permutation, 10,000 draws
+   RR: 7 trains, r +0.91, p as released 0.0001, in step 0.0002
+   KS: 3 trains, r +0.72, p as released 0.0021, in step 0.1587
+   PB: 2 trains, r +0.72, p as released 0.0043, in step 0.2587
+   SB: 3 trains, r +0.62, p as released 0.0001, in step 0.0255
+   AC: 1 trains, r +0.05, p as released 0.4962, in step 0.4962
+
+F. male 2 takes a share of male 1's changes: following in 2,000 made-up tables of 21 trains
+   0%: 5% -0.11, middle +0.14, 95% +0.44; at or below the real +0.415 in 93.3%, at or below +0.544 (without the odd train) in 97.8%
+   30%: 5% +0.17, middle +0.42, 95% +0.66; at or below the real +0.415 in 48.5%, at or below +0.544 (without the odd train) in 79.7%
+   50%: 5% +0.34, middle +0.61, 95% +0.80; at or below the real +0.415 in 11.2%, at or below +0.544 (without the odd train) in 33.0%
+   60%: 5% +0.44, middle +0.68, 95% +0.87; at or below the real +0.415 in 3.9%, at or below +0.544 (without the odd train) in 16.3%
+   70%: 5% +0.54, middle +0.77, 95% +0.91; at or below the real +0.415 in 1.8%, at or below +0.544 (without the odd train) in 5.1%
+   85%: 5% +0.68, middle +0.88, 95% +0.97; at or below the real +0.415 in 0.4%, at or below +0.544 (without the odd train) in 1.0%
+
+G. five fresh pools, 4,000 tables each: p of following
+   all 21 trains
+      strict          p 0.099 to 0.117; above the 95% point in 0 of 5, above the 97.5% point in 0 of 5
+      strict as coded p 0.113 to 0.131; above the 95% point in 0 of 5, above the 97.5% point in 0 of 5
+      loose           p 0.077 to 0.102; above the 95% point in 0 of 5, above the 97.5% point in 0 of 5
+      mates           p 0.042 to 0.057; above the 95% point in 4 of 5, above the 97.5% point in 0 of 5
+   without train 14
+      strict          p 0.034 to 0.042; above the 95% point in 5 of 5, above the 97.5% point in 0 of 5
+      strict as coded p 0.041 to 0.051; above the 95% point in 4 of 5, above the 97.5% point in 0 of 5
+      loose           p 0.022 to 0.034; above the 95% point in 5 of 5, above the 97.5% point in 1 of 5
+      mates           p 0.009 to 0.012; above the 95% point in 5 of 5, above the 97.5% point in 5 of 5
+   odd pair of intervals cut out
+      strict          p 0.026 to 0.039; above the 95% point in 5 of 5, above the 97.5% point in 0 of 5
+      strict as coded p 0.038 to 0.051; above the 95% point in 4 of 5, above the 97.5% point in 0 of 5
+      loose           p 0.019 to 0.029; above the 95% point in 5 of 5, above the 97.5% point in 1 of 5
+      mates           p 0.006 to 0.014; above the 95% point in 5 of 5, above the 97.5% point in 5 of 5
+   odd interval halved
+      strict          p 0.026 to 0.038; above the 95% point in 5 of 5, above the 97.5% point in 0 of 5
+      strict as coded p 0.039 to 0.055; above the 95% point in 4 of 5, above the 97.5% point in 0 of 5
+      loose           p 0.018 to 0.033; above the 95% point in 5 of 5, above the 97.5% point in 2 of 5
+      mates           p 0.004 to 0.005; above the 95% point in 5 of 5, above the 97.5% point in 5 of 5
+   without train 7 (all of pair AC)
+      strict          p 0.038 to 0.060; above the 95% point in 3 of 5, above the 97.5% point in 0 of 5
+      strict as coded p 0.043 to 0.065; above the 95% point in 3 of 5, above the 97.5% point in 0 of 5
+      loose           p 0.035 to 0.038; above the 95% point in 5 of 5, above the 97.5% point in 0 of 5
+      mates           p 0.054 to 0.057; above the 95% point in 0 of 5, above the 97.5% point in 0 of 5

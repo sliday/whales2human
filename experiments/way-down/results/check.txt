@@ -1,0 +1,10 @@
+1398 calls of 22 tags, 150 dives deeper than 300 m
+   5R1    surface 0 (0 stretches), way down 241 (24 stretches), bottom 0 (0 stretches), way up 0 (0 stretches), shallow dive 1 (1 stretches)
+   1+1+3  surface 295 (38 stretches), way down 51 (8 stretches), bottom 0 (0 stretches), way up 105 (12 stretches), shallow dive 361 (26 stretches)
+   5R2    surface 17 (4 stretches), way down 28 (6 stretches), bottom 0 (0 stretches), way up 0 (0 stretches), shallow dive 1 (1 stretches)
+   5R3    surface 1 (1 stretches), way down 24 (2 stretches), bottom 0 (0 stretches), way up 10 (3 stretches), shallow dive 0 (0 stretches)
+   6i     surface 13 (8 stretches), way down 24 (12 stretches), bottom 0 (0 stretches), way up 8 (5 stretches), shallow dive 9 (6 stretches)
+   8R     surface 5 (5 stretches), way down 20 (12 stretches), bottom 0 (0 stretches), way up 3 (2 stretches), shallow dive 0 (0 stretches)
+   9i     surface 6 (3 stretches), way down 19 (10 stretches), bottom 0 (0 stretches), way up 0 (0 stretches), shallow dive 0 (0 stretches)
+   10i    surface 46 (10 stretches), way down 6 (4 stretches), bottom 0 (0 stretches), way up 1 (1 stretches), shallow dive 0 (0 stretches)
+5R1 on the way down in 24 of 150 dives, 8 calls a dive in the median; first one 65 s after leaving 10 m, last one 151 s, at 19% of the way down in the median

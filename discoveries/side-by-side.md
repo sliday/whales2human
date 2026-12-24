@@ -55,6 +55,28 @@ Random courses have a gap that @yesetsissenov found. They keep where whales are,
 **About a quarter of the planned score is geometry, the rest is not.** With a course from other recordings the geometry works against us. In 2018-2019 the differences are -0.214 (-0.363 to -0.019) and -0.353 (-0.585 to -0.170).
 @yesetsissenov got -0.135 for strangers from our tables with other code.
 
+## A third season, against whales that never met
+
+*Added on 24 December 2026 by @cheack with Claude Code, [#2710](https://github.com/DenisSergeevitch/whales2human/pull/2710). Exploratory. [Plan](../experiments/rank-third-season/plan.md), [programs and output](../experiments/rank-third-season/README.md).*
+
+**The season 2017-2018 leans the same way, also against whales that never met: -0.28 (-0.58 to -0.13).** It was recorded at 8 kHz at the same site. Its [plan](../experiments/adeon/season-plan.md) had promised to claim nothing about the rank from it, because the score was lost when recordings of 2018-2019 were thinned to 8 kHz (-0.255 became +0.028). @abarsegov [reports the plain score](group-keeps-course.md#weak-points), -0.39 (-0.63 to -0.25), and does not count it, as promised. We had seen it (-0.393 with the corrected ranges) before we planned, so it is no test. The comparison with strangers was open.
+
+| Course from | Real pairs | Strangers | **Difference** | 2019-2020 by the same code |
+| --- | ---: | ---: | ---: | ---: |
+| **Other recordings within 1.5 hours only (primary)** | -0.331 | -0.051 | **-0.279 (-0.576 to -0.131)** | -0.657 (-0.778 to -0.413) |
+| Everyone in the recording | -0.403 | -0.120 | -0.282 (-0.547 to -0.134) | -0.320 (-0.469 to +0.052) |
+
+640 and 660 pair-minutes on 18 and 21 station-days. By the rule of the plan this supports the rank.
+
+- **Two days carry most of it.** 10 and 11 September 2018, probably one encounter, have 73% of the weight. Without them the difference is -0.53 (-0.60 to -0.08), but on 180 pair-minutes. Without the three heaviest days it is -0.41 (-0.57 to -0.07).
+- **With every day alike it is not shown:** -0.20 (-0.51 to +0.11), 11 of 15 days below 0.
+- **The interval is somewhat too narrow.** Without any rank it lies below 0 in 25 of 400 trials, where 10 are expected.
+- **The loss in the thinned recordings stays unexplained.** With speeds and distances made worse to about that degree, the season 2019-2020 still scores -0.24 to -0.30. So 8 kHz should weaken a rank and not remove it. This season could be a lucky one, or the trial an unlucky one.
+- **The published season depends on the course too.** By our code, with the course of everyone and less strangers, nothing is left of 2019-2020 without its three heaviest days (+0.06, -0.29 to +0.35). With the course from other recordings it stays (-0.51, -0.83 to -0.21).
+- **It is the same site,** and some whales may be the same. It adds a season, not a second place.
+
+The distances of the tables were [projected twice](https://github.com/DenisSergeevitch/whales2human/pull/2272). We undid that. Our numbers for 2019-2020 differ a little from the page, because the tables lack the minutes without a usable speed.
+
 ## Tried to break it
 
 - **Could one lander imitate a rank?** It places whales poorly along its line of sight and sees movement only across it. The random courses keep every position, time window and noise level. They give no rank.
@@ -71,11 +93,14 @@ Random courses have a gap that @yesetsissenov found. They keep where whales are,
 - BLE gives almost all of the weight. SAV gives -0.593 on four days, but with an interval from -0.851 to 0.285, and only **-0.189 (-0.694 to 0.856)** with the course taken from other recordings. **It does not support the finding as a second site.** WIL has five pair-minutes. CHB has three, from one recording, and scores the other way (+0.44). Its vertical is doubtful. Without CHB the score is -0.504 (-0.614 to -0.272).
 - **[Bahamas, 2002](../experiments/adeon/bahamas-plan.md): unresolved.** Three whales on one course scored -0.185, which random courses reach 43% of the time. The two nearest, 1.3 km apart, were side by side (-0.95). The others, 4 to 5 km apart, were not.
   One way of joining the tracks gave -0.63. We rejected it because it glued two whales together.
+- **Two other seas, GPS tags** (24 December 2026, [T-2593](../theories/failed/rank-elsewhere.md)). Tagged whales 0.5 to 5 km apart score -0.02 (-0.13 to +0.15) with a course over two hours and no sound. No clear rank by the planned rule. With a course over one hour, tried after the score, they lean to the side: -0.20 (-0.41 to -0.01), on 22 days. So a difference from this site is not shown. On a rebuild from the ranges of open [#2272](https://github.com/DenisSergeevitch/whales2human/pull/2272), without weights and with each day counted once, this site and season give -0.297 (-0.542 to -0.029) on 17 days.
 
 ## Why it matters for listeners
 
 A whale in a rank hears its neighbours from the side. The strong beam of a usual click points forward ([Møhl et al. 2003](https://doi.org/10.1121/1.1586258)), so neighbours in a rank hear the weaker sound beside it. A whale can keep its place by ear, but the rank alone does not show that it does. It may be the simplest
 way for a group to search fresh water without crossing each other's path. The next test is what happens when a gap between neighbours grows or shrinks.
+[That test](../theories/failed/gap-keeping.md) asked for one gap shared by all pairs and found no steering to it: per km of gap a whale's approach changed by -0.016 m/s (-0.053 to +0.035) with the distances [corrected](../theories/failed/gap-keeping.md#the-distances-were-wrong), -0.024 (-0.064 to +0.026) as first scored, where keeping a place for 1.5 hours needs +0.185 (T-1999, [#1999](https://github.com/DenisSergeevitch/whales2human/pull/1999)).
+Whether a pair keeps a gap of its own is untested.
 
 Surface ranks: H. Whitehead (1989), *Canadian Journal of Zoology* 67. We know this paper from later citations and have not read it. In a short search we found no earlier measurement of ranks at depth.
 

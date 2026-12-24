@@ -1,0 +1,35 @@
+PRIMARY, pause after a coda: 71 of 451 pairs (224 events, 6 encounters), 0.1662 expected; excess -0.0087 (95% -0.0697 to +0.0522), p 0.6290, SD of moves 0.0188
+   1705-196: 0 of 2, expected 0.4
+   1705-264: 35 of 161, expected 30.2
+   1705-97: 3 of 26, expected 4.2
+   1706-121: 4 of 21, expected 2.6
+   1706-285: 13 of 91, expected 16.8
+   1706-41: 16 of 150, expected 20.7
+   leaving out one encounter: -0.008, -0.030, -0.006, -0.012, -0.000, +0.003
+pause just before the coda: 74 of 433 pairs (209 events, 6 encounters), 0.1645 expected; excess +0.0064 (95% -0.0416 to +0.0543), p 0.7230, SD of moves 0.0187
+pause after ordinary clicks: 141 of 749 pairs (357 events, 5 encounters), 0.1932 expected; excess -0.0049 (95% -0.0403 to +0.0305), p 0.7000, SD of moves 0.0128
+pause after a burst: 21 of 118 pairs (58 events, 6 encounters), 0.1645 expected; excess +0.0135 (95% -0.0747 to +0.1016), p 0.6830, SD of moves 0.0319
+added recordings, nobody can respond: 282 of 1568 pairs (773 events, 3 encounters), 0.1793 expected; excess +0.0006 (95% -0.0572 to +0.0583), p 0.9650, SD of moves 0.0111
+track lost after a coda: 61 of 451 pairs (224 events, 6 encounters), 0.1234 expected; excess +0.0119 (95% -0.0353 to +0.0591), p 0.5180, SD of moves 0.0184
+track lost just before the coda: 36 of 433 pairs (209 events, 6 encounters), 0.1232 expected; excess -0.0401 (95% -0.0884 to +0.0083), p 0.0340, SD of moves 0.0188
+pause after the first coda of a bout: 33 of 197 pairs (94 events, 6 encounters), 0.1680 expected; excess -0.0004 (95% -0.0698 to +0.0689), p 0.9870, SD of moves 0.0270
+   1705-196: 0 of 2, expected 0.4
+   1705-264: 17 of 79, expected 14.8
+   1705-97: 1 of 9, expected 1.5
+   1706-121: 3 of 16, expected 2.2
+   1706-285: 6 of 40, expected 7.1
+   1706-41: 6 of 51, expected 7.1
+   leaving out one encounter: +0.002, -0.020, +0.002, -0.005, +0.006, +0.007
+READING: no change of more than 8 points
+   1705-264: 161 pairs, 35 pauses, 27.2 from own history; Brier constant 0.1739, own 0.1679, with coda 0.1712
+   1705-97: 26 pairs, 3 pauses, 3.6 from own history; Brier constant 0.1046, own 0.1036, with coda 0.1035
+   1706-121: 21 pairs, 4 pauses, 3.8 from own history; Brier constant 0.1546, own 0.1567, with coda 0.1569
+   1706-285: 91 pairs, 13 pauses, 14.7 from own history; Brier constant 0.1227, own 0.1188, with coda 0.1190
+   1706-41: 150 pairs, 16 pauses, 24.2 from own history; Brier constant 0.1006, own 0.0985, with coda 0.0990
+forecast: mean Brier gain from the coda -0.00084, better on 1 of 5; pauses beyond own history, equal encounters -0.0023
+sensitivity, no vote
+   silence 3 s, within 4 s: 75 of 388 pairs (206 events, 6 encounters), 0.2272 expected; excess -0.0339 (95% -0.1151 to +0.0473), p 0.1460, SD of moves 0.0230
+   silence 5 s, within 4 s: 66 of 474 pairs (229 events, 6 encounters), 0.1254 expected; excess +0.0138 (95% -0.0557 to +0.0833), p 0.4220, SD of moves 0.0166
+   silence 4 s, within 2 s: 47 of 451 pairs (224 events, 6 encounters), 0.1176 expected; excess -0.0134 (95% -0.0537 to +0.0269), p 0.4150, SD of moves 0.0157
+   silence 4 s, within 10 s: 122 of 451 pairs (224 events, 6 encounters), 0.2868 expected; excess -0.0163 (95% -0.0856 to +0.0530), p 0.4880, SD of moves 0.0242
+   directions 2 ms apart: 64 of 400 pairs (210 events, 6 encounters), 0.1670 expected; excess -0.0070 (95% -0.0784 to +0.0643), p 0.7160, SD of moves 0.0195

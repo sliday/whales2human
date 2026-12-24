@@ -1,0 +1,13 @@
+stand-ins per event: {'A0': 4, 'A1': 4, 'A2': 1, 'J0': 2, 'J1': 0, 'N0': 2, 'R0': 3, 'R1': 3, 'T0': 5}
+  planted cut 0%: mean -0.043 sd 0.062 {'LESS': '10.4%', 'NOT AS IN F': '40.8%', 'UNDECIDED': '48.8%'}
+  planted cut 30%: mean -0.164 sd 0.055 {'LESS': '66.3%', 'NOT AS IN F': '2.8%', 'UNDECIDED': '30.9%'}
+  planted cut 50%: mean -0.247 sd 0.052 {'LESS': '97.8%', 'UNDECIDED': '2.2%'}
+  planted cut 70%: mean -0.328 sd 0.050 {'LESS': '100.0%'}
+  planted cut 90%: mean -0.407 sd 0.050 {'LESS': '100.0%'}
+  54 stand-ins in families {'N': 3, 'U': 9, 'T': 6, 'F': 9, 'A': 9, 'S': 9, 'R': 4, 'D': 1, 'J': 4} mean -0.005 sd 0.276
+  five random families, 3+2+2+1+1 stand-ins:
+    planted +0.00: {'LESS': '5.1%', 'MORE': '4.2%', 'NOT AS IN F': '53.8%', 'UNDECIDED': '36.9%'}
+    planted -0.10: {'LESS': '23.3%', 'MORE': '0.2%', 'NOT AS IN F': '20.3%', 'UNDECIDED': '56.2%'}
+    planted -0.20: {'LESS': '57.1%', 'NOT AS IN F': '3.6%', 'UNDECIDED': '39.3%'}
+    planted -0.31: {'LESS': '89.8%', 'NOT AS IN F': '0.1%', 'UNDECIDED': '10.2%'}
+    planted -0.40: {'LESS': '98.2%', 'UNDECIDED': '1.8%'}

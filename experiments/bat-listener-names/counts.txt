@@ -1,0 +1,19 @@
+0 labelled in treatments 16-20 53194
+1 caller or partner not sure 32871
+2 situation unknown, isolation or mating protest 1071
+3 more than one label in the recording 1316
+5 calls to partners with fewer than 10 runs 792
+6 calls left before blocks 17144
+7 calls in blocks with two partners or more 5147
+8 calls after drawing 45 nights of bat 215 3965
+recordings to read 3256 MB 301.8
+207 nights 27 {'blocks': 55, 'runs': 140, 'taken': 177, 'context 3': 13, 'context 11': 31, 'context 12': 131, 'context 2': 2} runs by partner {208: 17, 210: 19, 215: 37, 220: 32, 221: 22, 230: 13}
+208 nights 20 {'blocks': 33, 'runs': 74, 'taken': 93, 'context 3': 19, 'context 7': 2, 'context 11': 21, 'context 12': 51} runs by partner {211: 12, 216: 16, 221: 27, 231: 19}
+210 nights 51 {'blocks': 66, 'runs': 150, 'taken': 187, 'context 2': 11, 'context 3': 6, 'context 5': 2, 'context 11': 18, 'context 12': 150} runs by partner {207: 73, 215: 37, 220: 14, 221: 13, 230: 13}
+211 nights 71 {'blocks': 119, 'runs': 289, 'taken': 363, 'context 3': 2, 'context 11': 8, 'context 12': 353} runs by partner {208: 113, 216: 43, 221: 81, 231: 52}
+215 nights 45 {'blocks': 193, 'runs': 512, 'taken': 707, 'context 2': 19, 'context 5': 4, 'context 11': 32, 'context 12': 652} runs by partner {207: 161, 208: 34, 210: 18, 211: 21, 220: 195, 230: 58, 231: 25}
+216 nights 77 {'blocks': 131, 'runs': 316, 'taken': 408, 'context 2': 2, 'context 3': 3, 'context 7': 2, 'context 11': 22, 'context 12': 379} runs by partner {208: 98, 211: 36, 221: 100, 231: 82}
+220 nights 37 {'blocks': 47, 'runs': 109, 'taken': 133, 'context 2': 3, 'context 3': 2, 'context 5': 5, 'context 11': 5, 'context 12': 118} runs by partner {207: 50, 210: 17, 215: 42}
+230 nights 76 {'blocks': 179, 'runs': 462, 'taken': 636, 'context 2': 54, 'context 3': 9, 'context 5': 3, 'context 11': 33, 'context 12': 537} runs by partner {207: 198, 210: 17, 215: 100, 220: 125, 221: 22}
+231 nights 82 {'blocks': 156, 'runs': 420, 'taken': 552, 'context 3': 14, 'context 5': 3, 'context 11': 46, 'context 12': 489} runs by partner {208: 198, 211: 31, 216: 36, 221: 155}
+sums {'blocks': 979, 'runs': 2472, 'taken': 3256, 'context 3': 68, 'context 11': 216, 'context 12': 2860, 'context 2': 91, 'context 7': 4, 'context 5': 17} caller-nights 486 nights 150

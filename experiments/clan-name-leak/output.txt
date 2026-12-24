@@ -1,0 +1,18 @@
+days 194, calls 18953, rhythm names agree with published names (clans equal) 0.79
+published name -> name from rhythm
+          FP  PALI    PO   REG    RI    SH    SI
+  FP      16     1     2     0     4     2     2
+  PALI     0    14     1     0     0     0     0
+  PO       0     0    15     0     0     0     0
+  REG      0     0     0    50     0     0     0
+  RI       2     0     2     0    12     2     1
+  SH       2     2     2     8    11    23     4
+  SI       0     0     0     0     0     1    15
+  T-1709 as it was, halves by day: r +0.75  one-sided p 0.0028 | same length +0.90
+  speed plain        | published names   | r +0.70  band +0.17 to +1.24  one-sided p 0.0087 | same length +0.84 | groups 7
+  speed plain        | names from rhythm | r +0.41  band +0.05 to +0.77  one-sided p 0.0312 | same length +0.57 | groups 7
+  speed plain        | tie of rhythm and speed inside a published name +0.38
+  speed given rhythm | published names   | r +0.73  band +0.18 to +1.29  one-sided p 0.0028 | same length +0.81 | groups 7
+  speed given rhythm | names from rhythm | r +0.41  band +0.05 to +0.78  one-sided p 0.0268 | same length +0.45 | groups 7
+  speed given rhythm | tie of rhythm and speed inside a published name +0.23
+VERDICT: undecided

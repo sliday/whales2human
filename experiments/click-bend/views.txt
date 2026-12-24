@@ -1,0 +1,87 @@
+panel tag n equal expected exclusive
+fit sw106a 0 0 0 0
+fit sw114b 0 0 0 0
+fit sw119a 0 0 0 0
+fit sw061b 54 54 2.84675 20
+S07 retained row pairs [(11, 12, 5, 5)]
+fit sw078a 11 9 0.82015 2
+fit sw085a 18 18 0.82647 5
+fit total 83 81 4.49338 27 attempts 22
+sw078a sw078b 1350 1351 2 1 candidates=0
+sw078a sw078b 1353 1354 2 1 candidates=0
+sw078a sw078b 1368 1369 4 3 candidates=0
+sw078a sw078b 1392 1393 3 1 candidates=0
+sw078a sw078b 1394 1395 6 4 candidates=0
+sw078a sw078b 1396 1397 5 3 candidates=0
+sw078a sw078b 1291 1292 2 1 candidates=0
+sw078a sw078b 1293 1294 4 2 candidates=0
+sw078a sw078b 1296 1297 5 3 candidates=0
+sw078a sw078b 1298 1299 5 2 candidates=0
+sw078a sw078b 1423 1424 2 1 candidates=0
+sw078a sw078c 1350 1351 2 1 candidates=0
+sw078a sw078c 1353 1354 2 1 candidates=0
+sw078a sw078c 1368 1369 4 3 link=1483,1484 guards=8 lag_us=-50,-11282 offsets_us=-2466828402.0,-2466827153.0 err_us=(12506.0, 25.0) IPI=3.2666667,3.2666667->2.908333,3.266667 split=False
+sw078a sw078c 1392 1393 3 1 candidates=0
+sw078a sw078c 1394 1395 6 4 candidates=0
+sw078a sw078c 1396 1397 5 3 candidates=0
+sw078a sw078c 1291 1292 2 1 candidates=0
+sw078a sw078c 1293 1294 4 2 candidates=0
+sw078a sw078c 1296 1297 5 3 candidates=0
+sw078a sw078c 1298 1299 5 2 candidates=0
+sw078a sw078c 1423 1424 2 1 candidates=0
+main sw091b 5 5 0.11275 2
+main sw097a 3 3 0.25 0
+main sw100b 12 12 0.18694 7
+main sw115b 0 0 0 0
+main sw133b 6 6 2.25 1
+main sw134a 3 3 0.41084 0
+main total 29 29 3.21052 10 attempts 23
+sw091b sw091a 2710 2711 3 2 candidates=0
+sw091b sw091a 2721 2722 3 1 link=2630,2631 guards=58 lag_us=-50,15 offsets_us=2000243870.0,2000243324.5 err_us=(465.0, 1075.5) IPI=3.125,3.125->2.9666667,2.9666667 split=False
+sw091b sw091a 2751 2752 4 3 candidates=0
+sw091b sw091a 2775 2776 2 1 candidates=0
+sw091b sw091a 2784 2785 6 1 candidates=0
+sw100b sw100a 2977 2978 18 3 candidates=0
+sw100b sw100a 2984 2985 3 2 candidates=0
+sw100b sw100a 2989 2990 3 1 candidates=0
+sw100b sw100a 2992 2993 7 5 candidates=0
+sw100b sw100a 2994 2995 5 4 candidates=0
+sw100b sw100a 2997 2998 7 5 candidates=0
+sw100b sw100a 3003 3004 4 3 candidates=0
+sw100b sw100a 2936 2937 3 1 candidates=0
+sw100b sw100a 2948 2949 4 4 candidates=0
+sw100b sw100a 2959 2960 4 2 candidates=0
+sw100b sw100a 3057 3058 5 1 candidates=0
+sw100b sw100a 3068 3069 4 3 candidates=0
+sw133b sw133a 3762 3763 4 3 candidates=0
+sw133b sw133a 3783 3784 4 4 candidates=0
+sw133b sw133a 3838 3839 6 4 candidates=0
+sw133b sw133a 3851 3852 3 2 candidates=0
+sw133b sw133a 3866 3867 4 1 candidates=0
+sw133b sw133a 3870 3871 4 2 candidates=0
+extra sw090a 19 19 1.06688 8
+extra sw103a 2 2 0 2
+extra total 21 21 1.06688 10 attempts 19
+sw090a sw090b 2008 2009 3 1 candidates=0
+sw090a sw090b 2029 2030 4 1 candidates=0
+sw090a sw090b 2035 2036 5 5 candidates=0
+sw090a sw090b 2041 2042 5 4 link=2326,2327 guards=95 lag_us=53,49 offsets_us=-1449805141.5,-1449804517.5 err_us=(3452.5, 2824.5) IPI=3.3833333,3.3833333->3.325,3.325 split=False
+sw090a sw090b 2050 2051 4 3 candidates=0
+sw090a sw090b 2060 2061 3 2 link=2345,2346 guards=93 lag_us=-41,-6 offsets_us=-1449805712.5,-1449805711.0 err_us=(-4.5, 29.0) IPI=3.4833333,3.4833333->3.5,3.5 split=False
+sw090a sw090b 2072 2073 5 3 candidates=0
+sw090a sw090b 2074 2075 4 3 candidates=0
+sw090a sw090b 2076 2077 3 1 candidates=0
+sw090a sw090b 2094 2095 4 3 link=2379,2380 guards=135 lag_us=-15,9612 offsets_us=-1449765955.0,-1449765866.0 err_us=(-9567.0, -29.0) IPI=3.3583333,3.3583333->3.2333333,3.4333333 split=False
+sw090a sw090b 2100 2101 5 5 candidates=0
+sw090a sw090b 2126 2127 4 2 candidates=0
+sw090a sw090b 2166 2167 11 4 candidates=0
+sw090a sw090b 2168 2169 12 2 link=2455,2456 guards=140 lag_us=37,-66 offsets_us=-1449671003.0,-1449668654.0 err_us=(2489.0, 37.0) IPI=1.6666667,1.6666667->3.3416667,3.3416667 split=False
+sw090a sw090b 2173 2174 2 4 candidates=0
+sw090a sw090b 2186 2187 2 1 candidates=0
+sw090a sw090b 2188 2189 3 2 candidates=0
+sw090a sw090b 2203 2204 4 2 link=2490,2491 guards=139 lag_us=-29,-8 offsets_us=-1449669720.5,-1449669856.0 err_us=(-53.5, 103.0) IPI=1.0666667,1.0666667->3.4666667,3.4666667 split=False
+sw090a sw090b 2225 2226 4 2 link=2512,2513 guards=119 lag_us=17,-9 offsets_us=-1449665705.0,-1449665807.0 err_us=(6.0, 82.0) IPI=3.45,3.45->3.3666667,3.3666667 split=False
+S07 <100us mark pairs, row pairs 8 5
+S07 sub-sample gaps incl zeros (row, gap) [(106, 4), (110, 8), (110, 9), (110, 10), (156, 1), (156, 3), (156, 4), (156, 5), (182, 3), (182, 4), (182, 5), (182, 6), (161, 5), (161, 6), (169, 4), (166, 3)]
+crop 39 1224 error_frames -1.0000 duration_ok False
+crop 40 1251 error_frames -0.2320 duration_ok True

@@ -1,0 +1,167 @@
+S01
+all B 182 k 721/35425 max_gain_ms 1.0518
+dual 181 11 table 81 15 18 67 correct% prior always never 79.769 53.831 46.169
+separation start prior actual; advantage prior actual 210.1839 229.2273 229.8057 45.0268 51.8383
+roles movable 157 138 91 adv_ms hit% realMinusRef_ms pp 41.9235 53.051 9.9149 0.780
+order movable 133 117 72 adv_ms hit% realMinusRef_ms pp 51.6841 53.173 0.1543 0.658
+orderMinusRoles_ms pp 9.7606 0.122
+same B 119 k 721/35425 max_gain_ms 0.3037
+dual 118 10 table 59 10 8 41 correct% prior always never 82.989 52.022 47.978
+separation start prior actual; advantage prior actual 236.3077 242.3310 248.2573 44.5002 45.3764
+roles movable 94 82 51 adv_ms hit% realMinusRef_ms pp 44.8136 52.529 0.5628 -0.507
+order movable 81 73 39 adv_ms hit% realMinusRef_ms pp 43.3019 50.998 2.0745 1.023
+orderMinusRoles_ms pp -1.5117 -1.531
+switch B 63 k 1858/76575 max_gain_ms 2.0292
+dual 63 9 table 22 5 10 26 correct% prior always never 61.132 46.255 53.745
+separation start prior actual; advantage prior actual 159.1845 229.9432 201.7621 13.1581 39.0343
+roles movable 40 33 23 adv_ms hit% realMinusRef_ms pp 33.2380 45.034 5.7962 1.221
+order movable 25 23 10 adv_ms hit% realMinusRef_ms pp 42.6197 46.296 -3.5855 -0.041
+orderMinusRoles_ms pp 9.3817 1.262
+disjoint B 129 k 721/35425 max_gain_ms 1.1075
+dual 129 11 table 58 8 12 51 correct% prior always never 79.441 56.026 43.974
+separation start prior actual; advantage prior actual 219.5941 245.9868 225.1999 35.2186 57.6586
+roles movable 96 86 46 adv_ms hit% realMinusRef_ms pp 46.2648 52.708 11.3938 3.318
+order movable 73 66 34 adv_ms hit% realMinusRef_ms pp 57.2531 55.266 0.4055 0.760
+orderMinusRoles_ms pp 10.9883 2.558
+omit/061b B 118 k 721/35425 max_gain_ms 0.9503
+dual 117 10 table 51 9 14 43 correct% prior always never 79.308 53.902 46.098
+separation start prior actual; advantage prior actual 208.4424 226.3313 228.1137 47.3855 52.7232
+roles movable 99 83 48 adv_ms hit% realMinusRef_ms pp 46.0235 53.853 6.6997 0.049
+order movable 80 67 31 adv_ms hit% realMinusRef_ms pp 53.2864 53.330 -0.5632 0.571
+orderMinusRoles_ms pp 7.2629 -0.522
+omit/078a B 141 k 8557/377700 max_gain_ms 1.1485
+dual 140 10 table 58 13 16 53 correct% prior always never 78.721 53.117 46.883
+separation start prior actual; advantage prior actual 207.9232 229.5600 231.0190 39.0099 47.3242
+roles movable 122 108 73 adv_ms hit% realMinusRef_ms pp 35.9184 52.336 11.4058 0.781
+order movable 106 94 65 adv_ms hit% realMinusRef_ms pp 46.7512 52.357 0.5730 0.759
+orderMinusRoles_ms pp 10.8328 0.022
+omit/090a B 160 k 1858/76575 max_gain_ms 1.2857
+dual 159 10 table 68 15 17 59 correct% prior always never 78.200 52.851 47.149
+separation start prior actual; advantage prior actual 215.9582 237.1197 237.2175 45.6108 54.1423
+roles movable 140 126 89 adv_ms hit% realMinusRef_ms pp 43.2340 52.083 10.9083 0.767
+order movable 116 107 71 adv_ms hit% realMinusRef_ms pp 54.0403 51.899 0.1020 0.952
+orderMinusRoles_ms pp 10.8063 -0.184
+omit/091b B 175 k 721/35425 max_gain_ms 0.7959
+dual 174 10 table 80 15 17 62 correct% prior always never 79.174 56.357 43.643
+separation start prior actual; advantage prior actual 209.6180 220.9867 217.7577 51.1152 52.8850
+roles movable 151 134 90 adv_ms hit% realMinusRef_ms pp 50.0816 56.213 2.8034 0.144
+order movable 133 117 72 adv_ms hit% realMinusRef_ms pp 52.7153 55.633 0.1697 0.724
+orderMinusRoles_ms pp 2.6337 -0.581
+omit/097a B 176 k 1059/48110 max_gain_ms 1.0567
+dual 175 10 table 80 12 18 65 correct% prior always never 82.745 57.548 42.452
+separation start prior actual; advantage prior actual 216.0972 237.3482 228.7439 48.9232 63.1160
+roles movable 151 132 87 adv_ms hit% realMinusRef_ms pp 49.5126 55.023 13.6033 2.525
+order movable 127 111 70 adv_ms hit% realMinusRef_ms pp 63.0729 56.823 0.0430 0.724
+orderMinusRoles_ms pp 13.5603 1.800
+omit/100b B 166 k 8479/341800 max_gain_ms 1.4788
+dual 166 10 table 74 14 18 60 correct% prior always never 78.412 54.548 45.452
+separation start prior actual; advantage prior actual 208.7322 225.7720 222.1181 45.6141 58.6686
+roles movable 143 124 81 adv_ms hit% realMinusRef_ms pp 47.6968 53.690 10.9718 0.858
+order movable 120 104 62 adv_ms hit% realMinusRef_ms pp 55.9037 53.823 2.7649 0.724
+orderMinusRoles_ms pp 8.2070 0.134
+omit/106a B 174 k 1858/76575 max_gain_ms 1.0705
+dual 173 10 table 80 13 14 66 correct% prior always never 85.245 52.964 47.036
+separation start prior actual; advantage prior actual 198.7222 213.4074 222.0450 50.5349 53.5449
+roles movable 151 132 85 adv_ms hit% realMinusRef_ms pp 42.2581 52.106 11.2868 0.858
+order movable 129 113 68 adv_ms hit% realMinusRef_ms pp 53.3752 52.240 0.1697 0.724
+orderMinusRoles_ms pp 11.1171 0.134
+omit/114b B 181 k 721/35425 max_gain_ms 0.9523
+dual 180 10 table 80 15 18 67 correct% prior always never 77.745 49.214 50.786
+separation start prior actual; advantage prior actual 188.2222 219.9841 223.2415 27.9012 30.1518
+roles movable 157 138 91 adv_ms hit% realMinusRef_ms pp 19.2454 48.356 10.9064 0.858
+order movable 133 117 72 adv_ms hit% realMinusRef_ms pp 29.9821 48.490 0.1697 0.724
+orderMinusRoles_ms pp 10.7367 0.134
+omit/115b B 181 k 8479/341800 max_gain_ms 0.9147
+dual 180 10 table 81 15 18 66 correct% prior always never 77.745 59.214 40.786
+separation start prior actual; advantage prior actual 214.5622 233.6078 234.8709 53.3338 59.5730
+roles movable 157 138 91 adv_ms hit% realMinusRef_ms pp 48.6666 58.356 10.9064 0.858
+order movable 133 117 72 adv_ms hit% realMinusRef_ms pp 59.4033 58.490 0.1697 0.724
+orderMinusRoles_ms pp 10.7367 0.134
+omit/119a B 181 k 721/35425 max_gain_ms 0.8992
+dual 180 10 table 80 15 18 67 correct% prior always never 77.745 49.214 50.786
+separation start prior actual; advantage prior actual 227.2422 249.7010 251.2844 41.6094 49.1022
+roles movable 157 138 91 adv_ms hit% realMinusRef_ms pp 38.1958 48.356 10.9064 0.858
+order movable 133 117 72 adv_ms hit% realMinusRef_ms pp 48.9325 48.490 0.1697 0.724
+orderMinusRoles_ms pp 10.7367 0.134
+omit/133b B 167 k 721/35425 max_gain_ms 1.1604
+dual 166 10 table 78 14 12 62 correct% prior always never 82.412 53.214 46.786
+separation start prior actual; advantage prior actual 216.5022 227.6821 231.4517 44.2564 48.9908
+roles movable 142 127 84 adv_ms hit% realMinusRef_ms pp 40.3253 53.190 8.6655 0.025
+order movable 120 106 65 adv_ms hit% realMinusRef_ms pp 51.0620 53.323 -2.0712 -0.109
+orderMinusRoles_ms pp 10.7367 0.134
+first miss ('sw061b001_124', (9, 10, 11, 12)) errors_ms 17.1920 81.7580 separations_ms start prior actual 139.7000 113.2630 0.0290
+S19A
+all B 175 k 721/35425 max_gain_ms 1.0768
+dual 170 11 table 76 13 17 64 correct% prior always never 79.674 54.729 45.271
+separation start prior actual; advantage prior actual 214.9317 233.2482 237.5099 48.9406 53.8933
+roles movable 147 128 82 adv_ms hit% realMinusRef_ms pp 39.8710 52.511 14.0223 2.218
+order movable 125 109 67 adv_ms hit% realMinusRef_ms pp 53.6581 54.071 0.2352 0.657
+orderMinusRoles_ms pp 13.7871 1.560
+same B 115 k 263/21875 max_gain_ms 0.1951
+dual 113 10 table 57 9 8 39 correct% prior always never 82.141 54.006 45.994
+separation start prior actual; advantage prior actual 240.2647 242.8564 251.0923 51.8719 48.8191
+roles movable 91 79 48 adv_ms hit% realMinusRef_ms pp 43.0136 53.174 5.8055 0.831
+order movable 79 71 37 adv_ms hit% realMinusRef_ms pp 46.6742 52.958 2.1449 1.047
+orderMinusRoles_ms pp 3.6606 -0.216
+switch B 60 k 1858/76575 max_gain_ms 2.0823
+dual 57 8 table 19 4 9 25 correct% prior always never 68.756 51.359 48.641
+separation start prior actual; advantage prior actual 173.3735 252.3276 220.2883 14.9936 46.8578
+roles movable 37 30 18 adv_ms hit% realMinusRef_ms pp 39.6842 50.469 7.1736 0.890
+order movable 23 21 8 adv_ms hit% realMinusRef_ms pp 50.9284 51.495 -4.0707 -0.136
+orderMinusRoles_ms pp 11.2442 1.025
+disjoint B 126 k 721/35425 max_gain_ms 1.1257
+dual 122 11 table 55 7 11 49 correct% prior always never 80.606 58.106 41.894
+separation start prior actual; advantage prior actual 225.9647 250.6282 231.0596 40.4735 61.9713
+roles movable 89 79 42 adv_ms hit% realMinusRef_ms pp 49.4955 54.996 12.4758 3.110
+order movable 70 63 32 adv_ms hit% realMinusRef_ms pp 61.0991 57.256 0.8722 0.850
+orderMinusRoles_ms pp 11.6036 2.261
+May
+all B 12 k 12323/369926 max_gain_ms 0.9708
+dual 11 2 table 7 2 0 2 correct% prior always never 88.889 58.333 41.667
+separation start prior actual; advantage prior actual 311.8945 252.7181 255.3322 118.3527 113.1246
+roles movable 9 9 8 adv_ms hit% realMinusRef_ms pp 90.1556 51.389 22.9690 6.944
+order movable 9 9 6 adv_ms hit% realMinusRef_ms pp 104.1527 55.556 8.9719 2.778
+orderMinusRoles_ms pp 13.9971 4.167
+same B 8 k 0 max_gain_ms 0.0000
+dual 8 2 table 5 2 0 1 correct% prior always never 83.333 58.333 41.667
+separation start prior actual; advantage prior actual 332.6907 288.5523 284.8579 88.2770 95.6657
+roles movable 5 5 5 adv_ms hit% realMinusRef_ms pp 95.6657 58.333 0.0000 0.000
+order movable 5 5 5 adv_ms hit% realMinusRef_ms pp 95.6657 58.333 0.0000 0.000
+orderMinusRoles_ms pp 0.0000 0.000
+switch B 4 k 12323/369926 max_gain_ms 9.9509
+dual 3 1 table 2 0 0 1 correct% prior always never 100.000 66.667 33.333
+separation start prior actual; advantage prior actual 211.4123 93.5243 151.6693 235.7760 119.4860
+roles movable 3 3 2 adv_ms hit% realMinusRef_ms pp 14.0884 33.333 105.3976 33.333
+order movable 2 2 1 adv_ms hit% realMinusRef_ms pp 65.6547 50.000 53.8313 16.667
+orderMinusRoles_ms pp 51.5662 16.667
+disjoint B 8 k 12323/369926 max_gain_ms 1.5838
+dual 8 2 table 6 1 0 1 correct% prior always never 91.667 66.667 33.333
+separation start prior actual; advantage prior actual 325.0488 256.0290 260.3213 138.0397 129.4550
+roles movable 5 5 5 adv_ms hit% realMinusRef_ms pp 89.3981 55.556 40.0569 11.111
+order movable 4 4 2 adv_ms hit% realMinusRef_ms pp 129.4550 66.667 0.0000 0.000
+orderMinusRoles_ms pp 40.0569 11.111
+May-alt
+all B 7 k 0 max_gain_ms 0.0000
+dual 7 2 table 3 1 1 2 correct% prior always never 80.000 55.000 45.000
+separation start prior actual; advantage prior actual 317.9189 269.0107 275.4016 147.2702 172.9079
+roles movable 4 4 0 adv_ms hit% realMinusRef_ms pp 199.9047 55.000 -26.9968 0.000
+order movable 2 2 0 adv_ms hit% realMinusRef_ms pp 172.9079 55.000 0.0000 0.000
+orderMinusRoles_ms pp -26.9968 0.000
+same B 5 k 0 max_gain_ms 0.0000
+dual 5 2 table 3 1 0 1 correct% prior always never 83.333 58.333 41.667
+separation start prior actual; advantage prior actual 357.8839 235.8897 234.9575 243.9883 245.8528
+roles movable 2 2 0 adv_ms hit% realMinusRef_ms pp 245.8528 58.333 0.0000 0.000
+order movable 2 2 0 adv_ms hit% realMinusRef_ms pp 245.8528 58.333 0.0000 0.000
+orderMinusRoles_ms pp 0.0000 0.000
+switch B 2 k 0 max_gain_ms 0.0000
+dual 2 1 table 0 0 1 1 correct% prior always never 50.000 50.000 50.000
+separation start prior actual; advantage prior actual 186.7510 368.8090 431.2435 -116.8460 -49.6180
+roles movable 2 2 0 adv_ms hit% realMinusRef_ms pp 85.3660 50.000 -134.9840 0.000
+order movable 0 0 0 adv_ms hit% realMinusRef_ms pp -49.6180 50.000 0.0000 0.000
+orderMinusRoles_ms pp -134.9840 0.000
+disjoint B 6 k 0 max_gain_ms 0.0000
+dual 6 2 table 2 1 1 2 correct% prior always never 75.000 50.000 50.000
+separation start prior actual; advantage prior actual 316.8045 297.9067 300.8886 99.6130 141.6735
+roles movable 2 2 0 adv_ms hit% realMinusRef_ms pp 175.4195 50.000 -33.7460 0.000
+order movable 0 0 0 adv_ms hit% realMinusRef_ms pp 141.6735 50.000 0.0000 0.000
+orderMinusRoles_ms pp -33.7460 0.000

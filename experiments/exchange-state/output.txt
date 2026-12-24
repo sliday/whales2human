@@ -1,0 +1,5 @@
+64 exchanges: 30 going down, 18 coming up, 16 staying shallow
+MAIN: 95.6% of pairs ranked right, chance 50.3% (30.7% to 69.2%), p = 0.0002
+READING: FOUND
+without the number of codas and of kinds: 89.8% of pairs ranked right, chance 50.5% (31.0% to 68.6%), p = 0.0002
+without one encounter: 061 93%, 078 96%, 090+091 95%, 103 96%, 106 95%, 115 96%, 133+134 95%

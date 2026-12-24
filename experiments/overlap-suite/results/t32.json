@@ -1,0 +1,33 @@
+{
+  "task_id": "T32",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 411,
+  "n_cue1": 330,
+  "n_cue0": 81,
+  "mixed_dates": 4,
+  "dev_base": 0.155614,
+  "dev_cue": 0.160735,
+  "dev_gain": -0.005122,
+  "dev_rel_pct": -3.291,
+  "full_beta": 0.751457,
+  "sign_folds": "7/7",
+  "jk_min": -0.012695,
+  "jk_max": 0.00585,
+  "p_rot": 0.925075,
+  "n_rot": 1000,
+  "placebo_gain": null,
+  "placebo_beta": null,
+  "later_n": 83,
+  "later_c1": 66,
+  "later_mixed": 5,
+  "later_gain": -0.002331,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5b": false
+  },
+  "name": "next_b_within_5s"
+}

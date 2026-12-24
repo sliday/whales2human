@@ -1,0 +1,8 @@
+35 tags, 7811 rows; Azores 20, GoM 7, Norway 3, Mediterranean 2, not named 2, Kaikoura 1
+THE VOTE, other seas: 35 tags, 33 dates, slope -0.003 spreads (95% -0.033 to +0.028), plus on 17, gaps moved round -0.002, one-sided p 0.5449
+   Azores: -0.014, plus on 8 of 20
+   GoM: -0.006, plus on 4 of 7
+   Kaikoura: +0.038, plus on 1 of 1
+   Mediterranean: +0.132, plus on 2 of 2
+   Norway: +0.001, plus on 2 of 3
+   not named: -0.045, plus on 0 of 2

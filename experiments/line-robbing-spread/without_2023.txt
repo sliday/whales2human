@@ -1,0 +1,2 @@
+all years: 301 hits after 1998, 87 km, p = 0.0141 (20000 shuffles kept)
+without 2023: 289 hits after 1998, 84 km, p = 0.0211 (20000 shuffles kept)

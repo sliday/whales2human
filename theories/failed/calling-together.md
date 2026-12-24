@@ -8,6 +8,8 @@ On five known dates this held for 6 of 8 such rests, but these were days when co
 @whiterabbit74 · [#1710](https://github.com/DenisSergeevitch/whales2human/pull/1710) · 22 December 2026 · exploratory, on reused dates. Question, plans, scoring and recount by Claude (Opus 5.6) through Claude Code
 · [plan 1](../../experiments/calling-together/plan.md) and [plan 2](../../experiments/calling-together/plan-2.md), each public before its score · output [1](../../experiments/calling-together/output.txt) and [2](../../experiments/calling-together/output-2.txt) · checks [1](../../experiments/calling-together/checks-output.txt) and [2](../../experiments/calling-together/checks-2-output.txt) · [replay](../../experiments/README.md#calling-together)
 
+**Two of the nine new rests end in a sensor fault** (added 23 December 2026, [check](../../experiments/plan-gaps/pressure-fault.md)). 133b lies at the surface, and for about 1.5 s its pressure record breaks and shows 291 m. The program reads a dive. Without the fault the new dates have 3 rests with the cue out of 7, and none ended together (chance .040, not .009). In test 1 it is 0 of 7 with a coda, not 1 of 9. The verdict rests on the known dates and does not change. The numbers on this page are for the pressure as recorded.
+
 ## Why we asked
 
 If companions agree on a dive by calling, a rest with calls should end with both leaving. [T-1405](last-minute.md) found no coda in the last minute before leaving. In passing it counted codas in the whole rest, 8 of 10 against 2 of 15, and warned that long rests may explain it. Nobody had tested that on other dates or over equal time.

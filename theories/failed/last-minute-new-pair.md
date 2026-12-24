@@ -17,6 +17,8 @@ The leads of [T-1405](last-minute.md), no coda just before two companions leave 
 A second program sharing no code finds the same four stays, 0 and 1. The maintainer and @sergey-nechaev each recounted it with their own code and agree.
 A stay begins at the last moment below 50 m before the whale leaves, and every overlap of a minute or more counts. The plan did not say the 50 m. Beginning at 200 m gives six stays and at 10 m two (@sergey-nechaev), and no joint departure either. An earlier version of this page described the rule wrongly.
 
+**Two of the four stays end in a sensor fault** (added 23 December 2026, [blind readers](../../experiments/plan-gaps/readers-1452.md)). At 20,461 s of its own time 133b lies at the surface, and for about 1.5 s its pressure record jumps between −4,025 and +291 m. The program reads this as a dive. With a 1 s running median two stays are left, with departures 17.6 and 21.8 minutes apart and no coda in the two minutes before or after. The near miss below goes too, since it rests on a similar fault at the start of the record. Of 8 single departures 1 has a coda after, not 2 of 10. There is still no joint departure and no verdict. The table above and the list below are left as published.
+
 ## Looked at after the score
 
 - **One near miss, and it speaks against the lead.** Once the two left within a minute of each other, but both had been up for only a second, so the rule leaves it out. No coda is listed in the two minutes before or after.

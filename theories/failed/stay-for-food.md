@@ -14,6 +14,8 @@ The test would have found 1.5 extra minutes per usual spread of the cue in 84% o
 [Plan, pushed before the score](../../experiments/stay-for-food/plan.md) (`0e847be5`) · [full output](../../experiments/stay-for-food/output.txt) · [replay](../../experiments/README.md#stay-for-food).
 Exploratory: every date was used in this project before. Parent: [T01](../current/dive-intention.md).
 
+*Added 2026-12-24 ([#2481](https://github.com/DenisSergeevitch/whales2human/pull/2481)):* The Norwegian pair 241a/b, 16 of the 46 hunts, was in a sonar experiment ([S164F](../../SOURCES.md#s164f-double-deployments)). Its hunts here all lie in minutes without sonar, as planned. Without the pair the second program gives +0.15 on 30 hunts, p = .38 ([sonar audit](../../experiments/sonar-audit/README.md)).
+
 ## The score
 
 46 hunts of 8 listeners on four dates, from click times ([S429C](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales)).
@@ -44,6 +46,7 @@ Chosen after the score, in [checks.py](../../experiments/stay-for-food/checks.py
 - **Other limits for a buzz.** Gaps under 0.05 s: +0.11, p .41. Under 0.2 s: +0.08, p .38. An earlier version of this page gave −0.01 and +0.22. Those runs also dropped the rule that joins bursts less than 1 s apart, as @sergey-nechaev found.
 - **Independent recount in review.** [@sergey-nechaev's agent](https://github.com/DenisSergeevitch/whales2human/pull/1445#issuecomment-7957081822) rebuilt the score from the plan in its own code: 46 hunts, +0.3306, p .200, and the same planned checks. It did not check the power table, the far pair, the pauses or the clocks.
 - **Two details the plan leaves out.** A record begins at second 0 of the tag's clock, not at the first click. The usual number at a phase also counts buzzes after a hunt's last usual click. Without those the slope is +0.32, p .20.
+- **A third** (added 23 December 2026, [blind readers](../../experiments/plan-gaps/readers.md)). A companion's hunt counts even if its start is not on record. Without such hunts there are 45 cases and the slope is +0.15.
 - **Without any one listener:** +0.08 to +0.52, p .09 to .42.
 - **Companion's clock moved by 1 to 4 hours:** the slope averages −0.02, and 11% of 53 such worlds reach the true +0.33.
 - **Recount.** [recount.py](../../experiments/stay-for-food/recount.py) uses plain loops and shares no code with the scorer. Same 46 hunts, slope +0.331, p .20. The same agent wrote both.

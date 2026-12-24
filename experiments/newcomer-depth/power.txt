@@ -1,0 +1,3 @@
+  true slope 0.0: the plan holds in 4% of 80 draws
+  true slope 0.3: the plan holds in 52% of 80 draws
+  true slope 0.5: the plan holds in 84% of 80 draws

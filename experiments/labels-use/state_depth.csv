@@ -1,0 +1,279 @@
+tag,state,depth,median_m,to 0.5,0.5-1,1-2,2-5,5-50,50-200,over 200
+sw14_106a,level at surface,corrected,0.48,1207,981,21,0,0,0,0
+sw14_106a,"surface, no label",corrected,0.45,115,49,23,31,0,0,0
+sw14_106a,descent,corrected,436.39,0,0,0,0,138,418,2107
+sw14_106a,bottom,corrected,732.74,0,0,0,0,0,0,7924
+sw14_106a,ascent,corrected,436.74,0,0,0,0,126,326,1444
+sw14_106a,level at surface,raw,0.11,2187,22,0,0,0,0,0
+sw14_106a,"surface, no label",raw,0.11,158,21,12,27,0,0,0
+sw14_106a,descent,raw,435.90,0,0,0,0,139,417,2107
+sw14_106a,bottom,raw,733.71,0,0,0,0,0,0,7924
+sw14_106a,ascent,raw,436.21,0,0,0,0,126,327,1443
+sw14_106b,upright rest,corrected,7.41,0,0,0,5,138,0,0
+sw14_106b,level at surface,corrected,0.22,8232,763,82,478,1201,0,0
+sw14_106b,"surface, no label",corrected,4.40,287,91,79,445,561,0,0
+sw14_106b,"shallow, no label",corrected,14.23,0,0,0,0,1277,0,0
+sw14_106b,descent,corrected,259.29,0,0,0,0,271,873,1917
+sw14_106b,bottom,corrected,459.74,0,0,0,0,0,59,11316
+sw14_106b,ascent,corrected,248.90,0,0,0,0,302,724,1443
+sw14_106b,upright rest,raw,7.46,0,0,0,5,138,0,0
+sw14_106b,level at surface,raw,0.17,8658,185,244,500,1169,0,0
+sw14_106b,"surface, no label",raw,4.31,302,47,100,480,534,0,0
+sw14_106b,"shallow, no label",raw,14.38,0,0,0,2,1275,0,0
+sw14_106b,descent,raw,259.40,0,0,0,1,270,872,1918
+sw14_106b,bottom,raw,460.10,0,0,0,0,0,59,11316
+sw14_106b,ascent,raw,248.81,0,0,0,4,301,722,1442
+sw14_114a,upright rest,corrected,6.74,0,0,0,15,983,0,0
+sw14_114a,level at surface,corrected,0.14,5281,13,16,111,0,0,0
+sw14_114a,"surface, no label",corrected,1.80,254,35,43,193,121,0,0
+sw14_114a,"shallow, no label",corrected,10.37,0,0,0,0,1275,0,0
+sw14_114a,descent,corrected,334.59,0,0,0,0,161,553,1813
+sw14_114a,bottom,corrected,548.90,0,0,0,0,0,0,9235
+sw14_114a,ascent,corrected,261.15,0,0,0,0,211,644,1333
+sw14_114a,upright rest,raw,6.63,0,0,0,16,982,0,0
+sw14_114a,level at surface,raw,0.02,5290,6,22,103,0,0,0
+sw14_114a,"surface, no label",raw,1.64,263,36,45,190,112,0,0
+sw14_114a,"shallow, no label",raw,10.18,0,0,0,16,1259,0,0
+sw14_114a,descent,raw,334.48,0,0,0,0,162,552,1813
+sw14_114a,bottom,raw,549.77,0,0,0,0,0,0,9235
+sw14_114a,ascent,raw,260.96,0,0,0,0,212,644,1332
+sw14_114b,level at surface,corrected,0.41,1483,822,90,0,0,0,0
+sw14_114b,"surface, no label",corrected,0.49,184,80,62,40,0,0,0
+sw14_114b,descent,corrected,396.45,0,0,0,0,156,532,2036
+sw14_114b,bottom,corrected,650.07,0,0,0,0,0,0,10689
+sw14_114b,ascent,corrected,342.85,0,0,0,0,182,538,1709
+sw14_114b,level at surface,raw,0.26,1890,464,41,0,0,0,0
+sw14_114b,"surface, no label",raw,0.35,196,83,49,38,0,0,0
+sw14_114b,descent,raw,396.34,0,0,0,1,155,533,2035
+sw14_114b,bottom,raw,650.85,0,0,0,0,0,0,10689
+sw14_114b,ascent,raw,342.74,0,0,0,1,181,539,1708
+sw14_119a,level at surface,corrected,0.31,5192,601,8,11,0,0,0
+sw14_119a,"surface, no label",corrected,0.37,293,56,47,108,0,0,0
+sw14_119a,"shallow, no label",corrected,22.87,0,0,0,0,2110,222,0
+sw14_119a,descent,corrected,445.35,0,0,0,0,307,889,4279
+sw14_119a,bottom,corrected,710.66,0,0,0,0,0,0,12477
+sw14_119a,ascent,corrected,343.24,0,0,0,0,331,870,2704
+sw14_119a,level at surface,raw,0.12,4636,933,229,13,1,0,0
+sw14_119a,"surface, no label",raw,0.36,267,71,52,101,13,0,0
+sw14_119a,"shallow, no label",raw,23.67,0,0,0,0,2101,231,0
+sw14_119a,descent,raw,445.11,0,0,0,1,307,890,4277
+sw14_119a,bottom,raw,711.27,0,0,0,0,0,0,12477
+sw14_119a,ascent,raw,342.98,0,0,0,1,332,869,2703
+sw14_119b,level at surface,corrected,0.33,3253,672,6,8,0,0,0
+sw14_119b,"surface, no label",corrected,0.43,582,149,51,85,0,0,0
+sw14_119b,"shallow, no label",corrected,23.01,0,0,0,0,2072,215,0
+sw14_119b,descent,corrected,433.78,0,0,0,0,171,587,2654
+sw14_119b,bottom,corrected,675.74,0,0,0,0,0,0,9480
+sw14_119b,ascent,corrected,348.93,0,0,0,0,197,551,1785
+sw14_119b,level at surface,raw,0.11,3162,0,762,15,0,0,0
+sw14_119b,"surface, no label",raw,0.22,670,37,75,69,16,0,0
+sw14_119b,"shallow, no label",raw,23.72,0,0,0,0,2058,229,0
+sw14_119b,descent,raw,433.99,0,0,0,1,170,587,2654
+sw14_119b,bottom,raw,676.84,0,0,0,0,0,0,9480
+sw14_119b,ascent,raw,348.84,0,0,0,1,196,552,1784
+sw15_061a,level at surface,corrected,0.21,2650,37,246,21,0,0,0
+sw15_061a,"surface, no label",corrected,0.68,71,44,44,29,0,0,0
+sw15_061a,descent,corrected,370.55,0,0,0,0,151,419,1519
+sw15_061a,bottom,corrected,593.38,0,0,0,0,0,0,6467
+sw15_061a,ascent,corrected,315.08,0,0,0,0,157,402,1120
+sw15_061a,level at surface,raw,-0.08,2686,1,0,256,11,0,0
+sw15_061a,"surface, no label",raw,0.48,99,20,19,47,3,0,0
+sw15_061a,descent,raw,371.41,0,0,0,0,151,418,1520
+sw15_061a,bottom,raw,594.36,0,0,0,0,0,0,6467
+sw15_061a,ascent,raw,314.60,0,0,0,1,156,403,1119
+sw15_061b,level at surface,corrected,0.27,3791,800,7,13,48,0,0
+sw15_061b,"surface, no label",corrected,0.58,643,106,70,429,104,0,0
+sw15_061b,"shallow, no label",corrected,67.56,0,0,0,0,918,1138,0
+sw15_061b,descent,corrected,351.24,0,0,0,0,171,604,2034
+sw15_061b,bottom,corrected,729.65,0,0,0,0,0,0,8562
+sw15_061b,ascent,corrected,405.55,0,0,0,0,194,563,2110
+sw15_061b,level at surface,raw,-0.02,4372,223,7,11,46,0,0
+sw15_061b,"surface, no label",raw,0.40,718,47,80,427,80,0,0
+sw15_061b,"shallow, no label",raw,67.11,0,0,0,22,899,1135,0
+sw15_061b,descent,raw,350.96,0,0,0,2,172,601,2034
+sw15_061b,bottom,raw,730.87,0,0,0,0,0,0,8562
+sw15_061b,ascent,raw,405.25,0,0,0,1,195,563,2108
+sw15_061c,level at surface,corrected,0.45,2492,1643,12,136,0,0,0
+sw15_061c,"surface, no label",corrected,0.50,316,101,83,97,37,0,0
+sw15_061c,"shallow, no label",corrected,8.87,0,0,0,0,317,14,0
+sw15_061c,descent,corrected,358.80,0,0,0,0,221,690,2396
+sw15_061c,bottom,corrected,597.56,0,0,0,0,0,0,10406
+sw15_061c,ascent,corrected,302.85,0,0,0,0,228,726,1828
+sw15_061c,level at surface,raw,0.04,3530,609,48,96,0,0,0
+sw15_061c,"surface, no label",raw,0.09,351,78,60,102,43,0,0
+sw15_061c,"shallow, no label",raw,8.18,0,0,0,19,299,13,0
+sw15_061c,descent,raw,358.64,0,0,0,1,222,689,2395
+sw15_061c,bottom,raw,598.33,0,0,0,0,0,0,10406
+sw15_061c,ascent,raw,302.51,0,0,0,1,229,725,1827
+sw15_078a,level at surface,corrected,1.05,694,912,2021,1,0,0,0
+sw15_078a,"surface, no label",corrected,0.98,83,87,115,48,0,0,0
+sw15_078a,descent,corrected,382.62,0,0,0,0,204,583,2216
+sw15_078a,bottom,corrected,660.29,0,0,0,0,0,0,11434
+sw15_078a,ascent,corrected,360.30,0,0,0,0,194,594,1985
+sw15_078a,level at surface,raw,0.34,2818,806,4,0,0,0,0
+sw15_078a,"surface, no label",raw,0.25,224,46,34,29,0,0,0
+sw15_078a,descent,raw,382.01,0,0,0,5,202,581,2215
+sw15_078a,bottom,raw,660.48,0,0,0,0,0,0,11434
+sw15_078a,ascent,raw,359.62,0,0,0,3,196,591,1983
+sw15_078b,upright rest,corrected,11.64,0,0,0,5,2911,0,0
+sw15_078b,level at surface,corrected,0.24,3976,542,23,41,0,0,0
+sw15_078b,"surface, no label",corrected,0.52,440,92,97,222,49,0,0
+sw15_078b,"shallow, no label",corrected,12.65,0,0,0,0,1391,0,0
+sw15_078b,descent,corrected,340.91,0,0,0,0,71,241,769
+sw15_078b,bottom,corrected,620.85,0,0,0,0,0,0,3913
+sw15_078b,ascent,corrected,321.70,0,0,0,0,88,208,605
+sw15_078b,upright rest,raw,11.46,0,0,0,5,2911,0,0
+sw15_078b,level at surface,raw,0.30,3869,646,18,44,5,0,0
+sw15_078b,"surface, no label",raw,0.60,383,164,78,199,76,0,0
+sw15_078b,"shallow, no label",raw,12.84,0,0,0,4,1387,0,0
+sw15_078b,descent,raw,340.13,0,0,0,2,69,242,768
+sw15_078b,bottom,raw,621.58,0,0,0,0,0,0,3913
+sw15_078b,ascent,raw,321.31,0,0,0,2,87,207,605
+sw15_078c,level at surface,corrected,0.68,1126,2195,673,6,0,0,0
+sw15_078c,"surface, no label",corrected,0.70,380,519,110,116,39,0,0
+sw15_078c,descent,corrected,374.14,0,0,0,0,289,922,3399
+sw15_078c,bottom,corrected,638.00,0,0,0,0,0,0,12775
+sw15_078c,ascent,corrected,368.41,0,0,0,0,312,726,2704
+sw15_078c,level at surface,raw,0.08,3631,362,2,5,0,0,0
+sw15_078c,"surface, no label",raw,0.05,892,103,36,100,33,0,0
+sw15_078c,descent,raw,373.24,0,0,0,5,287,924,3394
+sw15_078c,bottom,raw,638.43,0,0,0,0,0,0,12775
+sw15_078c,ascent,raw,367.88,0,0,0,6,312,725,2699
+sw15_085a,upright rest,corrected,11.21,0,0,0,13,3491,0,0
+sw15_085a,level at surface,corrected,0.13,9011,87,72,187,0,0,0
+sw15_085a,"surface, no label",corrected,0.59,417,55,80,308,0,0,0
+sw15_085a,"shallow, no label",corrected,14.65,0,0,0,0,3524,0,0
+sw15_085a,descent,corrected,442.50,0,0,0,0,211,693,3170
+sw15_085a,bottom,corrected,725.60,0,0,0,0,0,0,7539
+sw15_085a,ascent,corrected,388.26,0,0,0,0,221,591,2243
+sw15_085a,upright rest,raw,11.35,0,0,0,9,3495,0,0
+sw15_085a,level at surface,raw,-0.08,7861,183,1103,199,11,0,0
+sw15_085a,"surface, no label",raw,1.07,371,41,141,292,15,0,0
+sw15_085a,"shallow, no label",raw,14.67,0,0,0,45,3479,0,0
+sw15_085a,descent,raw,442.12,0,0,0,3,209,694,3168
+sw15_085a,bottom,raw,726.47,0,0,0,0,0,0,7539
+sw15_085a,ascent,raw,388.00,0,0,0,2,220,592,2241
+sw15_090a,upright rest,corrected,16.66,0,0,0,13,4774,0,0
+sw15_090a,level at surface,corrected,0.20,6924,406,9,29,5,0,0
+sw15_090a,"surface, no label",corrected,0.54,614,81,77,305,182,0,0
+sw15_090a,"shallow, no label",corrected,12.48,0,0,0,0,1822,0,0
+sw15_090a,descent,corrected,404.14,0,0,0,0,263,845,3399
+sw15_090a,bottom,corrected,705.73,0,0,0,0,0,0,13505
+sw15_090a,ascent,corrected,356.54,0,0,0,0,294,759,2545
+sw15_090a,upright rest,raw,16.23,0,0,0,18,4769,0,0
+sw15_090a,level at surface,raw,-0.02,6583,745,10,26,9,0,0
+sw15_090a,"surface, no label",raw,0.90,564,95,130,269,201,0,0
+sw15_090a,"shallow, no label",raw,12.96,0,0,0,9,1813,0,0
+sw15_090a,descent,raw,403.89,0,0,0,1,263,846,3397
+sw15_090a,bottom,raw,707.16,0,0,0,0,0,0,13505
+sw15_090a,ascent,raw,356.28,0,0,0,0,296,758,2544
+sw15_090c,level at surface,corrected,0.27,2760,488,24,128,0,0,0
+sw15_090c,"surface, no label",corrected,3.82,59,26,12,64,98,0,0
+sw15_090c,"shallow, no label",corrected,11.24,0,0,0,0,3797,0,0
+sw15_090c,level at surface,raw,0.29,2933,317,21,127,2,0,0
+sw15_090c,"surface, no label",raw,3.77,69,17,13,63,97,0,0
+sw15_090c,"shallow, no label",raw,11.15,0,0,0,4,3793,0,0
+sw15_091a,upright rest,corrected,90.35,0,0,0,0,0,675,0
+sw15_091a,level at surface,corrected,0.18,5290,1834,29,54,0,0,0
+sw15_091a,"surface, no label",corrected,0.51,270,114,35,123,0,0,0
+sw15_091a,"shallow, no label",corrected,26.58,0,0,0,0,1151,707,0
+sw15_091a,descent,corrected,437.91,0,0,0,0,295,923,4276
+sw15_091a,bottom,corrected,777.01,0,0,0,0,0,0,9325
+sw15_091a,ascent,corrected,440.98,0,0,0,0,323,828,3551
+sw15_091a,upright rest,raw,90.39,0,0,0,0,0,675,0
+sw15_091a,level at surface,raw,0.10,7111,22,22,52,0,0,0
+sw15_091a,"surface, no label",raw,0.24,359,38,45,100,0,0,0
+sw15_091a,"shallow, no label",raw,26.72,0,0,0,4,1144,710,0
+sw15_091a,descent,raw,437.81,0,0,0,1,296,922,4275
+sw15_091a,bottom,raw,777.89,0,0,0,0,0,0,9325
+sw15_091a,ascent,raw,440.79,0,0,0,2,322,828,3550
+sw15_091b,level at surface,corrected,0.62,1295,1962,187,0,0,0,0
+sw15_091b,"surface, no label",corrected,0.57,122,120,26,36,0,0,0
+sw15_091b,descent,corrected,451.24,0,0,0,0,147,422,2091
+sw15_091b,bottom,corrected,768.94,0,0,0,0,0,0,7393
+sw15_091b,ascent,corrected,394.29,0,0,0,0,156,423,1635
+sw15_091b,level at surface,raw,0.19,2991,453,0,0,0,0,0
+sw15_091b,"surface, no label",raw,0.18,236,18,18,32,0,0,0
+sw15_091b,descent,raw,450.74,0,0,0,4,144,421,2091
+sw15_091b,bottom,raw,769.65,0,0,0,0,0,0,7393
+sw15_091b,ascent,raw,393.80,0,0,0,2,154,423,1635
+sw15_097a,level at surface,corrected,0.18,2725,761,2,5,0,0,0
+sw15_097a,"surface, no label",corrected,0.41,156,64,28,37,0,0,0
+sw15_097a,"shallow, no label",corrected,10.14,0,0,0,0,43,0,0
+sw15_097a,descent,corrected,430.92,0,0,0,0,208,683,3062
+sw15_097a,bottom,corrected,728.76,0,0,0,0,0,0,9915
+sw15_097a,ascent,corrected,399.34,0,0,0,0,235,597,2258
+sw15_097a,level at surface,raw,0.08,3486,0,2,5,0,0,0
+sw15_097a,"surface, no label",raw,0.17,207,25,18,35,0,0,0
+sw15_097a,"shallow, no label",raw,10.08,0,0,0,0,43,0,0
+sw15_097a,descent,raw,430.90,0,0,0,2,208,683,3060
+sw15_097a,bottom,raw,729.91,0,0,0,0,0,0,9915
+sw15_097a,ascent,raw,399.26,0,0,0,0,237,595,2258
+sw15_100a,upright rest,corrected,10.32,0,0,0,10,7167,0,0
+sw15_100a,level at surface,corrected,0.09,3688,2,3,8,0,0,0
+sw15_100a,"surface, no label",corrected,0.17,386,41,33,121,0,0,0
+sw15_100a,"shallow, no label",corrected,16.25,0,0,0,0,705,0,0
+sw15_100a,descent,corrected,423.97,0,0,0,0,118,389,1728
+sw15_100a,bottom,corrected,698.12,0,0,0,0,0,0,4502
+sw15_100a,ascent,corrected,323.38,0,0,0,0,152,361,1096
+sw15_100a,upright rest,raw,10.02,0,0,0,17,7160,0,0
+sw15_100a,level at surface,raw,-0.12,3423,0,266,9,3,0,0
+sw15_100a,"surface, no label",raw,-0.00,392,24,54,110,1,0,0
+sw15_100a,"shallow, no label",raw,16.49,0,0,0,9,696,0,0
+sw15_100a,descent,raw,424.63,0,0,0,0,117,390,1728
+sw15_100a,bottom,raw,699.43,0,0,0,0,0,0,4502
+sw15_100a,ascent,raw,323.30,0,0,0,0,152,361,1096
+sw15_100b,upright rest,corrected,9.50,0,0,0,30,5342,0,0
+sw15_100b,level at surface,corrected,0.38,4717,1551,401,87,0,0,0
+sw15_100b,"surface, no label",corrected,1.31,331,122,116,391,24,0,0
+sw15_100b,"shallow, no label",corrected,16.02,0,0,0,0,738,0,0
+sw15_100b,descent,corrected,408.04,0,0,0,0,163,532,2215
+sw15_100b,bottom,corrected,711.53,0,0,0,0,0,0,7576
+sw15_100b,ascent,corrected,395.24,0,0,0,0,187,546,2045
+sw15_100b,upright rest,raw,9.41,0,0,0,35,5337,0,0
+sw15_100b,level at surface,raw,0.11,6549,117,18,72,0,0,0
+sw15_100b,"surface, no label",raw,1.06,433,52,112,371,16,0,0
+sw15_100b,"shallow, no label",raw,15.91,0,0,0,2,736,0,0
+sw15_100b,descent,raw,407.58,0,0,0,0,164,533,2213
+sw15_100b,bottom,raw,712.40,0,0,0,0,0,0,7576
+sw15_100b,ascent,raw,394.67,0,0,0,3,186,547,2042
+sw16_103a,level at surface,corrected,0.29,3545,17,0,0,0,0,0
+sw16_103a,"surface, no label",corrected,0.43,371,56,85,182,0,0,0
+sw16_103a,descent,corrected,448.79,0,0,0,0,226,716,3337
+sw16_103a,bottom,corrected,738.33,0,0,0,0,0,0,10733
+sw16_103a,ascent,corrected,357.09,0,0,0,0,243,602,2005
+sw16_103a,level at surface,raw,0.04,3562,0,0,0,0,0,0
+sw16_103a,"surface, no label",raw,0.19,402,57,91,143,0,1,0
+sw16_103a,descent,raw,448.62,0,0,0,2,225,717,3335
+sw16_103a,bottom,raw,739.42,0,0,0,0,0,0,10733
+sw16_103a,ascent,raw,356.90,0,0,0,2,242,602,2004
+sw16_133a,level at surface,corrected,0.20,2992,7,2,0,0,0,0
+sw16_133a,"surface, no label",corrected,0.25,351,34,41,38,0,0,0
+sw16_133a,descent,corrected,328.21,0,0,0,0,187,621,1895
+sw16_133a,bottom,corrected,560.55,0,0,0,0,0,101,11782
+sw16_133a,ascent,corrected,283.16,0,0,0,0,250,535,1356
+sw16_133a,level at surface,raw,-0.00,2995,6,0,0,0,0,0
+sw16_133a,"surface, no label",raw,0.06,360,36,32,35,0,1,0
+sw16_133a,descent,raw,328.05,0,0,0,2,187,619,1895
+sw16_133a,bottom,raw,561.62,0,0,0,0,0,102,11781
+sw16_133a,ascent,raw,282.98,0,0,0,1,250,534,1356
+sw16_133b,level at surface,corrected,1.78,1842,998,1564,2550,976,0,0
+sw16_133b,"surface, no label",corrected,1.59,476,322,746,843,105,0,0
+sw16_133b,"shallow, no label",corrected,62.86,0,0,0,0,628,1001,0
+sw16_133b,descent,corrected,124.04,0,0,0,0,164,524,120
+sw16_133b,ascent,corrected,123.97,0,0,0,0,91,244,98
+sw16_133b,level at surface,raw,1.42,2712,541,1657,2216,804,0,0
+sw16_133b,"surface, no label",raw,1.26,768,245,901,493,85,0,0
+sw16_133b,"shallow, no label",raw,62.46,0,0,0,4,630,995,0
+sw16_133b,descent,raw,123.73,0,0,0,1,163,525,119
+sw16_133b,ascent,raw,123.62,0,0,0,2,90,244,97
+sw16_134a,level at surface,corrected,0.06,1751,1,0,0,0,0,0
+sw16_134a,"surface, no label",corrected,0.52,108,33,20,60,0,0,0
+sw16_134a,descent,corrected,350.99,0,0,0,0,116,388,1341
+sw16_134a,bottom,corrected,521.98,0,0,0,0,0,0,5811
+sw16_134a,ascent,corrected,260.11,0,0,0,0,162,371,823
+sw16_134a,level at surface,raw,-0.10,1752,0,0,0,0,0,0
+sw16_134a,"surface, no label",raw,0.36,126,17,29,48,1,0,0
+sw16_134a,descent,raw,350.85,0,0,0,1,115,389,1340
+sw16_134a,bottom,raw,522.71,0,0,0,0,0,0,5811
+sw16_134a,ascent,raw,259.94,0,0,0,1,161,372,822

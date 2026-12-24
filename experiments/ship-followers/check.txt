@@ -1,0 +1,12 @@
+2018 stations with whales in the table 24 | the text says ['24', '4', '10']
+2019 stations with whales in the table 21 | the text says ['21', 'eight', 'six', 'seven']
+2020 stations with whales in the table 21 | the text says ['21']
+2021 stations with whales in the table 10 | the text says ['ten', 'five']
+2022 stations with whales in the table 13 | the text says ['13', 'two']
+2023 stations with whales in the table 19 | the text says ['19', 'seven']
+2025 stations with whales in the table 15 | the text says ['15', 'five']
+station-days 888 with whales 396
+1 day after whales 161 of 271, after none 94 of 329, mean product 0.132
+2 days after whales 44 of 70, after none 27 of 64, mean product 0.034
+3 or more after whales 31 of 52, after none 29 of 72, mean product 0.291
+day link -0.042

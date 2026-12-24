@@ -1,0 +1,33 @@
+id,from,line,to,to_line,number,sentence
+02bb17d8,theories/failed/midpoint.md,182,discoveries/fourth-click.md,48,110,"In [W04's example], the best offset in clip 1301 aligned 10 of 17 annotated marks across rows 110–111."
+060b59e8,theories/failed/window-timing.md,28,discoveries/fourth-click.md,48,1301,We kept the lowest file number per connected group and excluded the group containing [1301].
+10211784,theories/failed/last-minute.md,60,theories/failed/next-click.md,94,91,"On 091 the two were [checked against each other], and on 119 and 090 codas agree with the click file."
+27399025,theories/current/ipi-reference-date.md,78,theories/current/cold-head.md,3,140,"Removing sw106a, whose attribution is disputed in [#1671], kept 11/11 in both matched checks and gave 95.81% over 140 unmatched comparisons."
+36b1c0f6,theories/failed/buzz-after-buzz.md,4,theories/failed/thirty-checks.md,70,3.8,"[T-429] asked this on two dates and just missed: +3.8 points, p = .064."
+4153e23b,theories/failed/export-runs.md,9,theories/current/switch-keys.md,19,56.22,[#1886] found a 56.22-point deficit under a specific numeric key in 2014–16.
+5058749c,theories/failed/vertical-persistence.md,226,theories/failed/next-click.md,94,91,"The first three clocks used two hours per device, 091 three hours with the [known break]."
+59af92a5,theories/failed/buzz-recipient-gate.md,70,theories/failed/buzz-weights.md,97,0.001144,"In [my previous analysis #1226], a different timing rule saved .003606 nats after two B zeros and lost .001144 on the other 1,588 minutes."
+5a0172de,theories/current/paired-gates.md,33,theories/failed/opening-contour.md,59,0.002334,| [#364] signed contour | 65 / 6 | .037825 → .035491 | +.002334 | .010 | **.004869** |
+5edf72cc,theories/current/wearer-join.md,5,theories/current/wearer-join-interval.md,5,2.54,"In the second after another voice's coda begins, the wearer starts a coda about **2.5×** as often as at other moments (hazard ratio 2.54, sensitivity range [2.06–3.13], not calibrated to 95%; the date jackknife first published here, 2.24–2.87, was too narrow)."
+62e2a3cb,theories/current/joining-summary.md,15,theories/current/wearer-join-interval.md,5,2.54,"| **The wearer joins others** | **2.54 (2.06–3.13)**, a [sensitivity range] and not a calibrated 95% one; first given as 2.24–2.87 | **2.10 (1.51–2.89)** | |"
+7937f412,theories/failed/interleaved-start.md,178,theories/current/quiet-recruit.md,22,838,"Following [#417], joining 838 sw061b00 starts exactly to Sharma et al. [S01] recovers three sections."
+7fcb0850,theories/failed/hawaii-two-voices.md,37,theories/failed/hawaii-witness.md,3,6.7,[#313] by @vezmenov had already found the same two runs 6.7 s apart ([Hawaiian receiver check]).
+82a29e31,theories/current/own-cycle.md,66,theories/failed/recipient-clock.md,113,89.06,"[#359] matched time since a local voice's own last *start* on S01 and reported, as a side count, that the 0.25–2 s shortage ""remains partly unexplained"" (73 vs 89.06)."
+8b3028b0,theories/current/entry-phase.md,79,theories/current/endings.md,53,5730,"The [overlap-order audit] reconstructs all 5,731 S05 labels from timing alone when gaps are rounded to 1 ns (5,730 at released precision)."
+8f547b4a,theories/failed/waveforms.md,9,discoveries/fourth-click.md,48,1301,[W04] uses 1301.
+91a65f6b,theories/current/hunt-together.md,92,theories/failed/range-and-step.md,3,2.4,"In [T-1349] one such pair showed no link between distance and being in step, up to 2.4 km."
+99c999cc,theories/current/dive-intention.md,47,theories/current/one-minute-departure.md,32,1501,"The two studies share [one fast opening on 19 March 2015], S01 rows 1350 and 1501."
+a26ac981,theories/current/sleeping-heart.md,46,theories/failed/orca-heart.md,24,0.91,"On killer whales they overstated the rhythm, 1.83 spreads above chance against 0.91 with the shuffled record, [#1856], still open.)*"
+ade07f2c,discoveries/dive-right-edge.md,32,discoveries/dive.md,81,1553,"The first-eligible selector from [#876] again recovered 44 of the 45 original row IDs, choosing 1550 instead of 1553."
+b2fa2eec,theories/current/far-drift.md,51,theories/current/same-depth-again.md,3,115,"Companions do hunt at clearly different depths, 115 m apart in the same dive ([T-1566])."
+b2ff7ccf,theories/current/entry-phase.md,79,theories/current/endings.md,53,5731,"The [overlap-order audit] reconstructs all 5,731 S05 labels from timing alone when gaps are rounded to 1 ns (5,730 at released precision)."
+c1465792,theories/failed/midpoint.md,182,discoveries/fourth-click.md,48,1301,"In [W04's example], the best offset in clip 1301 aligned 10 of 17 annotated marks across rows 110–111."
+c537c17c,theories/failed/second-click-delay.md,126,theories/current/quiet-recruit.md,24,724,"Restoring the three [S01 sections] behind `sw061b00` by exact tag and start time (74, 724 and 40 rows) changed no primary pair, score or flag."
+c660a6f2,theories/current/fair-chance-replay.md,82,theories/failed/turn-length.md,61,0.062,| [turn-length] | .0099 | .099 | .062 | Keeps | Keeps |
+d57a3127,theories/current/dive-intention.md,47,theories/current/one-minute-departure.md,32,1350,"The two studies share [one fast opening on 19 March 2015], S01 rows 1350 and 1501."
+d5e562c2,theories/current/may-wearer-join.md,127,theories/current/wearer-join-interval.md,5,2.54,"| HR | 2.54 (jackknife 2.24–2.87, [too narrow]; sensitivity range 2.06–3.13) | 2.10 (profile 1.51–2.89) |"
+d649fb44,theories/failed/tilt-mismatch.md,124,theories/current/audience-identity.md,296,3513,| 119b | 3607 / 3608 | 3512 / 3513 | 2.232 → 1.059 | .539 → .541 | Both link by declared gaps. [Stray ICI40] on 3608 fails the strict check. |
+d7703a86,discoveries/dive-right-edge.md,32,discoveries/dive.md,81,1550,"The first-eligible selector from [#876] again recovered 44 of the 45 original row IDs, choosing 1550 instead of 1553."
+e9931dbe,theories/failed/coda-1525.md,5,theories/failed/coda-1491.md,36,0.000114,"[#1491] had two gains and two losses, with mean change +0.000114."
+ea42a451,theories/current/shared-rhythm.md,237,theories/failed/hawaii-witness.md,3,6.73,A [six-receiver check] found two regular runs separated by 6.73 s.
+f4070eda,theories/current/reply-power.md,68,theories/failed/interrupted-yields.md,31,0.13,"| [T-256] · interrupted yields | +0.09 (1.09) | +0.10 | 0 / 0 | +0.13, 6.1% / 6.6% | 16 / 22 | 4 / 11 |"

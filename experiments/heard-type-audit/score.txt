@@ -1,0 +1,43 @@
+opportunities 155 kept 145 groups 8
+excluded for {'wearer coda credited to two wearers': 6, 'tag not on whale': 4}
+
+1. Frozen T-1443 rule on the corrected cases
+[H] pooled gain -0.00207 bits, equal-group -0.02664, shuffle p 0.2904
+   group I5586: n 56, gain/opp -0.01936
+   group I6070: n 38, gain/opp +0.04491
+   group I5726: n 25, gain/opp +0.04005
+   group I5979: n 9, gain/opp -0.13836
+   group I5719: n 6, gain/opp -0.14137
+   group I5987: n 4, gain/opp +0.09060
+   group I5712: n 4, gain/opp +0.07585
+   group D12-04-2016: n 3, gain/opp -0.16547
+   groups >=20 opportunities positive: 2/3
+   drop-each-group pooled gain range -0.00856 to +0.02602
+   real +0.01950 against placebo +0.03629 on 133
+   VERDICT FAIL
+
+2. Copy rate, one-sided 95% upper bound (first rejected rate, steps of .02)
+  shuffled inside tag and own last type (primary)
+   corrected: n 145, X=H 79, excess +4.29, p(copy) 0.073, upper bound 0.22
+   all 155: n 155, X=H 81, excess +3.82, p(copy) 0.099, upper bound 0.20
+   without group of sw103a: n 142, X=H 76, excess +3.29, p(copy) 0.112, upper bound 0.20
+   without group of sw061b: n 89, X=H 54, excess +1.42, p(copy) 0.306, upper bound 0.28
+   without group of sw115b: n 141, X=H 78, excess +4.29, p(copy) 0.069, upper bound 0.22
+   without group of sw106a,sw106b: n 139, X=H 78, excess +4.29, p(copy) 0.078, upper bound 0.22
+   without group of sw091a,sw091b,sw097a,sw119a,sw119b: n 120, X=H 58, excess +4.29, p(copy) 0.071, upper bound 0.22
+   without group of sw100a,sw100b: n 136, X=H 77, excess +3.96, p(copy) 0.085, upper bound 0.24
+   without group of sw114b: n 141, X=H 75, excess +4.29, p(copy) 0.069, upper bound 0.22
+   without group of sw078a,sw078c,sw085a,sw090a,sw090b: n 107, X=H 57, excess +4.20, p(copy) 0.036, upper bound 0.28
+  shuffled inside tag (second)
+   corrected: n 145, X=H 79, excess +13.41, p(copy) 0.000, upper bound 0.32
+   all 155: n 155, X=H 81, excess +12.84, p(copy) 0.000, upper bound 0.28
+   without group of sw103a: n 142, X=H 76, excess +12.08, p(copy) 0.001, upper bound 0.30
+   without group of sw061b: n 89, X=H 54, excess +5.86, p(copy) 0.040, upper bound 0.34
+   without group of sw115b: n 141, X=H 78, excess +13.41, p(copy) 0.000, upper bound 0.32
+   without group of sw106a,sw106b: n 139, X=H 78, excess +14.08, p(copy) 0.000, upper bound 0.34
+   without group of sw091a,sw091b,sw097a,sw119a,sw119b: n 120, X=H 58, excess +10.24, p(copy) 0.002, upper bound 0.26
+   without group of sw100a,sw100b: n 136, X=H 77, excess +14.41, p(copy) 0.000, upper bound 0.34
+   without group of sw114b: n 141, X=H 75, excess +13.41, p(copy) 0.000, upper bound 0.32
+   without group of sw078a,sw078c,sw085a,sw090a,sw090b: n 107, X=H 57, excess +10.39, p(copy) 0.001, upper bound 0.34
+
+3. Heard caller is another tagged whale: 16 cases, 13 match, tags {'sw091a': 4, 'sw091b': 9, 'sw119a': 2, 'sw119b': 1}

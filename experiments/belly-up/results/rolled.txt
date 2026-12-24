@@ -1,0 +1,6 @@
+vote 1, back up against belly up, clicks of sw16_134ad: +6.38% (95% by date +3.7 to +9.7), above zero on 17 of 22, two-sided p 0.002
+vote 2, right side up against left side up, clicks of sw16_134ad: -0.10% (95% by date -2.8 to +2.1), above zero on 11 of 22, two-sided p 0.856
+on a side against back up: gap -2.46% (95% by date -3.5 to -1.3), above zero on 4 of 22, mean of dates -2.20%, below zero on 12 of 14, exact sign flips over dates two-sided p 0.0106
+belly up against back up: gap -2.95% (95% by date -4.9 to -1.3), above zero on 6 of 22, mean of dates -3.20%, below zero on 9 of 14, exact sign flips over dates two-sided p 0.0126
+belly up against on a side: gap -0.49% (95% by date -2.1 to +0.9), above zero on 9 of 22, mean of dates -1.00%, below zero on 9 of 14, exact sign flips over dates two-sided p 0.3085
+rolled, side or belly, against back up: gap -2.70% (95% by date -3.9 to -1.5), above zero on 6 of 22, mean of dates -2.70%, below zero on 11 of 14, exact sign flips over dates two-sided p 0.0067

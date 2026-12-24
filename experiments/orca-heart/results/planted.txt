@@ -1,0 +1,16 @@
+09_235a: 890 s, 31 long, 43 m, 4.1 mg; 14589 s, 33 long, 23 m, 3.9 mg; 14832 s, 35 long, 20 m, 5.5 mg; 17596 s, 43 long, 16 m, 4.5 mg
+09_240a: 5291 s, 39 long, 48 m, 4.5 mg; 12024 s, 31 long, 20 m, 4.3 mg; 13315 s, 272 long, 56 m, off the whale, 2.7 mg
+09_244a: 12331 s, 30 long, 23 m, 4.0 mg; 14680 s, 140 long, 84 m, 6.7 mg
+09_245b: 2094 s, 41 long, 28 m, 9.2 mg; 2499 s, 56 long, 38 m, 4.7 mg
+09_247a: 399 s, 32 long, 16 m, 6.4 mg; 2372 s, 47 long, 12 m, 6.5 mg; 2491 s, 44 long, 9 m, 6.8 mg
+10_261a: 7300 s, 31 long, 61 m, 5.9 mg
+10_261m: 1145 s, 35 long, 31 m, 4.1 mg; 1491 s, 33 long, 28 m, 2.8 mg
+10_265m: 3625 s, 36 long, 16 m, 5.1 mg; 12838 s, 31 long, 99 m, 6.7 mg
+11_245a: 21356 s, 35 long, 11 m, 4.5 mg; 27814 s, 48 long, 20 m, 3.2 mg; 28221 s, 60 long, 34 m, 3.7 mg; 29987 s, 86 long, 24 m, 3.0 mg
+14_263m: 17997 s, 37 long, 8 m, 4.7 mg
+on the whale 23 stretches of 10 tags, 1034 s; hanging free 1
+pushes of 0 mg: test 1 0%, test 2 0%, both 0% of 20 made-up sets
+pushes of 1 mg: test 1 0%, test 2 5%, both 0% of 20 made-up sets
+pushes of 1.5 mg: test 1 0%, test 2 0%, both 0% of 20 made-up sets
+pushes of 2 mg: test 1 5%, test 2 5%, both 0% of 20 made-up sets
+pushes of 3 mg: test 1 0%, test 2 5%, both 0% of 20 made-up sets

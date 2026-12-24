@@ -1,0 +1,9 @@
+plant: 358 recordings, 50 encounters, 400 runs each. 'Seen': 95% interval above 0
+copied      turns        average    sd    seen   95% of runs
+0%          as fitted   +0.007   0.083    6%   -0.16 to +0.17
+30%         as fitted   +0.211   0.081   76%   +0.06 to +0.38
+50%         as fitted   +0.306   0.082   96%   +0.16 to +0.46
+80%         as fitted   +0.348   0.083   99%   +0.20 to +0.52
+together    as fitted   +0.350   0.100   97%   +0.16 to +0.55
+50%         half        +0.160   0.063   69%   +0.03 to +0.28
+80%         half        +0.182   0.062   86%   +0.06 to +0.31

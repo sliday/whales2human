@@ -1,0 +1,28 @@
+NOT FOUND {'step': 0.8065, 'step without one': 0.9078, 'skip': 0.0369, 'skip without one': 0.1429, 'before': 0.5207, 'before without one': 0.8111}
+step: score -0.18, far clocks 95th 0.39, 99th 0.51; p against clocks wrong by 10 to 110 s 0.535
+  sw14_119: +0.46, p alone 0.240; without it p 0.885
+  sw15_061: -1.56, p alone 0.991; without it p 0.475
+  sw15_078: +0.23, p alone 0.230; without it p 0.848
+  sw15_090: -0.63, p alone 0.802; without it p 0.664
+  sw15_091: -0.06, p alone 0.507; without it p 0.806
+  sw18_140: +0.84, p alone 0.092; without it p 0.908
+  sw19_241: -0.78, p alone 0.857; without it p 0.691
+  sw21_215: +0.08, p alone 0.447; without it p 0.806
+skip: score +0.44, far clocks 95th 0.39, 99th 0.53; p against clocks wrong by 10 to 110 s 0.093
+  sw14_119: +1.30, p alone 0.041; without it p 0.124
+  sw15_061: +0.47, p alone 0.258; without it p 0.051
+  sw15_078: +0.36, p alone 0.152; without it p 0.055
+  sw15_090: -0.78, p alone 0.866; without it p 0.014
+  sw15_091: +0.57, p alone 0.226; without it p 0.051
+  sw18_140: +0.47, p alone 0.276; without it p 0.046
+  sw19_241: +1.31, p alone 0.023; without it p 0.143
+  sw21_215: -0.16, p alone 0.590; without it p 0.018
+before: score -0.05, far clocks 95th 0.41, 99th 0.65; p against clocks wrong by 10 to 110 s 0.419
+  sw14_119: +1.32, p alone 0.041; without it p 0.811
+  sw15_061: -0.23, p alone 0.608; without it p 0.493
+  sw15_078: +0.42, p alone 0.115; without it p 0.636
+  sw15_090: -1.12, p alone 0.945; without it p 0.364
+  sw15_091: -0.47, p alone 0.719; without it p 0.465
+  sw18_140: -0.28, p alone 0.645; without it p 0.498
+  sw19_241: +0.32, p alone 0.323; without it p 0.608
+  sw21_215: -0.34, p alone 0.691; without it p 0.465

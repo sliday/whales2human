@@ -46,3 +46,5 @@ If all series crept by 5% per decade, D1 would find it in 80% of shuffled sets, 
 ## Limits
 
 Units and individuals change from year to year and are not controlled. Tape speed is unknown. Annotators and tools changed. In the Pacific many clans were recorded in different places in different decades. All three catalogues have served other questions here.
+
+[Clock contrast](../../experiments/t1421-clock-contrast/README.md) ([#2391](https://github.com/DenisSergeevitch/whales2human/pull/2391)) compares two forms on the same dated Caribbean repertoires to cancel one common multiplier. The year-resampled interval leaves their relative era shift unresolved.

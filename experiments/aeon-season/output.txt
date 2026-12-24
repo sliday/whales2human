@@ -1,0 +1,113 @@
+1185 files, 298 dates in 13 runs; days with a train by grade {'clear': 73, 'likely': 54, 'thin': 7}
+
+NOAA's column `presence`: ['n', 'na', 'y'] in the whole file. On our dates:
+UNH_GOM_202201_HF_AEON1 (JASCO, JASCO_CONTOUR_CLICK): all dates {'n': 59, 'y': 21}, our train days {'n': 31, 'y': 17}
+UNH_GOM_202403_HF_AEON1-NEC (JASCO, JASCO_CONTOUR_CLICK): all dates {'n': 26, 'y': 71}, our train days {'y': 49}
+UNH_Gulf-of-Maine_2022-12_AEON1-NEC-HF (UNH, AUTOMATIC,MANUAL): all dates {'n': 89, 'y': 19}, our train days {'n': 16, 'y': 14}
+dates with a row 285, without 13, with several rows 0, left out as neither y nor n or as contradictory 0
+days divided by 1.33 for the limits; visits (present days at most 2 apart): 18
+month,present,days,percent,low95,high95,years,noaa_present,noaa_days,noise_db,planted,found_50,found_46
+Jan,2,46,4,1,17,2,2,36,-65,24,0.5,0.62
+Feb,1,42,2,0,15,3,6,39,-65,24,0.33,0.75
+Mar,0,29,0,0,15,1,0,29,-65,24,0.46,0.83
+Apr,1,13,8,1,38,1,9,13,-69,24,0.46,0.67
+May,12,23,52,30,73,2,5,23,-70,24,0.54,0.62
+Jun,20,21,95,73,99,2,19,21,-73,24,0.79,0.75
+Jul,20,26,77,55,90,2,14,26,-72,24,0.88,0.92
+Aug,21,21,100,80,100,2,19,21,-70,16,0.75,0.88
+Sep,14,14,100,73,100,1,6,14,-69,11,0.64,0.82
+Oct,19,25,76,53,90,2,10,25,-67,24,0.38,0.67
+Nov,14,34,41,24,60,3,17,34,-65,24,0.62,0.67
+Dec,3,4,75,26,96,1,4,4,-67,11,0.64,0.82
+
+season
+trains, species rule passed: all 298 dates, Jun-Dec 111/145, Jan-May 16/153
+    test on whole runs 6+6, without 21 dates of the run across 1 June, Jun-Dec 93/126, Jan-May 14/151: 2 of 924 orders, p 0.0022
+    run across 1 June cut there, 14 parts (rule of the first version): 4 of 3432 orders, p 0.0012
+clear only: all 298 dates, Jun-Dec 62/145, Jan-May 11/153
+    test on whole runs 6+6, without 21 dates of the run across 1 June, Jun-Dec 54/126, Jan-May 10/151: 2 of 924 orders, p 0.0022
+    run across 1 June cut there, 14 parts (rule of the first version): 5 of 3432 orders, p 0.0015
+loudest train at or above -50 dB: all 298 dates, Jun-Dec 66/145, Jan-May 8/153
+    test on whole runs 6+6, without 21 dates of the run across 1 June, Jun-Dec 56/126, Jan-May 8/151: 5 of 924 orders, p 0.0054
+    run across 1 June cut there, 14 parts (rule of the first version): 9 of 3432 orders, p 0.0026
+loudest train at or above -46 dB: all 298 dates, Jun-Dec 28/145, Jan-May 3/153
+    test on whole runs 6+6, without 21 dates of the run across 1 June, Jun-Dec 27/126, Jan-May 3/151: 4 of 924 orders, p 0.0043
+    run across 1 June cut there, 14 parts (rule of the first version): 20 of 3432 orders, p 0.0058
+loudest train at or above -42 dB: all 298 dates, Jun-Dec 7/145, Jan-May 2/153
+    test on whole runs 6+6, without 21 dates of the run across 1 June, Jun-Dec 6/126, Jan-May 2/151: 36 of 924 orders, p 0.0390
+    run across 1 June cut there, 14 parts (rule of the first version): 64 of 3432 orders, p 0.0186
+Jan 2022 to Feb 2023: all 92 dates, Jun-Dec 37/42, Jan-May 11/50
+    test on whole runs 2+3, without 0 dates of the run across 1 June, Jun-Dec 37/42, Jan-May 11/50: 1 of 10 orders, p 0.1000
+    run across 1 June cut there, 5 parts (rule of the first version): 1 of 10 orders, p 0.1000
+Feb 2023 to Feb 2024: all 109 dates, Jun-Dec 28/42, Jan-May 2/67
+    test on whole runs 2+2, without 0 dates of the run across 1 June, Jun-Dec 28/42, Jan-May 2/67: 1 of 6 orders, p 0.1667
+    run across 1 June cut there, 4 parts (rule of the first version): 1 of 6 orders, p 0.1667
+Apr 2024 to Apr 2025: all 97 dates, Jun-Dec 46/61, Jan-May 3/36
+    test on whole runs 2+2, without 21 dates of the run across 1 June, Jun-Dec 28/42, Jan-May 1/34: 1 of 6 orders, p 0.1667
+    run across 1 June cut there, 6 parts (rule of the first version): 2 of 20 orders, p 0.1000
+
+planned, first reported after review: dates without any of the 258 files that gave the hint (opened.csv)
+258 files on 248 dates; 63 of them in this sample, with 67 files; 235 dates remain
+dates in both: 2022-01-10 2022-01-17 2022-01-23 2022-01-25 2022-01-30 2022-05-10 2022-05-13 2022-05-16 2022-05-23 2022-08-28 2022-08-31 2022-09-06 2022-09-13 2022-10-23 2022-10-29 2022-10-30 2022-11-05 2023-02-15 2023-02-21 2023-02-28 2023-03-02 2023-03-06 2023-03-12 2023-03-16 2023-03-18 2023-03-24 2023-07-02 2023-07-08 2023-07-09 2023-07-14 2023-10-22 2023-10-28 2023-11-01 2023-11-03 2024-01-11 2024-01-12 2024-01-17 2024-01-23 2024-01-26 2024-01-30 2024-06-01 2024-06-07 2024-06-09 2024-06-13 2024-06-19 2024-07-27 2024-08-02 2024-08-05 2024-08-08 2024-08-14 2024-11-14 2024-11-16 2024-11-22 2024-11-28 2024-12-04 2025-02-08 2025-02-11 2025-02-17 2025-02-22 2025-02-23 2025-04-06 2025-04-08 2025-04-14
+dates without those files: all 235 dates, Jun-Dec 88/114, Jan-May 11/121
+    test on whole runs 6+6, without 16 dates of the run across 1 June, Jun-Dec 75/100, Jan-May 9/119: 2 of 924 orders, p 0.0022
+    run across 1 June cut there, 14 parts (rule of the first version): 3 of 3432 orders, p 0.0009
+dates without those files, clear only: all 235 dates, Jun-Dec 50/114, Jan-May 7/121
+    test on whole runs 6+6, without 16 dates of the run across 1 June, Jun-Dec 45/100, Jan-May 6/119: 2 of 924 orders, p 0.0022
+    run across 1 June cut there, 14 parts (rule of the first version): 5 of 3432 orders, p 0.0015
+dates with those files: all 63 dates, Jun-Dec 23/31, Jan-May 5/32
+    test on whole runs 6+6, without 5 dates of the run across 1 June, Jun-Dec 18/26, Jan-May 5/32: 7 of 924 orders, p 0.0076
+    run across 1 June cut there, 13 parts (rule of the first version): 7 of 1716 orders, p 0.0041
+
+planned, first reported after review: pairs of years
+2022 2023 Jun-Dec 65/84, Jan-May 12/96
+2022 2024 Jun-Dec 83/103, Jan-May 14/71
+2022 2025 Jun-Dec 37/42, Jan-May 12/82
+2023 2024 Jun-Dec 74/103, Jan-May 4/71
+2023 2025 Jun-Dec 28/42, Jan-May 2/82
+2024 2025 Jun-Dec 46/61, Jan-May 4/57
+
+post hoc, after review: other ways to exchange whole runs, trains, species rule passed
+labels change places only within the recorder of most of a run's days: 1 of 216 orders, p 0.0046
+the run across 1 June kept whole, as June: Jun-Dec 113/147, Jan-May 14/151, 2 of 1716 orders, p 0.0012
+14 blocks of 28 dates, two neighbours not joined: 2 of 1716 orders, p 0.0012
+
+noise
+found by level, Jan-May and Jun-Dec:  -66: 0.03 0.02  -62: 0.09 0.11  -58: 0.19 0.22  -54: 0.32 0.46  -50: 0.46 0.67  -46: 0.70 0.78  -42: 0.78 0.83  -38: 0.78 0.85  -34: 0.78 0.84  -30: 0.78 0.83
+loudest train of a file, Jun-Dec, quartiles [-54.4 -51.4 -48.5]
+Jan: 2/183 files 1.1%, found relative to Jun-Dec 0.73, corrected 1.5%
+Feb: 1/164 files 0.6%, found relative to Jun-Dec 0.69, corrected 0.9%
+Mar: 0/116 files 0.0%, found relative to Jun-Dec 0.64, corrected 0.0%
+Apr: 2/50 files 4.0%, found relative to Jun-Dec 0.78, corrected 5.1%
+May: 19/92 files 20.7%, found relative to Jun-Dec 0.97, corrected 21.3%
+Jun: 57/84 files 67.9%, found relative to Jun-Dec 1.11, corrected 61.1%
+Jul: 48/104 files 46.2%, found relative to Jun-Dec 1.58, corrected 29.3%
+Aug: 68/84 files 81.0%, found relative to Jun-Dec 1.07, corrected 75.9%
+Sep: 45/56 files 80.4%, found relative to Jun-Dec 1.07, corrected 75.4%
+Oct: 31/100 files 31.0%, found relative to Jun-Dec 0.60, corrected 51.4%
+Nov: 23/136 files 16.9%, found relative to Jun-Dec 0.70, corrected 24.1%
+Dec: 5/16 files 31.2%, found relative to Jun-Dec 0.86, corrected 36.5%
+files with noise at or below -70 dB, Jun-Dec: 174/262
+files with noise at or below -70 dB, Jan-Apr: 0/103
+
+pictures: verdicts of the first and second reader
+none {'N': 17, 'U': 7, 'T': 1} {'N': 21, 'T': 1, 'U': 3}
+planted {'U': 3, 'T': 8, 'N': 4} {'U': 4, 'T': 7, 'N': 4}
+train, passed {'T': 57, 'U': 1} {'T': 47, 'U': 10, 'N': 1}
+train, passed, not detected in NOAA's table {'T': 23} {'T': 20, 'U': 2, 'N': 1}
+train, thin {'T': 1, 'U': 1} {'T': 1, 'N': 1}
+
+NOAA's table, on dates with a row: 285
+ours and NOAA's, ours only, NOAA's only, none: [80, 47, 31, 127]
+Jan 2022 to Feb 2023: not detected on 31 of our 48 train days; Jun-Dec, ours 37 and NOAA's 17 of 42 days
+Feb 2023 to Feb 2024: not detected on 16 of our 30 train days; Jun-Dec, ours 28 and NOAA's 18 of 42 days
+Apr 2024 to Apr 2025: not detected on 0 of our 49 train days; Jun-Dec, ours 46 and NOAA's 54 of 61 days
+run 2022-05-05 to 2022-05-25: not detected 9 of 10
+run 2022-08-25 to 2022-09-14: not detected 10 of 21
+run 2022-10-20 to 2022-11-09: not detected 11 of 16
+run 2023-06-29 to 2023-07-19: not detected 10 of 15
+run 2023-10-19 to 2023-11-08: not detected 5 of 13
+run 2024-05-30 to 2024-06-19: not detected 0 of 20
+run 2024-07-25 to 2024-08-14: not detected 0 of 21
+run 2024-11-14 to 2024-12-04: not detected 0 of 7
+early against last deployment over runs, one-sided p 0.018

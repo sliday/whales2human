@@ -1,0 +1,17 @@
+Post-verdict only; no effect on the verdict. Quiet hourly stages only: no leaky stages were saved.
+Full-sample cross-count: 12,082 files, 12,082 eligible with shots, 12,082 whales, 12,082 both on 687 station-days.
+Supplied trains and shots; independent hourly stages and click search for deaf controls.
+5000 injections; 4936 deaf recovered; 4932 delay and 4888 pause plants; 12082 matched anchors.
+Delay: heard 0.0225971, matched 0.0225971, deaf 0.0313085, planted 0.114412, heard_planted 0.108853, other 0.0371615.
+  heard_minus_deaf: -0.00871141 ± 0.021113
+  heard_minus_other: -0.0145643 ± 0.0120089
+  planted_minus_heard: 0.0918144 ± 0.0215958
+  added_minus_real: 0.0949673 ± 0.0219307
+  1/4 eligible stations positive; rule: no.
+Pause: heard 0.0317192, matched 0.0317192, deaf 0.0200948, planted 0.146187, heard_planted 0.197703, other 0.0223954.
+  heard_minus_deaf: 0.0116244 ± 0.0339025
+  heard_minus_other: 0.00932386 ± 0.0235631
+  planted_minus_heard: 0.114468 ± 0.0302062
+  added_minus_real: 0.154359 ± 0.0395782
+  3/4 eligible stations positive; rule: no.
+Verdict: no.

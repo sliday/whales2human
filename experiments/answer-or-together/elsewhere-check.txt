@@ -1,0 +1,8 @@
+2014-2016: 14 groups, near 139, far 249, ratio 1.30 (1.04 to 2.06)
+May 2018: 27 groups, near 20, far 62, ratio 0.75 (0.36 to 1.09)
+remote: 27 groups, near 43, far 100, ratio 1.00 (0.61 to 1.39)
+birth: 17 groups, near 283, far 759, ratio 0.87 (0.75 to 0.97)
+after the score, May and remote together: 0.91 (0.63 to 1.18)
+after the score, 2014-2016 over May and remote: 1.44 (1.00 to 2.46)
+after the score, 2014-2016 over birth: 1.50 (1.16 to 2.39)
+after the score, 2014-2016 without 2 March 2015: 1.49 (0.96 to 2.30)

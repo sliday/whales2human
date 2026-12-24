@@ -1,0 +1,18 @@
+A 2011-2023 minus 1999-2010
+B slope over 1999-2023
+C 2011-2023 minus 1999-2004 (chosen)
+D slope to 2010, then flat
+E share of hits beyond 400 km, 2011-2023 minus 1999-2010
+share of 200 made-up maps with p <= .015 and, in brackets, p <= .05; only maps that pass the 2014 test; 199 shuffles each
+  no spread, fixed map: A 0.03 (0.10)  B 0.04 (0.12)  C 0.04 (0.14)  D 0.04 (0.10)  E 0.02 (0.06)
+  no spread, more clumped: A 0.04 (0.09)  B 0.04 (0.14)  C 0.07 (0.14)  D 0.04 (0.14)  E 0.01 (0.04)
+  no spread, wanders, keeps 0.85: A 0.12 (0.26)  B 0.14 (0.24)  C 0.18 (0.30)  D 0.17 (0.33)  E 0.11 (0.20)
+  spread 81.3 km a year: A 0.67 (0.88)  B 0.78 (0.96)  C 0.90 (0.98)  D 0.92 (0.99)  E 0.39 (0.66)
+  the same, blurred edge: A 0.55 (0.81)  B 0.62 (0.89)  C 0.76 (0.93)  D 0.83 (0.94)  E 0.32 (0.58)
+  spread 120 km a year: A 0.42 (0.68)  B 0.56 (0.81)  C 0.73 (0.89)  D 0.79 (0.95)  E 0.24 (0.48)
+AFTER THE SCORE, the real order, 20,000 shuffles
+  A 2011-2023 minus 1999-2010: 53.53, p = 0.0349
+  B slope over 1999-2023: 5.54, p = 0.0057
+  C 2011-2023 minus 1999-2004 (chosen): 87.16, p = 0.0141
+  D slope to 2010, then flat: 11.53, p = 0.0051
+  E share of hits beyond 400 km, 2011-2023 minus 1999-2010: 0.11, p = 0.0637

@@ -1,0 +1,10 @@
+three or more  167/193 = 86.5%
+one or two     292/375 = 77.9%
+
+taken off                                  points  chance median  p     95% of chance
+raw                                         +8.7    +3.0         0.09  -3.6 to +9.6
+dates                                       +6.9    +2.0         0.14  -4.4 to +8.4
+dates and whether she had just repeated     +1.4    -0.9         0.45  -6.8 to +5.0
+dates and the type of the first coda        +0.8    -0.3         0.70  -5.6 to +4.8
+dates and all other terms but that one      +1.6    -0.0         0.58  -5.7 to +5.5
+all terms of the planned model              +1.1    -0.1         0.68  -5.7 to +5.3

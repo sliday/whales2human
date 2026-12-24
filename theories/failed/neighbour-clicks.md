@@ -37,7 +37,7 @@ In review @DenisSergeevitch pointed out that this skips the weak link, the whale
 
 @lwroo noticed that our planted pause removes every click of B. If B really stops, a click from a third whale at the same bearing can stay and break the gap. We counted this with `--strays`.
 
-- A gap that would be a pause but for one click without a surface echo follows A's pause 199 times, and 192 times with the records slid. Real pauses: 418 and 433. So such clicks hide about a third of the gaps, equally with and without a pause of A. **They do not hide a reaction in these data.** With both kinds counted the ratio is 0.99.
+- A gap that would be a pause but for one click without a surface echo follows A's pause 199 times, and 192 times with the records slid. Real pauses: 418 and 433. So such clicks may hide about a third of the gaps. **Whether they hide a reaction stays open.** @lwroo took out each such click and found that in most cases, 127 of 208, a pause already counted only moves, so the two kinds must not be added up ([recount](https://github.com/DenisSergeevitch/whales2human/pull/1255#issuecomment-7966873626)).
 - They do lower the sensitivity. Of all clicks, 23% have no surface echo. If every one of them came from another whale, copying 5% of A's pauses would give 1.08 (0.98 to 1.14) and be missed. Copying 10% would give 1.20 (1.09 to 1.27) and be found.
 
 ## Each deployment alone
@@ -55,6 +55,7 @@ In review @DenisSergeevitch pointed out that this skips the weak link, the whale
 
 - Nothing about codas, surface behaviour, or whales closer than about 5 degrees apart as seen from the lander.
 - Nothing about a rare or individual reaction. These are averages.
+- Nothing about a small dodge only when two clicks nearly meet. [T-2655](near-collision.md) looked for one of 30 ms on paired tags and saw none.
 - Nothing about minutes to hours. An open pull request of ours, [#1254](https://github.com/DenisSergeevitch/whales2human/pull/1254), finds that whales on these recorders keep a common course. If that holds, they are not independent as travellers.
 - The same errors sorted by time at the recorder, not at the whale, give chi² 24 on 10 (p = 0.007). One whale's click can hide another's from our detector. A study that uses the recorder's clock can mistake this for a reaction.
 

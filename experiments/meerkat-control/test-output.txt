@@ -1,0 +1,17 @@
+Synthetic groups, 20 studies of each kind, 23 days of 10 animals
+none    ratio 0.81, reaction 'there' in 0/20; others still: 0.81, 0/20; T-128 on all cues {'no': 20}; left 0.086 (15 m), 0.016 (30 m)
+        move calls over any call 1.05, 'matters' in 1/20
+        15 m: p < .05 with 21 cues 2%, with 200 cues 1%; support 0% and 0%
+        30 m: p < .05 with 21 cues 2%, with 200 cues 1%; support 0% and 0%
+answer  ratio 1.94, reaction 'there' in 20/20; others still: 2.11, 20/20; T-128 on all cues {'support': 20}; left 0.109 (15 m), 0.020 (30 m)
+        move calls over any call 2.31, 'matters' in 20/20
+        15 m: p < .05 with 21 cues 26%, with 200 cues 93%; support 15% and 71%
+        30 m: p < .05 with 21 cues 10%, with 200 cues 40%; support 3% and 0%
+spells  ratio 1.47, reaction 'there' in 19/20; others still: 1.62, 18/20; T-128 on all cues {'shared': 20}; left 0.128 (15 m), 0.024 (30 m)
+        move calls over any call 1.17, 'matters' in 11/20
+        15 m: p < .05 with 21 cues 14%, with 200 cues 62%; support 6% and 10%
+        30 m: p < .05 with 21 cues 5%, with 200 cues 10%; support 1% and 0%
+sight   ratio 1.15, reaction 'there' in 5/20; others still: 1.23, 7/20; T-128 on all cues {'support': 8, 'no': 12}; left 0.102 (15 m), 0.019 (30 m)
+        move calls over any call 1.41, 'matters' in 17/20
+        15 m: p < .05 with 21 cues 6%, with 200 cues 15%; support 3% and 2%
+        30 m: p < .05 with 21 cues 3%, with 200 cues 6%; support 1% and 0%

@@ -41,7 +41,7 @@ The scoring program was written before the plan, at 16:12:32. Until the push it 
 
 ## Limits
 
-A larger test on other whales is open and not yet reviewed: [#1566](https://github.com/DenisSergeevitch/whales2human/pull/1566) reports −.048 (p = .0001) on 201 cases of one group in the Gulf of California. It gives the same limit: a short-lived patch of food or a sloping sea floor would do the same.
+A larger test on other whales was since [accepted](../current/same-depth-again.md): [#1566](https://github.com/DenisSergeevitch/whales2human/pull/1566) reports −.048 (p = .0001) on 201 cases of one group in the Gulf of California. It gives the same limit: a short-lived patch of food or a sloping sea floor would do the same.
 
 Six reused dates, two of them marked spent. The sample was the one of T-1401 in part, so the agreement over the day is no new confirmation. 133a and 133b hunted at very different depths, so they were hardly together under water.
 Neighbouring dives share the companion too: if whales settle on one depth for hours by signals, this test would not see it.

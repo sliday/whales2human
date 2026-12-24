@@ -1,0 +1,20 @@
+heard: 1374 pairs in 744 of 3217 scores; days of the shots 334, the largest (stn192016-10-02) holds 1.8%
+others: 25895 pairs in 14436 of 64340 scores; days of the shots 533, the largest (stn152016-08-11) holds 1.0%; days of the whale 333, the largest (stn192016-09-30) holds 2.7%
+planted on top: 54047 pairs in 24402 of 64279 scores; days of the shots 524, the largest (stn192016-10-02) holds 1.6%
+deaf: 1430.0 pairs in 784 of 4927 scores; days of the shots 349, the largest (stn152016-05-31) holds 1.7%; days of the whale 429, the largest (stn132016-09-29) holds 1.6%
+planted in deaf: 2358.0 pairs in 1294 of 4881 scores; days of the shots 443, the largest (stn132015-08-21) holds 1.1%; days of the whale 551, the largest (stn192015-09-18) holds 1.3%
+without stn192016-10-02, the pause score
+  heard over deaf: +0.0121 ± 0.0386, +0.31 errors
+  heard over others: +0.0344 ± 0.0331, +1.04 errors
+  what the planted reaction adds, over heard over deaf: +0.0796 ± 0.0472, +1.69 errors
+  planted in deaf over heard: +0.1378 ± 0.0360, +3.83 errors
+without stn192017-07-09, the pause score
+  heard over deaf: +0.0075 ± 0.0388, +0.19 errors
+  heard over others: +0.0285 ± 0.0332, +0.86 errors
+  what the planted reaction adds, over heard over deaf: +0.0881 ± 0.0474, +1.86 errors
+  planted in deaf over heard: +0.1444 ± 0.0362, +3.99 errors
+without stn192016-09-05, the pause score
+  heard over deaf: +0.0069 ± 0.0387, +0.18 errors
+  heard over others: +0.0282 ± 0.0335, +0.84 errors
+  what the planted reaction adds, over heard over deaf: +0.0878 ± 0.0473, +1.85 errors
+  planted in deaf over heard: +0.1433 ± 0.0362, +3.96 errors

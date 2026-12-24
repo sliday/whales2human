@@ -1,0 +1,20 @@
+1. WHISTLES IN THE 5 s AFTER A PING BEGINS MINUS THE 5 s BEFORE, per second
+   group          1-1     2-6    7-12   13-18   19-24
+   2019_01      +4.60   +3.44   +3.57   +3.77   +3.40
+   2019_07     +14.20   +4.28   +2.50   +1.47   -0.64
+   2019_08     +21.60   +1.64   +1.13   -0.20   -0.17
+   2021_08     +16.60   +6.00   +4.77   +0.47   +1.47
+   2021_09      +3.60   +0.84   +0.40   +0.30   -0.70
+   2021_10     +12.40   +6.52   +5.43   +4.80   +5.43
+   2021_12      +2.80   +0.12   -0.07   +0.20   -1.27
+   2021_13      +0.00   -0.24   -0.07   +0.07   +0.13
+   all 8        +9.47   +2.83   +2.21   +1.36   +0.96 | t +3.45 +3.04 +2.85 +2.03 +1.16 | 8 groups
+   first > 1   +10.83   +3.26   +2.53   +1.54   +1.08 | t +3.93 +3.45 +3.12 +2.08 +1.14 | 7 groups
+   change over pings 2 to 24 (slope times 22), SD units, mean over groups (t; groups falling)
+   sonar    paper's measure -0.68 (t -3.30; 7 of 8), 2.365 needed
+   sonar    planned burst   -0.25 (t -1.30; 6 of 8), 2.365 needed
+   no sound paper's measure -0.17 (t -1.06; 7 of 8), 2.365 needed
+   no sound planned burst   -0.23 (t -3.21; 7 of 8), 2.365 needed
+2. ONLY PINGS ON THE RECORDER USED JUST BEFORE THE TRIAL
+   pings kept: {'2019_01': 10, '2019_07': 7, '2019_08': 12, '2021_08': 17, '2021_09': 24, '2021_10': 2, '2021_12': 24, '2021_13': 19}
+   planned test: pings 115, burst +0.634 (t +2.45), promised +0.2664, came +0.0636, share +0.239 (-1.30 to +5.00): undecided

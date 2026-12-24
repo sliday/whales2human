@@ -1,0 +1,4 @@
+tail, all company    : louder 128, fainter 98, equal 0  p 0.1700  sw140b 58:47, sw061b 40:30, sw140a 5:4, sw143a 25:17
+tail, without overlaps: louder 48, fainter 38, equal 0  p 0.4136  sw140b 27:17, sw061b 9:9, sw140a 2:3, sw143a 10:9
+peak, all company    : louder 106, fainter 79, equal 41  p 0.2338  sw140b 58:36, sw061b 33:37, sw140a 4:3, sw143a 11:3
+peak, without overlaps: louder 37, fainter 28, equal 21  p 0.4396  sw140b 24:16, sw061b 9:9, sw140a 1:2, sw143a 3:1

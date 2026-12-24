@@ -1,0 +1,7 @@
+# Does any catalogue pair still share one type on two dates?
+
+Extend marktwins 0d62835f6 to all ten unordered pairs of the five #2221 S07 mono labels. #1399 compared nearest pulse delay on held dates. #1414 and pairviews tested two adults. Callerblind screened repeated audio but did not require a fixed shared type, two dates and a unique peak set per retained crop.
+
+Start with all 231 labelled clips. In order exclude clips sharing a #2144 marked window with another crop, then require a singleton among all labelled clips in both #2141 and #2144 component graphs, then require exactly one maximum-hit center set. For every label pair and exact coda type list shared dates and both counts. Include pairs with zero dates. Show minimum additional cells for a second date where possible. Do not equate absence of detected overlap with independent recordings, or catalogue ID with independently confirmed emitter.
+
+If a fixed pair and type survive all filters on two dates, use the first shared date as reference and second as test once per qualifying pair and type. Each test clip takes the nearer first-day label median using #1399 strongest autocorrelation lag in samples alone. Compare with the identical rule using S07 WAV frame count. Ties receive half credit. Score both names equally within pair and type, then types equally per pair. Require an advantage surviving deletion of each evaluation date and each pair. With no repeat stop at coverage and report the concrete missing observations. No search for looser filters or different features.

@@ -1,0 +1,5 @@
+tracks 83, codas 473, scored just after another 51, just before another 17
+  louder by 0 dB: above zero found 0.07, held by both rules 0.01
+  louder by 1 dB: above zero found 0.28, held by both rules 0.07
+  louder by 2 dB: above zero found 0.53, held by both rules 0.36
+  louder by 3 dB: above zero found 0.88, held by both rules 0.80

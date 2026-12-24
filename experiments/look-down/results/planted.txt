@@ -1,0 +1,5 @@
+11 tags on 10 dates, 2248 trains at the bottom; gap 0.59 s, pitch from -33 to 26 degrees in 80% of them
+gap 0% from level to straight up: found below -6.5% in 6%
+gap -3% from level to straight up: found below -6.5% in 19%
+gap -5% from level to straight up: found below -6.5% in 38%
+gap -9% from level to straight up: found below -6.5% in 89%

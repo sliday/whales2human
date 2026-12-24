@@ -1,0 +1,7 @@
+rows,all_recordings,other_sources,files_other_sources
+all units,53238,50572,759
+single clicks,33074,32140,750
+pairs,8893,8451,674
+three clicks or more,11271,9981,759
+"three or more, p_coda_max 0.94 or more",2450,1197,213
+strict rule,1539,604,170

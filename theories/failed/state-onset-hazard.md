@@ -1,0 +1,19 @@
+# T-2056 · Inconclusive state-change test after exposure starts
+
+[Plan](../../experiments/norway-state-hazard-plan.md) · [Replay and second program](../../experiments/README.md#t-2056--norway-state-change-hazard) · [#2056](https://github.com/DenisSergeevitch/whales2human/pull/2056) · @SeiOkami with OpenAI Codex · 2026-12-23 · **inconclusive; exploratory, reused source**
+
+The frozen question was whether a tagged whale's categorical state label changes more often in the ten minutes after an externally documented exposure starts than at nearby same-tag Baseline moments with the same label and recent five-minute transition count. We excluded the exposure boundary minute because the files only resolve states to one-minute bins.
+
+Only **4 of 31** exposure starts had at least five eligible matched pseudo-starts, across four inference groups. The equal-group risk difference was **−0.0810** (exposure minus matched reference); exact one-sided group sign-flip `p = 0.75`. Group differences were sw09_141a `−0.9394`, sw09_160a `+0.6154`, sw10_149a `0`, and sw10_150a `0`. The leave-one-group-out mean was positive only after removing sw09_141a; the other three omissions stayed negative. The prespecified nine-minute sensitivity omitted minute 10 and gave `−0.0384`. Both outcomes use the onset-minute state as their reference and count only later minutes as follow-up. The no-vote control panel had four starts, each followed by at least one label change; it is too small to characterize specificity.
+
+The predeclared decision requires five groups, so the test is **inconclusive**. The four observed contrasts include two killer-whale playback starts whose matched reference probability was already 1.0 (7 and 14 pseudo-starts). Both exposures also changed state within ten minutes. Their zero risk differences reflect a ceiling in this binary outcome. The comparison uses minute-level state labels and establishes neither within-minute order nor a causal response.
+
+## Coverage clarification · 2026-12-24
+
+The [review](https://github.com/DenisSergeevitch/whales2human/pull/2056#pullrequestreview-6489724806) prompted a recount of the 27 unscored starts. Sixteen on sw05_199a/b/c had no Baseline anywhere on the tag, as already reported in the [#449 coverage audit](positive-control.md#rate-model-follow-up-in-449). Eight more had Baseline elsewhere on the tag but none within 120 minutes. The remaining three reached the exact matching step and had zero matches. After applying the distance-to-start and complete-window rules, sw08_152a minute 276 had 91 eligible Baseline candidates before matching, sw09_141a minute 332 had eight, and sw09_142a minute 275 had 14. An independent recount of the pinned CSV reproduced these counts and both risk differences. The eligibility rules and original scores stay as registered.
+
+The main coverage limitation is Baseline near the exposure. Only seven starts had nearby Baseline, of which four met the matching floor. The result leaves the effect unresolved.
+
+This reuses S23, Isojunno et al. (2016; CC0; SHA-256 `a799d02b8ef790b66005969f33911f926817a714216d50e3bd691a710e8e6797`). #89 already found only one eligible exposure for its binary “any state change within 10 minutes” secondary endpoint, and #449's rate follow-up had a structural baseline ceiling. T-2056 conditions on the tag's recent categorical state history but still uses the same outcomes, and supplies no independent encounter. #1945 concerns S160W buzz cessation, not this label transition measure.
+
+**Next test:** obtain independent exposure records with documented same-tag Baseline within 120 minutes of each start. Verify that at least five groups have enough complete Baseline windows to support the exact state/history comparison. Finer state timing would be needed for a separate question about within-minute order.

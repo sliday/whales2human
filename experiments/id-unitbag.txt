@@ -1,0 +1,6 @@
+macro_id one shape_vote -0.1709394378144378 -0.0209394378144378
+macro_id full shape_vote -0.1 0.1
+macro_id full frequency -0.1 0.1
+macro_day one shape_vote -0.1709394378144378 -0.0209394378144378
+macro_day full shape_vote -0.1 0.1
+macro_day full frequency -0.1 0.1

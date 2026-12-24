@@ -1,0 +1,9 @@
+companion's hunt finished          hunts 228, with a cue 200 | pull -0.006, one-sided 95% bounds -0.16 and +0.15 | p 0.5279 | no listening: shared drift 134 over 1.9 h, own 74.5 over 1.1 h, noise 73.2
+ranks of depth                     hunts 228, with a cue 224 | pull -0.054, one-sided 95% bounds -0.28 and +0.27 | p 0.6448 | no listening: shared drift 0.195 over 1.2 h, own 0.15 over 0.7 h, noise 0.142
+without 4405841                    hunts 151, with a cue 145 | pull +0.036, one-sided 95% bounds -0.16 and +0.32 | p 0.3799 | no listening: shared drift 134 over 2.4 h, own 97.8 over 1.3 h, noise 60.8
+without 4405963                    hunts 173, with a cue 166 | pull -0.015, one-sided 95% bounds -0.19 and +0.27 | p 0.5474 | no listening: shared drift 129 over 1.1 h, own 40.9 over 0.5 h, noise 67.6
+second half                        hunts  89, with a cue  86 | pull +0.250, one-sided 95% bounds -0.11 and +0.49 | p 0.1287 | no listening: shared drift 118 over 1.1 h, own 83.3 over 1.1 h, noise 88.8
+log depth                          hunts 228, with a cue 224 | pull +0.004, one-sided 95% bounds -0.23 and +0.39 | p 0.4890 | no listening: shared drift 0.281 over 1.6 h, own 0.169 over 0.9 h, noise 0.169
+without 4400837                    hunts 153, with a cue 149 | pull +0.139, one-sided 95% bounds -0.09 and +0.48 | p 0.1646 | no listening: shared drift 144 over 2.0 h, own 60.1 over 2.0 h, noise 82.7
+without 4405843                    hunts 207, with a cue 203 | pull +0.366, one-sided 95% bounds -0.01 and +0.53 | p 0.0535 | no listening: shared drift 133 over 2.0 h, own 77.6 over 1.1 h, noise 79.2
+first half                         hunts 139, with a cue 137 | pull -0.046, one-sided 95% bounds -0.35 and +0.57 | p 0.5895 | no listening: shared drift 152 over 2.7 h, own 69.2 over 0.5 h, noise 47.3

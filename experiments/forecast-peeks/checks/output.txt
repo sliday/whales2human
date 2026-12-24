@@ -1,0 +1,92 @@
+## repair_59.py past
+equal-date gain -0.001177; positive on 2/8 scored dates
+draws=499 null mean -0.000665 95th pct +0.002363 p=0.674
+NOT SUPPORTED
+rows changed: {'sw061b': 23, 'sw078a': 0, 'sw078b': 3, 'sw078c': 7, 'sw085a': 0, 'sw090a': 0, 'sw090b': 0, 'sw091a': 0, 'sw091b': 0, 'sw100a': 0, 'sw100b': 0, 'sw103a': 0, 'sw106b': 0, 'sw114b': 0, 'sw119a': 0, 'sw119b': 42}
+## repair_59.py others
+equal-date gain -0.001233; positive on 1/8 scored dates
+draws=499 null mean -0.000621 95th pct +0.002343 p=0.712
+NOT SUPPORTED
+rows changed: {}
+## repair_111.py
+published rows 68 equal date 0.19668808699950568 0.1949724642384996 saving 0.0017156227610060663
+(a) corrected offset, rows 70 equal date 0.18825654729069802 0.18696488704352 saving 0.0012916602471779999
+(b) the late rows left out, rows 63 equal date 0.23176885950458614 0.2273223890102647 saving 0.00444647049432146
+## repair_124.py
+median change of the listed depth after the skip, m 7.05
+== as published
+primary rows cases warned joint 255554 2275 63149 544
+sw15_090+091 45965 496 10658 121 2.15587 -0.01225 -0.01010 -0.05945
+log loss R B S N then Brier 0.047010377 0.044826671 0.044830425 0.044833898 0.008649703 0.008467790 0.008468578 0.008469607
+gain 2.183706 -0.007227 -0.003473
+groups 8 own wins 7 both wins 3 positive A slopes 0
+omission minima 1.456786 -0.011313 -0.005100 S-N t interval -0.011540 0.004593
+criterion fail support True own control True
+T-1804 abrupt rows 80316 pauses 337 gain -0.004672517 slopes>0 0 | announced rows 48985 gain -0.020303078 | contrast +0.015630561
+== depth on the click clock
+primary rows cases warned joint 255554 2275 63149 544
+sw15_090+091 45965 496 10658 121 2.15487 -0.01209 -0.01003 -0.05945
+log loss R B S N then Brier 0.047012093 0.044829500 0.044833305 0.044836805 0.008650321 0.008468629 0.008469432 0.008470473
+gain 2.182593 -0.007305 -0.003501
+groups 8 own wins 7 both wins 3 positive A slopes 0
+omission minima 1.456799 -0.011419 -0.005138 S-N t interval -0.011662 0.004661
+criterion fail support True own control True
+T-1804 abrupt rows 80316 pauses 337 gain -0.004831882 slopes>0 0 | announced rows 48985 gain -0.020259497 | contrast +0.015427615
+## repair_121.py 200 (its main lines)
+published shallow anchors 92 {'published anchor no longer one': 8, 'published anchor without an earlier wearer coda': 6} (all depths)
+##### published: 92 shallow anchors, 92 of the published ones, inputs differ in 0
+M0 (rate+kin) -> M1 (+log2 V_ipi): LL 0.86445 -> 0.87551 (dLL=-0.01106, row dLL=-0.01311)
+  Within-tag IPI circular shift (200): median=+0.01295, p95=+0.07687, p=0.7662
+  Date x N_nw permutation (200): median=-0.00257, p95=+0.03183, p=0.6517
+  Cross-date session swap (200): median=-0.00821, p95=+0.03510, p=0.5920
+VERDICT [published]: INCONCLUSIVE (LOW POWER, EXPLORATORY)
+##### anchor: 90 shallow anchors, 75 of the published ones, inputs differ in 15
+M0 (rate+kin) -> M1 (+log2 V_ipi): LL 0.77530 -> 0.78263 (dLL=-0.00733, row dLL=-0.01571)
+  Within-tag IPI circular shift (200): median=-0.01057, p95=+0.01976, p=0.3881
+  Date x N_nw permutation (200): median=-0.00724, p95=+0.01302, p=0.5075
+  Cross-date session swap (200): median=-0.00783, p95=+0.01344, p=0.4876
+VERDICT [anchor]: INCONCLUSIVE (LOW POWER, EXPLORATORY)
+##### coda: 88 shallow anchors, 74 of the published ones, inputs differ in 12
+M0 (rate+kin) -> M1 (+log2 V_ipi): LL 0.79111 -> 0.80951 (dLL=-0.01840, row dLL=-0.01576)
+  Within-tag IPI circular shift (200): median=-0.01570, p95=+0.01096, p=0.5970
+  Date x N_nw permutation (200): median=-0.01643, p95=-0.00274, p=0.5920
+  Cross-date session swap (200): median=-0.00778, p95=+0.02219, p=0.8308
+VERDICT [coda]: INCONCLUSIVE (LOW POWER, EXPLORATORY)
+##### fixed: 84 shallow anchors, 84 of the published ones, inputs differ in 23
+M0 (rate+kin) -> M1 (+log2 V_ipi): LL 0.90217 -> 0.88761 (dLL=+0.01456, row dLL=+0.00140)
+  Within-tag IPI circular shift (200): median=-0.00428, p95=+0.05925, p=0.2935
+  Date x N_nw permutation (200): median=+0.00251, p95=+0.04213, p=0.2985
+  Cross-date session swap (200): median=-0.00990, p95=+0.03701, p=0.1443
+VERDICT [fixed]: INCONCLUSIVE (LOW POWER, EXPLORATORY)
+##### published inputs on the anchors of `fixed`
+M0 (rate+kin) -> M1 (+log2 V_ipi): LL 0.85330 -> 0.85324 (dLL=+0.00007, row dLL=-0.00885)
+## strict_103.py
+published rows 267 changed 0 gain -0.002571357 coef>0 1 MH -0.146021951 verdict fails
+strict rows 267 changed 24 gain -0.002606740 coef>0 1 MH -0.146021951 verdict fails
+## strict_135.py
+published | cases 806 pairs 483 | raw -0.894 | beta -0.520 (-0.913 to -0.241) | rho -0.548 (-1.020 to -0.076) | 2 something is left, turn rule supported
+  companion joined: other next 98/262 = 0.374, clocks expect 138.5 = 0.529
+  nobody joined: other next 323/544 = 0.594, clocks expect 346.3 = 0.637
+  companion joined the wearer: other next 86/246 = 0.350, clocks expect 126.0 = 0.512
+  wearer joined the companion: other next 150/237 = 0.633, clocks expect 160.4 = 0.677
+test 1 published 806 still a case 799 unchanged 685
+test 2 published 483 still a case 268 unchanged 258
+strict | cases 799 pairs 268 | raw -0.351 | beta -0.055 (-0.455 to +0.344) | rho -0.157 (-0.872 to +0.389) | 0 nothing to explain
+  companion joined: other next 68/150 = 0.453, clocks expect 84.7 = 0.565
+  nobody joined: other next 351/649 = 0.541, clocks expect 413.9 = 0.638
+  companion joined the wearer: other next 61/142 = 0.430, clocks expect 78.2 = 0.551
+  wearer joined the companion: other next 70/126 = 0.556, clocks expect 81.0 = 0.643
+only the untouched rows | cases 685 pairs 258 | raw -0.579 | beta -0.277 (-0.768 to +0.213) | rho -0.134 (-0.926 to +0.500) | 0 nothing to explain
+  companion joined: other next 66/146 = 0.452, clocks expect 81.2 = 0.556
+  nobody joined: other next 321/539 = 0.596, clocks expect 343.1 = 0.636
+  companion joined the wearer: other next 60/139 = 0.432, clocks expect 75.5 = 0.543
+  wearer joined the companion: other next 65/119 = 0.546, clocks expect 75.0 = 0.630
+joiner with three clicks or more against nobody joined | joined 150 other next 68, clocks expect 84.2 | beta -0.289 (-0.707 to +0.129)
+joiner with one or two clicks against nobody joined | joined 112 other next 30, clocks expect 54.2 | beta -0.887 (-1.426 to -0.349)
+## REF=whole peek.py adapters/121.py
+"scored": 92 "tested": 92 "moved_rows": 0 
+## reference_121.py
+sw061b row 52, t 274.7 s: whole tag 3.0917 ms (407 calls), so far 3.1083 ms (28 calls); others counted 10 -> 9
+## clock_091a.py
+before 6,400 s 2760 clicks; listed depth fits pressure at click time + 0.00 s (median miss 0.05 m), at +0 s 0.05 m, at -11.25 s 5.94 m
+after 6,500 s 22892 clicks; listed depth fits pressure at click time + 0.00 s (median miss 0.06 m), at +0 s 0.06 m, at -11.25 s 7.03 m

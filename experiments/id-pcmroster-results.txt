@@ -1,0 +1,7 @@
+cells lost []
+5703 Feb18 {'clips_base': 22, 'clips_min': 22, 'clips_max': 22, 'blocks_base': 16, 'blocks_min': 16, 'blocks_max': 16, 'days_base': 2, 'days_min': 2, 'days_max': 2, 'worst_base': 1, 'worst_min': 1, 'worst_max': 1}
+without 161 {'clips_base': 21, 'clips_min': 21, 'clips_max': 21, 'blocks_base': 15, 'blocks_min': 15, 'blocks_max': 15, 'days_base': 1, 'days_min': 1, 'days_max': 1, 'worst_base': 1, 'worst_min': 1, 'worst_max': 1}
+queries changing new []
+queries changing known []
+queries changing two []
+queries changing robust []

@@ -244,7 +244,7 @@ def one_perm(args):
 
         def shuffled(group):
             vals = [t["p"] for t in group]
-            for d in {t["date"] for t in group}:
+            for d in sorted({t["date"] for t in group}):   # a bare set deals differently at every start
                 for s2 in (0.0, 1.0):
                     idx = [i for i, t in enumerate(group) if t["date"] == d and t["x"][3] == s2]
                     pv = [vals[i] for i in idx]
@@ -253,7 +253,7 @@ def one_perm(args):
                         vals[i] = v
             return vals
         ptr, pte = shuffled(train), shuffled(test)
-        m1 = fit(train, True, ptr, start=r[5][1][0])
+        m1 = fit(train, True, ptr)                          # from zero: from the real fit Newton's step can run away
         diffs.append(r[2] - brier(m1, test, True, pte))
     return sum(diffs) / len(diffs)
 

@@ -1,0 +1,44 @@
+1. THE PLANNED TEST AGAIN (ranges 97.5%, days redrawn)
+tags 2014-16               days or parts 14, codas 3185, begun in the clear 2191
+tags May 2018              days or parts 2, codas 758, begun in the clear 576
+remote 2022-23             days or parts 17, codas 1184, begun in the clear 824
+birth 2023                 days or parts 17, codas 5731, begun in the clear 3438
+tags 2014-16               called over  413 | no click left  42, too rare  43, judged 328 | broke off  2, expected  3.4: -0.4 (-1.0 to -0.1) | ran on  3, expected  5.4: -0.7 (-2.8 to +0.3) | ended at the foretold click 294, no foretold end met 29
+tags May 2018              called over  121 | no click left  17, too rare  12, judged  92 | broke off  1, expected  3.0: -2.2 (-6.3 to -1.2) | ran on  3, expected  2.4: +0.7 (+0.0 to +0.8) | ended at the foretold click 77, no foretold end met 11
+remote 2022-23             called over  124 | no click left  27, too rare  32, judged  65 | broke off  1, expected  0.2: +1.2 (+0.0 to +2.8) | ran on  0, expected  1.5: -2.2 (-4.0 to +0.0) | ended at the foretold click 56, no foretold end met 8
+birth 2023                 called over  810 | no click left 171, too rare 102, judged 537 | broke off  6, expected  2.8: +0.6 (-0.3 to +2.3) | ran on 23, expected 12.1: +2.0 (-0.1 to +4.5) | ended at the foretold click 472, no foretold end met 36
+three together             called over  658 | no click left  86, too rare  87, judged 485 | broke off  4, expected  6.8: -0.6 (-1.6 to +0.3) | ran on  6, expected  9.2: -0.7 (-2.0 to +0.2) | ended at the foretold click 427, no foretold end met 48
+leaving out any one day, the highest upper end: broke off +0.5, ran on +0.4
+
+2. WHO CALLS OVER WHOM, by the labels the study does not use
+tags 2014-16: judged codas 328, both codas have a label in 328, second coda carries the same whale label 0
+birth 2023: judged codas 537, both codas have a label in 537, second coda carries the same whale label 0
+
+3. A WHALE THAT STOPS AT ONCE. Planted: the coda called over loses every click after the entry
+0% stop at once            called over  658 | no click left  86, too rare  87, judged 485 | broke off  4, expected  6.8: -0.6 (-1.6 to +0.3) | ran on  6, expected  9.2: -0.7 (-2.0 to +0.2) | ended at the foretold click 427, no foretold end met 48
+      planned answer: no
+10% stop at once           called over  581 | no click left  80, too rare  77, judged 424 | broke off  3, expected 12.3: -2.2 (-3.8 to -0.3) | ran on  6, expected  8.9: -0.7 (-2.3 to +0.4) | ended at the foretold click 371, no foretold end met 44
+      planned answer: no
+30% stop at once           called over  448 | no click left  57, too rare  62, judged 329 | broke off  3, expected 12.8: -3.0 (-4.1 to -0.5) | ran on  6, expected  7.0: -0.3 (-2.6 to +1.2) | ended at the foretold click 291, no foretold end met 29
+      planned answer: no
+60% stop at once           called over  255 | no click left  23, too rare  44, judged 188 | broke off  2, expected 10.4: -4.5 (-6.3 to -1.3) | ran on  3, expected  4.6: -0.9 (-2.5 to +0.7) | ended at the foretold click 164, no foretold end met 19
+      planned answer: no
+
+4. DOES A WHALE STOP AT ONCE? The step the plan leaves out
+Click k (third or later), not called over yet, going on foretold (at most 20% of matched codas end there). The next click is due after
+the median next gap of the matched codas that went on. Exposed: another coda starts after click k and 0.15 s or more before the due time.
+tags 2014-16     exposed clicks   16, stopped   1, expected   0.0: +6.2 points | not exposed  3484, stopped  26, expected  13.2
+tags May 2018    exposed clicks    6, stopped   0, expected   0.0: +0.0 points | not exposed   934, stopped  12, expected   8.4
+remote 2022-23   exposed clicks    0, stopped   0, expected   0.0: +nan points | not exposed   976, stopped  11, expected   9.2
+birth 2023       exposed clicks   11, stopped   0, expected   0.0: +0.0 points | not exposed  5019, stopped  29, expected  18.2
+three together   exposed clicks   22, stopped   1, expected   0.0: +4.5 points | not exposed  5394, stopped  49, expected  30.8
+codas of two clicks in the lists: tags 2014-16 0, tags May 2018 0, remote 2022-23 0, birth 2023 0 - so a stop after the second click can never be seen
+
+5. WHERE THE JUDGED CODAS WERE ENTERED: before the third click, or later
+three together: before 390, later 95, of 485
+birth 2023: before 401, later 136, of 537
+
+6. HOW MANY CALLERS (added on 24 December 2026, after the review)
+tags 2014-16: 328 judged codas from 29 labels on 10 tags, the two busiest labels give 130. A whale may carry another label on another tag.
+days or groups with judged codas: tags 2014-16 10, tags May 2018 2, remote 2022-23 5, birth 2023 17
+Part 2 says nothing for the birth: its SegmentWhale is a running number inside each stretch of overlapping codas, not a whale.

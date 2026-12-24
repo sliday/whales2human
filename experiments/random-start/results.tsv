@@ -1,0 +1,376 @@
+command	section	program	kind	words or reason	starts	other words	p crosses .05	p values	stopped with an error
+1	Where click three falls	experiments/pair_voice_check.py	random	inconclusive:1	20	0	0	0	0
+2	Level-invariant physical wearer-vs-other attribution	experiments/wearer_physics_replay_table.py	random	INCONCLUSIVE:1	20	0	8	16	0
+3	Level-invariant physical wearer-vs-other attribution	experiments/wearer_physics.py	not run	wearer_physics.py: error: unrecognized arguments: -v ffmpeg)
+4	T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling.py	not run	self-test, left out by the plan
+5	T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling.py	not run	RuntimeError: ffmpeg not found in PATH or ~/.local/bin/ffmpeg
+6	T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling_check.py	not run	self-test, left out by the plan
+7	T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling_check.py	not run	FileNotFoundError: [Errno 2] No such file or directory: summary.json
+8	T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling_check.py	not run	RuntimeError: ffmpeg missing
+9	Non-wearer pulse-interval clusters before descent (T-1416)	experiments/quorum_descent.py	not run	subprocess.CalledProcessError: Command '['curl', '-sS', '-D', '-', '-o', '/dev/null', '-r', '0-0', '-A', 'Mozilla/5.0',
+10	Caller regular-click deceleration and ascent onset	experiments/caller_ascent.py	not run	self-test, left out by the plan
+11	Caller regular-click deceleration and ascent onset	experiments/caller_ascent.py	not run	FileNotFoundError: [Errno 2] No such file or directory: ListOfTagsUsed.txt
+12	W01 next-gap persistence	experiments/w01_pause_recovery.py	no word		20	0	0	0	0
+13	W01 ninth-click prefix order	experiments/w01_prefix_rise.py	random	INCONCLUSIVE:1	200	145	0	0	0
+14	IDcall W04 broad-group sensitivity	experiments/idcall_w04.py	same text		20	0	0	0	0
+15	IDcall W04 broad-group sensitivity	experiments/idcall_w04.py	same text		20	0	0	0	0
+16	Blind endings (T03)	experiments/blind_endings.py	not run	FileNotFoundError: [Errno 2] No such file or directory: 1.wav
+17	W02 by whale	experiments/w02_whale.py	no word		20	0	0	7	0
+18	W02 by whale	experiments/w02_whale_check.py	no word		20	0	0	5	0
+19	Inside the opening	experiments/inside_opening.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw103a.csv
+20	T-250	experiments/change_following.py	random	FAIL:1	20	0	0	3	0
+21	W01 clan ceiling	experiments/w01_clan_ceiling.py	same text	PASS:1 inconclusive:1	20	0	0	0	0
+22	W04 tail transfer	experiments/w04_tail_transfer.py	no word		20	0	0	0	0
+23	W04 tail transfer	experiments/w04_tail_transfer.py	no word		20	0	0	0	0
+24	W04 birth robustness	experiments/w04_birth_robust.py	random	PASS:1 inconclusive:2	20	0	0	0	0
+25	Recipient latency (T-80)	experiments/recipient_latency.py	no word		20	0	0	2	0
+26	Recipient latency (T-80)	experiments/recipient_latency.py	no word		20	0	0	2	0
+27	Recipient latency (T-80)	experiments/recipient_latency.py	not run	self-test, left out by the plan
+28	Galapagos clan mixture	experiments/galapagos_clan_mixture.py	no word		20	0	0	1	0
+29	Galapagos clan mixture	experiments/clan_mixture_gate.py	not run	longer than 3 minutes
+30	Galapagos clan mixture	experiments/clan_mixture_gate_check.py	not run	longer than 3 minutes
+31	Galapagos clan mixture	experiments/clan_mixture_gate_posthoc.py	not run	longer than 3 minutes
+32	S03 misfit diagnosis	experiments/s03_misfit_diagnosis.py	no word		20	0	0	0	0
+33	Historical IDcall fourth-click check	experiments/idcall_w04.py	same text		20	0	0	0	0
+34	Retagged Dominica ending reproduction	experiments/retagged_closing.py	no word		20	0	0	1	0
+35	Recent source coverage	experiments/recent_source.py	same text		20	0	0	0	0
+36	Recent source coverage	experiments/recent_source.py	same text	inconclusive:8	20	0	0	0	0
+37	Historical coda pace	experiments/watkins/within_coda.py	same text		20	0	0	0	0
+38	Historical coda pace	experiments/watkins/within_coda.py	random	inconclusive:1	20	0	0	0	0
+39	Balearic coda pace	experiments/balearic/balearic.py	same text		20	0	0	0	0
+40	Balearic coda pace	experiments/balearic/balearic.py	not run	ValueError: The S01 fit does not match the prelocked training output
+41	Fourth click extension	experiments/fourth_extension.py	not run	self-test, left out by the plan
+42	Fourth click extension	experiments/fourth_extension.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sperm-whale-dialogues.csv
+43	Fourth click extension	experiments/fourth_extension.py	no word		20	0	0	0	0
+44	T-251	experiments/count_direction.py	random	FAIL:1	20	0	3	3	0
+45	Two-tag stretch	experiments/stretch.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+46	Overlapping return forecasts	experiments/floor_windows.py	published start only	inconclusive:2	0	0	0	0	20
+47	T-252	experiments/cross_transition.py	random	FAIL:1	20	0	0	2	0
+48	Count order	experiments/count_order.py	no word		20	0	0	0	0
+49	T-253	experiments/ending_following.py	random	INCONCLUSIVE:1	20	0	0	3	0
+50	Rhythm reciprocity	experiments/reciprocity.py	random	inconclusive:2	20	0	0	0	0
+51	Positive control	experiments/positive_control.py	not run	FileNotFoundError: [Errno 2] No such file or directory: spermwhale_sonar_state_series.csv
+52	Continuous positive control	experiments/continuous_pos_control_replay_table.py	no word		20	0	0	15	0
+53	Continuous positive control	experiments/continuous_pos_control.py	not run	self-test, left out by the plan
+54	Continuous positive control	experiments/continuous_pos_control.py	not run	Missing input file: spermwhale_sonar_state_series.csv
+55	Positive rate control	experiments/positive_rate_check.py	not run	self-test, left out by the plan
+56	Positive rate control	experiments/positive_rate.py	not run	FileNotFoundError: [Errno 2] No such file or directory: spermwhale_sonar_state_series.csv
+57	Positive rate control	experiments/positive_rate_check.py	not run	FileNotFoundError: [Errno 2] No such file or directory: spermwhale_sonar_state_series.csv
+58	Identity coda reply	experiments/identity_reply.py	not run	longer than 3 minutes
+59	Listener identity	experiments/listener_identity.py	no word		20	0	0	0	0
+60	Pitch on the same calls	experiments/pitch_labels.py	not run	FileNotFoundError: [Errno 2] No such file or directory: codamd.csv
+61	Clan timing	experiments/clan_timing.py	random	PASS:1 HOLDS:4 FAILS:2	20	0	0	1	0
+62	Clan timing	experiments/clan_timing_check.py	random	HOLDS:2 FAILS:1	20	0	0	1	0
+63	Companion-date intake gate and arrival-gap separation floor	experiments/companion_power.py	not run	self-test, left out by the plan
+64	Companion-date intake gate and arrival-gap separation floor	experiments/companion_power.py	not run	FileNotFoundError: [Errno 2] No such file or directory: DominicaCodas.csv
+65	T-254	experiments/fast_invites.py	random	FAIL:1	20	0	0	4	0
+66	T-52 · Uneven spacing	experiments/regularity.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw15_061bprh10.mat
+67	Timing within a coda	experiments/syntax.py	no word		20	0	0	0	0
+68	T-255	experiments/floor_holding.py	random	INCONCLUSIVE:1	20	0	0	4	0
+69	Shared sound in WhAM clips	experiments/waveforms.py	not run	FileNotFoundError: [Errno 2] No such file or directory: 1.wav
+70	Two tags	experiments/role_arrival.py	no word		20	0	0	22	0
+71	Size and reply	experiments/size_reply.py	not run	self-test, left out by the plan
+72	Size and reply	experiments/size_reply.py	no word		20	0	0	1	0
+73	Size and reply	experiments/size_reply.py	no word		20	0	0	1	0
+74	Size and reply	experiments/size_reply.py	no word		20	0	0	1	0
+75	Size and reply	experiments/size_reply.py	no word		20	0	0	1	0
+76	Size and reply	experiments/size_reply.py	no word		20	0	0	1	0
+77	Size and reply	experiments/size_reply.py	no word		20	0	0	1	0
+78	Size and reply	experiments/size_reply.py	no word		20	0	0	1	0
+79	Off-beat starts	experiments/off-beat/score.py	not run	longer than 3 minutes
+80	Off-beat starts	experiments/off-beat/simulate.py	not run	longer than 3 minutes
+81	T-865 lead placebo for wearer joining	experiments/lead_placebo_may.py	not run	longer than 3 minutes
+82	Reverse pace	experiments/reply_direction.py	random	supported:3	20	0	0	0	0
+83	T-417 Quiet-wearer recruitment	experiments/quiet_recruit.py	not run	self-test, left out by the plan
+84	T-417 Quiet-wearer recruitment	experiments/quiet_recruit.py	no word		20	0	0	1	0
+85	T-417 Quiet-wearer recruitment	experiments/quiet_recruit.py	no word		20	0	0	1	0
+86	T-416 Chorus join	experiments/chorus_join.py	not run	self-test, left out by the plan
+87	T-416 Chorus join	experiments/chorus_join.py	no word		20	0	0	1	0
+88	T-416 Chorus join	experiments/chorus_join_check.py	same text	DROP:1 supported:1	20	0	0	0	0
+89	T-416 Chorus join	experiments/chorus_join_check.py	not run	self-test, left out by the plan
+90	T-416 Chorus join	experiments/chorus_join.py	no word		20	0	0	1	0
+91	T-416 Chorus join	experiments/chorus_join_check.py	not run	longer than 3 minutes
+92	Voice and reply	experiments/voice_reply.py	not run	self-test, left out by the plan
+93	Voice and reply	experiments/voice_reply.py	no word		20	0	0	1	0
+94	Voice and reply	experiments/voice_reply.py	no word		20	0	0	1	0
+95	Voice and reply	experiments/voice_reply.py	no word		20	0	0	1	0
+96	Voice and reply	experiments/voice_reply.py	no word		20	0	0	1	0
+97	Voice and reply	experiments/voice_reply.py	no word		20	0	0	1	0
+98	Voice and reply	experiments/voice_reply.py	no word		20	0	0	1	0
+99	Voice and reply	experiments/voice_reply.py	no word		20	0	0	1	0
+100	Rare coda and turning	experiments/rare_turn.py	same text	INCONCLUSIVE:1	20	0	0	0	0
+101	Rare coda and turning	experiments/rare_turn.py	not run	TypeError: 'numpy.float64' object does not support item assignment
+102	Rare coda and turning	experiments/rare_turn.py	same text	INCONCLUSIVE:1	20	0	0	0	0
+103	Rare coda and turning	experiments/rare_turn.py	same text	INCONCLUSIVE:1	20	0	0	0	0
+104	Rare coda and turning	experiments/rare_turn.py	same text	INCONCLUSIVE:1	20	0	0	0	0
+105	Rare coda and turning	experiments/rare_turn.py	same text	INCONCLUSIVE:1	20	0	0	0	0
+106	Rare coda and turning	experiments/rare_turn.py	same text	INCONCLUSIVE:1	20	0	0	0	0
+107	Rare coda and turning	experiments/rare_turn.py	same text	INCONCLUSIVE:1	20	0	0	0	0
+108	Rare coda and turning	experiments/rare_turn.py	not run	self-test, left out by the plan
+109	Reply direction on 2018 tags	experiments/reply_direction_2018.py	random	INCONCLUSIVE:1	20	0	0	0	0
+110	Third pulse energy	experiments/pace_following.py	no word		20	0	0	0	0
+111	Third pulse energy	experiments/pace_following.py	no word		20	0	0	0	0
+112	T-218 Fixed starts	experiments/reverse_pace.py	random	FAIL:1	20	0	0	0	0
+113	T-218 Fixed starts	experiments/reverse_pace.py	random	FAIL:1	20	0	0	0	0
+114	T-218 Fixed starts	experiments/reverse_pace.py	random	FAIL:1	20	0	0	0	0
+115	T-218 Fixed starts	experiments/reverse_pace.py	random	FAIL:1	20	0	0	0	0
+116	Heard coda	experiments/heard_coda.py	same text	supported:2	20	0	0	0	0
+117	Heard coda	experiments/heard_coda.py	same text	supported:2	20	0	0	0	0
+118	Paired stay-down	experiments/paired_stay.py	same text	INCONCLUSIVE:1	20	0	0	0	0
+119	Paired stay-down	experiments/paired_stay_check.py	same text	inconclusive:1	20	0	0	0	0
+120	Wearer joining beyond its own cycle	experiments/wearer_join.py	same text		20	0	0	0	0
+121	Wearer joining beyond its own cycle	experiments/wearer_join.py	not run	longer than 3 minutes
+122	Wearer joining beyond its own cycle	experiments/wearer_join.py	same text		20	0	0	0	0
+123	Wearer joining beyond its own cycle	experiments/wearer_join_check.py	not run	longer than 3 minutes
+124	Range of wearer joining	experiments/wearer_join_interval.py	not run	longer than 3 minutes
+125	Range of wearer joining	experiments/wearer_join_interval_check.py	same text		20	0	0	0	0
+126	Range of wearer joining	experiments/wearer_join_interval_check.py	not run	longer than 3 minutes
+127	Range of wearer joining	experiments/wearer_join_interval.py	not run	longer than 3 minutes
+128	Range of wearer joining	experiments/wearer_join_coverage.py	not run	longer than 3 minutes
+129	Range of wearer joining	experiments/wearer_join_interval_check.py	not run	longer than 3 minutes
+130	Range of wearer joining	experiments/wearer_join_interval_check.py	not run	self-test, left out by the plan
+131	Range of the lead placebo	experiments/lead_placebo_interval.py	not run	longer than 3 minutes
+132	Two ranges close to 1	experiments/one_whale_ranges.py	same text	PASS:1	20	0	0	0	0
+133	Two ranges close to 1	experiments/one_whale_ranges.py	same text	PASS:1	20	0	0	0	0
+134	Two ranges close to 1	experiments/one_whale_ranges.py	not run	longer than 3 minutes
+135	Two ranges close to 1	experiments/one_whale_ranges.py	not run	longer than 3 minutes
+136	Two ranges close to 1	experiments/one_whale_ranges.py	not run	longer than 3 minutes
+137	May wearer joining	experiments/may_wearer_join.py	random	PASS:33 supported:5	20	0	0	0	0
+138	May wearer joining	experiments/may_wearer_join.py	same text	inconclusive:1	20	0	0	0	0
+139	May wearer joining	experiments/may_wearer_join.py	not run	longer than 3 minutes
+140	May wearer joining	experiments/may_wearer_join.py	same text		20	0	0	0	0
+141	May wearer joining	experiments/may_wearer_join_check.py	not run	longer than 3 minutes
+142	Sudden movement after a coda	experiments/sudden_move.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+143	T-256	experiments/interrupted_yields.py	random	FAIL:1	20	0	0	4	0
+144	T-362 Deep rise	experiments/deep_rise.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+145	Surface codas and the next dive's depth	experiments/dive_depth.py	not run	IndexError: index -1 is out of bounds for axis 0 with size 0
+146	Stroke pause after a coda	experiments/stroke_pause.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw15_090bprh10.mat
+147	Stroke pause after a coda	experiments/stroke_pause.py	not run	IndexError: list index out of range
+148	Stroke pause after a coda	experiments/stroke_pause.py	not run	ValueError: all the input arrays must have same number of dimensions, but the array at index 0 has 1 dimension(s) and th
+149	Stroke pause after a coda	experiments/stroke_pause.py	not run	IndexError: list index out of range
+150	Overlap and the wearer's tempo	experiments/overlap_tempo.py	not run	longer than 3 minutes
+151	Audience size and the identity coda	experiments/audience_identity.py	not run	longer than 3 minutes
+152	Sonar rate control	experiments/sonar-rate/rate.py	not run	ModuleNotFoundError: No module named 'rdata'
+153	T-257	experiments/matched_repeats.py	random	FAIL:1	20	0	0	3	0
+154	Surface calls and departure (T-514)	experiments/surface_chorus.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+155	May own-cycle shortage	experiments/may_own_cycle.py	random	PASS:32 supported:3	17	0	0	0	3
+156	May own-cycle shortage	experiments/may_own_cycle.py	not run	longer than 3 minutes
+157	May own-cycle shortage	experiments/may_own_cycle.py	not run	longer than 3 minutes
+158	May own-cycle shortage	experiments/may_own_cycle_check.py	not run	longer than 3 minutes
+159	Prolonging an entered coda	experiments/prolong.py	random	supported:1 not supported:2 PASSED:1	20	0	0	1	0
+160	Prolonging an entered coda	experiments/prolong.py	random	inconclusive:1	20	0	0	0	0
+161	Prolonging an entered coda	experiments/prolong_check.py	not run	FileNotFoundError: [Errno 2] No such file or directory: '/tmp/prolong-steps.csv'
+162	T-1286 Which tag starts a feeding buzz?	experiments/buzz-side/score.py	not run	ModuleNotFoundError: No module named 'rdata'
+163	T-258	experiments/opener_invites.py	random	FAIL:1	20	0	0	4	0
+164	W04 tail by opening	experiments/w04_tail_opening.py	no word		20	0	0	0	0
+165	W04 repeated tails	experiments/w04_tail_repeat.py	no word		20	0	0	0	0
+166	W04 repeated tails	experiments/w04_tail_repeat.py	random	supported:2 HOLDS:1	20	0	0	0	0
+167	W04 repeated tails	experiments/w04_tail_repeat_check.py	random	supported:1	20	0	0	0	0
+168	W04 fifth click	experiments/w04_fifth_click.py	random	HOLDS:1 UNRESOLVED:1	20	0	0	0	0
+169	W04 recent coda lengths	experiments/w04_recent_lengths.py	random	UNRESOLVED:1	20	0	0	0	0
+170	Click vowel after an incoming click	experiments/click_vowel.py	random	PASS:24 supported:1 inconclusive:1	20	0	0	0	0
+171	Click vowel after an incoming click	experiments/click_vowel.py	not run	FileNotFoundError: [Errno 2] No such file or directory: codamd.csv
+172	Click vowel after an incoming click	experiments/click_vowel_check.py	not run	FileNotFoundError: [Errno 2] No such file or directory: codasp.csv
+173	Two matching minutes	experiments/buzz_clustering.py	not run	ModuleNotFoundError: No module named 'rdata'
+174	Two matching minutes	experiments/buzz_clustering.py	not run	ModuleNotFoundError: No module named 'rdata'
+175	T-259	experiments/opening_pause_invites.py	random	FAIL:1	20	0	0	4	0
+176	T-260	experiments/quick_answer_quick_return.py	random	FAIL:1	20	0	0	4	0
+177	Steady pulses and reply	experiments/ipi_clarity.py	same text		20	0	0	0	0
+178	Steady pulses and reply	experiments/ipi_clarity.py	not run	longer than 3 minutes
+179	Steady pulses and reply	experiments/ipi_clarity.py	not run	longer than 3 minutes
+180	Steady pulses and reply	experiments/ipi_clarity_check.py	not run	longer than 3 minutes
+181	Turning in heading versus pitch	experiments/turn-allocation/score.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+182	Turning in heading versus pitch	experiments/turn-allocation/score.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+183	T-261	experiments/rare_answers_rare.py	random	INCONCLUSIVE:1	20	0	0	3	0
+184	Pulse intervals of other whales	experiments/audio_ipi_errors.py	not run	FileNotFoundError: [Errno 2] No such file or directory: views.csv
+185	Pulse intervals of other whales	experiments/audio_ipi_bound_t176.py	not run	FileNotFoundError: [Errno 2] No such file or directory: error-model.json
+186	Pulse intervals of other whales	experiments/audio_ipi_bound_t297.py	not run	FileNotFoundError: [Errno 2] No such file or directory: error-model.json
+187	T-262	experiments/rare_invites.py	random	FAIL:1	20	0	0	4	0
+188	T-789 May coda transfer	experiments/quietjoin_may.py	not run	ModuleNotFoundError: No module named 'soundfile'
+189	T-789 intact rhythm substitution	experiments/quietjoin_may.py	not run	ModuleNotFoundError: No module named 'soundfile'
+190	T-263	experiments/regular_invites.py	random	FAIL:1	17	0	0	4	0
+191	Adjacency of the two longest gaps	experiments/peak_runner.py	random	supported:2	20	0	0	0	0
+192	T-264	experiments/regularity_following.py	random	FAIL:1	20	0	0	3	0
+193	Reply gap anchor	experiments/reply_gap_anchor.py	random	inconclusive:3	20	0	0	0	0
+194	Reply gap anchor	experiments/reply_gap_anchor.py	random	inconclusive:3	20	0	0	0	0
+195	Reply gap anchor	experiments/reply_gap_anchor.py	no word		20	0	0	0	0
+196	Reply gap anchor	experiments/reply_peak.py	random	supported:1	20	0	0	0	0
+197	Reply gap anchor	experiments/reply_peak.py	random	supported:1	20	0	0	0	0
+198	Reply gap anchor	experiments/reply_peak.py	random	inconclusive:1	20	0	0	0	0
+199	Phase response	experiments/phase_response.py	no word		20	0	0	0	0
+200	Phase response	experiments/phase_response.py	no word		20	0	0	0	0
+201	Phase response	experiments/phase_response.py	no word		20	0	0	0	0
+202	Phase response	experiments/phase_response.py	no word		20	0	0	0	0
+203	Motion links	experiments/motion_links.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+204	Motion links	experiments/motion_links.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+205	Path rivals	experiments/path_rivals.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+206	T-265	experiments/speedup_invites.py	random	FAIL:1	14	0	0	4	0
+207	Fifth click error and roll	experiments/fifth_rank.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+208	Two recent roles	experiments/trio_replies.py	random	unresolved:2	20	0	0	0	0
+209	Ornaments and chorus change	experiments/ornament_change.py	not run	FileNotFoundError: [Errno 2] No such file or directory: ornaments.p
+210	Ornaments and chorus change	experiments/ornament_change.py	not run	self-test, left out by the plan
+211	Dependence between voices	experiments/voice_dependence.py	not run	longer than 3 minutes
+212	Dependence between voices	experiments/voice_dependence.py	not run	longer than 3 minutes
+213	Synchrony build-up	experiments/sync_buildup.py	no word		16	0	5	12	4
+214	T-267	experiments/stereotyped_run.py	random	FAIL:1	9	0	0	4	0
+215	Third interval ratio	experiments/pair_ratio.py	published start only	supported:6	0	0	0	0	0
+216	Third interval ratio	experiments/pair_ratio.py	random	supported:6	3	0	0	0	0
+217	Four endings tests	experiments/pair_tests.py	random	supported:24	15	0	0	0	0
+218	Four endings tests	experiments/pair_tests.py	random	supported:24	16	0	0	0	0
+219	Majority above the first gap	experiments/trio_majority.py	random	supported:6	16	0	0	0	0
+220	Majority above the first gap	experiments/trio_majority.py	random	supported:6	17	0	0	0	0
+221	Four timing patterns across regions	experiments/trio_shape.py	random	supported:24	17	0	0	0	0
+222	Four timing patterns across regions	experiments/trio_shape.py	random	supported:24	17	0	0	0	0
+223	Two clocks at mark four	experiments/clock_choice.py	random	supported:6	18	0	0	0	0
+224	Two clocks at mark four	experiments/clock_choice.py	random	supported:6	18	0	0	0	0
+225	Choosing two future marks	experiments/choice_pairs.py	random	supported:24	14	0	0	0	0
+226	Choosing two future marks	experiments/choice_pairs.py	random	supported:24	13	0	0	0	0
+227	Another record gap	experiments/escape_window.py	random	supported:32	20	0	0	0	0
+228	T-268	experiments/switch_contagion.py	random	FAIL:1	20	0	0	3	0
+229	Three gap assignments	experiments/order_cost.py	random	supported:28	20	0	0	0	0
+230	Gulf second clock	experiments/second_clock.py	not run	ModuleNotFoundError: No module named 'rdata'
+231	Unit presence and identity codas	experiments/unit_arrival.py	not run	FileNotFoundError: [Errno 2] No such file or directory: Unit_presence_absence.csv
+232	Unit presence and identity codas	experiments/unit_arrival.py	not run	FileNotFoundError: [Errno 2] No such file or directory: Unit_presence_absence.csv
+233	Turn displacement	experiments/turn_displacement.py	no word		20	0	0	0	0
+234	T-269	experiments/tempo_following.py	random	INCONCLUSIVE:1	20	0	0	3	0
+235	Tempo midpoints	experiments/tempo_midpoint.py	no word		20	0	0	0	0
+236	Projected beats	experiments/phase_landing.py	no word		20	0	0	0	0
+237	Older wearer call	experiments/older_call.py	no word		20	0	0	0	0
+238	Deviations from running pace	experiments/online_pace.py	no word		20	0	0	0	0
+239	Rounding and order	experiments/round_order.py	random	supported:47	200	17	0	0	0
+240	Intervals outside the usual range	experiments/gap_domains.py	no word		20	0	0	0	0
+241	Exact interval repeats	experiments/repeat_grid.py	random	supported:14	20	0	0	0	0
+242	T-1133	experiments/long_partner.py	not run	ModuleNotFoundError: No module named 'pymupdf'
+243	T-274	experiments/long_coda_long_pause.py	random	FAIL:1	20	0	0	3	0
+244	Coda 1220	experiments/coda_1220.py	not run	ModuleNotFoundError: No module named 'soundfile'
+245	Passing an earlier depth	experiments/layer_pass.py	not run	ModuleNotFoundError: No module named 'rdata'
+246	Echo delay and click pace	experiments/echo_pace.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw17_196a_echo.mat
+247	Final slowdown	experiments/final_slowdown.py	random	FAIL:1	20	0	0	0	0
+248	Coda 1107	experiments/coda_1107.py	random	unresolved:10	136	113	0	0	0
+249	Coda 1107	experiments/coda_1107_check.py	random	unresolved:10	20	17	0	0	0
+250	May onset join	experiments/may_join.py	not run	self-test, left out by the plan
+251	May onset join	experiments/may_join.py	random	inconclusive:1	20	0	0	0	0
+252	May onset join	experiments/may_join.py	random	inconclusive:2	20	0	0	0	0
+253	May onset join	experiments/may_join.py	random	inconclusive:1	20	0	0	0	0
+254	May onset join	experiments/may_join_check.py	not run	longer than 3 minutes
+255	Vowel switch after another voice	experiments/vowel_switch.py	not run	FileNotFoundError: [Errno 2] No such file or directory: codamd.csv
+256	Rubato pull	experiments/rubato.py	not run	self-test, left out by the plan
+257	Rubato pull	experiments/rubato.py	random	inconclusive:5	20	0	0	0	0
+258	Rubato pull	experiments/rubato.py	random	inconclusive:5	20	0	0	0	0
+259	Joining tempo	experiments/joiner_tempo.py	not run	self-test, left out by the plan
+260	Joining tempo	experiments/joiner_tempo.py	random	inconclusive:9	20	0	0	0	0
+261	W01 threshold against a continuous gap	experiments/w01_count_hazard.py	random	FAIL:1	20	0	0	0	0
+262	W01 threshold against a continuous gap	experiments/w01_count_hazard_check.py	random	FAIL:1	20	0	0	0	0
+263	W01 threshold against a continuous gap	experiments/w01_count_hazard_review.py	random	FAIL:1	20	0	0	0	0
+264	ADEON 3D foraging listener	experiments/adeon_listener.py	not run	self-test, left out by the plan
+265	ADEON 3D foraging listener	experiments/adeon_listener.py	not run	ModuleNotFoundError: No module named 'soundfile'
+266	ADEON 3D foraging listener	experiments/adeon_listener.py	not run	ModuleNotFoundError: No module named 'soundfile'
+267	ADEON 3D foraging listener	experiments/adeon_listener.py	not run	ModuleNotFoundError: No module named 'soundfile'
+268	ADEON 3D foraging listener	experiments/adeon_listener_check.py	not run	self-test, left out by the plan
+269	ADEON 3D foraging listener	experiments/adeon_listener_check.py	not run	FileNotFoundError: Missing 26 pre-registered holdout FLAC(s) in D: AMAR384.20181129T070618Z.flac, AMAR384.20181218T21061
+270	Heard coda and next count	experiments/omnibus_form.py	not run	longer than 3 minutes
+271	Heard coda and next count	experiments/omnibus_form.py	same text		20	0	0	0	0
+272	Heard coda and next count	experiments/omnibus_form.py	not run	longer than 3 minutes
+273	Arrival order on the wearer's tag	experiments/arrival_order.py	no word		20	0	0	0	0
+274	Arrival order on the wearer's tag	experiments/arrival_order.py	no word		20	0	0	0	0
+275	Chorus before a dive	experiments/chorus_dive.py	not run	ValueError: min() arg is an empty sequence
+276	Ship noise and two callers	experiments/ship_noise.py	not run	FileNotFoundError: [Errno 2] No such file or directory: codasp_w_urn.csv
+277	Omnibus other voices	experiments/omnibus_granger.py	not run	longer than 3 minutes
+278	Omnibus other voices	experiments/omnibus_granger.py	not run	longer than 3 minutes
+279	Forecasting the second half	experiments/past-phase/score.py	not run	FileNotFoundError: [Errno 2] No such file or directory: 2017-07-16.npy
+280	Forecasting the second half	experiments/past-phase/moved.py	not run	FileNotFoundError: [Errno 2] No such file or directory: 2017-07-16.npy
+281	Fourth click outside the launch comparison	experiments/w04_transfer.py	not run	ValueError: data_MedSpermWhales_RawCodas.csv differs from the release named in the plan
+282	Thirty checks	experiments/thirty/e6.py	not run	self-test, left out by the plan
+283	Thirty checks	experiments/thirty/e6.py	not run	FileNotFoundError: [Errno 2] No such file or directory: clall.txt
+284	Thirty checks	experiments/thirty/e6.py	not run	FileNotFoundError: [Errno 2] No such file or directory: 'OUT/e2.txt'
+285	Rhythm and movement bursts	experiments/rhythm-bursts/score.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw15_061bprh10.mat
+286	Moving whole call sequences	experiments/pause_phase.py	not run	longer than 3 minutes
+287	Who calls next after a pause (T-1268)	experiments/shared_pause.py	not run	longer than 3 minutes
+288	Who calls next after a pause (T-1268)	experiments/shared_pause_check.py	not run	longer than 3 minutes
+289	T02 · Three-click acceleration	experiments/three_click_acceleration.py	no word		20	0	0	0	0
+290	Longer, faster	experiments/longer_faster.py	random	unresolved:2	20	0	0	0	0
+291	Longer, faster	experiments/longer_faster.py	random	unresolved:5	20	0	0	45	0
+292	T-1489 · Longer codas off three Caribbean islands	experiments/longer_faster_transfer.py	same text		20	0	0	0	0
+293	T-1489 · Longer codas off three Caribbean islands	experiments/longer_faster_transfer.py	same text		20	0	0	2	0
+294	T-1489 · Longer codas off three Caribbean islands	experiments/longer_faster_transfer.py	random	unresolved:7	20	0	0	0	0
+295	T-1489 · Longer codas off three Caribbean islands	experiments/longer_faster_transfer.py	random	unresolved:7	20	0	0	20	0
+296	T-1554 · Missed clicks and faster long codas	experiments/missed_click_slope.py	same text		20	0	0	0	0
+297	T-1554 · Missed clicks and faster long codas	experiments/missed_click_slope.py	same text		20	0	0	0	0
+298	T-1554 · Missed clicks and faster long codas	experiments/missed_click_slope.py	not run	longer than 3 minutes
+299	T-1554 · Missed clicks and faster long codas	experiments/missed_click_slope.py	not run	longer than 3 minutes
+300	T-1290 · Final-gap slowdown and turn latency	experiments/final-gap-latency/score.py	random	PASS:3 FAIL:2	20	0	0	0	0
+301	Turn speed	experiments/turn_speed.py	no word		20	0	0	0	0
+302	Turn speed	experiments/turn_speed.py	no word		20	0	0	0	0
+303	T02 · External prefix opportunity calibration (Kogia)	experiments/prefix_opportunity_calibration.py	not run	FileNotFoundError: [Errno 2] No such file or directory: encounters_social_timing.csv
+304	T02 · External prefix opportunity calibration (Kogia)	experiments/prefix_opportunity_calibration.py	not run	FileNotFoundError: [Errno 2] No such file or directory: encounters_social_timing.csv
+305	Opening-matched wearer joining	experiments/join_opening_match.py	not run	longer than 3 minutes
+306	Opening-matched wearer joining	experiments/join_opening_match.py	not run	longer than 3 minutes
+307	Opening-matched wearer joining	experiments/join_opening_match_check.py	not run	longer than 3 minutes
+308	Coherent donor buzz shifts (T01, [#1366](https://github.com/DenisSergeevitch/whales2human/pull/1366))	experiments/buzz_coherent_shifts.py	not run	PermissionError: [Errno 13] Permission denied: D
+309	Cross-ocean buzz-tempo transfer and online causal detector	experiments/buzz_tempo_transfer.py	random	PASS:3	17	0	0	0	3
+310	Cross-ocean buzz-tempo transfer and online causal detector	experiments/buzz_tempo_transfer.py	not run	FileNotFoundError: Missing pinned input: manifest.csv
+311	Cross-ocean buzz-tempo transfer and online causal detector	experiments/buzz_tempo_transfer_check.py	not run	FileNotFoundError: Missing pinned input: manifest.csv
+312	Roll after five clicks	experiments/coda-roll/score.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+313	Roll after five clicks	experiments/coda-roll/score.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+314	The 2.5-second cutoff after both roles' recent pace	experiments/personal_pause.py	no word		20	0	0	0	0
+315	Pacific form tempo across clans	experiments/pacific_form_tempo.py	no word		20	0	0	0	0
+316	T-785 Returning callers	experiments/duet_pulse.py	not run	ModuleNotFoundError: No module named 'pdfplumber'
+317	ADEON single-hydrophone click attribution	experiments/adeon_attribution.py	not run	self-test, left out by the plan
+318	ADEON single-hydrophone click attribution	experiments/adeon_attribution.py	not run	ModuleNotFoundError: No module named 'soundfile'
+319	ADEON single-hydrophone click attribution	experiments/adeon_attribution.py	not run	ModuleNotFoundError: No module named 'soundfile'
+320	ADEON single-hydrophone click attribution	experiments/adeon_attribution.py	not run	ModuleNotFoundError: No module named 'soundfile'
+321	ADEON single-hydrophone click attribution	experiments/adeon_attribution_check.py	not run	self-test, left out by the plan
+322	ADEON single-hydrophone click attribution	experiments/adeon_attribution_check.py	same text		20	0	0	0	0
+323	ADEON single-hydrophone click attribution	experiments/adeon_attribution_check.py	not run	ModuleNotFoundError: No module named 'soundfile'
+324	ADEON single-hydrophone click attribution	experiments/adeon_attribution_check.py	not run	ModuleNotFoundError: No module named 'soundfile'
+325	T-1443	experiments/wearer_heard_type.py	random	FAIL:1	20	0	0	2	0
+326	T-1443	experiments/wearer_heard_type.py	not run	longer than 3 minutes
+327	T-1443	experiments/wearer_heard_type.py	random	FAIL:1	20	0	0	3	0
+328	Call memory	experiments/call_memory.py	not run	longer than 3 minutes
+329	Call memory	experiments/call_memory.py	published start only	NOT SHOWN:2	0	0	0	7	0
+330	Call memory	experiments/call_memory.py	published start only	NOT SHOWN:2	0	0	0	7	0
+331	Call memory	experiments/call_memory.py	not run	longer than 3 minutes
+332	T-1419 Human control	experiments/human_control.py	same text	supported:1	20	0	0	0	0
+333	T-1419 Human control	experiments/human_control.py	not run	FileNotFoundError: [Errno 2] No such file or directory: meetings.xml
+334	T-1419 Human control	experiments/human_control.py	not run	FileNotFoundError: [Errno 2] No such file or directory: meetings.xml
+335	Hawaii within-group onset joining	experiments/hawaii_within_group_join.py	not run	self-test, left out by the plan
+336	Hawaii within-group onset joining	experiments/hawaii_within_group_join.py	not run	FileNotFoundError: [Errno 2] No such file or directory: 1706_20170719_003646_862.flac
+337	Hawaii within-group onset joining	experiments/hawaii_within_group_join.py	random	INCONCLUSIVE:1	20	0	0	4	0
+338	Hawaii within-group onset joining	experiments/hawaii_within_group_join_check.py	random	INCONCLUSIVE:1	20	0	0	0	0
+339	Surface opening and the wearer's departure	experiments/surface_opening.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_106aprh10.mat
+340	W01 against a rhythm template	experiments/w01_rhythm_template.py	random	INCONCLUSIVE:1	20	0	0	0	0
+341	W01 against a rhythm template	experiments/w01_rhythm_template.py	no word		20	0	0	0	0
+342	W01 against a rhythm template	experiments/w01_rhythm_template_check.py	random	INCONCLUSIVE:1	20	0	0	0	0
+343	One descent after a restart	experiments/restart-dose/audit.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_119aprh10.mat
+344	Matched-rate test	experiments/matched_rate.py	not run	FileNotFoundError: [Errno 2] No such file or directory: spermwhale_sonar_state_series.csv
+345	Other-voice strokes	experiments/other_voice_strokes.py	not run	OSError: Reader needs file name or open file-like object
+346	Overlapping companion codas and body turns	experiments/overlap_turn.py	not run	self-test, left out by the plan
+347	Overlapping companion codas and body turns	experiments/overlap_turn.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw15_061bprh10.mat
+348	Overlapping companion codas and body turns	experiments/overlap-suite/core.py	not run	self-test, left out by the plan
+349	T-1747 Vowel length	experiments/vowel_length.py	not run	FileNotFoundError: [Errno 2] No such file or directory: codamd.csv
+350	T-1747 Vowel length	experiments/vowel_length.py	not run	FileNotFoundError: [Errno 2] No such file or directory: codamd.csv
+351	T-1747 Vowel length	experiments/vowel_length.py	not run	FileNotFoundError: [Errno 2] No such file or directory: codamd.csv
+352	Voice quorum	experiments/voice_quorum.py	not run	OSError: Reader needs file name or open file-like object
+353	Who calls after a joint start	experiments/after-overlap/score.py	random	supported:1	20	0	0	0	0
+354	Who calls after a joint start	experiments/after-overlap/score.py	not run	longer than 3 minutes
+355	Dive-anchored voices	experiments/dive_anchored.py	not run	OSError: Reader needs file name or open file-like object
+356	T-335 Caller acceleration	experiments/caller_acceleration.py	not run	FileNotFoundError: [Errno 2] No such file or directory: roles.csv
+357	T-335 Caller acceleration	experiments/caller_acceleration.py	not run	FileNotFoundError: [Errno 2] No such file or directory: roles.csv
+358	T-1291 · Opening tempo and closing slowdown across Pacific clans	experiments/opening-tempo-closing/score.py	random	PASS:6 FAIL:1	20	0	0	0	0
+359	ADEON single-hydrophone click attribution timescale decay	experiments/adeon_timescale_decay.py	not run	self-test, left out by the plan
+360	ADEON single-hydrophone click attribution timescale decay	experiments/adeon_timescale_decay.py	not run	ModuleNotFoundError: No module named 'soundfile'
+361	W01 closing cue and the next start	experiments/w01_listener_start.py	no word		20	0	0	2	0
+362	T-1377 · Raw final-gap scaling within Pacific coda types	experiments/raw-final-gap-within-type/score.py	random	supported:1 FAIL:3 PASS:1	20	0	0	0	0
+363	W01 previous-coda template against the counting rival	experiments/w01_previous_template.py	random	INCONCLUSIVE:1	20	0	0	0	0
+364	W01 previous-coda template against the counting rival	experiments/w01_previous_template_check.py	random	INCONCLUSIVE:1	20	0	0	0	0
+365	W01 previous-coda template against the counting rival	experiments/w01_previous_template_check.py	random	INCONCLUSIVE:1	20	0	0	0	0
+366	No reply within 3 s and the listener's turn	experiments/unanswered_turn.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_119aprh10.mat
+367	No reply within 3 s and the listener's turn	experiments/unanswered_turn_check.py	not run	FileNotFoundError: [Errno 2] No such file or directory: sw14_119aprh10.mat
+368	Turning after one's own coda	experiments/caller_own_turn.py	not run	TypeError: 'numpy.float64' object does not support item assignment
+369	Turning after one's own coda	experiments/caller_own_turn.py	not run	TypeError: 'numpy.float64' object does not support item assignment
+370	Turning after one's own coda	experiments/caller_own_turn_check.py	not run	AssertionError: 061b
+371	Fast opening at every deep coda	experiments/caller_dive.py	not run	sw106a: expected one prh file, found []
+372	Fast opening at every deep coda	experiments/caller_dive.py	not run	sw106a: expected one prh file, found []
+373	Fast opening at every deep coda	experiments/caller_dive.py	not run	sw106a: expected one prh file, found []
+374	Fast opening at every deep coda	experiments/caller_dive_recount.py	not run	AssertionError: sw106a
+375	Fast opening at every deep coda	experiments/caller_dive_review.py	not run	sw106a: expected one prh file, found []

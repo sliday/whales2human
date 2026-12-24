@@ -37,6 +37,8 @@ At least nineteen earlier forecasts used one to four of these pairs, each
 with its own score. This one pools every pair once and says how large an
 effect the recordings could have shown.
 
+[Elapsed onset audit](../../experiments/buzz-lag-coverage/README.md) ([#2352](https://github.com/DenisSergeevitch/whales2human/pull/2352)): the previous finished minute and elapsed 60-second lag disagree on the two available 2017 deployments.
+
 ## What was asked
 
 A buzz is the rapid run of clicks a sperm whale makes as it closes on

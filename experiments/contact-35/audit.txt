@@ -1,0 +1,40 @@
+input rows S01 S19A S81A catalogue S58B 3840 3933 3948 8719 1375
+S01 sw133b starts on 100 us grid/total 158 158
+S19A sw133b starts on 100 us grid/total 157 157
+S81A sw133b starts on 100 us grid/total 158 158
+same REC, count, role, start and gaps S01 S19A S81A code 3758 3851 3861 8790 Focal unavailable; active slots 5 CSV 65535 5 book Inf 5
+catalogue and S58B id hits 1 0
+same REC, count, role, start and gaps S01 S19A S81A code 3759 3852 3871 8800 Focal unavailable; active slots 5 CSV 65535 5 book Inf 5
+catalogue and S58B id hits 1 0
+rows A B ordinals; exact A-B us, integer, open interval under nearest grid, orders, usable contact IPIs
+3762 3763 4 3 27.5000000 28 -72.5000000 127.5000000 -0+ True True
+3783 3784 4 4 3.2000000 3 -96.8000000 103.2000000 -0+ True True
+3838 3839 6 4 5.8000000 6 -94.2000000 105.8000000 -0+ False False
+3851 3852 3 2 35.7000000 35 -64.3000000 135.7000000 -0+ False False
+3866 3867 4 1 84.1000000 84 -15.9000000 184.1000000 -0+ True True
+3870 3871 4 2 12.6000000 13 -87.4000000 112.6000000 -0+ True True
+S07 published crosswalk S19A rows 2..219 Counter({'sw061b': 218})
+query 3851 3852 source usable/total 157 157 destination sw133a 52 52
+other compatible rows source/target links closest source distance s (no clock gate) 9 9 9 6190.5658
+allow one deletion False source 3851 rows tested 48 best two (width us,row) [(279236.6, 3729), (286446.2, 3727)] within 2 ms 0
+allow one deletion False source 3852 rows tested 48 best two (width us,row) [(290937.9, 3729), (298147.5, 3727)] within 2 ms 0
+distinct pair candidates 0 []
+allow one deletion True source 3851 rows tested 50 best two (width us,row) [(279236.6, 3729), (286446.2, 3727)] within 2 ms 0
+allow one deletion True source 3852 rows tested 50 best two (width us,row) [(290937.9, 3729), (298147.5, 3727)] within 2 ms 0
+distinct pair candidates 0 []
+query 3861 3871 source usable/total 157 158 destination sw133a 52 52
+other compatible rows source/target links closest source distance s (no clock gate) 9 9 9 6190.5658
+allow one deletion False source 3861 rows tested 48 best two (width us,row) [(279236.6, 3745), (286446.2, 3743)] within 2 ms 0
+allow one deletion False source 3871 rows tested 48 best two (width us,row) [(290937.9, 3745), (298147.5, 3743)] within 2 ms 0
+distinct pair candidates 0 []
+allow one deletion True source 3861 rows tested 50 best two (width us,row) [(279236.6, 3745), (286446.2, 3743)] within 2 ms 0
+allow one deletion True source 3871 rows tested 50 best two (width us,row) [(290937.9, 3745), (298147.5, 3743)] within 2 ms 0
+distinct pair candidates 0 []
+query 2203 2204 source usable/total 330 333 destination sw090b 287 295
+other compatible rows source/target links closest source distance s (no clock gate) 174 174 174 3.2550
+allow one deletion False source 2203 rows tested 243 best two (width us,row) [(140.9, 2490), (5450.0, 2432)] within 2 ms 1
+allow one deletion False source 2204 rows tested 243 best two (width us,row) [(177.6, 2491), (8402.6, 2350)] within 2 ms 1
+distinct pair candidates 1 [(2490, 2491)]
+allow one deletion True source 2203 rows tested 248 best two (width us,row) [(140.9, 2490), (5450.0, 2432)] within 2 ms 1
+allow one deletion True source 2204 rows tested 248 best two (width us,row) [(177.6, 2491), (8402.6, 2350)] within 2 ms 1
+distinct pair candidates 1 [(2490, 2491)]

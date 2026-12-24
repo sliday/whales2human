@@ -1,0 +1,18 @@
+Second count: 5416 minutes, 87 days
+  primary                                        87 days  +0.290 (+0.130 to +0.448)
+  2017-2018                                      24 days  +0.431 (+0.242 to +0.640)
+  2018-2019                                      37 days  +0.442 (+0.215 to +0.670)
+  2019-2020                                      26 days  -0.055 (-0.375 to +0.273)
+Chosen after the score
+  without 2018-2019, where it was first found    50 days  +0.178 (-0.028 to +0.379)
+  without the 3 highest days                     84 days  +0.229 (+0.085 to +0.370)
+  without the 5 highest days                     82 days  +0.194 (+0.050 to +0.334)
+  without the 8 highest days                     79 days  +0.142 (+0.007 to +0.272)
+  each day cut off at 1 either way               87 days  +0.225 (+0.101 to +0.348)
+  two older seasons less 2019-2020: +0.493 (+0.135 to +0.834)
+  2019-2020, lowest days: ble20200405 -1.56 (3), ble20200520 -1.28 (1), ble20200601 -1.08 (1), ble20200317 -0.98 (18), sav20200402 -0.96 (1), ble20200415 -0.86 (9)
+  2019-2020, days under 10 minutes               14 days  -0.178 (-0.691 to +0.318)
+  2019-2020, days with 10 or more                12 days  +0.088 (-0.236 to +0.414)
+  minutes that also have whales of the same day in other recordings, at the same range: 4134
+    less whales of other days                    44 days  +0.431 (+0.254 to +0.621)
+    less whales of the same day                  44 days  +0.220 (+0.044 to +0.420)

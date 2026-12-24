@@ -57,3 +57,9 @@ python3 -I experiments/w04_tail_opening.py --dialogues "$D/S01/sperm-whale-dialo
   --pacific "$D/S02/pacific_coda_data.csv" --vachon "$D/S28V/rsos211737_si_002.xlsx" \
   --older "$D/S01/DominicaCodas.csv" --calibrate   # omit --calibrate to score
 ```
+
+## Added 24 December, after the result
+
+**One place where the program departs from this plan** ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)). For *against merges, without the worst date*, the plan means the date whose removal hurts most. The program takes T without that date. But it draws merged sets of the size that is left without the date with the **most** cases.
+
+No verdict changes. In the Caribbean both dates have five cases. In the Pacific the worst date has one case and the largest five, but *LIKE MERGES* rests on the first limit alone: T .470 against .395.

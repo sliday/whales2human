@@ -1,0 +1,10 @@
+codas with a listener [34, 13, 35, 50] listeners [104, 24, 78, 169] silent after 3.3%
+after the coda, louder (+) or fainter (-): +0.26 dB (-0.40 to +0.91), p 0.368; without each encounter [0.26, 0.36, 0.28, 0.07]
+after the coda, size of the change, either way: +0.15 dB (-0.25 to +0.55), p 0.374; without each encounter [0.1, 0.24, 0.18, 0.04]
+before the coda, louder (+) or fainter (-): +0.07 dB (-0.60 to +0.73), p 0.827; without each encounter [-0.02, 0.16, 0.13, -0.06]
+before the coda, size of the change, either way: +0.04 dB (-0.34 to +0.41), p 0.834; without each encounter [0.04, 0.1, 0.09, -0.15]
+2017-07-16 alone [0.25, 0.31]
+2017-07-31 alone [-0.71, -0.7]
+2017-09-18 alone [0.19, 0.06]
+2017-10-28 alone [0.56, 0.33]
+READING: {'louder (+) or fainter (-)': 'not shown', 'size of the change, either way': 'not shown'}

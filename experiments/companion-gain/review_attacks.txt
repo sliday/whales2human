@@ -1,0 +1,24 @@
+== control
+sperm whales
+  companion came up    840 cases, followed  36.0%, own forecast said  37.2%
+  companion went down  343 cases, followed  71.1%, own forecast said  63.0%
+  own forecast wrong in 14.6 of 100; always naming the usual share after such a move: wrong in 33.9
+  own forecast wrong in 16.4 of 100 when the companion is moved
+  the usual share takes -104% off the squared error of the own forecast
+beaked whales, the control
+  companion came up    136 cases, followed  83.1%, own forecast said  68.9%
+  companion went down  232 cases, followed  82.3%, own forecast said  22.5%
+  own forecast wrong in 54.3 of 100; always naming the usual share after such a move: wrong in 17.4
+  own forecast wrong in 6.5 of 100 when the companion is moved
+  the usual share takes +55% off the squared error of the own forecast
+== outside
+                                                      cases days  wrong/100  gain, % of squared error        wrong forecasts fewer per 100
+outside the Gulf, planned pooled forecast               146   13    6.2    +5.8 ( -0.4 to +14.2)  p 0.011   +1.14 (-1.39 to +3.21)   UNDECIDED
+Gulf, planned pooled forecast                          1037   11   15.8    +0.9 ( -1.5 to  +3.3)  p 0.087   -0.24 (-1.11 to +0.29)   TOO SMALL TO MATTER
+== leave 60
+60 made-up seas each: whole planned rule, then the row of the answered kind alone
+answers 25% of departures: gain +0.6% (-0.1 to +1.5), help seen 3%, HELPS 0%, HELPS, BUT LITTLE 2%, TOO SMALL TO MATTER 97%, UNDECIDED 2% | that kind alone: gain +2.2% (-0.1 to +5.3), help seen 7%
+answers 50% of departures: gain +1.2% (+0.2 to +2.3), help seen 38%, HELPS 0%, HELPS, BUT LITTLE 37%, TOO SMALL TO MATTER 62%, UNDECIDED 2% | that kind alone: gain +6.8% (+1.3 to +12.7), help seen 50%
+answers 100% of departures: gain +1.6% (+0.4 to +3.1), help seen 72%, HELPS 0%, HELPS, BUT LITTLE 52%, TOO SMALL TO MATTER 27%, UNDECIDED 22% | that kind alone: gain +22.0% (+6.8 to +39.3), help seen 82%
+answers 25% of returns   : gain +2.1% (+0.8 to +3.9), help seen 55%, HELPS 0%, HELPS, BUT LITTLE 40%, TOO SMALL TO MATTER 40%, UNDECIDED 20% | that kind alone: gain +3.2% (+1.3 to +6.1), help seen 52%
+answers 50% of returns   : gain +4.7% (+2.7 to +7.0), help seen 100%, HELPS 37%, HELPS, BUT LITTLE 12%, TOO SMALL TO MATTER 0%, UNDECIDED 52% | that kind alone: gain +7.0% (+4.2 to +10.7), help seen 100%

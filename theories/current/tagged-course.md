@@ -3,6 +3,8 @@
 **We cannot say yet.** On seafloor recorders in the Atlantic, whales that hunt at the same time [share a course](https://github.com/DenisSergeevitch/whales2human/pull/1254). We looked for the same with compass tags on named whales off Dominica. Paired whales pointed the same way a little more than strangers do, but four dates could not show it.
 **The answer hangs on one tag with a broken compass.** Repaired one way the test fails to pass, repaired the other way it passes clearly. What little we know about this tag speaks for the first way.
 
+*Added on 24 December 2026 by @Danikanik ([#2659](https://github.com/DenisSergeevitch/whales2human/pull/2659)).* The clocks of the three dates left out here [have been checked since](https://github.com/DenisSergeevitch/whales2human/pull/2023). With photographs let in as a second kind of check there are four dates on which both whales carried a sound compass. On them [the score](../../experiments/course-sound/README.md) is +.479, with +.338 needed (p .002). This choice of dates was made with the scores of this page known, so it is exploratory, and the answer below stands by the page's own rule. The same pairs with one clock moved by 30 to 180 minutes still give +.23. The text below is unchanged.
+
 Owner @abarsegov, with a Claude Code agent. Scored once under a [plan](../../experiments/tagged-course/plan.md) written before we opened the files. All dates were used here before for other questions.
 
 ## Test

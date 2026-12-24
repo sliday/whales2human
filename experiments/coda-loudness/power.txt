@@ -1,0 +1,14 @@
+2017-07-16: 117 min, 38 codas; moved: 32 with a listener, 96 listeners
+2017-07-31: 284 min, 77 codas; moved: 16 with a listener, 31 listeners
+2017-09-18: 270 min, 89 codas; moved: 34 with a listener, 86 listeners
+2017-10-28: 278 min, 92 codas; moved: 56 with a listener, 173 listeners
+SD of moved worlds, dB: [0.292 0.185]
+0% of listeners 0 dB fainter: mean [ 0.   -0.02], found signed 2%, size 1%
+10% of listeners 10 dB fainter: mean [-0.52  0.16], found signed 37%, size 4%
+20% of listeners 10 dB fainter: mean [-1.05  0.34], found signed 91%, size 22%
+30% of listeners 10 dB fainter: mean [-1.58  0.52], found signed 99%, size 59%
+30% of listeners 5 dB fainter: mean [-0.86  0.05], found signed 78%, size 0%
+50% of listeners 3 dB fainter: mean [-0.88 -0.06], found signed 77%, size 0%
+20% of listeners 10 dB either way: mean [0.07 0.55], found signed 5%, size 59%
+30% of listeners 10 dB either way: mean [0.1  0.83], found signed 10%, size 91%
+50% of listeners 5 dB either way: mean [0.02 0.41], found signed 4%, size 34%

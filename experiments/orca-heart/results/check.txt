@@ -1,0 +1,10 @@
+09_235a: 890 s, 32 long, 18.0 a minute (p 0.070); 12532 s, 31 long, 12.5 a minute (p 0.073); 12613 s, 34 long, 19.0 a minute (p 0.701); 14589 s, 33 long, 14.5 a minute (p 0.219); 14830 s, 37 long, 11.0 a minute (p 0.020); 17594 s, 45 long, 30.0 a minute (p 0.794)
+09_240a: 5289 s, 41 long, 28.5 a minute (p 0.558); 12024 s, 34 long, 10.0 a minute (p 0.930)
+09_244a: 14684 s, 136 long, 16.0 a minute (p 0.671)
+09_245b: 2080 s, 55 long, 10.0 a minute (p 0.389); 2498 s, 55 long, 12.0 a minute (p 0.322)
+09_247a: 398 s, 34 long, 32.5 a minute (p 0.884); 2372 s, 47 long, 29.5 a minute (p 0.412); 2490 s, 55 long, 12.5 a minute (p 0.409)
+10_261m: 459 s, 33 long, 21.0 a minute (p 0.299); 1140 s, 43 long, 22.0 a minute (p 0.017); 1488 s, 38 long, 21.5 a minute (p 0.120)
+10_265m: 3630 s, 31 long, 25.0 a minute (p 0.904); 12838 s, 33 long, 35.5 a minute (p 0.997)
+11_245a: 21355 s, 36 long, 10.0 a minute (p 0.465); 27813 s, 49 long, 15.0 a minute (p 0.116); 28221 s, 61 long, 10.0 a minute (p 0.449); 29987 s, 87 long, 17.0 a minute (p 0.017)
+14_263m: 17997 s, 37 long, 22.5 a minute (p 0.226)
+24 stretches: mean height over chance +0.36 spreads, +1.79 standard errors

@@ -1,0 +1,10 @@
+decisions at least 60 s apart: 102 from 5 encounters
+   depth and recent movement    mean absolute error 0.1098 m/s (+0.0%)
+   the same and duration        mean absolute error 0.1040 m/s (+5.3%)
+   last 15 s carried on         mean absolute error 0.0956 m/s (+12.9%)
+   duration helps in 4 of 5 encounters; correlation of duration with speed before / after, inside encounters: -0.43 -0.57
+decisions at least 0 s apart: 1027 from 9 encounters
+   depth and recent movement    mean absolute error 0.1020 m/s (+0.0%)
+   the same and duration        mean absolute error 0.1026 m/s (-0.6%)
+   last 15 s carried on         mean absolute error 0.0959 m/s (+6.0%)
+   duration helps in 5 of 9 encounters; correlation of duration with speed before / after, inside encounters: -0.24 -0.36

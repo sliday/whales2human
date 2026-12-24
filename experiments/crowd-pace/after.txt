@@ -1,0 +1,32 @@
+Gulf of Mexico, new hours
+  as scored, here with 95% bounds                                    -3.2% (-4.5 to -2.1), 1010 whales, 99 days
+  against other whales of the same day only                          -1.1% (-2.5 to -0.2), 1010 whales, 99 days
+  noise in six bands held fixed                                      -3.1% (-4.3 to -2.0), 1010 whales, 99 days
+  lost clicks, loudness and noise of the whales' band held fixed     -3.7% (-4.9 to -2.4), 1010 whales, 99 days
+  hour of the day held fixed                                         -3.0% (-4.1 to -2.0), 1010 whales, 99 days
+  season held fixed (a curve for each array and year)                -2.8% (-4.0 to -1.6), 1010 whales, 99 days
+  whales counted as if all clicked alike, elasticity 0.6             -2.8% (-4.0 to -1.7), 1010 whales, 99 days
+  whales counted as if all clicked alike, elasticity 1.9             -1.7% (-2.7 to -0.7), 1010 whales, 99 days
+  whales that are heard within half an hour, but not with this one   -5.1% (-8.2 to -2.1), 199 whales, 91 days
+  likeness of whales heard at once, as measured: +0.52 (+0.30 to +0.69)
+  likeness of whales heard at once, company taken out: +0.49 (+0.31 to +0.65)
+  squared error of the pace taken off by the company, each day foretold without itself: 8.3%
+Off Virginia to Florida
+  as scored, here with 95% bounds                                    -2.3% (-3.4 to -1.4), 8459 whales, 714 days
+  against other whales of the same day only                          -0.3% (-1.0 to +0.2), 8459 whales, 714 days
+  intervals below 0.8 s                                              -1.0% (-1.8 to -0.2), 7785 whales, 633 days
+  ble, 46% with three others or more                                 -1.8% (-3.0 to -0.8), 5924 whales, 228 days
+  hat, 7% with three others or more                                  -6.9% (-9.9 to -2.4), 696 whales, 136 days
+  jax, 4% with three others or more                                  -3.6% (-9.8 to +2.3), 232 whales, 42 days
+  sav, 9% with three others or more                                  -0.8% (-3.5 to +1.8), 602 whales, 85 days
+  vac, 4% with three others or more                                  -10.1% (-15.7 to -3.6), 507 whales, 99 days
+  wil, 3% with three others or more                                  -1.5% (-8.8 to +6.2), 456 whales, 105 days
+  noise and loudness held fixed                                      -2.6% (-3.8 to -1.6), 8459 whales, 714 days
+  hour of the day held fixed                                         -2.5% (-3.6 to -1.6), 8459 whales, 714 days
+  against whales of the same 30 days                                 -1.5% (-2.4 to -0.7), 8459 whales, 714 days
+Northeast Channel
+  intervals below 0.8 s                                              +0.8% (-0.1 to +1.8), 4525 whales, 421 days
+  against other whales of the same day only                          +0.8% (-0.4 to +1.9), 4992 whales, 437 days
+Inside the Gulf of Maine
+  intervals below 0.8 s                                              +1.7% (-0.7 to +4.4), 959 whales, 203 days
+  against other whales of the same day only                          +1.8% (-0.9 to +4.8), 1885 whales, 280 days

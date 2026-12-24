@@ -1,0 +1,32 @@
+reproduction (published deviance: females 11.89, males 19.789)
+females whistled 91 of 120, silent 210 of 358 deviance 11.890 odds ratio 2.21
+  whistles dealt again inside blocks: odds ratio 1.12 (95% 0.84 to 1.60)
+males whistled 330 of 429, silent 63 of 114 deviance 19.789 odds ratio 2.70
+  whistles dealt again inside blocks: odds ratio 1.49 (95% 1.09 to 2.11)
+
+question | odds ratio | 95% interval | reading | data
+Q1 same block | 3.14 | 1.87 to 5.29 | yes | 580 trials, 32 days
+Q2 this trial against its neighbours (ratio of odds ratios) | 1.92 | 1.09 to 3.38 | yes | 875 trials, 33 days
+   this trial 2.54, previous 1.28, next 1.38
+Q3 success against near miss | 2.02 | 1.23 to 3.34 | yes | 373 trials, 23 days
+VERDICT yes
+
+secondary rows
+females Q1 | 3.60 | 1.56 to 8.32 | yes | 364 trials, 17 days
+females Q2 | 2.97 | 1.11 to 7.96 | yes | 412 trials, 17 days
+females Q3 | 2.12 | 0.68 to 6.56 | undecided | 192 trials, 10 days
+males Q1 | 2.82 | 1.37 to 5.83 | yes | 216 trials, 15 days
+males Q2 | 1.29 | 0.71 to 2.35 | undecided | 463 trials, 16 days
+males Q3 | 1.98 | 1.07 to 3.66 | yes | 181 trials, 13 days
+success against far miss or one press | 6.64 | 2.59 to 17.04 | yes | 307 trials, 22 days
+Q1, exact delay and who was sent second | 3.16 | 1.70 to 5.90 | yes | 361 trials, 27 days
+Q3, exact delay and who was sent second | 2.72 | 1.41 to 5.27 | yes | 226 trials, 18 days
+Q3, near miss up to 2 s | 1.76 | 1.05 to 2.96 | yes | 334 trials, 21 days
+Q3, near miss up to 5 s | 2.14 | 1.31 to 3.52 | yes | 398 trials, 25 days
+Q1, sent together | 1.94 | 0.31 to 12.11 | undecided | 94 trials, 9 days
+Q1, delay 1 to 5 s | 2.30 | 1.16 to 4.56 | yes | 280 trials, 17 days
+Q1, delay 6 to 20 s | 6.48 | 2.49 to 16.91 | yes | 206 trials, 13 days
+Q1 leaving out one day: odds ratio 2.89 (yes, ('CA', '02/08/2018')) to 3.52 (yes, ('DR', '02/08/2018')) {'yes': 32}
+  days above and below no link: 25 6
+Q3 leaving out one day: odds ratio 1.76 (yes, ('DR', '06/08/2018')) to 2.22 (yes, ('CA', '1/25/18')) {'yes': 23}
+  days above and below no link: 17 6

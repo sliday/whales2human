@@ -1,0 +1,71 @@
+group n single_hit single_miss pair_hit pair_miss edges masked
+none 137 72 11 0 0 83 66
+equal exact group masked 0.584433 0.584433 0.389802
+5560/5561 137 35 9 39 0 122 1
+equal exact group masked 0.375 0.592498 0.017857
+paired targets control saved 0 0.371945 0.371945
+5560/5703 137 24 2 56 1 140 32
+equal exact group masked 0.253788 0.616691 0.252706
+paired targets control saved 0 0.137097 0.137097
+5560/5727 137 45 11 27 0 110 68
+equal exact group masked 0.378788 0.584433 0.425517
+paired targets control saved 0.381336 0.017857 -0.363479
+5561/5703 137 27 0 46 10 139 35
+equal exact group masked 0.205645 0.592009 0.154954
+paired targets control saved 0 0.234848 0.234848
+5561/5727 137 48 9 24 2 109 66
+equal exact group masked 0.330645 0.584433 0.389802
+paired targets control saved 0.505411 0.053571 -0.45184
+5703/5727 137 37 2 35 9 127 65
+equal exact group masked 0.209433 0.584433 0.371945
+paired targets control saved 0 0.071429 0.071429
+5560 62 0 8 22 0 52 0
+5561 33 0 1 17 0 35 0
+5703 28 28 0 0 0 28 0
+5727 14 7 0 0 0 7 1
+2005-01-26 9 5 0 0 0 5 0
+omit 2005-01-26 0 0.371945 0.371945
+2005-02-01 17 0 0 6 0 12 0
+omit 2005-02-01 0 0.379293 0.379293
+2005-02-02 7 0 0 4 0 8 0
+omit 2005-02-02 0 0.367866 0.367866
+2005-02-03 47 0 1 16 0 33 1
+omit 2005-02-03 0 0.435897 0.435897
+2005-02-07 12 2 0 7 0 16 0
+omit 2005-02-07 0 0.35749 0.35749
+2005-02-17 16 0 8 5 0 18 0
+omit 2005-02-17 0 0.342759 0.342759
+2005-02-18 28 28 0 0 0 28 0
+omit 2005-02-18 0 0.371945 0.371945
+2005-03-02 1 0 0 1 0 2 0
+omit 2005-03-02 0 0.370094 0.370094
+absent0 16 0 0 0 0 0 0
+absent1 13 0 5 0 0 5 0
+absent2 13 0 5 0 0 5 0
+post-score checks
+full name 5560 incorrect known and absent 0/1/2 0 0 0 0
+full name 5561 incorrect known and absent 0/1/2 2 0 0 0
+full name 5703 incorrect known and absent 0/1/2 9 0 4 4
+full name 5727 incorrect known and absent 0/1/2 0 0 1 1
+minimum 5703 16 0.058824
+minimum 5727 21 0.045455
+adjusted paired targets control saved 0 0.371945 0.371945
+retained 5703 28 right wrong 0 0
+missing pair issued as 5703 0
+retained 5727 14 right wrong 7 0
+missing pair issued as 5727 0
+minimum paired targets control saved 0.079668 0.704057 0.624389
+retained 5703 28 right wrong 28 0
+missing pair issued as 5703 9
+retained 5727 14 right wrong 7 0
+missing pair issued as 5727 0
+unadjusted paired targets control saved 0.079668 0.704057 0.624389
+retained 5703 28 right wrong 28 0
+missing pair issued as 5703 9
+retained 5727 14 right wrong 13 0
+missing pair issued as 5727 0
+member paired targets control saved 0.079668 0.704057 0.624389
+retained 5703 28 right wrong 28 0
+missing pair issued as 5703 9
+retained 5727 14 right wrong 13 0
+missing pair issued as 5727 0

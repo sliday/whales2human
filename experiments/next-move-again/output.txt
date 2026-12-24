@@ -1,0 +1,68 @@
+$ again.py --freeze S06 retag.csv   (old tags)
+any: 60 departures, cue on in 397 of 5001 moments (0 departures), chance x0.18
+other: 59 departures, cue on in 94 of 4240 moments (0 departures), chance x0.45
+
+$ power.py S06 retag.csv   (old tags, before the download)
+any: chance x1: found in 5% of 150 made-up seas
+any: chance x0.45: found in 24% of 150 made-up seas
+any: chance x0.18: found in 54% of 150 made-up seas
+any: chance x0.1: found in 67% of 150 made-up seas
+other: chance x1: found in 1% of 150 made-up seas
+other: chance x0.45: found in 5% of 150 made-up seas
+other: chance x0.18: found in 5% of 150 made-up seas
+other: chance x0.1: found in 6% of 150 made-up seas
+
+$ again.py S06 retag.csv
+a coda in the last minute: 9 tags, 7 dates, 41 departures, cue on in 88 of 4110 moments, 0 departures then
+   adds +0.0002 bits per departure, on slid codas -0.0165 (to +0.0230), p 0.1960 -> not repeated
+   by date: {'sw14_106': -0.031, 'sw14_114': 0.023, 'sw15_085': -0.048, 'sw15_097': 0.046, 'sw15_100': -0.065, 'sw16_103': 0.031, 'sw16_134': 0.126}
+another whale's coda, the wearer silent for five minutes: 9 tags, 7 dates, 41 departures, cue on in 2 of 3834 moments, 0 departures then
+   adds -0.0027 bits per departure, on slid codas -0.0040 (to +0.0153), p 0.4600 -> no decision
+   by date: {'sw14_106': -0.009, 'sw14_114': 0.002, 'sw15_085': -0.015, 'sw15_097': 0.007, 'sw15_100': -0.016, 'sw16_103': 0.005, 'sw16_134': 0.023}
+
+$ checks.py S06 retag.csv
+  as planned                   +0.0002 bits, on slid codas -0.0161 (to +0.0253), p 0.217; cue on in 88 of 4110 moments, 0 departures then, 0.2 expected
+  without sw14_106             +0.0104 bits, on slid codas -0.0078 (to +0.0389), p 0.227; cue on in 62 of 3088 moments, 0 departures then, 0.2 expected
+  without sw14_114             -0.0027 bits, on slid codas -0.0188 (to +0.0265), p 0.193; cue on in 87 of 3862 moments, 0 departures then, 0.2 expected
+  without sw15_085             +0.0043 bits, on slid codas -0.0143 (to +0.0294), p 0.214; cue on in 50 of 3246 moments, 0 departures then, 0.2 expected
+  without sw15_097             -0.0072 bits, on slid codas -0.0269 (to +0.0223), p 0.224; cue on in 88 of 3798 moments, 0 departures then, 0.2 expected
+  without sw15_100             +0.0151 bits, on slid codas +0.0043 (to +0.0514), p 0.372; cue on in 67 of 3200 moments, 0 departures then, 0.1 expected
+  without sw16_103             -0.0037 bits, on slid codas -0.0228 (to +0.0005), p 0.085; cue on in 86 of 3746 moments, 0 departures then, 0.2 expected
+  without sw16_134             -0.0108 bits, on slid codas -0.0303 (to +0.0150), p 0.201; cue on in 88 of 3720 moments, 0 departures then, 0.2 expected
+  window 30 s                  -0.0007 bits, on slid codas -0.0133 (to +0.0227), p 0.219; cue on in 71 of 4110 moments, 0 departures then, 0.2 expected
+  window 120 s                 +0.0023 bits, on slid codas -0.0220 (to +0.0297), p 0.184; cue on in 130 of 4110 moments, 0 departures then, 0.3 expected
+  window 300 s                 +0.0130 bits, on slid codas -0.0369 (to +0.0297), p 0.118; cue on in 283 of 4110 moments, 0 departures then, 0.7 expected
+  without the posture terms    +0.0142 bits, on slid codas -0.0097 (to +0.0306), p 0.151
+  the wearer's own codas       -0.0009 bits, on slid codas -0.0163 (to +0.0175), p 0.201; cue on in 84 of 4110 moments, 0 departures then, 0.2 expected
+  other whales' codas          -0.0003 bits, on slid codas -0.0128 (to +0.0263), p 0.201; cue on in 79 of 4110 moments, 0 departures then, 0.2 expected
+Power on the new tags, their codas in place, departures redrawn from the frozen forecast:
+  chance x1: repeated in 1% of 150 made-up seas
+  chance x0.45: repeated in 1% of 150 made-up seas
+  chance x0.18: repeated in 0% of 150 made-up seas
+  chance x0.1: repeated in 1% of 150 made-up seas
+
+$ why.py S06 retag.csv   (after the score)
+twelve old tags: 12 tags, 65 rests scored, a coda in 17 of them; cue on in 397 of 5001 moments, 0 departures then, 6.3 expected
+   share of the last minute spent below 2 m: 74% right after a coda, 13% otherwise, 6% just before leaving
+new tags: 9 tags, 48 rests scored, a coda in 6 of them; cue on in 88 of 4110 moments, 0 departures then, 0.2 expected
+   share of the last minute spent below 2 m: 65% right after a coda, 18% otherwise, 7% just before leaving
+
+$ recount.py S06 retag.csv
+48 rests, 7 with a listed coda, 353 codas in them
+a coda in the last 60 s before leaving: 0 of 7 rests with codas, by chance 1.0, p 0.3126
+a coda in the last 120 s before leaving: 0 of 7 rests with codas, by chance 1.5, p 0.1670
+
+
+=== Correction after the review by @yesetsissenov: weights with the last depth held through the 11 s gap of sw15_091a ===
+
+$ held.py S06 retag.csv
+a coda in the last minute: weight x0.28, adds +0.0046 bits per departure, p 0.2298
+another whale's, the wearer silent for five minutes: weight x0.53, adds -0.0018 bits per departure, p 0.4676
+expected after a coda from rests of the same date and age: 0.63 (one-minute steps), 0.57 (two minutes)
+
+$ rests.py S06 retag.csv   (after the review by @YevgeniyMovsesov)
+48 rests of 9 tags, 7 longer than 40 minutes
+whole rests: 7174 moments, 175 with a coda in the last minute; scored, 1 to 40 minutes into a rest: 4110 and 88
+without 106b and 100a: 39 rests, whole 5434 and 141, scored 3028 and 60
+7 rests with codas, 353 codas; the three fullest hold 291, rests of sw15_085a, sw15_100b, sw15_085a
+scored moments with the cue, by rest: sw15_085a 38, sw14_106b 26, sw15_100b 19, sw15_100a 2, sw16_103a 2, sw14_114b 1 ; 6 whales

@@ -1,0 +1,4 @@
+real {1998: 4, 1999: 3, 2000: 4, 2001: 3, 2002: 9, 2003: 1, 2004: 10, 2005: 7, 2006: 5, 2007: 8, 2008: 12, 2009: 3, 2010: 6, 2011: 8, 2012: 4, 2013: 4, 2014: 7, 2015: 4, 2016: 3, 2017: 5, 2018: 10, 2019: 7, 2020: 6, 2021: 3, 2022: 2, 2023: 6, 2025: 2} mean 5.41 years with 8 or more 6
+no following, roam 60 km             mean 5.11  years with 8 or more 4.1 of 27
+no following, groups of 3            mean 5.81  years with 8 or more 6.1 of 27
+30% follow, .9 a day, lost in port   mean 8.65  years with 8 or more 14.1 of 27

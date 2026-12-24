@@ -1,0 +1,87 @@
+# next_move.py
+all four states: statistic 9.04, by chance 5.65 (95% below 14.26), p 0.2248
+   leaves the surface: odds x1.18 for each buzz minute (95% 0.99 to 1.40), p 0.055
+   ends the way down: odds x1.00 for each buzz minute (95% 0.89 to 1.12), p 0.976
+   ends the search at depth: odds x0.90 for each buzz minute (95% 0.75 to 1.06), p 0.233
+   ends the way up: odds x1.07 for each buzz minute (95% 0.95 to 1.19), p 0.229
+
+# checks.py
+order of odds: leaves the surface, ends the way down, ends the search, ends the way up
+as planned                                   p 0.213   odds 1.18 (0.06)  1.00 (0.99)  0.90 (0.24)  1.07 (0.22)
+buzzes of the next five minutes, not yet heard p 0.834   odds 1.06 (0.49)  1.09 (0.18)  0.91 (0.27)  1.02 (0.69)
+the sender searching at depth, as the cue    p 0.433   odds 1.55 (0.14)  1.03 (0.90)  0.63 (0.15)  0.88 (0.54)
+without 29 Aug                               p 0.200   odds 0.94 (0.46)  0.96 (0.47)  0.87 (0.24)  1.09 (0.16)
+without 1-2 Sep                              p 0.356   odds 1.16 (0.11)  1.00 (0.99)  0.91 (0.29)  1.04 (0.50)
+without 12 Sep                               p 0.043   odds 1.59 (0.00)  1.02 (0.86)  0.93 (0.48)  1.04 (0.71)
+without 16 Sep                               p 0.285   odds 1.21 (0.04)  1.02 (0.81)  0.93 (0.45)  1.09 (0.14)
+window of 2 minutes                          p 0.310   odds 1.33 (0.12)  0.97 (0.79)  0.79 (0.22)  1.07 (0.60)
+window of 10 minutes                         p 0.260   odds 1.10 (0.04)  1.00 (0.98)  0.96 (0.42)  1.05 (0.12)
+without the sender's state                   p 0.158   odds 1.21 (0.02)  1.01 (0.88)  0.87 (0.14)  1.03 (0.53)
+chosen after the score: leaving the surface, one date at a time
+   29 Aug   46 leaves, odds 1.74, p 0.003
+   1-2 Sep  14 leaves, odds 1.74, p 0.227
+   12 Sep   34 leaves, odds 0.90, p 0.256
+   16 Sep   10 leaves, odds 1.54, p 0.398
+the same, with the sender's own phase held: which state, how long in it
+   past buzzes, all: odds 1.07, p 0.434
+   past buzzes, 29 Aug: odds 1.54, p 0.006
+   past buzzes, 12 Sep: odds 0.93, p 0.582
+   buzzes not yet heard, all: odds 1.05, p 0.596
+   buzzes not yet heard, 29 Aug: odds 1.24, p 0.128
+   buzzes not yet heard, 12 Sep: odds 0.91, p 0.448
+the near pair of 29 Aug taken apart, leaving the surface
+   241a listens: 24 leaves, odds 1.40, p 0.110
+   241b listens: 22 leaves, odds 2.35, p 0.002
+   first half: 21 leaves, odds 0.90, p 0.456
+   second half: 25 leaves, odds 1.63, p 0.090
+   0 to 0 buzz minutes: leaves in 27 of 359 minutes
+   1 to 2 buzz minutes: leaves in 10 of 98 minutes
+   3 to 5 buzz minutes: leaves in 9 of 46 minutes
+bits lost a minute on a date left out, dates equal
+   state alone                0.4968   by date 0.4920 0.5518 0.4774 0.4658
+   and its own past           0.5298   by date 0.6383 0.5469 0.4833 0.4506
+   and the sender's state     0.5293   by date 0.6361 0.5480 0.4838 0.4493
+   and the sender's buzzes    0.5361   by date 0.6606 0.5451 0.4898 0.4490
+
+# recount.py
+input checked aba021b76f73f759ac98bc435e85faaca4320812a3526502917365b6cbdbd7b8
+minutes [991, 1302, 1446, 1199] moves [104, 124, 146, 138]
+odds, chance not taken out: 1.18 0.92 0.92 1.04   statistic 8.88, p 0.195 from 199 slides
+
+# full_fit.py, added after review
+all four moves together
+   as planned                         p 0.223
+   without 29 Aug                     p 0.202
+   without 1-2 Sep                    p 0.361
+   without 12 Sep                     p 0.054
+   without 16 Sep                     p 0.287
+each move, all dates
+   leaves the surface                 odds x1.17 (95% 0.98 to 1.39), p 0.083
+   ends the way down                  odds x1.01 (95% 0.87 to 1.16), p 0.923
+   ends the search at depth           odds x0.91 (95% 0.76 to 1.07), p 0.254
+   ends the way up                    odds x1.07 (95% 0.95 to 1.21), p 0.237
+each move on each date, 16 cells
+   29 Aug, leaves the surface         odds x1.59 (95% 1.13 to 2.20), p 0.011
+   29 Aug, ends the way down          odds x1.08 (95% 0.78 to 1.44), p 0.609
+   29 Aug, ends the search at depth   odds x1.04 (95% 0.73 to 1.51), p 0.787
+   29 Aug, ends the way up            odds x0.94 (95% 0.71 to 1.26), p 0.683
+   1-2 Sep, leaves the surface        odds x1.79 (95% 0.11 to 20.61), p 0.291
+   1-2 Sep, ends the way down         odds x1.08 (95% 0.48 to 2.84), p 0.807
+   1-2 Sep, ends the search at depth  odds x0.92 (95% 0.52 to 2.00), p 0.834
+   1-2 Sep, ends the way up           odds x1.50 (95% 0.79 to 2.71), p 0.186
+   12 Sep, leaves the surface         odds x0.90 (95% 0.76 to 1.10), p 0.225
+   12 Sep, ends the way down          odds x0.98 (95% 0.81 to 1.20), p 0.821
+   12 Sep, ends the search at depth   odds x0.94 (95% 0.73 to 1.18), p 0.593
+   12 Sep, ends the way up            odds x1.11 (95% 0.94 to 1.33), p 0.210
+   16 Sep, leaves the surface         odds x1.16 (95% 0.10 to 73.14), p 0.669
+   16 Sep, ends the way down          odds x0.66 (95% 0.18 to 3.14), p 0.371
+   16 Sep, ends the search at depth   odds x0.59 (95% 0.24 to 1.26), p 0.346
+   16 Sep, ends the way up            odds x0.88 (95% 0.18 to 140.06), p 0.750
+   smallest p 0.011, times 16 0.18
+29 Aug, leaving the surface
+   sender's phase held                odds x1.39 (95% 1.01 to 2.00), p 0.057
+   buzzes not yet heard, phase held   odds x1.24 (95% 0.89 to 1.74), p 0.222
+   241a listens                       odds x1.31 (95% 0.86 to 2.06), p 0.218
+   241b listens                       odds x2.11 (95% 1.29 to 4.01), p 0.017
+   first half                         odds x0.85 (95% 0.49 to 1.56), p 0.533
+   second half                        odds x1.45 (95% 0.69 to 2.46), p 0.159

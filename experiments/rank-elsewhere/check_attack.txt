@@ -1,0 +1,18 @@
+1. WHAT THE LANDER, COUNTED BY DAYS, WOULD GIVE ON THE TAGS (author: -0.45 becomes -0.30 here, a factor of 0.67)
+  all sites: lander -0.297 on 17 days, expected on tags -0.198 (-0.364 to -0.017); less the tags -0.174 (-0.416 to +0.035)
+     tag days drawn from lander days: mean -0.199 sd 0.065; as high as the real tags in 0.4%; interval below 0 in 78%, "not as at the lander" in 5%
+  main site: lander -0.430 on 14 days, expected on tags -0.287 (-0.442 to -0.109); less the tags -0.263 (-0.500 to -0.056)
+     tag days drawn from lander days: mean -0.283 sd 0.057; as high as the real tags in 0.0%; interval below 0 in 96%, "not as at the lander" in 0%
+2. HOW OFTEN NEARER TO ABEAM
+  338 of 592 moments = 57.1% (groups drawn anew 51% to 61%); mean of moments -0.110
+3. THE "NOBODY KEEPS A PLACE" WORLD, 100 trials each. (course wander degrees, speed wander m/s), pull back to the group in hours
+  (15, 0.03) pull 6 h, group course lasts 6 h: score -0.25, side by side 90%, median km 1.6, moments within reach 87%
+  (15, 0.03) pull 24 h, group course lasts 6 h: score -0.07, side by side 12%, median km 3.4, moments within reach 71%
+  (15, 0.03) pull 1e+06 h, group course lasts 6 h: score -0.08, side by side 8%, median km 8.5, moments within reach 28%
+  (15, 0.03) pull 1e+06 h, group course lasts 48 h: score -0.22, side by side 33%, median km 9.4, moments within reach 28%
+  (15, 0.1) pull 6 h, group course lasts 6 h: score -0.13, side by side 37%, median km 1.9, moments within reach 89%
+  (15, 0.1) pull 1e+06 h, group course lasts 6 h: score -0.04, side by side 3%, median km 9.3, moments within reach 25%
+  real tags: velocity difference of a pair, root mean square along the course 0.24, across 0.24 m/s
+4. THE HUNTING ROW
+  seas of the moments with any depth record: {'California': 337}
+  moments with a depth record from two, one, no whale: 238 99 255

@@ -1,0 +1,2 @@
+files 25: nose down on the way down in 23, compass dips below the horizon in 25 (median -70 degrees), second axis to the right in 25, that axis up with a positive roll in 25
+tags 18, rolls 491: by the left side 47.5%, 8 of 18 tags, two-sided p 0.6772

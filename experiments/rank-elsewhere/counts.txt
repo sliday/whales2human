@@ -1,0 +1,12 @@
+dropped {('California', 'marked'): 1, ('Mexico', 'marked'): 8, ('Mexico', 'spike'): 35}
+California 26 whales 4506 fixes
+Mexico 17 whales 7116 fixes
+592 moments, 59 days of groups, 8 groups
+(2007, '4405921') days 6 moments 100 of 101 whales 7 pairs 9 dates 2007-04-03 2007-04-10 km 3.30 m/s 0.92
+(2007, '4405963') days 4 moments 155 of 155 whales 5 pairs 9 dates 2007-03-27 2007-03-30 km 1.27 m/s 0.96
+(2008, '4710828') days 1 moments 4 of 6 whales 4 pairs 5 dates 2008-04-30 2008-05-01 km 1.13 m/s 0.50
+(2008, '4710835') days 6 moments 72 of 73 whales 4 pairs 5 dates 2008-04-20 2008-04-28 km 1.33 m/s 0.68
+(2008, '4823042') days 1 moments 12 of 12 whales 3 pairs 3 dates 2008-06-29 2008-06-29 km 2.28 m/s 0.76
+(2013, '2013GoM-Pma-00840') days 17 moments 207 of 212 whales 2 pairs 1 dates 2013-07-14 2013-08-08 km 1.64 m/s 0.86
+(2013, '2013GoM-Pma-05640') days 3 moments 9 of 26 whales 2 pairs 1 dates 2013-08-04 2013-08-21 km 2.23 m/s 0.71
+groups without a day of 3 moments: 1 [7]

@@ -1,0 +1,9 @@
+dominica  0.005 to 0.015 Hz: gap changes by  1.15% for 10 degrees (moved 97.5% 0.25), longest at 166
+dominica  0.015 to 0.03 Hz: gap changes by  0.87% for 10 degrees (moved 97.5% 0.31), longest at 150
+dominica  0.03 to 0.05 Hz: gap changes by  0.80% for 10 degrees (moved 97.5% 0.33), longest at 127
+dominica  0.05 to 0.08 Hz: gap changes by  2.01% for 10 degrees (moved 97.5% 0.30), longest at 127
+dominica  0.08 to 0.12 Hz: gap changes by  2.38% for 10 degrees (moved 97.5% 0.40), longest at 115
+dominica  0.12 to 0.16 Hz: gap changes by  2.79% for 10 degrees (moved 97.5% 0.43), longest at 102
+dominica  0.16 to 0.2 Hz: gap changes by  2.04% for 10 degrees (moved 97.5% 0.54), longest at 96
+dominica  0.2 to 0.3 Hz: gap changes by  1.15% for 10 degrees (moved 97.5% 0.44), longest at 86
+dominica  0.3 to 0.5 Hz: gap changes by  5.81% for 10 degrees (moved 97.5% 0.64), longest at 165

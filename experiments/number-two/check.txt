@@ -1,0 +1,10 @@
+published, S01/sperm-whale-dialogues.csv: 3840 rows, other fields changed 0, numbers changed 0, numbers per file summed 411
+published, S19A/dswp-2014-2016-retagged-maor-2025.csv: 3933 rows, other fields changed 0, numbers changed 0, numbers per file summed 430
+talk, S01/sperm-whale-dialogues.csv: 3840 rows, other fields changed 0, numbers changed 2446, numbers per file summed 473
+talk, S19A/dswp-2014-2016-retagged-maor-2025.csv: 3933 rows, other fields changed 0, numbers changed 2510, numbers per file summed 496
+2 March, S01/sperm-whale-dialogues.csv: 3840 rows, other fields changed 0, numbers changed 871, numbers per file summed 471
+2 March, S19A/dswp-2014-2016-retagged-maor-2025.csv: 3933 rows, other fields changed 0, numbers changed 863, numbers per file summed 496
+split, S01/sperm-whale-dialogues.csv: 3840 rows, other fields changed 919 (the file name), numbers changed 0, numbers per file summed 492
+split, S19A/dswp-2014-2016-retagged-maor-2025.csv: 3933 rows, other fields changed 838 (the file name), numbers changed 0, numbers per file summed 516
+wrong, S01/sperm-whale-dialogues.csv: 3840 rows, other fields changed 0, numbers changed 2446, numbers per file summed 484
+wrong, S19A/dswp-2014-2016-retagged-maor-2025.csv: 3933 rows, other fields changed 0, numbers changed 2510, numbers per file summed 505

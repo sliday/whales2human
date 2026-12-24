@@ -1,0 +1,4 @@
+tags 2014-16    cases 328, not comparable  43, early  2 (expected  3.5), ran on  3 (expected  5.4)
+tags May 2018   cases  92, not comparable  12, early  1 (expected  3.1), ran on  3 (expected  2.4)
+remote 2022-23  cases  65, not comparable  32, early  1 (expected  0.2), ran on  0 (expected  1.2)
+birth 2023      cases 537, not comparable 102, early  6 (expected  2.8), ran on 23 (expected 12.1)

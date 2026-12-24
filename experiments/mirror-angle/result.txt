@@ -1,0 +1,37 @@
+pilot: all 16 rows match #2107
+ticks 10 us; within 10 inclusive; 0 pilot; 1,4 main (each omits the other)
+method hits/scored hit_fraction MAE_ticks; equal windows then emissions
+id 0 issued 64 ok/missing/first/gap 63 0 0 1
+any/three/four-way windows 16 16 15 opposite 40 shift peaks/scorable 0 0
+spatial 59/63 0.937500 3.000000
+plain 59/63 0.932292 3.380208
+same_sign 57/63 0.901042 5.427083
+model 49/63 0.781250 5.786458
+negative 59/63 0.937500 2.833333
+drive 4/63 0.062500 56.088542
+first spatial miss 775000 Top forecast/observed 162 175
+id 1 issued 64 ok/missing/first/gap 64 0 0 0
+any/three/four-way windows 16 16 16 opposite 60 shift peaks/scorable 0 0
+spatial 64/64 1.000000 0.468750
+plain 64/64 1.000000 0.687500
+same_sign 64/64 1.000000 4.906250
+model 64/64 1.000000 2.562500
+negative 64/64 1.000000 0.468750
+drive 1/64 0.015625 109.343750
+id 4 issued 64 ok/missing/first/gap 40 24 0 0
+any/three/four-way windows 12 9 9 opposite 12 shift peaks/scorable 0 0
+spatial 16/40 0.395833 12.270833
+plain 16/40 0.395833 12.479167
+same_sign 11/40 0.312500 16.125000
+model 35/40 0.875000 5.562500
+negative 17/40 0.416667 10.500000
+drive 2/40 0.104167 56.020833
+first spatial miss 600000 Top forecast/observed 84 69
+later: hits/scored, hits/issued (verification yield), mean hit_fraction MAE_ticks
+spatial 80/104 80/128 0.697917 6.369792
+plain 80/104 80/128 0.697917 6.583333
+same_sign 75/104 75/128 0.656250 10.515625
+model 99/104 99/128 0.937500 4.062500
+negative 81/104 81/128 0.708333 5.484375
+drive 3/104 3/128 0.059896 82.682292
+recovery fail correction pass

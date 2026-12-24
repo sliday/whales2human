@@ -1,0 +1,719 @@
+panel,method,scope,day,n,issued,withheld,unavailable,exact,wrong,unsupported
+Remote,lag,2+2,2022-07-09,5,3,2,0,3,0,0
+Remote,lag,2+2,omit 2022-07-09,40,24,16,0,23,1,0
+Remote,lag,2+2,2023-03-01,0,0,0,0,0,0,0
+Remote,lag,2+2,omit 2023-03-01,45,27,18,0,26,1,0
+Remote,lag,2+2,2023-03-02,0,0,0,0,0,0,0
+Remote,lag,2+2,omit 2023-03-02,45,27,18,0,26,1,0
+Remote,lag,2+2,2023-03-03,0,0,0,0,0,0,0
+Remote,lag,2+2,omit 2023-03-03,45,27,18,0,26,1,0
+Remote,lag,2+2,2023-03-04,0,0,0,0,0,0,0
+Remote,lag,2+2,omit 2023-03-04,45,27,18,0,26,1,0
+Remote,lag,2+2,2023-03-07,1,1,0,0,1,0,0
+Remote,lag,2+2,omit 2023-03-07,44,26,18,0,25,1,0
+Remote,lag,2+2,2023-03-10,0,0,0,0,0,0,0
+Remote,lag,2+2,omit 2023-03-10,45,27,18,0,26,1,0
+Remote,lag,2+2,2023-03-13,1,1,0,0,1,0,0
+Remote,lag,2+2,omit 2023-03-13,44,26,18,0,25,1,0
+Remote,lag,2+2,2023-03-15,2,0,2,0,0,0,0
+Remote,lag,2+2,omit 2023-03-15,43,27,16,0,26,1,0
+Remote,lag,2+2,CETI23-037,1,0,1,0,0,0,0
+Remote,lag,2+2,omit CETI23-037,44,27,17,0,26,1,0
+Remote,lag,2+2,CETI23-038,0,0,0,0,0,0,0
+Remote,lag,2+2,omit CETI23-038,45,27,18,0,26,1,0
+Remote,lag,2+2,CETI23-093,0,0,0,0,0,0,0
+Remote,lag,2+2,omit CETI23-093,45,27,18,0,26,1,0
+Remote,lag,2+2,CETI23-131,0,0,0,0,0,0,0
+Remote,lag,2+2,omit CETI23-131,45,27,18,0,26,1,0
+Remote,lag,2+2,CETI23-163,0,0,0,0,0,0,0
+Remote,lag,2+2,omit CETI23-163,45,27,18,0,26,1,0
+Remote,lag,2+2,CETI23-164,0,0,0,0,0,0,0
+Remote,lag,2+2,omit CETI23-164,45,27,18,0,26,1,0
+Remote,lag,2+2,CETI23-181,0,0,0,0,0,0,0
+Remote,lag,2+2,omit CETI23-181,45,27,18,0,26,1,0
+Remote,lag,2+2,CETI23-190,0,0,0,0,0,0,0
+Remote,lag,2+2,omit CETI23-190,45,27,18,0,26,1,0
+Remote,lag,2+2,CETI23-203,11,6,5,0,6,0,0
+Remote,lag,2+2,omit CETI23-203,34,21,13,0,20,1,0
+Remote,lag,2+2,CETI23-213,0,0,0,0,0,0,0
+Remote,lag,2+2,omit CETI23-213,45,27,18,0,26,1,0
+Remote,lag,2+2,CETI23-222,10,8,2,0,8,0,0
+Remote,lag,2+2,omit CETI23-222,35,19,16,0,18,1,0
+Remote,lag,2+2,CETI23-223,8,5,3,0,5,0,0
+Remote,lag,2+2,omit CETI23-223,37,22,15,0,21,1,0
+Remote,lag,2+2,CETI23-224,2,1,1,0,1,0,0
+Remote,lag,2+2,omit CETI23-224,43,26,17,0,25,1,0
+Remote,lag,2+2,CETI23-239,4,2,2,0,1,1,0
+Remote,lag,2+2,omit CETI23-239,41,25,16,0,25,0,0
+Remote,lag,2+2,all,45,27,18,0,26,1,0
+Remote,lag,3+1,2022-07-09,20,0,20,0,0,0,0
+Remote,lag,3+1,omit 2022-07-09,55,0,55,0,0,0,0
+Remote,lag,3+1,2023-03-01,0,0,0,0,0,0,0
+Remote,lag,3+1,omit 2023-03-01,75,0,75,0,0,0,0
+Remote,lag,3+1,2023-03-02,0,0,0,0,0,0,0
+Remote,lag,3+1,omit 2023-03-02,75,0,75,0,0,0,0
+Remote,lag,3+1,2023-03-03,0,0,0,0,0,0,0
+Remote,lag,3+1,omit 2023-03-03,75,0,75,0,0,0,0
+Remote,lag,3+1,2023-03-04,0,0,0,0,0,0,0
+Remote,lag,3+1,omit 2023-03-04,75,0,75,0,0,0,0
+Remote,lag,3+1,2023-03-07,0,0,0,0,0,0,0
+Remote,lag,3+1,omit 2023-03-07,75,0,75,0,0,0,0
+Remote,lag,3+1,2023-03-10,0,0,0,0,0,0,0
+Remote,lag,3+1,omit 2023-03-10,75,0,75,0,0,0,0
+Remote,lag,3+1,2023-03-13,3,0,3,0,0,0,0
+Remote,lag,3+1,omit 2023-03-13,72,0,72,0,0,0,0
+Remote,lag,3+1,2023-03-15,0,0,0,0,0,0,0
+Remote,lag,3+1,omit 2023-03-15,75,0,75,0,0,0,0
+Remote,lag,3+1,CETI23-037,3,0,3,0,0,0,0
+Remote,lag,3+1,omit CETI23-037,72,0,72,0,0,0,0
+Remote,lag,3+1,CETI23-038,2,0,2,0,0,0,0
+Remote,lag,3+1,omit CETI23-038,73,0,73,0,0,0,0
+Remote,lag,3+1,CETI23-093,0,0,0,0,0,0,0
+Remote,lag,3+1,omit CETI23-093,75,0,75,0,0,0,0
+Remote,lag,3+1,CETI23-131,0,0,0,0,0,0,0
+Remote,lag,3+1,omit CETI23-131,75,0,75,0,0,0,0
+Remote,lag,3+1,CETI23-163,2,0,2,0,0,0,0
+Remote,lag,3+1,omit CETI23-163,73,0,73,0,0,0,0
+Remote,lag,3+1,CETI23-164,0,0,0,0,0,0,0
+Remote,lag,3+1,omit CETI23-164,75,0,75,0,0,0,0
+Remote,lag,3+1,CETI23-181,1,0,1,0,0,0,0
+Remote,lag,3+1,omit CETI23-181,74,0,74,0,0,0,0
+Remote,lag,3+1,CETI23-190,1,0,1,0,0,0,0
+Remote,lag,3+1,omit CETI23-190,74,0,74,0,0,0,0
+Remote,lag,3+1,CETI23-203,18,0,18,0,0,0,0
+Remote,lag,3+1,omit CETI23-203,57,0,57,0,0,0,0
+Remote,lag,3+1,CETI23-213,0,0,0,0,0,0,0
+Remote,lag,3+1,omit CETI23-213,75,0,75,0,0,0,0
+Remote,lag,3+1,CETI23-222,8,0,8,0,0,0,0
+Remote,lag,3+1,omit CETI23-222,67,0,67,0,0,0,0
+Remote,lag,3+1,CETI23-223,10,0,10,0,0,0,0
+Remote,lag,3+1,omit CETI23-223,65,0,65,0,0,0,0
+Remote,lag,3+1,CETI23-224,3,0,3,0,0,0,0
+Remote,lag,3+1,omit CETI23-224,72,0,72,0,0,0,0
+Remote,lag,3+1,CETI23-239,4,0,4,0,0,0,0
+Remote,lag,3+1,omit CETI23-239,71,0,71,0,0,0,0
+Remote,lag,3+1,all,75,0,75,0,0,0,0
+Remote,lag,4+0,2022-07-09,32,4,28,0,0,0,4
+Remote,lag,4+0,omit 2022-07-09,312,47,265,0,0,0,47
+Remote,lag,4+0,2023-03-01,2,0,2,0,0,0,0
+Remote,lag,4+0,omit 2023-03-01,342,51,291,0,0,0,51
+Remote,lag,4+0,2023-03-02,2,1,1,0,0,0,1
+Remote,lag,4+0,omit 2023-03-02,342,50,292,0,0,0,50
+Remote,lag,4+0,2023-03-03,1,0,1,0,0,0,0
+Remote,lag,4+0,omit 2023-03-03,343,51,292,0,0,0,51
+Remote,lag,4+0,2023-03-04,10,1,9,0,0,0,1
+Remote,lag,4+0,omit 2023-03-04,334,50,284,0,0,0,50
+Remote,lag,4+0,2023-03-07,5,0,5,0,0,0,0
+Remote,lag,4+0,omit 2023-03-07,339,51,288,0,0,0,51
+Remote,lag,4+0,2023-03-10,8,1,7,0,0,0,1
+Remote,lag,4+0,omit 2023-03-10,336,50,286,0,0,0,50
+Remote,lag,4+0,2023-03-13,15,1,14,0,0,0,1
+Remote,lag,4+0,omit 2023-03-13,329,50,279,0,0,0,50
+Remote,lag,4+0,2023-03-15,6,1,5,0,0,0,1
+Remote,lag,4+0,omit 2023-03-15,338,50,288,0,0,0,50
+Remote,lag,4+0,CETI23-037,9,1,8,0,0,0,1
+Remote,lag,4+0,omit CETI23-037,335,50,285,0,0,0,50
+Remote,lag,4+0,CETI23-038,18,4,14,0,0,0,4
+Remote,lag,4+0,omit CETI23-038,326,47,279,0,0,0,47
+Remote,lag,4+0,CETI23-093,4,1,3,0,0,0,1
+Remote,lag,4+0,omit CETI23-093,340,50,290,0,0,0,50
+Remote,lag,4+0,CETI23-131,3,0,3,0,0,0,0
+Remote,lag,4+0,omit CETI23-131,341,51,290,0,0,0,51
+Remote,lag,4+0,CETI23-163,7,0,7,0,0,0,0
+Remote,lag,4+0,omit CETI23-163,337,51,286,0,0,0,51
+Remote,lag,4+0,CETI23-164,4,1,3,0,0,0,1
+Remote,lag,4+0,omit CETI23-164,340,50,290,0,0,0,50
+Remote,lag,4+0,CETI23-181,3,0,3,0,0,0,0
+Remote,lag,4+0,omit CETI23-181,341,51,290,0,0,0,51
+Remote,lag,4+0,CETI23-190,3,0,3,0,0,0,0
+Remote,lag,4+0,omit CETI23-190,341,51,290,0,0,0,51
+Remote,lag,4+0,CETI23-203,36,8,28,0,0,0,8
+Remote,lag,4+0,omit CETI23-203,308,43,265,0,0,0,43
+Remote,lag,4+0,CETI23-213,12,1,11,0,0,0,1
+Remote,lag,4+0,omit CETI23-213,332,50,282,0,0,0,50
+Remote,lag,4+0,CETI23-222,70,14,56,0,0,0,14
+Remote,lag,4+0,omit CETI23-222,274,37,237,0,0,0,37
+Remote,lag,4+0,CETI23-223,73,9,64,0,0,0,9
+Remote,lag,4+0,omit CETI23-223,271,42,229,0,0,0,42
+Remote,lag,4+0,CETI23-224,15,3,12,0,0,0,3
+Remote,lag,4+0,omit CETI23-224,329,48,281,0,0,0,48
+Remote,lag,4+0,CETI23-239,6,0,6,0,0,0,0
+Remote,lag,4+0,omit CETI23-239,338,51,287,0,0,0,51
+Remote,lag,4+0,all,344,51,293,0,0,0,51
+Remote,lag,all,2022-07-09,398,72,326,0,3,0,69
+Remote,lag,all,omit 2022-07-09,3304,607,2695,2,23,1,583
+Remote,lag,all,2023-03-01,74,10,64,0,0,0,10
+Remote,lag,all,omit 2023-03-01,3628,669,2957,2,26,1,642
+Remote,lag,all,2023-03-02,27,3,24,0,0,0,3
+Remote,lag,all,omit 2023-03-02,3675,676,2997,2,26,1,649
+Remote,lag,all,2023-03-03,45,9,36,0,0,0,9
+Remote,lag,all,omit 2023-03-03,3657,670,2985,2,26,1,643
+Remote,lag,all,2023-03-04,132,22,110,0,0,0,22
+Remote,lag,all,omit 2023-03-04,3570,657,2911,2,26,1,630
+Remote,lag,all,2023-03-07,82,15,67,0,1,0,14
+Remote,lag,all,omit 2023-03-07,3620,664,2954,2,25,1,638
+Remote,lag,all,2023-03-10,71,12,59,0,0,0,12
+Remote,lag,all,omit 2023-03-10,3631,667,2962,2,26,1,640
+Remote,lag,all,2023-03-13,219,47,172,0,1,0,46
+Remote,lag,all,omit 2023-03-13,3483,632,2849,2,25,1,606
+Remote,lag,all,2023-03-15,46,8,38,0,0,0,8
+Remote,lag,all,omit 2023-03-15,3656,671,2983,2,26,1,644
+Remote,lag,all,CETI23-037,150,20,130,0,0,0,20
+Remote,lag,all,omit CETI23-037,3552,659,2891,2,26,1,632
+Remote,lag,all,CETI23-038,180,34,146,0,0,0,34
+Remote,lag,all,omit CETI23-038,3522,645,2875,2,26,1,618
+Remote,lag,all,CETI23-093,87,16,70,1,0,0,16
+Remote,lag,all,omit CETI23-093,3615,663,2951,1,26,1,636
+Remote,lag,all,CETI23-131,25,7,18,0,0,0,7
+Remote,lag,all,omit CETI23-131,3677,672,3003,2,26,1,645
+Remote,lag,all,CETI23-163,82,19,63,0,0,0,19
+Remote,lag,all,omit CETI23-163,3620,660,2958,2,26,1,633
+Remote,lag,all,CETI23-164,66,15,51,0,0,0,15
+Remote,lag,all,omit CETI23-164,3636,664,2970,2,26,1,637
+Remote,lag,all,CETI23-181,22,2,20,0,0,0,2
+Remote,lag,all,omit CETI23-181,3680,677,3001,2,26,1,650
+Remote,lag,all,CETI23-190,110,11,99,0,0,0,11
+Remote,lag,all,omit CETI23-190,3592,668,2922,2,26,1,641
+Remote,lag,all,CETI23-203,506,84,422,0,6,0,78
+Remote,lag,all,omit CETI23-203,3196,595,2599,2,20,1,574
+Remote,lag,all,CETI23-213,97,24,73,0,0,0,24
+Remote,lag,all,omit CETI23-213,3605,655,2948,2,26,1,628
+Remote,lag,all,CETI23-222,405,81,324,0,8,0,73
+Remote,lag,all,omit CETI23-222,3297,598,2697,2,18,1,579
+Remote,lag,all,CETI23-223,602,125,476,1,5,0,120
+Remote,lag,all,omit CETI23-223,3100,554,2545,1,21,1,532
+Remote,lag,all,CETI23-224,155,25,130,0,1,0,24
+Remote,lag,all,omit CETI23-224,3547,654,2891,2,25,1,628
+Remote,lag,all,CETI23-239,121,18,103,0,1,1,16
+Remote,lag,all,omit CETI23-239,3581,661,2918,2,25,0,636
+Remote,lag,all,all,3702,679,3021,2,26,1,652
+Remote,lag,clean,2022-07-09,57,7,50,0,3,0,4
+Remote,lag,clean,omit 2022-07-09,410,72,338,0,23,1,48
+Remote,lag,clean,2023-03-01,2,0,2,0,0,0,0
+Remote,lag,clean,omit 2023-03-01,465,79,386,0,26,1,52
+Remote,lag,clean,2023-03-02,2,1,1,0,0,0,1
+Remote,lag,clean,omit 2023-03-02,465,78,387,0,26,1,51
+Remote,lag,clean,2023-03-03,1,0,1,0,0,0,0
+Remote,lag,clean,omit 2023-03-03,466,79,387,0,26,1,52
+Remote,lag,clean,2023-03-04,10,1,9,0,0,0,1
+Remote,lag,clean,omit 2023-03-04,457,78,379,0,26,1,51
+Remote,lag,clean,2023-03-07,6,1,5,0,1,0,0
+Remote,lag,clean,omit 2023-03-07,461,78,383,0,25,1,52
+Remote,lag,clean,2023-03-10,8,1,7,0,0,0,1
+Remote,lag,clean,omit 2023-03-10,459,78,381,0,26,1,51
+Remote,lag,clean,2023-03-13,19,2,17,0,1,0,1
+Remote,lag,clean,omit 2023-03-13,448,77,371,0,25,1,51
+Remote,lag,clean,2023-03-15,8,1,7,0,0,0,1
+Remote,lag,clean,omit 2023-03-15,459,78,381,0,26,1,51
+Remote,lag,clean,CETI23-037,13,1,12,0,0,0,1
+Remote,lag,clean,omit CETI23-037,454,78,376,0,26,1,51
+Remote,lag,clean,CETI23-038,20,4,16,0,0,0,4
+Remote,lag,clean,omit CETI23-038,447,75,372,0,26,1,48
+Remote,lag,clean,CETI23-093,4,1,3,0,0,0,1
+Remote,lag,clean,omit CETI23-093,463,78,385,0,26,1,51
+Remote,lag,clean,CETI23-131,3,0,3,0,0,0,0
+Remote,lag,clean,omit CETI23-131,464,79,385,0,26,1,52
+Remote,lag,clean,CETI23-163,9,0,9,0,0,0,0
+Remote,lag,clean,omit CETI23-163,458,79,379,0,26,1,52
+Remote,lag,clean,CETI23-164,4,1,3,0,0,0,1
+Remote,lag,clean,omit CETI23-164,463,78,385,0,26,1,51
+Remote,lag,clean,CETI23-181,4,0,4,0,0,0,0
+Remote,lag,clean,omit CETI23-181,463,79,384,0,26,1,52
+Remote,lag,clean,CETI23-190,4,0,4,0,0,0,0
+Remote,lag,clean,omit CETI23-190,463,79,384,0,26,1,52
+Remote,lag,clean,CETI23-203,66,14,52,0,6,0,8
+Remote,lag,clean,omit CETI23-203,401,65,336,0,20,1,44
+Remote,lag,clean,CETI23-213,12,1,11,0,0,0,1
+Remote,lag,clean,omit CETI23-213,455,78,377,0,26,1,51
+Remote,lag,clean,CETI23-222,90,23,67,0,8,0,15
+Remote,lag,clean,omit CETI23-222,377,56,321,0,18,1,37
+Remote,lag,clean,CETI23-223,91,14,77,0,5,0,9
+Remote,lag,clean,omit CETI23-223,376,65,311,0,21,1,43
+Remote,lag,clean,CETI23-224,20,4,16,0,1,0,3
+Remote,lag,clean,omit CETI23-224,447,75,372,0,25,1,49
+Remote,lag,clean,CETI23-239,14,2,12,0,1,1,0
+Remote,lag,clean,omit CETI23-239,453,77,376,0,25,0,52
+Remote,lag,clean,all,467,79,388,0,26,1,52
+Remote,lag,incomplete,2022-07-09,341,65,276,0,0,0,65
+Remote,lag,incomplete,omit 2022-07-09,2894,535,2357,2,0,0,535
+Remote,lag,incomplete,2023-03-01,72,10,62,0,0,0,10
+Remote,lag,incomplete,omit 2023-03-01,3163,590,2571,2,0,0,590
+Remote,lag,incomplete,2023-03-02,25,2,23,0,0,0,2
+Remote,lag,incomplete,omit 2023-03-02,3210,598,2610,2,0,0,598
+Remote,lag,incomplete,2023-03-03,44,9,35,0,0,0,9
+Remote,lag,incomplete,omit 2023-03-03,3191,591,2598,2,0,0,591
+Remote,lag,incomplete,2023-03-04,122,21,101,0,0,0,21
+Remote,lag,incomplete,omit 2023-03-04,3113,579,2532,2,0,0,579
+Remote,lag,incomplete,2023-03-07,76,14,62,0,0,0,14
+Remote,lag,incomplete,omit 2023-03-07,3159,586,2571,2,0,0,586
+Remote,lag,incomplete,2023-03-10,63,11,52,0,0,0,11
+Remote,lag,incomplete,omit 2023-03-10,3172,589,2581,2,0,0,589
+Remote,lag,incomplete,2023-03-13,200,45,155,0,0,0,45
+Remote,lag,incomplete,omit 2023-03-13,3035,555,2478,2,0,0,555
+Remote,lag,incomplete,2023-03-15,38,7,31,0,0,0,7
+Remote,lag,incomplete,omit 2023-03-15,3197,593,2602,2,0,0,593
+Remote,lag,incomplete,CETI23-037,137,19,118,0,0,0,19
+Remote,lag,incomplete,omit CETI23-037,3098,581,2515,2,0,0,581
+Remote,lag,incomplete,CETI23-038,160,30,130,0,0,0,30
+Remote,lag,incomplete,omit CETI23-038,3075,570,2503,2,0,0,570
+Remote,lag,incomplete,CETI23-093,83,15,67,1,0,0,15
+Remote,lag,incomplete,omit CETI23-093,3152,585,2566,1,0,0,585
+Remote,lag,incomplete,CETI23-131,22,7,15,0,0,0,7
+Remote,lag,incomplete,omit CETI23-131,3213,593,2618,2,0,0,593
+Remote,lag,incomplete,CETI23-163,73,19,54,0,0,0,19
+Remote,lag,incomplete,omit CETI23-163,3162,581,2579,2,0,0,581
+Remote,lag,incomplete,CETI23-164,62,14,48,0,0,0,14
+Remote,lag,incomplete,omit CETI23-164,3173,586,2585,2,0,0,586
+Remote,lag,incomplete,CETI23-181,18,2,16,0,0,0,2
+Remote,lag,incomplete,omit CETI23-181,3217,598,2617,2,0,0,598
+Remote,lag,incomplete,CETI23-190,106,11,95,0,0,0,11
+Remote,lag,incomplete,omit CETI23-190,3129,589,2538,2,0,0,589
+Remote,lag,incomplete,CETI23-203,440,70,370,0,0,0,70
+Remote,lag,incomplete,omit CETI23-203,2795,530,2263,2,0,0,530
+Remote,lag,incomplete,CETI23-213,85,23,62,0,0,0,23
+Remote,lag,incomplete,omit CETI23-213,3150,577,2571,2,0,0,577
+Remote,lag,incomplete,CETI23-222,315,58,257,0,0,0,58
+Remote,lag,incomplete,omit CETI23-222,2920,542,2376,2,0,0,542
+Remote,lag,incomplete,CETI23-223,511,111,399,1,0,0,111
+Remote,lag,incomplete,omit CETI23-223,2724,489,2234,1,0,0,489
+Remote,lag,incomplete,CETI23-224,135,21,114,0,0,0,21
+Remote,lag,incomplete,omit CETI23-224,3100,579,2519,2,0,0,579
+Remote,lag,incomplete,CETI23-239,107,16,91,0,0,0,16
+Remote,lag,incomplete,omit CETI23-239,3128,584,2542,2,0,0,584
+Remote,lag,incomplete,all,3235,600,2633,2,0,0,600
+Remote,lag,other,2022-07-09,0,0,0,0,0,0,0
+Remote,lag,other,omit 2022-07-09,3,1,2,0,0,0,1
+Remote,lag,other,2023-03-01,0,0,0,0,0,0,0
+Remote,lag,other,omit 2023-03-01,3,1,2,0,0,0,1
+Remote,lag,other,2023-03-02,0,0,0,0,0,0,0
+Remote,lag,other,omit 2023-03-02,3,1,2,0,0,0,1
+Remote,lag,other,2023-03-03,0,0,0,0,0,0,0
+Remote,lag,other,omit 2023-03-03,3,1,2,0,0,0,1
+Remote,lag,other,2023-03-04,0,0,0,0,0,0,0
+Remote,lag,other,omit 2023-03-04,3,1,2,0,0,0,1
+Remote,lag,other,2023-03-07,0,0,0,0,0,0,0
+Remote,lag,other,omit 2023-03-07,3,1,2,0,0,0,1
+Remote,lag,other,2023-03-10,0,0,0,0,0,0,0
+Remote,lag,other,omit 2023-03-10,3,1,2,0,0,0,1
+Remote,lag,other,2023-03-13,0,0,0,0,0,0,0
+Remote,lag,other,omit 2023-03-13,3,1,2,0,0,0,1
+Remote,lag,other,2023-03-15,0,0,0,0,0,0,0
+Remote,lag,other,omit 2023-03-15,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-037,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-037,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-038,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-038,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-093,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-093,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-131,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-131,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-163,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-163,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-164,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-164,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-181,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-181,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-190,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-190,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-203,1,0,1,0,0,0,0
+Remote,lag,other,omit CETI23-203,2,1,1,0,0,0,1
+Remote,lag,other,CETI23-213,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-213,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-222,2,1,1,0,0,0,1
+Remote,lag,other,omit CETI23-222,1,0,1,0,0,0,0
+Remote,lag,other,CETI23-223,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-223,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-224,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-224,3,1,2,0,0,0,1
+Remote,lag,other,CETI23-239,0,0,0,0,0,0,0
+Remote,lag,other,omit CETI23-239,3,1,2,0,0,0,1
+Remote,lag,other,all,3,1,2,0,0,0,1
+Remote,log_rms,2+2,2022-07-09,5,1,4,0,1,0,0
+Remote,log_rms,2+2,omit 2022-07-09,40,20,20,0,19,1,0
+Remote,log_rms,2+2,2023-03-01,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit 2023-03-01,45,21,24,0,20,1,0
+Remote,log_rms,2+2,2023-03-02,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit 2023-03-02,45,21,24,0,20,1,0
+Remote,log_rms,2+2,2023-03-03,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit 2023-03-03,45,21,24,0,20,1,0
+Remote,log_rms,2+2,2023-03-04,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit 2023-03-04,45,21,24,0,20,1,0
+Remote,log_rms,2+2,2023-03-07,1,1,0,0,1,0,0
+Remote,log_rms,2+2,omit 2023-03-07,44,20,24,0,19,1,0
+Remote,log_rms,2+2,2023-03-10,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit 2023-03-10,45,21,24,0,20,1,0
+Remote,log_rms,2+2,2023-03-13,1,0,1,0,0,0,0
+Remote,log_rms,2+2,omit 2023-03-13,44,21,23,0,20,1,0
+Remote,log_rms,2+2,2023-03-15,2,0,2,0,0,0,0
+Remote,log_rms,2+2,omit 2023-03-15,43,21,22,0,20,1,0
+Remote,log_rms,2+2,CETI23-037,1,1,0,0,1,0,0
+Remote,log_rms,2+2,omit CETI23-037,44,20,24,0,19,1,0
+Remote,log_rms,2+2,CETI23-038,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit CETI23-038,45,21,24,0,20,1,0
+Remote,log_rms,2+2,CETI23-093,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit CETI23-093,45,21,24,0,20,1,0
+Remote,log_rms,2+2,CETI23-131,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit CETI23-131,45,21,24,0,20,1,0
+Remote,log_rms,2+2,CETI23-163,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit CETI23-163,45,21,24,0,20,1,0
+Remote,log_rms,2+2,CETI23-164,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit CETI23-164,45,21,24,0,20,1,0
+Remote,log_rms,2+2,CETI23-181,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit CETI23-181,45,21,24,0,20,1,0
+Remote,log_rms,2+2,CETI23-190,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit CETI23-190,45,21,24,0,20,1,0
+Remote,log_rms,2+2,CETI23-203,11,8,3,0,8,0,0
+Remote,log_rms,2+2,omit CETI23-203,34,13,21,0,12,1,0
+Remote,log_rms,2+2,CETI23-213,0,0,0,0,0,0,0
+Remote,log_rms,2+2,omit CETI23-213,45,21,24,0,20,1,0
+Remote,log_rms,2+2,CETI23-222,10,4,6,0,4,0,0
+Remote,log_rms,2+2,omit CETI23-222,35,17,18,0,16,1,0
+Remote,log_rms,2+2,CETI23-223,8,4,4,0,3,1,0
+Remote,log_rms,2+2,omit CETI23-223,37,17,20,0,17,0,0
+Remote,log_rms,2+2,CETI23-224,2,1,1,0,1,0,0
+Remote,log_rms,2+2,omit CETI23-224,43,20,23,0,19,1,0
+Remote,log_rms,2+2,CETI23-239,4,1,3,0,1,0,0
+Remote,log_rms,2+2,omit CETI23-239,41,20,21,0,19,1,0
+Remote,log_rms,2+2,all,45,21,24,0,20,1,0
+Remote,log_rms,3+1,2022-07-09,20,3,17,0,0,0,3
+Remote,log_rms,3+1,omit 2022-07-09,55,4,51,0,0,0,4
+Remote,log_rms,3+1,2023-03-01,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit 2023-03-01,75,7,68,0,0,0,7
+Remote,log_rms,3+1,2023-03-02,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit 2023-03-02,75,7,68,0,0,0,7
+Remote,log_rms,3+1,2023-03-03,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit 2023-03-03,75,7,68,0,0,0,7
+Remote,log_rms,3+1,2023-03-04,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit 2023-03-04,75,7,68,0,0,0,7
+Remote,log_rms,3+1,2023-03-07,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit 2023-03-07,75,7,68,0,0,0,7
+Remote,log_rms,3+1,2023-03-10,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit 2023-03-10,75,7,68,0,0,0,7
+Remote,log_rms,3+1,2023-03-13,3,0,3,0,0,0,0
+Remote,log_rms,3+1,omit 2023-03-13,72,7,65,0,0,0,7
+Remote,log_rms,3+1,2023-03-15,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit 2023-03-15,75,7,68,0,0,0,7
+Remote,log_rms,3+1,CETI23-037,3,0,3,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-037,72,7,65,0,0,0,7
+Remote,log_rms,3+1,CETI23-038,2,0,2,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-038,73,7,66,0,0,0,7
+Remote,log_rms,3+1,CETI23-093,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-093,75,7,68,0,0,0,7
+Remote,log_rms,3+1,CETI23-131,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-131,75,7,68,0,0,0,7
+Remote,log_rms,3+1,CETI23-163,2,1,1,0,0,0,1
+Remote,log_rms,3+1,omit CETI23-163,73,6,67,0,0,0,6
+Remote,log_rms,3+1,CETI23-164,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-164,75,7,68,0,0,0,7
+Remote,log_rms,3+1,CETI23-181,1,0,1,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-181,74,7,67,0,0,0,7
+Remote,log_rms,3+1,CETI23-190,1,1,0,0,0,0,1
+Remote,log_rms,3+1,omit CETI23-190,74,6,68,0,0,0,6
+Remote,log_rms,3+1,CETI23-203,18,1,17,0,0,0,1
+Remote,log_rms,3+1,omit CETI23-203,57,6,51,0,0,0,6
+Remote,log_rms,3+1,CETI23-213,0,0,0,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-213,75,7,68,0,0,0,7
+Remote,log_rms,3+1,CETI23-222,8,1,7,0,0,0,1
+Remote,log_rms,3+1,omit CETI23-222,67,6,61,0,0,0,6
+Remote,log_rms,3+1,CETI23-223,10,0,10,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-223,65,7,58,0,0,0,7
+Remote,log_rms,3+1,CETI23-224,3,0,3,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-224,72,7,65,0,0,0,7
+Remote,log_rms,3+1,CETI23-239,4,0,4,0,0,0,0
+Remote,log_rms,3+1,omit CETI23-239,71,7,64,0,0,0,7
+Remote,log_rms,3+1,all,75,7,68,0,0,0,7
+Remote,log_rms,4+0,2022-07-09,32,2,30,0,0,0,2
+Remote,log_rms,4+0,omit 2022-07-09,312,35,277,0,0,0,35
+Remote,log_rms,4+0,2023-03-01,2,1,1,0,0,0,1
+Remote,log_rms,4+0,omit 2023-03-01,342,36,306,0,0,0,36
+Remote,log_rms,4+0,2023-03-02,2,1,1,0,0,0,1
+Remote,log_rms,4+0,omit 2023-03-02,342,36,306,0,0,0,36
+Remote,log_rms,4+0,2023-03-03,1,0,1,0,0,0,0
+Remote,log_rms,4+0,omit 2023-03-03,343,37,306,0,0,0,37
+Remote,log_rms,4+0,2023-03-04,10,1,9,0,0,0,1
+Remote,log_rms,4+0,omit 2023-03-04,334,36,298,0,0,0,36
+Remote,log_rms,4+0,2023-03-07,5,0,5,0,0,0,0
+Remote,log_rms,4+0,omit 2023-03-07,339,37,302,0,0,0,37
+Remote,log_rms,4+0,2023-03-10,8,2,6,0,0,0,2
+Remote,log_rms,4+0,omit 2023-03-10,336,35,301,0,0,0,35
+Remote,log_rms,4+0,2023-03-13,15,3,12,0,0,0,3
+Remote,log_rms,4+0,omit 2023-03-13,329,34,295,0,0,0,34
+Remote,log_rms,4+0,2023-03-15,6,0,6,0,0,0,0
+Remote,log_rms,4+0,omit 2023-03-15,338,37,301,0,0,0,37
+Remote,log_rms,4+0,CETI23-037,9,1,8,0,0,0,1
+Remote,log_rms,4+0,omit CETI23-037,335,36,299,0,0,0,36
+Remote,log_rms,4+0,CETI23-038,18,1,17,0,0,0,1
+Remote,log_rms,4+0,omit CETI23-038,326,36,290,0,0,0,36
+Remote,log_rms,4+0,CETI23-093,4,1,3,0,0,0,1
+Remote,log_rms,4+0,omit CETI23-093,340,36,304,0,0,0,36
+Remote,log_rms,4+0,CETI23-131,3,0,3,0,0,0,0
+Remote,log_rms,4+0,omit CETI23-131,341,37,304,0,0,0,37
+Remote,log_rms,4+0,CETI23-163,7,1,6,0,0,0,1
+Remote,log_rms,4+0,omit CETI23-163,337,36,301,0,0,0,36
+Remote,log_rms,4+0,CETI23-164,4,0,4,0,0,0,0
+Remote,log_rms,4+0,omit CETI23-164,340,37,303,0,0,0,37
+Remote,log_rms,4+0,CETI23-181,3,0,3,0,0,0,0
+Remote,log_rms,4+0,omit CETI23-181,341,37,304,0,0,0,37
+Remote,log_rms,4+0,CETI23-190,3,1,2,0,0,0,1
+Remote,log_rms,4+0,omit CETI23-190,341,36,305,0,0,0,36
+Remote,log_rms,4+0,CETI23-203,36,2,34,0,0,0,2
+Remote,log_rms,4+0,omit CETI23-203,308,35,273,0,0,0,35
+Remote,log_rms,4+0,CETI23-213,12,2,10,0,0,0,2
+Remote,log_rms,4+0,omit CETI23-213,332,35,297,0,0,0,35
+Remote,log_rms,4+0,CETI23-222,70,9,61,0,0,0,9
+Remote,log_rms,4+0,omit CETI23-222,274,28,246,0,0,0,28
+Remote,log_rms,4+0,CETI23-223,73,9,64,0,0,0,9
+Remote,log_rms,4+0,omit CETI23-223,271,28,243,0,0,0,28
+Remote,log_rms,4+0,CETI23-224,15,0,15,0,0,0,0
+Remote,log_rms,4+0,omit CETI23-224,329,37,292,0,0,0,37
+Remote,log_rms,4+0,CETI23-239,6,0,6,0,0,0,0
+Remote,log_rms,4+0,omit CETI23-239,338,37,301,0,0,0,37
+Remote,log_rms,4+0,all,344,37,307,0,0,0,37
+Remote,log_rms,all,2022-07-09,398,66,332,0,1,0,65
+Remote,log_rms,all,omit 2022-07-09,3304,622,2680,2,19,1,602
+Remote,log_rms,all,2023-03-01,74,13,61,0,0,0,13
+Remote,log_rms,all,omit 2023-03-01,3628,675,2951,2,20,1,654
+Remote,log_rms,all,2023-03-02,27,7,20,0,0,0,7
+Remote,log_rms,all,omit 2023-03-02,3675,681,2992,2,20,1,660
+Remote,log_rms,all,2023-03-03,45,12,33,0,0,0,12
+Remote,log_rms,all,omit 2023-03-03,3657,676,2979,2,20,1,655
+Remote,log_rms,all,2023-03-04,132,20,112,0,0,0,20
+Remote,log_rms,all,omit 2023-03-04,3570,668,2900,2,20,1,647
+Remote,log_rms,all,2023-03-07,82,20,62,0,1,0,19
+Remote,log_rms,all,omit 2023-03-07,3620,668,2950,2,19,1,648
+Remote,log_rms,all,2023-03-10,71,17,54,0,0,0,17
+Remote,log_rms,all,omit 2023-03-10,3631,671,2958,2,20,1,650
+Remote,log_rms,all,2023-03-13,219,54,165,0,0,0,54
+Remote,log_rms,all,omit 2023-03-13,3483,634,2847,2,20,1,613
+Remote,log_rms,all,2023-03-15,46,14,32,0,0,0,14
+Remote,log_rms,all,omit 2023-03-15,3656,674,2980,2,20,1,653
+Remote,log_rms,all,CETI23-037,150,33,117,0,1,0,32
+Remote,log_rms,all,omit CETI23-037,3552,655,2895,2,19,1,635
+Remote,log_rms,all,CETI23-038,180,27,153,0,0,0,27
+Remote,log_rms,all,omit CETI23-038,3522,661,2859,2,20,1,640
+Remote,log_rms,all,CETI23-093,87,23,63,1,0,0,23
+Remote,log_rms,all,omit CETI23-093,3615,665,2949,1,20,1,644
+Remote,log_rms,all,CETI23-131,25,8,17,0,0,0,8
+Remote,log_rms,all,omit CETI23-131,3677,680,2995,2,20,1,659
+Remote,log_rms,all,CETI23-163,82,13,69,0,0,0,13
+Remote,log_rms,all,omit CETI23-163,3620,675,2943,2,20,1,654
+Remote,log_rms,all,CETI23-164,66,7,59,0,0,0,7
+Remote,log_rms,all,omit CETI23-164,3636,681,2953,2,20,1,660
+Remote,log_rms,all,CETI23-181,22,4,18,0,0,0,4
+Remote,log_rms,all,omit CETI23-181,3680,684,2994,2,20,1,663
+Remote,log_rms,all,CETI23-190,110,16,94,0,0,0,16
+Remote,log_rms,all,omit CETI23-190,3592,672,2918,2,20,1,651
+Remote,log_rms,all,CETI23-203,506,84,422,0,8,0,76
+Remote,log_rms,all,omit CETI23-203,3196,604,2590,2,12,1,591
+Remote,log_rms,all,CETI23-213,97,29,68,0,0,0,29
+Remote,log_rms,all,omit CETI23-213,3605,659,2944,2,20,1,638
+Remote,log_rms,all,CETI23-222,405,66,339,0,4,0,62
+Remote,log_rms,all,omit CETI23-222,3297,622,2673,2,16,1,605
+Remote,log_rms,all,CETI23-223,602,113,488,1,3,1,109
+Remote,log_rms,all,omit CETI23-223,3100,575,2524,1,17,0,558
+Remote,log_rms,all,CETI23-224,155,22,133,0,1,0,21
+Remote,log_rms,all,omit CETI23-224,3547,666,2879,2,19,1,646
+Remote,log_rms,all,CETI23-239,121,20,101,0,1,0,19
+Remote,log_rms,all,omit CETI23-239,3581,668,2911,2,19,1,648
+Remote,log_rms,all,all,3702,688,3012,2,20,1,667
+Remote,log_rms,clean,2022-07-09,57,6,51,0,1,0,5
+Remote,log_rms,clean,omit 2022-07-09,410,59,351,0,19,1,39
+Remote,log_rms,clean,2023-03-01,2,1,1,0,0,0,1
+Remote,log_rms,clean,omit 2023-03-01,465,64,401,0,20,1,43
+Remote,log_rms,clean,2023-03-02,2,1,1,0,0,0,1
+Remote,log_rms,clean,omit 2023-03-02,465,64,401,0,20,1,43
+Remote,log_rms,clean,2023-03-03,1,0,1,0,0,0,0
+Remote,log_rms,clean,omit 2023-03-03,466,65,401,0,20,1,44
+Remote,log_rms,clean,2023-03-04,10,1,9,0,0,0,1
+Remote,log_rms,clean,omit 2023-03-04,457,64,393,0,20,1,43
+Remote,log_rms,clean,2023-03-07,6,1,5,0,1,0,0
+Remote,log_rms,clean,omit 2023-03-07,461,64,397,0,19,1,44
+Remote,log_rms,clean,2023-03-10,8,2,6,0,0,0,2
+Remote,log_rms,clean,omit 2023-03-10,459,63,396,0,20,1,42
+Remote,log_rms,clean,2023-03-13,19,3,16,0,0,0,3
+Remote,log_rms,clean,omit 2023-03-13,448,62,386,0,20,1,41
+Remote,log_rms,clean,2023-03-15,8,0,8,0,0,0,0
+Remote,log_rms,clean,omit 2023-03-15,459,65,394,0,20,1,44
+Remote,log_rms,clean,CETI23-037,13,2,11,0,1,0,1
+Remote,log_rms,clean,omit CETI23-037,454,63,391,0,19,1,43
+Remote,log_rms,clean,CETI23-038,20,1,19,0,0,0,1
+Remote,log_rms,clean,omit CETI23-038,447,64,383,0,20,1,43
+Remote,log_rms,clean,CETI23-093,4,1,3,0,0,0,1
+Remote,log_rms,clean,omit CETI23-093,463,64,399,0,20,1,43
+Remote,log_rms,clean,CETI23-131,3,0,3,0,0,0,0
+Remote,log_rms,clean,omit CETI23-131,464,65,399,0,20,1,44
+Remote,log_rms,clean,CETI23-163,9,2,7,0,0,0,2
+Remote,log_rms,clean,omit CETI23-163,458,63,395,0,20,1,42
+Remote,log_rms,clean,CETI23-164,4,0,4,0,0,0,0
+Remote,log_rms,clean,omit CETI23-164,463,65,398,0,20,1,44
+Remote,log_rms,clean,CETI23-181,4,0,4,0,0,0,0
+Remote,log_rms,clean,omit CETI23-181,463,65,398,0,20,1,44
+Remote,log_rms,clean,CETI23-190,4,2,2,0,0,0,2
+Remote,log_rms,clean,omit CETI23-190,463,63,400,0,20,1,42
+Remote,log_rms,clean,CETI23-203,66,11,55,0,8,0,3
+Remote,log_rms,clean,omit CETI23-203,401,54,347,0,12,1,41
+Remote,log_rms,clean,CETI23-213,12,2,10,0,0,0,2
+Remote,log_rms,clean,omit CETI23-213,455,63,392,0,20,1,42
+Remote,log_rms,clean,CETI23-222,90,14,76,0,4,0,10
+Remote,log_rms,clean,omit CETI23-222,377,51,326,0,16,1,34
+Remote,log_rms,clean,CETI23-223,91,13,78,0,3,1,9
+Remote,log_rms,clean,omit CETI23-223,376,52,324,0,17,0,35
+Remote,log_rms,clean,CETI23-224,20,1,19,0,1,0,0
+Remote,log_rms,clean,omit CETI23-224,447,64,383,0,19,1,44
+Remote,log_rms,clean,CETI23-239,14,1,13,0,1,0,0
+Remote,log_rms,clean,omit CETI23-239,453,64,389,0,19,1,44
+Remote,log_rms,clean,all,467,65,402,0,20,1,44
+Remote,log_rms,incomplete,2022-07-09,341,60,281,0,0,0,60
+Remote,log_rms,incomplete,omit 2022-07-09,2894,563,2329,2,0,0,563
+Remote,log_rms,incomplete,2023-03-01,72,12,60,0,0,0,12
+Remote,log_rms,incomplete,omit 2023-03-01,3163,611,2550,2,0,0,611
+Remote,log_rms,incomplete,2023-03-02,25,6,19,0,0,0,6
+Remote,log_rms,incomplete,omit 2023-03-02,3210,617,2591,2,0,0,617
+Remote,log_rms,incomplete,2023-03-03,44,12,32,0,0,0,12
+Remote,log_rms,incomplete,omit 2023-03-03,3191,611,2578,2,0,0,611
+Remote,log_rms,incomplete,2023-03-04,122,19,103,0,0,0,19
+Remote,log_rms,incomplete,omit 2023-03-04,3113,604,2507,2,0,0,604
+Remote,log_rms,incomplete,2023-03-07,76,19,57,0,0,0,19
+Remote,log_rms,incomplete,omit 2023-03-07,3159,604,2553,2,0,0,604
+Remote,log_rms,incomplete,2023-03-10,63,15,48,0,0,0,15
+Remote,log_rms,incomplete,omit 2023-03-10,3172,608,2562,2,0,0,608
+Remote,log_rms,incomplete,2023-03-13,200,51,149,0,0,0,51
+Remote,log_rms,incomplete,omit 2023-03-13,3035,572,2461,2,0,0,572
+Remote,log_rms,incomplete,2023-03-15,38,14,24,0,0,0,14
+Remote,log_rms,incomplete,omit 2023-03-15,3197,609,2586,2,0,0,609
+Remote,log_rms,incomplete,CETI23-037,137,31,106,0,0,0,31
+Remote,log_rms,incomplete,omit CETI23-037,3098,592,2504,2,0,0,592
+Remote,log_rms,incomplete,CETI23-038,160,26,134,0,0,0,26
+Remote,log_rms,incomplete,omit CETI23-038,3075,597,2476,2,0,0,597
+Remote,log_rms,incomplete,CETI23-093,83,22,60,1,0,0,22
+Remote,log_rms,incomplete,omit CETI23-093,3152,601,2550,1,0,0,601
+Remote,log_rms,incomplete,CETI23-131,22,8,14,0,0,0,8
+Remote,log_rms,incomplete,omit CETI23-131,3213,615,2596,2,0,0,615
+Remote,log_rms,incomplete,CETI23-163,73,11,62,0,0,0,11
+Remote,log_rms,incomplete,omit CETI23-163,3162,612,2548,2,0,0,612
+Remote,log_rms,incomplete,CETI23-164,62,7,55,0,0,0,7
+Remote,log_rms,incomplete,omit CETI23-164,3173,616,2555,2,0,0,616
+Remote,log_rms,incomplete,CETI23-181,18,4,14,0,0,0,4
+Remote,log_rms,incomplete,omit CETI23-181,3217,619,2596,2,0,0,619
+Remote,log_rms,incomplete,CETI23-190,106,14,92,0,0,0,14
+Remote,log_rms,incomplete,omit CETI23-190,3129,609,2518,2,0,0,609
+Remote,log_rms,incomplete,CETI23-203,440,73,367,0,0,0,73
+Remote,log_rms,incomplete,omit CETI23-203,2795,550,2243,2,0,0,550
+Remote,log_rms,incomplete,CETI23-213,85,27,58,0,0,0,27
+Remote,log_rms,incomplete,omit CETI23-213,3150,596,2552,2,0,0,596
+Remote,log_rms,incomplete,CETI23-222,315,52,263,0,0,0,52
+Remote,log_rms,incomplete,omit CETI23-222,2920,571,2347,2,0,0,571
+Remote,log_rms,incomplete,CETI23-223,511,100,410,1,0,0,100
+Remote,log_rms,incomplete,omit CETI23-223,2724,523,2200,1,0,0,523
+Remote,log_rms,incomplete,CETI23-224,135,21,114,0,0,0,21
+Remote,log_rms,incomplete,omit CETI23-224,3100,602,2496,2,0,0,602
+Remote,log_rms,incomplete,CETI23-239,107,19,88,0,0,0,19
+Remote,log_rms,incomplete,omit CETI23-239,3128,604,2522,2,0,0,604
+Remote,log_rms,incomplete,all,3235,623,2610,2,0,0,623
+Remote,log_rms,other,2022-07-09,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2022-07-09,3,0,3,0,0,0,0
+Remote,log_rms,other,2023-03-01,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2023-03-01,3,0,3,0,0,0,0
+Remote,log_rms,other,2023-03-02,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2023-03-02,3,0,3,0,0,0,0
+Remote,log_rms,other,2023-03-03,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2023-03-03,3,0,3,0,0,0,0
+Remote,log_rms,other,2023-03-04,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2023-03-04,3,0,3,0,0,0,0
+Remote,log_rms,other,2023-03-07,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2023-03-07,3,0,3,0,0,0,0
+Remote,log_rms,other,2023-03-10,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2023-03-10,3,0,3,0,0,0,0
+Remote,log_rms,other,2023-03-13,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2023-03-13,3,0,3,0,0,0,0
+Remote,log_rms,other,2023-03-15,0,0,0,0,0,0,0
+Remote,log_rms,other,omit 2023-03-15,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-037,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-037,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-038,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-038,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-093,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-093,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-131,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-131,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-163,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-163,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-164,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-164,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-181,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-181,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-190,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-190,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-203,1,0,1,0,0,0,0
+Remote,log_rms,other,omit CETI23-203,2,0,2,0,0,0,0
+Remote,log_rms,other,CETI23-213,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-213,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-222,2,0,2,0,0,0,0
+Remote,log_rms,other,omit CETI23-222,1,0,1,0,0,0,0
+Remote,log_rms,other,CETI23-223,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-223,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-224,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-224,3,0,3,0,0,0,0
+Remote,log_rms,other,CETI23-239,0,0,0,0,0,0,0
+Remote,log_rms,other,omit CETI23-239,3,0,3,0,0,0,0
+Remote,log_rms,other,all,3,0,3,0,0,0,0
+S04,lag,2+2,2018-05-20,11,5,6,0,5,0,0
+S04,lag,2+2,omit 2018-05-20,4,3,1,0,3,0,0
+S04,lag,2+2,2018-05-23,4,3,1,0,3,0,0
+S04,lag,2+2,omit 2018-05-23,11,5,6,0,5,0,0
+S04,lag,2+2,all,15,8,7,0,8,0,0
+S04,lag,3+1,2018-05-20,43,2,41,0,0,0,2
+S04,lag,3+1,omit 2018-05-20,9,0,9,0,0,0,0
+S04,lag,3+1,2018-05-23,9,0,9,0,0,0,0
+S04,lag,3+1,omit 2018-05-23,43,2,41,0,0,0,2
+S04,lag,3+1,all,52,2,50,0,0,0,2
+S04,lag,4+0,2018-05-20,246,35,211,0,0,0,35
+S04,lag,4+0,omit 2018-05-20,70,9,61,0,0,0,9
+S04,lag,4+0,2018-05-23,70,9,61,0,0,0,9
+S04,lag,4+0,omit 2018-05-23,246,35,211,0,0,0,35
+S04,lag,4+0,all,316,44,272,0,0,0,44
+S04,lag,all,2018-05-20,2633,482,2151,0,5,0,477
+S04,lag,all,omit 2018-05-20,1079,220,859,0,3,0,217
+S04,lag,all,2018-05-23,1079,220,859,0,3,0,217
+S04,lag,all,omit 2018-05-23,2633,482,2151,0,5,0,477
+S04,lag,all,all,3712,702,3010,0,8,0,694
+S04,lag,clean,2018-05-20,300,42,258,0,5,0,37
+S04,lag,clean,omit 2018-05-20,83,12,71,0,3,0,9
+S04,lag,clean,2018-05-23,83,12,71,0,3,0,9
+S04,lag,clean,omit 2018-05-23,300,42,258,0,5,0,37
+S04,lag,clean,all,383,54,329,0,8,0,46
+S04,lag,incomplete,2018-05-20,2333,440,1893,0,0,0,440
+S04,lag,incomplete,omit 2018-05-20,996,208,788,0,0,0,208
+S04,lag,incomplete,2018-05-23,996,208,788,0,0,0,208
+S04,lag,incomplete,omit 2018-05-23,2333,440,1893,0,0,0,440
+S04,lag,incomplete,all,3329,648,2681,0,0,0,648
+S04,log_rms,2+2,2018-05-20,11,9,2,0,9,0,0
+S04,log_rms,2+2,omit 2018-05-20,4,4,0,0,4,0,0
+S04,log_rms,2+2,2018-05-23,4,4,0,0,4,0,0
+S04,log_rms,2+2,omit 2018-05-23,11,9,2,0,9,0,0
+S04,log_rms,2+2,all,15,13,2,0,13,0,0
+S04,log_rms,3+1,2018-05-20,43,1,42,0,0,0,1
+S04,log_rms,3+1,omit 2018-05-20,9,0,9,0,0,0,0
+S04,log_rms,3+1,2018-05-23,9,0,9,0,0,0,0
+S04,log_rms,3+1,omit 2018-05-23,43,1,42,0,0,0,1
+S04,log_rms,3+1,all,52,1,51,0,0,0,1
+S04,log_rms,4+0,2018-05-20,246,21,225,0,0,0,21
+S04,log_rms,4+0,omit 2018-05-20,70,4,66,0,0,0,4
+S04,log_rms,4+0,2018-05-23,70,4,66,0,0,0,4
+S04,log_rms,4+0,omit 2018-05-23,246,21,225,0,0,0,21
+S04,log_rms,4+0,all,316,25,291,0,0,0,25
+S04,log_rms,all,2018-05-20,2633,412,2221,0,9,0,403
+S04,log_rms,all,omit 2018-05-20,1079,169,910,0,4,0,165
+S04,log_rms,all,2018-05-23,1079,169,910,0,4,0,165
+S04,log_rms,all,omit 2018-05-23,2633,412,2221,0,9,0,403
+S04,log_rms,all,all,3712,581,3131,0,13,0,568
+S04,log_rms,clean,2018-05-20,300,31,269,0,9,0,22
+S04,log_rms,clean,omit 2018-05-20,83,8,75,0,4,0,4
+S04,log_rms,clean,2018-05-23,83,8,75,0,4,0,4
+S04,log_rms,clean,omit 2018-05-23,300,31,269,0,9,0,22
+S04,log_rms,clean,all,383,39,344,0,13,0,26
+S04,log_rms,incomplete,2018-05-20,2333,381,1952,0,0,0,381
+S04,log_rms,incomplete,omit 2018-05-20,996,161,835,0,0,0,161
+S04,log_rms,incomplete,2018-05-23,996,161,835,0,0,0,161
+S04,log_rms,incomplete,omit 2018-05-23,2333,381,1952,0,0,0,381
+S04,log_rms,incomplete,all,3329,542,2787,0,0,0,542

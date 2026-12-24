@@ -1,0 +1,4 @@
+tracks 2162
+near 5-15 km, 4-19 s: observed 4366, due 4526.8, ratio 0.964
+far 45-90 km, 4-19 s: observed 9015, due 9439.7, ratio 0.955
+slow with slow, 10-45 km, 10-30 s (after the score): observed 11643, due 17883.6, ratio 0.651

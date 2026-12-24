@@ -1,0 +1,24 @@
+development: cases 163, B next 79
+date n B_next change change&B
+106a 7 3 5 2
+114b 5 3 0 0
+119a 6 2 0 0
+061b 93 45 10 5
+078a 17 9 3 0
+085a 24 11 1 1
+090a 11 6 0 0
+pooled: B next after a change 8/19, after a repeat 71/144
+mean within-date difference -0.040 on 4 dates, two-sided permutation p 0.865
+
+later: cases 37, B next 25
+date n B_next change change&B
+091a 11 11 1 1
+097a 7 4 1 0
+100b 8 5 1 1
+103a 4 1 1 1
+115b 3 3 0 0
+133a 1 0 0 0
+134a 3 1 2 1
+pooled: B next after a change 4/6, after a repeat 21/31
+mean within-date difference +0.252 on 5 dates, two-sided permutation p 0.312
+

@@ -1,0 +1,8 @@
+T-129 by file: 663 starts, expected 374.87, ratio 1.7686
+T-129 by conversation: 663 starts, expected 399.46, ratio 1.6597
+T-1752, nobody cut: 245 voices, 3164 pairs
+T-1752, other whales cut: 289 voices, 1897 pairs
+T-1752, wearer cut: 258 voices, 2768 pairs
+T-1752, all cut: 302 voices, 1590 pairs
+T-765 idle time by file: 1474 choices on 14 dates, idle 0.6335, recent 0.3139
+T-765 idle time by conversation: 1479 choices on 14 dates, idle 0.6328, recent 0.3141

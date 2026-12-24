@@ -1,0 +1,9 @@
+development
+as planned                                   +0.149 (+0.023 to +0.326)  560 pairs, 30 station-days
+same recording, days with both               +0.106 (-0.001 to +0.244)  26 station-days
+other recordings of the hour                 +0.096 (+0.014 to +0.209)  26 station-days
+difference                                   +0.010 (-0.059 to +0.072)  26 station-days
+without ble20191003                          +0.153 (+0.016 to +0.349)  493 pairs, 29 station-days
+without ble20191004                          +0.173 (+0.041 to +0.362)  476 pairs, 29 station-days
+without ble20181218                          +0.144 (+0.009 to +0.333)  492 pairs, 29 station-days
+flat range                                   +0.168 (+0.042 to +0.315)  560 pairs, 29 station-days

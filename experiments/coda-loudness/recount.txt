@@ -1,0 +1,6 @@
+after the coda | codas [34, 13, 35, 50] listeners [104, 24, 78, 169]
+   signed: +0.27 dB, p 0.364
+   size: +0.14 dB, p 0.374
+before the coda | codas [37, 12, 32, 57] listeners [100, 22, 77, 185]
+   signed: +0.07 dB, p 0.818
+   size: +0.03 dB, p 0.883

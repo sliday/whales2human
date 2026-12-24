@@ -1,0 +1,12 @@
+dives of named adults, one a cluster: 3938 on 373 days
+joint dives, everybody: 874 on 249 days
+  without Knife: 809 on 243 days
+  and without February and March 2015, main set: 690 on 219 days | 222 pairs
+  of these not read by T-2023: 327 on 153 days | T-2023 read 502
+  gaps under 3, 3 to 4, 5 to 9, 10 to 59, 60 to 300 s: [113, 127, 206, 183, 61]
+same two whales again the same day: 137 on 65 days
+  within 90 minutes, the test: 83 on 46 days | 38 pairs | 40 whales
+  minutes between: [(10, 1), (20, 14), (30, 2), (40, 6), (50, 35), (60, 18), (70, 3), (80, 4)]
+  most on one day: [('2010-02-05', 19), ('2005-01-24', 5), ('2005-01-23', 4), ('2006-02-09', 3)]
+  by year: [(2005, 16), (2006, 3), (2007, 2), (2008, 11), (2009, 1), (2010, 31), (2011, 6), (2012, 1), (2014, 2), (2015, 2), (2016, 8)]
+  also seen on another day: 75 | both gaps 5 s or more: 47 on 20 days

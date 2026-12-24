@@ -1,0 +1,7 @@
+pairs 6, days 4, hunts 42: pm10_222a/b 5, pm10_228a/b 13, sw03_253a/b 7, sw03_253a/c 5, sw03_253b/c 5, sw14_114a/b 7
+  shared part 0: reads +0.02, found in 4%
+  shared part 0.2: reads +0.16, found in 14%
+  shared part 0.3: reads +0.25, found in 32%
+  shared part 0.4: reads +0.36, found in 66%
+  shared part 0.5: reads +0.48, found in 94%
+  shared part 0.6: reads +0.60, found in 100%

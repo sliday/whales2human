@@ -1,0 +1,4 @@
+1 in company                     +1.20 dB (-0.77 to +3.18)  p 0.2424  one-sided for louder 0.1257  sw061b +0.2 (n 70), sw140a +1.0 (n 9), sw140b +0.3 (n 105), sw143a +3.5 (n 42)
+1 after only, overlaps dropped   +1.20 dB (-0.83 to +3.22)  p 0.2529  one-sided for louder 0.1327  sw061b -0.4 (n 18), sw140a +0.5 (n 5), sw140b +0.1 (n 44), sw143a +3.8 (n 19)
+2 last before 10 s               +0.73 dB (-0.88 to +2.33)  p 0.3686  one-sided for louder 0.1846  sw061b +0.6 (n 8), sw140a +0.1 (n 5), sw140b +1.8 (n 11), sw143a -0.7 (n 10)
+3 matching the call before      rank link +0.005 (turned +0.001, 95% -0.151 to +0.156)  p 0.9598  steps 198

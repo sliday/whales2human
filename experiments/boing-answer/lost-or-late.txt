@@ -1,0 +1,7 @@
+neither has heard the other, 10 to 45 km, observed / due: slow-slow 29127 / 34868 = 0.84; slow-fast 13349 / 14781 = 0.90; fast-slow 14909 / 15967 = 0.93; fast-fast 15828 / 15907 = 1.00
+REAL, 10 to 30 s after a heard call: calls due 14780; gap 1.05 to 1.5 usual 0.294, elsewhere 0.252 (difference +0.034 to +0.048); gap 1.6 to 2.4 usual 0.073, elsewhere 0.073 (difference -0.005 to +0.005)
+REAL, neither has heard the other: calls due 28594; gap 1.05 to 1.5 usual 0.255, elsewhere 0.254 (difference -0.003 to +0.007); gap 1.6 to 2.4 usual 0.076, elsewhere 0.074 (difference -0.000 to +0.006)
+made up, 35% lost, heard zone: calls due 14693; gap 1.05 to 1.5 usual 0.235, elsewhere 0.227 (difference +0.001 to +0.016); gap 1.6 to 2.4 usual 0.117, elsewhere 0.095 (difference +0.017 to +0.028)
+made up, 35% late, heard zone: calls due 15595; gap 1.05 to 1.5 usual 0.291, elsewhere 0.259 (difference +0.024 to +0.039); gap 1.6 to 2.4 usual 0.072, elsewhere 0.075 (difference -0.007 to +0.002)
+made up, 25% lost, unheard zone: calls due 28451; gap 1.05 to 1.5 usual 0.217, elsewhere 0.223 (difference -0.011 to -0.002); gap 1.6 to 2.4 usual 0.132, elsewhere 0.100 (difference +0.028 to +0.035)
+made up, 25% late, unheard zone: calls due 30436; gap 1.05 to 1.5 usual 0.291, elsewhere 0.259 (difference +0.027 to +0.037); gap 1.6 to 2.4 usual 0.072, elsewhere 0.074 (difference -0.005 to +0.001)

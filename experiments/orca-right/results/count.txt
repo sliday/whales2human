@@ -1,0 +1,1 @@
+130 dives of 11 whales; with 10 windows or more on a side below 30 m: A113 83, D21 420, D26 47, I107 1795, I129 17, I145 604, L87 219

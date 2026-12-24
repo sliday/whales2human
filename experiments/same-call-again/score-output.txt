@@ -1,0 +1,21 @@
+raw repeats: nobody 459/568, somebody 492/615
+effect +0.0086 (chance median -0.0085, half width 0.0388) p 0.3958
+neighbour before +0.0033, neighbour after -0.0164
+beyond neighbours +0.0152 (chance median -0.0051) p 0.4328
+without 2 March -0.0118
+VERDICT: no
+2014-04-16 nobody 25/45 somebody 19/30 effect without this date +0.0278
+2014-04-24 nobody 8/10 somebody 11/13 effect without this date +0.0107
+2014-04-29 nobody 25/25 somebody 8/9 effect without this date +0.0110
+2015-03-02 nobody 109/139 somebody 182/240 effect without this date -0.0118
+2015-03-19 nobody 25/45 somebody 36/44 effect without this date +0.0200
+2015-03-26 nobody 75/86 somebody 81/99 effect without this date -0.0022
+2015-03-31 nobody 86/94 somebody 50/55 effect without this date +0.0084
+2015-04-01 nobody 34/36 somebody 37/41 effect without this date +0.0084
+2015-04-07 nobody 2/5 somebody 6/8 effect without this date +0.0158
+2015-04-10 nobody 30/33 somebody 35/41 effect without this date -0.0046
+2016-04-12 nobody 16/21 somebody 11/18 effect without this date +0.0031
+2016-04-24 nobody 1/1 somebody 5/5 effect without this date +0.0088
+2016-05-12 nobody 18/21 somebody 4/4 effect without this date +0.0089
+2016-05-13 nobody 5/7 somebody 7/8 effect without this date +0.0101
+date jackknife standard error 0.0347

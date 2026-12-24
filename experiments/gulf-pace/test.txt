@@ -1,0 +1,14 @@
+A  the pace of two whales heard at once: +0.65 (+0.43 to +0.92), 59 pairs, 47 whales, 5 days
+   without the heaviest day: +0.60 (+0.36 to +0.93), 40 pairs, 35 whales, 4 days   TOO FEW DAYS
+B  their changes from five minutes to the next: +0.19 (-0.61 to +0.82), 9 steps, 10 whales, 3 days, has to stay below +0.20   TOO FEW DAYS
+C  the others beside the whale's own past, 15 minutes ahead: -0.02 (-1.39 to +1.50), 9 moments, 5 whales, 3 days, -79.8% of the squared error   TOO FEW DAYS
+without a vote
+  0.02 to 0.5 h apart: +0.58 (+0.37 to +0.81), 115 pairs, 57 whales, 8 days
+  0.5 to 1.5 h apart: +0.81 (+0.66 to +0.90), 48 pairs, 44 whales, 8 days
+  1.5 to 3.5 h apart: +0.18 (-0.07 to +0.59), 54 pairs, 54 whales, 9 days
+  3.5 to 12 h apart: +0.30 (-0.27 to +0.71), 45 pairs, 54 whales, 11 days
+  20 to 28 h apart: -0.14 (-0.61 to +0.46), 22 pairs, 26 whales, 9 days
+  three days apart or more: -0.07 (-0.18 to +0.06), 4531 pairs, 137 whales, 43 days
+  the others, 5 minutes ahead: +0.02 (-0.16 to +0.41), 27 moments, 13 whales, 5 days, -7.2% of the squared error
+  the others, 10 minutes ahead: +0.12 (-0.17 to +0.55), 19 moments, 10 whales, 3 days, -12.2% of the squared error
+  the others, 20 minutes ahead: +0.01 (+0.01 to +0.93), 4 moments, 3 whales, 3 days, -97.4% of the squared error

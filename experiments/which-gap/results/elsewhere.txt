@@ -1,0 +1,38 @@
+both first gaps under 50 ms
+  Dominica EC1        5 of  765 four-click calls, 4 days; median gaps 35 43 68 ms  [too few]
+  Dominica EC2        1 of   53 four-click calls, 1 days; median gaps 39 40 288 ms  [too few]
+  Greece            884 of 1315 four-click calls, 36 days; median gaps 28 30 201 ms; pause 103 to 246 ms in 79% (mean of 32 days), 705 of 884 calls
+      third gap, tenths: 31 98 145 175 191 201 208 215 225 244 616; types 49 531, 47 342, 44 10, 43 1
+  Pacific FP          0 of  629 four-click calls, 0 days  [too few]
+  Pacific PALI        0 of  680 four-click calls, 0 days  [too few]
+  Pacific PO          0 of  234 four-click calls, 0 days  [too few]
+  Pacific REG         0 of  168 four-click calls, 0 days  [too few]
+  Pacific RI         62 of  522 four-click calls, 8 days; median gaps 29 33 194 ms; pause 103 to 246 ms in 77% (mean of 7 days), 48 of 62 calls
+      third gap, tenths: 22 100 142 159 180 193 200 212 222 241 307; types 47 37, 45 17, 42 5, 414 2
+  Pacific SH         17 of  864 four-click calls, 2 days; median gaps 38 36 243 ms; pause 103 to 246 ms in 67% (mean of 1 days), 11 of 17 calls  [too few]
+  Pacific SI          0 of  277 four-click calls, 0 days  [too few]
+  Pacific no name     9 of   70 four-click calls, 1 days; median gaps 25 30 215 ms; pause 103 to 246 ms in 89% (mean of 1 days), 8 of 9 calls  [too few]
+  clans outside the Mediterranean with 50% or more: 1
+both first gaps under 40 ms, no vote
+  Greece            810 of 1315 four-click calls, 35 days; median gaps 27 30 201 ms; pause 103 to 246 ms in 80% (mean of 32 days), 661 of 810 calls
+  Pacific RI         48 of  522 four-click calls, 8 days; median gaps 28 31 193 ms; pause 103 to 246 ms in 75% (mean of 7 days), 37 of 48 calls
+  clans outside the Mediterranean with 50% or more: 1
+both first gaps under 60 ms, no vote
+  Greece            930 of 1315 four-click calls, 37 days; median gaps 28 30 200 ms; pause 103 to 246 ms in 79% (mean of 32 days), 736 of 930 calls
+  Pacific RI         74 of  522 four-click calls, 8 days; median gaps 29 34 194 ms; pause 103 to 246 ms in 76% (mean of 7 days), 55 of 74 calls
+  clans outside the Mediterranean with 50% or more: 1
+
+Afterwards, no vote: calls that open with two gaps under 50 ms, by number of clicks, median gaps in ms
+  4 clicks Greece 884 of 1315 calls, 36 days: 28 30 201
+  4 clicks RI      62 of 522 calls,  8 days: 29 33 194
+  5 clicks Greece  51 of 435 calls, 22 days: 32 40 76 151
+  5 clicks RI      74 of 287 calls,  9 days: 28 30 38 198
+  6 clicks Greece  57 of 233 calls, 25 days: 29 38 84 161 219
+  6 clicks RI      88 of 241 calls, 12 days: 33 40 54 81 166
+  7 clicks Greece  71 of 193 calls, 23 days: 30 39 92 146 194 234
+  7 clicks RI     100 of 187 calls, 11 days: 33 38 53 72 97 186
+  8 clicks Greece  59 of 144 calls, 21 days: 31 37 81 138 175 197 222
+  8 clicks RI      70 of 139 calls, 10 days: 33 36 42 54 71 92 171
+  RI days in the table: ECU 1991 1, GAL 1985 1, GAL 1987 1, GAL 1995 2, GAL 2013 1, JPN_Ku 2007 6, JPN_Ku 2008 3, NRU 2001 2, SOC 1999 1, TON 2003 1
+  RI calls that open so: ECU 1991 longer 13, GAL 1985 longer 8, GAL 1995 longer 2, JPN_Ku 2007 4 clicks 36, JPN_Ku 2007 longer 250, JPN_Ku 2008 4 clicks 26, JPN_Ku 2008 longer 53, NRU 2001 longer 2, SOC 1999 longer 4
+  RI calls of four clicks by place, close opening of all: ECU 0 of 19, GAL 0 of 142, JPN_Ku 62 of 249, NRU 0 of 46, SOC 0 of 13, TON 0 of 53

@@ -1,0 +1,108 @@
+files verified 54 | sheet marks measured opportunities scored disjoint saturated
+sw140b_Coda_11 34 34 12 12 7 8
+sw140b_Coda_12 28 28 16 16 6 11
+sw140b_Coda_13 20 20 9 9 5 3
+sw140b_Coda_14 10 10 0 0 0 0
+sw140b_Coda_25 79 79 45 45 21 27
+sw143a_Coda_1 8 8 0 0 0 0
+sw143a_Coda_2 18 18 4 4 2 4
+sw143a_Coda_3 25 25 11 11 4 11
+sw143a_Coda_4 6 6 3 3 1 3
+sw143a_Coda_5 15 15 6 6 2 6
+sw143a_Coda_6 9 9 0 0 0 0
+sw143a_Coda_7 54 54 31 31 14 30
+sw143a_Coda_9 5 5 0 0 0 0
+sw140a_Coda_2 32 32 14 14 7 14
+sw140a_Coda_3 16 16 9 9 3 9
+sw140a_Coda_15 17 17 4 4 2 3
+sw140a_Coda_16 23 23 10 10 5 8
+view n correct (ties half) | rates: timing level raw raw+timing sheet sheet+timing | overrides
+sw140b:11 12 9 11 5.0 8 5.5 9 | 0.75000 0.91667 0.41667 0.66667 0.45833 0.75000 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 0 0 0 0
+sw140b:12 16 16 16 13 15 11 15 | 1.00000 1.00000 0.81250 0.93750 0.68750 0.93750 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 1 0 1 0
+sw140b:13 9 7 7 5.5 7 5 6 | 0.77778 0.77778 0.61111 0.77778 0.55556 0.66667 | changes/win/loss/was-tie 0 0 0 0 changes/win/loss/was-tie 1 0 1 0
+sw140b:14 0 NA
+sw140b:25 45 31 38.5 30.0 32 25 29 | 0.68889 0.85556 0.66667 0.71111 0.55556 0.64444 | changes/win/loss/was-tie 5 3 2 0 changes/win/loss/was-tie 2 0 2 0
+sw143a:1 0 NA
+sw143a:2 4 4 4 3.0 4 3 4 | 1.00000 1.00000 0.75000 1.00000 0.75000 1.00000 | changes/win/loss/was-tie 0 0 0 0 changes/win/loss/was-tie 0 0 0 0
+sw143a:3 11 8 9.0 5.5 8 4.5 7 | 0.72727 0.81818 0.50000 0.72727 0.40909 0.63636 | changes/win/loss/was-tie 0 0 0 0 changes/win/loss/was-tie 1 0 1 0
+sw143a:4 3 2 2 1 1 2 2 | 0.66667 0.66667 0.33333 0.33333 0.66667 0.66667 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 0 0 0 0
+sw143a:5 6 3 6 4 4 2.5 2 | 0.50000 1.00000 0.66667 0.66667 0.41667 0.33333 | changes/win/loss/was-tie 1 1 0 0 changes/win/loss/was-tie 1 0 1 0
+sw143a:6 0 NA
+sw143a:7 31 29 29 24 28 19 27 | 0.93548 0.93548 0.77419 0.90323 0.61290 0.87097 | changes/win/loss/was-tie 3 1 2 0 changes/win/loss/was-tie 2 0 2 0
+sw143a:9 0 NA
+sw140a:2 14 8 13 14 8 10.0 8 | 0.57143 0.92857 1.00000 0.57143 0.71429 0.57143 | changes/win/loss/was-tie 0 0 0 0 changes/win/loss/was-tie 0 0 0 0
+sw140a:3 9 9 8 8 8 6 9 | 1.00000 0.88889 0.88889 0.88889 0.66667 1.00000 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 0 0 0 0
+sw140a:15 4 4 2 2.5 3 1 3 | 1.00000 0.50000 0.62500 0.75000 0.25000 0.75000 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 1 0 1 0
+sw140a:16 10 10 9 9 10 9 10 | 1.00000 0.90000 0.90000 1.00000 0.90000 1.00000 | changes/win/loss/was-tie 0 0 0 0 changes/win/loss/was-tie 0 0 0 0
+all
+sw140b 82 63 72.5 53.5 62 46.5 59 | 0.76829 0.88415 0.65244 0.75610 0.56707 0.71951 | changes/win/loss/was-tie 7 3 4 0 changes/win/loss/was-tie 4 0 4 0
+sw143a 55 46 50.0 37.5 45 31.0 42 | 0.83636 0.90909 0.68182 0.81818 0.56364 0.76364 | changes/win/loss/was-tie 5 2 3 0 changes/win/loss/was-tie 4 0 4 0
+sw140a 37 31 32 33.5 29 26.0 30 | 0.83784 0.86486 0.90541 0.78378 0.70270 0.81081 | changes/win/loss/was-tie 2 0 2 0 changes/win/loss/was-tie 1 0 1 0
+omit25 37 32 34 23.5 30 21.5 30 | 0.86486 0.91892 0.63514 0.81081 0.58108 0.81081 | changes/win/loss/was-tie 2 0 2 0 changes/win/loss/was-tie 2 0 2 0
+pool-sw140b 137 109 122.5 91.0 107 77.5 101 | 0.79562 0.89416 0.66423 0.78102 0.56569 0.73723 | changes/win/loss/was-tie 12 5 7 0 changes/win/loss/was-tie 8 0 8 0
+equal-sw140b 0.80233 0.89662 0.66713 0.78714 0.56535 0.74157
+pool-sw140a 92 77 82.0 71.0 74 57.0 72 | 0.83696 0.89130 0.77174 0.80435 0.61957 0.78261 | changes/win/loss/was-tie 7 2 5 0 changes/win/loss/was-tie 5 0 5 0
+equal-sw140a 0.83710 0.88698 0.79361 0.80098 0.63317 0.78722
+pool-omit25 92 78 84.0 61.0 75 52.5 72 | 0.84783 0.91304 0.66304 0.81522 0.57065 0.78261 | changes/win/loss/was-tie 7 2 5 0 changes/win/loss/was-tie 6 0 6 0
+equal-omit25 0.85061 0.91400 0.65848 0.81450 0.57236 0.78722
+disjoint
+sw140b 39 30 34.5 26.5 31 19.5 28 | 0.76923 0.88462 0.67949 0.79487 0.50000 0.71795 | changes/win/loss/was-tie 3 2 1 0 changes/win/loss/was-tie 2 0 2 0
+sw143a 23 18 21 15.0 20 11.5 16 | 0.78261 0.91304 0.65217 0.86957 0.50000 0.69565 | changes/win/loss/was-tie 2 2 0 0 changes/win/loss/was-tie 2 0 2 0
+sw140a 17 14 14 15 13 11.0 13 | 0.82353 0.82353 0.88235 0.76471 0.64706 0.76471 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 1 0 1 0
+omit25 18 15 16 11.0 15 8.5 14 | 0.83333 0.88889 0.61111 0.83333 0.47222 0.77778 | changes/win/loss/was-tie 0 0 0 0 changes/win/loss/was-tie 1 0 1 0
+pool-sw140b 62 48 55.5 41.5 51 31.0 44 | 0.77419 0.89516 0.66935 0.82258 0.50000 0.70968 | changes/win/loss/was-tie 5 4 1 0 changes/win/loss/was-tie 4 0 4 0
+equal-sw140b 0.77592 0.89883 0.66583 0.83222 0.50000 0.70680
+pool-sw140a 40 32 35 30.0 33 22.5 29 | 0.80000 0.87500 0.75000 0.82500 0.56250 0.72500 | changes/win/loss/was-tie 3 2 1 0 changes/win/loss/was-tie 3 0 3 0
+equal-sw140a 0.80307 0.86829 0.76726 0.81714 0.57353 0.73018
+pool-omit25 41 33 37 26.0 35 20.0 30 | 0.80488 0.90244 0.63415 0.85366 0.48780 0.73171 | changes/win/loss/was-tie 2 2 0 0 changes/win/loss/was-tie 3 0 3 0
+equal-omit25 0.80797 0.90097 0.63164 0.85145 0.48611 0.73671
+unsaturated
+sw140b 33 27 29 21.5 25 18 27 | 0.81818 0.87879 0.65152 0.75758 0.54545 0.81818 | changes/win/loss/was-tie 2 0 2 0 changes/win/loss/was-tie 0 0 0 0
+sw143a 1 1 1 1 1 1 1 | 1.00000 1.00000 1.00000 1.00000 1.00000 1.00000 | changes/win/loss/was-tie 0 0 0 0 changes/win/loss/was-tie 0 0 0 0
+sw140a 3 3 2 2 2 2 2 | 1.00000 0.66667 0.66667 0.66667 0.66667 0.66667 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 1 0 1 0
+omit25 15 12 13 9.0 11 7 12 | 0.80000 0.86667 0.60000 0.73333 0.46667 0.80000 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 0 0 0 0
+pool-sw140b 34 28 30 22.5 26 19 28 | 0.82353 0.88235 0.66176 0.76471 0.55882 0.82353 | changes/win/loss/was-tie 2 0 2 0 changes/win/loss/was-tie 0 0 0 0
+equal-sw140b 0.90909 0.93939 0.82576 0.87879 0.77273 0.90909
+pool-sw140a 4 4 3 3 3 3 3 | 1.00000 0.75000 0.75000 0.75000 0.75000 0.75000 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 1 0 1 0
+equal-sw140a 1.00000 0.83333 0.83333 0.83333 0.83333 0.83333
+pool-omit25 16 13 14 10.0 12 8 13 | 0.81250 0.87500 0.62500 0.75000 0.50000 0.81250 | changes/win/loss/was-tie 1 0 1 0 changes/win/loss/was-tie 0 0 0 0
+equal-omit25 0.90000 0.93333 0.80000 0.86667 0.73333 0.90000
+raw override challenge: fail
+miss/tie sw140b 11 13 14 15 B A B B A A A
+miss/tie sw140b 11 15 16 18 B A B A A A A
+miss/tie sw140b 11 28 27 30 A B B B B = B
+miss/tie sw140b 11 33 32 34 A A A B B B A
+miss/tie sw140b 12 7 6 9 A A A B B B A
+miss/tie sw140b 13 3 4 5 A B B = B A B
+miss/tie sw140b 13 5 6 7 B A B A A A A
+miss/tie sw140b 25 18 19 21 B B B A A A A
+miss/tie sw140b 25 30 31 33 A B B B B A B
+miss/tie sw140b 25 34 36 35 A B = B B B B
+miss/tie sw140b 25 41 40 42 B A B A A A A
+miss/tie sw140b 25 43 45 46 A B A B B B B
+miss/tie sw140b 25 45 46 49 B A A = A A A
+miss/tie sw140b 25 50 51 52 B B A A A A B
+miss/tie sw140b 25 53 54 55 A B A B B B B
+miss/tie sw140b 25 54 55 56 A B A = B A B
+miss/tie sw140b 25 55 56 57 B A B = A B A
+miss/tie sw140b 25 65 66 67 B A A A A A A
+miss/tie sw140b 25 68 69 70 B A B A A A A
+miss/tie sw140b 25 76 77 78 A B A A B A B
+miss/tie sw143a 3 7 8 9 A B A B B B B
+miss/tie sw143a 3 13 15 16 A B A B B = B
+miss/tie sw143a 3 16 17 18 A B B B B B B
+miss/tie sw143a 4 3 5 4 A B B B B A B
+miss/tie sw143a 4 4 7 6 A A A B B A A
+miss/tie sw143a 5 6 7 8 A B A B B B B
+miss/tie sw143a 5 7 8 9 B A B B A B A
+miss/tie sw143a 7 20 19 22 A A B B B B A
+miss/tie sw143a 7 34 35 36 A A A B B B A
+miss/tie sw143a 7 52 53 54 A B A A B A B
+miss/tie sw140a 2 2 3 5 B A B B A A A
+miss/tie sw140a 2 5 4 6 A B B A B B B
+miss/tie sw140a 2 8 7 10 A B A A B A B
+miss/tie sw140a 2 10 9 12 A B A A B B B
+miss/tie sw140a 2 12 11 14 A B A A B A B
+miss/tie sw140a 2 24 25 26 A B A A B A B
+miss/tie sw140a 3 6 7 8 A A A B B A A
+miss/tie sw140a 15 8 10 11 A A B B B B B

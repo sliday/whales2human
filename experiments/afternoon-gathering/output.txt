@@ -1,0 +1,56 @@
+MAIN: clock and time followed                clock x1.13 (0.57 to 2.24) per 9 h, followed x1.11 (0.86 to 1.43) per 3 h | 398 on, 135 days
+VERDICT NO | time followed not shown
+
+share of steps with any photograph: 5 to 9 h 62%, 9 to 12 h 59%, 12 to 15 h 57%, 15 to 19 h 61%
+
+share of steps with a gathering: clock across, hours followed down
+                5 to 9 h       9 to 12 h      12 to 15 h      15 to 19 h             all
+0 to 1       14/367 3.8%     34/459 7.4%     23/233 9.9%     17/207 8.2%    88/1266 7.0%
+1 to 3       12/272 4.4%     56/790 7.1%     24/401 6.0%     13/294 4.4%   105/1757 6.0%
+3 to 6          0/2 0.0%     34/479 7.1%     71/798 8.9%     16/322 5.0%   121/1601 7.6%
+6 to 14             none        0/1 0.0%    36/336 10.7%     48/657 7.3%     84/994 8.5%
+all          26/641 4.1%   124/1729 7.2%   154/1768 8.7%    94/1480 6.4%   398/5618 7.1%
+
+planned rows
+clock alone                                  clock x1.24 (0.74 to 2.07) per 9 h | 398 on, 135 days
+days in a row counted as one                 clock x1.13 (0.53 to 2.39) per 9 h, followed x1.11 (0.88 to 1.41) per 3 h | 398 on, 135 days
+only steps with a photograph                 clock x1.13 (0.57 to 2.26) per 9 h, followed x1.10 (0.85 to 1.42) per 3 h | 381 on, 135 days
+with hours left before the boat goes         clock x1.01 (0.44 to 2.36) per 9 h, followed x1.11 (0.86 to 1.43) per 3 h, left x0.94 (0.70 to 1.25) per 3 h | 398 on, 135 days
+same day only (clock and following together) clock x1.96 (1.00 to 3.85) per 9 h | 398 on, 135 days
+first hour of a follow only                  clock x2.05 (0.90 to 4.67) per 9 h | 88 on, 61 days
+time followed in four classes                clock x1.09 (0.56 to 2.11) per 9 h | 398 on, 135 days
+no mature male that day                      clock x0.91 (0.41 to 2.04) per 9 h, followed x1.21 (0.92 to 1.59) per 3 h | 311 on, 110 days
+2005 to 2010                                 clock x1.10 (0.45 to 2.69) per 9 h, followed x1.20 (0.84 to 1.71) per 3 h | 195 on, 74 days
+2011 to 2016                                 clock x1.16 (0.41 to 3.29) per 9 h, followed x0.99 (0.71 to 1.38) per 3 h | 203 on, 61 days
+Dalhousie team                               clock x1.17 (0.56 to 2.44) per 9 h, followed x1.15 (0.86 to 1.54) per 3 h | 281 on, 93 days
+Aarhus team                                  clock x1.03 (0.20 to 5.30) per 9 h, followed x1.01 (0.61 to 1.68) per 3 h | 116 on, 41 days
+before 17:00                                 clock x1.54 (0.72 to 3.27) per 9 h, followed x1.13 (0.88 to 1.45) per 3 h | 382 on, 134 days
+two or more adults                           clock x1.06 (0.77 to 1.48) per 9 h, followed x1.06 (0.93 to 1.21) per 3 h | 1058 on, 293 days
+four or more adults                          clock x2.79 (1.24 to 6.28) per 9 h, followed x0.93 (0.68 to 1.27) per 3 h | 213 on, 63 days
+five or more adults                          clock x3.15 (1.25 to 7.97) per 9 h, followed x0.88 (0.60 to 1.30) per 3 h | 139 on, 41 days
+lost after 1 h                               clock x1.40 (0.82 to 2.39) per 9 h, followed x0.92 (0.71 to 1.20) per 3 h | 390 on, 135 days
+lost after 4 h                               clock x0.56 (0.26 to 1.20) per 9 h, followed x1.52 (1.09 to 2.13) per 3 h | 409 on, 135 days
+followed since the first photograph of the day clock x0.47 (0.20 to 1.13) per 9 h, followed x1.54 (1.07 to 2.21) per 3 h | 398 on, 135 days
+without 2005                                 clock x1.20 (0.58 to 2.47) per 9 h, followed x1.04 (0.80 to 1.34) per 3 h | 367 on, 119 days
+without 2006                                 clock x1.14 (0.57 to 2.28) per 9 h, followed x1.10 (0.85 to 1.41) per 3 h | 389 on, 130 days
+without 2007                                 clock x1.08 (0.54 to 2.19) per 9 h, followed x1.13 (0.87 to 1.46) per 3 h | 393 on, 133 days
+without 2008                                 clock x1.18 (0.56 to 2.49) per 9 h, followed x1.13 (0.86 to 1.48) per 3 h | 368 on, 122 days
+without 2009                                 clock x1.13 (0.56 to 2.27) per 9 h, followed x1.10 (0.85 to 1.42) per 3 h | 392 on, 129 days
+without 2010                                 clock x1.03 (0.47 to 2.28) per 9 h, followed x1.12 (0.85 to 1.49) per 3 h | 284 on, 103 days
+without 2011                                 clock x1.09 (0.54 to 2.20) per 9 h, followed x1.12 (0.86 to 1.46) per 3 h | 355 on, 123 days
+without 2012                                 clock x1.12 (0.51 to 2.45) per 9 h, followed x1.13 (0.85 to 1.49) per 3 h | 355 on, 128 days
+without 2014                                 clock x1.14 (0.57 to 2.28) per 9 h, followed x1.11 (0.86 to 1.44) per 3 h | 392 on, 130 days
+without 2015                                 clock x1.17 (0.57 to 2.40) per 9 h, followed x1.12 (0.85 to 1.47) per 3 h | 341 on, 115 days
+without 2016                                 clock x1.10 (0.54 to 2.23) per 9 h, followed x1.13 (0.87 to 1.47) per 3 h | 344 on, 118 days
+with 10 April 2016, its clock as it stands   clock x1.11 (0.56 to 2.21) per 9 h, followed x1.12 (0.87 to 1.44) per 3 h | 398 on, 135 days
+all of 2016 moved back an hour               clock x1.11 (0.56 to 2.21) per 9 h, followed x1.12 (0.87 to 1.44) per 3 h | 398 on, 135 days
+without the day with 21 steps on             clock x1.01 (0.49 to 2.07) per 9 h, followed x1.13 (0.86 to 1.47) per 3 h | 377 on, 134 days
+without the day with 16 steps on             clock x1.26 (0.65 to 2.44) per 9 h, followed x1.13 (0.87 to 1.45) per 3 h | 382 on, 134 days
+without the day with 12 steps on             clock x0.99 (0.50 to 1.99) per 9 h, followed x1.19 (0.94 to 1.50) per 3 h | 386 on, 134 days
+without the day with 12 steps on             clock x1.16 (0.58 to 2.31) per 9 h, followed x1.11 (0.86 to 1.43) per 3 h | 386 on, 134 days
+without the day with 11 steps on             clock x1.16 (0.58 to 2.35) per 9 h, followed x1.12 (0.87 to 1.45) per 3 h | 387 on, 134 days
+
+Galapagos 2023, planned, no part in the verdict
+largest cluster of 4 or more adults          clock x0.50 (0.19 to 1.32) per 9 h, followed x0.73 (0.42 to 1.30) per 3 h | 641 on, 25 days
+noted as socialising or resting              clock x0.74 (0.31 to 1.80) per 9 h, followed x0.79 (0.51 to 1.23) per 3 h | 557 on, 24 days
+the same, same day only                      clock x0.53 (0.19 to 1.49) per 9 h | 557 on, 24 days

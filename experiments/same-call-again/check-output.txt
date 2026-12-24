@@ -1,0 +1,5 @@
+1183 pairs, 568 unanswered
+all dates            +1.0 points, p 0.63, 958 pairs in 89 boxes
+without 2 March 2015 -0.5 points, p 0.87, 618 pairs in 68 boxes
+only type 1+1+3      +0.1 points, p 1.00, 650 pairs in 37 boxes
+other types          +3.0 points, p 0.48, 308 pairs in 52 boxes

@@ -1,0 +1,44 @@
+1. Does the reader see real dives? Ordinary clicking, the strongest line of a minute, by echo delay:
+    30 to  100 ms: 1895 minutes, sinking 109, rising  65; steeply (1 ms/s or more) sinking  2, rising  5
+   100 to  200 ms: 1033 minutes, sinking 132, rising  64; steeply (1 ms/s or more) sinking 10, rising  4
+   200 to  400 ms:  924 minutes, sinking 141, rising 108; steeply (1 ms/s or more) sinking 22, rising  2
+   400 to  600 ms:  513 minutes, sinking  73, rising  66; steeply (1 ms/s or more) sinking 16, rising  1
+   600 to 1200 ms:  430 minutes, sinking  44, rising  47; steeply (1 ms/s or more) sinking  2, rising  7
+
+2. Are they echoes off the surface? None can come later than the way up from the seabed and back takes (5% allowed):
+  47 recorders where that limit lies in the range we search: 195 of 3800 strong lines come later (5%), and 27% of the delays searched do
+  most of them at saipan_08 (78 of 372, 329 m by its header), saipan_09 (48 of 381, 700 m by its header), wake_01 (18 of 32, 200 m by its header), hawaii_27 (8 of 110, 330 m by its header)
+
+3. The first test with echoes from part of the range only (fast, slower going down):
+    30 to 1200 ms: 1 of 18, 5 of 42. DOES NOT CARRY OVER
+    36 to 1200 ms: 1 of 16, 5 of 37. DOES NOT CARRY OVER
+    60 to 1200 ms: 1 of 14, 4 of 33. DOES NOT CARRY OVER
+    36 to  300 ms: 1 of 7, 4 of 23. DOES NOT CARRY OVER
+    60 to  300 ms: 1 of 5, 3 of 19. UNDECIDED
+   300 to 1200 ms: 0 of 9, 1 of 16. DOES NOT CARRY OVER
+
+4. Could a late echo have touched the seabed first (angle.py)? Calls that vote and have an echo later than 300 ms:
+  fast start: 9, surely deep 3, with a sinking echo at 8 to 200 ms 0
+  slower start: 14, surely deep 4, with a sinking echo at 8 to 200 ms 0
+  the first test without the others: 1 of 12, 5 of 34. DOES NOT CARRY OVER
+  and without echoes earlier than 60 ms: 1 of 8, 4 of 24. DOES NOT CARRY OVER
+  an echo up to 300 ms can be a second bounce only if a whale at the surface is far away, for these 38 callers at least 1.4 (crosssm_02), 2.3 (crosssm_02), 3.0 (saipan_06), 3.5 (phr_b_11) km and more
+  only callers that are surely deep or for whom it would be 3 km or more: 1 of 11, 5 of 33. DOES NOT CARRY OVER
+
+5. Is there an earlier echo than the one that was counted (earlier.py)? 60 votes, 23 with an echo later than 300 ms:
+  no earlier echo: 14, of all votes 49
+  earlier echo: 2 (PHR_A_04_110613_204730, PHR_B_09_160706_073000), of all votes 2
+  a beat: 3 (Saipan_A_06_150918_022630, Saipan_A_08_171002_224615_df20, Saipan_A_08_171002_224615_df20), of all votes 4
+  amid a beat: 4 (Saipan_A_07_160821_081730, Saipan_A_05_140704_225245, Saipan_A_06_150724_223030, PHR_B_08_150618_102000), of all votes 5
+  PHR_A_04_110613_204730, 53280.3 s: counted 598 ms with -1.4 ms/s, earlier 30 ms with +0 ms/s
+  PHR_B_09_160706_073000, 218.9 s: counted 992 ms with +0.3 ms/s, earlier 232 ms with -0.3 ms/s
+    if the later one is the second bounce: a whale 423 m deep, 2.8 km away, and a minute later 387 m deep, 2.8 km away
+  the first test as planned:                                    1 of 18, 5 of 42. DOES NOT CARRY OVER
+  with the earlier echo in place of the counted one:            1 of 18, 4 of 42. DOES NOT CARRY OVER
+  the same, only clear calls:                                   0 of 13, 0 of 21. DOES NOT CARRY OVER
+  the same, without the calls on or amid a beat:                1 of 14, 4 of 37. DOES NOT CARRY OVER
+  of these only callers surely deep or with an echo up to 300 ms: 1 of 11, 5 of 31. DOES NOT CARRY OVER
+
+6. What are the lines that come too late for an echo (see 2)? Do they sit on a beat?
+  saipan_08: 45 of 78 lie within 3 ms of a multiple of 133.0 ms, by chance it would be about 4
+  saipan_09: 46 of 48 lie within 3 ms of a multiple of 40.0 ms, by chance it would be about 7

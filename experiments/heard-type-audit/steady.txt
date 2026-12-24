@@ -1,0 +1,21 @@
+Share of planted tables with an excess as low as the real one or lower, and the copy rate at which it falls to 5%
+shuffled inside tag and own last type (primary)
+  all cases                                     limit 0.211   at .28 0.0058  at .30 0.0030  at .32 0.0015
+  without sw103a                                limit 0.184   at .28 0.0023  at .30 0.0010  at .32 0.0005
+  without sw061b                                limit 0.257   at .28 0.0319  at .30 0.0216  at .32 0.0149
+  without sw115b                                limit 0.218   at .28 0.0083  at .30 0.0035  at .32 0.0024
+  without sw106a,sw106b                         limit 0.218   at .28 0.0078  at .30 0.0037  at .32 0.0014
+  without sw091a,sw091b,sw097a,sw119a,sw119b    limit 0.218   at .28 0.0090  at .30 0.0037  at .32 0.0016
+  without sw100a,sw100b                         limit 0.215   at .28 0.0080  at .30 0.0033  at .32 0.0020
+  without sw114b                                limit 0.211   at .28 0.0058  at .30 0.0027  at .32 0.0012
+  without sw078a,sw078c,sw085a,sw090a,sw090b    limit 0.267   at .28 0.0368  at .30 0.0234  at .32 0.0132
+shuffled inside tag (second)
+  all cases                                     limit 0.301   at .28 0.0898  at .30 0.0513  at .32 0.0273
+  without sw103a                                limit 0.286   at .28 0.0592  at .30 0.0306  at .32 0.0154
+  without sw061b                                limit 0.343   at .28 0.1492  at .30 0.1103  at .32 0.0744
+  without sw115b                                limit 0.307   at .28 0.1039  at .30 0.0597  at .32 0.0328
+  without sw106a,sw106b                         limit 0.323   at .28 0.1525  at .30 0.0934  at .32 0.0540
+  without sw091a,sw091b,sw097a,sw119a,sw119b    limit 0.270   at .28 0.0344  at .30 0.0177  at .32 0.0086
+  without sw100a,sw100b                         limit 0.337   at .28 0.1910  at .30 0.1229  at .32 0.0769
+  without sw114b                                limit 0.299   at .28 0.0932  at .30 0.0487  at .32 0.0265
+  without sw078a,sw078c,sw085a,sw090a,sw090b    limit 0.324   at .28 0.1363  at .30 0.0914  at .32 0.0548

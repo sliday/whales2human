@@ -1,0 +1,295 @@
+=== COUNTS ===
+funnel: {'rows': 91080, 'emitter>0 & addressee>0': 31274, 'context 2-12': 31093, 'addressee action before & after known': 30756, 'under 2 segments': 11417, '>=2 segments': 19339, 'contexts dropped': '{7: 64, 8: 1}', 'cases': 19274}
+open      cases   9283 days  125 leavings   636 rate 0.0685 files 9141
+held-out  cases   9991 days  125 leavings   811 rate 0.0812 files 9804
+all       cases  19274 days  250 leavings  1447 rate 0.0751 files 18945
+held-out days listed 125 without a case: 0 []
+context: open cases/leave, held cases/leave
+    2     298     5      334     5   rate 0.016
+    3     335    51      252    29   rate 0.136
+    4     240    24      227    18   rate 0.090
+    5      60     0       57     2   rate 0.017
+    6      87     8       72    20   rate 0.176
+    9     465     0      520     1   rate 0.001
+   10     180    26      242    33   rate 0.140
+   11    2928   480     3501   642   rate 0.175
+   12    4690    42     4786    61   rate 0.011
+
+=== OPTIMISER CHECK ===
+A 1 grad 3.7e-10 objective newton-lbfgs -6.82e-12 max pred diff 8.7e-07
+A 100 grad 1.8e-10 objective newton-lbfgs -4.55e-13 max pred diff 6.3e-08
+B 1 grad 5.5e-10 objective newton-lbfgs -2.66e-11 max pred diff 2.3e-06
+B 100 grad 4.1e-10 objective newton-lbfgs -9.09e-13 max pred diff 1.2e-07
+C 1 grad 7.5e-13 objective newton-lbfgs -2.34e-11 max pred diff 4.1e-06
+C 100 grad 1.8e-09 objective newton-lbfgs -1.14e-12 max pred diff 1.7e-07
+
+=== MADE-UP OUTCOMES, NO LINK ===
+null_*_None 32 share p<=.05 Q1/Q2/both [0.031 0.    0.   ] deciles Q1 [0.29 0.69 0.92 0.96 0.99]
+null_*_100.0 74 share p<=.05 Q1/Q2/both [0.    0.014 0.   ] deciles Q1 [0.54 0.68 0.86 0.97 0.99]
+null_*_10.0 65 share p<=.05 Q1/Q2/both [0. 0. 0.] deciles Q1 [0.47 0.72 0.92 0.97 0.99]
+flip test on symmetric noise: share <=.05 0.049 quartiles [0.256 0.504 0.779]
+
+=== MAIN RESULT ===
+all eight                                  lam 1/1/10  Q1    -4.58 p=0.7971  Q2   -10.70 p=0.8981  both   -15.27 p=0.9215  maxgrad 8.6e-07
+opening only                               lam 1/1/3  Q1    -3.95 p=0.8838  Q2    -2.28 p=0.7089  both    -6.23 p=0.8924  maxgrad 8.6e-07
+cv loss table per model (lams [1, 3, 10, 30, 100, 300] )
+  A [1698.3 1700.5 1711.  1733.3 1796.  1928. ]
+  B [1696.6 1698.1 1708.1 1730.3 1793.4 1922.2]
+  C [1733.  1726.4 1725.8 1738.  1793.7 1920.5]
+held-out loss sums {'A': np.float64(1989.55), 'B': np.float64(1994.13), 'C': np.float64(2004.82)} constant-only 2825.61
+B sign coefs {'ln_n': np.float64(-0.112), 'ln_total': np.float64(-0.049), 'ln_med_seg': np.float64(-0.142), 'ln_med_pause': np.float64(-0.028), 'ln_rate': np.float64(-0.103), 'sd_ln_seg': np.float64(-0.055), 'ln_first_seg': np.float64(0.086), 'ln_first_pause': np.float64(-0.144)}
+
+=== OTHER FOLDS ===
+all eight, folds seed 2                    lam 1/3/10  Q1    -7.66 p=0.8628  Q2    -7.62 p=0.9035  both   -15.27 p=0.9188  maxgrad 6.9e-07
+opening, folds seed 2                      lam 1/3/3  Q1    -7.33 p=0.9295  Q2    +1.10 p=0.3173  both    -6.23 p=0.8906  maxgrad 7.9e-07
+all eight, folds seed 3                    lam 3/3/3  Q1    -4.28 p=0.7777  Q2    +3.47 p=0.2133  both    -0.81 p=0.5504  maxgrad 8.2e-07
+opening, folds seed 3                      lam 3/3/3  Q1    -3.95 p=0.8822  Q2    +1.10 p=0.3189  both    -2.85 p=0.7902  maxgrad 8.2e-07
+all eight, folds seed 4                    lam 3/3/3  Q1    -4.28 p=0.7758  Q2    +3.47 p=0.2123  both    -0.81 p=0.5552  maxgrad 6.6e-07
+opening, folds seed 4                      lam 3/3/3  Q1    -3.95 p=0.8822  Q2    +1.10 p=0.3287  both    -2.85 p=0.7890  maxgrad 6.6e-07
+all eight, folds seed 5                    lam 3/3/10  Q1    -4.28 p=0.7837  Q2    -7.62 p=0.9052  both   -11.89 p=0.9218  maxgrad 7.2e-07
+opening, folds seed 5                      lam 3/3/3  Q1    -3.95 p=0.8888  Q2    +1.10 p=0.3121  both    -2.85 p=0.7841  maxgrad 8.0e-07
+all eight, folds seed 6                    lam 1/3/10  Q1    -7.66 p=0.8610  Q2    -7.62 p=0.9051  both   -15.27 p=0.9247  maxgrad 8.4e-07
+opening, folds seed 6                      lam 1/1/3  Q1    -3.95 p=0.8921  Q2    -2.28 p=0.7045  both    -6.23 p=0.8927  maxgrad 7.5e-07
+all eight, folds seed 7                    lam 1/3/10  Q1    -7.66 p=0.8626  Q2    -7.62 p=0.9104  both   -15.27 p=0.9249  maxgrad 6.9e-07
+opening, folds seed 7                      lam 1/3/3  Q1    -7.33 p=0.9295  Q2    +1.10 p=0.3246  both    -6.23 p=0.8963  maxgrad 7.9e-07
+
+=== FIXED PENALTIES ===
+all eight, lam 1 for all                   lam 1/1/1  Q1    -4.58 p=0.7971  Q2    -1.01 p=0.5751  both    -5.58 p=0.7822  maxgrad 5.5e-10
+opening, lam 1 for all                     lam 1/1/1  Q1    -3.95 p=0.8838  Q2    +0.26 p=0.4642  both    -3.69 p=0.8388  maxgrad 1.8e-08
+all eight, lam 3 for all                   lam 3/3/3  Q1    -4.28 p=0.7875  Q2    +3.47 p=0.2126  both    -0.81 p=0.5410  maxgrad 9.9e-11
+opening, lam 3 for all                     lam 3/3/3  Q1    -3.95 p=0.8817  Q2    +1.10 p=0.3191  both    -2.85 p=0.7907  maxgrad 1.1e-11
+all eight, lam 10 for all                  lam 10/10/10  Q1    -3.49 p=0.7511  Q2    +6.20 p=0.0444  both    +2.70 p=0.3210  maxgrad 4.8e-13
+opening, lam 10 for all                    lam 10/10/10  Q1    -3.71 p=0.8694  Q2    +2.00 p=0.1486  both    -1.71 p=0.6958  maxgrad 4.8e-13
+all eight, lam 30 for all                  lam 30/30/30  Q1    -2.24 p=0.6820  Q2    +6.79 p=0.0137  both    +4.55 p=0.1968  maxgrad 1.5e-12
+opening, lam 30 for all                    lam 30/30/30  Q1    -2.88 p=0.8083  Q2    +2.31 p=0.0525  both    -0.57 p=0.5773  maxgrad 8.0e-13
+all eight, lam 100 for all                 lam 100/100/100  Q1    -0.69 p=0.5557  Q2    +5.84 p=0.0084  both    +5.16 p=0.1787  maxgrad 1.8e-09
+opening, lam 100 for all                   lam 100/100/100  Q1    -1.50 p=0.6670  Q2    +1.11 p=0.0792  both    -0.39 p=0.5514  maxgrad 4.7e-10
+all eight, lam 300 for all                 lam 300/300/300  Q1    +2.58 p=0.3333  Q2    +2.71 p=0.0981  both    +5.29 p=0.2281  maxgrad 7.2e-12
+opening, lam 300 for all                   lam 300/300/300  Q1    +1.49 p=0.3512  Q2    -1.58 p=0.9637  both    -0.09 p=0.5143  maxgrad 7.2e-12
+
+=== SETS SWAPPED ===
+train held, test open, eight               lam 1/1/3  Q1    -0.18 p=0.5239  Q2   -17.21 p=0.9789  both   -17.39 p=0.9649  maxgrad 2.8e-08
+train held, test open, opening             lam 1/1/3  Q1    -1.55 p=0.8141  Q2   -14.72 p=0.9920  both   -16.27 p=0.9945  maxgrad 2.6e-08
+
+=== Q4 ===
+Q4 eight signs, same day                                       share 0.6063  chance mean 0.4999 sd 0.0067 max 0.5188  p 0.010  weight 4202
+   by pair of contexts (share, weight): {(11, 12): (np.float64(0.494), 1055), (9, 12): (np.float64(0.627), 341), (9, 11): (np.float64(0.697), 300), (2, 12): (np.float64(0.564), 286), (10, 11): (np.float64(0.646), 205), (3, 12): (np.float64(0.52), 193), (3, 11): (np.float64(0.558), 182), (2, 11): (np.float64(0.539), 178), (4, 11): (np.float64(0.716), 174), (10, 12): (np.float64(0.643), 160)}
+   shuffling also in training                                  share 0.6063  chance mean 0.5005 sd 0.0079 max 0.5239  p 0.010  weight 4202
+Q4 opening only                                                share 0.5537  chance mean 0.5001 sd 0.0065 max 0.5141  p 0.010  weight 4202
+Q4 trained on held-out, tested on open                         share 0.6017  chance mean 0.4999 sd 0.0077 max 0.5176  p 0.010  weight 3954
+Q4 same day AND same emitter                                   share 0.5659  chance mean 0.4986 sd 0.0075 max 0.5160  p 0.010  weight 2596
+Q4 same day, same emitter and addressee                        share 0.5531  chance mean 0.4999 sd 0.0075 max 0.5157  p 0.010  weight 2089
+   one sign: ln_n                                              share 0.5748  chance mean 0.4996 sd 0.0061 max 0.5128  p 0.010  weight 4202
+   one sign: ln_total                                          share 0.5673  chance mean 0.4994 sd 0.0066 max 0.5149  p 0.010  weight 4202
+   one sign: ln_med_seg                                        share 0.5573  chance mean 0.5007 sd 0.0068 max 0.5162  p 0.010  weight 4202
+   one sign: ln_med_pause                                      share 0.5455  chance mean 0.4995 sd 0.0066 max 0.5160  p 0.010  weight 4202
+   one sign: ln_rate                                           share 0.5391  chance mean 0.5002 sd 0.0071 max 0.5149  p 0.010  weight 4202
+   one sign: sd_ln_seg                                         share 0.5638  chance mean 0.4994 sd 0.0065 max 0.5156  p 0.010  weight 4202
+   one sign: ln_first_seg                                      share 0.5476  chance mean 0.5005 sd 0.0066 max 0.5151  p 0.010  weight 4202
+   one sign: ln_first_pause                                    share 0.5327  chance mean 0.4994 sd 0.0057 max 0.5130  p 0.010  weight 4202
+
+=== PLANTED REACTIONS ===
+same  n=  100 effect 0.5 lam 10 tries 100: B>A 6  C>A 4  C>B 5  mean leavings in training 7
+same  n=  300 effect 0.5 lam 10 tries 100: B>A 9  C>A 2  C>B 0  mean leavings in training 21
+same  n= 1000 effect 0.5 lam 10 tries 100: B>A 34  C>A 14  C>B 1  mean leavings in training 71
+same  n= 3000 effect 0.5 lam 10 tries 100: B>A 74  C>A 45  C>B 0  mean leavings in training 210
+same  n= 9000 effect 0.5 lam 10 tries 50: B>A 50  C>A 49  C>B 0  mean leavings in training 629
+same  n= 9000 effect 0.5 lam 10 tries 50: B>A 48  C>A 45  C>B 0  mean leavings in training 623
+mixed n=  100 effect 0.5 lam 10 tries 100: B>A 3  C>A 1  C>B 5  mean leavings in training 7
+mixed n=  300 effect 0.5 lam 10 tries 100: B>A 0  C>A 4  C>B 9  mean leavings in training 21
+mixed n= 1000 effect 0.5 lam 10 tries 100: B>A 2  C>A 9  C>B 11  mean leavings in training 71
+mixed n= 3000 effect 0.5 lam 10 tries 100: B>A 14  C>A 32  C>B 36  mean leavings in training 212
+mixed n= 9000 effect 0.5 lam 10 tries 50: B>A 25  C>A 48  C>B 45  mean leavings in training 636
+mixed n= 9000 effect 0.5 lam 10 tries 50: B>A 28  C>A 46  C>B 42  mean leavings in training 629
+--- weaker
+mixed n= 9000 effect 0.125 lam 10 tries 50: B>A 1  C>A 0  C>B 0  mean leavings in training 615
+mixed n= 9000 effect 0.125 lam 10 tries 50: B>A 0  C>A 0  C>B 0  mean leavings in training 610
+mixed n= 9000 effect 0.25 lam 10 tries 50: B>A 4  C>A 2  C>B 3  mean leavings in training 617
+mixed n= 9000 effect 0.25 lam 10 tries 50: B>A 4  C>A 1  C>B 2  mean leavings in training 612
+same  n= 9000 effect 0.125 lam 10 tries 50: B>A 3  C>A 0  C>B 0  mean leavings in training 614
+same  n= 9000 effect 0.125 lam 10 tries 50: B>A 2  C>A 0  C>B 0  mean leavings in training 609
+same  n= 9000 effect 0.25 lam 10 tries 50: B>A 26  C>A 5  C>B 0  mean leavings in training 613
+same  n= 9000 effect 0.25 lam 10 tries 50: B>A 24  C>A 1  C>B 0  mean leavings in training 608
+--- with day swings
+same  full size, effect 0.25, day swing sd 1.0 (clustering 11.91), 25 tries: B>A 9  C>A 0  C>B 0
+same  full size, effect 0.25, day swing sd 1.0 (clustering 13.98), 25 tries: B>A 12  C>A 2  C>B 0
+mixed full size, effect 0.5, day swing sd 1.0 (clustering 11.68), 25 tries: B>A 6  C>A 22  C>B 21
+mixed full size, effect 0.5, day swing sd 1.0 (clustering 13.51), 25 tries: B>A 5  C>A 21  C>B 20
+same  full size, effect 0.5, day swing sd 1.0 (clustering 11.54), 25 tries: B>A 25  C>A 23  C>B 0
+same  full size, effect 0.5, day swing sd 1.0 (clustering 13.31), 25 tries: B>A 24  C>A 20  C>B 0
+
+=== ATTEMPTS TO BREAK IT ===
+signs centred within context, lam by folds lam 1/1/10  Q1    -4.69 p=0.8035  Q2   -13.61 p=0.9384  both   -18.29 p=0.9472  maxgrad 8.6e-07
+signs centred within context, lam 10       lam 10/10/10  Q1    -3.92 p=0.7791  Q2    +3.60 p=0.1373  both    -0.32 p=0.5192  maxgrad 4.8e-13
+signs centred within context, lam 30       lam 30/30/30  Q1    -2.68 p=0.7196  Q2    +2.72 p=0.1425  both    +0.04 p=0.4938  maxgrad 8.0e-13
+signs centred within context, lam 100      lam 100/100/100  Q1    -1.26 p=0.6244  Q2    +1.04 p=0.2906  both    -0.23 p=0.5204  maxgrad 3.7e-10
+== who carries it, chosen lam ==
+  Q1 sum -4.58: by context [('11', -3.21), ('6', -1.45), ('10', 1.29), ('12', -0.98), ('3', -0.74), ('2', 0.37), ('4', 0.15), ('5', -0.04), ('9', 0.04)]
+     by addressee [('233', 5.69), ('218', -3.03), ('208', -2.52), ('111', -1.99), ('207', 1.77)]
+     by emitter [('226', 3.69), ('233', -2.32), ('204', -2.05), ('231', -1.85), ('230', 1.69)]
+     by pair [('226->233', 3.98), ('213->233', 2.32), ('204->218', -2.2), ('231->208', -1.54), ('230->207', 1.07)]
+     by day [('2012-11-05', 1.83), ('2012-10-08', -1.63), ('2012-10-21', 1.54), ('2012-12-09', -1.52), ('2012-11-04', -1.43)]; days positive 0.50
+     without the 3 largest days -6.31 p 0.909
+     context 11 alone -3.21 p 0.749
+     context 12 alone -0.98 p 0.750
+  Q2 sum -10.70: by context [('11', -13.6), ('12', 6.14), ('9', -4.13), ('2', -0.89), ('3', -0.88), ('10', 0.85), ('5', 0.84), ('6', 0.78), ('4', 0.18)]
+     by addressee [('120', -7.76), ('221', -3.85), ('233', 3.83), ('111', -3.16), ('226', 2.32)]
+     by emitter [('233', -7.62), ('228', 4.48), ('226', -2.97), ('207', -2.44), ('223', 2.15)]
+     by pair [('233->120', -4.13), ('228->233', 3.36), ('213->233', 3.07), ('223->218', 2.78), ('233->111', -2.3)]
+     by day [('2012-11-08', -2.85), ('2012-10-18', -2.79), ('2012-10-09', 2.43), ('2012-12-10', -2.32), ('2012-10-08', 2.25)]; days positive 0.37
+     without the 3 largest days -7.49 p 0.851
+     context 11 alone -13.60 p 0.959
+     context 12 alone +6.14 p 0.049
+== who carries it, lam 30 everywhere ==
+  Q1 sum -2.24: by context [('11', -2.02), ('12', -1.5), ('9', 1.09), ('6', -0.76), ('10', 0.75), ('2', 0.34), ('3', -0.28), ('4', 0.08), ('5', 0.06)]
+     by addressee [('233', 4.22), ('218', -2.4), ('208', -1.95), ('111', -1.5), ('207', 1.41)]
+     by emitter [('226', 3.65), ('233', -1.51), ('204', -1.44), ('111', 1.43), ('231', -1.34)]
+     by pair [('226->233', 4.01), ('204->218', -1.68), ('213->233', 1.45), ('231->208', -1.09), ('230->207', 0.76)]
+     by day [('2012-10-21', 1.56), ('2012-10-06', 1.37), ('2012-11-05', 1.32), ('2012-11-04', -1.31), ('2012-10-07', -1.23)]; days positive 0.49
+     without the 3 largest days -6.49 p 0.945
+     context 11 alone -2.02 p 0.686
+     context 12 alone -1.50 p 0.898
+  Q2 sum +6.79: by context [('12', 4.95), ('11', -2.95), ('6', 2.42), ('10', 1.43), ('9', 1.05), ('3', -1.04), ('2', 0.44), ('4', 0.43), ('5', 0.06)]
+     by addressee [('233', 1.62), ('218', 1.47), ('201', 1.1), ('208', 0.95), ('205', 0.57)]
+     by emitter [('228', 2.57), ('216', 1.57), ('226', -1.26), ('202', 1.15), ('203', 0.88)]
+     by pair [('228->233', 2.72), ('202->201', 1.14), ('203->218', 0.9), ('226->233', -0.86), ('201->218', 0.84)]
+     by day [('2012-11-03', 1.37), ('2012-11-04', 0.78), ('2012-11-05', 0.75), ('2012-10-09', 0.73), ('2012-10-10', -0.69)]; days positive 0.66
+     without the 3 largest days +3.88 p 0.063
+     context 11 alone -2.95 p 0.975
+     context 12 alone +4.95 p 0.003
+== who carries it, lam 100 everywhere ==
+  Q1 sum -0.69: by context [('11', -2.47), ('9', 1.94), ('12', -1.43), ('10', 0.67), ('2', 0.55), ('5', 0.19), ('3', -0.15), ('4', 0.14), ('6', -0.12)]
+     by addressee [('218', -2.67), ('233', 2.52), ('208', -1.47), ('207', 1.18), ('111', -1.05)]
+     by emitter [('226', 3.51), ('204', -1.94), ('228', -1.73), ('111', 1.3), ('225', 1.17)]
+     by pair [('226->233', 3.9), ('204->218', -2.14), ('203->218', -0.97), ('228->233', -0.93), ('231->208', -0.85)]
+     by day [('2012-10-15', -2.11), ('2012-10-07', -1.59), ('2012-10-11', -1.57), ('2012-10-21', 1.51), ('2012-11-04', -1.17)]; days positive 0.51
+     without the 3 largest days +4.58 p 0.112
+     context 11 alone -2.47 p 0.710
+     context 12 alone -1.43 p 0.885
+  Q2 sum +5.84: by context [('12', 4.03), ('11', -2.47), ('6', 1.67), ('10', 1.23), ('9', 0.9), ('4', 0.52), ('3', -0.35), ('2', 0.31), ('5', 0.0)]
+     by addressee [('233', 1.58), ('218', 1.36), ('201', 0.82), ('208', 0.69), ('207', 0.52)]
+     by emitter [('228', 1.98), ('216', 1.24), ('203', 0.97), ('202', 0.78), ('215', 0.77)]
+     by pair [('228->233', 2.21), ('203->218', 0.99), ('202->201', 0.85), ('201->218', 0.69), ('213->233', 0.53)]
+     by day [('2012-11-03', 1.0), ('2012-11-05', 0.65), ('2012-11-13', 0.55), ('2012-10-19', 0.51), ('2012-12-10', 0.48)]; days positive 0.64
+     without the 3 largest days +3.64 p 0.036
+     context 11 alone -2.47 p 0.940
+     context 12 alone +4.03 p 0.001
+base + hour of day                         lam 1/3/10  Q1    -8.55 p=0.8988  Q2   -12.02 p=0.9879  both   -20.57 p=0.9794  maxgrad 7.5e-07
+base + day's own rate of leaving so far    lam 1/1/10  Q1    -5.89 p=0.8747  Q2    -6.43 p=0.7918  both   -12.32 p=0.8961  maxgrad 1.6e-09
+base + hour + rate so far                  lam 3/3/10  Q1    -4.82 p=0.8355  Q2    -9.11 p=0.9693  both   -13.93 p=0.9742  maxgrad 3.4e-09
+base + hour + rate so far, lam 30          lam 30/30/30  Q1    -3.83 p=0.8167  Q2    +2.80 p=0.1609  both    -1.03 p=0.5771  maxgrad 4.9e-11
+base + hour + rate so far, lam 100         lam 100/100/100  Q1    -2.34 p=0.7156  Q2    +2.80 p=0.1045  both    +0.47 p=0.4606  maxgrad 1.7e-07
+  held-out loss of base: 1992.9 with hour and rate so far: 1947.8
+  days with 0 leavings: 81  leavings on the 10 richest days: 416
+== is a sign known only after the outcome? ==
+  context 11: annotated section, s             median leave 2.068 stay 2.002  AUC 0.523 p(naive) 0.0147
+  context 11: segments                         median leave 4.000 stay 4.000  AUC 0.476 p(naive) 0.00954
+  context 11: time first start-last end, s     median leave 0.755 stay 0.809  AUC 0.480 p(naive) 0.0371
+  context 11: gap last end to section end, s   median leave 1.037 stay 1.033  AUC 0.554 p(naive) 1.29e-08
+  context 11: segments in whole file           median leave 4.000 stay 4.000  AUC 0.458 p(naive) 6.88e-06
+  context 11: first segment, s                 median leave 0.111 stay 0.108  AUC 0.522 p(naive) 0.0182
+  context 11: first pause, s                   median leave 0.064 stay 0.064  AUC 0.488 p(naive) 0.217
+signs from first 2 segments only (no count) lam 1/1/3  Q1    -6.84 p=0.9356  Q2    -7.26 p=0.8966  both   -14.10 p=0.9798  maxgrad 8.6e-07
+signs from first 3 segments only (no count) lam 1/1/10  Q1    -9.68 p=0.9566  Q2   -11.97 p=0.9047  both   -21.65 p=0.9783  maxgrad 8.6e-07
+signs from first 4 segments only (no count) lam 1/1/10  Q1    -5.86 p=0.8866  Q2   -13.02 p=0.9274  both   -18.89 p=0.9625  maxgrad 8.7e-07
+  cases with 2 segments: 5910 3: 3363 of 19274
+== context is labelled after watching the whole scene ==
+base without context                       lam 1/1/3  Q1    -4.29 p=0.7739  Q2    -0.31 p=0.5164  both    -4.60 p=0.7078  maxgrad 8.5e-07
+base without actions before                lam 1/1/3  Q1    -2.33 p=0.6734  Q2    +0.85 p=0.4428  both    -1.48 p=0.5744  maxgrad 8.2e-07
+base without bats                          lam 1/1/10  Q1    -2.62 p=0.6906  Q2    +2.44 p=0.3384  both    -0.18 p=0.5094  maxgrad 8.3e-07
+== how the outcome is recorded ==
+  addressee action after, all kept cases: {3: 17805, 4: 1069, 2: 378, 1: 22}  emitter after among leavings: {4: 242, 3: 1130, 2: 71, 0: 3, 1: 1}  among stays: {3: 16268, 4: 719, 2: 826, 0: 13, 1: 1}
+  addressee before among leavings: {2: 683, 3: 510, 1: 254}  among stays: {2: 16641, 1: 435, 3: 751}
+  leavings by addressee (top): [('233', 670.0), ('218', 336.0), ('208', 88.0), ('228', 55.0), ('221', 38.0)]  by pair: [('226->233', 262.0), ('228->233', 209.0), ('213->233', 150.0), ('204->218', 128.0), ('203->218', 78.0)]
+  both roles sure: rows 30756, addressee leaves 0.0690; in context 11 0.1704; in context 12 0.0098
+  a minus sign or zero: rows 52095, addressee leaves 0.0583; in context 11 0.0933; in context 12 0.0086
+  same two bats call again within 10 s: 0.139 of cases; leavings among those 0.0194, among the rest 0.0840
+  same two bats call again within 30 s: 0.198 of cases; leavings among those 0.0217, among the rest 0.0883
+  same two bats call again within 60 s: 0.232 of cases; leavings among those 0.0233, among the rest 0.0907
+  cases sharing a file with another case: 623
+  leave with a new call of the pair within 30 s (did it really leave?): 83 of 1447
+== is a held-out day separate? ==
+  held-out days with an open day next to them: 84 of 125 ; within 7 days: 125
+  cases at hour<12: 0.517; hours {0: 554, 1: 723, 2: 740, 3: 851, 4: 950, 5: 1340, 6: 903, 7: 1115, 8: 696, 9: 645, 10: 699, 11: 740, 12: 792, 13: 780, 14: 730, 15: 592, 16: 525, 17: 869, 18: 1118, 19: 1209, 20: 725, 21: 692, 22: 677, 23: 609}
+  held-out cases whose night also has an open half: 4089 of 9991 (0.41); leavings 251
+  held-out cases from pairs seen in open days: 0.9971  addressees seen: 0.9999
+  minutes to nearest open case: median 1090.7 share under 60 min 0.013 under 10 min 0.001
+train before 2013-02-08, test after (1287/160 leave) lam 1/1/3  Q1   +11.16 p=0.0001  Q2    -6.17 p=0.9580  both    +4.99 p=0.0813  maxgrad 7.7e-07
+train after, test before                   lam 3/3/3  Q1    -0.34 p=0.5149  Q2  -184.98 p=1.0000  both  -185.32 p=1.0000  maxgrad 5.9e-07
+held-out nights without an open half       lam 1/1/10  Q1    -0.07 p=0.4974  Q2    -3.90 p=0.7049  both    -3.97 p=0.6807  maxgrad 8.6e-07
+== one sign at a time beside the base, all days, lam 1 on base; slope in log odds per sd, spread by resampling days ==
+  all (1447 leavings): ln_n -0.10+-0.04; ln_total -0.10+-0.04; ln_med_seg -0.06+-0.04; ln_med_pause -0.06+-0.04; ln_rate +0.05+-0.04; sd_ln_seg -0.03+-0.04; ln_first_seg +0.05+-0.03; ln_first_pause -0.05+-0.04
+  context 11 (1122 leavings): ln_n -0.13+-0.05; ln_total -0.14+-0.04; ln_med_seg -0.08+-0.05; ln_med_pause -0.06+-0.04; ln_rate +0.08+-0.04; sd_ln_seg -0.06+-0.04; ln_first_seg +0.02+-0.04; ln_first_pause -0.05+-0.04
+  context 12 (103 leavings): ln_n +0.08+-0.09; ln_total +0.11+-0.09; ln_med_seg +0.00+-0.12; ln_med_pause +0.04+-0.11; ln_rate -0.08+-0.10; sd_ln_seg +0.09+-0.10; ln_first_seg +0.02+-0.12; ln_first_pause -0.05+-0.12
+  others (222 leavings): ln_n -0.03+-0.08; ln_total -0.02+-0.08; ln_med_seg -0.02+-0.08; ln_med_pause -0.10+-0.09; ln_rate -0.01+-0.07; sd_ln_seg -0.01+-0.09; ln_first_seg +0.14+-0.08; ln_first_pause -0.06+-0.08
+  cases where the annotated section leaves out some segments of the file: 0.114; leavings among them 0.0467, among the rest 0.0787
+only cases whose section holds the whole file lam 1/1/10  Q1    +0.33 p=0.4698  Q2    -9.47 p=0.8799  both    -9.13 p=0.8278  maxgrad 8.1e-07
+  leavings per context, distinct addressees who ever leave: {2: (10, 5), 3: (80, 13), 4: (42, 13), 5: (2, 1), 6: (28, 8), 9: (1, 1), 10: (59, 8), 11: (1122, 23), 12: (103, 13)}
+addressees 233 and 218: cases 6072 (0.32), leavings 1006 of 1447; open 424 held 582; last day 2012-12-15; their cases in context 11: 4117
+without these two addressees               lam 3/3/3  Q1    -7.24 p=0.9936  Q2    -8.76 p=0.9249  both   -16.00 p=0.9931  maxgrad 2.2e-08
+these two addressees only                  lam 3/3/10  Q1    -0.31 p=0.5206  Q2    -3.71 p=0.8368  both    -4.01 p=0.7143  maxgrad 4.6e-07
+without them, opening only                 lam 3/3/3  Q1    -2.58 p=0.8891  Q2    -2.01 p=0.7857  both    -4.58 p=0.9478  maxgrad 1.2e-07
+context 11 only                            lam 3/3/None  Q1    -4.84 p=0.8365  Q2    +0.00 p=1.0000  both    +0.00 p=1.0000  maxgrad 4.6e-07
+first case of each bout (pair silent 60 s before): 14802 leavings 1234
+first case of each bout                    lam 1/1/10  Q1    -8.54 p=0.9334  Q2   -13.70 p=0.9474  both   -22.24 p=0.9858  maxgrad 5.8e-07
+one case per file                          lam 1/1/10  Q1    -3.18 p=0.7224  Q2   -11.95 p=0.9212  both   -15.13 p=0.9207  maxgrad 8.5e-07
+== Q4 by day: 123 days with two contexts, share above half on 0.85 of them, spread by resampling days 0.0100, 95% 0.587-0.627
+Q4 without mating protest (9)                                  share 0.5879  chance mean 0.4992 sd 0.0072 max 0.5172  p 0.010  weight 3177
+Q4 without 9 and fighting (4)                                  share 0.5572  chance mean 0.5008 sd 0.0074 max 0.5161  p 0.010  weight 2641
+Q4 only 11 against 12                                          share 0.4939  chance mean 0.5010 sd 0.0075 max 0.5191  p 0.860  weight 1055
+Q4 without number, total time and spread                       share 0.5736  chance mean 0.5006 sd 0.0069 max 0.5189  p 0.010  weight 4202
+== beside the base, slope per sd of things the annotator set, spread by day ==
+  ln annotated section                           all        +0.028 +- 0.036
+  ln annotated section                           context 11 -0.003 +- 0.039
+  ln gap from last end to section end (>=1 ms)   all        +0.321 +- 0.052
+  ln gap from last end to section end (>=1 ms)   context 11 +0.288 +- 0.055
+  ln segments in whole file                      all        -0.174 +- 0.041
+  ln segments in whole file                      context 11 -0.210 +- 0.049
+  ln segments in section                         all        -0.102 +- 0.041
+  ln segments in section                         context 11 -0.132 +- 0.048
+  clustering of leavings by day beyond the base: mean (obs-exp)^2/var = 3.98 (1 = independent); correlation with section length n/a
+  sections that start at sample 1: 0.923
+base + ln annotated section + gap (are they informative?) lam 1/1/10  Q1    -1.16 p=0.5949  Q2    -6.08 p=0.7617  both    -7.24 p=0.7608  maxgrad 5.7e-07
+  gain on held-out days from section length and gap alone: +7.62 p 0.1980
+== first half of the calendar trains, second half tests: why does Q1 look so good? ==
+early->late, eight, lam 1                  lam 1/1/1  Q1   +11.16 p=0.0001  Q2   -24.06 p=1.0000  both   -12.90 p=0.9998  maxgrad 1.5e-07
+early->late, eight, lam 3                  lam 3/3/3  Q1    +8.77 p=0.0001  Q2   -15.32 p=1.0000  both    -6.56 p=0.9874  maxgrad 7.8e-11
+early->late, eight, lam 10                 lam 10/10/10  Q1    +6.55 p=0.0001  Q2    -6.27 p=0.9920  both    +0.29 p=0.4568  maxgrad 1.1e-09
+early->late, eight, lam 30                 lam 30/30/30  Q1    +5.95 p=0.0001  Q2    +1.13 p=0.3087  both    +7.08 p=0.0008  maxgrad 3.0e-08
+early->late, eight, lam 100                lam 100/100/100  Q1    +7.43 p=0.0001  Q2    +7.41 p=0.0003  both   +14.84 p=0.0001  maxgrad 4.4e-09
+early->late, opening only                  lam 1/1/1  Q1    +0.91 p=0.1138  Q2    -8.65 p=1.0000  both    -7.75 p=0.9999  maxgrad 1.1e-07
+  Q1 by context [('12', np.float64(7.14)), ('11', np.float64(2.75)), ('2', np.float64(2.14)), ('3', np.float64(-0.61)), ('9', np.float64(-0.15))]
+  Q1 by addressee [('207', np.float64(5.03)), ('221', np.float64(4.52)), ('208', np.float64(2.1)), ('231', np.float64(-1.26)), ('215', np.float64(0.82))]
+  Q1 by emitter [('230', np.float64(7.02)), ('207', np.float64(3.09)), ('215', np.float64(1.4)), ('208', np.float64(-0.72)), ('210', np.float64(0.69))]
+  Q1 by day [('2013-04-08', np.float64(0.69)), ('2014-02-13', np.float64(0.69)), ('2013-04-26', np.float64(-0.64)), ('2013-05-27', np.float64(0.52)), ('2014-02-17', np.float64(0.51))]
+  model A: expected leavings late 383, real 160; loss leavings part 367.9, stays part 379.3
+  model B: expected leavings late 368, real 160; loss leavings part 371.9, stays part 364.1
+  after giving both the right level and slope: Q1 +0.97 p 0.3052
+  Q1 with signs shuffled inside day and context, 40 times: mean -0.52 sd 4.17 max +7.44 (real +11.16)
+
+=== OTHER READINGS ===
+other reading: segments cut at section edges lam 1/1/10  Q1    -4.58 p=0.7971  Q2   -10.70 p=0.8981  both   -15.27 p=0.9215  maxgrad 8.6e-07
+   same, opening only                      lam 1/1/3  Q1    -3.95 p=0.8838  Q2    -2.28 p=0.7089  both    -6.23 p=0.8924  maxgrad 8.6e-07
+contexts counted on open days only, kept: [2, 3, 4, 9, 10, 11, 12] cases 18998
+other reading: contexts by open days       lam 1/1/3  Q1    -2.28 p=0.6636  Q2    -0.89 p=0.5650  both    -3.17 p=0.6533  maxgrad 8.4e-07
+other reading: folds of cases, not days    lam 1/1/3  Q1    -4.58 p=0.7971  Q2    +0.39 p=0.4700  both    -4.19 p=0.7068  maxgrad 5.2e-07
+   same, opening only                      lam 1/1/1  Q1    -3.95 p=0.8838  Q2    +0.26 p=0.4642  both    -3.69 p=0.8388  maxgrad 8.1e-07
+
+96 other random draws of 125 held-out days
+  Q1 eight lam 3     median +1.93 range -14.3..+7.9  share with p<=.05 0.09
+  Q2 eight lam 3     median -10.01 range -36.5..+0.7  share with p<=.05 0.00
+  Q1 eight lam 30    median +2.03 range -10.3..+6.5  share with p<=.05 0.07
+  Q2 eight lam 30    median +1.68 range -9.8..+8.4  share with p<=.05 0.09
+  Q1 opening lam 3   median +0.20 range -7.7..+2.1  share with p<=.05 0.06
+signs shuffled inside day+context, lam 1/1/10 268 times; real [ -4.58 -10.7  -15.27] shuffled mean [ -4.41 -20.16 -24.57] sd [3.79 4.7  5.73] p [0.569 0.011 0.052]
+AFTER THE FACT, all 250 days, five folds of days (not a held-out test): gain in loss, real against shuffled signs
+  shuffled inside daycontext   59 times  Q1 eight, lam 3              real +3.92 shuffled -4.95 sd 2.92 p 0.017
+  shuffled inside daycontext   59 times  Q1 opening, lam 3            real +0.54 shuffled -1.93 sd 1.56 p 0.050
+  shuffled inside daycontext   59 times  Q1 number+total time, lam 3  real +1.12 shuffled -1.74 sd 1.41 p 0.033
+  shuffled inside daycontext   59 times  Q2 eight, lam 10             real -5.56 shuffled -6.21 sd 6.23 p 0.450
+  shuffled inside paircontext  59 times  Q1 eight, lam 3              real +3.92 shuffled -3.88 sd 2.47 p 0.017
+  shuffled inside paircontext  59 times  Q1 opening, lam 3            real +0.54 shuffled -0.83 sd 1.80 p 0.167
+  shuffled inside paircontext  59 times  Q1 number+total time, lam 3  real +1.12 shuffled -1.29 sd 1.56 p 0.050
+  shuffled inside paircontext  59 times  Q2 eight, lam 10             real -5.56 shuffled -9.53 sd 6.19 p 0.267
+signs shuffled inside day+context, lam 30.0 353 times; real Q1/Q2/both [-2.24  6.79  4.55] shuffled mean [-2.92  1.72 -1.19] p [0.48  0.059 0.099]
+signs shuffled inside day+context, lam 100.0 392 times; real Q1/Q2/both [-0.69  5.84  5.16] shuffled mean [-1.15  3.43  2.28] p [0.45  0.16  0.234]

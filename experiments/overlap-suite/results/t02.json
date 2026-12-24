@@ -1,0 +1,33 @@
+{
+  "task_id": "T02",
+  "verdict": "INCONCLUSIVE (underpowered)",
+  "support_ok": false,
+  "n_dev": 427,
+  "n_cue1": 20,
+  "n_cue0": 407,
+  "mixed_dates": 2,
+  "dev_base": 0.38522,
+  "dev_cue": 0.396648,
+  "dev_gain": -0.011429,
+  "dev_rel_pct": -2.967,
+  "full_beta": -0.279832,
+  "sign_folds": "6/7",
+  "jk_min": -0.030748,
+  "jk_max": 0.001638,
+  "p_rot": 0.96,
+  "placebo_gain": -0.00068,
+  "placebo_beta": -0.146025,
+  "later_n": 93,
+  "later_c1": 4,
+  "later_mixed": 3,
+  "later_gain": -0.021118,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": true
+  },
+  "task_name": "a_faster_overlap"
+}

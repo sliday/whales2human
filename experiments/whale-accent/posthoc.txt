@@ -1,0 +1,28 @@
+shuffled over the date       dates, D, shuffled D, p 7 0.2486 0.1253 0.00024993751562109475
+shuffled inside a recording  dates, D, shuffled D, p 7 0.2486 0.1743 0.00024993751562109475
+   2005-01-23 recordings 1 with two whales 1 p 0.0815
+   2005-02-01 recordings 1 with two whales 1 p 0.0135
+   2005-02-03 recordings 1 with two whales 1 p 0.0350
+   2007-02-15 recordings 2 with two whales 2 p 0.0455
+   2008-05-03 recordings 4 with two whales 1 p 0.0010
+   2008-05-04 recordings 4 with two whales 2 p 0.0165
+   2009-01-31 recordings 5 with two whales 2 p 0.2524
+pairs of recordings of one whale on one day 31
+halves inside one recording {'5151': 0.163, '5586': 0.171, '5727': 0.169, '5978': 0.16, '5979': 0.138} 0.1604
+whale  two recordings of a day  two days
+   5151 0.37 0.241
+   5560 0.228 0.187
+   5727 0.227 0.385
+   5978 0.274 0.273
+   5979 0.385 0.442
+   5981 0.5 0.259
+   mean 0.3305 0.298
+one recording against one recording: same day 0.3305 other day 0.3556 whales 6
+AFTER REVIEW
+two recordings of one day, boat files, 2005-2010 whales 4 mean 0.3468
+two recordings of one day, bouts of one tag, 2014-2016 whales 4 mean 0.3105
+tags only, clock order | whales 7 first half against second 0.2454 random halves 0.1613 | two days minus ordered halves 0.0368 bootstrap -0.1132 0.1737 t -0.1948 0.2684 positive 4 of 5
+all days, catalogue order | whales 10 first half against second 0.2393 random halves 0.1618 | two days minus ordered halves 0.055 bootstrap -0.0177 0.114 t -0.0342 0.1442 positive 6 of 7
+one whale on two days, up to 60 days pairs 7 whales 5 mean 0.2638
+one whale on two days, more than 60 days pairs 40 whales 8 mean 0.3536
+same whales in both classes: two days minus against a unit mate 0.065 positive 4 of 6

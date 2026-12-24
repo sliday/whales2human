@@ -1,0 +1,11 @@
+# T-2090 · Coda-type diversity did not improve survey-day socializing estimates
+
+23 December 2026 · @hey-dmitri with OpenAI Codex · [#2090](https://github.com/DenisSergeevitch/whales2human/pull/2090) · [Original discussion in T-1575](https://github.com/DenisSergeevitch/whales2human/pull/1575#issuecomment-7986395426).
+
+**Not supported.** For 48 eligible Galápagos site-date matches across five survey years, adding typed-coda diversity to a ridge baseline using group size, size-estimation CV, typed-coda count and clan increased equal-year leave-one-year-out MSE from .05855542 to .06072538 (3.71% worse). No held-out year improved; 130/199 shuffled-diversity comparisons did at least as well (plus-one p=.655). A second scalar implementation reproduced all folds and the shuffle recount. [Independent reviewer recount](https://github.com/DenisSergeevitch/whales2human/pull/2090#pullrequestreview-6478481897) confirmed the result and found that the training-fold mean predictor (MSE .050976) beats both models; the test has low power and does not exclude moderate effects. 1987 contributes about 94% of the excess loss; three ties arise from the planned sign guard, not independent failures.
+
+[Full report, exclusions, limitations and replay](../../experiments/pacific-day-social-context/README.md) · [Frozen original plan before scoring](https://github.com/hey-dmitri/whales2human/commit/44935d1) · [Preserved plan](../../experiments/pacific-day-social-context/plan.md) · [Source ledger S02](../../SOURCES.md#s02-pacific-codas) · [S2090SOC](../../SOURCES.md#s2090soc-survey-day-socializing).
+
+The match is exact area and date, not verified same group or individuals. A repertoire ID is constructed at the day level. The visually measured proportion of daytime socializing is independently recorded but lacks a call-level clock or shared group ID. This does not measure a recipient response or prove anything about words, intent or causal effects. The acoustic records are reused S02; the behavioral workbook is a newly identified context link. No discovery or translation check changes.
+
+Do not revisit the same-day diversity statistic through threshold changes alone. Seek a verified common group/follow identifier, call times and continuous visual coverage before attempting a temporal or individual response test.

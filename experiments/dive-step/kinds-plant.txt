@@ -1,0 +1,4 @@
+  ble384: 424 whales on their way down, 2000 followers planted, 47% noticed. Moment off by 15 s in the middle, more than a minute in 25%
+  ble705: 367 whales on their way down, 2000 followers planted, 49% noticed. Moment off by 17 s in the middle, more than a minute in 26%
+  ble508: 315 whales on their way down, 2000 followers planted, 57% noticed. Moment off by 23 s in the middle, more than a minute in 29%
+  ble501: 103 whales on their way down, 2000 followers planted, 40% noticed. Moment off by 21 s in the middle, more than a minute in 24%

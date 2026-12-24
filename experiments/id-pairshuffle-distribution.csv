@@ -1,0 +1,10 @@
+view,model,score,count
+all,shape,12,20160
+all,duration,5,11520
+all,duration,6,8640
+clear,shape,6,12
+clear,duration,3,4
+clear,duration,4,8
+ordered,shape,12,480
+ordered,duration,5,192
+ordered,duration,6,288

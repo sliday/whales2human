@@ -1,0 +1,28 @@
+clip 68, 63-swfsc-cces_17-SM3-3_0_1_20181112_183200
+  within 6 h: none
+  nearest in the whole record, h: beaked whale, kind unknown +18.1; beaked whale BW43 -202.5; beaked whale BWC +272.2; dolphin whistles +7.5; Cuvier's beaked whale -9.9
+clip 99, 20-swfsc-pascal_21-1677758505.160911121434
+  within 6 h: Baird's beaked whale: 4554 before, -241.2 to -100.5 min; 8 after, +110.5 to +110.5 min
+  nearest in the whole record, h: Baird's beaked whale -1.7; beaked whale, kind unknown +63.2; porpoise or like -180.2; Cuvier's beaked whale +96.8
+clip 132, 40-swfsc-cces_4-SM3-3_0_1_20180811_200000
+  within 6 h: Cuvier's beaked whale: 32 after, +55.0 to +60.0 min
+  nearest in the whole record, h: Baird's beaked whale -301.9; beaked whale, kind unknown +989.0; Pacific white-sided dolphin -79.1; Hubbs' beaked whale -58.1; Stejneger's beaked whale -18.4; dolphin whistles -112.8; Cuvier's beaked whale +0.9
+clip 181, 39-swfsc-cces_4-SM3-3_0_1_20180801_005200
+  within 6 h: Cuvier's beaked whale: 465 after, +326.7 to +348.4 min
+  nearest in the whole record, h: Baird's beaked whale -42.8; beaked whale, kind unknown +1248.1; Pacific white-sided dolphin +179.4; Hubbs' beaked whale +56.2; Stejneger's beaked whale +29.7; dolphin whistles +145.8; Cuvier's beaked whale +5.4
+clip 223, 38-swfsc-pascal_25-1544081436.160927080142
+  within 6 h: dolphin whistles: 1 before, -401.3 to -151.5 min; 1 over the lead, -108.6 to +230.6 min
+  nearest in the whole record, h: Baird's beaked whale -14.0; beaked whale, kind unknown -9.3; dolphin whistles +0.0; Cuvier's beaked whale -34.6
+clip 232, 65-swfsc-cces_17-SM3-3_0_1_20181120_012000
+  within 6 h: none
+  nearest in the whole record, h: beaked whale, kind unknown -156.5; beaked whale BW43 -377.3; beaked whale BWC +97.4; dolphin whistles -21.5; Cuvier's beaked whale +7.5
+clip 249, 63-swfsc-cces_17-SM3-3_0_1_20181109_110800
+  within 6 h: none
+  nearest in the whole record, h: beaked whale, kind unknown +97.5; beaked whale BW43 -123.1; beaked whale BWC +351.6; dolphin whistles -25.5; Cuvier's beaked whale -10.9
+clip 328, 40-swfsc-cces_4-SM3-3_0_1_20180809_223200
+  within 6 h: Cuvier's beaked whale: 14 before, -156.3 to -155.8 min; 5 after, +204.0 to +204.1 min
+  nearest in the whole record, h: Baird's beaked whale -256.5; beaked whale, kind unknown +1034.4; Pacific white-sided dolphin -33.7; Hubbs' beaked whale -12.7; Stejneger's beaked whale -23.8; dolphin whistles -67.4; Cuvier's beaked whale -2.6
+clip 379, 38-swfsc-pascal_25-1544081436.160925134740
+  within 6 h: dolphin whistles: 5 before, -330.6 to -30.4 min; 1 over the lead, -6.3 to +251.2 min
+  nearest in the whole record, h: Baird's beaked whale +28.1; beaked whale, kind unknown -16.0; dolphin whistles +0.0; Cuvier's beaked whale +7.6
+every kind found within 6 h is named in the row of its lead on the page

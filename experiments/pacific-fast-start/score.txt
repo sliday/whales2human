@@ -1,0 +1,66 @@
+Searched 175579 hours of 75 deployments: 84779 calls, 113 with a readable minute after them, 55 encounters. Encounters with a fast start 18, with a slower one 42.
+
+PRIMARY. First call of each kind per encounter, caller sinking in the next minute:
+  fast start   1 of 18 (6%, 0 to 27)
+  slower start 5 of 42 (12%, 4 to 26)
+  one-sided p 0.895. DOES NOT CARRY OVER
+
+Where callers go (sinking, level, rising), first calls:
+  fast start    1 13 4  level 13 of 18 (72%, 47 to 90)
+  slower start  5 35 2  level 35 of 42 (83%, 69 to 93)
+  ordinary clicking, strongest line of a minute: 499 3946 350  sinking 10%
+  ordinary clicking, strongest line of a minute, April to November, when no humpback sings: 336 2741 219  sinking 10%
+
+All scored calls, each encounter one vote:
+  fast    sinking 7% (0 to 20), calls 28
+  slower  sinking 16% (6 to 27), calls 85
+  difference -9 points (-24 to +8)
+
+Encounters with both kinds, first calls: 5. Only the fast caller sinks 1, only the slower 0, both 0, neither 4
+
+At the same echo delay (deeper or steeper callers have longer delays), all scored calls:
+    30 to  100 ms: fast 3 of 14, slower 5 of 31, encounters 19
+   100 to  200 ms: fast 0 of 1, slower 2 of 12, encounters 10
+   200 to  400 ms: fast 0 of 3, slower 3 of 15, encounters 9
+   400 to 1200 ms: fast 0 of 10, slower 2 of 27, encounters 22
+
+The rival, movement before the call. First calls that are readable on both sides:
+  fast    sinking before      sinking after 0 of 0
+  fast    not sinking before  sinking after 1 of 13
+  slower  sinking before      sinking after 0 of 2
+  slower  not sinking before  sinking after 0 of 18
+  right forecasts of 33: opening 21, earlier movement 30, always 'not sinking' 32
+
+Other choices, first calls (sinking of fast, of slower, one-sided p):
+  sinking from 0.2 ms/s              2 of 18, 9 of 42, p 0.91
+  sinking from 0.5 ms/s              0 of 18, 3 of 42, p 1
+  fast below 400 ms                  1 of 12, 5 of 48, p 0.755
+  fast below 600 ms                  3 of 30, 4 of 35, p 0.718
+  sinking if any line within 2 of z  7 of 18, 16 of 42, p 0.588
+  stronger lines, z from 8           1 of 11, 3 of 29, p 0.74
+  single calls too                   3 of 31, 8 of 77, p 0.665
+  fast calls of five clicks only     0 of 6, 5 of 42, p 1
+  without the check above 3 kHz      1 of 36, 6 of 48, p 0.984
+  calls amid song too                5 of 41, 8 of 75, p 0.513
+  amid song if low sound under -2 dB 1 of 22, 5 of 49, p 0.902
+  without the checks of beat.py      10 of 117, 41 of 282, p 0.968
+  echo later than 60 ms              1 of 14, 4 of 33, p 0.845
+  only crosssm                       0 of 1, 0 of 1, p 1
+  only hawaii                        0 of 2, 2 of 8, p 1
+  only kauai                         1 of 1, 0 of 3, p 0.25
+  only marianas                      0 of 10, 2 of 19, p 1
+  only phr                           0 of 3, 1 of 9, p 1
+  only wake                          0 of 1, 0 of 2, p 1
+
+The blind look at every call that votes (looks.csv), program against eye:
+  program down  eye down 5, eye level 1, eye up 0, eye cannot tell 0
+  program level eye down 0, eye level 36, eye up 0, eye cannot tell 12
+  program up    eye down 0, eye level 1, eye up 3, eye cannot tell 2
+  fast   starts: clear call 13, not clear 5
+  slower starts: clear call 21, not clear 21
+  clear calls only   0 of 13, 1 of 21, p 1. DOES NOT CARRY OVER
+  the eye's reading  0 of 12, 5 of 34, p 1. DOES NOT CARRY OVER
+  both               0 of 9, 1 of 19, p 1. DOES NOT CARRY OVER
+  VERDICT, which must be the same for all calls that vote and for the clear ones alone: DOES NOT CARRY OVER
+
+False lines: looking before the clicks, where no echo can be, gives 13 lines against 121 real ones.

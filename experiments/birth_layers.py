@@ -10,7 +10,8 @@ from decimal import Decimal
 from pathlib import Path
 from statistics import median
 
-from .closing import HASHES, opening
+from .check_inputs import manifest
+from .closing import CSV_FILES, opening
 
 S = 10**9
 WORKBOOK = "b186685bc3d0eee0c188c21e47a23f57044bf6b973e6759e2e2777db8ddf4625"
@@ -30,7 +31,7 @@ def read(path):
             book.close()
     else:
         data = path.read_bytes()
-    if hashlib.sha256(data).hexdigest() != HASHES["birth"]:
+    if hashlib.sha256(data).hexdigest() != manifest()[CSV_FILES["birth"]]:
         raise ValueError("Bytes differ from the S05 CSV")
     return data
 

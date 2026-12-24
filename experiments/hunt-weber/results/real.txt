@@ -1,0 +1,14 @@
+tags 150, with four bins over a range of 1.6 or more 144, clicks 3890587, usual gap from 0.13 to 1.40 s
+beta, as marked, the vote: 0.86 (95% 0.76 to 0.96) over 144 tags, quartiles 0.49 to 1.15
+beta, marking error of 3 ms taken out: 1.21 (95% 1.07 to 1.36) over 144 tags, quartiles 0.64 to 1.63
+error of one gap at 0.6 s: 2.1% of it in the median tag
+   Azores: 0.82 (0.66 to 0.99), 29 tags
+   Delaware: 1.46 (0.85 to 2.19), 7 tags
+   Dominica: 0.83 (0.62 to 1.04), 32 tags
+   GoM: 1.15 (0.85 to 1.45), 21 tags
+   Kaikoura: 0.28 (0.17 to 0.40), 6 tags
+   Mediterranean: 0.96 (0.74 to 1.17), 8 tags
+   Norway: 0.75 (0.49 to 0.96), 9 tags
+   no place: 0.71 (0.56 to 0.85), 32 tags
+   error in % of the gap, median over tags: 0.27 s 2.6 (87), 0.31 s 2.5 (99), 0.35 s 2.3 (117), 0.41 s 2.0 (136), 0.47 s 2.0 (142), 0.54 s 2.1 (143), 0.62 s 2.1 (144), 0.71 s 2.1 (142), 0.82 s 1.9 (131), 0.94 s 2.0 (109), 1.08 s 2.2 (83), 1.25 s 2.4 (63), 1.43 s 2.0 (34), 1.65 s 2.0 (13)
+   between tags: slope 1.21

@@ -1,0 +1,23 @@
+1. HITS BY YEAR
+  1998-2010 [4, 13, 7, 7, 9, 5, 13, 10, 8, 12, 21, 10, 10] 129
+  2011-2023 [14, 10, 10, 14, 15, 14, 17, 20, 18, 15, 8, 9, 12] 176 ; all 305
+  the plan lists for 2011-2023 [14, 10, 10, 14, 15, 15, 19, 21, 18, 17, 8, 9, 12] 182 ; its first 13 years agree: True
+  2016: plan 15, counted 14; hits at stations numbered above 149: [523]
+  2017: plan 19, counted 17; hits at stations numbered above 149: [523, 535]
+  2018: plan 21, counted 20; hits at stations numbered above 149: [523]
+  2020: plan 17, counted 15; hits at stations numbered above 149: [523, 535]
+  damage noted at any station that is not among the 73: {2012: [40], 2014: [42], 2016: [54, 523, 535], 2017: [523, 535], 2018: [523], 2020: [523, 535]}
+  the same with a whale seen: {2012: [40], 2014: [42], 2016: [523], 2017: [523, 535], 2018: [523], 2020: [523, 535]}
+2. YEARS WITHOUT A NEWLY HIT STATION
+  such years in 1998-2010: [2006, 2007, 2010]
+  left out (the program): 10 points, slope 56.3 km a year, r2 0.54, passes True
+  farthest hit of each year, new or not: 13 points, slope 42.4 km a year, r2 0.47, passes True
+  counted as 0 km: 13 points, slope -0.1 km a year, r2 0.00, passes False
+  given the farthest station reached so far: 13 points, slope 60.4 km a year, r2 0.65, passes True
+3. MAIN TEST, 87.2 km, 400000 orders; an order is kept if its first 13 years pass the 2014 test
+  left out (the program): kept 16501, p = 0.0141
+  farthest hit of each year, new or not: kept 12505, p = 0.0307
+  counted as 0 km: kept 311, p = 0.0288   (the real years do not pass this reading)
+  given the farthest station reached so far: kept 90765, p = 0.0085
+  left out, and also farthest hit of each year: kept 4836, p = 0.0289
+  orders with fewer than 5 points when such years are left out: 27

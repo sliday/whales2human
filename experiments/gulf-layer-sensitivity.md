@@ -1,0 +1,3 @@
+# Coverage sensitivity · 23 December 2026
+
+After the [frozen test](gulf-layer-plan.md) gave one joint history and no matches, before scoring this variant, change the observation model only. Keep ≥10 marks per bin but require only the last mark within 10 s of the right edge. Remove first-edge and internal gap restrictions. Keep deep history and all other rules including clocks, matching and support criteria. This tests whether sparse terminal samples can support the same contrast when complete trains cannot. The median now mixes potentially disconnected stretches and depths can be stale by 10 s. Exploratory only. No replacement of the primary or further tuning.

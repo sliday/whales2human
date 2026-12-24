@@ -1,0 +1,18 @@
+a start and another whale's start
+   13 to  14 degrees  +1.35 in 100 [+1.04, +1.66]  877 pairs, 617 by chance
+   14 to  20 degrees  +0.22 in 100 [+0.04, +0.41]  450 pairs, 407 by chance
+   20 to  30 degrees  -0.14 in 100 [-0.34, +0.06]  530 pairs, 556 by chance
+   30 to  60 degrees  -0.23 in 100 [-0.55, +0.07]  1068 pairs, 1113 by chance
+   60 to  90 degrees  +0.31 in 100 [+0.06, +0.55]  837 pairs, 778 by chance
+   90 to 135 degrees  -0.15 in 100 [-0.43, +0.15]  822 pairs, 851 by chance
+  135 to 180 degrees  +0.07 in 100 [-0.19, +0.36]  856 pairs, 842 by chance
+   20 to 180 degrees  -0.14 in 100 [-0.80, +0.57]  4113 pairs, 4140 by chance
+a stop and another whale's stop
+   13 to  14 degrees  +1.13 in 100 [+0.83, +1.42]  896 pairs, 672 by chance
+   14 to  20 degrees  +0.38 in 100 [+0.19, +0.59]  499 pairs, 423 by chance
+   20 to  30 degrees  -0.14 in 100 [-0.36, +0.06]  596 pairs, 625 by chance
+   30 to  60 degrees  -0.34 in 100 [-0.61, -0.07]  1117 pairs, 1185 by chance
+   60 to  90 degrees  -0.03 in 100 [-0.24, +0.18]  794 pairs, 800 by chance
+   90 to 135 degrees  +0.05 in 100 [-0.20, +0.30]  911 pairs, 902 by chance
+  135 to 180 degrees  +0.01 in 100 [-0.26, +0.27]  851 pairs, 849 by chance
+   20 to 180 degrees  -0.46 in 100 [-1.06, +0.14]  4269 pairs, 4360 by chance

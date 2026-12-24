@@ -81,6 +81,8 @@ Held-out cases where adding the cue changed the loss most, at most one per date.
 
 Roles are local labels, not identified animals. The partial annotation cannot prove silence, so a missing start may be an unmarked one. Click count stands in for rhythm type. The seven development dates have been reused by many studies, and the six later dates are spent. This is one of 21 tests by one owner on the same data. Treat any nominal success as a lead for new recordings, not as a finding.
 
+**Power under missing codas** (added 2026-12-22, [#1761](https://github.com/DenisSergeevitch/whales2human/pull/1761)). S01 may lack codas. How many is not known. In 100 made tables where every interrupted role waited one more of its last intervals, this rule found the effect in 94. With 17% or 31% of the other roles' codas dropped at random it found it in 64 and 42. These are strong planted effects, so this null result says little about weak ones. [Script](../../experiments/series_missing_codas.py).
+
 ## Next decisive test
 
 Freeze the corrected rule and score it once on independent encounters with localized, fully marked voices. For reply tests, include the shared tempo or activity of the preceding minute in the baseline.

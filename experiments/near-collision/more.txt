@@ -1,0 +1,5 @@
+30 ms ahead of time: as low as the real pairs in 0 of 60, mean +1.22
+50 ms ahead of time: as low as the real pairs in 0 of 60, mean +3.32
+30 ms, each tag dodges with chance one half: as low as the real pairs in 0 of 60, mean +0.93
+50 ms, each tag dodges with chance one half: as low as the real pairs in 0 of 60, mean +2.37
+50 ms, each tag dodges with chance one quarter: as low as the real pairs in 0 of 60, mean +1.22

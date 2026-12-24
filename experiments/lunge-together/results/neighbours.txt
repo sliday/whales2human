@@ -1,0 +1,2 @@
+Bm160716-A20 and Bm160717-A21, 10.4 h within 0.5 km, 177 and 286 lunges: 10% in step at a lag of -22 s, by chance 12%, p 0.9795
+Bm200916-TDR15 and Bm200916-TDR18, 3.0 h within 2 km, 35 and 39 lunges: 14% in step at a lag of 14 s, by chance 11%, p 0.1539

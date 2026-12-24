@@ -1,0 +1,8 @@
+whales that lost each other meet by accident only          yes   0%  no  62%  undecided  38%  short only   0%  strict alone   4%  losses   69  days  457  by accident 12.2  meetings  11  ratio 0.97 (0.48 to 1.67)
+1 in 50 days a lost whale turns back to its group          yes   2%  no  46%  undecided  50%  short only   2%  strict alone   8%  losses   78  days  496  by accident 13.6  meetings  17  ratio 1.24 (0.75 to 1.93)
+1 in 20 days                                               yes  46%  no   2%  undecided  38%  short only  14%  strict alone  55%  losses   88  days  465  by accident 13.3  meetings  29  ratio 2.19 (1.41 to 3.32)
+1 in 10 days                                               yes  80%  no   0%  undecided   4%  short only  16%  strict alone  82%  losses   97  days  457  by accident 13.0  meetings  43  ratio 3.32 (2.01 to 5.00)
+artefact: 5% of positions wrong by 50 km, groups break     yes   0%  no  54%  undecided  46%  short only   0%  strict alone   2%  losses   70  days  447  by accident 11.3  meetings  12  ratio 1.01 (0.47 to 1.66)
+artefact: the same, but groups never break                 yes   4%  no   5%  undecided  50%  short only  40%  strict alone   5%  losses   26  days  139  by accident  3.7  meetings   7  ratio 1.84 (0.64 to 6.98)
+artefact: 15% of positions wrong, groups never break       yes  10%  no   0%  undecided   0%  short only  89%  strict alone  10%  losses   54  days  172  by accident  4.2  meetings  32  ratio 7.66 (3.39 to 19.31)
+artefact: all share a yearly drift of 200 km               yes   0%  no  52%  undecided  48%  short only   1%  strict alone   4%  losses   72  days  471  by accident 11.8  meetings  12  ratio 1.00 (0.48 to 1.88)

@@ -1,0 +1,76 @@
+2015-03-02 sw061b 1284 126.0372 25086.9932
+2015-03-19 sw078a 185 408.5222 9476.251
+2015-03-19 sw078b 20 1939.7778 13222.8514
+2015-03-19 sw078c 59 697.165 21326.7315
+2015-03-26 sw085a 436 53.6573 22550.7217
+2015-03-31 sw090a 334 607.2227 33734.3881
+2015-03-31 sw090b 297 3273.0228 32284.7423
+2014-04-16 sw106a 107 10000.4041 31397.0402
+2014-04-16 sw106b 68 26934.4242 27710.5666
+2014-04-24 sw114a 1 24044.2975 24044.2975
+2014-04-24 sw114b 50 3535.5643 21878.8125
+2014-04-29 sw119a 95 1975.9173 4506.4319
+2014-04-29 sw119b 94 105.7594 2636.2593
+T-34 546 targets 57 REC {'no own previous coda of this length': 645, 'no heard cue': 1605, 'no unheard mirror': 196, 'n<3 or zero duration': 13, 'duplicate view on another tag': 25}
+P/H/F uses of targets [268, 232, 283]
+Distinct reused targets 459
+target-only 0.05 D -0.068271 [-0.240287,+0.069199] omissions+ 0 wins 5 pass False
+target-only 0.10 D -0.012046 [-0.175009,+0.118189] omissions+ 1 wins 5 pass False
+target-only 0.15 D +0.044179 [-0.109730,+0.167178] omissions+ 5 wins 6 pass False
+target-only 0.20 D +0.100404 [-0.044452,+0.216168] omissions+ 6 wins 6 pass False
+target-only 0.25 D +0.156628 [+0.020826,+0.265157] omissions+ 6 wins 6 pass True
+2014-04-24 15 omitted D +0.156928 MSE 0.004102 0.000821
+2014-04-29 10 omitted D +0.144490 MSE 0.027088 0.011063
+2015-03-02 253 omitted D +0.086199 MSE 0.050935 0.029200
+2015-03-19 47 omitted D +0.153342 MSE 0.024223 0.010483
+2015-03-26 117 omitted D +0.188206 MSE 0.012035 0.008574
+2015-03-31 104 omitted D +0.157553 MSE 0.031466 0.012027
+target-only 0.30 D +0.212853 [+0.086104,+0.314147] omissions+ 6 wins 6 pass True
+target-only 0.35 D +0.269078 [+0.151383,+0.363136] omissions+ 6 wins 6 pass True
+target-only 0.40 D +0.325303 [+0.216661,+0.412126] omissions+ 6 wins 6 pass True
+target-only 0.45 D +0.381528 [+0.281939,+0.461115] omissions+ 6 wins 6 pass True
+target-only 0.50 D +0.437752 [+0.347217,+0.510105] omissions+ 6 wins 6 pass True
+target-only first pass 0.25
+consistent 0.05 D -0.097239 [-0.270143,+0.090601] omissions+ 0 wins 5 pass False
+consistent 0.10 D -0.065331 [-0.230763,+0.147213] omissions+ 0 wins 5 pass False
+consistent 0.15 D -0.028897 [-0.185549,+0.196656] omissions+ 1 wins 5 pass False
+consistent 0.20 D +0.011852 [-0.134800,+0.241901] omissions+ 3 wins 6 pass False
+consistent 0.25 D +0.056652 [-0.078861,+0.289318] omissions+ 6 wins 6 pass False
+2014-04-24 15 omitted D +0.056835 MSE 0.002636 0.000970
+2014-04-29 10 omitted D +0.042593 MSE 0.027448 0.012314
+2015-03-02 253 omitted D +0.031948 MSE 0.043488 0.027605
+2015-03-19 47 omitted D +0.033956 MSE 0.022348 0.009882
+2015-03-26 117 omitted D +0.084693 MSE 0.010502 0.009147
+2015-03-31 104 omitted D +0.062309 MSE 0.026548 0.012645
+H overrun / F overlap at .25, target lines [] []
+post hoc recorded F only D +0.161132 [+0.001222,+0.344528] omissions+ 6 wins 6 pass True
+consistent 0.30 D +0.105214 [-0.018125,+0.341207] omissions+ 6 wins 6 pass False
+consistent 0.35 D +0.157250 [+0.046970,+0.398709] omissions+ 6 wins 6 pass True
+consistent 0.40 D +0.212484 [+0.115933,+0.452140] omissions+ 6 wins 6 pass True
+consistent 0.45 D +0.270659 [+0.188219,+0.509286] omissions+ 6 wins 6 pass True
+consistent 0.50 D +0.331533 [+0.263228,+0.563663] omissions+ 6 wins 6 pass True
+consistent first pass 0.35
+lead 0.3 {'no P': 238, 'no H': 1568, 'scored other': 377, 'scored longer': 253, 'invalid P': 5, 'other tag': 588, 'missing longer': 1} changed by rotation 587
+2014-04-16 4 MSE base H rotated 0.046929 0.042651 0.047351 worse 2 largest miss ((3134, 3132, 3133), 0.05586058475176031)
+2014-04-29 8 MSE base H rotated 0.005703 0.009609 0.006126 worse 5 largest miss ((3444, 3442, 3443), 0.017889999438084635)
+2015-03-02 341 MSE base H rotated 0.066307 0.058604 0.061938 worse 187 largest miss ((970, 946, 968), 0.10372299618099468)
+2015-03-19 55 MSE base H rotated 0.042119 0.033910 0.042244 worse 18 largest miss ((1369, 1366, 1367), 0.05692859291783079)
+2015-03-26 137 MSE base H rotated 0.012408 0.015347 0.012722 worse 52 largest miss ((1712, 1710, 1711), 0.067248194721593)
+2015-03-31 85 MSE base H rotated 0.031494 0.023232 0.025571 worse 17 largest miss ((2219, 2214, 2218), 0.06453603865812504)
+n 630 wins 4 / 6 gain +0.003601 [-0.000534,+0.007412] rotated +0.001501 without 2015-03-02 +0.002781
+lead 0.0 {'no P': 238, 'no H': 1540, 'scored other': 383, 'scored longer': 275, 'invalid P': 5, 'other tag': 588, 'missing other': 1} changed by rotation 614
+2014-04-16 4 MSE base H rotated 0.048157 0.045985 0.048422 worse 2 largest miss ((3134, 3132, 3133), 0.061112003830207456)
+2014-04-29 9 MSE base H rotated 0.005155 0.008146 0.004942 worse 6 largest miss ((3444, 3442, 3443), 0.014873814441886674)
+2015-03-02 355 MSE base H rotated 0.066399 0.059135 0.063145 worse 199 largest miss ((1189, 1185, 1187), 0.10211152617667942)
+2015-03-19 57 MSE base H rotated 0.041605 0.034251 0.040585 worse 19 largest miss ((1369, 1366, 1367), 0.054218762518891586)
+2015-03-26 146 MSE base H rotated 0.014934 0.015430 0.013850 worse 51 largest miss ((1866, 1863, 1864), 0.06097835394917345)
+2015-03-31 87 MSE base H rotated 0.031013 0.022947 0.025828 worse 17 largest miss ((2219, 2214, 2218), 0.06246433838414061)
+n 658 wins 4 / 6 gain +0.003561 [+0.000006,+0.006697] rotated +0.001749 without 2015-03-02 +0.002821
+lead 1.0 {'no P': 238, 'no H': 1612, 'scored other': 355, 'scored longer': 231, 'invalid P': 5, 'other tag': 588, 'missing longer': 1} changed by rotation 545
+2014-04-16 3 MSE base H rotated 0.045063 0.018216 0.025138 worse 2 largest miss ((3229, 3226, 3228), 0.01054319559494524)
+2014-04-29 7 MSE base H rotated 0.006415 0.013312 0.007504 worse 5 largest miss ((3444, 3442, 3443), 0.02365792061641832)
+2015-03-02 308 MSE base H rotated 0.063124 0.052422 0.058568 worse 169 largest miss ((275, 272, 273), 0.0877160378488046)
+2015-03-19 53 MSE base H rotated 0.042989 0.033748 0.043320 worse 20 largest miss ((1369, 1366, 1367), 0.06756849993899466)
+2015-03-26 133 MSE base H rotated 0.012141 0.015642 0.012774 worse 57 largest miss ((1812, 1808, 1811), 0.08788821687782696)
+2015-03-31 82 MSE base H rotated 0.031900 0.022707 0.026145 worse 16 largest miss ((2219, 2214, 2218), 0.0750049770378845)
+n 586 wins 4 / 6 gain +0.007597 [-0.000716,+0.016156] rotated +0.004697 without 2015-03-02 +0.006977

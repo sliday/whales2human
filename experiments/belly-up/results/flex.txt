@@ -1,0 +1,7 @@
+minus: the gap is longer with the belly up; plus: longer with the back up
+back up, tilt in steps of 5 degrees, the rest as planned: +5.7% (95% by date +2.9 to +8.9), plus on 18 of 22, two-sided p 0.0004
+back up, tilt in steps of 10 degrees and depth of 50 m: +4.3% (95% by date +2.2 to +6.4), plus on 15 of 22, two-sided p 0.0009
+clear back up against clear belly up, tilt in steps of 5 degrees, all windows but those on a side: +2.5% (95% by date +0.6 to +4.2), plus on 17 of 22, two-sided p 0.0115
+clear back up against clear belly up, tilt in steps of 5 degrees, nose within 20 degrees of level, without those on a side: +3.8% (95% by date +1.7 to +6.1), plus on 15 of 20, two-sided p 0.0030
+clear back up against clear belly up, each dive with its own steps of 10 degrees (1053 windows belly up): +1.9% (95% by date -0.1 to +4.2), plus on 14 of 22, two-sided p 0.0809
+clear back up against clear belly up, each dive with its own steps of 5 degrees (824 windows belly up): +1.5% (95% by date -1.2 to +4.4), plus on 12 of 21, two-sided p 0.2683

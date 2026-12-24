@@ -1,0 +1,8 @@
+14 dates, 22 tags
+answer, limit | false yes at 14 days: nobody, any sound 33% | days needed 33%, 50%
+call, 6 | 0.0, 2.2 | 11, 9
+call, 8 | 0.0, 4.1 | 11, 8
+turn, 6 | 5.0, 4.4 | 16, 10
+turn, 8 | 5.1, 4.9 | 12, 9
+dive, 6 | 1.6, 2.8 | 22, 14
+dive, 8 | 1.4, 4.1 | 18, 12

@@ -1,0 +1,5 @@
+planted +0%: held in 3% of 400 draws
+planted -4%: held in 57% of 400 draws
+planted -9%: held in 99% of 400 draws
+planted -17%: held in 100% of 400 draws
+305 whales by day in 30 weeks, 558 in the evening in 22 weeks

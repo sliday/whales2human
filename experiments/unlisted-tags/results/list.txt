@@ -1,0 +1,3 @@
+150 tags in the click table, 118 of them in the list; not listed 32 tags with 3,696,933 of 7,559,858 clicks
+   sw05_199a, sw05_199b, sw05_199c, sw08_152a, sw09_141a, sw09_142a, sw09_160a, sw16_126a, sw16_130a, sw16_134b, sw16_135a, sw16_136a, sw17_180a, sw17_182a, sw17_182b, sw17_184a, sw17_186a, sw17_186b, sw17_188a, sw17_191a, sw19_241a, sw19_241b, sw19_243a, sw19_245a, sw19_248a, sw19_248b, sw19_250a, sw19_253c, sw19_254a, sw19_255b, sw19_255c, sw19_259b
+   sharing a date with a listed tag: sw16_134b, sw19_253c, sw19_259b

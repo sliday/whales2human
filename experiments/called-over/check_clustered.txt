@@ -1,0 +1,6 @@
+longer 0.05 in share of days 1 Counter({'yes': 90, 'undecided': 6, 'no': 4}) mean 0.1 4.4
+longer 0.1 in share of days 0.5 Counter({'yes': 73, 'undecided': 24, 'no': 3}) mean 0.2 4.6
+longer 0.2 in share of days 0.25 Counter({'undecided': 51, 'yes': 36, 'no': 13}) mean 0.1 4.4
+shorter 0.05 in share of days 1 Counter({'yes': 89, 'undecided': 6, 'no': 5}) mean 4.1 0.3
+shorter 0.1 in share of days 0.5 Counter({'yes': 60, 'undecided': 34, 'no': 6}) mean 4.1 0.3
+shorter 0.2 in share of days 0.25 Counter({'undecided': 48, 'yes': 43, 'no': 9}) mean 4.6 0.5

@@ -1,0 +1,6 @@
+pieces of 60 s: at the turn +13.1%, false turns head down +3.6% (10 rests), head up -1.0% (12 rests)
+   true turn above false ones head down: +7.9% in 10 rests, larger in 7, two-sided p 0.0234
+   true turn above false ones head up: +14.1% in 12 rests, larger in 12, two-sided p 0.0005
+pieces of 90 s: at the turn +10.2%, false turns head down +5.1% (9 rests), head up -0.7% (12 rests)
+   true turn above false ones head down: +2.9% in 9 rests, larger in 5, two-sided p 0.3984
+   true turn above false ones head up: +10.9% in 12 rests, larger in 11, two-sided p 0.0010

@@ -1,0 +1,35 @@
+exact seconds 0 / 291
+original 0 150
+detector [('H', 130), ('L', 167), ('ambiguous', 58), ('clipped', 8), ('loud', 1336), ('near', 19), ('outside', 408), ('weak', 546)]
+histories [('A', 63), ('A_age', 27), ('B', 153), ('edge', 5), ('issued_longer', 29), ('issued_shorter', 20), ('missing_longer', 3), ('missing_shorter', 6)] issued 49
+L 70 peak ms / amplitude, all odd even
+2.000000 0.071874
+2.000000 0.086244
+2.000000 0.057504
+H 55 peak ms / amplitude, all odd even
+2.000000 0.043496
+5.312500 0.032419
+2.000000 0.054995
+original 150 358
+detector [('H', 119), ('L', 83), ('ambiguous', 130), ('clipped', 6), ('loud', 1753), ('near', 14), ('outside', 658), ('weak', 743)]
+histories [('A', 22), ('A_age', 40), ('B', 129), ('issued_longer', 10), ('issued_shorter', 1), ('missing_longer', 2), ('missing_shorter', 1)] issued 11
+L 19 peak ms / amplitude, all odd even
+4.854167 0.054357
+2.229167 0.059412
+4.854167 0.083517
+H 17 peak ms / amplitude, all odd even
+2.000000 0.058982
+5.312500 0.046584
+2.000000 0.084514
+seismic primary
+detector [('H', 82), ('L', 43), ('ambiguous', 46), ('clipped', 54), ('loud', 7367), ('near', 10), ('outside', 5711), ('weak', 1421)]
+histories [('A', 2), ('A_age', 62), ('B', 61)] issued 0
+B frame block age a0 a b0 b target(0=missing) [frames]
+no score
+seismic strict
+detector [('H', 66), ('L', 22), ('ambiguous', 13), ('clipped', 54), ('loud', 7367), ('near', 3), ('outside', 4131), ('weak', 3078)]
+histories [('A_age', 40), ('B', 48)] issued 0
+no score
+seismic offset
+detector [('H', 13), ('L', 20), ('ambiguous', 21), ('clipped', 54), ('loud', 7367), ('near', 1), ('outside', 124), ('weak', 7134)]
+histories [('B', 33)] issued 0

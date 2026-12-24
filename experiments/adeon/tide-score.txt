@@ -1,0 +1,12 @@
+heading-windows.csv: 627 whales, 44 station-days, 177569 pairs more than a day apart
+  M2 12.42 h  -0.0121, without a tide 0 with sd 0.0116, p 0.833. Excluded from 0.01 up
+  S2 12.00 h  +0.0119, without a tide 0 with sd 0.0125, p 0.193. Excluded from 0.07 up
+  N2 12.66 h  +0.0159, without a tide 0 with sd 0.0123, p 0.117. Excluded from 0.08 up
+  K1 23.93 h  -0.0129, without a tide 0 with sd 0.0118, p 0.865. Excluded from 0.02 up
+  O1 25.82 h  +0.0061, without a tide 0 with sd 0.0114, p 0.250. Excluded from 0.07 up
+season-windows.csv: 521 whales, 40 station-days, 52191 pairs more than a day apart
+  M2 12.42 h  +0.0166, without a tide 0 with sd 0.0371, p 0.295. Excluded from 0.12 up
+  S2 12.00 h  +0.0367, without a tide 0 with sd 0.0330, p 0.150. Excluded from 0.16 up
+  N2 12.66 h  -0.0215, without a tide 0 with sd 0.0361, p 0.672. Excluded from 0.05 up
+  K1 23.93 h  +0.1015, without a tide 0 with sd 0.0385, p 0.010. Excluded from 0.36 up
+  O1 25.82 h  +0.0451, without a tide 0 with sd 0.0406, p 0.145. Excluded from 0.23 up

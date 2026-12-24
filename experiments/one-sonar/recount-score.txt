@@ -1,0 +1,19 @@
+86 stretches, 40.99 h joint, 39.05 h that count, 9 dates, 14 pairs
+NEAR, nine dates                   seen    3728  expected   3268.4  ratio 1.0894  sd 0.0429  95% 1.0015-1.1851  p low 0.9847  p high 0.0154
+mean of the null log ratio -0.0079  score 0.0857
+  sw14_119:  6 stretches  2.15 h, left out  5.5%, silent 8.6% and 10.0%, seen    60 expected    65.1 ratio 0.959  without this date 1.1070
+  sw15_061:  5 stretches  2.78 h, left out  4.6%, silent 14.8% and 10.7%, seen   152 expected   161.0 ratio 0.959  without this date 1.1069
+  sw15_078: 15 stretches  5.26 h, left out  1.0%, silent 12.5% and 10.0%, seen   205 expected   240.3 ratio 0.882  without this date 1.1185
+  sw15_090:  6 stretches  3.57 h, left out  3.1%, silent 13.3% and 12.8%, seen   215 expected   221.0 ratio 0.979  without this date 1.1041
+  sw15_091:  7 stretches  2.85 h, left out  5.7%, silent 13.2% and 14.7%, seen   196 expected   193.0 ratio 1.012  without this date 1.0995
+  sw18_140:  8 stretches  3.65 h, left out  3.1%, silent 6.1% and 6.5%, seen    58 expected    53.9 ratio 1.036  without this date 1.0963
+  sw21_215:  6 stretches  1.93 h, left out  0.6%, silent 9.0% and 8.2%, seen   165 expected    53.4 ratio 1.985  without this date 1.0107
+  sw02_254: 11 stretches  6.42 h, left out  0.9%, silent 15.2% and 17.1%, seen   683 expected   617.3 ratio 1.097  without this date 1.0885
+  sw19_241: 22 stretches 10.44 h, left out 10.0%, silent 16.8% and 26.3%, seen  1994 expected  1663.5 ratio 1.192  without this date 1.0773
+three dates with buzzes            seen    2217  expected   1770.7  ratio 1.3483  sd 0.0848  95% 1.1417-1.5922  p low 0.9999  p high 0.0002
+the other six                      seen    1511  expected   1497.7  ratio 0.9793  sd 0.0487  95% 0.8902-1.0774  p low 0.3861  p high 0.6139
+13 stretches, 5.63 h joint, 5.62 h that count, 2 dates, 2 pairs
+FAR pairs                          seen     960  expected   1007.4  ratio 0.7953  sd 0.1077  95% 0.6440-0.9821  p low 0.0037  p high 0.9963
+  sw17_182: 1 stretches, seen 55 expected 126.5 ratio 0.617
+  sw17_186: 12 stretches, seen 905 expected 880.9 ratio 1.026
+reading: Silent together

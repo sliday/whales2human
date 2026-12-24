@@ -1,0 +1,50 @@
+dates 23, listener-days 200, moments 30360, stays 1658, move calls 2458
+1. cues 442, left out 195, choruses 121; placebo 369, left out 154
+   15 m: 50 left, 33.64 expected, ratio 1.49 (1.05 to 2.14), T-128 p 0.0017; placebo 39 left, 30.02 expected, p 0.0440
+   22 m: 17 left, 14.10 expected, ratio 1.21 (0.60 to 1.99), T-128 p 0.2403; placebo 20 left, 13.03 expected, p 0.0317
+   30 m: 5 left, 4.36 expected, ratio 1.15 (0.20 to 2.72), T-128 p 0.4435; placebo 4 left, 4.85 expected, p 0.7292
+2. strangers, 15 m: middle 0.71, p 0.005
+2. strangers, 22 m: middle 0.68, p 0.010
+2. strangers, 30 m: middle 0.63, p 0.134
+3. any calls, 15 m: middle 0.78, 393 cues; move over any 1.88 (1.34 to 2.71)
+3. any calls, 22 m: middle 0.83, 393 cues; move over any 1.48 (0.77 to 2.52)
+3. any calls, 30 m: middle 0.75, 393 cues; move over any 1.60 (0.35 to 3.79)
+4. share of studies with p < .05
+   15 m: move calls 21: 10.2%, 100: 35.3%, 400: 76.8%, 800: 95.0%; strangers 21: 2.5%; any calls 21: 4.0%
+   22 m: move calls 21: 4.4%, 100: 8.5%, 400: 16.8%, 800: 27.8%; strangers 21: 2.0%; any calls 21: 4.5%
+   30 m: move calls 21: 4.0%, 100: 8.3%, 400: 15.5%, 800: 24.5%; strangers 21: 2.2%; any calls 21: 2.6%
+5. others still, 15 m: 250 cues, 30 left, 12.06 expected, ratio 2.49 (1.49 to 4.26)
+6. reviewer, after the results: power by arithmetic alone, a clean reaction of given strength, independent cases
+   expected 0.010 a case, reaction x1.5: 21: 4%, 100: 6%, 200: 8%, 400: 15%, 800: 32%, 1600: 53%
+   expected 0.010 a case, reaction x2: 21: 7%, 100: 14%, 200: 21%, 400: 41%, 800: 73%, 1600: 94%
+   expected 0.010 a case, reaction x3: 21: 13%, 100: 35%, 200: 56%, 400: 85%, 800: 99%, 1600: 100%
+   expected 0.010 a case, reaction x4.5: 21: 24%, 100: 66%, 200: 89%, 400: 99%, 800: 100%, 1600: 100%
+   expected 0.032 a case, reaction x1.5: 21: 8%, 100: 20%, 200: 25%, 400: 46%, 800: 74%, 1600: 94%
+   expected 0.032 a case, reaction x2: 21: 15%, 100: 46%, 200: 63%, 400: 90%, 800: 99%, 1600: 100%
+   expected 0.032 a case, reaction x3: 21: 33%, 100: 86%, 200: 97%, 400: 100%, 800: 100%, 1600: 100%
+   expected 0.032 a case, reaction x4.5: 21: 60%, 100: 99%, 200: 100%, 400: 100%, 800: 100%, 1600: 100%
+   expected 0.076 a case, reaction x1.5: 21: 8%, 100: 35%, 200: 52%, 400: 83%, 800: 98%, 1600: 100%
+   expected 0.076 a case, reaction x2: 21: 21%, 100: 77%, 200: 94%, 400: 100%, 800: 100%, 1600: 100%
+   expected 0.076 a case, reaction x3: 21: 54%, 100: 100%, 200: 100%, 400: 100%, 800: 100%, 1600: 100%
+   expected 0.076 a case, reaction x4.5: 21: 89%, 100: 100%, 200: 100%, 400: 100%, 800: 100%, 1600: 100%
+   chance of 0 dives in 21 at 0.032 expected: x1: 0.51, x1.5: 0.36, x2: 0.25, x3: 0.12, x4.5: 0.04
+7. reviewer: the 195 left out, 15 m, with a lower floor for comparison moments
+   at least 20: 442 cues, 195 left out, 50 left, 33.6 expected, ratio 1.49
+   at least 10: 523 cues, 114 left out, 58 left, 37.4 expected, ratio 1.55
+   at least 5: 572 cues, 65 left out, 63 left, 41.3 expected, ratio 1.52
+   at least 1: 612 cues, 25 left out, 69 left, 49.3 expected, ratio 1.40
+8. reviewer: every call counted, as T-128 counted every coda, 15 m and 30 m
+   7 cues, 1598 left out, 15 m 0 left, 2.2 expected, 30 m 0 left, 0.4 expected
+   without move calls: 7 cues, 1598 left out
+9. reviewer: three or more callers, the published quorum (a planned row that the page leaves out)
+   15 m: 204 cues, 26 left, 15.1 expected, ratio 1.73 (1.18 to 2.56); studies of 21 with p < .05: 28.7%, of 100: 79.2%
+   30 m: 204 cues, 5 left, 1.7 expected, ratio 3.00 (0.90 to 7.40); studies of 21 with p < .05: 17.8%, of 100: 46.7%
+10. reviewer: does the link point forward in time? 15 m and 22 m
+   last 2 min: 442 cues, 15 m 50 left, 33.6 expected, 1.49 (1.06 to 2.15); 22 m 17 left, 14.1 expected, 1.21 (0.64 to 1.99)
+   next 2 min, whatever came before: 452 cues, 15 m 44 left, 33.9 expected, 1.30 (0.96 to 1.83); 22 m 18 left, 14.5 expected, 1.24 (0.58 to 2.28)
+   next 2 min, at most one before: 332 cues, 15 m 38 left, 20.4 expected, 1.87 (1.27 to 2.72); 22 m 16 left, 8.6 expected, 1.86 (0.78 to 3.64)
+   last 2 min, at most one after: 304 cues, 15 m 36 left, 19.4 expected, 1.85 (1.17 to 3.03); 22 m 15 left, 7.4 expected, 2.02 (1.06 to 3.76)
+   2 to 4 min ago, at most one since: 369 cues, 15 m 39 left, 30.0 expected, 1.30 (0.94 to 1.81); 22 m 20 left, 13.0 expected, 1.53 (0.92 to 2.28)
+11. reviewer: other calls made at the same time as the move calls, 15 m (each move call swapped for the nearest unused call of another kind)
+   516 cues, 316 left out, 43 left, 41.3 expected, ratio 1.04 (0.72 to 1.51); move calls over these 1.43 (1.09 to 1.91); swapped call within 0.4 s (middle), 2.4 s (nine in ten)
+   strangers for these: middle 0.67, p 0.005

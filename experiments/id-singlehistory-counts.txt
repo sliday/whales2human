@@ -1,0 +1,15 @@
+panel group omitted method known outside timing_refused review_refused hits errors blocks error_blocks gained lost new_errors removed_errors
+transfer all none multi 327 380 399 230 77 1 44 1 0 0 0 0
+transfer all none single 327 380 399 137 166 5 44 4 89 0 4 0
+transfer shared none multi 197 201 224 96 77 1 23 1 0 0 0 0
+transfer shared none single 197 201 224 65 107 2 23 2 30 0 1 0
+transfer shared none calendar_single 197 201 224 79 94 1 23 1 19 2 0 0
+transfer both_cold none multi 22 30 32 20 0 0 3 0 0 0 0 0
+transfer both_cold none single 22 30 32 20 0 0 3 0 0 0 0 0
+transfer single_only none multi 108 149 143 114 0 0 18 0 0 0 0 0
+transfer single_only none single 108 149 143 52 59 3 18 2 59 0 3 0
+interior all none multi 501 460 514 376 70 1 75 1 0 0 0 0
+interior all none single 501 460 514 259 186 2 75 2 116 0 1 0
+interior shared none multi 501 460 514 376 70 1 75 1 0 0 0 0
+interior shared none single 501 460 514 259 186 2 75 2 116 0 1 0
+interior shared none calendar_single 501 460 514 303 142 2 75 2 72 0 1 0

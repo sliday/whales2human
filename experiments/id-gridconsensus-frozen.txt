@@ -1,0 +1,6 @@
+Remote files 33 agreed 11443
+original seconds short outside selected 3640 0 2 14591
+shifted seconds short outside selected 3671 0 90 14768
+S04 files 27 agreed 9819
+original seconds short outside selected 3685 0 22 13289
+shifted seconds short outside selected 3699 0 62 13207

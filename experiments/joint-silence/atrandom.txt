@@ -1,0 +1,4 @@
+12 ends in rising noise, 10 of them with a near end: 7 moments more than 5 minutes apart, 4 days
+nothing left out: +8.0 in 100
+these 12 left out: +6.1 in 100
+10 random ends with a near end and 2 random others left out, 1000 times: middle +6.3, 95% +4.9 to +7.8, at or below the real one in 38%

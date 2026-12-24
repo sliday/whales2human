@@ -1,0 +1,12 @@
+2017-2018 memory of a turn   30 s: lasting 0.453, turning 0.740 m2/s2; bearing error 0.985 degrees over 11.8 s, 0.05 per click; misfit 54.8
+2017-2018 memory of a turn   60 s: lasting 0.425, turning 0.527 m2/s2; bearing error 1.017 degrees over 13.6 s, 0.05 per click; misfit 49.5
+2017-2018 memory of a turn  120 s: lasting 0.367, turning 0.458 m2/s2; bearing error 1.043 degrees over 15.7 s, 0.05 per click; misfit 48.7
+2017-2018 memory of a turn  240 s: lasting 0.255, turning 0.502 m2/s2; bearing error 1.061 degrees over 17.3 s, 0.05 per click; misfit 51.8
+2018-2019 memory of a turn   30 s: lasting 0.331, turning 0.438 m2/s2; bearing error 0.682 degrees over 13.2 s, 0.43 per click; misfit 33.9
+2018-2019 memory of a turn   60 s: lasting 0.311, turning 0.312 m2/s2; bearing error 0.711 degrees over 18.2 s, 0.75 per click; misfit 30.7
+2018-2019 memory of a turn  120 s: lasting 0.275, turning 0.267 m2/s2; bearing error 0.752 degrees over 26.8 s, 1.04 per click; misfit 30.7
+2018-2019 memory of a turn  240 s: lasting 0.237, turning 0.241 m2/s2; bearing error 0.897 degrees over 68.4 s, 1.53 per click; misfit 31.6
+2019-2020 memory of a turn   30 s: lasting 0.240, turning 0.254 m2/s2; bearing error 0.632 degrees over 16.7 s, 1.43 per click; misfit 119.8
+2019-2020 memory of a turn   60 s: lasting 0.234, turning 0.158 m2/s2; bearing error 0.656 degrees over 18.8 s, 1.43 per click; misfit 120.1
+2019-2020 memory of a turn  120 s: lasting 0.219, turning 0.129 m2/s2; bearing error 0.670 degrees over 20.7 s, 1.45 per click; misfit 120.3
+2019-2020 memory of a turn  240 s: lasting 0.185, turning 0.143 m2/s2; bearing error 0.678 degrees over 22.0 s, 1.47 per click; misfit 120.6

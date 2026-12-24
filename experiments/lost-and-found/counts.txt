@@ -1,0 +1,7 @@
+2002 whales 18 positions 1176 pairs with a loss 34
+2003 whales 15 positions 1194 pairs with a loss 30
+2004 whales 6 positions 123 pairs with a loss 0
+2005 whales 12 positions 671 pairs with a loss 11
+2011 whales 11 positions 3708 pairs with a loss 11
+2013 whales 6 positions 5920 pairs with a loss 0
+moved clocks, mean of 999: losses 37.2, meetings 7.3, joint days watched 193.3

@@ -1,0 +1,189 @@
+## nothing
+recordings with shots and a whale: 656 on 449 station days
+delay: undecided
+  heard: +0.0046 (656 scores, 449 station days)
+  heard, with others: +0.0046 (656 scores, 449 station days)
+  others: +0.0068 (13120 scores, 449 station days)
+  planted on top: +0.1016 (13120 scores, 449 station days)
+  deaf: -0.0017 (661 scores, 234 station days)
+  planted in deaf: +0.0949 (660 scores, 234 station days)
+  heard over deaf: +0.0063 ± 0.0499, +0.13 errors
+  heard over others: -0.0022 ± 0.0324, -0.07 errors
+  what the planted reaction adds, over heard over deaf: +0.0907 ± 0.0531, +1.71 errors
+  planted in deaf over heard: +0.0903 ± 0.0543, +1.66 errors
+  heard over deaf by station: stn13 -0.002, stn15 +0.042, stn17 +0.017, stn19 -0.033
+pause: undecided
+  heard: -0.0125 (656 scores, 158 station days)
+  heard, with others: -0.0125 (656 scores, 158 station days)
+  others: +0.0455 (13120 scores, 158 station days)
+  planted on top: +0.1215 (13107 scores, 429 station days)
+  deaf: -0.0566 (661 scores, 125 station days)
+  planted in deaf: +0.0445 (643 scores, 153 station days)
+  heard over deaf: +0.0441 ± 0.0885, +0.50 errors
+  heard over others: -0.0580 ± 0.0793, -0.73 errors
+  what the planted reaction adds, over heard over deaf: +0.0899 ± 0.1137, +0.79 errors
+  planted in deaf over heard: +0.0570 ± 0.0830, +0.69 errors
+  heard over deaf by station: stn13 -0.005, stn15 +0.095, stn17 -0.022, stn19 +0.089
+verdict: undecided
+## own rhythm
+recordings with shots and a whale: 647 on 452 station days
+delay: undecided
+  heard: +0.1057 (647 scores, 452 station days)
+  heard, with others: +0.1057 (647 scores, 452 station days)
+  others: +0.0570 (12940 scores, 452 station days)
+  planted on top: +0.2186 (12940 scores, 452 station days)
+  deaf: +0.0251 (655 scores, 234 station days)
+  planted in deaf: +0.1449 (654 scores, 234 station days)
+  heard over deaf: +0.0807 ± 0.0534, +1.51 errors
+  heard over others: +0.0487 ± 0.0408, +1.19 errors
+  what the planted reaction adds, over heard over deaf: +0.0322 ± 0.0566, +0.57 errors
+  planted in deaf over heard: +0.0392 ± 0.0572, +0.69 errors
+  heard over deaf by station: stn13 +0.036, stn15 +0.097, stn17 +0.091, stn19 +0.097
+pause: undecided
+  heard: +0.0560 (647 scores, 134 station days)
+  heard, with others: +0.0560 (647 scores, 134 station days)
+  others: +0.0008 (12940 scores, 134 station days)
+  planted on top: +0.1471 (12916 scores, 431 station days)
+  deaf: -0.0065 (655 scores, 123 station days)
+  planted in deaf: +0.0947 (636 scores, 158 station days)
+  heard over deaf: +0.0625 ± 0.1035, +0.60 errors
+  heard over others: +0.0552 ± 0.0936, +0.59 errors
+  what the planted reaction adds, over heard over deaf: +0.0286 ± 0.1372, +0.21 errors
+  planted in deaf over heard: +0.0387 ± 0.0937, +0.41 errors
+  heard over deaf by station: stn13 +0.188, stn15 +0.041, stn17 +0.002, stn19 +0.029
+verdict: undecided
+## rise 0.46 dB
+recordings with shots and a whale: 662 on 457 station days
+delay: undecided
+  heard: +0.0190 (662 scores, 457 station days)
+  heard, with others: +0.0190 (662 scores, 457 station days)
+  others: +0.0419 (13240 scores, 457 station days)
+  planted on top: +0.1298 (13240 scores, 457 station days)
+  deaf: +0.0066 (649 scores, 234 station days)
+  planted in deaf: +0.1240 (646 scores, 233 station days)
+  heard over deaf: +0.0124 ± 0.0506, +0.25 errors
+  heard over others: -0.0229 ± 0.0430, -0.53 errors
+  what the planted reaction adds, over heard over deaf: +0.0983 ± 0.0527, +1.87 errors
+  planted in deaf over heard: +0.1050 ± 0.0538, +1.95 errors
+  heard over deaf by station: stn13 -0.001, stn15 +0.090, stn17 -0.034, stn19 -0.006
+pause: undecided
+  heard: +0.0644 (662 scores, 150 station days)
+  heard, with others: +0.0644 (662 scores, 150 station days)
+  others: +0.0113 (13240 scores, 150 station days)
+  planted on top: +0.1490 (13237 scores, 445 station days)
+  deaf: +0.0866 (649 scores, 127 station days)
+  planted in deaf: +0.1323 (631 scores, 147 station days)
+  heard over deaf: -0.0223 ± 0.0936, -0.24 errors
+  heard over others: +0.0530 ± 0.0800, +0.66 errors
+  what the planted reaction adds, over heard over deaf: +0.1069 ± 0.1169, +0.91 errors
+  planted in deaf over heard: +0.0679 ± 0.0779, +0.87 errors
+  heard over deaf by station: stn13 +0.004, stn15 +0.091, stn17 -0.167, stn19 +0.036
+verdict: undecided
+## rise 1.5 dB
+recordings with shots and a whale: 631 on 441 station days
+delay: no
+  heard: -0.0098 (631 scores, 441 station days)
+  heard, with others: -0.0098 (631 scores, 441 station days)
+  others: +0.0100 (12620 scores, 441 station days)
+  planted on top: +0.1079 (12620 scores, 441 station days)
+  deaf: +0.0267 (628 scores, 234 station days)
+  planted in deaf: +0.1256 (628 scores, 234 station days)
+  heard over deaf: -0.0366 ± 0.0494, -0.74 errors
+  heard over others: -0.0198 ± 0.0316, -0.63 errors
+  what the planted reaction adds, over heard over deaf: +0.1543 ± 0.0526, +2.94 errors
+  planted in deaf over heard: +0.1355 ± 0.0523, +2.59 errors
+  heard over deaf by station: stn13 -0.116, stn15 +0.039, stn17 -0.025, stn19 -0.038
+pause: undecided
+  heard: +0.0778 (631 scores, 139 station days)
+  heard, with others: +0.0778 (631 scores, 139 station days)
+  others: -0.0012 (12620 scores, 139 station days)
+  planted on top: +0.1343 (12617 scores, 426 station days)
+  deaf: -0.0055 (628 scores, 111 station days)
+  planted in deaf: +0.0776 (612 scores, 149 station days)
+  heard over deaf: +0.0833 ± 0.0885, +0.94 errors
+  heard over others: +0.0790 ± 0.0704, +1.12 errors
+  what the planted reaction adds, over heard over deaf: -0.0267 ± 0.1122, -0.24 errors
+  planted in deaf over heard: -0.0001 ± 0.0835, -0.00 errors
+  heard over deaf by station: stn13 +0.020, stn15 +0.111, stn17 +0.049, stn19 +0.167
+verdict: undecided
+## 20 ms
+recordings with shots and a whale: 665 on 458 station days
+delay: yes
+  heard: +0.1795 (665 scores, 458 station days)
+  heard, with others: +0.1795 (665 scores, 458 station days)
+  others: -0.0290 (13300 scores, 458 station days)
+  planted on top: +0.3064 (13300 scores, 458 station days)
+  deaf: +0.0163 (645 scores, 234 station days)
+  planted in deaf: +0.1406 (642 scores, 234 station days)
+  heard over deaf: +0.1632 ± 0.0519, +3.15 errors
+  heard over others: +0.2086 ± 0.0380, +5.48 errors
+  what the planted reaction adds, over heard over deaf: -0.0363 ± 0.0548, -0.66 errors
+  planted in deaf over heard: -0.0389 ± 0.0549, -0.71 errors
+  heard over deaf by station: stn13 +0.050, stn15 +0.262, stn17 +0.130, stn19 +0.211
+pause: no
+  heard: -0.0529 (665 scores, 135 station days)
+  heard, with others: -0.0529 (665 scores, 135 station days)
+  others: +0.0654 (13300 scores, 135 station days)
+  planted on top: +0.1100 (13286 scores, 438 station days)
+  deaf: +0.0792 (645 scores, 121 station days)
+  planted in deaf: +0.1755 (629 scores, 147 station days)
+  heard over deaf: -0.1321 ± 0.1062, -1.24 errors
+  heard over others: -0.1183 ± 0.0737, -1.60 errors
+  what the planted reaction adds, over heard over deaf: +0.2951 ± 0.1252, +2.36 errors
+  planted in deaf over heard: +0.2284 ± 0.0842, +2.71 errors
+  heard over deaf by station: stn13 -0.165, stn15 -0.023, stn17 -0.202, stn19 -0.144
+verdict: yes
+## 50 ms
+recordings with shots and a whale: 641 on 442 station days
+delay: yes
+  heard: +0.5654 (641 scores, 442 station days)
+  heard, with others: +0.5654 (641 scores, 442 station days)
+  others: -0.0639 (12820 scores, 442 station days)
+  planted on top: +0.6926 (12820 scores, 442 station days)
+  deaf: +0.0322 (644 scores, 234 station days)
+  planted in deaf: +0.1703 (642 scores, 234 station days)
+  heard over deaf: +0.5332 ± 0.0546, +9.77 errors
+  heard over others: +0.6293 ± 0.0465, +13.52 errors
+  what the planted reaction adds, over heard over deaf: -0.4060 ± 0.0600, -6.77 errors
+  planted in deaf over heard: -0.3951 ± 0.0582, -6.79 errors
+  heard over deaf by station: stn13 +0.676, stn15 +0.535, stn17 +0.342, stn19 +0.569
+pause: undecided
+  heard: +0.0134 (641 scores, 132 station days)
+  heard, with others: +0.0134 (641 scores, 132 station days)
+  others: -0.0148 (12820 scores, 132 station days)
+  planted on top: +0.1268 (12815 scores, 416 station days)
+  deaf: +0.0052 (644 scores, 130 station days)
+  planted in deaf: +0.0432 (631 scores, 157 station days)
+  heard over deaf: +0.0082 ± 0.0926, +0.09 errors
+  heard over others: +0.0283 ± 0.0826, +0.34 errors
+  what the planted reaction adds, over heard over deaf: +0.1051 ± 0.1217, +0.86 errors
+  planted in deaf over heard: +0.0297 ± 0.0805, +0.37 errors
+  heard over deaf by station: stn13 +0.001, stn15 +0.076, stn17 -0.126, stn19 +0.069
+verdict: yes
+## pause 25%
+recordings with shots and a whale: 606 on 434 station days
+delay: undecided
+  heard: -0.0219 (606 scores, 434 station days)
+  heard, with others: -0.0219 (606 scores, 434 station days)
+  others: +0.0033 (12120 scores, 434 station days)
+  planted on top: +0.0682 (12120 scores, 434 station days)
+  deaf: -0.0274 (651 scores, 234 station days)
+  planted in deaf: +0.0818 (649 scores, 234 station days)
+  heard over deaf: +0.0055 ± 0.0618, +0.09 errors
+  heard over others: -0.0252 ± 0.0576, -0.44 errors
+  what the planted reaction adds, over heard over deaf: +0.0845 ± 0.0649, +1.30 errors
+  planted in deaf over heard: +0.1036 ± 0.0646, +1.61 errors
+  heard over deaf by station: stn13 +0.163, stn15 +0.044, stn17 -0.090, stn19 -0.095
+pause: yes
+  heard: +0.2403 (606 scores, 266 station days)
+  heard, with others: +0.2403 (606 scores, 266 station days)
+  others: -0.0349 (12120 scores, 266 station days)
+  planted on top: +0.1477 (12110 scores, 417 station days)
+  deaf: -0.0207 (651 scores, 124 station days)
+  planted in deaf: +0.0800 (638 scores, 164 station days)
+  heard over deaf: +0.2610 ± 0.0826, +3.16 errors
+  heard over others: +0.2752 ± 0.0582, +4.73 errors
+  what the planted reaction adds, over heard over deaf: -0.3537 ± 0.0972, -3.64 errors
+  planted in deaf over heard: -0.1603 ± 0.0711, -2.26 errors
+  heard over deaf by station: stn13 +0.145, stn15 +0.338, stn17 +0.176, stn19 +0.383
+verdict: yes

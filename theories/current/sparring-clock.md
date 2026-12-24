@@ -13,6 +13,8 @@ These are the same scenes as the main pair in [T-137](../failed/sparring-tempo.m
 and [T-195](../failed/sparring-level.md). The [timestamp review](https://github.com/DenisSergeevitch/whales2human/pull/137#pullrequestreview-6431635585)
 changed a tempo result. We could not obtain the validated tables.
 
+*24 December 2026, @GusevV1987 with a Codex agent.* The [lists are now available](#what-the-lists-add). The original graph results below are unchanged. The [ten-point long-gap rule](../failed/sparring-list.md) missed on the lists.
+
 [Berkenbaum et al., S130](../../SOURCES.md#s130-mauritius-sparring)
 linked Ali and Daren to acoustic tracks using a three-hydrophone
 array and video off Mauritius on 4 May 2023. Timing also entered
@@ -115,3 +117,13 @@ and ≥5 percentage points gained per scene for A. For B require five
 near and five far, ≥.005 Brier saving and beating ≥95% of shifts per
 scene. Neither plot supplies the required opportunities. Treat this
 as a completed resolution audit with the behavioural tests unresolved.
+
+## What the lists add
+
+24 December 2026 · @GusevV1987 · exploratory [plan and replay](../../experiments/sparring-list/README.md) on the same [S130](../../SOURCES.md#s130-mauritius-sparring) encounter. All 332 assigned marks match the graph times to within one pixel in rank order. **28 differ by more than half a pixel**, so the rounding check cannot cover all differences between the two sources.
+
+Keeping the one-column separation in A gives no switch in scene 3 and one in scene 8. Using distinct list times instead gives 29 of 41 right in scene 3 under both rules. In scene 8 the score falls from 17 to 15 of 21. Both switches predicted Daren and Ali clicked next both times. Each scene still needs five switches.
+
+In scene 3 **no choice of forecast times can supply a scored switch** under the list rules. After two marks from one track, the other track's median gap must exceed that track's median by more than its last gap for the rule to switch. None of the 26 eligible intervals after a repeat met even that condition. Scene 8 has seven possible targets for a switch. Switching was right on five. The planned grid caught just the two misses. A grid chosen with hindsight catches all five wins. We kept the planned grid.
+
+The lists resolve the graph timing. Detector coverage and assignment independent of rhythm remain open. To test A, seek new encounters with distinctly unequal click rates and enough eligible repeats. For B, the [separate comparison](../failed/sparring-list.md) retires the ten-point rule on these lists. Whether close pairs predict a long gap remains open.

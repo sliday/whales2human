@@ -1,0 +1,215 @@
+######## real.py
+main | other                                   score 63.7  chance 50.0 (sd 4.1)  p 0.0003  n 303 pairs 68 days 120
+main | earlier                                 score 61.5  chance 50.0 (sd 3.2)  p 0.0002  n 226 pairs 68 days 120
+fluke dives before leaving out 4024 after 2691 whales 226
+joint before step5 430 pairs 187 days 146 clusters 263
+joint after 303 pairs 68 days 120 clusters 210 slow check (0.636963696369637, 303) (0.6150442477876106, 226)
+  whale 5562: 44/49 = 89.8%  days 20  partners 9 two-sided binomial p 0.000
+  whale 5561: 22/46 = 47.8%  days 21  partners 8 two-sided binomial p 0.883
+  whale 6058: 15/40 = 37.5%  days 15  partners 14 two-sided binomial p 0.154
+  whale 5727: 10/35 = 28.6%  days 19  partners 10 two-sided binomial p 0.017
+  whale 5722: 11/35 = 31.4%  days 20  partners 8 two-sided binomial p 0.041
+  whale 5701: 13/32 = 40.6%  days 10  partners 10 two-sided binomial p 0.377
+  whale 5981: 13/29 = 44.8%  days 17  partners 10 two-sided binomial p 0.711
+  whale 5563: 14/24 = 58.3%  days 12  partners 7 two-sided binomial p 0.541
+  whale 5163: 15/23 = 65.2%  days 9  partners 6 two-sided binomial p 0.210
+  whale 5719: 5/21 = 23.8%  days 8  partners 8 two-sided binomial p 0.027
+  whale 5162: 10/21 = 47.6%  days 6  partners 8 two-sided binomial p 1.000
+  whale 6052: 12/21 = 57.1%  days 13  partners 8 two-sided binomial p 0.664
+  whale 5726: 4/21 = 19.0%  days 11  partners 6 two-sided binomial p 0.007
+  whale 5712: 13/20 = 65.0%  days 7  partners 8 two-sided binomial p 0.263
+  whale 5720: 14/20 = 70.0%  days 8  partners 7 two-sided binomial p 0.115
+  whale 5586: 11/19 = 57.9%  days 8  partners 8 two-sided binomial p 0.648
+  whale 5730: 7/18 = 38.9%  days 11  partners 5 two-sided binomial p 0.481
+  whale 5759: 12/16 = 75.0%  days 10  partners 3 two-sided binomial p 0.077
+  whale 5151: 9/15 = 60.0%  days 4  partners 7 two-sided binomial p 0.607
+  whale 6196: 3/15 = 20.0%  days 4  partners 6 two-sided binomial p 0.035
+  whale 5729: 7/14 = 50.0%  days 9  partners 5 two-sided binomial p 1.000
+  whale 5978: 8/14 = 57.1%  days 9  partners 3 two-sided binomial p 0.791
+  whale 5733: 7/14 = 50.0%  days 8  partners 6 two-sided binomial p 1.000
+  whale 5130: 6/13 = 46.2%  days 8  partners 3 two-sided binomial p 1.000
+  whale 5125: 2/13 = 15.4%  days 5  partners 6 two-sided binomial p 0.022
+  whale 6088: 9/13 = 69.2%  days 6  partners 6 two-sided binomial p 0.267
+  whale 5946: 5/12 = 41.7%  days 6  partners 4 two-sided binomial p 0.774
+  whale 5732: 12/12 = 100.0%  days 5  partners 5 two-sided binomial p 0.000
+dt quantiles [  3.    3.    4.    8.   20.5 116.2 298. ]
+sizes Counter({2: 161, 3: 59, 5: 43, 4: 25, 6: 12, 10: 2, 7: 1})
+years [(2005, 28), (2007, 4), (2008, 24), (2009, 6), (2010, 99), (2011, 25), (2012, 15), (2014, 14), (2015, 74), (2016, 14)]
+days/pair Counter({2: 32, 3: 13, 5: 6, 4: 6, 7: 4, 6: 3, 12: 1, 9: 1, 11: 1, 8: 1})
+draws where all are reversed: score same as real; tied forecasts:
+ tied joint dives 26 of 303
+fluke parts used [('F', 2621), ('FF', 35), ('FCF', 13), ('FCLD', 6), ('FCRD', 5), ('F - DORSAL SIDE', 2), ('FCLDNNLD', 2), ('FFF', 2), ('F - LOB', 1), ('F - NOPIC', 1), ('FCF NNF', 1), ('FCRDNNRD', 1), ('FCRDF', 1)]
+UNID in J 1 XX in K 0
+part only F/FF | other                         score 63.7  chance 50.0 (sd 4.2)  p 0.0004  n 303 pairs 68 days 120
+part only F/FF | earlier                       score 61.5  chance 50.0 (sd 3.3)  p 0.0003  n 226 pairs 68 days 120
+male any M* | other                            score 65.0  chance 50.0 (sd 4.6)  p 0.0003  n 250 pairs 58 days 108
+male any M* | earlier                          score 62.1  chance 50.0 (sd 3.6)  p 0.0006  n 186 pairs 58 days 108
+UNID out | other                               score 63.7  chance 50.0 (sd 4.2)  p 0.0004  n 303 pairs 68 days 120
+UNID out | earlier                             score 61.5  chance 50.0 (sd 3.3)  p 0.0003  n 226 pairs 68 days 120
+part F, UNID out, M* | other                   score 65.0  chance 50.0 (sd 4.6)  p 0.0003  n 250 pairs 58 days 108
+part F, UNID out, M* | earlier                 score 62.1  chance 50.0 (sd 3.6)  p 0.0006  n 186 pairs 58 days 108
+
+######## brk.py
+== thresholds
+{'lo': 1} |oth                                 score 58.9  chance 50.0 (sd 3.8)  p 0.0080  n 361 pairs 76 days 132
+{'lo': 1} |ear                                 score 58.0  chance 50.0 (sd 2.9)  p 0.0041  n 274 pairs 76 days 132
+{'lo': 5} |oth                                 score 66.1  chance 50.0 (sd 4.8)  p 0.0003  n 208 pairs 53 days 92
+{'lo': 5} |ear                                 score 65.9  chance 50.0 (sd 4.0)  p 0.0001  n 148 pairs 53 days 92
+{'lo': 10} |oth                                score 68.9  chance 50.0 (sd 8.7)  p 0.0152  n 90 pairs 26 days 45
+{'lo': 10} |ear                                score 68.3  chance 50.0 (sd 7.0)  p 0.0059  n 63 pairs 26 days 45
+{'lo': 20} |oth                                score 69.3  chance 50.1 (sd 11.1)  p 0.0519  n 57 pairs 22 days 29
+{'lo': 20} |ear                                score 69.1  chance 50.1 (sd 10.4)  p 0.0428  n 34 pairs 22 days 29
+{'lo': 30} |oth                                score 69.8  chance 50.0 (sd 13.3)  p 0.0837  n 43 pairs 18 days 21
+{'lo': 30} |ear                                score 75.0  chance 50.0 (sd 12.8)  p 0.0305  n 24 pairs 18 days 21
+{'lo': 60} |oth                                score 68.0  chance 50.1 (sd 18.3)  p 0.2375  n 25 pairs 11 days 11
+{'lo': 60} |ear                                score 71.4  chance 50.1 (sd 18.4)  p 0.1607  n 14 pairs 11 days 11
+{'hi': 20} |oth                                score 61.7  chance 50.1 (sd 4.8)  p 0.0077  n 213 pairs 50 days 112
+{'hi': 20} |ear                                score 58.3  chance 50.0 (sd 3.7)  p 0.0168  n 157 pairs 50 days 112
+{'hi': 60} |oth                                score 63.4  chance 50.0 (sd 4.5)  p 0.0013  n 247 pairs 54 days 116
+{'hi': 60} |ear                                score 59.5  chance 50.0 (sd 3.5)  p 0.0037  n 185 pairs 54 days 116
+{'hi': 600} |oth                               score 62.5  chance 50.0 (sd 4.3)  p 0.0017  n 320 pairs 72 days 121
+{'hi': 600} |ear                               score 61.3  chance 50.0 (sd 3.3)  p 0.0009  n 238 pairs 72 days 121
+{'gap': 60} |oth                               score 63.7  chance 50.0 (sd 4.2)  p 0.0004  n 303 pairs 68 days 120
+{'gap': 60} |ear                               score 61.5  chance 50.0 (sd 3.3)  p 0.0003  n 226 pairs 68 days 120
+{'gap': 300} |oth                              score 63.7  chance 50.0 (sd 4.2)  p 0.0004  n 303 pairs 68 days 120
+{'gap': 300} |ear                              score 61.5  chance 50.0 (sd 3.3)  p 0.0003  n 226 pairs 68 days 120
+{'gap': 600} |oth                              score 63.1  chance 50.0 (sd 4.1)  p 0.0005  n 302 pairs 68 days 119
+{'gap': 600} |ear                              score 61.3  chance 50.0 (sd 3.3)  p 0.0004  n 225 pairs 68 days 119
+== cluster size
+two whales only |oth                           score 64.6  chance 50.0 (sd 6.2)  p 0.0083  n 140 pairs 31 days 101
+two whales only |ear                           score 60.7  chance 50.0 (sd 4.8)  p 0.0141  n 107 pairs 31 days 101
+three or more |oth                             score 55.9  chance 49.9 (sd 6.0)  p 0.1709  n 119 pairs 43 days 37
+three or more |ear                             score 56.0  chance 49.9 (sd 5.4)  p 0.1494  n 75 pairs 43 days 37
+first joint dive of pair per day |oth          score 61.7  chance 50.0 (sd 4.5)  p 0.0043  n 243 pairs 68 days 120
+first joint dive of pair per day |ear          score 61.7  chance 50.0 (sd 3.5)  p 0.0004  n 175 pairs 68 days 120
+one random pair per cluster: score median 64.6, p median 0.0020, p 90% 0.0080
+== same dive twice
+gaps between dives of one whale on a day, minutes: hist (array([ 23,  17,  10,  15,  30,  20,  86, 324, 281, 542]), array([   2,    5,   10,   15,   20,   30,   40,   50,   60,   90, 1000]))
+pair repeats on a day 60 within 20 min: []
+orgs per day Counter({('DAL',): 279, ('AU',): 81, ('',): 1, ('', 'AU'): 1})
+== leave one whale out
+  without 5562 score 59.6 p 0.0154 n 260
+  without 6196 score 61.9 p 0.0024 n 289
+  without 6058 score 63.7 p 0.0016 n 273
+  without 5759 score 63.5 p 0.0014 n 288
+  without 6208 score 63.5 p 0.0014 n 301
+  without 5739 score 63.5 p 0.0014 n 301
+without 5562+5732 |oth                         score 58.0  chance 50.0 (sd 4.4)  p 0.0369  n 250 pairs 60 days 106
+without 5562+5732 |ear                         score 54.9  chance 50.0 (sd 3.6)  p 0.0940  n 182 pairs 60 days 106
+without 5562+5732+5726 |oth                    score 56.7  chance 50.0 (sd 4.5)  p 0.0737  n 233 pairs 57 days 98
+without 5562+5732+5726 |ear                    score 55.4  chance 50.0 (sd 3.7)  p 0.0830  n 168 pairs 57 days 98
+== units: connected groups of pairs
+group 5130.. (23 whales) only |oth             score 65.0  chance 50.0 (sd 5.0)  p 0.0009  n 210 pairs 44 days 88
+group 5130.. (23 whales) only |ear             score 63.4  chance 50.0 (sd 3.8)  p 0.0003  n 161 pairs 44 days 88
+   without it |oth                             score 60.8  chance 50.1 (sd 7.3)  p 0.0790  n 93 pairs 24 days 36
+   without it |ear                             score 56.9  chance 50.1 (sd 6.2)  p 0.1486  n 65 pairs 24 days 36
+group 5125.. (8 whales) only |oth              score 54.0  chance 50.0 (sd 9.7)  p 0.3574  n 50 pairs 11 days 12
+group 5125.. (8 whales) only |ear              score 54.2  chance 50.0 (sd 7.8)  p 0.3304  n 36 pairs 11 days 12
+   without it |oth                             score 65.6  chance 50.0 (sd 4.6)  p 0.0001  n 253 pairs 57 days 111
+   without it |ear                             score 62.9  chance 50.0 (sd 3.6)  p 0.0002  n 190 pairs 57 days 111
+group 5729.. (6 whales) only |oth              score 70.7  chance 50.1 (sd 14.8)  p 0.0933  n 29 pairs 8 days 16
+group 5729.. (6 whales) only |ear              score 60.0  chance 50.2 (sd 13.0)  p 0.2417  n 20 pairs 8 days 16
+   without it |oth                             score 63.0  chance 50.0 (sd 4.3)  p 0.0008  n 274 pairs 60 days 107
+   without it |ear                             score 61.7  chance 50.0 (sd 3.3)  p 0.0003  n 206 pairs 60 days 107
+  small group ['5121', '5148', '5740'] 5
+  small group ['5739', '5877', '6190'] 4
+  small group ['5698', '5699'] 5
+== years
+without 2005                                   score 63.4  chance 50.0 (sd 4.4)  p 0.0014  n 273 pairs 64 days 103
+without 2007                                   score 63.4  chance 50.0 (sd 4.2)  p 0.0002  n 299 pairs 67 days 116
+without 2008                                   score 66.8  chance 50.1 (sd 4.3)  p 0.0002  n 279 pairs 67 days 105
+without 2009                                   score 63.9  chance 49.9 (sd 4.2)  p 0.0008  n 296 pairs 67 days 115
+without 2010                                   score 66.4  chance 50.1 (sd 5.3)  p 0.0010  n 201 pairs 52 days 95
+without 2011                                   score 62.2  chance 50.1 (sd 4.3)  p 0.0028  n 275 pairs 65 days 108
+without 2012                                   score 63.8  chance 50.0 (sd 4.2)  p 0.0008  n 287 pairs 64 days 111
+without 2014                                   score 62.2  chance 50.1 (sd 4.2)  p 0.0014  n 286 pairs 66 days 113
+without 2015                                   score 55.9  chance 50.0 (sd 4.6)  p 0.1026  n 220 pairs 47 days 95
+without 2016                                   score 64.4  chance 50.0 (sd 4.0)  p 0.0002  n 288 pairs 66 days 114
+
+######## brk2.py
+== larger units of reversal (days close together may not be independent)
+days in a row (gap 1) units 79
+  reversal by days in a row (gap 1) |oth       score 63.7  chance 50.3 (sd 4.2)  p 0.0003  n 303 pairs 68 days 120
+  reversal by days in a row (gap 1) |ear       score 61.5  chance 50.6 (sd 3.5)  p 0.0006  n 226 pairs 68 days 120
+gap up to 7 days units 27
+  reversal by gap up to 7 days |oth            score 63.7  chance 55.5 (sd 3.5)  p 0.0093  n 303 pairs 68 days 120
+  reversal by gap up to 7 days |ear            score 61.5  chance 55.5 (sd 3.0)  p 0.0294  n 226 pairs 68 days 120
+gap up to 30 days units 11
+  reversal by gap up to 30 days |oth           score 63.7  chance 55.5 (sd 3.5)  p 0.0069  n 303 pairs 68 days 120
+  reversal by gap up to 30 days |ear           score 61.5  chance 55.9 (sd 2.9)  p 0.0503  n 226 pairs 68 days 120
+whole years units 10
+  reversal by whole years |oth                 score 63.7  chance 55.5 (sd 3.5)  p 0.0054  n 303 pairs 68 days 120
+  reversal by whole years |ear                 score 61.5  chance 55.9 (sd 2.9)  p 0.0544  n 226 pairs 68 days 120
+each pair-day alone units 243
+  reversal by each pair-day alone |oth         score 63.7  chance 50.0 (sd 4.0)  p 0.0003  n 303 pairs 68 days 120
+  reversal by each pair-day alone |ear         score 61.5  chance 50.0 (sd 3.2)  p 0.0003  n 226 pairs 68 days 120
+== forecast from other / earlier YEARS only, or days >30 apart
+  all other days (check)             score 63.7 chance 50.0 p 0.0004 n 303 pairs 68
+  other years                        score 65.2 chance 50.0 p 0.0009 n 201 pairs 33
+  earlier years                      score 64.3 chance 50.0 p 0.0008 n 133 pairs 33
+  days more than 7 apart             score 65.5 chance 50.0 p 0.0001 n 271 pairs 55
+  other days of the same year        score 58.2 chance 50.0 p 0.0347 n 251 pairs 60
+  other years, no 5562               score 60.4 chance 50.0 p 0.0309 n 164 pairs 29
+== single years
+only 2005                                      score 58.0  chance 49.8 (sd 13.2)  p 0.3114  n 25 pairs 5 days 14
+only 2005 no 5562                              score 58.0  chance 49.8 (sd 13.2)  p 0.3114  n 25 pairs 5 days 14
+only 2008                                      score 57.9  chance 50.1 (sd 17.3)  p 0.3849  n 19 pairs 7 days 12
+only 2008 no 5562                              score 52.9  chance 50.1 (sd 18.4)  p 0.5043  n 17 pairs 6 days 10
+only 2010                                      score 59.4  chance 50.0 (sd 6.9)  p 0.1006  n 90 pairs 24 days 21
+only 2010 no 5562                              score 52.0  chance 50.0 (sd 6.3)  p 0.4273  n 74 pairs 21 days 17
+only 2011                                      score 16.7  chance 50.1 (sd 17.7)  p 1.0000  n 15 pairs 6 days 9
+only 2011 no 5562                              score 16.7  chance 50.1 (sd 17.7)  p 1.0000  n 15 pairs 6 days 9
+only 2015                                      score 74.6  chance 50.0 (sd 9.3)  p 0.0019  n 67 pairs 24 days 22
+only 2015 no 5562                              score 74.5  chance 50.0 (sd 11.4)  p 0.0181  n 51 pairs 21 days 18
+5562 first/second by year {2005: (0, 0), 2006: (0, 0), 2007: (0, 0), 2008: (4, 0), 2009: (0, 0), 2010: (20, 1), 2011: (1, 0), 2012: (1, 0), 2014: (0, 0), 2015: (16, 3), 2016: (2, 1)}
+5562, one per cluster-day: days mostly first Counter({np.int64(1): 20})
+without 5562 |oth                              score 59.6  chance 50.0 (sd 4.4)  p 0.0145  n 260 pairs 63 days 108
+without 5562 |ear                              score 56.4  chance 50.0 (sd 3.6)  p 0.0427  n 188 pairs 63 days 108
+without 2015 |oth                              score 55.9  chance 50.0 (sd 4.6)  p 0.1031  n 220 pairs 47 days 95
+without 2015 |ear                              score 54.8  chance 50.0 (sd 3.6)  p 0.1004  n 166 pairs 47 days 95
+== photographing: time of dive = last photo, middle; quality
+dive time last |oth                            score 60.4  chance 50.0 (sd 4.1)  p 0.0057  n 313 pairs 70 days 125
+dive time last |ear                            score 59.6  chance 50.0 (sd 3.2)  p 0.0017  n 234 pairs 70 days 125
+dive time mid |oth                             score 63.5  chance 50.0 (sd 4.3)  p 0.0007  n 307 pairs 70 days 122
+dive time mid |ear                             score 61.4  chance 50.0 (sd 3.3)  p 0.0003  n 228 pairs 70 days 122
+fluke photos Q 3-5 only |oth                   score 64.1  chance 50.0 (sd 4.3)  p 0.0007  n 309 pairs 66 days 125
+fluke photos Q 3-5 only |ear                   score 62.0  chance 50.0 (sd 3.2)  p 0.0002  n 237 pairs 66 days 125
+
+first whale has more photos 82, fewer 101, same 120
+org {'DAL': 201, 'AU': 99}
+DAL |oth                                       score 56.1  chance 50.0 (sd 4.7)  p 0.1024  n 196 pairs 44 days 84
+DAL |ear                                       score 56.9  chance 50.0 (sd 3.8)  p 0.0372  n 145 pairs 44 days 84
+AU |oth                                        score 71.6  chance 50.1 (sd 8.5)  p 0.0060  n 95 pairs 29 days 33
+AU |ear                                        score 68.3  chance 50.0 (sd 7.6)  p 0.0120  n 63 pairs 29 days 33
+== short gaps 1-2 s scored by the habit of the >=3 s joint dives on other days
+  24.0 of 50
+== is it the pair or the whale?
+  forecast by each whale's record with OTHER partners: 60.2 of 303
+  with all partners: 61.4 of 303
+  whale strengths only (penalty 0.3, gradient 4e-15): pair score expected 65.3 sd 3.5, real 63.7, p that pairs add more 0.693
+  whale strengths only (penalty 1.0, gradient 1e-14): pair score expected 62.3 sd 3.6, real 63.7, p that pairs add more 0.357
+  whale strengths only (penalty 3.0, gradient 6e-10): pair score expected 58.5 sd 3.8, real 63.7, p that pairs add more 0.089
+
+######## brk3.py
+all whales 28 uneven-firsts p 0.0000 | one at a time, corrected for all whales: [('5562', '90%', 'z 3.3', 'p 0.0002'), ('5732', '100%', 'z 2.1', 'p 0.5301'), ('5163', '65%', 'z 1.9', 'p 0.5964'), ('5726', '19%', 'z 1.9', 'p 0.6108')]
+no 5562 whales 27 uneven-firsts p 0.0591 | one at a time, corrected for all whales: [('5732', '100%', 'z 2.1', 'p 0.5214'), ('5163', '65%', 'z 1.9', 'p 0.5800'), ('5726', '19%', 'z 1.9', 'p 0.5938'), ('5712', '65%', 'z 1.7', 'p 0.8571')]
+no 2015 whales 19 uneven-firsts p 0.0160 | one at a time, corrected for all whales: [('5562', '93%', 'z 2.5', 'p 0.0563'), ('5163', '65%', 'z 1.9', 'p 0.4051'), ('6058', '37%', 'z 1.7', 'p 0.7905'), ('5125', '15%', 'z 1.5', 'p 0.8918')]
+no 2015 no 5562 whales 17 uneven-firsts p 0.6398 | one at a time, corrected for all whales: [('5163', '65%', 'z 1.9', 'p 0.3897'), ('5727', '31%', 'z 1.6', 'p 0.8137'), ('5125', '15%', 'z 1.5', 'p 0.8819'), ('5701', '41%', 'z 1.2', 'p 0.9958')]
+tagged whale: first or second
+ whale-days with a TAG row 5
+ only first tagged 6 only second tagged 2
+no tagged whale that day                       score 62.6  chance 50.0 (sd 4.1)  p 0.0008  n 294 pairs 67 days 118
+AU years [(2014, 67), (2015, 512), (2016, 162)] DAL years [(2005, 341), (2006, 57), (2007, 57), (2008, 369), (2009, 153), (2010, 586), (2011, 231), (2012, 140)]
+row order against time inside equal seconds irrelevant; negative steps in row time: 0
+== 5562, by gap
+   1 2 3 6
+   3 5 11 13
+   6 10 5 7
+   11 30 9 9
+   31 300 19 20
+== pair score by gap (habit from all other days)
+   {'11-30': '58.3% of 54', '3-5': '62.7% of 102', '6-10': '61.2% of 80', '31-300': '72.4% of 67'}
+simple yardsticks: photographs earlier-listed ID (smaller number) goes first 174 of 303
+no 2015, no 5562 |oth                          score 51.3  chance 50.0 (sd 4.8)  p 0.4068  n 195 pairs 44 days 86
+no 2015, no 5562 |ear                          score 49.3  chance 50.0 (sd 3.9)  p 0.5829  n 144 pairs 44 days 86
+

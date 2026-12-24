@@ -1,0 +1,8 @@
+pauses after a late click 15272, after an even one 4412; medians: pause 8.0 and 8.6 s, series 101 and 92 clicks, depth 637 and 627 m
+   length of the pause                        late minus even: -18.0% (-22.0% to -13.9%), above zero in 38 of 147 tags; mean after even 2.406
+   length of the series before                late minus even: +9.3% (+5.6% to +13.4%), above zero in 100 of 147 tags; mean after even 4.518
+   depth, m                                   late minus even: +88.260 (+68.126 to +109.480), above zero in 119 of 147 tags; mean after even 556.812
+   pauses over 20 s, share                    late minus even: -0.034 (-0.054 to -0.013), above zero in 58 of 147 tags; mean after even 0.105
+   a buzz within 20 clicks after, share       late minus even: +0.021 (+0.010 to +0.033), above zero in 67 of 147 tags; mean after even 0.051
+   gap after the pause over the gap before    late minus even: +4.5% (+2.6% to +6.7%), above zero in 107 of 147 tags; mean after even 0.027
+   sinking during the pause, m/s              late minus even: -0.294 (-0.375 to -0.220), above zero in 34 of 147 tags; mean after even 0.332

@@ -1,0 +1,5 @@
+# Is any remaining fractional error attainable?
+
+Local #2540 follow-up to audioguardfinebound 1f8b79605. That audit excluded every two-clip witness but allowed 17 broad errors using incompatible per-triple extrema. Restrict the search to these slots. No new input feature or threshold.
+
+For each slot find the smallest distance giving a unique incorrect evaluation winner over tied sets. Historical clips are disjoint from all three test clips. Seek a consistent assignment whose historical median of daily medians reaches that distance. Visit the largest upper-bound slack first. Branch on shared historical clips, visiting larger conditional upper bounds first. Prune only when the median of per-triple maxima falls strictly below target. Try each branch's completion with original values elsewhere. Recompute the exact threshold and decision directly from the chosen rows for a witness. Stop after one verified error, exhaustion, or 2,048 expanded nodes total. Record unresolved slots explicitly. No probabilities or generalization claims.

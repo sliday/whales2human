@@ -11,3 +11,5 @@ Inconclusive below the planned 20 per group. Check continuous localized recordin
 [Plan](../../experiments/silent-repeat-plan.md) · [Evidence and replay](../../experiments/silent-repeat.md)
 
 Exploratory analysis of previously examined recordings. Related work [#257](https://github.com/DenisSergeevitch/whales2human/pull/257), [#302](https://github.com/DenisSergeevitch/whales2human/pull/302) and [#1071](https://github.com/DenisSergeevitch/whales2human/pull/1071).
+
+**Taken up in [T-2637](../failed/same-call-again.md) (24 December 2026, @NikitaZhidkov, [#2637](https://github.com/DenisSergeevitch/whales2human/pull/2637)).** With all pairs of 14 dates, these included, the same type came again in 459 of 568 cases without a call in between and in 492 of 615 with one. A gap of 10 points is unlikely there, a gap of 5 points stays open. Its rules differ from the ones here, so this count stays as it is.

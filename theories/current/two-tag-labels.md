@@ -50,6 +50,8 @@ negative result about the labels. [What data would settle it](#what-would-settle
 [Link recount](../../experiments/two_tag_recount.py) ·
 [Replay](../../experiments/README.md#two-tag-arrival-labels)
 
+**Why a caller without loudness matters.** In humpback whales with tags on several animals, quick "replies" are gone once only clearly louder callers count, and a few wrong labels could imitate them ([T-2408](../failed/humpback-reply.md), 23 December 2026). Another species, and no verdict here changes.
+
 ## Idea
 
 A click from whale A reaches A's tag first and B's tag later; a click

@@ -1,0 +1,13 @@
+masked src dst n clips holds hits wrong new_errors same same_clips original persist switched_wrong corrected held introduced
+0 base refit 488 144 328 134 41 16 11 11 11 11 0 0 0 0
+0 base scale 488 144 328 133 30 10 6 5 11 5 0 1 5 1
+0 base mass 488 144 328 139 36 16 10 9 11 8 0 0 3 2
+0 purged refit 488 144 327 134 41 18 10 10 10 10 0 0 0 0
+0 purged scale 488 144 327 133 30 11 5 5 10 5 0 0 5 0
+0 purged mass 488 144 327 139 36 17 8 8 10 7 0 0 3 1
+1 base refit 837 144 665 174 114 73 63 47 63 63 0 0 0 0
+1 base scale 837 144 665 151 104 63 53 42 63 46 0 0 17 7
+1 base mass 837 144 665 168 119 75 64 51 63 50 0 0 13 14
+1 purged refit 837 144 669 174 114 74 64 49 64 64 0 0 0 0
+1 purged scale 837 144 669 151 104 63 53 43 64 45 0 0 19 8
+1 purged mass 837 144 669 168 119 75 64 52 64 49 0 0 15 15

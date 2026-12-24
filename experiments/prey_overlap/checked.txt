@@ -1,0 +1,9 @@
+241 OK 18 runs 423 minutes 140 approaches 106 spaced
+244 OK 4 runs 69 minutes 21 approaches 17 spaced
+255 OK 5 runs 120 minutes 24 approaches 22 spaced
+259 OK 4 runs 167 minutes 56 approaches 41 spaced
+verified {'runs': 31, 'minutes': 779, 'approaches': 241, 'spaced': 186} S=0.1272561 rotations=0/9999 swap=66/1440
+182 OK 3 runs 30 minutes 61 approaches 40 spaced
+186 OK 5 runs 133 minutes 17 approaches 13 spaced
+199 OK 3 runs 63 minutes 93 approaches 73 spaced
+verified {'runs': 11, 'minutes': 226, 'approaches': 171, 'spaced': 126} S=0.0532475 rotations=617/9999 swap=3/45

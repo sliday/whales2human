@@ -1,0 +1,5 @@
+  found -2.4, upper end +2.5
+  followers added to   0% of the whales: score moves by +0.0, runs differ by 2.4. If nobody follows now, a score of -2.4 or lower comes in 17.2%
+  followers added to   5% of the whales: score moves by +1.7, runs differ by 2.5. If nobody follows now, a score of -2.4 or lower comes in 4.5%
+  followers added to  10% of the whales: score moves by +3.2, runs differ by 2.4. If nobody follows now, a score of -2.4 or lower comes in 0.2%
+  followers added to  15% of the whales: score moves by +4.9, runs differ by 2.7. If nobody follows now, a score of -2.4 or lower comes in 0.0%

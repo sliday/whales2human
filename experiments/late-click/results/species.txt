@@ -1,0 +1,18 @@
+sperm whale             sw17_196a  usual gap 0.366 s, pauses   429 | after 5 to 40% late against within 2%:  5.71 times (4.16 to 8.02) | last gap, end minus middle +12.3%
+Risso's dolphin         gg2        usual gap 0.170 s, pauses   152 | after 5 to 40% late against within 2%:  1.67 times (1.06 to 2.86) | last gap, end minus middle +3.5%
+Risso's dolphin         gg4        fewer than 10 pauses, not used
+Risso's dolphin         gg5        usual gap 0.153 s, pauses    11 | after 5 to 40% late against within 2%:  0.34 times (0.00 to inf) | last gap, end minus middle +4.0%
+Risso's dolphin         gg6        fewer than 10 pauses, not used
+Risso's dolphin         gg7        usual gap 0.159 s, pauses    21 | after 5 to 40% late against within 2%:   nan times (inf to inf) | last gap, end minus middle +6.2%
+Risso's dolphin         gg9        usual gap 0.155 s, pauses   124 | after 5 to 40% late against within 2%:  2.68 times (1.72 to 4.60) | last gap, end minus middle +2.2%
+Risso's dolphin         gg10       usual gap 0.091 s, pauses   133 | after 5 to 40% late against within 2%:  3.52 times (2.18 to 6.82) | last gap, end minus middle +7.4%
+Risso's dolphin         gg11       usual gap 0.130 s, pauses    24 | after 5 to 40% late against within 2%:  1.47 times (0.86 to inf) | last gap, end minus middle +6.3%
+Risso's dolphin         gg12       usual gap 0.135 s, pauses    54 | after 5 to 40% late against within 2%:  0.80 times (0.29 to 2.42) | last gap, end minus middle -2.7%
+Risso's dolphin         gg13       usual gap 0.163 s, pauses   215 | after 5 to 40% late against within 2%:  1.55 times (1.20 to 2.75) | last gap, end minus middle +1.9%
+Risso's dolphin         gg15       usual gap 0.114 s, pauses    43 | after 5 to 40% late against within 2%:  9.69 times (3.40 to inf) | last gap, end minus middle +11.6%
+Sowerby's beaked whale  mb17_224a  usual gap 0.144 s, pauses    15 | after 5 to 40% late against within 2%:  3.76 times (0.63 to inf) | last gap, end minus middle +19.0%
+Sowerby's beaked whale  mb18_219a  usual gap 0.173 s, pauses    27 | after 5 to 40% late against within 2%: 31.15 times (7.37 to inf) | last gap, end minus middle +20.1%
+sperm whale: tags 1, geometric mean 5.71 times (nan to nan), at least 2 in 1, above 1 in 1; last gap longer in 1, mean +12.3%
+Risso's dolphin: tags 9, geometric mean 1.77 times (0.93 to 3.40), at least 2 in 3, above 1 in 6; last gap longer in 8, mean +4.5%
+Sowerby's beaked whale: tags 2, geometric mean 8.68 times (nan to nan), at least 2 in 2, above 1 in 2; last gap longer in 2, mean +19.5%
+sperm whale (seen before): tags 148, geometric mean 4.87 times (4.31 to 5.54), at least 2 in 130, above 1 in 143; last gap longer in 131, mean +6.2%

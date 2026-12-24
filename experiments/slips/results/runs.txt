@@ -1,0 +1,1 @@
+broken pairs 17, different short calls 12: between two full calls 5, only before one 3, only after one 4

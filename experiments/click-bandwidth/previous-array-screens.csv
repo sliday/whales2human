@@ -1,0 +1,5 @@
+date,blocks,level,edge,local,no_ref,no_a,all,agree,missing,other_sensor,faint,second,earlier_or_edge,geometry,reflection,direction,path,nominal,four_triggers,rising_first,single,shift_all,shift_direction,shift_path,shift_nominal
+2023-12-15,2400,507,0,60,1488,19,326,157,122,17,33,215,41,20,0,0,0,0,1440,78,32,1,0,0,0
+2023-12-29,2400,228,1,59,1672,32,408,209,143,38,32,259,18,47,14,14,0,0,1603,256,106,3,0,0,0
+2024-01-01,2400,171,2,58,1660,8,501,291,134,20,48,404,9,20,0,0,0,0,1750,411,215,1,0,0,0
+2024-01-11,2400,231,0,76,1568,53,472,226,163,26,26,405,4,2,8,9,1,1,1648,680,287,1,0,0,0

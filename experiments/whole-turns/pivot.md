@@ -1,0 +1,3 @@
+# Retrospective explanation of partition counts
+
+After seeing 1,792 negatives among 2,048 S01 partitions (all S19A partitions were negative), check whether including the opposing 100b quartet is **necessary and sufficient** for a negative S01 score. Classify by its four onset ticks and role labels, not REC. Tabulate both signs by inclusion, also on S19A. For each possible cut, compare every configuration to the same configuration with just that cut added. Count sign flips in each direction and changes in inclusion. Report all pivotal boundaries, including any counterexamples to the explanation. This is an exact finite description of the sensitivity analysis, not a test on fresh calls.

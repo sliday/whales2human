@@ -1,0 +1,8 @@
+file quotes that do not fit: 0 of 15
+review quotes not found in the approval: 0
+approvals with a note: 10 of 40, 25% (14% to 40%)
+approvals with an open note: 9 of 40, 22% (12% to 38%)
+notes, change asked for: yes: 6 {'done': 0, 'open': 5, 'unclear': 1}
+notes, change asked for: no: 9 {'done': 1, 'open': 8, 'unclear': 0}
+kinds: {'error': 2, 'gap': 13}
+approved between 2026-12-20T21:04:30Z and 2026-12-23T07:09:05Z

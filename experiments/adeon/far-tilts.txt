@@ -1,0 +1,8 @@
+vertical        score  95% interval        pairs, days   strangers: mean, 95% below      p   both planned conditions
+as fitted      +0.059  -0.121 to +0.324   112, 29       -0.007, +0.189   0.3088   missed
+wrong, tilt 1  +0.145  -0.047 to +0.412   105, 30       +0.060, +0.257   0.2344   missed
+wrong, tilt 2  +0.063  -0.136 to +0.264   102, 27       -0.059, +0.143   0.1704   missed
+wrong, tilt 3  +0.030  -0.178 to +0.352   107, 27       -0.031, +0.181   0.3283   missed
+wrong, tilt 4  +0.085  -0.165 to +0.449   109, 29       +0.033, +0.232   0.3333   missed
+wrong, tilt 5  +0.251  +0.062 to +0.535   107, 28       +0.048, +0.238   0.0395   met
+wrong, tilt 6  +0.111  -0.028 to +0.340   109, 28       -0.035, +0.178   0.1244   missed

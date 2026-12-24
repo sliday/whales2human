@@ -9,7 +9,9 @@ earlier version 135.5 of 158.0, before the [rotation correction](#rotation-null-
 Under the frozen model a smaller residual remains (0.78×). Reasonable post hoc alternatives
 put it near 0.89–0.95×, with intervals that include 1
 ([second review](#post-hoc-diagnostics-after-the-second-review)). We do not claim a robust
-residual. (Earlier version of this summary: "A smaller part remains once that pause is held
+residual. *Added 23 December 2026:* leaving out one wearer at a time, by a
+stricter rule, widens the frozen range from 0.63–0.96 to [0.60–1.02](one-whale-ranges.md), which
+includes 1. (Earlier version of this summary: "A smaller part remains once that pause is held
 fixed.")
 
 Earlier work found that whales seldom start a

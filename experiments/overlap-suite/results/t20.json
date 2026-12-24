@@ -1,0 +1,33 @@
+{
+  "task_id": "T20",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 141,
+  "n_cue1": 32,
+  "n_cue0": 109,
+  "mixed_dates": 3,
+  "dev_base": 30.128679,
+  "dev_cue": 29.470622,
+  "dev_gain": 0.658057,
+  "dev_rel_pct": 2.184,
+  "full_beta": 1.840903,
+  "sign_folds": "7/7",
+  "jk_min": -0.410023,
+  "jk_max": 1.228376,
+  "p_rot": 0.1159,
+  "placebo_gain": 1.369298,
+  "placebo_beta": -1.684317,
+  "later_n": 33,
+  "later_c1": 9,
+  "later_mixed": 4,
+  "later_gain": 0.904595,
+  "gates": {
+    "g1": true,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": true
+  },
+  "name": "depth_excursion_30s"
+}

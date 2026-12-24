@@ -1,0 +1,109 @@
+M01 #1524 0.85 at least no pass   0.58 | codas are there
+M02 #1642 0.97 stated   no pass  -0.17 | hunts go on after a companion's first click
+M03 #2003 0.50 stated   passed    1.06 | companions hunt at one pace
+M04 #1827 0.99 stated   passed    0.34 | faster beat, more depth: first test
+M05 #1567 0.92 at least passed    0.56 | a pause resembles the last one
+M06 #1567 0.92 at least passed    0.88 | a depth resembles the last one
+M07 #1492 0.83 read     no pass   0.50 | more buzzes, longer stay
+M09 #1442 0.85 at least passed    0.46 | calls after leaving, not before
+M10 #2011 0.89 stated   no pass  -0.70 | shorter gaps with the nose up
+M11 #1489 0.97 stated   no pass   0.36 | longer codas are faster on three islands
+M12 #1651 0.98 at least passed    1.07 | whales of one visit share a pace: main test
+M13 #1673 0.83 stated   no pass   0.25 | fewer slow hours at night
+M14 #1869 0.63 stated   passed    1.05 | killer whales lie on the right side
+M15 #1850 0.75 stated   no pass  -0.33 | rolls go by one side
+M16 #1894 0.95 stated   passed    0.61 | smaller sideways turns after longer gaps
+M20 #2054 0.65 stated   no pass   0.96 | fast calls come from deeper trips
+M22 #2139 0.80 stated   no pass   0.93 | a caller stays up
+M23 #1710 0.98 stated   no pass   0.02 | the companion comes closer after buzzes of whale A
+M24 #1710 0.20 stated   no pass   0.12 | the companion comes closer after any buzzes
+M25 #2002 0.99 at least passed    0.89 | smaller turns after longer gaps
+M26 #1920 0.99 at least no pass  -0.04 | clicks show the next move
+M27 #1565 0.99 at least no pass      – | companions leave together
+M28 #2061 0.50 stated   no pass  -0.81 | a whale goes towards a buzz
+M29 #1409 0.30 stated   no pass  -0.26 | fewer clicks at the weekend
+M31 #1646 0.81 stated   no pass  -0.05 | bigger whales click more slowly, all sizes
+M32 #1655 0.78 read     no pass   0.25 | a listener leaves sooner after buzzes
+M33 #1672 0.61 stated   no pass   0.08 | fewer starts after a near coda
+M34 #1577 0.16 stated   no pass      – | a whale leaves after its companion went under
+M35 #1656 0.85 stated   no pass  -0.17 | shorter rest while a companion hunts
+M36 #1437 0.99 stated   no pass   0.14 | joining transfers to Hawaii
+M38 #1765 0.97 at least no pass   0.12 | joining transfers to the Gulf of Mexico
+M39 #1977 0.95 stated   passed    0.56 | the tide moves the depth
+
+merged plans                       32 tests, 25.4 promised, 10 passed, chance of so few if independent 5.52e-13; cut 0.37 (0.23 to 0.52)
+1. too high here
+2. half fits
+
+promise 0 to 0.5                    3 tests,  0.7 promised,  0 passed, chance of so few if independent 0.47; cut 0.00 (0.00 to 1.00)
+promise 0.5 to 0.8                  7 tests,  4.4 promised,  2 passed, chance of so few if independent 0.0648; cut 0.57 (0.00 to 1.00)
+promise 0.8 to 1                   22 tests, 20.3 promised,  8 passed, chance of so few if independent 9.47e-13; cut 0.35 (0.21 to 0.50)
+first row of each plan             30 tests, 24.2 promised,  9 passed, chance of so few if independent 2.05e-13; cut 0.35 (0.21 to 0.50)
+stated promises                    21 tests, 15.3 promised,  5 passed, chance of so few if independent 6.84e-09; cut 0.40 (0.16 to 0.62)
+outcome not known beforehand       19 tests, 14.4 promised,  4 passed, chance of so few if independent 1.98e-10; cut 0.26 (0.08 to 0.47)
+without AndreyBobrov               30 tests, 24.3 promised,  9 passed, chance of so few if independent 8.26e-14; cut 0.35 (0.21 to 0.50)
+without Danikanik                  27 tests, 21.5 promised,  7 passed, chance of so few if independent 2.22e-13; cut 0.32 (0.17 to 0.50)
+without Sindoatan                  31 tests, 24.5 promised, 10 passed, chance of so few if independent 2.85e-12; cut 0.38 (0.24 to 0.53)
+without abarsegov                  31 tests, 24.4 promised,  9 passed, chance of so few if independent 2.28e-13; cut 0.35 (0.21 to 0.50)
+without boris-timofeenko           25 tests, 19.9 promised,  7 passed, chance of so few if independent 1.56e-11; cut 0.36 (0.20 to 0.52)
+without kateryna-che               28 tests, 22.3 promised, 10 passed, chance of so few if independent 3.64e-10; cut 0.40 (0.25 to 0.56)
+without ponikarovskii              27 tests, 21.0 promised,  9 passed, chance of so few if independent 1.68e-09; cut 0.40 (0.24 to 0.58)
+without whiterabbit74              30 tests, 24.2 promised, 10 passed, chance of so few if independent 1.24e-11; cut 0.38 (0.24 to 0.54)
+without yesetsissenov              27 tests, 20.9 promised,  9 passed, chance of so few if independent 8.08e-10; cut 0.39 (0.24 to 0.56)
+
+size that came back, 30 tests: median 0.30 of the size seen (0.12 to 0.56), 8 turned round, 3 as large or larger
+whole or nothing: 0.37 of the effects are whole (0.17 to 0.61)
+log likelihood: as promised -50.5, cut -22.8, whole or nothing -19.1
+
+plans found after the score, shown only
+M41 #2174 0.50 stated   no pass   1.09 | a quick fifth click tells which calls go on
+M42 #1593 0.54 stated   no pass      – | a whale stays up after a coda
+M43 #1783 0.70 stated   passed    0.75 | the sound of `a` codas rises with depth
+M44 #2003 0.73 stated   passed    0.86 | whales of one day hunt at one pace
+M45 #2229 0.47 stated   passed    1.00 | the course that lasts is mostly shared
+M46 #2038 0.80 at least no pass   0.10 | two slow clickers keep one pace
+with these                         38 tests, 29.1 promised, 13 passed, chance of so few if independent 1.85e-11; cut 0.42 (0.28 to 0.57)
+
+the tests of #2005                  4 tests,  2.7 promised,  0 passed, chance of so few if independent 0.00787; cut 0.00 (0.00 to 1.00)
+P01 #79   0.37 stated   no pass   0.09 | moves come just before a coda
+P02 #1624 0.59 stated   no pass  -0.41 | one click shifts another, Norway
+P03 #1931 0.19 stated   no pass   1.07 | a diver goes to its companion's depth
+P05 #1931 0.99 stated   no pass   0.14 | a whale leaves sooner after buzzes
+P06 #2022 0.50 stated   no pass   0.19 | near whales share a pace, far ones do not
+P07 #2069 0.99 stated   no pass   0.21 | a start follows another whale's stop
+P08 #2097 0.96 stated   passed    0.97 | a whale ahead tells the depth
+P09 #2097 0.65 stated   passed    1.11 | whales that swim alike click alike
+P10 #2158 0.78 at least no pass   0.65 | the same in the inner Gulf, second test
+P13 #2388 0.94 stated   no pass   0.65 | whales of one recording swim alike, again
+P15 #2388 0.50 stated   no pass   0.89 | the drift foretells the course, again
+P16 #2420 0.70 stated   no pass   0.31 | a course changes after a silence
+P17 #2421 0.92 stated   passed    0.93 | near whales share news of the course
+P18 #2501 0.66 stated   passed    0.44 | hunts end sooner after a companion stops
+P19 #2479 0.54 read     no pass  -1.03 | humpbacks go over by the left
+P20 #2479 0.99 at least no pass   0.86 | humpbacks lie on the right
+
+frozen cut 0.37: 4.3 passes foretold, middle 95% 1 to 7; promised 11.3; passed 4 of 16
+3. repeats
+
+open pull requests                 16 tests, 11.3 promised,  4 passed, chance of so few if independent 3.94e-06; cut 0.35 (0.14 to 0.61)
+promise 0 to 0.5                    2 tests,  0.6 promised,  0 passed, chance of so few if independent 0.51; cut 0.00 (0.00 to 1.00)
+promise 0.5 to 0.8                  8 tests,  4.9 promised,  2 passed, chance of so few if independent 0.0375; cut 0.44 (0.02 to 1.00)
+promise 0.8 to 1                    6 tests,  5.8 promised,  2 passed, chance of so few if independent 5.47e-06; cut 0.33 (0.06 to 0.60)
+first row of each plan             15 tests, 10.3 promised,  4 passed, chance of so few if independent 7.48e-05; cut 0.38 (0.15 to 0.70)
+stated promises                    13 tests,  9.0 promised,  4 passed, chance of so few if independent 0.000605; cut 0.46 (0.20 to 0.79)
+outcome not known beforehand       11 tests,  7.9 promised,  2 passed, chance of so few if independent 1.66e-06; cut 0.25 (0.00 to 0.52)
+without Danikanik                  11 tests,  7.8 promised,  2 passed, chance of so few if independent 1.04e-05; cut 0.27 (0.00 to 0.57)
+without HiGal                      15 tests, 10.9 promised,  4 passed, chance of so few if independent 6.16e-06; cut 0.35 (0.15 to 0.63)
+without abarsegov                   9 tests,  6.0 promised,  2 passed, chance of so few if independent 0.00101; cut 0.36 (0.00 to 0.77)
+without boris-timofeenko           14 tests,  9.7 promised,  4 passed, chance of so few if independent 0.000156; cut 0.39 (0.16 to 0.72)
+without svetamorag                 15 tests, 10.7 promised,  4 passed, chance of so few if independent 9.28e-06; cut 0.35 (0.14 to 0.62)
+size that came back, 16 tests: median 0.54 of the size seen (0.19 to 0.89), 2 turned round, 2 as large or larger
+
+with the merged plans              48 tests, 36.6 promised, 14 passed, chance of so few if independent 5.65e-18; cut 0.36 (0.25 to 0.49)
+
+plan found after the score, shown only
+P22 #2325 0.21 read     no pass   0.66 | a newcomer takes up the pace of the whale already heard
+with it                            17 tests, 11.5 promised,  4 passed, chance of so few if independent 3.12e-06; cut 0.34 (0.13 to 0.61)
+both samples with all late         55 tests, 40.6 promised, 17 passed, chance of so few if independent 1.86e-16; cut 0.40 (0.28 to 0.52)
+
+the test of #2005                   1 tests,  0.9 promised,  1 passed, chance of so few if independent 1; cut 1.00 (0.00 to 1.00)

@@ -1,6 +1,6 @@
 # T-1685 · Do clans keep their calls easy to tell apart?
 
-**No, the other way round: the calls of these seven clans resemble each other more than chance.** The vowels of a language spread out so that listeners do not mix them up. Call types of Pacific sperm whale clans do not. Among calls with the same number of clicks, the nearest look-alike of a type inside its own clan is 12% closer than it would be if clans had picked their types at random (0.88 of chance, p = .0002). The clans differ a lot, so for clans in general the effect is unsure: a 95% confidence interval over clans is 0.82 to 0.95 or 0.70 to 1.10, depending on how it is taken. Nothing speaks for signals chosen to stand apart.
+**Under the original fixed-count shuffle, the nearest same-clan call type was 12% closer than chance** (ratio 0.88, p = .0002). This one-ocean catalogue comparison concerns calls with the same number of clicks. The ratio depends on what the shuffle preserves. It is 1.0353 when calls are shuffled within area, year and click count and used types are recounted, and about 0.91–0.94 when that same shuffle caps eligible types at the observed cell counts. Across-clan uncertainty is substantial. The two approximate 95% intervals were 0.82–0.95 and 0.70–1.10.
 
 2026-12-22 · exploratory, one ocean · @boris-timofeenko · [#1685](https://github.com/DenisSergeevitch/whales2human/pull/1685) · [Plan](../../experiments/contrast/plan.md) frozen in [7f06eb2](https://github.com/boris-timofeenko/whales2human/commit/7f06eb23fa6efc3d1eadda7fd0e124be09fc5b25) before any distance between types of one clan was compared with chance · [Output](../../experiments/contrast/results/)
 
@@ -45,13 +45,23 @@ It becomes weaker, as any difference does when near things are made one, and it 
 
 ## What it means
 
-- **It is no evidence against meaning.** Similar calls can still do different jobs, by order, by number of clicks or by who makes them. It is evidence against one design: a set of rhythms spread out to be told apart by ear.
+- **It is no evidence against meaning.** Similar calls can still do different jobs, by order, by number of clicks or by who makes them. Under the original shuffle, the catalogue does not show rhythms spaced apart as measured by nearest-type distance.
 - **It fits calls as a badge.** Researchers named these clans after their ways of clicking long ago ([Rendell and Whitehead 2003](https://doi.org/10.1098/rspb.2002.2239)). That a clan also has a *vocal style*, a manner inside its calls, is a finding of [Leitão and colleagues 2025](https://doi.org/10.7554/elife.96362.3). This page adds a count of whole call types of one length against a chance level, and that it differs from clan to clan.
-- **For tests in this project:** a mix-up between two types of one clan is more likely than between types drawn from the ocean. Random types from other clans are too easy as a comparison.
+- **For tests in this project:** include nearby same-clan catalogue types among acoustic comparison candidates. These distances measure acoustic similarity. Listener errors were unobserved.
 
 ## What to test next
 
 Another ocean with several clans and one way of sorting, such as the Atlantic from the Azores to Brazil. Frozen prediction: the nearest type of the same clan is closer than chance, below × 0.95, with the same shuffle.
+
+## Area/year conditional follow-up
+
+In [#2313](https://github.com/DenisSergeevitch/whales2human/pull/2313), a frozen follow-up uses the same S02 catalogue and the unordered nearest-type statistic, but conditions clan/type allocation on `(area, year, click count)`. The 22,793-call complete-case panel yields a distance ratio of **1.0353** against conditional chance (20,000 draws, two-sided `p = .00910`, randomization band 0.9750–1.0264), in the contrast direction rather than the original 0.88 style direction. A separate standard-library implementation gives 1.0351 and `p = .00880`; observed score and eligibility counts match exactly.
+
+Omitting FP from the same frozen draws gives 0.9958. The frozen shuffle lets the number of used types vary. The [PR review](https://github.com/DenisSergeevitch/whales2human/pull/2313#pullrequestreview-6489267209) identified this difference as a likely explanation for the opposing ratios. The original T-1685 shuffle preserves both the number of types each clan uses at each click count and the number of clans using each type. The two nulls change both the conditioning on geography and the number of eligible neighbours.
+
+In the 24 December 2026 [post-score cap check](../../experiments/contrast/results/area_year.txt), an uncapped repeat averaged 245.70 eligible clan–type entries versus 194 observed. Capping each clan × click-count cell at its observed number gave **0.9087** for uniform selection and **0.9442** for the most frequent shuffled types. Both stayed below one under every clan omission. The two-sided Monte Carlo tails were .00250 and .00050 across 2,000 draws. The capped panels averaged 184.32 types, because every draw had some cells below the cap. The direction depends on how eligible neighbours enter the comparison. These checks cannot isolate geography or establish a general clan effect. Date-level blocks have no mixed-clan support, and all results reuse the same source and catalogue labels.
+
+[Plan, including its dated pre-score clarification](../../experiments/contrast/area_year_plan.md) · [initial plan commit](https://github.com/SeiOkami/whales2human/commit/16555e9b734a225fd3af067b324b64d8f57027ed) · [pre-score clarification](https://github.com/SeiOkami/whales2human/commit/663ce5adabf932c98b41bf9139b3d20a54f3fe97) · [aggregate output](../../experiments/contrast/results/area_year.txt) · [primary program](../../experiments/contrast/area_year.py) · [independent check](../../experiments/contrast/area_year_check.py).
 
 ## Limits
 

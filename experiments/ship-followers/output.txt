@@ -1,0 +1,13 @@
+station-days 888 with whales 396 (0.45)
+mean product of surprises, neighbours: 1 day apart 0.132, 2 days 0.034, 3 or more 0.291
+day link -0.042  (yes from 0.2, no below 0.1)
+without one year: -0.068 (without 2008) to -0.005 (without 2007)
+without one section, east to west: -0.006 -0.183 -0.014 0.128
+only pairs inside a section 0.076
+neighbours 1 day     pairs  600: whales at the western one after whales at the eastern one 161 of 271 (0.59), after none 94 of 329 (0.29)
+neighbours 2 days    pairs  134: whales at the western one after whales at the eastern one 44 of 70 (0.63), after none 27 of 64 (0.42)
+neighbours 3 or more pairs  124: whales at the western one after whales at the eastern one 31 of 52 (0.60), after none 29 of 72 (0.40)
+neighbour pair, days between most often, mean product
+108-107:1d -0.09  107-106:1d -0.05  106-105:1d 0.40  105-104:2d 0.03  104-103:1d -0.01  103-102:1d 0.08  102-101:1d -0.05  101-100:1d 0.08  100-99:2d -0.00  99-98:1d 0.28  98-97:1d -0.22  97-96:6d 0.35  96-95:1d 0.09  95-94:1d -0.09  94-93:1d 0.19  93-92:2d -0.05  92-91:1d 0.46  91-90:1d 0.18  90-89:1d 0.32  89-88:4d 0.17  88-87:1d 0.16  87-86:3d 0.16  86-85:1d 0.21  85-84:1d 0.31  84-83:2d 0.20  83-82:1d 0.35  82-81:2d 0.38  81-80:1d -0.28  80-79:1d 0.13  79-78:1d -0.12  78-77:1d 0.25  77-76:1d 0.65
+VERDICT: NO
+check, only stations with damaged fish (296): day link -0.032, inside sections -0.002

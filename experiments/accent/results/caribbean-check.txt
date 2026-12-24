@@ -1,0 +1,4 @@
+groups ['12', '15', '16', '4', '5', 'EC1', 'K', 'P', 'X']
+speed (slow is high)   mean rank link +0.68, renamed +0.00, one-sided p 0.0040
+last gap               mean rank link +0.24, renamed -0.00, one-sided p 0.0446
+first gap              mean rank link +0.37, renamed +0.00, one-sided p 0.0253

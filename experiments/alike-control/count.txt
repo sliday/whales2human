@@ -1,0 +1,6 @@
+46 meetings with head gestures, 184 people-meetings, 170 with all layers, 15 groups; dialogue acts for 184
+head {'no_comm_head': 17808, 'concord_signal': 9106, 'off_camera': 395, 'emphasis_signal': 5728, 'other_comm_head': 1373, 'deixis_signal': 153, 'turn_signal': 710, 'discord_signal': 336, 'negative_signal': 114}
+movement {'off_camera': 337, 'sit': 2672, 'move': 374, 'stand_whiteboard': 88, 'other': 245, 'take_notes': 2335, 'stand_screen': 62}
+share of 2,071 calls reached by a sample: mean 0.83, 0.55 to 1.00
+usable calls per listener and meeting: median 241.0 least 53 most 671
+calls by kind [3568 2269 3921 4952 1573 1495]

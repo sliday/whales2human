@@ -1,0 +1,18 @@
+Mediterranean: 230 units with 6 calls or more, 83 dates, 4928 calls, clicks a call 4.50
+   THE VOTE, first call: -0.14 clicks against the others (95% over dates -0.28 to +0.01), dealt anew +0.00, above zero on 33 of 83 dates, one-sided p 0.9612
+   first call, clicks above 10 counted as 10: -0.14 clicks against the others (95% over dates -0.28 to +0.01), dealt anew -0.00, above zero on 33 of 83 dates, one-sided p 0.9602
+   first two calls: -0.12 clicks against the others (95% over dates -0.26 to +0.00), dealt anew -0.00, above zero on 30 of 83 dates, one-sided p 0.9852
+   first three calls: -0.10 clicks against the others (95% over dates -0.21 to +0.02), dealt anew +0.00, above zero on 32 of 83 dates, one-sided p 0.9762
+   last call: -0.00 (-0.16 to +0.16), one-sided p 0.4909
+Pacific: 189 units with 6 calls or more, 189 dates, 21096 calls, clicks a call 5.60
+   first call: -0.24 clicks against the others (95% over dates -0.58 to +0.15), dealt anew -0.00, above zero on 66 of 189 dates, one-sided p 0.9344
+   first call, clicks above 10 counted as 10: -0.24 clicks against the others (95% over dates -0.50 to +0.03), dealt anew +0.00, above zero on 70 of 189 dates, one-sided p 0.9758
+   first two calls: -0.28 clicks against the others (95% over dates -0.53 to -0.01), dealt anew -0.00, above zero on 69 of 189 dates, one-sided p 0.9954
+   first three calls: -0.24 clicks against the others (95% over dates -0.45 to -0.01), dealt anew -0.00, above zero on 77 of 189 dates, one-sided p 0.9950
+   last call: -0.17 (-0.48 to +0.15), one-sided p 0.8718
+Dominica 2018: 29 units with 6 calls or more, 2 dates, 842 calls, clicks a call 5.83
+   first call: +1.29 clicks against the others (95% over dates +0.88 to +1.69), dealt anew +0.01, above zero on 2 of 2 dates, one-sided p 0.0376
+   first call, clicks above 10 counted as 10: +0.57 clicks against the others (95% over dates +0.10 to +1.04), dealt anew +0.00, above zero on 2 of 2 dates, one-sided p 0.0304
+   first two calls: +1.12 clicks against the others (95% over dates +0.21 to +2.04), dealt anew +0.01, above zero on 2 of 2 dates, one-sided p 0.0186
+   first three calls: +0.64 clicks against the others (95% over dates +0.01 to +1.26), dealt anew -0.01, above zero on 2 of 2 dates, one-sided p 0.0752
+   last call: -0.06 (-0.15 to +0.04), one-sided p 0.4425

@@ -1,0 +1,121 @@
+$ python3 -I experiments/unanswered_turn_check.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv" "$D/S06"
+(The RECOUNT lines repeat the frozen rule with separate code. POST HOC 1-6 were added after the
+primary result was seen.)
+
+RECOUNT eligibility: {'wearer codas': 497, 'both': 102, 'noprior': 70, 'pitch': 75, 'used': 74, 'shallow': 63, 'span': 113}
+RECOUNT n 74 unanswered 36 episodes 9
+RECOUNT F +2.12 CI [-2.70, +9.84]  P -2.82  D +4.93 CI [-4.62, +30.69]
+  2014-04-29: n 16 unanswered 8 F +nan
+  2015-03-19: n 23 unanswered 9 F +0.19
+  2015-03-31: n 35 unanswered 19 F -0.51
+RECOUNT pooled held-out MSE 1837332.48 -> 1895286.11
+RECOUNT criteria a b c d: False False False False (positive dates 1/2)
+RECOUNT VERDICT: NOT SUPPORTED
+
+POST HOC 1: exclusions per wearer tag (same rule, rerun with a per-tag tally)
+  sw119a: {'wearer codas': 59, 'both': 37, 'noprior': 14, 'pitch': 1, 'used': 5, 'shallow': 2}
+  sw119b: {'wearer codas': 54, 'both': 37, 'pitch': 5, 'used': 11, 'noprior': 1}
+  sw078a: {'wearer codas': 70, 'span': 19, 'shallow': 20, 'used': 23, 'pitch': 3, 'noprior': 5}
+  sw078c: {'wearer codas': 22, 'pitch': 3, 'shallow': 5, 'noprior': 7, 'span': 7}
+  sw090a: {'wearer codas': 142, 'noprior': 16, 'span': 47, 'used': 35, 'both': 8, 'pitch': 25, 'shallow': 11}
+  sw090b: {'wearer codas': 40, 'shallow': 13, 'both': 8, 'pitch': 6, 'noprior': 13}
+  sw091a: {'wearer codas': 56, 'span': 16, 'noprior': 4, 'pitch': 18, 'both': 6, 'shallow': 12}
+  sw091b: {'wearer codas': 54, 'pitch': 14, 'both': 6, 'noprior': 10, 'span': 24}
+
+POST HOC 2: annotated spans on the first tag's clock, per pair
+  2014-04-29 sw119a: 1976-4506  sw119b (shifted): 1976-4506
+  2015-03-19 sw078a: 409-9476  sw078c (shifted): 3164-23794
+  2015-03-31 sw090a: 607-33734  sw090b (shifted): 4723-33734
+  2015-04-01 sw091a: 6775-15198  sw091b (shifted): 7865-30271
+
+POST HOC 3: covariate ranges by date (held-out blow-up check)
+              dd           dB            dA             s           c          aB
+             min    max   min     max   min     max   min   max   min   max   min   max
+date
+2014-04-29  0.66   1.93  7.18   15.83  6.52   13.89  0.22  0.27 -0.98 -0.96  0.01  0.10
+2015-03-19  5.52  19.33  5.32   19.17 -0.24    0.53  0.44  0.76 -0.90 -0.65  0.01  0.09
+2015-03-31  0.15   2.78  5.63  108.31  4.28  110.43 -1.00  0.41 -0.99  0.03  0.00  0.03
+
+POST HOC 4: cue vs outcome without any rival, by episode (raw mean deg)
+  2014-04-29 ep 1: unanswered 7 mean 36.0; answered 7 mean 4.4
+  2014-04-29 ep 2: unanswered 1 mean 10.2; answered 1 mean 3.0
+  2015-03-19 ep 3: unanswered 1 mean 41.7; answered 6 mean 22.1
+  2015-03-19 ep 4: unanswered 8 mean 5.4; answered 8 mean 12.2
+  2015-03-31 ep 5: unanswered 6 mean 20.8; answered 3 mean 27.0
+  2015-03-31 ep 6: unanswered 9 mean 6.2; answered 1 mean 5.5
+  2015-03-31 ep 7: unanswered 2 mean 4.0; answered 10 mean 13.6
+  2015-03-31 ep 8: unanswered 1 mean 10.7; answered 1 mean 13.8
+  2015-03-31 ep 9: unanswered 1 mean 34.0; answered 1 mean 32.4
+
+POST HOC 5: power. Residual SD of the rival model, and the bootstrap half-width
+  residual SD 9.4 deg; F CI half-width 6.3 deg; raw outcome mean 15.0, SD 13.5 deg
+
+POST HOC 6: codas credited to both wearers also count as answers
+  n 74, unanswered 36 (0 moments change label); F +2.12 CI [-2.70, +9.84]; P -2.82; D CI [-4.62, +30.69]
+  2014-04-29: unanswered 8/16, raw mean unanswered 32.8 vs answered 4.2
+  2015-03-19: unanswered 9/23, raw mean unanswered 9.4 vs answered 16.4
+  2015-03-31: unanswered 19/35, raw mean unanswered 12.2 vs answered 16.8
+
+(Sections 0 and 7-12 below were added after the pre-publication review. POST HOC 13 is in
+unanswered_turn_latency.py, added after the independent review.)
+
+POST HOC 0: bootstrap failures of the primary recount (seed 7)
+  bootstrap fits failed: F 0/2000, D 0/2000
+
+POST HOC 7: leak removed. Own, heard and partner coda counts over the 60 s before the coda starts
+  bootstrap fits failed: F 0/2000, D 0/2000
+  leak-free rival: F +2.12 CI [-2.82, +9.90]; P -2.92; D +5.04 CI [-6.65, +32.68]
+
+POST HOC 8: every covariate measured before the coda (window ending at its start), for both the forward outcome and the placebo
+  bootstrap fits failed: F 0/2000, D 0/2000
+  pre-coda rival: F -4.82 CI [-9.19, +1.73]; P -14.43; D +9.60 CI [-8.05, +48.58]
+
+POST HOC 9: small rival (own prior turn, depth, vertical speed, pre-coda own and heard counts, date)
+  bootstrap fits failed: F 0/2000, D 0/2000
+  small rival: F +0.41 CI [-6.23, +7.06]; P -11.06; D +11.46 CI [-7.02, +24.60]
+
+POST HOC 10: planned sensitivities recomputed here (frozen rival, then leak-free rival), 500 resamples
+  answer window 2 s: n 76, unanswered 54
+  bootstrap fits failed: F 0/500, D 0/500
+      frozen: F -0.77 CI [-7.26, +13.50]; P -0.31; D -0.46 CI [-10.42, +16.58]
+  bootstrap fits failed: F 0/500, D 0/500
+      leak-free: F -1.09 CI [-7.47, +13.37]; P +0.56; D -1.65 CI [-19.15, +17.99]
+  answer window 5 s: n 76, unanswered 30
+  bootstrap fits failed: F 0/500, D 0/500
+      frozen: F -8.03 CI [-12.57, +1.93]; P -0.65; D -7.39 CI [-10.96, +31.49]
+  bootstrap fits failed: F 0/500, D 0/500
+      leak-free: F -6.30 CI [-11.05, +4.11]; P +0.31; D -6.61 CI [-12.56, +37.84]
+  horizon 15 s: n 75, unanswered 36
+  bootstrap fits failed: F 0/500, D 0/500
+      frozen: F -2.66 CI [-6.83, +2.01]; P -3.92; D +1.26 CI [-7.85, +23.50]
+  bootstrap fits failed: F 0/500, D 0/500
+      leak-free: F -3.65 CI [-7.23, +1.19]; P -4.27; D +0.62 CI [-10.47, +20.00]
+  horizon 60 s: n 73, unanswered 35
+  bootstrap fits failed: F 0/500, D 0/500
+      frozen: F +5.39 CI [-9.26, +6.61]; P -4.18; D +9.57 CI [-3.00, +23.40]
+  bootstrap fits failed: F 0/500, D 0/500
+      leak-free: F +7.27 CI [-4.88, +8.77]; P -4.39; D +11.66 CI [-2.78, +26.25]
+  depth gate 10 m: n 42, unanswered 26
+  bootstrap fits failed: F 0/500, D 0/500
+      frozen: F -1.42 CI [-4.14, +4.01]; P -4.51; D +3.09 CI [-4.56, +14.78]
+  bootstrap fits failed: F 0/500, D 0/500
+      leak-free: F -2.72 CI [-6.27, +3.30]; P +3.23; D -5.96 CI [-10.00, +2.01]
+  drop last row of REC: n 72, unanswered 34
+  bootstrap fits failed: F 0/500, D 0/500
+      frozen: F +2.47 CI [-2.60, +10.06]; P -3.15; D +5.63 CI [-4.01, +30.04]
+  bootstrap fits failed: F 0/500, D 0/500
+      leak-free: F +2.53 CI [-2.64, +10.78]; P -3.20; D +5.73 CI [-6.17, +31.17]
+  answers by co-tagged A only: n 40, unanswered 36
+  bootstrap fits failed: F 120/500, D 123/500
+      frozen: F +4.06 CI [-6.29, +75.43]; P -149.19; D +153.25 CI [-74.48, +330.97]
+  bootstrap fits failed: F 120/500, D 123/500
+      leak-free: F +3.26 CI [-6.65, +43.78]; P -127.69; D +130.95 CI [-22.27, +272.13]
+
+POST HOC 11: pair clock offsets re-estimated here (median start difference of identical-interval codas)
+  2014-04-29: -1870.161 s from 73 exact-interval matches (published -1870.161)
+  2015-03-19: -2466.838 s from 9 exact-interval matches (published -2466.838)
+  2015-03-31: -1449.715 s from 176 exact-interval matches (published -1449.715)
+  2015-04-01: -2000.202 s from 62 exact-interval matches (published -2000.202)
+
+POST HOC 12: within-episode raw difference (unanswered minus answered), episodes with both labels
+  5 of 9 positive; median +0.7 deg

@@ -27,6 +27,9 @@ PAIRS = [(0, 1), (0, 2), (0, 3), (1, 2), (1, 3), (2, 3)]
 DELTA = np.array([VERT[j] - VERT[i] for i, j in PAIRS])
 PINV = np.linalg.pinv(DELTA)
 SOS = butter(4, [2000, 7600], "band", fs=FS, output="sos").astype(np.float64)
+LOW = butter(4, [1400, 3700], "band", fs=FS, output="sos").astype(np.float64)  # recordings made at 8 kHz
+LOW_KHZ = dict(sos=LOW, thr=8.0, h=64)  # detector settings for them, chosen on 2018-2019 recordings thinned to 8 kHz
+LOW_TRACK = dict(loose=1.5, snr=9.0)
 SLOPES = np.arange(-2.0, 2.01, 0.25) * 1e-3  # drift of the echo delay, s per s
 DEPTH = dict(ble=868.0, sav=790.0, wil=460.0, chb=401.0, jax=317.0, hat=291.0, vac=212.0)
 
@@ -55,6 +58,26 @@ def load(name, seconds=None, size=None):
         if f.samplerate != FS or f.channels != 4:
             raise ValueError(f"unexpected format {f.samplerate} Hz, {f.channels} channels")
         return f.read(int(seconds * FS) if seconds else -1, dtype="float32").T
+
+
+def load_low(names, seconds=None, size=None):
+    """Four single-channel files at 8 kHz, brought to 16 kHz so that the rest of the code is unchanged."""
+    import soundfile as sf
+    from scipy.signal import resample_poly
+
+    out = []
+    for k, name in enumerate(names):
+        last = None
+        if seconds:
+            frames = int.from_bytes(fetch(name, 41)[21:26], "big") & ((1 << 36) - 1)
+            last = int(size[k] * min(1, seconds * FS / 2 / frames) * 1.5) + 50000
+        with sf.SoundFile(io.BytesIO(fetch(name, last))) as f:
+            if f.samplerate != FS // 2 or f.channels != 1:
+                raise ValueError(f"unexpected format {f.samplerate} Hz, {f.channels} channels")
+            out.append(f.read(int(seconds * FS / 2) if seconds else -1, dtype="float32"))
+    if np.ptp([len(q) for q in out]) > 0:
+        raise ValueError(f"channels of unequal length {[len(q) for q in out]}")
+    return resample_poly(np.stack(out), 2, 1, axis=1).astype("float32")
 
 
 @njit(cache=True, fastmath=True)
@@ -112,9 +135,9 @@ def _pick(e, nf, thr, mind):
     return np.array(out, dtype=np.int64)
 
 
-def quiet(x):
+def quiet(x, sos=SOS):
     """Prescreen on hydrophone 1. True when fewer than six 10 ms blocks exceed the noise by 12 dB."""
-    p = np.convolve(_band(x[0], SOS) ** 2, np.ones(8, np.float32) / 8, "same")
+    p = np.convolve(_band(x[0], sos) ** 2, np.ones(8, np.float32) / 8, "same")
     nb = len(p) // FS
     c = 0
     nf = np.zeros(nb)
@@ -125,10 +148,10 @@ def quiet(x):
     return c < 6, nf * 4
 
 
-def detect(x, thr=15.0, mind=int(0.008 * FS), h=48, maxlag=9):
+def detect(x, thr=15.0, mind=int(0.008 * FS), h=48, maxlag=9, sos=SOS):
     """Rows: time s, SNR dB, three slowness components x C, noise dB, misclosure samples, lowest pair
     correlation, centroid kHz, energy fraction in 2-4 kHz. Also the noise power per second."""
-    y = np.stack([_band(x[c], SOS) for c in range(4)])
+    y = np.stack([_band(x[c], sos) for c in range(4)])
     e = _energy(y, 8)
     nb = len(e) // FS + 1
     nf = np.array(
@@ -213,8 +236,11 @@ def fit_array(tables, per=150, seed=0):
     u = u[g] / n[g, None]
     q = np.random.default_rng(1).normal(size=(4000, 3))
     q /= np.linalg.norm(q, axis=1)[:, None]
-    p = u @ q.T
-    up = q[((p > -0.05).mean(0) + 0.05 * p.mean(0)).argmax()]
+    above = []
+    for b in np.array_split(q, 40):                                          # in parts: thousands of files need 19 GB at once
+        p = u @ b.T
+        above.append((p > -0.05).mean(0) + 0.05 * p.mean(0))
+    up = q[np.concatenate(above).argmax()]
     return dict(T=t, up=up, eig=ev, on_ellipsoid=float(g.mean()), files=len(pts), clicks=len(s))
 
 
@@ -336,7 +362,7 @@ def cand(t, az, el, maxlag, daz, mind):
 
 
 @njit(cache=True)
-def support(ti, L, azi, eli, elj, SLOPES, win, tol):
+def support(ti, L, azi, eli, elj, SLOPES, win, tol, loose):
     m = len(ti)
     best = np.zeros(m, np.int64)
     bs = np.zeros(m, np.int64)
@@ -364,9 +390,9 @@ def support(ti, L, azi, eli, elj, SLOPES, win, tol):
             if abs(dl) > tol + 0.0021 * abs(dt):
                 continue
             if (
-                abs((azi[p] - azi[k] + 180) % 360 - 180) * ce > 2.5
-                or abs(eli[p] - eli[k]) > 3.0
-                or abs(elj[p] - elj[k]) > 4.0
+                abs((azi[p] - azi[k] + 180) % 360 - 180) * ce > 2.5 * loose
+                or abs(eli[p] - eli[k]) > 3.0 * loose
+                or abs(elj[p] - elj[k]) > 4.0 * loose
             ):
                 continue
             for s in range(ns):
@@ -380,7 +406,7 @@ def support(ti, L, azi, eli, elj, SLOPES, win, tol):
 
 
 @njit(cache=True)
-def density(t, az, el, win):
+def density(t, az, el, win, loose):
     n = len(t)
     c = np.zeros(n, np.int64)
     lo = 0
@@ -390,14 +416,14 @@ def density(t, az, el, win):
         j = lo
         ce = np.cos(np.radians(el[i]))
         while j < n and t[j] <= t[i] + win:
-            if j != i and abs((az[j] - az[i] + 180) % 360 - 180) * ce < 1.5 and abs(el[j] - el[i]) < 2:
+            if j != i and abs((az[j] - az[i] + 180) % 360 - 180) * ce < 1.5 * loose and abs(el[j] - el[i]) < 2 * loose:
                 c[i] += 1
             j += 1
     return c
 
 
 @njit(cache=True)
-def comp(ti, L, azi, eli, elj, sl, gap, tol, sup):
+def comp(ti, L, azi, eli, elj, sl, gap, tol, sup, loose):
     """union-find in time order: link a pair to earlier pairs whose lag is on its slope"""
     m = len(ti)
     par = np.arange(m)
@@ -422,8 +448,8 @@ def comp(ti, L, azi, eli, elj, sl, gap, tol, sup):
             s = 0.5 * (sl[k] + sl[p])
             if (
                 abs(dl - s * dt) < tol + 0.0004 * abs(dt)
-                and abs((azi[p] - azi[k] + 180) % 360 - 180) * ce < 2.5
-                and abs(eli[p] - eli[k]) < 3.0
+                and abs((azi[p] - azi[k] + 180) % 360 - 180) * ce < 2.5 * loose
+                and abs(eli[p] - eli[k]) < 3.0 * loose
             ):
                 par[f(k)] = f(p)
                 cnt += 1
@@ -450,7 +476,9 @@ def locate(el, lag, H):
     return (H - d) / ta, d
 
 
-def whales(d, cal, H, snr=11.8, minn=30, win=12.0, tol=0.0025):
+def whales(d, cal, H, snr=None, minn=30, win=12.0, tol=0.0025):
+    snr = snr or cal.get("snr", 11.8)
+    loose = cal.get("loose", 1.0)                                            # angular tolerances, wider for the 8 kHz recordings
     d, U = directions(d, cal, snr)
     n = len(d)
     if n < minn:
@@ -462,8 +490,8 @@ def whales(d, cal, H, snr=11.8, minn=30, win=12.0, tol=0.0025):
     who = np.full(n, -1)
     if len(I) > 5:
         L = t[J] - t[I]
-        s, b = support(t[I], L, az[I], el[I], el[J], SLOPES, win, tol)
-        den = density(t, az, el, win)
+        s, b = support(t[I], L, az[I], el[I], el[J], SLOPES, win, tol, loose)
+        den = density(t, az, el, win, loose)
         g = (s >= 6) & (s >= 0.3 * den[I])
         order = np.argsort(-s)
         order = order[g[order]]
@@ -478,7 +506,7 @@ def whales(d, cal, H, snr=11.8, minn=30, win=12.0, tol=0.0025):
             kp.append(k)
         kp = np.array(kp, int)
         if len(kp):
-            cmpt = comp(t[I[kp]], L[kp], az[I[kp]], el[I[kp]], el[J[kp]], SLOPES[b[kp]], 40.0, 0.004, s[kp])
+            cmpt = comp(t[I[kp]], L[kp], az[I[kp]], el[I[kp]], el[J[kp]], SLOPES[b[kp]], 40.0, 0.004, s[kp], loose)
             echo[J[kp]] = I[kp]
             ids, c = np.unique(cmpt, return_counts=True)
             w = 0
@@ -494,7 +522,7 @@ def whales(d, cal, H, snr=11.8, minn=30, win=12.0, tol=0.0025):
     if len(I) > 5 and len(kp):
         lagc[I[kp]] = L[kp]
     free = np.flatnonzero((who < 0) & (echo < 0))
-    bestd = np.full(len(free), 1.3)
+    bestd = np.full(len(free), 1.3 * loose)
     bw = np.full(len(free), -1)
     sec = np.full(len(free), 9.0)
     for k in W:
@@ -518,7 +546,7 @@ def whales(d, cal, H, snr=11.8, minn=30, win=12.0, tol=0.0025):
         bestd = np.where(z, dd, bestd)
     who[free] = bw
     amb = np.zeros(n, bool)
-    amb[free] = sec - bestd < 0.6
+    amb[free] = sec - bestd < 0.6 * loose
     out = []
     for k in W:
         m = np.flatnonzero(who == k)

@@ -1,0 +1,70 @@
+$ day_talk.py CODAS STATES
+1. same day: 21 days, p 0.6335
+   clicks in a coda (log)     r +0.27, alone p 0.306, all-social less no-social day +0.093
+   unevenness of its gaps     r -0.18, alone p 0.524, all-social less no-social day -0.064
+   share of i among a and i   r -0.23, alone p 0.303, all-social less no-social day -0.146
+2. next day, beyond the day itself: 15 days, p 0.1269
+   clicks in a coda (log)     r +0.32, alone p 0.277, all-social less no-social day +0.113
+   unevenness of its gaps     r +0.38, alone p 0.202, all-social less no-social day +0.139
+   share of i among a and i   r -0.55, alone p 0.059, all-social less no-social day -0.228
+
+$ checks.py CODAS STATES
+same day   (r: clicks, unevenness, share of i)
+   as planned                                   21 days, r +0.27 -0.18 -0.23, p 0.625
+   resting counted with socialising             21 days, r +0.22 -0.17 -0.31, p 0.600
+   rows weighted by adults                      21 days, r +0.22 -0.16 -0.18, p 0.785
+   mixed states left out                        21 days, r +0.28 -0.10 -0.20, p 0.600
+   fluke-ups a row (going down)                 21 days, r +0.03 +0.53 +0.20, p 0.093
+   median of a day's codas (vowel: mean)        21 days, r +0.15 -0.10 -0.23, p 0.723
+   days of 20 codas or more                     20 days, r +0.29 -0.18 -0.24, p 0.670
+   without 0215 to 0216                         19 days, r +0.27 -0.17 -0.23, p 0.629
+   without 0217 to 0223                         16 days, r +0.06 -0.38 -0.46, p 0.355
+   without 0322 to 0324                         18 days, r +0.25 -0.07 -0.09, p 0.746
+   without 0408 to 0412                         16 days, r +0.36 -0.19 -0.18, p 0.475
+   without 0429 to 0504                         15 days, r +0.41 -0.07 -0.23, p 0.419
+next day, beyond the day itself   (r: clicks, unevenness, share of i)
+   as planned                                   15 days, r +0.32 +0.38 -0.55, p 0.113
+   resting counted with socialising             15 days, r +0.40 +0.51 -0.50, p 0.248
+   rows weighted by adults                      15 days, r +0.24 +0.42 -0.46, p 0.300
+   mixed states left out                        15 days, r +0.24 +0.34 -0.43, p 0.307
+   fluke-ups a row (going down)                 15 days, r -0.49 -0.36 +0.45, p 0.267
+   median of a day's codas (vowel: mean)        15 days, r +0.53 +0.34 -0.55, p 0.080
+   days of 20 codas or more                     13 days, r +0.46 +0.42 -0.59, p 0.087
+   without 0215 to 0216                         15 days, r +0.32 +0.38 -0.55, p 0.125
+   without 0217 to 0223                         11 days, r +0.46 +0.62 -0.56, p 0.210
+   without 0322 to 0324                         13 days, r +0.46 +0.42 -0.59, p 0.093
+   without 0408 to 0412                         11 days, r +0.33 +0.44 -0.67, p 0.050
+   without 0429 to 0504                         10 days, r +0.05 -0.20 -0.30, p 0.738
+the forecast turned round: the day before, beyond the day itself
+                                                14 days, r -0.14 -0.52 +0.05, p 0.198
+how well a day's codas fix its means: odd against even codas, days centred in blocks
+   r of halves +0.54 +0.77 +0.58 -> of the whole day (Spearman-Brown) +0.70 +0.87 +0.74
+all-social less no-social day, same day, with the range that fits (95%):
+   clicks in a coda (log)     +0.093 (-0.081 to +0.258)
+   unevenness of its gaps     -0.064 (-0.230 to +0.112)
+   share of i among a and i   -0.146 (-0.405 to +0.129)
+
+$ recount.py CODAS STATES
+input checked 7836c5e6c051927f2f4ead31414ad3250603664ceaadcb43edde3c5aa34c638d
+input checked 1c17b2209f71e93c7dde938efbfdc4c54fa8c6fc98ccc492d0d3bcfc3c398a18
+21 days, r +0.27 -0.18 -0.23 p 0.637
+15 days, r +0.32 +0.38 -0.55 p 0.114
+
+$ review.py CODAS STATES   (added after review)
+codas with a vowel a or i: 374 of 687, on the 21 scored days 346 of 640, 5 to 25 a day
+   0215:24/53 0216:13/30 0217:11/32 0220:13/32 0221:17/30 0222:14/30 0223:12/30 0322:13/30 0323:5/8 0324:16/33 0408:24/30 0409:19/31 0410:15/30 0411:16/30 0412:14/30 0429:19/30 0430:16/30 0501:24/30 0502:16/30 0503:25/31 0504:20/30
+the days of the forecast, day > next day
+   0215>0216 alone in its block, drops out
+   0217>0218 0220>0221 0221>0222 0222>0223
+   0322>0323 0323>0324
+   0408>0409 0409>0410 0410>0411 0411>0412
+   0429>0430 0430>0501 0501>0502 0502>0503 0503>0504
+next day, beyond the day itself
+   as planned                                         15 days in 4 blocks, r +0.32 +0.38 -0.55, p 0.118, alone 0.267 0.196 0.059
+   without 17 > 18 February                           14 days in 4 blocks, r +0.36 +0.41 -0.62, p 0.077, alone 0.231 0.179 0.038
+without the vowel
+   same day                                           21 days in 5 blocks, r +0.27 -0.18, p 0.526, alone 0.299 0.530
+   next day                                           15 days in 4 blocks, r +0.32 +0.38, p 0.296, alone 0.267 0.201
+days with at least 10 codas of a known vowel
+   same day                                           20 days in 5 blocks, r +0.29 -0.18 -0.24, p 0.672, alone 0.312 0.550 0.376
+   next day                                           13 days in 3 blocks, r +0.46 +0.42 -0.59, p 0.095, alone 0.128 0.164 0.044

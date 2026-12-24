@@ -1,0 +1,8 @@
+raw late Counter({'raw': 511, 'zero': 267, 'repeated': 64, 'repeated_named': 44, 'repeated_zero': 20})
+focal and spectral Counter({('1.0', '1', True): 195, ('1.0', '1', False): 5})
+type fields Counter({('', '5R1', '5R1'): 200})
+rows complete >=4 tags dates tag-pairs 3933 3919 3863 23 14 10
+linked components / repeated targets 192 Counter({1: 184, 2: 8})
+wide 26
+double credit pairs [(('01-04-2015', '5726', '5759'), 1), (('29-04-2014', '5759', '6052'), 5), (('31/03/2015', '5151', '5560'), 2)]
+late labels / views Counter({('agree', 'single_view'): 152, ('agree', 'complement'): 32, ('agree', 'double'): 11, ('blank_spectral', 'double'): 5})

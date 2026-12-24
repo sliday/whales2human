@@ -1,0 +1,5 @@
+jolts that stand alone: 17 on accepted tags (6), 19 on weak tags
+beat 0% faster after random moments: found 0.03
+beat 5% faster after random moments: found 0.53
+beat 10% faster after random moments: found 0.93
+beat 20% faster after random moments: found 1.00

@@ -1,0 +1,23 @@
+
+like() of the plan, the two codas read as the same whale
+  lone codas of both voices >=  3: pairs 355 alike 113, two whales by plain chance 53.3
+  lone codas of both voices >=  5: pairs 275 alike  95, two whales by plain chance 41.7
+  lone codas of both voices >= 10: pairs 193 alike  77, two whales by plain chance 33.4
+  lone codas of both voices >= 20: pairs 152 alike  66, two whales by plain chance 30.2
+  by recording: [(('2015-03-02', 'sw061b00'), 70), (('2015-03-02', 'sw061b001_124'), 12), (('2015-03-02', 'sw061b001_3872'), 10), (('2015-03-02', 'sw061b002_14375'), 10), (('2016-04-12', 'sw103a002_11740'), 6), (('2015-03-26', 'sw085a003_20590'), 3), (('2015-03-02', 'sw061b002_13766'), 1), (('2015-04-10', 'sw100b001_10029'), 1)]
+  labels in sw061b00: Counter({('label 2', 'wearer'): 60, ('label 3', 'wearer'): 6, ('label 4', 'wearer'): 3, ('label 5', 'wearer'): 1})
+
+the two codas within 0.10 ms of each other
+  lone codas of both voices >=  3: pairs 355 alike 117, two whales by plain chance 53.3
+  lone codas of both voices >=  5: pairs 275 alike  98, two whales by plain chance 41.7
+  lone codas of both voices >= 10: pairs 193 alike  78, two whales by plain chance 33.4
+  lone codas of both voices >= 20: pairs 152 alike  68, two whales by plain chance 30.2
+  by recording: [(('2015-03-02', 'sw061b00'), 72), (('2015-03-02', 'sw061b001_124'), 13), (('2015-03-02', 'sw061b002_14375'), 13), (('2015-03-02', 'sw061b001_3872'), 11), (('2016-04-12', 'sw103a002_11740'), 6), (('2015-03-26', 'sw085a003_20590'), 2)]
+  labels in sw061b00: Counter({('label 2', 'wearer'): 62, ('label 3', 'wearer'): 6, ('label 4', 'wearer'): 3, ('label 5', 'wearer'): 1})
+
+sw061b00: codas from 14572 to 25087 s
+label 2: 237 lone codas, median 2.66 ms, within 0.10 of it 39%; the wearer 3.09
+lone codas by interval, 0.2 ms bins: [(1.0, 3), (1.2, 7), (1.4, 5), (1.6, 6), (1.8, 12), (2.0, 7), (2.2, 1), (2.4, 39), (2.6, 73), (2.8, 21), (3.0, 48), (3.2, 3), (3.8, 1), (4.0, 1), (6.6, 1), (7.8, 1), (32768.6, 1), (65535.0, 7)]
+20 to 60 min after 14,400 s: lone codas like the wearer 16 of 192
+  pairs with the wearer, both codas like her 42 of 83; label 2 like her 42
+  clicks of label 2 over 100 ms from any click of the wearer, like her: overlapping codas 99 of 206, lone codas 79 of 1204

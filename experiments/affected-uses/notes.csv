@@ -1,0 +1,5 @@
+pr,result,source,recordings,fields,link,original,rerun,verdict,rerun_link
+429,"stillness, prediction 1",S06,sw14_106b sw14_114b sw14_119b and-others,p pitch roll head A fs,experiments/heard_call.py,.4470 .0040 .0088,.4548 .0158 .0301,held -> inconclusive,experiments/compass-repair/replays.csv
+429,"stillness, prediction 3",S06,sw14_106b sw14_114b sw14_119b and-others,p pitch roll head A fs,experiments/heard_call.py,.4250 .0037 .0072,.4240 .0046 .0087,unchanged,experiments/compass-repair/replays.csv
+454,"turn window, three earlier dates",S06,sw14_119a sw14_119b sw15_078a sw15_078c sw15_090a sw15_090b sw15_091a sw15_091b,head pitch roll p fs,experiments/turn_window.py,-0.1251 2 of 11,-0.1057 4 of 11,unchanged,experiments/compass-repair/replays.csv
+1937,"fast opening at every deep coda",S06,sw14_106b sw14_114b sw14_119b and-others,p pitch fs,experiments/caller_dive.py,,,,

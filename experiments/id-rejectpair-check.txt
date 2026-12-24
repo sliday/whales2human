@@ -1,0 +1,42 @@
+all
+none intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+97.0 19.0 0.0 0.0 8.0 8.0
+82.0 13.0 0.0 0.0 6.0 6.0
+81.0 14.0 0.0 0.0 6.0 6.0
+5560 intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+62.0 1.0 35.0 0.0 7.0 7.0
+57.0 1.0 10.0 0.0 6.0 6.0
+55.0 1.0 12.0 0.0 6.0 6.0
+5561 intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+80.0 8.0 21.0 0.0 8.0 8.0
+77.0 8.0 20.0 0.0 6.0 6.0
+77.0 8.0 20.0 0.0 6.0 6.0
+5703 intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+69.0 10.0 0.0 0.0 4.0 4.0
+54.0 4.0 0.0 0.0 2.0 2.0
+53.0 5.0 0.0 0.0 2.0 2.0
+5727 intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+84.0 19.0 1.0 0.0 6.0 6.0
+70.0 13.0 1.0 0.0 5.0 5.0
+70.0 14.0 0.0 0.0 5.0 5.0
+clean
+none intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+62.0 12.0 0.0 0.0 8.0 8.0
+57.0 8.0 0.0 0.0 6.0 6.0
+57.0 8.0 0.0 0.0 6.0 6.0
+5560 intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+47.0 1.0 23.0 0.0 7.0 7.0
+42.0 1.0 8.0 0.0 6.0 6.0
+42.0 1.0 8.0 0.0 6.0 6.0
+5561 intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+60.0 7.0 14.0 0.0 8.0 8.0
+55.0 7.0 8.0 0.0 6.0 6.0
+55.0 7.0 8.0 0.0 6.0 6.0
+5703 intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+36.0 4.0 0.0 0.0 4.0 4.0
+31.0 0.0 0.0 0.0 2.0 2.0
+31.0 0.0 0.0 0.0 2.0 2.0
+5727 intact, stable, matched each as known hits / wrong / omitted / 5130 / ch1 / ch2
+52.0 12.0 1.0 0.0 8.0 8.0
+48.0 8.0 0.0 0.0 5.0 5.0
+48.0 8.0 0.0 0.0 5.0 5.0

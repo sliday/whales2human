@@ -1,0 +1,380 @@
+$ one_whale_ranges.py D T-465
+T-465 gate: 959 0.7809 0.6332 0.9632
+gate PASS
+
+Part A, hazard ratio 0.7809, coefficient -0.247254, 14 dates, 15 wearers
+  published, dates, 1.96   SE 0.1070  0.6332 to 0.9632
+  wearers, 1.96            SE 0.1255  0.6107 to 0.9986
+  independent starts       SE 0.0992  0.6430 to 0.9485
+  date sandwich            SE 0.0812
+  profile                             0.6407 to 0.9453
+  date sandwich, t                    0.6553 to 0.9307
+  date jackknife, t                   0.6198 to 0.9840
+  wearer jackknife, t                 0.5967 to 1.0220
+  linked groups, t (9)     SE 0.1278  0.5816 to 1.0487
+  weakest without wearer 5151 0.8205, 5560 0.8053, 5720 0.7994
+replacement range: wearer jackknife, t, 0.5967 to 1.0220, INCLUDES 1
+mean date-jackknife error by spread: 0.0 0.111, 0.1 0.117, 0.2 0.147, 0.3 0.189, 0.4 0.238, 0.5 0.272, 0.6 0.290, 0.7 0.370, 0.8 0.388, 0.9 0.432, 1.0 0.443, 1.1 0.501, 1.2 0.590, 1.3 0.590, 1.4 0.621, 1.5 0.639
+spread used: 0.0
+
+Part B, 2000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, alike: true spread 0.0921, mean +0.0010, mean error by date 0.1053, by wearer 0.1055
+  dates, 1.96 (published)   4.60% (3.77 to 5.61)  UNRESOLVED
+  dates, t                  3.25% (2.56 to 4.12)
+  wearers, 1.96             4.25% (3.45 to 5.23)
+  wearers, t                3.90% (3.14 to 4.84)
+  calibrated p: by date 0.0265, by wearer 0.0425
+no effect, dates differ: true spread 0.0909, mean -0.0025, mean error by date 0.1046, by wearer 0.1047
+  dates, 1.96 (published)   4.90% (4.04 to 5.94)  TOO MANY
+  dates, t                  3.60% (2.87 to 4.51)
+  wearers, 1.96             5.10% (4.22 to 6.15)
+  wearers, t                4.15% (3.36 to 5.12)
+  calibrated p: by date 0.0325, by wearer 0.0505
+no effect, wearers differ: true spread 0.0939, mean -0.0025, mean error by date 0.1048, by wearer 0.1050
+  dates, 1.96 (published)   5.10% (4.22 to 6.15)  TOO MANY
+  dates, t                  3.95% (3.18 to 4.90)
+  wearers, 1.96             5.35% (4.45 to 6.42)
+  wearers, t                4.40% (3.59 to 5.39)
+  calibrated p: by date 0.0355, by wearer 0.0520
+published effect planted, dates differ: true spread 0.0991, mean -0.2478
+  dates, 1.96 (published)  catches it  91.5%, excludes 1 in  60.8%
+  dates, t                 catches it  93.0%, excludes 1 in  55.1%
+  wearers, 1.96            catches it  90.5%, excludes 1 in  59.6%
+  wearers, t               catches it  92.8%, excludes 1 in  55.0%
+published effect planted, wearers differ: true spread 0.0980, mean -0.2426
+  dates, 1.96 (published)  catches it  90.6%, excludes 1 in  59.1%
+  dates, t                 catches it  92.5%, excludes 1 in  52.9%
+  wearers, 1.96            catches it  90.8%, excludes 1 in  57.4%
+  wearers, t               catches it  92.8%, excludes 1 in  52.4%
+
+VERDICT T-465, 'the range excludes no effect': FALLS (calibrated p 0.0325, 0.0505, 0.0355, 0.0520)
+
+$ one_whale_ranges.py D T-548
+T-548 gate: 1617 1.9233 1.0288 3.5954
+gate PASS
+
+Part A, hazard ratio 1.9233, coefficient 0.654034, 14 dates, 15 wearers
+  published, dates, 1.96   SE 0.3192  1.0288 to 3.5954
+  wearers, 1.96            SE 0.3114  1.0446 to 3.5412
+  independent starts       SE 0.0814  1.6397 to 2.2559
+  date sandwich            SE 0.1654
+  profile                             1.6375 to 2.2529
+  date sandwich, t                    1.3455 to 2.7491
+  date jackknife, t                   0.9651 to 3.8329
+  wearer jackknife, t                 0.9862 to 3.7509
+  linked groups, t (8)     SE 0.3001  0.9459 to 3.9105
+  weakest without wearer 5151 1.8485, 5979 1.8713, 5720 1.8771
+replacement range: date jackknife, t, 0.9651 to 3.8329, INCLUDES 1
+mean date-jackknife error by spread: 0.0 0.103, 0.1 0.113, 0.2 0.139, 0.3 0.187, 0.4 0.241, 0.5 0.260, 0.6 0.301, 0.7 0.373, 0.8 0.401, 0.9 0.436, 1.0 0.444, 1.1 0.490, 1.2 0.609, 1.3 0.610, 1.4 0.649, 1.5 0.683
+spread used: 0.6
+
+Part B, 2000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, alike: true spread 0.0940, mean -0.0031, mean error by date 0.1030, by wearer 0.1034
+  dates, 1.96 (published)   5.50% (4.58 to 6.59)  TOO MANY
+  dates, t                  4.40% (3.59 to 5.39)
+  wearers, 1.96             6.00% (5.04 to 7.13)
+  wearers, t                4.40% (3.59 to 5.39)
+  calibrated p: by date 0.0490, by wearer 0.0460
+no effect, dates differ: true spread 0.3500, mean +0.0522, mean error by date 0.3048, by wearer 0.3045
+  dates, 1.96 (published)   9.20% (8.01 to 10.55)  TOO MANY
+  dates, t                  7.15% (6.10 to 8.36)
+  wearers, 1.96            10.00% (8.76 to 11.39)
+  wearers, t                7.65% (6.56 to 8.90)
+  calibrated p: by date 0.0840, by wearer 0.0845
+no effect, wearers differ: true spread 0.3674, mean +0.0575, mean error by date 0.3203, by wearer 0.3343
+  dates, 1.96 (published)   9.10% (7.92 to 10.44)  TOO MANY
+  dates, t                  8.20% (7.08 to 9.48)
+  wearers, 1.96             8.50% (7.36 to 9.80)
+  wearers, t                7.45% (6.38 to 8.68)
+  calibrated p: by date 0.0875, by wearer 0.0780
+published effect planted, dates differ: true spread 0.3725, mean +0.6873
+  dates, 1.96 (published)  catches it  86.2%, excludes 1 in  60.0%
+  dates, t                 catches it  88.5%, excludes 1 in  55.1%
+  wearers, 1.96            catches it  84.8%, excludes 1 in  60.1%
+  wearers, t               catches it  87.3%, excludes 1 in  55.6%
+published effect planted, wearers differ: true spread 0.3740, mean +0.6871
+  dates, 1.96 (published)  catches it  80.5%, excludes 1 in  58.1%
+  dates, t                 catches it  83.2%, excludes 1 in  54.0%
+  wearers, 1.96            catches it  82.2%, excludes 1 in  56.5%
+  wearers, t               catches it  84.5%, excludes 1 in  52.9%
+
+VERDICT T-548, 'the range excludes no effect': FALLS (calibrated p 0.0840, 0.0845, 0.0875, 0.0780)
+
+$ one_whale_ranges.py D T-548-tag --null --studies 500
+T-548-tag gate: 1617 2.0373 1.1849 3.5031
+gate PASS
+
+Part A, hazard ratio 2.0373, coefficient 0.711644, 14 dates, 15 wearers
+  published, dates, 1.96   SE 0.2765  1.1849 to 3.5031
+  wearers, 1.96            SE 0.2627  1.2175 to 3.4092
+  independent starts       SE 0.0715  1.7710 to 2.3438
+  date sandwich            SE 0.1555
+  profile                             1.7682 to 2.3402
+  date sandwich, t                    1.4561 to 2.8506
+  date jackknife, t                   1.1210 to 3.7027
+  wearer jackknife, t                 1.1598 to 3.5788
+  linked groups, t (8)     SE 0.2550  1.1149 to 3.7231
+  weakest without wearer 5151 1.9749, 5720 1.9801, 5719 1.9820
+replacement range: date jackknife, t, 1.1210 to 3.7027, excludes 1
+mean date-jackknife error by spread: 0.0 0.097, 0.1 0.116, 0.2 0.140, 0.3 0.164, 0.4 0.212, 0.5 0.242, 0.6 0.284, 0.7 0.361, 0.8 0.367, 0.9 0.399, 1.0 0.412, 1.1 0.449, 1.2 0.544, 1.3 0.550, 1.4 0.587, 1.5 0.609
+spread used: 0.6
+
+Part B, 500 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, dates differ: true spread 0.3128, mean +0.1076, mean error by date 0.2874, by wearer 0.2862
+  dates, 1.96 (published)  10.00% (7.67 to 12.94)  TOO MANY
+  dates, t                  7.80% (5.76 to 10.49)
+  wearers, 1.96            11.60% (9.08 to 14.70)
+  wearers, t                8.80% (6.62 to 11.61)
+  calibrated p: by date 0.0560, by wearer 0.0540
+no effect, wearers differ: true spread 0.3386, mean +0.0941, mean error by date 0.3134, by wearer 0.3347
+  dates, 1.96 (published)  11.20% (8.73 to 14.27)  TOO MANY
+  dates, t                  9.40% (7.14 to 12.28)
+  wearers, 1.96            10.20% (7.84 to 13.16)
+  wearers, t                8.60% (6.45 to 11.38)
+  calibrated p: by date 0.0760, by wearer 0.0480
+
+VERDICT T-548-tag, 'the range excludes no effect': FRAGILE (calibrated p 0.0560, 0.0540, 0.0760, 0.0480)
+
+$ one_whale_ranges.py D T-548 --null --studies 1000 --drop 2015-03-02
+T-548 gate: 1617 1.9233 1.0288 3.5954
+gate PASS
+changed: penalty 1.0, without 2015-03-02, 826 starts
+
+Part A, hazard ratio 2.6454, coefficient 0.972830, 13 dates, 14 wearers
+  published, dates, 1.96   SE 0.1754  1.8758 to 3.7308
+  wearers, 1.96            SE 0.1124  2.1225 to 3.2972
+  independent starts       SE 0.1262  2.0657 to 3.3878
+  date sandwich            SE 0.1620
+  profile                             2.0652 to 3.3879
+  date sandwich, t                    1.8587 to 3.7651
+  date jackknife, t                   1.8052 to 3.8767
+  wearer jackknife, t                 2.0752 to 3.3723
+  linked groups, t (7)     SE 0.1854  1.6807 to 4.1638
+  weakest without wearer 5720 2.5313, 5979 2.5666, 5719 2.5835
+replacement range: date jackknife, t, 1.8052 to 3.8767, excludes 1
+mean date-jackknife error by spread: 0.0 0.140, 0.1 0.143, 0.2 0.158, 0.3 0.180, 0.4 0.208, 0.5 0.233, 0.6 0.270, 0.7 0.295, 0.8 0.301, 0.9 0.357, 1.0 0.402, 1.1 0.418, 1.2 0.424, 1.3 0.460, 1.4 0.491, 1.5 0.486
+spread used: 0.3
+
+Part B, 1000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, dates differ: true spread 0.1893, mean +0.0086, mean error by date 0.1785, by wearer 0.1786
+  dates, 1.96 (published)   7.00% (5.58 to 8.75)  TOO MANY
+  dates, t                  5.50% (4.25 to 7.09)
+  wearers, 1.96             7.70% (6.20 to 9.52)
+  wearers, t                6.30% (4.95 to 7.98)
+  calibrated p: by date 0.0020, by wearer 0.0010
+no effect, wearers differ: true spread 0.1944, mean +0.0127, mean error by date 0.1717, by wearer 0.2001
+  dates, 1.96 (published)   7.60% (6.11 to 9.41)  TOO MANY
+  dates, t                  5.90% (4.60 to 7.54)
+  wearers, 1.96             5.80% (4.51 to 7.42)
+  wearers, t                4.80% (3.64 to 6.31)
+  calibrated p: by date 0.0010, by wearer 0.0010
+
+VERDICT T-548, 'the range excludes no effect': HOLDS (calibrated p 0.0020, 0.0010, 0.0010, 0.0010)
+
+$ one_whale_ranges.py D T-548 --null --studies 1000 --lam 0 --tau 0.6
+T-548 gate: 1617 1.9233 1.0288 3.5954
+gate PASS
+changed: penalty 0.0, without None, 1617 starts
+
+Part A, hazard ratio 1.9310, coefficient 0.658027, 14 dates, 15 wearers
+  published, dates, 1.96   SE 0.3294  1.0125 to 3.6827
+  wearers, 1.96            SE 0.3219  1.0275 to 3.6288
+  independent starts       SE 0.0816  1.6456 to 2.2659
+  date sandwich            SE 0.1680
+  profile                             1.6433 to 2.2629
+  date sandwich, t                    1.3433 to 2.7758
+  date jackknife, t                   0.9478 to 3.9340
+  wearer jackknife, t                 0.9682 to 3.8512
+  linked groups, t (8)     SE 0.3099  0.9280 to 4.0181
+  weakest without wearer 5151 1.8574, 5979 1.8788, 5720 1.8845
+replacement range: date jackknife, t, 0.9478 to 3.9340, INCLUDES 1
+spread used: 0.6
+
+Part B, 1000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, dates differ: true spread 0.3497, mean +0.0665, mean error by date 0.3017, by wearer 0.3016
+  dates, 1.96 (published)  10.70% (8.93 to 12.77)  TOO MANY
+  dates, t                  8.20% (6.66 to 10.06)
+  wearers, 1.96            11.20% (9.39 to 13.31)
+  wearers, t                8.70% (7.11 to 10.61)
+  calibrated p: by date 0.0990, by wearer 0.0970
+no effect, wearers differ: true spread 0.3635, mean +0.0578, mean error by date 0.3262, by wearer 0.3403
+  dates, 1.96 (published)   9.80% (8.11 to 11.80)  TOO MANY
+  dates, t                  8.50% (6.93 to 10.39)
+  wearers, 1.96             9.10% (7.47 to 11.04)
+  wearers, t                7.90% (6.38 to 9.74)
+  calibrated p: by date 0.0960, by wearer 0.0830
+
+VERDICT T-548, 'the range excludes no effect': FALLS (calibrated p 0.0990, 0.0970, 0.0960, 0.0830)
+
+$ one_whale_ranges.py D T-548 --null --studies 1000 --tau 0.5
+T-548 gate: 1617 1.9233 1.0288 3.5954
+gate PASS
+
+Part A, hazard ratio 1.9233, coefficient 0.654034, 14 dates, 15 wearers
+  published, dates, 1.96   SE 0.3192  1.0288 to 3.5954
+  wearers, 1.96            SE 0.3114  1.0446 to 3.5412
+  independent starts       SE 0.0814  1.6397 to 2.2559
+  date sandwich            SE 0.1654
+  profile                             1.6375 to 2.2529
+  date sandwich, t                    1.3455 to 2.7491
+  date jackknife, t                   0.9651 to 3.8329
+  wearer jackknife, t                 0.9862 to 3.7509
+  linked groups, t (8)     SE 0.3001  0.9459 to 3.9105
+  weakest without wearer 5151 1.8485, 5979 1.8713, 5720 1.8771
+replacement range: date jackknife, t, 0.9651 to 3.8329, INCLUDES 1
+spread used: 0.5
+
+Part B, 1000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, dates differ: true spread 0.2942, mean +0.0503, mean error by date 0.2560, by wearer 0.2559
+  dates, 1.96 (published)  10.00% (8.29 to 12.02)  TOO MANY
+  dates, t                  7.90% (6.38 to 9.74)
+  wearers, 1.96            10.30% (8.57 to 12.34)
+  wearers, t                8.50% (6.93 to 10.39)
+  calibrated p: by date 0.0900, by wearer 0.0880
+no effect, wearers differ: true spread 0.3032, mean +0.0416, mean error by date 0.2755, by wearer 0.2868
+  dates, 1.96 (published)   9.70% (8.02 to 11.69)  TOO MANY
+  dates, t                  8.40% (6.84 to 10.28)
+  wearers, 1.96             8.90% (7.29 to 10.83)
+  wearers, t                7.50% (6.03 to 9.30)
+  calibrated p: by date 0.0910, by wearer 0.0780
+
+VERDICT T-548, 'the range excludes no effect': FALLS (calibrated p 0.0900, 0.0880, 0.0910, 0.0780)
+
+$ one_whale_ranges.py D T-548 --null --studies 1000 --tau 0.7
+T-548 gate: 1617 1.9233 1.0288 3.5954
+gate PASS
+
+Part A, hazard ratio 1.9233, coefficient 0.654034, 14 dates, 15 wearers
+  published, dates, 1.96   SE 0.3192  1.0288 to 3.5954
+  wearers, 1.96            SE 0.3114  1.0446 to 3.5412
+  independent starts       SE 0.0814  1.6397 to 2.2559
+  date sandwich            SE 0.1654
+  profile                             1.6375 to 2.2529
+  date sandwich, t                    1.3455 to 2.7491
+  date jackknife, t                   0.9651 to 3.8329
+  wearer jackknife, t                 0.9862 to 3.7509
+  linked groups, t (8)     SE 0.3001  0.9459 to 3.9105
+  weakest without wearer 5151 1.8485, 5979 1.8713, 5720 1.8771
+replacement range: date jackknife, t, 0.9651 to 3.8329, INCLUDES 1
+spread used: 0.7
+
+Part B, 1000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, dates differ: true spread 0.3997, mean +0.0880, mean error by date 0.3420, by wearer 0.3417
+  dates, 1.96 (published)  10.60% (8.84 to 12.66)  TOO MANY
+  dates, t                  8.30% (6.75 to 10.17)
+  wearers, 1.96            11.30% (9.48 to 13.41)
+  wearers, t                9.60% (7.93 to 11.58)
+  calibrated p: by date 0.0970, by wearer 0.1010
+no effect, wearers differ: true spread 0.4160, mean +0.0771, mean error by date 0.3670, by wearer 0.3834
+  dates, 1.96 (published)   9.80% (8.11 to 11.80)  TOO MANY
+  dates, t                  8.30% (6.75 to 10.17)
+  wearers, 1.96             8.50% (6.93 to 10.39)
+  wearers, t                7.40% (5.94 to 9.19)
+  calibrated p: by date 0.0910, by wearer 0.0760
+
+VERDICT T-548, 'the range excludes no effect': FALLS (calibrated p 0.0970, 0.1010, 0.0910, 0.0760)
+
+$ one_whale_ranges.py D T-465 --null --studies 1000 --drop 2015-03-02
+T-465 gate: 959 0.7809 0.6332 0.9632
+gate PASS
+changed: penalty 1.0, without 2015-03-02, 581 starts
+
+Part A, hazard ratio 0.7219, coefficient -0.325886, 13 dates, 14 wearers
+  published, dates, 1.96   SE 0.2054  0.4827 to 1.0797
+  wearers, 1.96            SE 0.2554  0.4376 to 1.1910
+  independent starts       SE 0.1547  0.5331 to 0.9775
+  date sandwich            SE 0.1898
+  profile                             0.5279 to 0.9689
+  date sandwich, t                    0.4773 to 1.0917
+  date jackknife, t                   0.4615 to 1.1293
+  wearer jackknife, t                 0.4157 to 1.2535
+  linked groups, t (8)     SE 0.3389  0.3239 to 1.6089
+  weakest without wearer 5151 0.8142, 5560 0.7833, 5720 0.7621
+replacement range: wearer jackknife, t, 0.4157 to 1.2535, INCLUDES 1
+mean date-jackknife error by spread: 0.0 0.139, 0.1 0.143, 0.2 0.166, 0.3 0.189, 0.4 0.212, 0.5 0.227, 0.6 0.271, 0.7 0.303, 0.8 0.315, 0.9 0.375, 1.0 0.407, 1.1 0.426, 1.2 0.440, 1.3 0.470, 1.4 0.507, 1.5 0.513
+spread used: 0.4
+
+Part B, 1000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, dates differ: true spread 0.2249, mean +0.0308, mean error by date 0.2035, by wearer 0.2039
+  dates, 1.96 (published)   4.70% (3.55 to 6.19)  UNRESOLVED
+  dates, t                  3.40% (2.44 to 4.71)
+  wearers, 1.96             5.60% (4.34 to 7.20)
+  wearers, t                4.20% (3.12 to 5.63)
+  calibrated p: by date 0.0810, by wearer 0.1250
+no effect, wearers differ: true spread 0.2469, mean +0.0302, mean error by date 0.1880, by wearer 0.2305
+  dates, 1.96 (published)   5.70% (4.43 to 7.31)  TOO MANY
+  dates, t                  4.40% (3.29 to 5.86)
+  wearers, 1.96             5.00% (3.81 to 6.53)
+  wearers, t                3.50% (2.53 to 4.83)
+  calibrated p: by date 0.0980, by wearer 0.1140
+
+VERDICT T-465, 'the range excludes no effect': FALLS (calibrated p 0.0810, 0.1250, 0.0980, 0.1140)
+
+$ one_whale_ranges.py D T-465 --null --studies 1000 --lam 0 --tau 0
+T-465 gate: 959 0.7809 0.6332 0.9632
+gate PASS
+changed: penalty 0.0, without None, 959 starts
+
+Part A, hazard ratio 0.7789, coefficient -0.249927, 14 dates, 15 wearers
+  published, dates, 1.96   SE 0.1110  0.6266 to 0.9681
+  wearers, 1.96            SE 0.1292  0.6047 to 1.0032
+  independent starts       SE 0.0997  0.6406 to 0.9470
+  date sandwich            SE 0.0824
+  profile                             0.6382 to 0.9438
+  date sandwich, t                    0.6519 to 0.9306
+  date jackknife, t                   0.6128 to 0.9899
+  wearer jackknife, t                 0.5904 to 1.0275
+  linked groups, t (9)     SE 0.1313  0.5754 to 1.0542
+  weakest without wearer 5151 0.8183, 5560 0.8033, 5720 0.7974
+replacement range: wearer jackknife, t, 0.5904 to 1.0275, INCLUDES 1
+spread used: 0.0
+
+Part B, 1000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, dates differ: true spread 0.0906, mean -0.0053, mean error by date 0.1071, by wearer 0.1073
+  dates, 1.96 (published)   5.60% (4.34 to 7.20)  TOO MANY
+  dates, t                  4.20% (3.12 to 5.63)
+  wearers, 1.96             5.30% (4.07 to 6.87)
+  wearers, t                4.10% (3.04 to 5.51)
+  calibrated p: by date 0.0390, by wearer 0.0550
+no effect, wearers differ: true spread 0.0933, mean -0.0044, mean error by date 0.1070, by wearer 0.1074
+  dates, 1.96 (published)   4.80% (3.64 to 6.31)  UNRESOLVED
+  dates, t                  3.70% (2.70 to 5.06)
+  wearers, 1.96             4.80% (3.64 to 6.31)
+  wearers, t                4.30% (3.21 to 5.74)
+  calibrated p: by date 0.0350, by wearer 0.0510
+
+VERDICT T-465, 'the range excludes no effect': FALLS (calibrated p 0.0390, 0.0550, 0.0350, 0.0510)
+
+$ one_whale_ranges.py D T-465 --null --studies 1000 --tau 0.1
+T-465 gate: 959 0.7809 0.6332 0.9632
+gate PASS
+
+Part A, hazard ratio 0.7809, coefficient -0.247254, 14 dates, 15 wearers
+  published, dates, 1.96   SE 0.1070  0.6332 to 0.9632
+  wearers, 1.96            SE 0.1255  0.6107 to 0.9986
+  independent starts       SE 0.0992  0.6430 to 0.9485
+  date sandwich            SE 0.0812
+  profile                             0.6407 to 0.9453
+  date sandwich, t                    0.6553 to 0.9307
+  date jackknife, t                   0.6198 to 0.9840
+  wearer jackknife, t                 0.5967 to 1.0220
+  linked groups, t (9)     SE 0.1278  0.5816 to 1.0487
+  weakest without wearer 5151 0.8205, 5560 0.8053, 5720 0.7994
+replacement range: wearer jackknife, t, 0.5967 to 1.0220, INCLUDES 1
+spread used: 0.1
+
+Part B, 1000 studies per world. Wrong in the claimed direction, 2.5% meant
+no effect, dates differ: true spread 0.1085, mean +0.0013, mean error by date 0.1200, by wearer 0.1203
+  dates, 1.96 (published)   4.50% (3.38 to 5.97)  UNRESOLVED
+  dates, t                  3.80% (2.78 to 5.17)
+  wearers, 1.96             4.70% (3.55 to 6.19)
+  wearers, t                3.70% (2.70 to 5.06)
+  calibrated p: by date 0.0330, by wearer 0.0460
+no effect, wearers differ: true spread 0.1083, mean +0.0022, mean error by date 0.1181, by wearer 0.1187
+  dates, 1.96 (published)   5.30% (4.07 to 6.87)  TOO MANY
+  dates, t                  4.60% (3.47 to 6.08)
+  wearers, 1.96             5.40% (4.16 to 6.98)
+  wearers, t                4.10% (3.04 to 5.51)
+  calibrated p: by date 0.0310, by wearer 0.0530
+
+VERDICT T-465, 'the range excludes no effect': FALLS (calibrated p 0.0330, 0.0460, 0.0310, 0.0530)

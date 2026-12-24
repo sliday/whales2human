@@ -1,0 +1,12 @@
+  same recording, other direction                      0.27  95% [0.12, 0.45]  35 pairs in 26 recordings, 20 weeks
+  the second one from another day                      0.23  95% of draws below 0.35, p 0.2874
+    -> not confirmed
+Without a vote
+  all bouts, also less steady ones                     0.26  95% [0.15, 0.39]  58 pairs in 42 recordings, 25 weeks
+     the second one from another day                   0.22  p 0.2535
+  more than 40 degrees apart                           0.27  95% [0.11, 0.48]  29 pairs in 22 recordings, 17 weeks
+  at the same time                                     0.45  95% [0.18, 0.73]  11 pairs in 11 recordings, 10 weeks
+  one after the other                                  0.15  95% [0.02, 0.32]  24 pairs in 19 recordings, 16 weeks
+  20 and 40 minutes apart, other direction             0.35  95% [0.24, 0.45]  79 pairs in 62 recordings, 25 weeks
+  1 to 4 hours apart, other direction                  0.19  95% [0.14, 0.24]  283 pairs in 137 recordings, 39 weeks
+  4 to 24 hours apart, other direction                 0.24  95% [0.18, 0.29]  870 pairs in 273 recordings, 43 weeks

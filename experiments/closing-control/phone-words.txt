@@ -1,0 +1,28 @@
+whales, ten minute rule on, own kind in: p 0.794 to 0.810 over 8 seeds
+whales, ten minute rule on, own kind out: p 0.769 to 0.787 over 8 seeds
+whales, ten minute rule off, own kind in: p 0.421 to 0.455 over 8 seeds
+whales, ten minute rule off, own kind out: p 0.281 to 0.306 over 8 seeds
+
+G: 35636 decisions, 775 silences, 67 circles. Points: silences after this kind minus after the others, same person and own kind
+   leave-taking             silent  487/ 1112 (43.8%)  halves +20.5 +18.4  people +19.5 (+15.6 to +23.6)  back -1.7 (-2.1 to -1.2)  start -0.2 (-0.7 to +0.4)  end +37.3 (+29.6 to +45.1)  PASSES
+   thanks                   silent   83/ 1714 ( 4.8%)  halves +0.5 +1.2  people +0.9 (-0.5 to +2.3)  back +11.4 (+8.5 to +14.6)  start +0.1 (-0.3 to +0.6)  end +1.3 (-0.8 to +3.6)  -
+   other, up to 5 words     silent  130/12605 ( 1.0%)  halves -0.1 -0.7  people -0.4 (-0.7 to -0.1)  back -0.8 (-1.3 to -0.2)  start +0.2 (-0.1 to +0.5)  end -1.7 (-2.4 to -0.9)  -
+   other, 6 words or more   silent   75/20205 ( 0.4%)  halves -1.7 -1.3  people -1.5 (-1.9 to -1.2)  back -1.7 (-2.4 to -0.9)  start -0.2 (-0.5 to +0.1)  end -2.4 (-3.0 to -1.9)  -
+G, hyphens kept, people, x1        p <= .05 in  65/100, notices  58, full rule  45; on top [58  5  0  2]; median points [13.   0.1 -0.6 -1.5]; median silences 11 of 460; median gain +0.0017
+G, hyphens kept, strangers, x1     p <= .05 in   2/100, notices   0, full rule   1; on top [1 1 0 0]; median points [-0.1 -0.2  0.2 -0.1]; median silences 4 of 460; median gain -0.0011
+
+F: 35636 decisions, 775 silences, 67 circles. Points: silences after this kind minus after the others, same person and own kind
+   yes-word first           silent   67/ 7949 ( 0.8%)  halves -1.4 -2.2  people -1.8 (-2.2 to -1.3)  back -2.1 (-2.4 to -1.8)  start +0.0 (-0.2 to +0.4)  end -3.5 (-4.3 to -2.7)  -
+   linking word first       silent  119/ 8656 ( 1.4%)  halves -1.5 -0.8  people -1.2 (-1.6 to -0.8)  back -2.3 (-2.7 to -1.9)  start -0.0 (-0.4 to +0.3)  end -2.6 (-3.5 to -1.7)  -
+   other, up to 5 words     silent  476/ 6901 ( 6.9%)  halves +6.7 +5.9  people +6.3 (+5.3 to +7.3)  back +0.1 (-0.5 to +0.7)  start +0.3 (-0.1 to +0.7)  end +9.2 (+7.2 to +11.3)  PASSES
+   other, 6 words or more   silent  113/12130 ( 0.9%)  halves -2.1 -2.1  people -2.1 (-2.6 to -1.7)  back +3.0 (+2.5 to +3.6)  start -0.2 (-0.5 to +0.1)  end -2.2 (-3.0 to -1.4)  PASSES
+F, hyphens kept, people, x1        p <= .05 in  72/100, notices  72, full rule  57; on top [ 0  0 72  0]; median points [-1.8 -1.6  6.6 -2.2]; median silences 11 of 460; median gain +0.0053
+F, hyphens kept, strangers, x1     p <= .05 in   3/100, notices   2, full rule   1; on top [0 1 2 0]; median points [-0.2 -0.3  0.  -0. ]; median silences 4 of 460; median gain -0.0022
+
+S: 35636 decisions, 775 silences, 67 circles. Points: silences after this kind minus after the others, same person and own kind
+   1 or 2 words             silent  375/ 8623 ( 4.3%)  halves +3.6 +3.0  people +3.3 (+2.5 to +4.2)  back -0.7 (-1.3 to -0.2)  start +0.0 (-0.3 to +0.4)  end +3.0 (+1.4 to +4.8)  PASSES
+   3 to 5                   silent  208/ 5025 ( 4.1%)  halves +2.9 +2.2  people +2.6 (+1.8 to +3.3)  back -0.6 (-1.0 to -0.1)  start +0.2 (-0.2 to +0.7)  end +3.7 (+1.9 to +5.7)  PASSES
+   6 to 13                  silent  125/ 8823 ( 1.4%)  halves -1.2 -0.6  people -0.9 (-1.3 to -0.4)  back +1.1 (+0.4 to +1.9)  start +0.0 (-0.3 to +0.3)  end -1.1 (-1.9 to -0.3)  -
+   14 or more               silent   67/13165 ( 0.5%)  halves -3.3 -3.4  people -3.4 (-4.0 to -2.9)  back -0.1 (-0.8 to +0.5)  start -0.2 (-0.5 to +0.1)  end -4.3 (-5.3 to -3.5)  PASSES
+S, hyphens kept, people, x1        p <= .05 in  54/100, notices  53, full rule  40; on top [32  8  1 13]; median points [ 3.5  2.  -1.3 -3.1]; median silences 11 of 460; median gain +0.0014
+S, hyphens kept, strangers, x1     p <= .05 in   6/100, notices   3, full rule   1; on top [1 2 3 0]; median points [ 0.  -0.1  0.  -0.2]; median silences 4 of 460; median gain -0.0021

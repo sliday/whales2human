@@ -1,0 +1,275 @@
+# rank | mark | words of the plan as first committed | words that answer it (page), or path :: words (elsewhere, said missing: page) | note
+# marks: page, elsewhere, said, missing
+1|page|Require complete nonnegative integer counts on continuous one-minute grids|All counts passed completeness, integrality and nonnegativity checks
+1|page|Compute the integer interval of possible relative constants|Required lower bound (i,j)
+1|page|Require compatibility on both whole deployments to retain the claim|no common set of event times
+1|page|Report the two conflicting boundaries when it fails|639 (612,563)
+1|page|score disjoint 30-minute blocks|none of 18 or 38 complete half-hour blocks fits
+1|page|rotating tag b counts one bin in each direction|also gives zero fits in each deployment
+1|page|Report sensitivity to shifting b's boundary times ±1 s|Moving b one second earlier or later leaves both contradictions
+1|page|Independently check compatibility via elementary interval counts|independently finds both full systems and all 56 blocks infeasible
+2|page|Report distinct first crossing times as well as overlapping forecasts|covered just 12 departures
+2|page|Score mean squared probability error (Brier), equal dates|.196688
+2|page|A promising effect needs ≥.005 saving|missed the planned .005
+2|page|gains on ≥3 dates|.163957
+2|page|positive after each date deletion with refit|when we omitted each date and refit
+2|page|≥6 distinct departures across ≥2 dates|14/37 | 9/31 | 12
+2|page|better than 95% of 999 circular shifts of fast labels|77/999 times
+2|page|require gain on the spent replay with both tempos|1 April, separate replay
+2|elsewhere|no loss under either clock shift|experiments/shallow-search/README.md :: .025174
+2|page|Report the deletion range, losses and counterexamples|That pair also gave two misses
+2|page|Challenge with the first eligible opportunity per nonoverlapping 190 s|gave 29 forecasts
+2|elsewhere|check B's movement before A's window|experiments/shallow-search/README.md :: `prior_m` is B's depth change
+2|page|Compare to a simple surface-duration forecast|A simpler forecast using only time shallow scored .175597
+2|elsewhere|Check click depths against pressure|experiments/shallow-search/README.md :: depth and pressure interpolated on the same tag differed
+2|elsewhere|Rebuild counts and forecasts separately from originals|experiments/shallow-search/README.md :: rebuilds each risk set
+4|page|Count excluded opportunities|Full effort | 806,660
+4|page|check if joint labels exist at all|against 67 and 20 observed
+4|page|Count at most one warning per continuous B run|First warning per fast run
+4|page|Challenge with circular shifts of the A flag|upper tails for warned-date gain are .001 and .617
+4|page|Check how many joint bins would even be expected under shifting|average 326.1 early and 81.7 later joint bins
+4|page|Report sites separately and together|MC | 9/20
+4|page|for all eligible decisions and separately when warned|.0168271 → .0168073
+4|page|Report counts and direction by year and station|0/1, 0/1, 4/11 and 6/9
+4|page|paired month resampling|resampling whole months
+4|page|effect of removing each station if estimable|Omitting either contributing station
+4|page|at least 30 separate warnings across ten dates|Neither qualifies
+4|page|count returns of B in the next bin|fast returns next in 13/43 early
+4|page|Compare replacing A with middle only|8/57 and 6/23
+4|missing|show counts by station|program: experiments/gulf_presence.py|"switch" lines give each station, the page only the sum
+4|page|Report return within the next three bins|19/41 vs 24/53
+4|page|Show an assignment counterexample|A synthetic alternative keeps the fast series fixed
+4|page|Independently recount the decisive results from the XMLs|A separate byte reader reproduced
+5|page|Compare P+T+S to P, P+T, S, always unknown and the fixed|Fixed pulse rule from #166
+5|page|force a nearest full-model name unless tied|Force nearest full model
+5|page|Remove each known query's true centroid at test|still named 46/297
+5|page|shift spectra forward by half the eligible rows|The 26 development hits disappear
+5|page|Report counts, abstentions, date breakdown, examples|FORK was recognized at 1343 / 6273
+5|page|dropping each test date or true name from scoring|.5229–.5343
+5|page|reject operational use on that panel if recall <50%, false names >10%|below the required 50%
+5|page|include ≥2 returning animals each|A single returning whale in development
+5|page|Require improvement over shifted spectra|The score advantage over this control disappears on replay
+5|page|replay all other S19A dates against development only|Replay right / 87
+5|page|Independently rebuild the comparison from source|reproduced the 1,178 eligible cases
+8|page|Include training-date prevalence as a simple comparison|training-date prevalence
+8|page|tabulate the deterministic forecast that B repeats|Always forecasting a repeat scored 0.372024
+8|page|Score mean Brier loss by date and then equally across dates|0.374125 to 0.378872
+8|page|at least 60 scored turns on five dates|The plan required 60 exchanges
+8|page|>= 3 minority outcomes on at least three dates|Only one date met that balance criterion
+8|page|at least 0.005 absolute gain over context|0.374125 to 0.378872
+8|page|negative unevenness slope and positive gain on a majority of scored dates|The slope was negative in four of seven folds
+8|page|positive gain after dropping the largest date and refitting|left a gain of −.000578
+8|page|smaller error than both within-REC one-issue circular shifts|the previous issued cue .380759
+8|page|requiring 30 scored cases on at least three dates|On the 35 movable exchanges
+8|page|Compare the cue's association with the already-completed B0–B1 count repeat|The already completed B0–B1 repeat had a mixed relationship
+8|page|Report a descriptive 95% interval|[−.00718, −.00191]
+8|page|per-date contributions|2015-03-26 | 6 | 6
+8|page|with separate counts|41 overlapping B codas, 23 late, 18 early
+8|page|report a sensitivity without them|Keeping only exchanges without an intervening mark
+8|page|Report the 0.50 s minimum tag-arrival margin sensitivity|requiring 0.50 s between A's end and B's start
+8|page|Reconstruct eligibility with a separate implementation|The checker reconstructs all 132 issues
+8|page|Verify the issue features using only the observed prefix|with all later-starting marks masked
+10|page|Count per cue and report distinct targets|Across 18 distinct returns
+10|page|by paired accuracy per date|repeating B was right 18 times and copying A was right nine times
+10|page|same nonempty guy_coda_type for A and prior B|matching rhythm type for A and B's earlier series
+10|elsewhere|Show all types as diagnostic|experiments/spectral-imitation.md :: had opening types 5R1 and
+10|page|Average over all nonzero circular shifts|also scored nine on average
+10|page|Require disagreements on at least two dates|The plan requires two
+10|elsewhere|Inspect automated labels on the same triples as sensitivity|experiments/spectral-imitation.md :: Automated, complete triples
+12|page|Require equal `Duration` within 1 ms on every joined row|every joined duration agreed within 1 ms
+12|page|Bouts with both labels or with no labelled coda are counted and left out|11 had both noise labels
+12|page|D_overlap = excess_overlap(noise) − excess_overlap(quiet)|−0.029
+12|page|D_turn = excess_turn(noise) − excess_turn(quiet)|+0.066
+12|page|rotate the sequence of labels by every non-zero offset|Tail under the plan's non-zero rule
+12|page|Date bootstrap (9,999 draws) of both differences|−0.058 to −0.003
+12|page|Per-date differences for dates with both conditions|Seven dates have both conditions
+12|page|Leave-one-date-out range|−0.036 to −0.022
+12|page|fewer than 5 dates have both conditions|Seven dates have both conditions
+12|page|fewer than 150 consecutive pairs|379
+12|page|Report the share of non-focal codas|0.560 in both
+12|page|labels per bout and codas per bout in each condition|2.23 against 2.86
+12|page|Report mean duration|0.750 s in noise and 0.991 s in quiet
+12|missing|mean start-to-start interval by condition|program: experiments/ship_noise.py|printed as "mean own start-to-start interval"
+12|page|All tags instead of one per date|All 21 labelled tags
+12|page|Turn window 0–1 s and 0–3 s|A 1 s turn window gives +0.053
+12|page|Bout gap 30 s and 120 s|With a 30 s gap the differences shrink
+14|page|Require ≥20 rows and both cue states per pair|26/117
+14|page|Retire unless equal-pair Brier reduction ≥.001|missed the planned +.001
+14|page|positive on ≥3/4 pairs|Only one pair improved, three required
+14|page|positive after each pair omission from scores|leaves −.007457 to −.002810
+14|page|above 95% of 999 independent circular cue shifts|657/999 times
+14|page|Report pair bootstrap percentile range|−.010206 to −.000430
+14|page|require positive gain among rows without prior backtracking|602 windows remained
+14|page|Check target counts independently from depths|A separate script checked all selected row keys
+15|page|where both assignments are correctly solved without supplied middle times|20 of 21
+15|page|Include the supplied-center score|Waveform match, positions supplied
+15|page|Repeat with the #716 roughness distance and absolute RMS distance|Roughness match, search
+15|elsewhere|with amplitude sign only|experiments/pulse-swap-checks.md :: Polarity alone had no clean searched wins
+15|elsewhere|both middle snippets drawn from unrelated unused rows where available|experiments/pulse-swap-checks.md :: Spare pulses were scarce
+15|page|replace all four anchors by similarly extracted cuts 30 ms earlier|Shift anchors 30 ms earlier, search
+15|elsewhere|Test whether an identical middle snippet supplied twice yields any double wins|experiments/pulse-swap-checks.md :: Same pulse at both middle positions
+15|elsewhere|run a 10 ms and 40 ms separation|experiments/pulse-swap-checks.md :: Move the candidates 40 ms apart
+15|elsewhere|Include unmodified background, clean/no-additional-background|experiments/pulse-swap-checks.md :: Background alone
+15|elsewhere|±6 dB level controls|experiments/pulse-swap-checks.md :: Halve or double amplitude, each
+15|page|at least 12 clean nonwearer donor pairs over three files|May 20 had too few pairs
+15|page|at least ten percentage points over both roughness and level|a ten-point advantage over level and roughness
+15|page|a positive advantage on each single-file omission|leaves 4/5 waveform versus 5/5 level
+15|missing|Show one score per file and role as well as aggregate counts|program: experiments/pulse_swap.py|files are named only where one matters, roles have totals
+15|missing|Report every exclusion|program: experiments/pulse_swap.py|"selection" lines, no count of dropped openings in the documents
+15|elsewhere|residual differences in pulse roughness and pre-normalization level|experiments/pulse-swap-checks.md :: Median absolute differences between the two raw middle-pulse levels
+15|elsewhere|report including it separately|experiments/pulse-swap-checks.md :: Including disputed May 23 file 8
+15|page|Keep flagged cases in a separate all-input analysis|Keep weak or clipped inputs too, search
+15|page|Require both correct sign and within 2 ms of the hidden mark|54/76
+15|page|Report coverage before excluding near ties|Peak with the right position and sign in the list
+15|page|Compare the loudest candidate, the candidate nearest the midpoint, roughness|Nearest midpoint
+15|elsewhere|and the shifted-anchor rule|experiments/pulse-swap-checks.md :: 39 versus 7 of 54
+15|page|Report balanced sensitivity by direction|second gap longer by >8 ms
+15|page|especially before another marked start|with another row starting during the opening
+15|page|Require ≥10 per direction and ≥70% in each direction on both dates|had just five clear longer gaps
+17|page|audit binary support before follow-up|13 already separated
+17|page|Recheck issues and features hiding later starts|Hiding later starts and pending endings preserved every issued decision
+17|page|Report cases by class, attrition|Missing returns removed 36 and 13
+17|page|Compare stronger and weaker sides on Y|7.28% after stronger compression and 6.60%
+17|page|primarily use D on Y minus baseline probability|−2.54 percentage points
+17|page|Print dates, folds, distinct cases and switches|Changes / distinct cases in complete triples
+17|page|delete each fold and largest complete-triple date|−5.15, −3.06, +1.72
+17|page|Also check one pressure sample earlier|Moving the pressure window back 100 ms
+17|page|Rotate residuals on scored issues|upper tail of .637
+17|page|Repeat original contrasts on triples where every A starts strictly after P ends|left five triples, 11 distinct cases
+17|page|Rebuild brackets separately with sum of ICIs as duration|Summing gaps for duration gave −2.54 pp
+17|page|Compute sharp expected raw contrast limits|−39.37 to +39.37 pp
+17|page|report unrestricted duration functions|±92.16 pp
+17|page|completion bounds for the original issued brackets|−14.72 to +11.39 pp
+17|page|Recount independently from source lines|A second calculation from issued P/A lines re-read the source
+17|page|A directional miss if adjusted D <= 0|The prediction missed
+17|page|at least five folds have a complete triple with mixed outcomes|below five required
+17|page|Report 2^-k for k informative folds|one-sided probability 1/4
+18|page|Check the frozen counts first|The frozen recount gave 1,774 waits
+18|page|Report y minus p and the log gain in nats|127.13
+18|page|Show the seven launch development dates and all remaining dates separately|Earlier | 288
+18|page|at least 30 informative returns on three dates|the support floor of 30 returns
+18|page|at least +.005 nats per return in both panels|cleared the .005 margin
+18|page|positive in every single-date omission|Removing 24 April 2014 reversed the earlier gain
+18|page|positive under the finer distance match|Match absolute separation band
+18|page|Report exact whole-date sign flips for gain|24/64
+18|page|Show largest misses|costing .629 nats
+18|page|counts of abstentions and ties|1,064 had no A onset in the window
+18|page|Repeat with equal weights|Equal weights before the boost
+18|page|with a 100 ms ambiguity zone instead of 2 ms|Omit starts within 100 ms
+18|page|wearer's starts moved by ±50 ms|Move A marks 50 ms earlier
+18|page|exclude events where the returning series shares a click with A|Dissimilar pulse spacing, no shared click
+18|page|Test a 2× boost when A's onset is in the past second|Same history plus delayed A flag
+18|page|Compare an older flag at 2–3 s and immediate recognition of the A cue|Same history plus older A flag
+18|missing|Report gains over identical cases for each ingredient by date|program: experiments/join_order.py|the page gives panels and says the rest can be rebuilt from the scripts
+18|page|tied bins|249 with multiple returns
+18|page|sensitivity to the busiest date|Omitting 2 March left a .00675 loss earlier
+18|page|and counterexamples|The worst later set
+18|elsewhere|Verify the key counts and scores by an independent rebuild|experiments/README.md :: it must match all 2,881 sets and scores within 1e−9
+19|page|Score: rise minus the mean of the false ones|+1.6% above false wakings
+19|page|one-sided p < .05|p = .075
+19|elsewhere|the mean is above zero in at least four of five whales|experiments/heart-wake/results/real.txt :: by whale: SOPH +6.3%
+19|page|the upper end of the 95% interval lies below +3%|95% from −0.5 to +3.7
+19|page|a second program without filter or autocorrelation|The second program gives +2.6%
+19|elsewhere|on all 31 rests|experiments/heart-wake/results/check.txt :: all tags: 28 rests
+20|page|Compare with same adjustment using preceding A flag instead|.2229090
+20|page|compare B-only OLS dropping A flags and depths|.2216377
+20|page|Mean squared error by encounter pooled directions, then equal encounter mean|Equal pair mean
+20|page|after omitting busiest test score without refitting|Without 241, no refit
+20|page|beating shared history on at least three pairs|worse in three of four separate Norwegian encounters
+20|page|Repeat with A timestamps shifted by ±1 s|Both one-second clock shifts left counts and scores unchanged
+20|page|Report earlier B(t-180) minus B(t-120) by cue|+.0153 versus −.0086
+20|page|Check counts independently|A separate timestamp dictionary join
+20|page|inspect individual misses|1567096816.2
+21|missing|Counts by date for each study: scored, comparable, agree, disagree|program: experiments/previous_cue.py|the results file says both scripts print the full per-date tables
+21|page|distinct S01 rows across both studies|16 distinct
+21|page|the exact mean number of comparable forecasts whose shifted current label differs|51.32
+21|elsewhere|Models: history (H), H + current (C), H + previous (P), H + both (B)|experiments/previous-cue.md :: 5.7578 · 5.9430 · 5.8625 · 5.8946
+21|page|Unique current information U = err(P) − err(B)|rose by 0.032°
+21|page|head-to-head D = err(P) − err(C)|The current tempo alone did worse than the previous tempo alone
+21|page|999 draws, seed 0|upper tails of 0.41 and 0.97
+21|elsewhere|Date deletion of each date in turn|experiments/previous-cue.md :: Deleting any one date left U between
+21|page|Report the date-averaged upper bound on any change in MAE|at most 0.18°
+21|page|the previous cue must come from the same local role|Requiring the same local role gives 10 and 11 differences
+21|page|the window is 20 s instead of 10 s|A 20 s window gives 12 and 14
+21|page|fewer than 20 disagreements in a study|Both studies fall short
+21|elsewhere|any difference will be reported|experiments/previous-cue.md :: Why the scouting counts differed
+22|page|Gain = baseline error − test error, each date weighted equally|Equal-date gain −0.00532
+22|page|Permute the cue within date|p = 0.7562
+22|page|a positive gain on at least 5 of 7 dates|positive on 2/6 development dates
+22|page|a positive pooled coefficient|Pooled coefficient +0.8125
+22|page|Per-date gains, drop-each-date range|Dropping each date gives −0.00697 to −0.00332
+22|page|the shuffle distribution|95th percentile +0.00611
+22|page|score the six later dates once|+0.00840
+22|said|Plant an effect of known size on the baseline fit|Power claim withdrawn
+25|page|the script must reproduce the #737 counts|262 | 135.90
+25|page|the log of HR_lag / HR_lead|HR_lag / HR_lead = 1.57
+25|page|gives a 95% interval for δ|1.12–2.19
+25|missing|Per date: O and E_own for both cues|program: experiments/lead_placebo.py|the page gives the count of dates and two counterexamples
+25|page|at least half of scored dates favour H_cue|10 of 12 scored dates
+25|page|the page reports HR_lag, HR_lead and both O/E_own side by side|2.99
+25|page|O/E_own for an onset in each window relative to t|78 / 100.21 = 0.78
+25|page|Both windows 0.2–1 s from t|1.73 (1.18–2.54)
+25|page|Shared-click screen (#737)|1.38 (1.04–1.85)
+25|page|Without tag sw061b|0.94–2.01
+27|page|reports how many codas and transitions each flag rule removes|281 codas (1,170 transitions)
+27|page|The script prints a reconciled total for codas and for transitions|retained transitions
+27|page|It is also reported per date|Held-out gain by date
+27|page|p_upper = (1 + #{β_rot ≥ β_z}) / (1 + R)|0.415 / 0.590
+27|page|date jackknife SE of β_z|0.747–1.201
+27|page|Approximate power at OR 1.5|approx. power at OR 1.5: 0.92
+27|page|It is removed from the data and the full model refitted|OR 1.019
+27|page|The report gives its share of cue transitions and its tag|sw061b, 410 of 956 cue transitions
+27|page|refit the full model on retained transitions with no other-voice click|3,561 transitions
+27|page|gain > 0 on at least half of the scored dates|positive on 3 of 7 scored dates
+27|page|Refuted if (β_z ≤ 0 and the jackknife OR upper bound < 1.5)|jackknife upper bound 1.20 < 1.5
+27|page|Report change rates by (z, a)|204/2,704 (7.5%)
+27|missing|and by date|program: experiments/click_vowel.py|the page says they are in the scorer output
+27|page|give OR_a with p_upper from the same rotations|OR_a 1.15
+27|page|Fit base + z + z_next and report OR for z_next|Its odds ratio was 1.26
+27|page|cue window ending 100 ms before t_k|OR 0.97 (594 cue transitions)
+27|page|W = 10 ms throughout|OR 0.95 (1,008 cue transitions)
+27|missing|per-tag change rates|program: experiments/click_vowel.py|the page says so and gives two tags
+27|page|Scorer and checker must agree on every count|It reproduced every count
+30|page|Exclude any wearer anchor whose coda is also credited|Every disputed wearer anchor is excluded
+30|page|Equal-date mean MSE gain across eligible development dates|0.385220 to 0.390786
+30|page|At least 4 development dates each with|5/7 dates with ≥3 of each class
+30|page|gain_dev >= +0.005 AND relative MSE reduction|Gate 1 (gain ≥ +0.005 and ≥ +1%)
+30|page|in at least 5 of 7 LODO training folds|0/7 positive folds
+30|page|Dropping each date in turn and refitting leaves|[−0.012294, +0.005741]
+30|page|Over 1,000 random non-zero cyclic shifts|p = 0.5684
+30|page|must NOT show a larger MSE gain than the primary post-cue gain|+0.011187 pre-cue gain
+30|page|On the held-out later dates|losing on 5 of 6 dates
+30|page|Alternate tags on multi-tag dates|Alternate development tags
+30|page|Pre-B1-only baseline|Pre-B1 baseline (drop during_turn_1s)
+30|page|direct check of `during_turn_1s` as an immediate-turn target|Immediate turn target
+30|page|Settled-wearer subset|Settled wearers
+30|page|Strict clean-entry subset|Strict clean entry
+30|page|IPI-verified distinct-caller subset|IPI-verified distinct callers
+30|page|Unspaced anchors|Unspaced development anchors
+30|page|Ridge regularization grid|0.3914 / 0.3852 / 0.3729
+30|missing|raw-degree MAE/RMSE|never|the MAE is on the page, no program computes the RMSE
+30|page|focal-label agreement check on the seven development dates|427 of 427 retained anchors match
+30|page|required to match all counts, exclusions, coefficients, scores|agree on every exclusion count
+30|page|full exclusion tables|No active exch.
+30|page|a table of biggest wins and misses with|row 860, entered by row 861
+34|page|First reproduce #138 P1|107 / 74.705
+34|page|Partition every real and shifted hit by whether another onset falls|44 were adjacent in onset order
+34|page|Classify the first intervening start as B itself, A again or another role|A came first in 28 versus 16.195 expected
+34|page|Keep tied endpoints or ambiguous first roles separate|No tied endpoints or ambiguous first roles
+34|page|report first B since A onset|71 / 48.185
+34|page|Count unique observed B rows|105 distinct target rows
+34|page|with a later annotated window boundary inside the observed span|left 563 of 588 anchors
+34|page|more than half the pooled excess|35.8%
+34|page|positive adjacent excess on every date|positive on all three dates
+34|page|after omitting each recording|left 7.985 to 13.035 excess
+34|page|Show examples|Only 26 to 28 is adjacent
+34|page|test omitting both disputed sheets from #108|left 90 / 64.340 pairs
+34|page|removing anchors without a fully bounded window|107 / 74.675 pairs
+34|page|Rebuild with a second implementation|separate parser with direct pair enumeration
+35|page|Require one-to-one matches within 3 ms and no extras|zero of 149 isolated trains exactly
+35|page|Remove disputed files, nonfocal rows|414 other-role rows
+35|page|disputed cross-tag matches|The screen removed no further windows
+35|page|Report both dates, misses, extras|1,476
+35|page|a sensitivity excluding native full-scale samples|Below native full scale only
+35|page|Zero exact windows stops the proposed comparison|The effect of adding ship noise was never scored
+35|page|Rebuild from the pinned sources and compare with the archived aggregates|against the archived analysis

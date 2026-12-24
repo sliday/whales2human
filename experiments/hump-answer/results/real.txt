@@ -1,0 +1,8 @@
+All, without wedged single calls: 104 of 742 runs begin within 4 s of the end of a companion's call, by chance 44.6 (32 to 58), x2.33, two-sided p 0.0002, same direction in 5 of 5 groups
+  by group: mn23_201 48 against 13.4 of 177, mn23_204 21 against 12.2 of 108, mn24_202 11 against 4.1 of 56, mn25_174 19 against 11.6 of 243, mn25_176 5 against 3.3 of 158
+All, all runs: 118 of 779 runs begin within 4 s of the end of a companion's call, by chance 49.0 (36 to 63), x2.41, two-sided p 0.0002, same direction in 5 of 5 groups
+  by group: mn23_201 51 against 13.8 of 182, mn23_204 25 against 15.1 of 120, mn24_202 13 against 4.4 of 59, mn25_174 24 against 12.4 of 260, mn25_176 5 against 3.3 of 158
+Validation, without wedged single calls: 25 of 258 runs begin within 4 s of the end of a companion's call, by chance 10.2 (5 to 17), x2.44, two-sided p 0.0002, same direction in 5 of 5 groups
+  by group: mn23_201 12 against 3.8 of 36, mn23_204 2 against 0.4 of 18, mn24_202 1 against 0.1 of 4, mn25_174 8 against 4.2 of 74, mn25_176 2 against 1.7 of 126
+Concurrent, without wedged single calls: 79 of 485 runs begin within 4 s of the end of a companion's call, by chance 33.5 (22 to 45), x2.36, two-sided p 0.0002, same direction in 5 of 5 groups
+  by group: mn23_201 36 against 9.6 of 141, mn23_204 19 against 11.7 of 90, mn24_202 10 against 4.0 of 52, mn25_174 11 against 6.9 of 170, mn25_176 3 against 1.2 of 32

@@ -1,0 +1,4 @@
+planted +0% for each doubling: all whales below 0 in 5%, both in 2% of 300 draws
+planted -1% for each doubling: all whales below 0 in 40%, both in 13% of 300 draws
+planted -2% for each doubling: all whales below 0 in 83%, both in 35% of 300 draws
+planted -3% for each doubling: all whales below 0 in 99%, both in 72% of 300 draws

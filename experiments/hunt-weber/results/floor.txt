@@ -1,0 +1,8 @@
+gaps from 0 to any s: slope 0.78 (95% 0.66 to 0.90), 144 tags, 0% of the places in the scored range left out
+gaps from 0 to 4 s: slope 0.69 (95% 0.56 to 0.81), 144 tags, 11% of the places in the scored range left out
+gaps from 0.05 to 4 s: slope 0.77 (95% 0.66 to 0.88), 144 tags, 14% of the places in the scored range left out
+gaps from 0.1 to 4 s: slope 0.86 (95% 0.77 to 0.95), 144 tags, 15% of the places in the scored range left out
+gaps from 0.1 to any s: slope 0.94 (95% 0.84 to 1.03), 144 tags, 6% of the places in the scored range left out
+gaps from 0.15 to 4 s: slope 0.95 (95% 0.86 to 1.04), 144 tags, 16% of the places in the scored range left out
+gaps from 0.2 to 4 s: slope 0.99 (95% 0.90 to 1.08), 144 tags, 17% of the places in the scored range left out
+gaps from 0.25 to 4 s: slope 1.04 (95% 0.94 to 1.13), 144 tags, 18% of the places in the scored range left out

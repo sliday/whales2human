@@ -1,0 +1,15 @@
+clans {'FP': 23, 'PALI': 26, 'PO': 15, 'REG': 32, 'RI': 11, 'SH': 39, 'SI': 10} pairs of clans 12 pairs of types compared 443
+likeness and frequency held  agreement r +0.032 (chance -0.001, 95% up to +0.081), one-sided p 0.2501
+as it is                     agreement r +0.067 (chance -0.000, 95% up to +0.081), one-sided p 0.0882
+   FP-PALI: 7 types, r +0.08
+   FP-PO: 5 types, r -0.41
+   FP-REG: 5 types, r +0.35
+   FP-SH: 11 types, r -0.20
+   PALI-REG: 7 types, r -0.15
+   PALI-RI: 6 types, r -0.05
+   PALI-SH: 16 types, r +0.05
+   PO-REG: 8 types, r -0.06
+   PO-SH: 8 types, r -0.13
+   REG-SH: 13 types, r +0.12
+   RI-SH: 9 types, r +0.40
+   SH-SI: 7 types, r -0.03

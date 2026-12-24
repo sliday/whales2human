@@ -1,0 +1,16 @@
+panel,cut,value,rule,slots,clips,components,hit,wrong,member_hold,false_accept,outsider_hold
+duration,all,,forced,224,12,12,129,12,0,83,0
+duration,all,,maximum,224,12,12,105,10,26,12,71
+duration,all,,gap,224,12,12,79,1,61,70,13
+duration,day,2005-02-03,forced,154,10,10,96,10,0,48,0
+duration,day,2005-02-03,maximum,154,10,10,93,10,3,0,48
+duration,day,2005-02-03,gap,154,10,10,57,1,48,44,4
+duration,day,2005-02-07,forced,70,2,2,33,2,0,35,0
+duration,day,2005-02-07,maximum,70,2,2,12,0,23,12,23
+duration,day,2005-02-07,gap,70,2,2,22,0,13,26,9
+duration,omit,2005-02-03,forced,70,2,2,33,2,0,35,0
+duration,omit,2005-02-03,maximum,70,2,2,12,0,23,12,23
+duration,omit,2005-02-03,gap,70,2,2,22,0,13,26,9
+duration,omit,2005-02-07,forced,154,10,10,96,10,0,48,0
+duration,omit,2005-02-07,maximum,154,10,10,93,10,3,0,48
+duration,omit,2005-02-07,gap,154,10,10,57,1,48,44,4

@@ -1,0 +1,6 @@
+groups by clan, place and type with ten calls or more, without the close triple off Japan: 21
+their openings 77 to 647 ms, pauses 103 to 815 ms, middle 373 ms
+pause as near as Japan (3.6%) of 201 ms: 1 of 21
+pause within 10% of 201 ms: 2 of 21
+pause within 20% of 201 ms: 6 of 21
+the six shortest openings: SH MNP 77 + 244 ms (16); EC1 F 110 + 105 ms (17); RI GAL 140 + 103 ms (10); RI NRU 155 + 171 ms (27); FP GAL 161 + 168 ms (27); RI GAL 162 + 165 ms (23)

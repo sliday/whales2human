@@ -1,0 +1,15 @@
+level, placements, visible, flagged, recovered, clipped, still quiet, recovered while quiet
+10 171 3 3 0 0 168 0
+  15.4 recovered 0 / 57
+  35.4 recovered 0 / 57
+  55.4 recovered 0 / 57
+  largest added level error (dB) 0.023883
+  picked 585 peaks, all four in 100 placements
+  usable 185 peaks, all four in 0 placements
+16 171 148 9 5 0 23 0
+  15.4 recovered 2 / 57
+  35.4 recovered 2 / 57
+  55.4 recovered 1 / 57
+  largest added level error (dB) 0.023882
+  picked 647 peaks, all four in 138 placements
+  usable 396 peaks, all four in 30 placements

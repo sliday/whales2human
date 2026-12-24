@@ -1,0 +1,43 @@
+Where click three falls	experiments/pair_voice_check.py	{D}
+T-250	experiments/change_following.py	{D}/S01/sperm-whale-dialogues.csv
+Recipient latency (T-80)	experiments/recipient_latency.py	{D}/S01/sperm-whale-dialogues.csv --rows
+Recipient latency (T-80)	experiments/recipient_latency.py	{D}/S01/sperm-whale-dialogues.csv --rows --exclude-disputed
+T-251	experiments/count_direction.py	{D}/S01/sperm-whale-dialogues.csv
+Overlapping return forecasts	experiments/floor_windows.py	{D} --details --retag {D}/S19A/dswp-2014-2016-retagged-maor-2025.csv
+T-252	experiments/cross_transition.py	{D}/S01/sperm-whale-dialogues.csv
+Count order	experiments/count_order.py	{D}/S01/sperm-whale-dialogues.csv {D}/S19A/retagged.csv --out {D}/count-run
+T-253	experiments/ending_following.py	{D}/S01/sperm-whale-dialogues.csv
+Rhythm reciprocity	experiments/reciprocity.py	{D}/S01/sperm-whale-dialogues.csv {D}/S19A/retagged.csv --out {D}/turns-run
+Listener identity	experiments/listener_identity.py	{D}/S01/sperm-whale-dialogues.csv {D}/S01/DominicaCodas.csv --no-reply-yet
+T-254	experiments/fast_invites.py	{D}/S01/sperm-whale-dialogues.csv
+T-255	experiments/floor_holding.py	{D}/S01/sperm-whale-dialogues.csv
+Heard coda	experiments/heard_coda.py	{D}/S01/sperm-whale-dialogues.csv
+Heard coda	experiments/heard_coda.py	{D}/S01/sperm-whale-dialogues.csv --challenge --details
+T-256	experiments/interrupted_yields.py	{D}/S01/sperm-whale-dialogues.csv
+T-257	experiments/matched_repeats.py	{D}/S01/sperm-whale-dialogues.csv
+T-258	experiments/opener_invites.py	{D}/S01/sperm-whale-dialogues.csv
+T-259	experiments/opening_pause_invites.py	{D}/S01/sperm-whale-dialogues.csv
+T-260	experiments/quick_answer_quick_return.py	{D}/S01/sperm-whale-dialogues.csv
+T-261	experiments/rare_answers_rare.py	{D}/S01/sperm-whale-dialogues.csv
+T-262	experiments/rare_invites.py	{D}/S01/sperm-whale-dialogues.csv
+T-263	experiments/regular_invites.py	{D}/S01/sperm-whale-dialogues.csv
+T-264	experiments/regularity_following.py	{D}/S01/sperm-whale-dialogues.csv
+Reply gap anchor	experiments/reply_gap_anchor.py	{D} --sample s01 --details
+Reply gap anchor	experiments/reply_gap_anchor.py	{D} --sample s01 --v1
+Reply gap anchor	experiments/reply_peak.py	{D} --details
+Reply gap anchor	experiments/reply_peak.py	{D} --skip sw140b_Coda_27 sw143a_Coda_8
+Phase response	experiments/phase_response.py	{D} --sample dev --details
+Phase response	experiments/phase_response.py	{D} --sample confirm
+Phase response	experiments/phase_response.py	{D} --sample dev --contrast
+Phase response	experiments/phase_response.py	{D} --sample confirm --skip sw140b_Coda_27 sw143a_Coda_8
+T-265	experiments/speedup_invites.py	{D}/S01/sperm-whale-dialogues.csv
+Two recent roles	experiments/trio_replies.py	{D} --details
+Synchrony build-up	experiments/sync_buildup.py	--dialogues {D}/S01/sperm-whale-dialogues.csv
+T-267	experiments/stereotyped_run.py	{D}/S01/sperm-whale-dialogues.csv
+T-268	experiments/switch_contagion.py	{D}/S01/sperm-whale-dialogues.csv
+T-269	experiments/tempo_following.py	{D}/S01/sperm-whale-dialogues.csv
+T-274	experiments/long_coda_long_pause.py	{D}/S01/sperm-whale-dialogues.csv
+Final slowdown	experiments/final_slowdown.py	{D}/S01/sperm-whale-dialogues.csv
+T02 · Three-click acceleration	experiments/three_click_acceleration.py	{D}/dialogues.csv --details {D}/details.csv
+The 2.5-second cutoff after both roles' recent pace	experiments/personal_pause.py	{D}/S01/sperm-whale-dialogues.csv
+W01 closing cue and the next start	experiments/w01_listener_start.py	{D}/S01/sperm-whale-dialogues.csv

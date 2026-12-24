@@ -10,7 +10,7 @@ from scipy.io import loadmat
 from scipy.optimize import brentq
 from scipy.stats import binom
 
-from listing import expected, share, verified
+from listing import expected, share, verified, worn
 
 TAGS = "106a 106b 114a 114b 085a 100a 100b 103a".split()
 before, after, day = [], [], []
@@ -21,12 +21,12 @@ for f in verified(sys.argv[1]):
     m = loadmat(f, variable_names=["p", "fs"])
     fs = float(m["fs"].squeeze())
     p = np.nan_to_num(m["p"].ravel().astype(float))
+    first, last = map(int, worn(p, fs))
     p = p[(np.arange(int(len(p) / fs)) * fs).astype(int)]
-    worn = np.flatnonzero(p > 20)
-    day.append(p[worn[0]:worn[-1]])
+    day.append(p[first:last])
     under = np.r_[False, p >= 5, False].astype(int)
     dives = [(i, j) for i, j in zip(np.flatnonzero(np.diff(under) == 1), np.flatnonzero(np.diff(under) == -1))
-             if j - i >= 600 and p[i:j].max() >= 200 and i - 150 >= worn[0] and j < len(p)]
+             if j - i >= 600 and p[i:j].max() >= 200 and i - 150 >= first and j < len(p)]
     before += [p[i - 150:i - 30] for i, _ in dives]
     after += [p[i + 30:i + 150] for i, _ in dives]
 

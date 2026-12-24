@@ -1,0 +1,24 @@
+length-development.csv
+ble: 775 whales, spacing 10, 25, 50, 75, 90%: 2.41 2.66 3.07 4.16 4.92 ms. Largest share within 0.1 ms: 10%
+    length                                 +0.46  95% [+0.28, +0.63]  615 pairs, 48 station-days, 39 of them above 0
+  length, noise and loudness taken out     +0.47  95% [+0.28, +0.65]  615 pairs, 48 station-days, 38 of them above 0
+  pace, length, noise, loudness taken out  +0.33  95% [+0.14, +0.50]  615 pairs, 48 station-days, 30 of them above 0
+measured length carries +0.089 of the likeness of pace +0.44. It would carry all of it if only 45% of the spread in measured length were true. At least 46% is true, or two whales could not be that alike
+  length, 12 to 45 degrees apart           +0.39  95% [+0.14, +0.61]  317 pairs, 48 station-days, 36 of them above 0
+  length, 45 to 180 degrees apart          +0.56  95% [+0.41, +0.70]  298 pairs, 33 station-days, 31 of them above 0
+length-test.csv
+hat: 4 whales, spacing 10, 25, 50, 75, 90%: 4.29 4.33 4.48 5.22 6.34 ms. Largest share within 0.1 ms: 25%
+    length                                 2 pairs
+jax: 32 whales, spacing 10, 25, 50, 75, 90%: 2.17 3.33 3.79 3.96 4.19 ms. Largest share within 0.1 ms: 28%
+    length                                 -0.04  95% [-0.25, +0.82]  21 pairs, 4 station-days, 3 of them above 0
+sav: 99 whales, spacing 10, 25, 50, 75, 90%: 3.01 3.34 3.79 4.24 4.88 ms. Largest share within 0.1 ms: 13%
+    length                                 +0.14  95% [-0.37, +0.80]  64 pairs, 15 station-days, 10 of them above 0
+vac: 75 whales, spacing 10, 25, 50, 75, 90%: 3.57 4.05 4.31 4.74 5.20 ms. Largest share within 0.1 ms: 17%
+    length                                 +0.65  95% [+0.30, +0.84]  46 pairs, 23 station-days, 19 of them above 0
+wil: 13 whales, spacing 10, 25, 50, 75, 90%: 4.19 4.35 4.45 4.48 4.50 ms. Largest share within 0.1 ms: 54%
+    length                                 -0.72  95% [-0.91, -0.11]  7 pairs, 2 station-days, 0 of them above 0
+  length, noise and loudness taken out     +0.23  95% [-0.12, +0.58]  140 pairs, 46 station-days, 29 of them above 0
+  pace, length, noise, loudness taken out  +0.43  95% [+0.12, +0.65]  140 pairs, 46 station-days, 28 of them above 0
+measured length carries +0.015 of the likeness of pace +0.39. It would carry all of it if only 20% of the spread in measured length were true. At least 29% is true, or two whales could not be that alike
+  length, 12 to 45 degrees apart           +0.31  95% [-0.10, +0.70]  86 pairs, 38 station-days, 25 of them above 0
+  length, 45 to 180 degrees apart          +0.22  95% [-0.07, +0.59]  54 pairs, 20 station-days, 15 of them above 0

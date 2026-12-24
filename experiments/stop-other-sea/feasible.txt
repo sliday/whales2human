@@ -1,0 +1,19 @@
+share of plainly dealt hunts that outlast the next start: {'4405963': '17%', '4405841': '19%', '4405843': '16%', '4400837': '10%'}
+  PLANNED 3 to 15 min apart            fits               -1.42  chance -0.31  effect -1.12  p 0.0110
+  PLANNED 3 to 15 min apart            fits, 5 min rest   -1.42  chance -0.94  effect -0.49  p 0.1220
+  PLANNED 3 to 15 min apart            fits, within 6 h   -1.42  chance -0.34  effect -1.09  p 0.0110
+  not ending within 2 min              fits               -0.60  chance +0.36  effect -0.96  p 0.0355
+  not ending within 2 min              fits, 5 min rest   -0.60  chance -0.26  effect -0.34  p 0.2150
+  not ending within 2 min              fits, within 6 h   -0.60  chance +0.27  effect -0.87  p 0.0435
+  under 3 min apart                    fits               -1.49  chance -0.30  effect -1.18  p 0.0225
+  under 3 min apart                    fits, 5 min rest   -1.49  chance -0.81  effect -0.67  p 0.0770
+  under 3 min apart                    fits, within 6 h   -1.49  chance -0.26  effect -1.22  p 0.0200
+  any start                            fits               -1.15  chance -0.17  effect -0.98  p 0.0005
+  any start                            fits, 5 min rest   -1.15  chance -0.60  effect -0.55  p 0.0175
+  any start                            fits, within 6 h   -1.15  chance -0.20  effect -0.95  p 0.0005
+  any start, not ending within 2 min   fits               -0.26  chance +0.48  effect -0.75  p 0.0065
+  any start, not ending within 2 min   fits, 5 min rest   -0.26  chance +0.11  effect -0.37  p 0.0905
+  any start, not ending within 2 min   fits, within 6 h   -0.26  chance +0.47  effect -0.73  p 0.0065
+  any start, listener later            fits               -1.52  chance -0.27  effect -1.26  p 0.0005
+  any start, listener later            fits, 5 min rest   -1.52  chance -0.77  effect -0.75  p 0.0190
+  any start, listener later            fits, within 6 h   -1.52  chance -0.31  effect -1.22  p 0.0015

@@ -1,0 +1,16 @@
+1579 hours, 155 visits, night 558, day 900
+MAIN, share of slow hours: 59 visits, night higher in 21, lower in 21, mean -0.035 (-0.109 to +0.036), median +0.000, p 0.3492
+sun turned: -0.061 to +0.075, p 0.354
+GUARD, noise within 2 dB: 47 visits, night higher in 17, lower in 16, mean -0.024 (-0.110 to +0.057), median +0.000, p 0.5820
+slow from 0.7 s: 59 visits, night higher in 21, lower in 20, mean -0.034 (-0.096 to +0.028), median +0.000, p 0.2894
+slow from 0.9 s: 59 visits, night higher in 23, lower in 21, mean -0.018 (-0.098 to +0.062), median +0.000, p 0.6643
+log pace, all hours: 59 visits, night higher in 30, lower in 29, mean -0.007 (-0.059 to +0.044), median +0.008, p 0.8036
+log pace, fast hours only: 32 visits, night higher in 16, lower in 16, mean -0.015 (-0.062 to +0.030), median -0.007, p 0.5465
+log pace, slow hours only: 35 visits, night higher in 20, lower in 15, mean +0.053 (-0.000 to +0.106), median +0.067, p 0.0697
+hours with a slow pace, share of all hours: 75 visits, night higher in 20, lower in 47, mean -0.061 (-0.092 to -0.032), median -0.038, p 0.0000
+hours with a fast pace, share of all hours: 75 visits, night higher in 29, lower in 40, mean -0.031 (-0.066 to +0.004), median -0.010, p 0.0906
+noise, dB: 59 visits, night higher in 34, lower in 25, mean +0.612 (-0.264 to +1.500), median +0.530, p 0.1839
+described: log pace per dB of noise -0.0031 (-0.0096 to +0.0025), 155 visits
+GUARD, no trains steadier than 1%: 60 visits, night higher in 23, lower in 21, mean -0.027 (-0.102 to +0.043), median +0.000, p 0.4711
+machines left in: 59 visits, night higher in 21, lower in 21, mean -0.035 (-0.109 to +0.036), median +0.000, p 0.3492
+5 trains left out as machines, 0 of them slow, on 1 dates

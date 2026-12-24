@@ -1,0 +1,33 @@
+the March group, under 3 km: 12 pairs and dates, 3 dates, 182 matches, 10 whales and dates, 226 hunts, 219 with a floor
+
+ROOM under the hunts of the group, 219 hunts with a floor
+charted floor: median 611 m, from 261 to 1034. Hunting depth: median 362 m. Greatest depth of the dive: median 397 m
+room from the greatest depth to the floor: median 111 m, a quarter under 3 m
+at the floor (within 100 m of it, or below the chart): 106 of 219 hunts, 48%. Below the chart: 53
+within one whale and date the floor changes by 152 m (standard deviation), the hunting depth by 164 m
+
+THE SCORE
+agreement of the group on all hunts +0.57, p 0.0001 by turning the depths round
+the March group, under 3 km                    follow +0.45 (chance +0.00) p 0.0198 | slope +0.45 | agreement +0.57, floor out +0.47, drop +0.10 (chance +0.02) p 0.0283
+the floor takes out 17% of the agreement
+By the plan: NOT THE SEA FLOOR
+
+CHECKS
+follow +0.45, p 0.0004 with the depths of each whale turned round, the chance of T-1401
+a slope for each whale and date                follow +0.45 (chance +0.00) p 0.0195 | slope +0.45 | agreement +0.57, floor out +0.45, drop +0.12 (chance +0.03) p 0.0250
+greatest depth in place of hunting depth       follow +0.46 (chance -0.00) p 0.0165 | slope +0.50 | agreement +0.59, floor out +0.49, drop +0.10 (chance +0.02) p 0.0285
+floor at the fix before the hunt               follow +0.45 (chance +0.01) p 0.0225 | slope +0.45 | agreement +0.57, floor out +0.47, drop +0.10 (chance +0.02) p 0.0375
+floor at the fix after the hunt                follow +0.41 (chance +0.00) p 0.0305 | slope +0.42 | agreement +0.57, floor out +0.48, drop +0.09 (chance +0.02) p 0.0255
+only fixes at most an hour apart               follow +0.44 (chance +0.00) p 0.0220 | slope +0.44 | agreement +0.60, floor out +0.51, drop +0.09 (chance +0.02) p 0.0415
+without the hunts at the floor                 follow +0.58 (chance +0.00) p 0.0010 | slope +0.49 | agreement +0.64, floor out +0.53, drop +0.11 (chance +0.02) p 0.0255
+without whale 4400837                          follow +0.57 (chance +0.01) p 0.0040 | slope +0.60 | agreement +0.56, floor out +0.44, drop +0.12 (chance +0.02) p 0.0165
+without whale 4405841                          follow +0.42 (chance +0.00) p 0.0405 | slope +0.44 | agreement +0.51, floor out +0.38, drop +0.13 (chance +0.03) p 0.0460
+without whale 4405843                          follow +0.45 (chance +0.00) p 0.0175 | slope +0.46 | agreement +0.57, floor out +0.46, drop +0.10 (chance +0.02) p 0.0270
+without whale 4405963                          follow +0.35 (chance +0.00) p 0.0445 | slope +0.32 | agreement +0.68, floor out +0.65, drop +0.03 (chance +0.02) p 0.2160
+only 2007-03-27                                follow +0.58 (chance -0.01) p 0.0490 | slope +0.36 | agreement +0.68, floor out +0.63, drop +0.05 (chance +0.05) p 0.3800
+only 2007-03-28                                follow +0.71 (chance +0.01) p 0.0030 | slope +0.64 | agreement +0.63, floor out +0.30, drop +0.33 (chance +0.05) p 0.0010
+only 2007-03-29                                follow -0.00 (chance +0.01) p 0.5275 | slope -0.00 | agreement +0.50, floor out +0.50, drop -0.00 (chance +0.03) p 0.7135
+each whale and date: 837 03-27 +0.53, 837 03-28 +0.61, 837 03-29 -0.28, 841 03-27 +0.73, 841 03-28 +0.64, 841 03-29 +0.19, 843 03-27 +0.12, 963 03-27 +0.57, 963 03-28 +0.86, 963 03-29 +0.23
+the April whales, under 3 km                   follow +0.28 (chance -0.01) p 0.2670 | slope +0.13 | agreement +0.09, floor out -0.41, drop +0.50 (chance +0.09) p 0.1080
+all pairs under 3 km                           follow +0.36 (chance +0.00) p 0.0250 | slope +0.22 | agreement +0.55, floor out +0.43, drop +0.12 (chance +0.03) p 0.0200
+the March group, 3 to 20 km                    follow -0.00 (chance +0.00) p 0.5225 | slope -0.00 | agreement +0.49, floor out +0.49, drop +0.00 (chance +0.09) p 0.8270

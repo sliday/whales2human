@@ -1,0 +1,3 @@
+up to 3 types a click count: EC1 2.74, EC2 2.30, FP 3.13, PALI 3.79, PO 3.30, REG 3.19, RI 3.56, SH 3.67, SI 3.31 | spread of rate 41%, of duration 32%, p 0.8898, rank correlation -0.55, slope -0.21
+up to 6 types a click count: EC1 3.05, EC2 2.21, FP 3.88, PALI 3.87, PO 3.35, REG 3.65, RI 4.40, SH 4.34, SI 3.67 | spread of rate 45%, of duration 32%, p 0.9244, rank correlation -0.63, slope -0.31
+up to 12 types a click count: EC1 3.43, EC2 2.50, FP 4.45, PALI 4.72, PO 3.86, REG 3.99, RI 4.96, SH 4.96, SI 4.02 | spread of rate 46%, of duration 32%, p 0.9388, rank correlation -0.67, slope -0.34

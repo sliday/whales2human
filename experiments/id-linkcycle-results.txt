@@ -1,0 +1,162 @@
+panel day masks wave stage pairs distinct_forward_links both_hit F_hit F_wrong F_out F_mask R_hit R_wrong R_out R_mask
+transfer all 00 0 exact 128 26 116 119 0 9 0 118 2 8 0
+transfer all 00 0 inverse 128 26 116 119 0 9 0 118 2 8 0
+transfer all 00 1 exact 75 20 75 75 0 0 0 75 0 0 0
+transfer all 00 1 inverse 75 20 75 75 0 0 0 75 0 0 0
+transfer all 10 0 exact 11 10 0 0 0 0 11 0 1 10 0
+transfer all 10 0 inverse 11 10 0 0 0 0 11 0 1 10 0
+transfer all 10 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer all 10 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer all 01 0 exact 9 8 0 4 0 5 0 0 0 0 9
+transfer all 01 0 inverse 9 8 0 4 0 5 0 0 0 0 9
+transfer all 01 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer all 01 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer all 11 0 exact 3 3 0 0 0 0 3 0 0 0 3
+transfer all 11 0 inverse 3 3 0 0 0 0 3 0 0 0 3
+transfer all 11 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer all 11 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191030 00 0 exact 15 3 12 13 0 2 0 12 1 2 0
+transfer 20191030 00 0 inverse 15 3 12 13 0 2 0 12 1 2 0
+transfer 20191030 00 1 exact 8 2 8 8 0 0 0 8 0 0 0
+transfer 20191030 00 1 inverse 8 2 8 8 0 0 0 8 0 0 0
+transfer 20191030 10 0 exact 2 2 0 0 0 0 2 0 1 1 0
+transfer 20191030 10 0 inverse 2 2 0 0 0 0 2 0 1 1 0
+transfer 20191030 10 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191030 10 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191030 01 0 exact 1 1 0 0 0 1 0 0 0 0 1
+transfer 20191030 01 0 inverse 1 1 0 0 0 1 0 0 0 0 1
+transfer 20191030 01 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191030 01 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191030 11 0 exact 1 1 0 0 0 0 1 0 0 0 1
+transfer 20191030 11 0 inverse 1 1 0 0 0 0 1 0 0 0 1
+transfer 20191030 11 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191030 11 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191031 00 0 exact 36 7 35 35 0 1 0 35 0 1 0
+transfer 20191031 00 0 inverse 36 7 35 35 0 1 0 35 0 1 0
+transfer 20191031 00 1 exact 24 7 24 24 0 0 0 24 0 0 0
+transfer 20191031 00 1 inverse 24 7 24 24 0 0 0 24 0 0 0
+transfer 20191031 10 0 exact 4 3 0 0 0 0 4 0 0 4 0
+transfer 20191031 10 0 inverse 4 3 0 0 0 0 4 0 0 4 0
+transfer 20191031 10 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191031 10 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191031 01 0 exact 1 1 0 1 0 0 0 0 0 0 1
+transfer 20191031 01 0 inverse 1 1 0 1 0 0 0 0 0 0 1
+transfer 20191031 01 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191031 01 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191031 11 0 exact 1 1 0 0 0 0 1 0 0 0 1
+transfer 20191031 11 0 inverse 1 1 0 0 0 0 1 0 0 0 1
+transfer 20191031 11 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191031 11 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191105 00 0 exact 77 16 69 71 0 6 0 71 1 5 0
+transfer 20191105 00 0 inverse 77 16 69 71 0 6 0 71 1 5 0
+transfer 20191105 00 1 exact 43 11 43 43 0 0 0 43 0 0 0
+transfer 20191105 00 1 inverse 43 11 43 43 0 0 0 43 0 0 0
+transfer 20191105 10 0 exact 5 5 0 0 0 0 5 0 0 5 0
+transfer 20191105 10 0 inverse 5 5 0 0 0 0 5 0 0 5 0
+transfer 20191105 10 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191105 10 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191105 01 0 exact 7 6 0 3 0 4 0 0 0 0 7
+transfer 20191105 01 0 inverse 7 6 0 3 0 4 0 0 0 0 7
+transfer 20191105 01 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191105 01 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191105 11 0 exact 1 1 0 0 0 0 1 0 0 0 1
+transfer 20191105 11 0 inverse 1 1 0 0 0 0 1 0 0 0 1
+transfer 20191105 11 1 exact 0 0 0 0 0 0 0 0 0 0 0
+transfer 20191105 11 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior all 00 0 exact 40 7 37 39 0 1 0 37 0 3 0
+interior all 00 0 inverse 40 7 37 39 0 1 0 37 0 3 0
+interior all 00 1 exact 20 5 19 20 0 0 0 19 0 1 0
+interior all 00 1 inverse 20 5 19 20 0 0 0 19 0 1 0
+interior all 10 0 exact 3 3 0 0 0 0 3 2 0 1 0
+interior all 10 0 inverse 3 3 0 0 0 0 3 2 0 1 0
+interior all 10 1 exact 1 1 0 0 0 0 1 0 0 1 0
+interior all 10 1 inverse 1 1 0 0 0 0 1 0 0 1 0
+interior all 01 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior all 01 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior all 01 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior all 01 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior all 11 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior all 11 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior all 11 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior all 11 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191101 00 0 exact 40 7 37 39 0 1 0 37 0 3 0
+interior 20191101 00 0 inverse 40 7 37 39 0 1 0 37 0 3 0
+interior 20191101 00 1 exact 20 5 19 20 0 0 0 19 0 1 0
+interior 20191101 00 1 inverse 20 5 19 20 0 0 0 19 0 1 0
+interior 20191101 10 0 exact 3 3 0 0 0 0 3 2 0 1 0
+interior 20191101 10 0 inverse 3 3 0 0 0 0 3 2 0 1 0
+interior 20191101 10 1 exact 1 1 0 0 0 0 1 0 0 1 0
+interior 20191101 10 1 inverse 1 1 0 0 0 0 1 0 0 1 0
+interior 20191101 01 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191101 01 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191101 01 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191101 01 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191101 11 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191101 11 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191101 11 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191101 11 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 00 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 00 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 00 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 00 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 10 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 10 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 10 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 10 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 01 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 01 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 01 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 01 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 11 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 11 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 11 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191104 11 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 00 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 00 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 00 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 00 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 10 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 10 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 10 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 10 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 01 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 01 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 01 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 01 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 11 0 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 11 0 inverse 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 11 1 exact 0 0 0 0 0 0 0 0 0 0 0
+interior 20191111 11 1 inverse 0 0 0 0 0 0 0 0 0 0 0
+panel day direction wave issued unsupported refusal different backwave_dropped exact
+transfer all F 0 244 65 44 7 0 128
+transfer all F 1 120 28 13 3 1 75
+transfer all R 0 302 114 48 12 0 128
+transfer all R 1 150 49 16 3 7 75
+transfer 20191030 F 0 42 18 7 2 0 15
+transfer 20191030 F 1 20 9 2 1 0 8
+transfer 20191030 R 0 106 70 18 3 0 15
+transfer 20191030 R 1 53 32 8 3 2 8
+transfer 20191031 F 0 92 32 19 5 0 36
+transfer 20191031 F 1 45 13 5 2 1 24
+transfer 20191031 R 0 83 27 15 5 0 36
+transfer 20191031 R 1 41 11 3 0 3 24
+transfer 20191105 F 0 110 15 18 0 0 77
+transfer 20191105 F 1 55 6 6 0 0 43
+transfer 20191105 R 0 113 17 15 4 0 77
+transfer 20191105 R 1 56 6 5 0 2 43
+interior all F 0 78 30 7 1 0 40
+interior all F 1 38 14 3 0 1 20
+interior all R 0 120 75 5 0 0 40
+interior all R 1 59 35 3 0 1 20
+interior 20191101 F 0 59 11 7 1 0 40
+interior 20191101 F 1 29 5 3 0 1 20
+interior 20191101 R 0 120 75 5 0 0 40
+interior 20191101 R 1 59 35 3 0 1 20
+interior 20191104 F 0 5 5 0 0 0 0
+interior 20191104 F 1 2 2 0 0 0 0
+interior 20191104 R 0 0 0 0 0 0 0
+interior 20191104 R 1 0 0 0 0 0 0
+interior 20191111 F 0 14 14 0 0 0 0
+interior 20191111 F 1 7 7 0 0 0 0
+interior 20191111 R 0 0 0 0 0 0 0
+interior 20191111 R 1 0 0 0 0 0 0

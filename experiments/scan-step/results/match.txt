@@ -1,0 +1,16 @@
+pairs of one dive, tilt within 10 degrees, depth within 50 m, 5652 pairs
+   sideways: slope -1.28 (-1.61 to -0.95), below zero on 18 of 20, two-sided p 0.0000
+   up and down: slope +0.40 (+0.00 to +0.80), below zero on 6 of 20, two-sided p 0.0713
+   the three tags of the second plan, sideways: 14_106b -0.29, 14_114b -1.39, 14_119b +0.31
+pairs of one dive, tilt within 5 degrees, depth within 30 m, 2267 pairs
+   sideways: slope -1.30 (-1.79 to -0.78), below zero on 19 of 20, two-sided p 0.0002
+   up and down: slope +0.66 (+0.18 to +1.17), below zero on 5 of 20, two-sided p 0.0157
+   the three tags of the second plan, sideways: 14_106b +0.51, 14_114b -1.12, 14_119b +0.23
+pairs of one dive, tilt within 5 degrees, depth within 1000000000 m, 4260 pairs
+   sideways: slope -1.19 (-1.45 to -0.95), below zero on 19 of 20, two-sided p 0.0000
+   up and down: slope +0.41 (+0.04 to +0.80), below zero on 5 of 20, two-sided p 0.0476
+   the three tags of the second plan, sideways: 14_106b +0.06, 14_114b -1.31, 14_119b +0.31
+all pairs of one dive, nothing matched
+   sideways: slope -1.15 (-1.35 to -0.93), below zero on 20 of 20, two-sided p 0.0000
+   up and down: slope +0.23 (-0.13 to +0.58), below zero on 8 of 20, two-sided p 0.2370
+   the three tags of the second plan, sideways: 14_106b -0.09, 14_114b -1.48, 14_119b +0.19

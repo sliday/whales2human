@@ -1,0 +1,2 @@
+  587 whales, 56448 clicks. Largest difference from the pace in the table 18.2 ms
+  10 of 1762 pairs share half of their clicks at a drifting delay, 0 after moving one whale by 13.7 s

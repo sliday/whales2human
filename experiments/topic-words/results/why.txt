@@ -1,0 +1,17 @@
+day correlation, line (score.py)           r +0.01  p 0.4202
+day correlation, 4 neighbors               r +0.09  p 0.1809
+day correlation, 2 rarer and 2 commoner    r +0.00  p 0.5045
+lack of days, 4 neighbors (check.py)       r +0.33  p 0.0010
+lack of days, 2 rarer and 2 commoner       r +0.37  p 0.0017
+lack of days, line                         r +0.28  p 0.0040
+lack of days, curve                        r +0.24  p 0.0080
+rho: value by 4 neighbors against frequency, rank correlation +0.01; rarest two of a group +0.00, commonest two +0.09
+lack: value by 4 neighbors against frequency, rank correlation -0.01; rarest two of a group +0.14, commonest two -0.04
+made-up days, every type bunching alike: share of 60 worlds with p < .025
+   day correlation, line (score.py)           0.02
+   day correlation, 4 neighbors               0.02
+   day correlation, 2 rarer and 2 commoner    0.02
+   lack of days, 4 neighbors (check.py)       0.00
+   lack of days, 2 rarer and 2 commoner       0.00
+   lack of days, line                         0.00
+   lack of days, curve                        0.00

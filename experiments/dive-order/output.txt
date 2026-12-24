@@ -1,0 +1,12 @@
+THE VOTE, leader of the other days: right 63.7% of 303 joint dives, one-sided p 0.0004, 68 pairs, 120 days
+After the score
+   leader of earlier days only: right 61.5% of 226 joint dives, one-sided p 0.0005, 68 pairs, 120 days
+   without Knife: right 59.6% of 260 joint dives, one-sided p 0.0163, 63 pairs, 108 days
+   without 2015: right 55.9% of 220 joint dives, one-sided p 0.1034, 47 pairs, 95 days
+   without both: right 51.3% of 195 joint dives, one-sided p 0.4060, 44 pairs, 86 days
+   2015 alone, without Knife: right 74.5% of 51 joint dives, one-sided p 0.0200, 21 pairs, 18 days
+   gaps from 1 s: right 58.9% of 361 joint dives, one-sided p 0.0090, 76 pairs, 132 days
+   gaps from 10 s: right 68.9% of 90 joint dives, one-sided p 0.0146, 26 pairs, 45 days
+   by the last photograph of each dive: right 63.6% of 302 joint dives, one-sided p 0.0007, 68 pairs, 120 days
+   first in ... of all joint dives, whales with 20 or more: Knife 44 of 49 on 20 days, 5720 14 of 20 on 8 days, 5163 15 of 23 on 9 days, 5712 13 of 20 on 7 days, Quasimodo 14 of 24 on 12 days, 6052 12 of 21 on 13 days, Mysterio 22 of 46 on 21 days, 5162 10 of 21 on 6 days, Laius 13 of 29 on 17 days, 5701 13 of 32 on 10 days, Canopener 15 of 40 on 15 days, Fingers 11 of 35 on 20 days, Scar 10 of 35 on 19 days, 5719 5 of 21 on 8 days, 5726 4 of 21 on 11 days
+   Knife: by year {'2008': '4 of 4', '2010': '20 of 21', '2011': '1 of 1', '2012': '1 of 1', '2015': '16 of 19', '2016': '2 of 3'} | days on which it went first more often than not: 20 of 20

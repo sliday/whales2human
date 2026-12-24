@@ -1,0 +1,10 @@
+source columns ['codaNUM2018', 'Date', 'nClicks', 'Duration', 'ICI1', 'ICI2', 'ICI3', 'ICI4', 'ICI5', 'ICI6', 'ICI7', 'ICI8', 'ICI9', 'CodaType', 'Clan', 'Unit', 'UnitNum', 'IDN']
+blocks 172
+mixed 45 103
+ambiguous 33 33
+eligible 94 95
+choice blocks [('347|348', '7i')]
+minimum 94 94 5 0
+first 94 94 5 0
+last 94 94 5 0
+maximum 95 94 5 0

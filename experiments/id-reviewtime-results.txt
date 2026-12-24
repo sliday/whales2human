@@ -1,0 +1,83 @@
+omit method k cap spend alerts hits episodes free
+alertruns 426 alerts 177 episodes
+alert_budget all {'spend': 1168, 'alerts': 426, 'hits': 131, 'episodes': 56}
+alert_budget disjoint {'spend': 952, 'alerts': 238, 'hits': 58, 'episodes': 52}
+alert_budget file_rank {'spend': 693, 'alerts': 238, 'hits': 78, 'episodes': 36}
+alert_budget global_rank {'spend': 689, 'alerts': 238, 'hits': 73, 'episodes': 36}
+all disjoint 238 952 952 259 66 52 21
+curve_means disjoint 478.00000 127.61345 36.42857 27.94538 8.11345
+all local 238 952 945 344 107 47 38
+curve_means local 474.39076 170.34454 53.28571 24.39916 19.96218
+all global 238 952 952 350 112 48 41
+curve_means global 478.00000 173.73529 54.65546 24.36555 22.58824
+CETI22-027 disjoint 225 900 900 246 53 40 21
+CETI22-027 local 225 900 893 325 88 38 34
+CETI22-027 global 225 900 900 329 91 39 37
+CETI23-037 disjoint 215 860 860 235 64 50 20
+CETI23-037 local 215 860 856 312 105 45 34
+CETI23-037 global 215 860 860 316 110 46 37
+CETI23-070 disjoint 237 948 948 258 66 52 21
+CETI23-070 local 237 948 941 343 107 47 38
+CETI23-070 global 237 948 948 349 112 48 41
+CETI23-086 disjoint 237 948 948 258 65 51 21
+CETI23-086 local 237 948 941 343 106 46 38
+CETI23-086 global 237 948 948 348 110 47 41
+CETI23-093 disjoint 235 940 940 256 66 52 21
+CETI23-093 local 235 940 933 341 107 47 38
+CETI23-093 global 235 940 940 347 112 48 41
+CETI23-104 disjoint 227 908 908 248 65 51 21
+CETI23-104 local 227 908 903 333 106 46 38
+CETI23-104 global 227 908 908 339 111 47 41
+CETI23-131 disjoint 237 948 948 258 66 52 21
+CETI23-131 local 237 948 941 343 107 47 38
+CETI23-131 global 237 948 948 349 112 48 41
+CETI23-157 disjoint 237 948 948 258 66 52 21
+CETI23-157 local 237 948 941 343 107 47 38
+CETI23-157 global 237 948 948 349 112 48 41
+CETI23-163 disjoint 231 924 924 250 64 50 19
+CETI23-163 local 231 924 917 335 104 45 38
+CETI23-163 global 231 924 924 340 111 47 41
+CETI23-181 disjoint 233 932 932 254 64 50 21
+CETI23-181 local 233 932 927 337 103 45 37
+CETI23-181 global 233 932 932 342 109 46 39
+CETI23-203 disjoint 77 308 308 80 26 25 3
+CETI23-203 local 77 308 301 98 37 21 9
+CETI23-203 global 77 308 308 105 40 21 11
+CETI23-213 disjoint 235 940 940 256 66 52 21
+CETI23-213 local 235 940 933 341 107 47 38
+CETI23-213 global 235 940 940 347 112 48 41
+CETI23-232 disjoint 238 952 952 259 66 52 21
+CETI23-232 local 238 952 945 344 107 47 38
+CETI23-232 global 238 952 952 350 112 48 41
+CETI23-239 disjoint 230 920 920 251 61 47 21
+CETI23-239 local 230 920 913 334 100 43 38
+CETI23-239 global 230 920 920 340 102 43 40
+runtransfer 235 alerts 45 episodes
+alert_budget all {'spend': 563, 'alerts': 235, 'hits': 56, 'episodes': 26}
+alert_budget disjoint {'spend': 444, 'alerts': 111, 'hits': 30, 'episodes': 26}
+alert_budget file_rank {'spend': 407, 'alerts': 111, 'hits': 28, 'episodes': 25}
+alert_budget global_rank {'spend': 319, 'alerts': 111, 'hits': 33, 'episodes': 19}
+all disjoint 111 444 444 145 34 26 34
+curve_means disjoint 224.00000 67.57658 21.40541 16.22523 11.57658
+all local 111 444 441 154 34 25 24
+curve_means local 221.79279 72.24324 20.44144 15.00901 10.02703
+all global 111 444 444 184 42 21 36
+curve_means global 224.00000 87.12613 27.02703 15.27928 17.24324
+0 disjoint 87 348 348 116 16 12 29
+0 local 87 348 346 121 16 12 17
+0 global 87 348 348 143 21 10 25
+1 disjoint 86 344 344 103 34 26 17
+1 local 86 344 342 111 34 25 13
+1 global 86 344 344 135 38 20 25
+2 disjoint 95 380 380 125 27 20 30
+2 local 95 380 377 134 27 19 20
+2 global 95 380 380 158 32 16 32
+3 disjoint 99 396 396 131 33 25 32
+3 local 99 396 393 140 33 24 23
+3 global 99 396 396 165 39 20 33
+4 disjoint 111 444 444 145 34 26 34
+4 local 111 444 441 154 34 25 24
+4 global 111 444 444 184 42 21 36
+5 disjoint 77 308 308 105 26 21 28
+5 local 77 308 306 110 26 20 23
+5 global 77 308 308 129 34 18 29

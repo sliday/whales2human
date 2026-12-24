@@ -1,0 +1,3 @@
+  likeness 0.62 side by side, fading over 3.5 km and 70 min: the plan holds in 96% of 200 draws
+  likeness 0.35 side by side, fading over 3.5 km and 70 min: the plan holds in 80% of 200 draws
+  likeness 0.00 side by side, fading over 3.5 km and 70 min: the plan holds in 1% of 200 draws

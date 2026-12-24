@@ -55,6 +55,8 @@ We froze [a second plan](../../experiments/before-speaking/plan.md) in [2b768f3]
 | Tilt of the body | +2.5 (−4.9 to +10.0), p = .50 | 7 of 13 | × 1.38, p = .19 |
 | Slow push | +4.9 (−2.5 to +12.4), p = .20 | 8 of 13 | × 1.86, p = .038 |
 
+*Corrected on 2026-12-23 ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953)):* two of the 57 calls, and five of the calls of others, come after the tag of sw14_106a came off at 30,625 s (T-298). Without them tilt is +3.4 (−4.3 to +11.1), p = .38, and slow push +6.2 (−1.3 to +13.7), p = .11. The answer stays the same. With all sixteen tags that came off at depth [cut where they came off](../../experiments/tag-off/README.md), quiet moments included, it is +3.4, p = .38, and +6.4, p = .099. The silent listener gives +8.0 on 33 starts, p = .11.
+
 **The climb is not seen in slow movement.** The limit was p < .025 and two thirds of the dates. The second program leans the same way for the slow push but misses that limit too. Before 586 calls of other whales there is nothing either (p = .49 and .23). Fast shaking by clicks or short jerks stay the simplest reading of the table above. The test finds a roll of 20 degrees before every call in 74% of tries and one of 40 degrees in all, by tilt (48 places, planted anew after the correction above, 60% before). Slow push does not see rolls at all. So small slow movements are not excluded.
 
 ## What to test next

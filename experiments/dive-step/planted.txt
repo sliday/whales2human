@@ -1,0 +1,11 @@
+  600 followers planted, 43% noticed. Moment off by 17 s in the middle, more than a minute in 21%
+
+real	0m31.483s
+user	1m56.449s
+  424 whales on their way down, 131 pairs in one file
+  habit 0%: score +0.2, interval above 0 in 4%, upper end in the middle +4.5
+  habit 5%: score +1.7, interval above 0 in 12%, upper end in the middle +6.4
+  habit 10%: score +3.6, interval above 0 in 27%, upper end in the middle +8.5
+  habit 15%: score +4.4, interval above 0 in 38%, upper end in the middle +9.5
+  habit 20%: score +6.2, interval above 0 in 62%, upper end in the middle +11.3
+  habit 30%: score +9.0, interval above 0 in 88%, upper end in the middle +14.5

@@ -1,0 +1,15 @@
+== planted pace 0.01 loud 0
+  company        +1.09% (+0.41 to +2.06)
+  -> REACTION
+  company        +0.02 dB (-0.04 to +0.08)
+  -> NO REACTION beyond the limit
+== planted pace 0.02 loud 1
+  company        +1.92% (+1.25 to +2.89)
+  -> REACTION
+  company        +0.36 dB (+0.26 to +0.44)
+  -> REACTION
+== planted pace -0.01 loud 0.5
+  company        -0.57% (-1.25 to +0.40)
+  -> UNDECIDED
+  company        +0.19 dB (+0.10 to +0.25)
+  -> REACTION

@@ -20,7 +20,7 @@ A second forecast asks only whether the tag was already descending at least 0.9 
 | 2 March 2015 | 1 | 2 | 232, 514, 1197 |
 | 31 March 2015 | 1 | 1 | 2472, 2552 |
 
-These are the trips a critic should examine first. A large raw association leaves little information about whether the sound adds anything once the animal's motion is known.
+These are the trips a critic should examine first. A large raw association leaves little information about whether the sound adds anything once the animal's motion is known. A [later recount](dive-redundancy.md) (T-224, [PR #224](https://github.com/DenisSergeevitch/whales2human/pull/224)) adds the joint table of these same decisions.
 
 A [measurement check](dive-measurement.md) found likely second views of
 both March 31 calls from neighboring start times. The opening closer to
@@ -68,9 +68,17 @@ The two trips the sound won against the 0.9 m/s movement rule had descent speeds
 
 The [record-end check](dive-right-edge.md) found no additional annotated wearer forecasts after dropping the fixed 1,205-second follow-up gate on the development tags.
 
+An exploratory check [at every deep coda](../theories/failed/w02-every-coda.md), not just the first per excursion, found no gain from the opening, fitted on the development dates, over a movement model on the later dates (200 codas, 20 excursions, −0.026 nats, interval −0.077 to +0.014). It is exploratory because #876's return times had already fixed most of those outcomes. The sign of earlier vertical speed separated all of them: every away coda was made while sinking and every return while rising (counted post hoc).
+
 ## How we read the tag
 
 - Use the development dates and usable tag-wearer assignments with at least five clicks. Exclude ambiguous duplicate assignments and conflicting click times. An excursion runs between sustained visits to the shallow band. Require at least 20 minutes plus five seconds of future coverage.
+- **Which calls are left out, spelled out later.** The line above does not say how. The [plan of #876](../experiments/w02-later-plan.md#amendments-before-scoring-the-later-dates-fixed-on-development-tags-only) worked the rules out from the published list:
+  - A call credited to the tag wearer on two tags of one date is left out on both. If the other tag credits its copy to another whale, the call stays. The copies have the same number of clicks, their first four gaps agree within 3 ms, and their times agree within 2 s once the offset between the two tag clocks is removed.
+  - A call is left out if one of its clicks lies within 1 ms of a click in another row of the same tag.
+  - The next eligible call of the same excursion then takes its place.
+
+  These rules return 45 excursions with 19 of 20 and 2 of 25 away, sound right on 42 and movement on 43. One excursion, at the start of sw085a, begins at row 1550 instead of the published 1553, with the same opening and outcome. The reason is not known. Without the rules, a [rebuild from the text](../experiments/from-words/README.md) found 51 excursions.
 - Use the trailing median of five 10 Hz pressure samples. Estimate descent speed from the change between six seconds and one second before the first click. Pressure increases with depth.
 - The [event manifest](../experiments/dive-events.csv) fixes the 45 selected calls. Row numbers include the header as row one. The [replay](../experiments/README.md#dive-forecasts) reconstructs all three decisions on these rows. It leaves the original call selection fixed.
 
@@ -87,3 +95,14 @@ The half-second rule and the 20-minute horizon were specified after earlier expl
 [Applying the same rule to another whale's calls](../theories/failed/long-return.md)
 gave 30/34 correct for the tag wearer against 32/34 from its own earlier
 descent. Twenty-five trips also appear in the caller sample above.
+
+An exploratory [previous excursion below 10 m check](../theories/failed/w02-cycle-memory.md)
+used the 41 W02 trips with a complete earlier excursion in the sensor record.
+Carrying forward its 20-minute duration class got 25/41 right, against 38/41
+for the opening and 39/41 for pre-coda descent. Equal-date opening-minus-
+excursion-duration accuracy was +0.233 (`p = 0.125`); removing 31 March left
+27/29, 22/29 and 28/29 respectively. The excursion never passed 50 m in
+25/41 cases or 300 m in 28/41; all 13 that passed 300 m lasted over 20 minutes.
+This same-data reanalysis gives no general inference about last-excursion length
+or sound beyond movement/history, and does not change W02 status or the progress
+bar ([#1917](https://github.com/DenisSergeevitch/whales2human/pull/1917)).

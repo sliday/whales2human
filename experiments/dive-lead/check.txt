@@ -1,0 +1,83 @@
+dives, one a cluster 3937 on 373 days | joint dives, everybody 875 | main set 691 on 219 days, 222 pairs
+whales kept although once class M: [('5560', 1, 678), ('5714', 2, 532), ('5942', 4, 9), ('5987', 2, 475), ('6211', 3, 7)]
+repeats on the same day 138 | within 90 min 84 | pairs 39
+MAIN TEST, same whale first again                           50 of  84 = 59.5% (49.3 to 69.7)  p 0.0840  days 47
+more than 90 minutes                                        39 of  54 = 72.2% (59.3 to 85.2)  p 0.0021  days 38
+all repeats of the day                                      89 of 138 = 64.5% (56.0 to 73.0)  p 0.0008  days 66
+both gaps 5 s or more                                       28 of  47 = 59.6% (44.5 to 74.7)  p 0.2352  days 20
+without 5 February 2010                                     39 of  65 = 60.0% (47.5 to 72.5)  p 0.1170  days 46
+only one repeat a cluster of divers: clusters of two        24 of  37 = 64.9% (48.5 to 81.2)  p 0.0980  days 30
+SECOND TEST, T-2023 = gaps from 1 s: T-2023 set 503, not read 327 on 153 days: 64.1% (58.3 to 69.8) chance mean 50.0% p 0.0015
+SECOND TEST, T-2023 = gaps from 3 s: T-2023 set 431, not read 386 on 174 days: 62.6% (57.3 to 67.8) chance mean 50.0% p 0.0015
+all of the main set: 61.5% (57.8 to 65.2) chance mean 50.0% p 0.0010
+
+TWO CAMERA CLOCKS outside February and March 2015: same whale, tail photographs 20 to 119 s apart in one cluster
+  day 39890 whales 5 gaps, s: [33, 79, 102, 102, 102, 102, 103]
+  day 40212 whales 2 gaps, s: [35, 53]
+  day 40214 whales 12 gaps, s: [42, 50, 52, 52, 52, 52, 52, 52, 52, 52, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 53, 54, 54, 69]
+  day 40215 whales 3 gaps, s: [50, 53, 53]
+  day 40216 whales 3 gaps, s: [52, 53, 53]
+  day 40217 whales 2 gaps, s: [53, 55]
+  day 40220 whales 3 gaps, s: [53, 53, 53]
+  day 41043 whales 2 gaps, s: [56, 110]
+  one cluster of 5 February 2010 (201013102), seconds of the tail photographs of each whale from the first:
+    {'5727': [0, 53], '5561': [7, 8, 61], '5563': [16, 17, 69, 70], '5560': [32, 33, 86, 87], '6070': [32, 86]}
+Without 3 to 11 February 2010 and 18 March 2009 | joint dives lost 82 of 691
+  main test                                                 38 of  64 = 59.4% (46.8 to 72.0)  p 0.1473  days 45
+  more than 90 minutes                                      38 of  49 = 77.6% (66.3 to 88.8)  p 0.0000  days 36
+  all repeats of the day                                    76 of 113 = 67.3% (57.8 to 76.7)  p 0.0003  days 64
+  second test, not read by T-2023          61.7% of 303 (55.7 to 67.7) p 0.0095 on 148 days
+  all joint dives                          59.9% of 609 (55.9 to 63.9) p 0.0030 on 210 days
+  gaps of 10 s or more                     58.6% of 191 (50.6 to 66.6) p 0.1329 on 97 days
+Without all of February 2010 and March 2009 | joint dives lost 116 of 691
+  main test                                                 35 of  58 = 60.3% (47.0 to 73.7)  p 0.1296  days 41
+  more than 90 minutes                                      34 of  44 = 77.3% (64.9 to 89.6)  p 0.0009  days 33
+  all repeats of the day                                    69 of 102 = 67.6% (57.6 to 77.7)  p 0.0002  days 59
+  second test, not read by T-2023          66.2% of 277 (60.6 to 71.9) p 0.0020 on 140 days
+  all joint dives                          62.4% of 575 (58.4 to 66.5) p 0.0015 on 201 days
+  gaps of 10 s or more                     61.6% of 176 (53.7 to 69.6) p 0.0435 on 93 days
+
+ATTACKS (chosen by the reviewer after the score)
+The record read on the 327 unread joint dives only, by what is taken away from record and target
+  as planned                                                     64.1% of 327 (58.3 to 69.8) p 0.0020
+  record from the joint dives T-2023 had read                    57.3% of 327 (51.8 to 62.9) p 0.0140
+  record from the unread ones only                               65.0% of 327 (59.2 to 70.8) p 0.0020
+  without Pinchy, Rounder, Jocasta (5560 5714 5987)              70.7% of 150 (63.2 to 78.1) p 0.0010
+  without 5978                                                   62.3% of 309 (56.3 to 68.3) p 0.0050
+  without 5978 5722                                              60.8% of 265 (53.6 to 68.0) p 0.0200
+  without 5978 5722 6058                                         57.1% of 259 (50.4 to 63.9) p 0.1489
+  without 5978 5722 6058 5714                                    54.3% of 211 (47.2 to 61.3) p 0.3826
+Same day against other days, same pairs, same weights (share now less share on other days)
+  within 90 minutes         76 cases: now 57.9%, other days 57.4%, difference +0.5 (-11.6 to +12.5)
+  over 90 minutes           52 cases: now 71.2%, other days 53.3%, difference +17.9 (+5.8 to +29.9)
+  all repeats of the day   128 cases: now 63.3%, other days 55.7%, difference +7.5 (-2.1 to +17.1)
+The young go second: 'noted as a calf' = more than 2% of adult rows, as on the page
+  5701 in  42 joint dives, years as adult [2008, 2010, 2011], as calf [2005]
+  5978 in  35 joint dives, years as adult [2007, 2008, 2009, 2010, 2011], as calf [2007, 2010]  <- calf notes after a year as adult
+  6058 in  21 joint dives, years as adult [2008, 2009, 2010, 2011, 2012, 2015, 2016], as calf [2008, 2010, 2011]  <- calf notes after a year as adult
+  5698 in  18 joint dives, years as adult [2005, 2007, 2008, 2009, 2010, 2011], as calf [2011]  <- calf notes after a year as adult
+  5719 in  17 joint dives, years as adult [2008, 2009, 2010, 2014, 2015, 2016], as calf [2005, 2008, 2009, 2010]  <- calf notes after a year as adult
+  6088 in  11 joint dives, years as adult [2010, 2015, 2016], as calf [2008, 2010]
+  5731 in  10 joint dives, years as adult [2007, 2008, 2011, 2012, 2014, 2015, 2016], as calf [2015]  <- calf notes after a year as adult
+  6059 in   8 joint dives, years as adult [2008, 2009, 2010], as calf [2008, 2009]  <- calf notes after a year as adult
+  6033 in   6 joint dives, years as adult [2008, 2011], as calf [2008]
+  6090 in   4 joint dives, years as adult [2010, 2012], as calf [2009, 2010, 2012]  <- calf notes after a year as adult
+  6154 in   3 joint dives, years as adult [2011], as calf [2010]
+  6035 in   2 joint dives, years as adult [2008, 2010, 2011], as calf [2008, 2009, 2010, 2011]  <- calf notes after a year as adult
+  55891 in   1 joint dives, years as adult [2011], as calf [2010, 2011]
+  6156 in   1 joint dives, years as adult [2012], as calf [2011]
+  6087 in   1 joint dives, years as adult [2010, 2014], as calf [2008, 2009, 2010, 2011, 2014]  <- calf notes after a year as adult
+  6196 in   1 joint dives, years as adult [2010, 2014, 2015], as calf [2005, 2008, 2009, 2010]
+  6070 in   1 joint dives, years as adult [2008, 2010, 2012, 2015], as calf [2008, 2009, 2010, 2011]  <- calf notes after a year as adult
+  as on the page                                             elder first 64.3% of 182 (56.4 to 72.2)
+  page rule, without the two-clock days                      elder first 64.4% of 160 (55.7 to 73.1)
+  only whales whose calf notes end before the adult years    elder first 69.2% of 65 (56.0 to 82.4)
+  pair 5560 5727: 5560 first in 24 of 31
+  pair 5712 5714: 5712 first in 13 of 18
+  pair 5163 5701: 5163 first in 12 of 17
+  pair 5978 5987: 5978 first in 7 of 10
+The 95% range of the main test by other units (limit for NEITHER: 30 to 70%)
+  days           Student 49.3 to 69.7 | bootstrap 50.0 to 69.7
+  pairs          Student 46.6 to 72.5 | bootstrap 48.1 to 72.5
+  pair on a day  Student 48.2 to 70.8 | bootstrap 48.1 to 70.4
+  one vote a pair: 63.0% of 39 pairs; largest pairs [(('5560', '5561'), 3.0, 8), (('5561', '5727'), 3.0, 8), (('5560', '5727'), 4.0, 7), (('5561', '5722'), 4.0, 7), (('5979', '5981'), 5.0, 5)]

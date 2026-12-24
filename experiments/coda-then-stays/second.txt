@@ -1,0 +1,53 @@
+marks {'211b': 91, '222a': 35, '222b': 113, '226a': 55, '228a': 74, '228b': 0, '230a': 0} pieces of line {'211b': 10, '222a': 5, '222b': 9, '226a': 12, '228a': 15, '228b': 11, '230a': 10}
+rests 96 departures 89 at age 2 or more 89 open 7
+  211b rests 13 departures 12
+  222a rests 7 departures 6
+  222b rests 9 departures 8
+  226a rests 18 departures 17
+  228a rests 20 departures 19
+  228b rests 14 departures 13
+  230a rests 15 departures 14
+check: such rests 7 {'211b': 2, '222a': 0, '222b': 2, '226a': 1, '228a': 2, '228b': 0, '230a': 0} columns with a coda in the last four 119 without the column of departure 118
+Rule 5                             scored  86  after a coda  1  expected   4.00  chance 0.0768
+unscored [('226a', 164, False, 2), ('228a', 120, False, 4), ('228b', 131, False, 3)]
+decision: Not held
+without 211                        scored  74  after a coda  1  expected   3.08  chance 0.1696
+without 222                        scored  71  after a coda  0  expected   1.81  chance 0.1492
+without 226                        scored  69  after a coda  0  expected   3.48  chance 0.0253
+without 228                        scored  56  after a coda  0  expected   2.91  chance 0.0443
+without 230                        scored  72  after a coda  1  expected   3.92  chance 0.0808
+departures after a coda (whale, age, n called, n rests, share, ages of last marks)
+   228a 57 2 5 0.4 [52, 53, 53]
+same whale only                    scored  80  after a coda  0  expected   2.17  chance 0.0885
+one case per rest, by then, min 1  scored   7  after a coda  0  expected   1.89  chance 0.0423
+   skipped 0
+one case per rest, by then, min 3  scored   6  after a coda  0  expected   1.89  chance 0.0423
+   skipped 1
+one case per rest, by then, min 5  scored   6  after a coda  0  expected   1.89  chance 0.0423
+   skipped 1
+one case per rest, never, min 1    scored   7  after a coda  0  expected   2.02  chance 0.0285
+   skipped 0
+one case per rest, never, min 3    scored   6  after a coda  0  expected   2.02  chance 0.0285
+   skipped 1
+one case per rest, never, min 5    scored   6  after a coda  0  expected   2.02  chance 0.0285
+   skipped 1
+
+other readings
+col=round                          scored  86  after a coda  1  expected   3.95  chance 0.0806
+   rests 96 departures 89 Not held {'211': (1, 3.03, 0.1762), '222': (0, 1.75, 0.1598), '226': (0, 3.43, 0.0267), '228': (0, 2.92, 0.0442), '230': (1, 3.86, 0.0851)}
+order=sorted                       scored  86  after a coda  1  expected   3.75  chance 0.0962
+   rests 96 departures 89 Not held {'211': (1, 2.76, 0.2187), '222': (0, 1.47, 0.2147), '226': (0, 3.24, 0.033), '228': (0, 2.96, 0.042), '230': (1, 3.71, 0.0981)}
+fill=True                          scored  86  after a coda  0  expected   3.83  chance 0.0165
+   rests 96 departures 89 Held {'211': (0, 2.78, 0.0508), '222': (0, 1.54, 0.1999), '226': (0, 3.32, 0.0301), '228': (0, 3.05, 0.0381), '230': (0, 3.78, 0.0169)}
+end=point                          scored  86  after a coda  1  expected   4.00  chance 0.0767
+   rests 96 departures 89 Not held {'211': (1, 3.08, 0.1695), '222': (0, 1.82, 0.1489), '226': (0, 3.48, 0.0252), '228': (0, 2.91, 0.0443), '230': (1, 3.92, 0.0807)}
+loo=keep                           scored  86  after a coda  1  expected   4.00  chance 0.0768
+   rests 96 departures 89 Not held {'211': (1, 3.69, 0.0993), '222': (1, 3.08, 0.168), '226': (1, 3.35, 0.1334), '228': (0, 2.26, 0.0934), '230': (1, 3.63, 0.1042)}
+col=round fill=True                scored  86  after a coda  0  expected   3.77  chance 0.0176
+   rests 96 departures 89 Held {'211': (0, 2.73, 0.0538), '222': (0, 1.48, 0.2128), '226': (0, 3.24, 0.0331), '228': (0, 3.06, 0.038), '230': (0, 3.7, 0.0185)}
+col=round order=sorted             scored  86  after a coda  1  expected   3.68  chance 0.1026
+   rests 96 departures 89 Not held {'211': (1, 2.7, 0.23), '222': (0, 1.4, 0.2347), '226': (0, 3.14, 0.0374), '228': (0, 2.97, 0.0417), '230': (1, 3.62, 0.1067)}
+window=3                           scored  86  after a coda  0  expected   3.35  chance 0.0289
+   rests 96 departures 89 Held {'211': (0, 2.54, 0.0703), '222': (0, 1.33, 0.2446), '226': (0, 3.0, 0.0414), '228': (0, 2.72, 0.054), '230': (0, 3.32, 0.0289)}
+minimum=1                          scored  89  after a coda  1  expected   4.34  chance 0.0557
+   rests 96 departures 89 Not held {'211': (1, 3.41, 0.1254), '222': (1, 2.81, 0.1866), '226': (1, 3.73, 0.0993), '228': (0, 2.91, 0.0443), '230': (1, 4.26, 0.0587)}

@@ -1,0 +1,36 @@
+118 moments
+Northeast Channel    12 of 245 m  long axis 0.48 m/s, short over long -0.01, strongest at 4.34 h
+Northeast Channel   110 of 245 m  long axis 0.56 m/s, short over long -0.30, strongest at 4.21 h
+Northeast Channel   147 of 245 m  long axis 0.62 m/s, short over long -0.41, strongest at 4.21 h
+Northeast Channel   184 of 245 m  long axis 0.66 m/s, short over long -0.47, strongest at 4.19 h
+Northeast Channel   208 of 245 m  long axis 0.72 m/s, short over long -0.53, strongest at 4.06 h
+Northeast Channel   232 of 245 m  long axis 0.56 m/s, short over long -0.40, strongest at 3.55 h
+Northeast Channel   242 of 245 m  long axis 0.39 m/s, short over long -0.29, strongest at 3.30 h
+85 km inside it      10 of 204 m  long axis 0.47 m/s, short over long -0.13, strongest at 4.81 h
+85 km inside it      92 of 204 m  long axis 0.46 m/s, short over long -0.06, strongest at 4.36 h
+85 km inside it     123 of 204 m  long axis 0.48 m/s, short over long -0.09, strongest at 4.21 h
+85 km inside it     153 of 204 m  long axis 0.50 m/s, short over long -0.13, strongest at 4.12 h
+85 km inside it     174 of 204 m  long axis 0.52 m/s, short over long -0.16, strongest at 4.11 h
+85 km inside it     194 of 204 m  long axis 0.46 m/s, short over long -0.03, strongest at 3.49 h
+85 km inside it     202 of 204 m  long axis 0.32 m/s, short over long +0.14, strongest at 3.08 h
+Georges Basin        10 of 191 m  long axis 0.21 m/s, short over long -0.03, strongest at 3.39 h
+Georges Basin        86 of 191 m  long axis 0.27 m/s, short over long -0.06, strongest at 4.67 h
+Georges Basin       115 of 191 m  long axis 0.27 m/s, short over long -0.05, strongest at 4.74 h
+Georges Basin       144 of 191 m  long axis 0.27 m/s, short over long -0.04, strongest at 4.79 h
+Georges Basin       163 of 191 m  long axis 0.26 m/s, short over long -0.03, strongest at 4.81 h
+Georges Basin       182 of 191 m  long axis 0.26 m/s, short over long +0.00, strongest at 4.60 h
+Georges Basin       190 of 191 m  long axis 0.17 m/s, short over long +0.33, strongest at 3.53 h
+Jordan Basin         12 of 231 m  long axis 0.26 m/s, short over long +0.10, strongest at 4.22 h
+Jordan Basin        104 of 231 m  long axis 0.27 m/s, short over long +0.07, strongest at 4.47 h
+Jordan Basin        138 of 231 m  long axis 0.26 m/s, short over long +0.10, strongest at 4.45 h
+Jordan Basin        173 of 231 m  long axis 0.26 m/s, short over long +0.11, strongest at 4.42 h
+Jordan Basin        196 of 231 m  long axis 0.26 m/s, short over long +0.11, strongest at 4.38 h
+Jordan Basin        219 of 231 m  long axis 0.26 m/s, short over long +0.10, strongest at 4.34 h
+Jordan Basin        228 of 231 m  long axis 0.18 m/s, short over long +0.42, strongest at 3.22 h
+Wilkinson Basin       7 of 144 m  long axis 0.16 m/s, short over long -0.07, strongest at 4.84 h
+Wilkinson Basin      65 of 144 m  long axis 0.18 m/s, short over long +0.05, strongest at 4.49 h
+Wilkinson Basin      86 of 144 m  long axis 0.20 m/s, short over long +0.02, strongest at 4.38 h
+Wilkinson Basin     108 of 144 m  long axis 0.21 m/s, short over long -0.01, strongest at 4.29 h
+Wilkinson Basin     122 of 144 m  long axis 0.23 m/s, short over long -0.05, strongest at 4.26 h
+Wilkinson Basin     137 of 144 m  long axis 0.19 m/s, short over long +0.21, strongest at 3.34 h
+Wilkinson Basin     143 of 144 m  long axis 0.04 m/s, short over long +0.64, strongest at 1.98 h

@@ -1,0 +1,321 @@
+INDEPENDENT RECOUNT, 2026-12-23. Programs: recount.py (main), attack*.py (weakness tests), look.py (exchange list)
+== COUNTS
+open total D/U/S [30 18 16]
+   061 (8, 5, 6) tags {061b: 19}
+   078 (2, 2, 1) tags {078c: 5}
+   090+091 (8, 6, 7) tags {090a: 16, 091a: 5}
+   103 (4, 3, 0) tags {103a: 7}
+   106 (2, 0, 2) tags {106b: 4}
+   115 (1, 0, 0) tags {115b: 1}
+   133+134 (5, 2, 0) tags {133a: 4, 134a: 3}
+held total D/U/S [14  4 12]
+   085 (4, 1, 9) tags {085a: 14}
+   097+100 (4, 0, 2) tags {097a: 2, 100b: 4}
+   119 (4, 1, 1) tags {119b: 6}
+   114 (2, 2, 0) tags {114b: 4}
+all tags, D/U/S/other:
+   061b [8, 5, 6, 0]
+   078a [1, 2, 2, 1]
+   078b [0, 1, 1, 0]
+   078c [2, 2, 1, 0]
+   085a [4, 1, 9, 0]
+   090a [6, 5, 5, 0]
+   090b [6, 6, 3, 0]
+   091a [2, 1, 2, 0]
+   091b [3, 1, 0, 0]
+   097a [2, 0, 0, 0]
+   100a [1, 2, 0, 0]
+   100b [2, 0, 2, 0]
+   103a [4, 3, 0, 0]
+   106a [1, 0, 0, 0]
+   106b [2, 0, 2, 0]
+   114a [0, 0, 0, 0]
+   114b [2, 2, 0, 0]
+   115b [1, 0, 0, 0]
+   119a [5, 0, 1, 0]
+   119b [4, 1, 1, 0]
+   133a [2, 2, 0, 0]
+   134a [3, 0, 0, 0]
+== MADE-UP DATA: 320 runs without link, 320 with slowly drifting signs and no link, 40 with strong link
+none 320 open mean 0.502, p<=.05 in 0.059; held mean 0.504, p<=.05 in 0.053
+none,smooth 320 open mean 0.508, p<=.05 in 0.072; held mean 0.499, p<=.05 in 0.044
+strong 40 open mean 0.873, p<=.05 in 1.000; held mean 0.882, p<=.05 in 0.975
+== o_main
+MAIN                               open n= 64 (30, 18, 16)  95.6% chance 50.2 (sd 9.9) p=0.0002 | held n= 30 (14, 4, 12)  90.5% chance 52.4 (sd 13.9) p=0.0024
+    open 061 DOWN v UP 8 5 97.5%
+    open 061 DOWN v SHALLOW 8 6 100.0%
+    open 061 UP v SHALLOW 5 6 100.0%
+    open 078 DOWN v UP 2 2 100.0%
+    open 078 DOWN v SHALLOW 2 1 100.0%
+    open 078 UP v SHALLOW 2 1 100.0%
+    open 090+091 DOWN v UP 8 6 100.0%
+    open 090+091 DOWN v SHALLOW 8 7 100.0%
+    open 090+091 UP v SHALLOW 6 7 71.4%
+    open 103 DOWN v UP 4 3 91.7%
+    open 106 DOWN v SHALLOW 2 2 100.0%
+    open 133+134 DOWN v UP 5 2 100.0%
+    held 085 DOWN v UP 4 1 100.0%
+    held 085 DOWN v SHALLOW 4 9 100.0%
+    held 085 UP v SHALLOW 1 9 55.6%
+    held 097+100 DOWN v SHALLOW 4 2 100.0%
+    held 119 DOWN v UP 4 1 100.0%
+    held 119 DOWN v SHALLOW 4 1 75.0%
+    held 119 UP v SHALLOW 1 1 100.0%
+    held 114 DOWN v UP 2 2 75.0%
+== o_cov
+cov around raw means               open n= 64 (30, 18, 16)  95.6% chance 50.2 (sd 10.0) p=0.0005 | held n= 30 (14, 4, 12)  90.5% chance 52.6 (sd 13.9) p=0.0035
+== o_keep
+tag choice before dropping other   open n= 64 (29, 18, 17)  94.4% chance 50.1 (sd 9.6) p=0.0005 | held n= 30 (14, 4, 12)  90.5% chance 53.6 (sd 13.8) p=0.0035
+== o_tie
+tie -> drop                        open n= 63 (30, 18, 15)  91.9% chance 50.1 (sd 9.9) p=0.0005 | held n= 30 (14, 4, 12)  91.6% chance 54.0 (sd 13.5) p=0.0035
+tie -> last                        open n= 64 (30, 18, 16)  91.1% chance 49.9 (sd 9.8) p=0.0005 | held n= 30 (14, 4, 12)  90.5% chance 53.8 (sd 13.0) p=0.0035
+== o_A
+A no 5R codas                      open n= 55 (22, 17, 16)  93.4% chance 49.9 (sd 10.3) p=0.0005 | held n= 27 (11, 4, 12)  94.5% chance 54.5 (sd 14.2) p=0.0035
+A other whales only                open n= 58 (27, 16, 15)  84.4% chance 50.1 (sd 9.8) p=0.0005 | held n= 22 (8, 2, 12)  97.9% chance 56.6 (sd 13.8) p=0.0035
+A other whales, no 5R              open n= 50 (20, 15, 15)  85.2% chance 49.7 (sd 10.4) p=0.0005 | held n= 20 (6, 2, 12)  96.9% chance 53.4 (sd 19.4) p=0.0075
+== c_recut
+A recut: no 5R                     open n= 57 (23, 17, 17)  93.2% chance 50.0 (sd 10.0) p=0.0005 | held n= 26 (10, 4, 12)  91.0% chance 54.1 (sd 14.0) p=0.0025
+A recut: other whales              open n= 63 (29, 16, 18)  82.9% chance 50.1 (sd 9.0) p=0.0005 | held n= 24 (8, 2, 14)  98.3% chance 56.3 (sd 15.4) p=0.0030
+no scaling inside encounters       open n= 64 (30, 18, 16)  94.0% chance 50.4 (sd 9.8) p=0.0005 | held n= 30 (14, 4, 12)  93.3% chance 54.0 (sd 13.0) p=0.0010
+== o_C
+C depth only, 0.30 m/s             open n= 63 (26, 14, 23)  93.1% chance 50.3 (sd 10.4) p=0.0005 | held n= 29 (11, 2, 16)  100.0% chance 56.1 (sd 14.3) p=0.0015
+C depth only, 0.15 m/s             open n= 63 (26, 16, 21)  92.7% chance 50.4 (sd 9.9) p=0.0005 | held n= 29 (13, 3, 13)  93.8% chance 53.9 (sd 14.5) p=0.0065
+C depth only, 0.50 m/s             open n= 63 (26, 11, 26)  92.7% chance 50.3 (sd 11.0) p=0.0005 | held n= 29 (11, 2, 16)  100.0% chance 56.0 (sd 14.2) p=0.0015
+== o_B
+B, situations by move
+  061      DOWN 0.970 s (414 codas, 5 exch)  UP 1.155 s (112 codas, 5 exch)  SHALLOW 0.987 s (203 codas, 6 exch)
+  078      DOWN 0.692 s (3 codas, 1 exch)  UP 0.858 s (10 codas, 2 exch)  SHALLOW 0.861 s (15 codas, 1 exch)
+  090+091  DOWN 1.174 s (37 codas, 1 exch)  UP 1.287 s (82 codas, 6 exch)  SHALLOW 1.230 s (131 codas, 6 exch)
+  103      DOWN -  UP 2.212 s (10 codas, 2 exch)  SHALLOW -
+  106      DOWN -  UP -  SHALLOW 0.991 s (15 codas, 1 exch)
+  115      DOWN -  UP -  SHALLOW -
+  133+134  DOWN 0.744 s (28 codas, 3 exch)  UP 1.561 s (10 codas, 2 exch)  SHALLOW -
+  085      DOWN -  UP 1.245 s (24 codas, 1 exch)  SHALLOW 1.145 s (299 codas, 9 exch)
+  097+100  DOWN 0.735 s (24 codas, 3 exch)  UP -  SHALLOW 1.144 s (85 codas, 2 exch)
+  119      DOWN 1.229 s (46 codas, 3 exch)  UP 1.473 s (5 codas, 1 exch)  SHALLOW 1.413 s (12 codas, 1 exch)
+  114      DOWN 0.972 s (5 codas, 1 exch)  UP 1.341 s (33 codas, 2 exch)  SHALLOW -
+   DOWN - UP: exchange means, weighted -0.3237 s, higher in 0 of 6 encounters, two-sided shuffle p=0.000
+   DOWN - SHALLOW: exchange means, weighted -0.1467 s, higher in 0 of 5 encounters, two-sided shuffle p=0.007
+   UP - SHALLOW: exchange means, weighted 0.0860 s, higher in 4 of 5 encounters, two-sided shuffle p=0.010
+B, situations by depth
+  061      DOWN 0.782 s (15 codas, 3 exch)  UP 1.164 s (103 codas, 4 exch)  SHALLOW 0.990 s (212 codas, 7 exch)
+  078      DOWN -  UP -  SHALLOW 1.148 s (125 codas, 4 exch)
+  090+091  DOWN -  UP 1.293 s (66 codas, 4 exch)  SHALLOW 1.221 s (184 codas, 9 exch)
+  103      DOWN -  UP 2.212 s (10 codas, 2 exch)  SHALLOW -
+  106      DOWN -  UP -  SHALLOW 0.991 s (15 codas, 1 exch)
+  115      DOWN -  UP -  SHALLOW -
+  133+134  DOWN 0.744 s (28 codas, 3 exch)  UP 1.561 s (10 codas, 2 exch)  SHALLOW -
+  085      DOWN -  UP -  SHALLOW 1.153 s (323 codas, 10 exch)
+  097+100  DOWN 0.735 s (24 codas, 3 exch)  UP -  SHALLOW 1.144 s (85 codas, 2 exch)
+  119      DOWN -  UP -  SHALLOW 1.267 s (58 codas, 4 exch)
+  114      DOWN 0.972 s (5 codas, 1 exch)  UP 1.341 s (33 codas, 2 exch)  SHALLOW -
+   DOWN - UP: exchange means, weighted -0.4927 s, higher in 0 of 3 encounters, two-sided shuffle p=0.001
+   DOWN - SHALLOW: exchange means, weighted -0.2358 s, higher in 0 of 2 encounters, two-sided shuffle p=0.001
+   UP - SHALLOW: exchange means, weighted 0.0976 s, higher in 2 of 2 encounters, two-sided shuffle p=0.023
+== c_exact
+EXACT held: all 2688 rotations, 6 reach 0.9045, p=0.0022, mean 0.520
+plain 3-way naming, open (0.796875, [[25, 1, 4], [1, 16, 1], [0, 6, 10]]) held (0.6333333333333333, [[10, 2, 2], [0, 3, 1], [0, 6, 6]]) (rows true D U S, columns named)
+median coda duration < 0.5 s: {'DOWN': '28 of 44', 'UP': '0 of 22', 'SHALLOW': '0 of 28'}
+median coda duration < 0.6 s: {'DOWN': '32 of 44', 'UP': '0 of 22', 'SHALLOW': '0 of 28'}
+median coda duration < 0.7 s: {'DOWN': '32 of 44', 'UP': '0 of 22', 'SHALLOW': '0 of 28'}
+DOWN exchanges that are not short: [('061b', 15466, 258), ('061b', 17268, 295), ('090a', 29070, 54), ('100b', 19052, 18), ('103a', 4342, 31), ('103a', 8220, 17), ('103a', 11747, 35), ('103a', 11899, 8), ('114b', 4334, 5), ('119b', 105, 7), ('119b', 1020, 27), ('119b', 1691, 24)]
+DEPTH GLITCH in kept exchange 061b 516 DOWN min 53.0, largest speed 12 m/s
+DEPTH GLITCH in kept exchange 061b 14395 SHALLOW min 1.0, largest speed 14 m/s
+DEPTH GLITCH in kept exchange 061b 15466 DOWN min 17.9, largest speed 20 m/s
+DEPTH GLITCH in kept exchange 085a 20593 SHALLOW min 5.6, largest speed 13 m/s
+DEPTH GLITCH in kept exchange 090a 32988 UP min 9.1, largest speed 32 m/s
+DEPTH GLITCH in kept exchange 100b 96 DOWN min 41.3, largest speed 11 m/s
+DEPTH GLITCH in kept exchange 119b 1020 DOWN min 5.2, largest speed 80 m/s
+== a_perpair
+PAIR open DOWN v UP 97.9% chance 50.3 p=0.0005
+PAIR open DOWN v SHALLOW 100.0% chance 50.2 p=0.0005
+PAIR open UP v SHALLOW 86.1% chance 50.3 p=0.0025
+PAIR held DOWN v UP 90.4% chance 48.1 p=0.0500
+PAIR held DOWN v SHALLOW 95.9% chance 55.5 p=0.0125
+PAIR held UP v SHALLOW 71.4% chance 48.6 p=0.2194
+WEIGHT open 061 35%
+WEIGHT open 078 9%
+WEIGHT open 090+091 40%
+WEIGHT open 103 7%
+WEIGHT open 106 4%
+WEIGHT open 115 0%
+WEIGHT open 133+134 5%
+WEIGHT held 085 50%
+WEIGHT held 097+100 15%
+WEIGHT held 119 24%
+WEIGHT held 114 11%
+== a_signs
+length only 1,2,3,4                open n= 64 (30, 18, 16)  66.5% chance 50.1 (sd 10.0) p=0.0425 | held n= 30 (14, 4, 12)  67.1% chance 54.2 (sd 10.0) p=0.0945
+without 1,2,13                     open n= 64 (30, 18, 16)  90.1% chance 50.2 (sd 10.0) p=0.0005 | held n= 30 (14, 4, 12)  91.0% chance 52.8 (sd 14.0) p=0.0010
+kinds only 9,10,11,13              open n= 64 (30, 18, 16)  90.8% chance 49.9 (sd 9.4) p=0.0005 | held n= 30 (14, 4, 12)  92.7% chance 54.1 (sd 12.3) p=0.0010
+duration only                      open n= 64 (30, 18, 16)  90.1% chance 50.0 (sd 9.5) p=0.0005 | held n= 30 (14, 4, 12)  93.3% chance 54.2 (sd 13.6) p=0.0010
+no kinds, no duration/pace         open n= 64 (30, 18, 16)  69.2% chance 50.1 (sd 9.8) p=0.0245 | held n= 30 (14, 4, 12)  54.2% chance 51.9 (sd 10.1) p=0.4123
+duration and pace out              open n= 64 (30, 18, 16)  94.2% chance 50.3 (sd 9.9) p=0.0005 | held n= 30 (14, 4, 12)  85.4% chance 54.3 (sd 12.7) p=0.0080
+== a_events
+events merged (<10 min)            open n= 54 (24, 17, 13)  95.6% chance 50.4 (sd 10.7) p=0.0005 | held n= 22 (10, 3, 9)  92.7% chance 52.3 (sd 15.6) p=0.0030
+{'061': (8, 5, 5), '078': (1, 1, 1), '090+091': (7, 6, 6), '103': (3, 3, 0), '106': (1, 0, 1), '115': (1, 0, 0), '133+134': (3, 2, 0), '085': (3, 1, 6), '097+100': (3, 0, 2), '119': (3, 1, 1), '114': (1, 1, 0)}
+== a_mixed
+purity <0.6: [('061b', 15466, 'DOWN', 0.58, 258), ('061b', 17268, 'DOWN', 0.58, 295), ('078c', 792, 'UP', 0.5, 8), ('078c', 857, 'SHALLOW', 0.5, 22), ('085a', 2126, 'SHALLOW', 0.59, 54), ('090a', 5119, 'SHALLOW', 0.56, 29), ('090a', 14648, 'SHALLOW', 0.5, 8), ('091a', 7463, 'SHALLOW', 0.5, 6)]
+purity>=0.8 only                   open n= 48 (27, 16, 5)  92.2% chance 50.8 (sd 12.0) p=0.0005 | held n= 23 (14, 3, 6)  93.5% chance 55.9 (sd 12.9) p=0.0040
+span <300 s only                   open n= 62 (28, 18, 16)  94.4% chance 50.3 (sd 9.8) p=0.0005 | held n= 30 (14, 4, 12)  91.0% chance 53.6 (sd 13.4) p=0.0010
+DOWN v UP, median depth 30-300 m   open n= 39 (29, 10, 0)  89.0% chance 50.3 (sd 17.1) p=0.0035 | held n= 14 (12, 2, 0)  75.0% chance 50.1 (sd 28.3) p=0.3303
+== a_drift
+time in record alone               open n= 64 (30, 18, 16)  55.5% chance 49.6 (sd 8.0) p=0.2489 | held n= 30 (14, 4, 12)  56.8% chance 48.2 (sd 9.8) p=0.2064
+signs with straight drift removed  open n= 64 (30, 18, 16)  89.8% chance 50.1 (sd 9.6) p=0.0005 | held n= 30 (14, 4, 12)  88.8% chance 53.7 (sd 14.4) p=0.0120
+NEAR pairs <20 min apart, same tag open 36 of 38
+NEAR pairs <20 min apart, same tag held 17 of 18
+== a_encounters
+LEAVE OUT 061      open 92.8% p=0.002 held 85.4% p=0.010
+LEAVE OUT 078      open 95.5% p=0.002 held 90.5% p=0.004
+LEAVE OUT 090+091  open 94.9% p=0.002 held 87.6% p=0.006
+LEAVE OUT 103      open 95.5% p=0.002 held 90.5% p=0.004
+LEAVE OUT 106      open 95.4% p=0.002 held 87.6% p=0.006
+LEAVE OUT 115      open 95.6% p=0.002 held 90.5% p=0.004
+LEAVE OUT 133+134  open 95.4% p=0.002 held 88.2% p=0.004
+LEAVE OUT 085      held 89.8% p=0.026
+LEAVE OUT 097+100  held 88.8% p=0.004
+LEAVE OUT 119      held 90.4% p=0.022
+LEAVE OUT 114      held 92.4% p=0.008
+only 061 and 090+091 train each other: 93.6%
+== a_units
+wearers {'061b': ('ATWOOD', 'A'), '078c': ('TWEAK', 'F'), '085a': ('FORK', 'U'), '090a': ('PINCHY', 'F'), '091a': ('TBB', 'S'), '097a': ('TBB', 'S'), '100b': ('SOPH', 'J'), '103a': ('UNID', 'ZZZ'), '106b': ('SOURSOP', 'A'), '114b': ('JOCASTA', 'J'), '115b': ('LADYO', 'A'), '119b': ('TBB', 'S'), '133a': ('JOCASTA', 'J'), '134a': ('LAIUS', 'J')}
+UNIT held 085 {'U'} trained on 64 ['DU 100%', 'DS 100%', 'US 56%']
+UNIT held 097+100 {'S', 'J'} trained on 52 ['DS 100%']
+UNIT held 119 {'S'} trained on 59 ['DU 100%', 'DS 75%', 'US 100%']
+UNIT held 114 {'J'} trained on 57 ['DU 75%']
+UNIT held total 90.5%
+UNIT open 061 {'A'} trained on 40 ['DU 98%', 'DS 100%', 'US 100%']
+UNIT open 078 {'F'} trained on 43 ['DU 100%', 'DS 100%', 'US 100%']
+UNIT open 090+091 {'S', 'F'} trained on 38 ['DU 100%', 'DS 100%', 'US 74%']
+UNIT open 103 {'ZZZ'} trained on 57 ['DU 92%']
+UNIT open 106 {'A'} trained on 40 ['DS 100%']
+UNIT open 115 {'A'} trained on 40 []
+UNIT open 133+134 {'J'} trained on 57 ['DU 100%']
+UNIT open total 95.9%
+== a_dups
+same click intervals to 0.1 ms, by tags: {('sw078a', 'sw078c'): 1, ('sw090a', 'sw090b'): 39, ('sw091a', 'sw091b'): 21, ('sw119a', 'sw119b'): 19, ('sw133a', 'sw133b'): 1}
+CLOSE <50 ms 061b 27 of which same duration and clicks 2
+CLOSE <50 ms 078a 4 of which same duration and clicks 0
+CLOSE <50 ms 085a 6 of which same duration and clicks 3
+CLOSE <50 ms 090a 4 of which same duration and clicks 0
+CLOSE <50 ms 090b 3 of which same duration and clicks 0
+CLOSE <50 ms 091a 4 of which same duration and clicks 0
+CLOSE <50 ms 091b 2 of which same duration and clicks 0
+CLOSE <50 ms 100b 6 of which same duration and clicks 0
+CLOSE <50 ms 103a 2 of which same duration and clicks 0
+CLOSE <50 ms 106a 1 of which same duration and clicks 0
+CLOSE <50 ms 106b 5 of which same duration and clicks 0
+CLOSE <50 ms 115b 1 of which same duration and clicks 0
+CLOSE <50 ms 119a 1 of which same duration and clicks 0
+CLOSE <50 ms 119b 1 of which same duration and clicks 0
+CLOSE <50 ms 133a 4 of which same duration and clicks 0
+CLOSE <50 ms 133b 2 of which same duration and clicks 0
+CLOSE <50 ms 134a 1 of which same duration and clicks 0
+double codas removed               open n= 64 (30, 18, 16)  95.6% chance 50.2 (sd 10.0) p=0.0005 | held n= 30 (14, 4, 12)  90.5% chance 52.5 (sd 13.8) p=0.0035
+all codas <50 ms after another removed open n= 64 (30, 18, 16)  95.6% chance 50.2 (sd 10.0) p=0.0005 | held n= 30 (14, 4, 12)  90.5% chance 52.4 (sd 13.9) p=0.0035
+== a_sametag
+other tags Counter({'090b': 15, '119a': 6, '078a': 5, '091b': 4, '100a': 3, '078b': 2, '106a': 1})
+other tags of held days, rule from open: 77.8% n=9
+119a instead of 119b               open n= 64 (30, 18, 16)  95.6% chance 50.2 (sd 10.0) p=0.0005 | held n= 30 (15, 3, 12)  87.1% chance 53.0 (sd 15.2) p=0.0145
+all tags of all days               open n= 91 (41, 28, 22)  94.9% chance 50.4 (sd 8.0) p=0.0005 | held n= 39 (20, 6, 13)  88.5% chance 55.6 (sd 10.5) p=0.0015
+== a_gap
+gap 15 s                           open n= 94 (43, 33, 18)  90.3% chance 49.9 (sd 8.2) p=0.0010 | held n= 37 (17, 4, 16)  87.1% chance 53.7 (sd 11.7) p=0.0020
+gap 60 s                           open n= 56 (25, 16, 15)  93.8% chance 50.1 (sd 10.8) p=0.0010 | held n= 28 (13, 4, 11)  92.9% chance 52.3 (sd 14.7) p=0.0020
+gap 120 s                          open n= 50 (24, 12, 14)  95.2% chance 50.1 (sd 11.2) p=0.0010 | held n= 25 (11, 4, 10)  96.1% chance 53.3 (sd 15.5) p=0.0030
+at least 4 codas                   open n= 60 (28, 17, 15)  95.4% chance 49.4 (sd 10.0) p=0.0010 | held n= 29 (13, 4, 12)  89.8% chance 53.1 (sd 13.7) p=0.0030
+at least 6 codas                   open n= 55 (25, 15, 15)  96.0% chance 50.1 (sd 10.0) p=0.0010 | held n= 26 (11, 3, 12)  90.0% chance 53.4 (sd 13.5) p=0.0070
+at least 10 codas                  open n= 44 (22, 9, 13)  93.6% chance 50.2 (sd 11.9) p=0.0010 | held n= 20 (7, 2, 11)  92.1% chance 54.8 (sd 16.2) p=0.0080
+== b_sub
+sub-situations:
+  deep_descent     open n=27 mean coda duration 0.51 s, share 5R 0.59, share 1+1+3 0.09
+  deep_descent     held n=11 mean coda duration 0.46 s, share 5R 0.52, share 1+1+3 0.17
+  sinking_shallow  open n= 3 mean coda duration 0.99 s, share 5R 0.05, share 1+1+3 0.71
+  sinking_shallow  held n= 3 mean coda duration 1.18 s, share 5R 0.06, share 1+1+3 0.84
+  deep_ascent      open n=11 mean coda duration 1.33 s, share 5R 0.10, share 1+1+3 0.63
+  deep_ascent      held n= 2 mean coda duration 1.38 s, share 5R 0.00, share 1+1+3 0.91
+  rising_shallow   open n= 7 mean coda duration 1.10 s, share 5R 0.06, share 1+1+3 0.68
+  rising_shallow   held n= 2 mean coda duration 1.34 s, share 5R 0.00, share 1+1+3 0.89
+  stay             open n=16 mean coda duration 1.06 s, share 5R 0.02, share 1+1+3 0.55
+  stay             held n=12 mean coda duration 1.17 s, share 5R 0.03, share 1+1+3 0.87
+deep_descent v rest of classes     open n= 61 (27, 18, 16)  94.6% chance 50.5 (sd 9.8) p=0.0005 | held n= 27 (11, 4, 12)  95.2% chance 52.5 (sd 15.2) p=0.0020
+small moves only: sinking, rising, stay open n= 26 (3, 7, 16)  94.9% chance 50.0 (sd 14.9) p=0.0025 | held n= 17 (3, 2, 12)  84.5% chance 50.1 (sd 18.9) p=0.0590
+    open 061 DOWN v UP 2 2 100.0%
+    open 061 DOWN v SHALLOW 2 6 100.0%
+    open 061 UP v SHALLOW 2 6 100.0%
+    open 078 UP v SHALLOW 2 1 100.0%
+    open 090+091 DOWN v UP 1 3 100.0%
+    open 090+091 DOWN v SHALLOW 1 7 85.7%
+    open 090+091 UP v SHALLOW 3 7 85.7%
+    held 085 UP v SHALLOW 1 9 77.8%
+    held 119 DOWN v UP 3 1 100.0%
+    held 119 DOWN v SHALLOW 3 1 66.7%
+    held 119 UP v SHALLOW 1 1 100.0%
+deep only for DOWN and UP          open n= 54 (27, 11, 16)  94.7% chance 49.8 (sd 11.2) p=0.0005 | held n= 25 (11, 2, 12)  100.0% chance 56.4 (sd 13.8) p=0.0030
+small sinking v UP and SHALLOW, full rule open ['061 DU 2x5 90%', '061 DS 2x6 100%', '090+091 DU 1x6 100%', '090+091 DS 1x7 100%']
+small sinking v UP and SHALLOW, full rule held ['119 DU 3x1 100%', '119 DS 3x1 67%']
+061 values D-S, D-U: [(126, 'S', -4.95, -2.39), (516, 'D', 8.24, 8.77), (3875, 'S', -4.48, -3.53), (4336, 'D', 11.85, 11.75), (7117, 'U', -1.07, -2.81), (7969, 'D', 4.89, 1.91), (11094, 'D', 8.54, 8.63), (13767, 'U', -4.92, -5.93), (14395, 'S', -5.42, -4.18), (14732, 'S', -3.72, -2.06), (15466, 'D', -3.04, -3.29), (16269, 'U', -3.18, -5.79), (16701, 'S', -4.64, -4.94), (16966, 'U', -7.55, -8.85), (17183, 'S', -5.29, -3.48), (17268, 'D', -2.6, -0.99), (18828, 'D', 10.15, 11.91), (22144, 'D', 11.08, 10.21), (24962, 'U', -3.9, -4.94)]
+== b_us
+UP v SHALLOW, trained on these only open n= 34 (0, 18, 16)  89.5% chance 49.8 (sd 14.9) p=0.0015 | held n= 16 (0, 4, 12)  92.9% chance 50.8 (sd 27.2) p=0.1074
+    open 061 UP v SHALLOW 5 6 100.0%
+    open 078 UP v SHALLOW 2 1 100.0%
+    open 090+091 UP v SHALLOW 6 7 78.6%
+    held 085 UP v SHALLOW 1 9 88.9%
+    held 119 UP v SHALLOW 1 1 100.0%
+same without 061: open 76.3% p=0.140
+UP v SHALLOW main rule all encounters 83.5%, without 061 75.0%
+depth-only labels, by pair: [('061', 'DU', 6, 4, 100), ('061', 'DS', 6, 7, 100), ('061', 'US', 4, 7, 96), ('078', 'DU', 1, 1, 100), ('078', 'DS', 1, 4, 100), ('078', 'US', 1, 4, 100), ('090+091', 'DU', 7, 4, 100), ('090+091', 'DS', 7, 10, 100), ('090+091', 'US', 4, 10, 65), ('103', 'DU', 4, 3, 67), ('106', 'DS', 2, 2, 100), ('133+134', 'DU', 5, 2, 100), ('085', 'DS', 4, 10, 100), ('097+100', 'DS', 4, 2, 100), ('119', 'DS', 1, 4, 100), ('114', 'DU', 2, 2, 100)]
+movement label -> depth label {('SHALLOW', 'SHALLOW'): 27, ('DOWN', 'DOWN'): 36, ('UP', 'UP'): 15, ('UP', 'SHALLOW'): 4, ('not kept', 'UP'): 1, ('not kept', 'SHALLOW'): 4, ('not kept', 'DOWN'): 1, ('DOWN', 'SHALLOW'): 4}
+== b_B
+B all                        DOWN - UP -0.324 s, rotation two-sided p=0.000
+B all                        DOWN - SHALLOW -0.147 s, rotation two-sided p=0.012
+B all                        UP - SHALLOW +0.086 s, rotation two-sided p=0.071
+B tagged whale               DOWN - UP -0.312 s, rotation two-sided p=0.000
+B tagged whale               DOWN - SHALLOW -0.073 s, rotation two-sided p=0.117
+B tagged whale               UP - SHALLOW +0.117 s, rotation two-sided p=0.038
+B other whales               DOWN - UP -0.169 s, rotation two-sided p=0.002
+B other whales               DOWN - SHALLOW -0.161 s, rotation two-sided p=0.057
+B other whales               UP - SHALLOW +0.083 s, rotation two-sided p=0.060
+B only codas 0.7 s or longer DOWN - UP -0.320 s, rotation two-sided p=0.000
+B only codas 0.7 s or longer DOWN - SHALLOW -0.141 s, rotation two-sided p=0.015
+B only codas 0.7 s or longer UP - SHALLOW +0.087 s, rotation two-sided p=0.060
+DOWN 1+1+3 durations by bin 0,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2,1.3,1.5,2: [  0   0   0   0  14 127  98  60  87  78  64  28   1   0] | other coder [('1+1+3', 556), ('6R', 1)] | <0.7 s: n=14 share of duration in 4 gaps [0.29 0.32 0.21 0.17] others [0.34 0.33 0.18 0.16]
+UP 1+1+3 durations by bin 0,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2,1.3,1.5,2: [ 0  0  0  0  1  4 21  9 16 33 89 93 12  8] | other coder [('1+1+3', 275), ('5R3', 10), ('8R', 1)] | <0.7 s: n=1 share of duration in 4 gaps [0.31 0.28 0.21 0.21] others [0.35 0.33 0.16 0.16]
+SHALLOW 1+1+3 durations by bin 0,.3,.4,.5,.6,.7,.8,.9,1,1.1,1.2,1.3,1.5,2: [  0   0   0   0   6  58  95  72  73 125 210 115   6   0] | other coder [('1+1+3', 759), ('6i', 1)] | <0.7 s: n=6 share of duration in 4 gaps [0.34 0.31 0.18 0.17] others [0.34 0.33 0.17 0.16]
+== b_companion
+119a 119b offset from shared codas 1870.2 s (72 codas), from tag clocks 1870 s
+090a 090b offset from shared codas 1449.7 s (176 codas), from tag clocks -2150 s
+091a 091b offset from shared codas 2000.2 s (59 codas), from tag clocks 2010 s
+100a 100b no shared codas; clock difference 2751
+078a 078c offset from shared codas 2466.8 s (9 codas), from tag clocks 6066 s
+106a 106b no shared codas; clock difference 12898
+own class, companion class: n, mean coda duration
+   ('DOWN', 'DOWN') 25 0.63
+   ('DOWN', 'SHALLOW') 1 0.41
+   ('DOWN', 'UP') 1 1.47
+   ('DOWN', 'other') 2 0.37
+   ('SHALLOW', 'SHALLOW') 12 1.2
+   ('SHALLOW', 'UP') 1 1.0
+   ('UP', 'DOWN') 1 1.47
+   ('UP', 'SHALLOW') 3 1.11
+   ('UP', 'UP') 11 1.26
+== b_nokinds
+no 5R and no 1+1+3 codas           open n= 39 (18, 10, 11)  92.6% chance 49.9 (sd 13.4) p=0.0015 | held n= 16 (9, 1, 6)  87.2% chance 53.6 (sd 22.6) p=0.0845
+no 1+1+3 codas                     open n= 55 (30, 13, 12)  94.9% chance 50.7 (sd 11.5) p=0.0005 | held n= 19 (12, 1, 6)  89.3% chance 51.6 (sd 17.3) p=0.0350
+tagged whale only                  open n= 53 (23, 14, 16)  90.7% chance 49.9 (sd 10.7) p=0.0005 | held n= 25 (12, 4, 9)  94.9% chance 52.9 (sd 15.4) p=0.0020
+INPUT 061b codas 1270 in kept 1263 exchanges any size 23 >=3 19 kept 19 last coda at 94% of time on whale depth on whale -73..1049
+INPUT 078c codas 58 in kept 58 exchanges any size 5 >=3 5 kept 5 last coda at 59% of time on whale depth on whale -1..942
+INPUT 085a codas 427 in kept 427 exchanges any size 14 >=3 14 kept 14 last coda at 66% of time on whale depth on whale -1..853
+INPUT 090a codas 333 in kept 332 exchanges any size 17 >=3 16 kept 16 last coda at 92% of time on whale depth on whale -1..1026
+INPUT 091a codas 119 in kept 114 exchanges any size 8 >=3 5 kept 5 last coda at 48% of time on whale depth on whale -1..969
+INPUT 097a codas 44 in kept 44 exchanges any size 2 >=3 2 kept 2 last coda at 3% of time on whale depth on whale -1..982
+INPUT 100b codas 173 in kept 173 exchanges any size 4 >=3 4 kept 4 last coda at 56% of time on whale depth on whale -1..856
+INPUT 103a codas 134 in kept 131 exchanges any size 9 >=3 7 kept 7 last coda at 99% of time on whale depth on whale -1..894
+INPUT 106b codas 68 in kept 68 exchanges any size 4 >=3 4 kept 4 last coda at 86% of time on whale depth on whale -100..844
+INPUT 114b codas 50 in kept 47 exchanges any size 6 >=3 4 kept 4 last coda at 94% of time on whale depth on whale -3..896
+INPUT 115b codas 45 in kept 45 exchanges any size 1 >=3 1 kept 1 last coda at 8% of time on whale depth on whale -98..695
+INPUT 119b codas 94 in kept 92 exchanges any size 7 >=3 6 kept 6 last coda at 8% of time on whale depth on whale -1..937
+INPUT 133a codas 52 in kept 50 exchanges any size 6 >=3 4 kept 4 last coda at 92% of time on whale depth on whale -0..866
+INPUT 134a codas 42 in kept 25 exchanges any size 3 >=3 3 kept 3 last coda at 4% of time on whale depth on whale -0..732
+== a_timeline (movement timeline slid, 1500 slides)
+1500 open mean 0.500 max 0.895 n 33; held mean 0.563 share>=.905 0.0260 n 16
+(The second agent also listed every exchange with its time and signs. The list is left out here, because the terms of the coda table are unclear. recount.py makes it again.)

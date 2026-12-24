@@ -1,0 +1,3 @@
+12 of 19 rests ended 5 to 10 min after the last coda: 12 of 19
+by listing: block slides freely 8.20 expected, p 0.0331; quiet first and last five minutes kept as they are 12.25, p 0.77 (9 rests certain, 3 impossible)
+every second equal: block slides freely 5.53 expected, p 0.0010; quiet first and last five minutes kept as they are 11.45, p 0.49 (7 rests certain, 3 impossible)

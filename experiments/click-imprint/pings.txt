@@ -1,0 +1,54 @@
+code rows RC positive soc 29 2642 1522 1465 1442
+code rows RC positive soc 30 2113 1200 1197 1181
+sw19_241a SON starts, unique matches 297 292
+sw19_241b SON starts, unique matches 295 291
+zero extra: edge / activity on named / RC on all 30 34 33
+after speed percent ppm middle_error edge activity RC | inside named / agree / clear / clear disputes | clear total
+0 1450 5 20.240 -0.011672 45 35 48 | 24 24 15 1 | 31
+0 1450 10 18.502 -0.021489 45 35 48 | 24 24 15 1 | 30
+0 1450 20 11.638 -0.168911 43 35 47 | 24 23 18 3 | 31
+0 1500 5 21.216 0.003316 45 35 48 | 24 24 17 2 | 33
+0 1500 10 19.404 0.040883 45 35 48 | 24 24 15 1 | 31
+0 1500 20 12.119 -0.139780 43 35 47 | 24 23 19 4 | 32
+0 1500 50 -1.619 0.037867 38 34 41 | 24 20 11 1 | 21
+0 1500 100 -17.188 -0.444059 36 32 38 | 24 21 14 3 | 24
+0 1550 5 22.130 0.017652 45 35 48 | 24 24 17 2 | 32
+0 1550 10 20.248 0.022548 45 35 48 | 24 24 17 2 | 33
+0 1550 20 13.339 -0.109807 43 35 47 | 24 23 20 4 | 33
+1200 1450 5 19.447 -0.044215 45 35 48 | 24 24 16 2 | 32
+1200 1450 10 19.643 -0.010482 45 35 48 | 24 24 15 1 | 30
+1200 1450 20 17.679 -0.021158 45 35 48 | 24 24 15 1 | 30
+1200 1500 5 20.410 -0.028206 45 35 48 | 24 24 17 2 | 33
+1200 1500 10 20.604 0.032922 45 35 48 | 24 24 16 2 | 32
+1200 1500 20 18.628 0.025624 45 35 48 | 24 24 15 1 | 30
+1200 1500 50 -1.607 -0.056795 40 34 43 | 24 22 11 1 | 21
+1200 1500 100 -2.754 0.034647 38 34 41 | 24 20 11 1 | 21
+1200 1550 5 21.321 -0.030999 45 35 48 | 24 24 18 2 | 34
+1200 1550 10 21.504 0.042168 45 35 48 | 24 24 17 2 | 33
+1200 1550 20 19.515 0.042420 45 35 48 | 24 24 16 2 | 32
+early settings passing 9 18
+always clear and agree, within, disputes within 27 15 [28]
+paired / selected [101, 86, 80] [11, 9, 8]
+min error for ±50, nonpositive, 15..25 ppm 0.524983 0.534654 0.525128
+anchor corrections 0.114388 0.317876 0.853096
+anchors 31714 69784 45 48 0.040883
+anchors 31714 40094 45 48 -0.185731
+anchors 40094 69784 44 47 -0.052423
+margin stretch 0.028606 12
+margin stretch 0.070139 5
+alternative {'shift': -30} 42 45 -0.116703
+alternative {'shift': -1} 45 48 0.02533
+alternative {'shift': 1} 45 48 0.003579
+alternative {'shift': 30} 35 37 -0.178798
+alternative {'late': True} 28 31 -1.537931
+alternative {'ignore': True} 43 47 0.635564
+deletions k trials min_edge n45 min_RC n48 max_error n45_with_middle
+deletions 1 267 45.0 267 48.0 267 0.053896658536364106 267
+exception session, indices, lost edge 1 [96 97 98 99] [ 5 12]
+exception session, indices, lost edge 1 [ 97  98  99 100] [ 5 12]
+exception session, indices, lost edge 1 [ 98  99 100 101] [ 5 12]
+deletions 4 19 43.0 16 47.0 16 0.059241655626560585 16
+rotations 8080 694880 middle 78878
+edge pairs 254 triple 21844 with middle 14315
+RC pairs 254 triple 21844 with middle 14315
+both pairs 254 triple 21844 with middle 14315

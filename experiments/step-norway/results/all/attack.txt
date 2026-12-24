@@ -1,0 +1,14 @@
+as scored: 10 tags, 2092 trains, -0.59 (-0.96 to -0.28), below zero on 9, one-sided p 0.0010
+bottom alone, deeper than 70% of the dive: 9 tags, 1518 trains, -0.63 (-1.02 to -0.24), below zero on 6, one-sided p 0.0010
+bottom alone, and pitch under 30 degrees: 9 tags, 1208 trains, -0.72 (-1.07 to -0.31), below zero on 7, one-sided p 0.0010
+the first and the last tenth of the dive left out: 10 tags, 1838 trains, -0.63 (-1.09 to -0.27), below zero on 7, one-sided p 0.0010
+place in the dive, depth and time between taken out as curves: 10 tags, 2092 trains, -0.64 (-1.03 to -0.31), below zero on 9, one-sided p 0.0010
+the same, bottom alone: 9 tags, 1518 trains, -0.56 (-0.88 to -0.23), below zero on 6, one-sided p 0.0030
+no chase right before or after: 8 tags, 1115 trains, -0.35 (-0.67 to -0.03), below zero on 5, one-sided p 0.0390
+gaps under 1.2 s: 10 tags, 2063 trains, -0.58 (-0.94 to -0.27), below zero on 9, one-sided p 0.0010
+below 400 m: 6 tags, 1132 trains, -0.85 (-1.41 to -0.50), below zero on 5, one-sided p 0.0010
+above 400 m: 8 tags, 848 trains, -0.39 (-0.80 to -0.07), below zero on 6, one-sided p 0.0020
+tags of 2016: 2 tags, 534 trains, -0.02 (-0.05 to -0.00), below zero on 2, one-sided p 0.1598
+tags of 2017: 8 tags, 1558 trains, -0.77 (-1.20 to -0.46), below zero on 7, one-sided p 0.0010
+turn + 1 degrees in place of 3: 10 tags, 2092 trains, -0.67 (-1.09 to -0.31), below zero on 9, one-sided p 0.0010
+turn + 10 degrees in place of 3: 10 tags, 2092 trains, -0.46 (-0.72 to -0.21), below zero on 9, one-sided p 0.0010

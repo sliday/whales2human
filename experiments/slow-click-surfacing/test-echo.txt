@@ -1,0 +1,1 @@
+9 cases within 90 s, 2 with echoes in both sounds on 1 date: too few to test

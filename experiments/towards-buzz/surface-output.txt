@@ -1,0 +1,24 @@
+   sw03_253b: 177 buzzes, 0 from above 10 m
+   sw17_186b: 270 buzzes, 0 from above 10 m
+   sw18_140a: 205 buzzes, 0 from above 10 m
+   sw03_253c: 134 buzzes, 0 from above 10 m
+   sw18_140b: 176 buzzes, 0 from above 10 m
+   sw21_215a: 69 buzzes, 0 from above 10 m
+   sw19_241b: 289 buzzes, 0 from above 10 m
+   sw03_253a: 103 buzzes, 0 from above 10 m
+   sw21_215b: 21 buzzes, 0 from above 10 m
+   sw19_241a: 505 buzzes, 0 from above 10 m
+   sw17_186a: 149 buzzes, 0 from above 10 m
+   sw19_241a: 505 buzzes, 0 from above 10 m
+   sw19_241b: 289 buzzes, 0 from above 10 m
+   sw05_199a: 0 buzzes, 0 from above 10 m
+   sw05_199b: 0 buzzes, 0 from above 10 m
+   sw05_199c: 85 buzzes, 0 from above 10 m
+   sw19_255b: 372 buzzes, 7 from above 10 m
+   sw19_255c: 663 buzzes, 360 from above 10 m
+   sw19_259a: 175 buzzes, 0 from above 10 m
+   sw19_259b: 534 buzzes, 48 from above 10 m
+   first plan, buzzes from 0 m                    823 buzzes   +1.24 m (95% -0.86 to +3.23) p 0.1195   minute before -0.67 m, p 0.735, after beyond before p 0.102
+   three other dates, buzzes from 0 m             484 buzzes   -1.69 m (95% -4.08 to +0.62) p 0.9135   minute before +0.55 m, p 0.317, after beyond before p 0.906
+   first plan, buzzes from 100 m                  823 buzzes   +1.24 m (95% -0.86 to +3.23) p 0.1195   minute before -0.67 m, p 0.735, after beyond before p 0.102
+   three other dates, buzzes from 100 m           484 buzzes   -1.69 m (95% -4.08 to +0.62) p 0.9135   minute before +0.54 m, p 0.320, after beyond before p 0.905

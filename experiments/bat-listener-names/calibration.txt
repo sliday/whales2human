@@ -1,0 +1,38 @@
+calls 3256 runs 2472 blocks 979 nights 150
+published size is 0.08 above labels dealt again inside the night (0.526 against 0.447, outside re-test of 7 females)
+size 0.00  loose excess 0.019 +- 0.015   strict share right 0.505
+size 0.03  loose excess 0.032 +- 0.014   strict share right 0.529
+size 0.04  loose excess 0.047 +- 0.015   strict share right 0.549
+size 0.05  loose excess 0.065 +- 0.016   strict share right 0.572
+size 0.06  loose excess 0.091 +- 0.016   strict share right 0.612
+size 0.08  loose excess 0.132 +- 0.014   strict share right 0.675
+size 0.10  loose excess 0.181 +- 0.012   strict share right 0.729
+size 0.20  loose excess 0.412 +- 0.014   strict share right 0.933
+calls 3256 runs 2472 blocks 979 nights 150
+size 0.05 shared 0 in part 1.00: strict yes 57 of 60, mean share 0.580; across callers yes 4 of 60
+size 0.05 shared 0 in part 0.33: strict yes 8 of 60, mean share 0.523; across callers yes 4 of 60
+size 0.05 shared 1 in part 1.00: strict yes 56 of 60, mean share 0.582; across callers yes 60 of 60
+size 0.06 shared 0 in part 1.00: strict yes 59 of 60, mean share 0.611; across callers yes 3 of 60
+size 0.06 shared 0 in part 0.33: strict yes 21 of 60, mean share 0.538; across callers yes 3 of 60
+size 0.06 shared 1 in part 1.00: strict yes 58 of 60, mean share 0.611; across callers yes 60 of 60
+calls 3256 runs 2472 blocks 979 nights 150
+night  world: published-style test says yes 36 of 40, strict 0 of 40, blocks with two partners 558
+bout   world: published-style test says yes 19 of 40, strict 1 of 40, blocks with two partners 882
+hour   world: published-style test says yes 37 of 40, strict 0 of 40, blocks with two partners 567
+place  world: published-style test says yes 39 of 40, strict 0 of 40, blocks with two partners 561
+partners dealt again in the block: strict yes 0 of 200, first condition alone 10
+calls 3256 runs 2472 blocks 979 nights 150
+situations other than the sleeping cluster: calls 396 blocks 152
+size 0.00 sign the same in all: strict yes 0 of 60; carried to other situations yes 3 of 60, mean share 0.497
+size 0.05 sign the same in all: strict yes 55 of 60; carried to other situations yes 23 of 60, mean share 0.566
+size 0.06 sign the same in all: strict yes 59 of 60; carried to other situations yes 37 of 60, mean share 0.594
+size 0.08 sign the same in all: strict yes 60 of 60; carried to other situations yes 52 of 60, mean share 0.638
+size 0.10 sign the same in all: strict yes 60 of 60; carried to other situations yes 59 of 60, mean share 0.704
+size 0.06 sign bound to the situation: strict yes 58 of 60; carried to other situations yes 3 of 60, mean share 0.489
+size 0.10 sign bound to the situation: strict yes 60 of 60; carried to other situations yes 1 of 60, mean share 0.506
+calls 3256 runs 2472 blocks 979 nights 150
+the listener's voice in 0% of the calls: strict yes 0 of 40, voice check yes 1 of 40
+the listener's voice in 5% of the calls: strict yes 0 of 40, voice check yes 10 of 40
+the listener's voice in 10% of the calls: strict yes 1 of 40, voice check yes 23 of 40
+the listener's voice in 20% of the calls: strict yes 6 of 40, voice check yes 39 of 40
+the listener's voice in 30% of the calls: strict yes 24 of 40, voice check yes 40 of 40

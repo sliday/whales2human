@@ -1,0 +1,6 @@
+tide-development.csv: 958 whales, 61 station-days, 427905 pairs more than a day apart
+  M2 -0.0065. Counted as 0.0000, it excludes a tide from 0.03 up
+heading-windows.csv: 627 whales, 44 station-days, 177569 pairs more than a day apart
+  M2 -0.0121. Counted as 0.0000, it excludes a tide from 0.04 up
+season-windows.csv: 521 whales, 40 station-days, 52191 pairs more than a day apart
+  M2 +0.0166. Counted as 0.0166, it excludes a tide from 0.12 up

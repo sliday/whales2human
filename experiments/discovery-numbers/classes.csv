@@ -1,0 +1,225 @@
+page,line,number,class,note
+closing,7,110,setting,example call
+closing,11,230,setting,limit
+closing,26,154/162,derived,"Dominica, May and birth added"
+closing,26,223,derived,"Dominica, May and birth added"
+closing,32,74/79,quoted,overlap-audit.md; recounted: same
+closing,32,149/157,derived,154/162 without five hits
+closing,33,69/73,quoted,overlap-audit.md; recounted: same
+closing,34,38.83,quoted,overlap-audit.md; recounted: same
+closing,42,137/144,quoted,from-words/README.md; recounted: same
+closing,42,117.17,quoted,from-words/README.md; recounted: same
+closing,43,208/218,quoted,from-words/README.md; recounted: same
+closing,43,197.5,quoted,from-words/README.md; recounted: same
+closing,58,8/11,quoted,clan-shared-ending.md
+closing,58,64/66,quoted,clan-shared-ending.md
+closing,58,17/18,printed,"both parts in one line, read by hand"
+closing,64,26 of 30,quoted,closing-voice.md
+closing,64,0.10,quoted,closing-voice.md
+closing,66,0.050,quoted,w01-count-clock.md
+closing,66,0.026,quoted,w01-count-clock.md
+closing,68,0.143,quoted,w01-previous-template.md
+closing,70,19.33,quoted,moved-boundary.md
+closing,70,600,quoted,moved-boundary.md
+closing,72,9/9,printed,"both parts in one line, read by hand"
+closing,72,5/9,printed,"both parts in one line, read by hand"
+closing,74,105/105,quoted,"closing-ceiling.md, whose program prints it"
+closing,74,18/24,quoted,"closing-ceiling.md, whose program prints it"
+closing,74,109/112,quoted,"closing-ceiling.md, whose program prints it"
+closing,74,14/17,printed,"both parts in one line, read by hand"
+closing,74,89.83,quoted,"closing-ceiling.md, whose program prints it"
+closing,74,15.33,quoted,"closing-ceiling.md, whose program prints it"
+closing,74,95.83,quoted,"closing-ceiling.md, whose program prints it"
+closing,74,9.33,quoted,"closing-ceiling.md, whose program prints it"
+closing,76,11.29,quoted,pivot-stress.md
+closing,76,15.53,quoted,pivot-stress.md
+closing-ceiling,107,0/25,derived,three rows added
+closing-ceiling,138,184,setting,seed
+closing-clan-ceiling,20,84/84,printed,"both parts in one line, read by hand"
+closing-clan-ceiling,20,13/17,quoted,pull request 46; clan_timing.py prints it
+closing-clan-ceiling,21,17/18,quoted,pull request 46; clan_timing.py prints it
+closing-clan-ceiling,23,85%,derived,15.17 of 17.83
+closing-gap-order,21,29 of 30,printed,"both parts in one line, read by hand"
+closing-retagged,7,100,setting,limit
+closing-retagged,13,34.97,derived,printed as a share
+closing-retagged,26,34 of 51,derived,two printed counts
+closing-retagged,32,109/70,printed,"both parts in one line, read by hand"
+closing-retagged,32,110,quoted,retagged-closing-plan.md; recounted: same
+closing-retagged,55,70/70,printed,"both parts in one line, read by hand"
+ending-2005-2012,25,68/71,no route,same
+ending-2005-2012,25,15/16,no route,same
+ending-2005-2012,25,105/105,quoted,"closing-ceiling.md, closing-clan-ceiling.md"
+ending-2005-2012,25,18/24,quoted,"closing-ceiling.md, closing-clan-ceiling.md"
+ending-2005-2012,25,89.83,quoted,"closing-ceiling.md, closing-clan-ceiling.md"
+ending-2005-2012,25,15.33,quoted,"closing-ceiling.md, closing-clan-ceiling.md"
+ending-2005-2012,25,15.17,quoted,"closing-ceiling.md, closing-clan-ceiling.md"
+ending-2005-2012,25,2.67,quoted,"closing-ceiling.md, closing-clan-ceiling.md"
+ending-2005-2012,27,"3,789",derived,"8,719 less 4,930"
+ending-2005-2012,29,"2,289",no route,same
+ending-2005-2012,29,"9,566",no route,same
+ending-2005-2012,33,"3,831",no route,same
+ending-2005-2012,34,"2,843 of 2,872",no route,"same (gaps within 0.1 ms; 2,842 without tolerance)"
+ending-2005-2012,34,99%,derived,"2,843 of 2,872"
+ending-2005-2012,34,414,no route,same
+ending-2005-2012,55,11/11,printed,"both parts in one line, read by hand"
+smooth-cut,22,100,setting,limit
+smooth-cut,43,11.95666,derived,printed share times calls
+smooth-cut,43,3.22224,derived,printed share times calls
+smooth-cut,52,29/30,derived,total less one date
+smooth-cut,52,4.64266,derived,total less one date
+smooth-cut,52,477,no route,same: line of the call in S01
+smooth-cut,53,3056,no route,same: line of the call in S01
+smooth-cut,66,110,setting,example call
+smooth-cut,72,67/70,derived,printed share times calls
+smooth-cut,72,15/16,printed,"both parts in one line, read by hand"
+smooth-cut,104,5.40755,derived,printed as 129911/24024 and 4991999/360360
+smooth-cut,104,13.85281,derived,printed as 129911/24024 and 4991999/360360
+smooth-cut,123,15 of 27,derived,two printed counts
+smooth-cut,134,117,derived,"70, 16 and 31 added"
+smooth-cut,146,70 / 70,printed,"both parts in one line, read by hand"
+smooth-cut,146,16 / 16,printed,"both parts in one line, read by hand"
+smooth-cut,146,31 / 31,printed,"both parts in one line, read by hand"
+smooth-cut,147,69 / 69,printed,"both parts in one line, read by hand"
+smooth-cut,148,68 / 69,printed,"both parts in one line, read by hand"
+smooth-cut,148,15 / 14,printed,"both parts in one line, read by hand"
+smooth-cut,148,31 / 30,printed,"both parts in one line, read by hand"
+smooth-cut,149,68 / 64,printed,"both parts in one line, read by hand"
+smooth-cut,149,14 / 14,printed,"both parts in one line, read by hand"
+smooth-cut,149,31 / 27,printed,"both parts in one line, read by hand"
+smooth-cut,150,22 / 15,printed,"both parts in one line, read by hand"
+smooth-cut,150,5 / 2,printed,"both parts in one line, read by hand"
+smooth-cut,150,25 / 18,printed,"both parts in one line, read by hand"
+smooth-cut,152,3219,no route,same: line of the call in S01
+paired-starts,21,95.25,no route,same
+paired-starts,23,20.24,quoted,inside-opening.md; recounted: same
+paired-starts,25,6.39,quoted,inside-opening.md; recounted: same
+paired-starts,37,1.5,setting,limit
+paired-starts,39,360,setting,limit
+paired-starts,39,600,setting,limit
+paired-starts,40,1.4,setting,limit
+paired-starts,40,200,setting,limit
+paired-starts,71,0 / 14,printed,"both parts in one line, read by hand"
+paired-starts,76,"19/19,",printed,"both parts in one line, read by hand"
+paired-starts,85,17/17,printed,"both parts in one line, read by hand"
+paired-starts,110,24 of 172,printed,"both parts in one line, read by hand"
+paired-starts,111,19/19,printed,"both parts in one line, read by hand"
+paired-starts,130,17/162,printed,"both parts in one line, read by hand"
+paired-starts,130,12/350,printed,"both parts in one line, read by hand"
+paired-starts,130,6/7,printed,"both parts in one line, read by hand"
+paired-starts,131,6/88,printed,"both parts in one line, read by hand"
+paired-starts,131,2/159,printed,"both parts in one line, read by hand"
+paired-starts,131,5/6,printed,"both parts in one line, read by hand"
+paired-starts,132,2/36,printed,"both parts in one line, read by hand"
+paired-starts,132,4/6,printed,"both parts in one line, read by hand"
+paired-starts,136,1/8,printed,"both parts in one line, read by hand"
+paired-starts,136,1/20,printed,"both parts in one line, read by hand"
+paired-starts,136,1/3,printed,"both parts in one line, read by hand"
+paired-starts,146,3022/3023,printed,"both parts in one line, read by hand"
+paired-starts,147,3810/3811,printed,"both parts in one line, read by hand"
+paired-starts,151,3020/3021,printed,"both parts in one line, read by hand"
+paired-starts,170,2.95,derived,2.9583 printed; two of the three values are 2.95 or less
+paired-starts,170,7.57,no route,same
+paired-starts,173,32 of 74,quoted,"guide, May 2018 sound; not run"
+paired-starts,173,70 %,setting,limit
+paired-starts,173,"14,937",quoted,"guide, May 2018 sound; not run"
+paired-starts,179,46/48,derived,printed as 0.9583
+paired-starts,180,2 of 126,printed,"both parts in one line, read by hand"
+paired-starts,191,13/13,printed,"both parts in one line, read by hand"
+fourth-click,3,440,setting,example call
+fourth-click,3,400,setting,example call
+fourth-click,3,420,setting,example call
+fourth-click,3,150,setting,example call
+fourth-click,7,220,setting,limit
+fourth-click,7,160,setting,limit
+fourth-click,18,3 / 10,printed,"both parts in one line, read by hand"
+fourth-click,18,8 / 253,quoted,fourth-click-idcall.md
+fourth-click,18,3 / 9,printed,"both parts in one line, read by hand"
+fourth-click,20,1.15,setting,limit
+fourth-click,24,38/78,derived,total less the birth row
+fourth-click,24,0.354,quoted,guide
+fourth-click,33,48/104,derived,rows added
+fourth-click,35,160.0,quoted,claims-multiplicity/README.md
+fourth-click,37,1301,setting,number of a clip
+fourth-click,41,10 of 15,printed,"both parts in one line, read by hand"
+fourth-click,41,2 of 20,printed,"both parts in one line, read by hand"
+fourth-click,41,1/13,printed,"both parts in one line, read by hand"
+fourth-click,41,1/7,printed,"both parts in one line, read by hand"
+fourth-click,41,130,setting,limit
+fourth-click,45,7/19,printed,"both parts in one line, read by hand"
+fourth-click,47,6 of 12,printed,"both parts in one line, read by hand"
+fourth-click,47,6/21,quoted,fourth-click-tail-transfer.md
+fourth-click-birth-robust,29,220,setting,limit
+fourth-click-birth-robust,30,1/3,printed,"both parts in one line, read by hand"
+fourth-click-birth-robust,31,1.15,setting,limit
+fourth-click-fifth,7,7 of 11,printed,"both parts in one line, read by hand"
+fourth-click-fifth,7,1 of 13,printed,"both parts in one line, read by hand"
+fourth-click-fifth,13,3 of 15,setting,limit
+fourth-click-fifth,13,220,setting,limit
+fourth-click-fifth,13,160,setting,limit
+fourth-click-fifth,30,7 / 11,printed,"both parts in one line, read by hand"
+fourth-click-fifth,30,1 / 13,printed,"both parts in one line, read by hand"
+fourth-click-fifth,30,10 / 110,printed,"both parts in one line, read by hand"
+fourth-click-fifth,30,1 / 602,printed,"both parts in one line, read by hand"
+fourth-click-fifth,31,3 / 44,printed,"both parts in one line, read by hand"
+fourth-click-fifth,31,3 / 223,printed,"both parts in one line, read by hand"
+fourth-click-fifth,35,7/11,printed,"both parts in one line, read by hand"
+fourth-click-fifth,35,1/13,printed,"both parts in one line, read by hand"
+fourth-click-fifth,47,5 of 23,printed,"both parts in one line, read by hand"
+fourth-click-idcall,7,1.15,setting,limit
+fourth-click-idcall,7,220,setting,limit
+fourth-click-idcall,59,10/10,printed,"both parts in one line, read by hand"
+fourth-click-idcall,69,4/10,printed,"both parts in one line, read by hand"
+fourth-click-idcall,85,1/1,printed,"both parts in one line, read by hand"
+fourth-click-new-encounters,7,220,setting,limit
+fourth-click-new-encounters,35,0 / 3,printed,"both parts in one line, read by hand"
+fourth-click-new-encounters,35,1 / 148,no route,same
+fourth-click-new-encounters,57,16 / 71,no route,same
+fourth-click-new-encounters,60,"2,038 / 7,386",no route,same
+fourth-click-new-encounters,68,813,quoted,the paper
+fourth-click-new-encounters,91,1.15,setting,limit
+fourth-click-new-encounters,95,1 of 41,printed,"both parts in one line, read by hand"
+fourth-click-new-encounters,95,672,no route,same
+fourth-click-new-encounters,99,163,quoted,the paper
+fourth-click-new-encounters,116,2.1,setting,limit
+fourth-click-new-encounters,118,14/3,printed,"both parts in one line, read by hand"
+fourth-click-new-encounters,122,"5,291",not checked,"needs S28M, OSF did not serve it on 23 December 2026"
+fourth-click-new-encounters,122,"2,752",not checked,"needs S28M, OSF did not serve it on 23 December 2026"
+fourth-click-new-encounters,122,"2,539",not checked,"needs S28M, OSF did not serve it on 23 December 2026"
+fourth-click-new-encounters,127,108,not checked,"needs S28M, OSF did not serve it on 23 December 2026"
+fourth-click-new-encounters,129,1 / 0,printed,"both parts in one line, read by hand"
+fourth-click-new-encounters,151,160,setting,limit
+fourth-click-new-encounters,175,5/19,printed,"both parts in one line, read by hand"
+fourth-click-new-encounters,189,5.5,setting,name of the model
+fourth-click-tail-opening,5,160,setting,limit
+fourth-click-tail-opening,7,5/19,quoted,fourth-click.md
+fourth-click-tail-opening,23,27 of 29,derived,two printed rows added
+fourth-click-tail-opening,23,2 of 18,printed,"both parts in one line, read by hand"
+fourth-click-tail-opening,34,.204,no route,"DIFFERENT, own page: .201 and .207 in two runs, .325 for the other, fixed in pull request 2157"
+fourth-click-tail-opening,34,.333,no route,"DIFFERENT, own page: .201 and .207 in two runs, .325 for the other, fixed in pull request 2157"
+fourth-click-tail-transfer,41,24%,printed,"DIFFERENT, own page: the program prints .247; 24% matched another number by chance"
+fourth-click-tail-transfer,43,"20,000",setting,number of draws
+fourth-click-tails,9,7 of 9,quoted,remote-sevens.md
+fourth-click-tails,24,"1,000",setting,number of draws
+fourth-click-tails,41,18 of 30,printed,"both parts in one line, read by hand"
+galapagos-clan-mixture,68,0.259,no route,same
+galapagos-clan-mixture,68,0.178,no route,same
+galapagos-clan-mixture,91,98%,quoted,clan-mixture-gate.md; recounted: same
+galapagos-clan-mixture,122,0.081,quoted,clan-mixture-gate.md: another bootstrap than the 0.083 of line 61
+s03-misfit-diagnosis,28,300,setting,draws and seed
+s03-misfit-diagnosis,28,229,setting,draws and seed
+watkins-pace,9,"2,199",derived,printed counts of seven dates added
+watkins-pace,28,66.67,quoted,"balearic-pace.md, whose program prints it"
+watkins-pace,28,60.94,quoted,"balearic-pace.md, whose program prints it"
+watkins-pace,28,60.92,quoted,"balearic-pace.md, whose program prints it"
+balearic-pace,9,7.8%,derived,"136 of 1,749"
+balearic-pace,9,95.7%,derived,printed counts of Watkins
+balearic-pace,9,135,no route,same
+balearic-pace,21,78 of 136,derived,two printed counts
+balearic-pace,23,66.71,no route,same
+balearic-pace,23,61.08,no route,same
+balearic-pace,23,61.09,no route,same
+balearic-pace,23,94.10,no route,same
+balearic-pace,23,81.09,no route,same
+balearic-pace,23,13.02,no route,same
+balearic-pace,23,47.79,no route,same within the draws: -47.81 and +21.56
+balearic-pace,23,21.50,no route,same within the draws: -47.81 and +21.56

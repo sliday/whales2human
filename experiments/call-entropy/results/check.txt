@@ -1,0 +1,9 @@
+FP: 1536 calls, information between neighbours 1.568 bits, shuffled 1.452, z 5.5
+PALI: 1446 calls, information between neighbours 1.230 bits, shuffled 1.191, z 2.0
+PO: 1553 calls, information between neighbours 0.856 bits, shuffled 0.812, z 2.4
+REG: 5308 calls, information between neighbours 1.030 bits, shuffled 0.978, z 6.2
+RI: 1369 calls, information between neighbours 1.696 bits, shuffled 1.627, z 3.7
+SH: 3792 calls, information between neighbours 1.444 bits, shuffled 1.308, z 10.1
+SI: 937 calls, information between neighbours 1.769 bits, shuffled 1.647, z 4.5
+seven clans: +0.083 bits beyond repeats, z 10.5, reached by 0 of 60 shuffles
+forward against backward: 2102, by chance 2151, p 0.8940

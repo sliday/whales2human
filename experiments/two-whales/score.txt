@@ -1,0 +1,69 @@
+rows 8719, clan EC2 949
+left after the program's removal rule {'5727': 216, '5722': 300} printed in the paper: 258 each
+removed by hand {'0': 5705, '5151': 342, '5560': 285, '5586': 371}
+rows equal to the paper's own table in name, duration and intervals: 8719 of 8719
+
+PRIMARY: whole dates left out
+  5722 2005-02-11    3 1.000
+  5722 2005-02-15    6 1.000
+  5722 2005-02-27    7 1.000
+  5722 2005-03-06    8 1.000
+  5722 2005-03-09   20 1.000
+  5722 2008-02-23   15 0.933
+  5722 2008-03-23   12 0.917
+  5722 2009-02-18   16 1.000
+  5722 2010-01-23   15 1.000
+  5722 2010-02-02   37 1.000
+  5722 2010-02-11   18 1.000
+  5722 2010-02-12  114 0.895
+  5722 2010-03-04   29 0.966
+  5727 2005-01-23   20 1.000
+  5727 2005-01-26    9 1.000
+  5727 2005-02-03    2 1.000  not scored
+  5727 2005-02-07    3 1.000
+  5727 2005-02-18    1 1.000  not scored
+  5727 2005-03-06    4 1.000
+  5727 2008-02-23    4 1.000
+  5727 2008-03-23   16 1.000
+  5727 2010-02-12   82 0.988
+  5727 2010-03-04   75 0.867
+  5722: 285 of 300 codas right
+  5727: 205 of 216 codas right
+  S 0.9798  p 0.00002 over 41184 arrangements (their mean S 0.485)
+  S 0.9798  p_year 0.00025 over 4032 arrangements (their mean S 0.500)
+
+One date dropped altogether
+  without 2005-01-23: S 0.9785  p 0.00006  p_year 0.00045
+  without 2005-01-26: S 0.9785  p 0.00006  p_year 0.00045
+  without 2005-02-03: S 0.9798  p 0.00006  p_year 0.00045
+  without 2005-02-07: S 0.9785  p 0.00006  p_year 0.00045
+  without 2005-02-11: S 0.9788  p 0.00004  p_year 0.00056
+  without 2005-02-15: S 0.9788  p 0.00004  p_year 0.00056
+  without 2005-02-18: S 0.9798  p 0.00006  p_year 0.00045
+  without 2005-02-27: S 0.9788  p 0.00004  p_year 0.00056
+  without 2005-03-06: S 0.9775  p 0.00005  p_year 0.00050
+  without 2005-03-09: S 0.9788  p 0.00004  p_year 0.00056
+  without 2008-02-23: S 0.9794  p 0.00005  p_year 0.00050
+  without 2008-03-23: S 0.9810  p 0.00005  p_year 0.00050
+  without 2009-02-18: S 0.9788  p 0.00004  p_year 0.00025
+  without 2010-01-23: S 0.9788  p 0.00004  p_year 0.00025
+  without 2010-02-02: S 0.9797  p 0.00004  p_year 0.00025
+  without 2010-02-11: S 0.9788  p 0.00004  p_year 0.00025
+  without 2010-02-12: S 0.9842  p 0.00005  p_year 0.00050
+  without 2010-03-04: S 0.9721  p 0.00005  p_year 0.00050
+  lowest (np.float64(0.9720934704647798), '2010-03-04') highest (np.float64(0.9841933497536945), '2010-02-12')
+
+CHECK 1, number of clicks alone: S_count 0.9296, share of codas right 0.8944
+
+CHECK 2, neighbours of the same coda type only
+  5722: 1 codas, 0 blocks, {'6-NOISE': 1}
+  5727: 2 codas, 0 blocks, {'6-NOISE': 2}
+  ABSTAIN: too few codas or blocks
+
+CHECK 3, pairs with the whale removed by hand
+  5722 and 5727: 516 codas, 18 dates, S 0.9798  p 0.0000243 (41184)  p_year 0.0002480 (4032)
+  5560 and 5722: 585 codas, 23 dates, S 0.9710  p 0.0000020 (1478048)  p_year 0.0000225 (44352)
+  5560 and 5727: 501 codas, 19 dates, S 0.7147  p 0.0025287 (64064)  p_year 0.0036458 (3840)
+
+CHECK 4, size of the leak (share of codas right)
+  random split 0.9714, whole dates left out 0.9496

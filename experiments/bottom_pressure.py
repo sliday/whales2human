@@ -27,7 +27,7 @@ class Peak:
     stronger: int = 0
 
 
-def peaks(path, digest, start, audit=False):
+def peaks(path, digest, start, audit=False, *, first=0):
     with path.open("rb") as stream:
         if hashlib.file_digest(stream, "sha256").hexdigest() != digest:
             raise ValueError(f"Check release of {path.name}")
@@ -40,7 +40,7 @@ def peaks(path, digest, start, audit=False):
             raise ValueError(path.name)
         f.seek(start*f.samplerate)
         for j, x in enumerate(f.blocks(blocksize=f.samplerate, dtype="float32")):
-            z, state = signal.sosfilt(sos, x[:, :3].T, zi=state)
+            z, state = signal.sosfilt(sos, x[:, first:first+3].T, zi=state)
             y[:, j*RATE:(j+1)*RATE] = z[:, ::4]
     channels = []
     step = RATE//10

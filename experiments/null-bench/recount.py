@@ -1,18 +1,32 @@
-"""Second program for four cells of measure.py. It shares no code with it:
+"""Second program for five cells of measure.py. It shares no code with it:
 own reading of S01, plain loops with np.roll, other seeds, 199 chance sets.
-Set D as for measure.py. No arguments. Same author as the first program."""
+Set D as for measure.py. Same author as the first program.
+It reads only the S01 file with the SHA-256 below, prints that sum and stops on any other.
+
+An exchange keeps its two voices with the most codas. Equal counts need a rule, and it moves the result:
+"name" keeps the labels that sort last as text, "later" the voices whose first coda came later, which is
+what measure.py does. Both are printed. --table prints a SHA-256 of the exchanges built and stops:
+    for h in 0 1 2 random; do PYTHONHASHSEED=$h python3 experiments/null-bench/recount.py --table; done"""
 import csv
+import hashlib
 import os
+import sys
 from itertools import groupby
 
 import numpy as np
 
 STUDIES, SETS = 600, 199
 FILE = os.path.join(os.environ.get("D", "."), "S01/sperm-whale-dialogues.csv")
+SHA256 = "1856c8bf915cc5ae6f928aaa2036cbbc6ad8840bb6e4f6a96aaeb96953215da2"  # written here, not read from inputs.sha256
 
 
-def load():
-    table = [r for r in csv.DictReader(open(FILE, encoding="utf-8-sig"))
+def load(tie):
+    with open(FILE, "rb") as f:
+        raw = f.read()
+    found = hashlib.sha256(raw).hexdigest()
+    if found != SHA256:
+        raise SystemExit(f"{FILE} has SHA-256 {found}, expected {SHA256}: nothing counted")
+    table = [r for r in csv.DictReader(raw.decode("utf-8-sig").splitlines())
              if float(r["ICI1"] or 0) > 0]
     table.sort(key=lambda r: (r["REC"], float(r["TsTo"])))
     kept, heard = [], {}
@@ -28,8 +42,9 @@ def load():
             part.append((t, r["Whale"], tuple(v for v in icis if v > 0)))
             last = t
         for part in chunks + [part]:
-            names = sorted({w for _, w, _ in part},
-                           key=lambda w: sum(p[1] == w for p in part))[-2:]
+            rank = {"name": lambda w: w, "later": lambda w: min(p[0] for p in part if p[1] == w)}[tie]
+            names = sorted({w for _, w, _ in part},  # a set has no fixed order, so ties need the rule
+                           key=lambda w: (sum(p[1] == w for p in part), rank(w)))[-2:]
             voices = [[p for p in part if p[1] == w] for w in names]
             if len(voices) < 2 or min(map(len, voices)) < 5:
                 continue
@@ -73,8 +88,12 @@ def straight(z):
     return z - np.polyval(np.polyfit(t, z, 1), t)
 
 
-def main():
-    kept = load()
+def digest(kept):
+    return hashlib.sha256(b"".join(np.asarray(a).tobytes() for _, slots, pace in kept for a in slots + pace)).hexdigest()
+
+
+def main(tie):
+    kept = load(tie)
     print(f"{len(kept)} exchanges, {len({k[0] for k in kept})} dates; "
           f"{STUDIES} studies, {SETS} chance sets; alarms at .05, per cent")
     rng = np.random.default_rng(77)
@@ -111,4 +130,11 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    load("name")  # stops here on another file
+    print(f"S01/sperm-whale-dialogues.csv verified, SHA-256 {SHA256}")
+    if "--table" in sys.argv:
+        print("exchanges built:", *(f"{tie} {digest(load(tie))[:16]}" for tie in ("name", "later")))
+        raise SystemExit
+    for tie, text in (("name", "by label as text"), ("later", "the voice that began later, as in measure.py")):
+        print(f"equal counts of codas: {text}")
+        main(tie)

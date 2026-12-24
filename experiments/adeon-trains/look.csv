@@ -1,0 +1,61 @@
+picture,kind,file,level_db,source,one,confidence,note
+1,no,AMAR705.20200322T045958Z,,sperm,mixed,2,regular at first then irregular short intervals
+2,untested,AMAR384.20181129T040618Z,,unsure,mixed,2,weak sparse clicks with no steady interval
+3,untested,AMAR384.20191102T162618Z,,sperm,one,2,0.5 s train with constant 0.08 s echo
+4,no,AMAR679.20200503T093359Z,,sperm,one,2,steady slow interval plus constant 0.1 s echo
+5,no,AMAR384.20191031T070618Z,,sperm,one,3,smooth intervals and smooth level swings
+6,untested,AMAR384.20181126T070618Z,,sperm,one,1,few weak clicks but short regular runs near 0.8 s
+7,untested,AMAR384.20181126T092618Z,,sperm,mixed,2,0.55 s rhythm broken by many extra clicks
+8,laid,AMAR705.20200322T021956Z,22,sperm,one,3,steady 0.7 to 0.9 s for minutes
+9,untested,AMAR384.20190706T004618Z,,sperm,mixed,1,weak clicks with short regular runs and scatter
+10,no,AMAR384.20191004T002618Z,,sperm,one,2,smooth intervals; extra clicks at the end
+11,untested,AMAR509.20190616T090141Z,,unsure,mixed,1,fast 0.1 to 0.2 s runs in jumps
+12,no,AMAR384.20191003T134618Z,,sperm,one,3,slow interval change and smooth level
+13,mixed,AMAR384.20190629T054618Z,,sperm,mixed,3,scattered intervals with many short ones
+14,no,AMAR384.20191031T074618Z,,sperm,one,2,0.45 to 0.6 s base with misses
+15,laid,AMAR384.20181126T080618Z,18,sperm,one,2,mostly smooth 0.5 to 0.8 s
+16,laid,AMAR384.20190227T222618Z,15,sperm,mixed,1,second half regular; first half two interleaved
+17,laid,AMAR384.20191031T094618Z,22,sperm,one,3,smooth intervals and level; strong clicks
+18,laid,AMAR705.20200607T005958Z,22,sperm,one,3,steady 0.8 s with few extras
+19,random,AMAR384.20190617T002618Z,,sperm,mixed,3,random intervals and varied waveforms
+20,random,AMAR384.20191102T172618Z,,sperm,mixed,3,no regular interval
+21,laid,AMAR384.20191101T184618Z,15,sperm,one,2,smooth runs with misses
+22,untested,AMAR384.20181126T082618Z,,sperm,one,2,short but smooth 0.5 s train
+23,no,AMAR384.20190629T094618Z,,sperm,one,3,steady 0.55 s throughout
+24,untested,AMAR705.20200607T031956Z,,sperm,one,2,1 to 1.5 s train with constant echo
+25,laid,AMAR705.20200812T015958Z,18,sperm,one,3,very steady 1 s speeding up at end
+26,laid,AMAR384.20191030T020618Z,15,sperm,one,2,0.5 s base with multiples from misses
+27,laid,AMAR384.20191102T150618Z,18,sperm,one,3,steady 0.5 s with doubled intervals
+28,no,AMAR705.20200606T225956Z,,sperm,one,3,steady 1 s with slowly drifting echo
+29,mixed,AMAR384.20191003T162618Z,,sperm,mixed,3,irregular intervals with many short ones
+30,no,AMAR384.20191003T180618Z,,sperm,one,3,steady 0.5 to 0.7 s; same waveform
+31,no,AMAR384.20181126T072618Z,,sperm,one,2,smooth runs near 0.5 s with misses
+32,no,AMAR384.20191004T010618Z,,sperm,mixed,3,two or more trains interleaved
+33,no,AMAR705.20200607T061958Z,,sperm,one,3,smooth interval curve and level
+34,random,AMAR384.20181126T080618Z,,sperm,mixed,3,scattered intervals and levels
+35,no,AMAR384.20181129T074618Z,,sperm,one,3,smooth 0.5 to 0.7 s train
+36,no,AMAR384.20181126T070618Z,,sperm,one,3,very steady; echo marked at the end
+37,untested,AMAR384.20191004T000618Z,,sperm,mixed,2,sparse clicks mostly without order
+38,random,AMAR384.20191031T120618Z,,sperm,mixed,3,random intervals and levels
+39,laid,AMAR384.20191101T160618Z,18,sperm,one,3,smooth interval curve and level
+40,no,AMAR509.20190616T074141Z,,sperm,one,3,smooth cycling intervals; few weak echoes
+41,no,AMAR384.20191102T184618Z,,sperm,mixed,2,0.5 s train but many interleaved extras
+42,untested,AMAR384.20191031T110618Z,,sperm,one,2,0.45 s base with misses among other whales
+43,untested,AMAR384.20181129T080618Z,,sperm,one,2,mostly smooth 0.5 to 1 s
+44,no,AMAR384.20191003T114618Z,,sperm,one,2,smooth runs with some scatter
+45,random,AMAR384.20181129T104618Z,,sperm,mixed,3,random intervals and levels
+46,mixed,AMAR384.20190629T052618Z,,sperm,mixed,3,scattered intervals with many short ones
+47,mixed,AMAR384.20191102T094618Z,,sperm,mixed,3,dense clicks of several whales
+48,no,AMAR384.20190616T220618Z,,sperm,mixed,3,two trains interleaved for most of it
+49,untested,AMAR384.20181129T082618Z,,sperm,mixed,1,one short regular run then sparse strays
+50,laid,AMAR705.20201021T093956Z,15,sperm,one,3,very steady 0.85 s
+51,mixed,AMAR384.20191031T082618Z,,sperm,mixed,3,scattered intervals from several whales
+52,no,AMAR384.20191102T034618Z,,sperm,one,3,steady 0.6 s with constant 28 ms echo
+53,no,AMAR705.20200607T075956Z,,sperm,one,2,smooth interval dip from 2 to 0.6 s
+54,laid,AMAR384.20191003T130618Z,22,sperm,one,3,smooth intervals and level
+55,mixed,AMAR384.20181129T084618Z,,sperm,mixed,3,two separate level bands so two whales
+56,untested,AMAR384.20191102T074618Z,,sperm,mixed,2,irregular intervals and weak clicks
+57,no,AMAR384.20191102T140618Z,,sperm,one,2,0.5 s base with misses and repeated echo
+58,untested,AMAR384.20181129T062618Z,,unsure,mixed,2,bursts of short intervals and strays
+59,no,AMAR384.20191003T184618Z,,sperm,one,3,smooth 0.45 s train and level
+60,random,AMAR384.20181129T092618Z,,sperm,mixed,3,random intervals and levels

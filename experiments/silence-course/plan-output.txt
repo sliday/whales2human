@@ -1,0 +1,10 @@
+acc: about 11307 moments, 24 silences, records slid; error 5.4 and 3.6 degrees
+   a change of -4 degrees after the companion falls silent is found in 18%, of +2.6 while it clicks in 18%
+   a change of -8 degrees after the companion falls silent is found in 41%, of +5.2 while it clicks in 40%
+   a change of -12 degrees after the companion falls silent is found in 70%, of +7.8 while it clicks in 68%
+   a change of -16 degrees after the companion falls silent is found in 90%, of +10.4 while it clicks in 89%
+mag: about 11307 moments, 24 silences, records slid; error 5.5 and 3.8 degrees
+   a change of -4 degrees after the companion falls silent is found in 19%, of +2.6 while it clicks in 15%
+   a change of -8 degrees after the companion falls silent is found in 43%, of +5.2 while it clicks in 34%
+   a change of -12 degrees after the companion falls silent is found in 72%, of +7.8 while it clicks in 60%
+   a change of -16 degrees after the companion falls silent is found in 91%, of +10.4 while it clicks in 84%

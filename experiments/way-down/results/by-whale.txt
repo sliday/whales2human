@@ -1,0 +1,21 @@
+60 to 250 m, calls going down (5R1 of all) and going up (5R1 of all)
+   ATWOOD: 38 of 61, 0 of 58
+   FORK: 0 of 38, 0 of 0
+   FRUIT: 7 of 20, 0 of 0
+   JOCASTA: 22 of 23, 0 of 7
+   LAIUS: 0 of 10, 0 of 10
+   NALGENE: 0 of 2, 0 of 4
+   PINCHY: 20 of 24, 0 of 3
+   SAM: 39 of 40, 0 of 0
+   SOPH: 9 of 28, 0 of 0
+   SOURSOP: 4 of 4, 0 of 0
+   TBB: 37 of 42, 0 of 1
+   TWEAK: 7 of 12, 0 of 0
+   UNID: 0 of 29, 0 of 8
+whales that make 5R1 there going down: down 183 of 254, up 0 of 69
+the same without ATWOOD: down 145 of 193, up 0 of 11
+sinking faster than .3 m/s below 5 m with the nose less than 45 degrees down (5R1 of all), whales with five calls of 5R1 or more
+   ATWOOD: 0 of 75
+   FRUIT: 0 of 2
+   PINCHY: 0 of 1
+   SOURSOP: 2 of 2

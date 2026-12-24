@@ -1,0 +1,5 @@
+days {'BAL': 14, 'HEL': 34} types with 15 calls in a group {'BAL': 10, 'HEL': 19} in both 7
+shared part 0% found 0.06
+shared part 25% found 0.09
+shared part 50% found 0.22
+shared part 75% found 0.58

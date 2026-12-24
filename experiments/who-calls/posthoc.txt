@@ -1,0 +1,37 @@
+as planned: plain 48.7 (n 18) against 15.5 (n 19); G1 +32.7 [+9.6, +55.8] n 9 p 0.006; G2 +28.7 [+11.9, +45.5] n 6 p 0.016; G3 +36.5 [+7.5, +65.5] n 7 p 0.016 -> YES
+-- long values
+no reaction counted beyond 60 s: plain 40.3 (n 18) against 15.3 (n 19); G1 +28.8 [+11.0, +46.7] n 9 p 0.006; G2 +23.4 [+12.2, +34.6] n 6 p 0.016; G3 +31.5 [+10.1, +52.9] n 7 p 0.016 -> YES
+without PB26 (swam to a female): plain 44.5 (n 17) against 15.5 (n 19); G1 +29.9 [+10.9, +49.0] n 9 p 0.006; G2 +26.5 [+8.4, +44.5] n 6 p 0.016; G3 +32.9 [+9.7, +56.1] n 7 p 0.016 -> YES
+without PB9 and PB26, the two longest: plain 38.5 (n 16) against 15.5 (n 19); G1 +29.9 [+10.9, +49.0] n 9 p 0.006; G2 +22.1 [+10.0, +34.2] n 6 p 0.016; G3 +32.9 [+9.7, +56.1] n 7 p 0.016 -> YES
+without PB17 (no video): plain 49.5 (n 17) against 15.5 (n 19); G1 +33.8 [+10.2, +57.5] n 9 p 0.006; G2 +28.0 [+5.9, +50.1] n 5 p 0.031; G3 +36.5 [+7.5, +65.5] n 7 p 0.016 -> YES
+ranks 1-37 instead of seconds: plain 24.9 (n 18) against 13.4 (n 19); G1 +13.2 [+4.6, +21.8] n 9 p 0.006; G2 +10.6 [+4.8, +16.4] n 6 p 0.016; G3 +15.5 [+4.4, +26.7] n 7 p 0.023 -> YES
+-- state of the listener
+hunting before the sound: plain 41.0 (n 11) against 15.0 (n 10); G1 +25.7 [-5.2, +56.6] n 5 p 0.062; G2 +27.9 [+21.0, +34.9] n 6 p 0.016; G3 +21.5 [+2.4, +40.6] n 2 p 0.250 -> UNDECIDED
+not hunting: plain 60.7 (n 7) against 16.1 (n 9); G1 +57.5 [-37.8, +152.8] n 2 p 0.250; G2 +45.4 [+7.3, +83.6] n 3 p 0.125; G3 +57.5 [-37.8, +152.8] n 2 p 0.250 -> UNDECIDED
+no female: plain 41.7 (n 15) against 20.0 (n 13); G1 +19.4 [-3.5, +42.4] n 7 p 0.047; G2 +21.7 [+9.6, +33.9] n 6 p 0.016; G3 +15.1 [-9.1, +39.3] n 4 p 0.125 -> UNDECIDED
+no female, first of the day: plain 45.5 (n 13) against 12.2 (n 6); G1 +15.1 [-9.1, +39.3] n 4 p 0.125; G2 +34.4 [+27.9, +40.8] n 3 p 0.125; G3 +15.1 [-9.1, +39.3] n 4 p 0.125 -> UNDECIDED
+no female, not beyond 60 s: plain 37.1 (n 15) against 19.6 (n 13); G1 +19.4 [-3.5, +42.4] n 7 p 0.047; G2 +19.4 [+8.3, +30.6] n 6 p 0.016; G3 +15.1 [-9.1, +39.3] n 4 p 0.125 -> UNDECIDED
+with a female: plain 83.3 (n 3) against 5.8 (n 6); G1 n 1; G2 n 1; G3 n 1 -> UNDECIDED
+-- listeners, first playback of the day only
+   {'COO': 35.0, 'KS-1': 38.0, 'PD': 31.7, 'SMO': 31.5} p 0.062
+-- KS counted once; whole teams counted once
+   five groups {'COO': 17.5, 'KS': 30.0, 'PD': 52.9, 'SMO': 6.5, 'URC': 32.0} mean 27.8 p 0.031
+   three teams {'KS': 30.0, 'PD': 52.9, 'RR': 16.5} mean 33.1 p 0.125
+-- two callers left out at a time
+   20 of 36 pairs lose the YES: [('CEB', 'SMO', 'UNDECIDED'), ('COO', 'MOG', 'UNDECIDED'), ('COO', 'NAT', 'UNDECIDED'), ('COO', 'PON', 'UNDECIDED'), ('COO', 'SMO', 'UNDECIDED'), ('COO', 'URC', 'UNDECIDED'), ('DNG', 'RID', 'UNDECIDED'), ('DNG', 'SMO', 'UNDECIDED'), ('MOG', 'NAT', 'UNDECIDED'), ('MOG', 'PON', 'UNDECIDED'), ('MOG', 'RID', 'UNDECIDED'), ('MOG', 'SMO', 'UNDECIDED'), ('MOG', 'URC', 'UNDECIDED'), ('NAT', 'PON', 'UNDECIDED'), ('NAT', 'SMO', 'UNDECIDED'), ('NAT', 'URC', 'UNDECIDED'), ('PON', 'SMO', 'UNDECIDED'), ('PON', 'URC', 'UNDECIDED'), ('RID', 'SMO', 'UNDECIDED'), ('SMO', 'URC', 'UNDECIDED')]
+-- scorer who leans: seconds taken off every team-mate trial before the YES is lost
+   17 s
+   team-mate values times 0.9 YES
+   team-mate values times 0.8 YES
+   team-mate values times 0.7 YES
+   team-mate values times 0.6 UNDECIDED
+   team-mate values times 0.5 UNDECIDED
+   team-mate values times 0.4 UNDECIDED
+-- one model with a level for each listener group AND each caller at once
+   seconds, extra []: +31.2 (SE 8.3, df 17), one-sided p = 0.0010
+   seconds, extra ['order', 'female']: +33.7 (SE 9.6, df 15), one-sided p = 0.0020
+   seconds, extra ['order', 'female']: +28.4 (SE 8.1, df 15), one-sided p = 0.0027
+   metres, extra ['order', 'female']: +14.0 (SE 6.1, df 15), one-sided p = 0.0197
+-- delay
+   team mate [0.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 2.0, 2.0, 2.0, 2.0, 2.0, 4.0, 4.0, 5.0, 5.0, 15.0] within 5 s: 19
+   other ally [1.0, 1.0, 1.0, 1.0, 1.0, 2.0, 2.0, 2.0, 2.0, 3.0, 3.0, 3.0, 4.0, 6.0, 7.0] within 5 s: 13

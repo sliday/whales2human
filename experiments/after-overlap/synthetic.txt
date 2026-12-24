@@ -1,0 +1,48 @@
+
+independent clocks, 200 data sets
+  median raw -0.22, beta -0.03, rho +0.02; median joined cases in the spaced sample 127.0
+  T36's rotation test gives p <= .05 in 58, p <= .005 in 10
+  beta interval holds 0 in 194; rho below 0 in 6
+  verdict 0 nothing to explain: 167
+  verdict 1 clocks are enough: 17
+  verdict 2 something is left, order of joining does not back a turn rule: 2
+  verdict 4 undecided: 14
+
+joiner held back, rate x 0.35, 200 data sets
+  median raw -0.68, beta -0.58, rho -1.27; median joined cases in the spaced sample 121.0
+  T36's rotation test gives p <= .05 in 188, p <= .005 in 138
+  beta interval holds 0 in 63; rho below 0 in 190
+  verdict 0 nothing to explain: 30
+  verdict 1 clocks are enough: 1
+  verdict 2 something is left, order of joining does not back a turn rule: 2
+  verdict 2 something is left, turn rule supported: 135
+  verdict 4 undecided: 32
+
+joiner held back, rate x 0.59, 200 data sets
+  median raw -0.48, beta -0.32, rho -0.68; median joined cases in the spaced sample 126.0
+  T36's rotation test gives p <= .05 in 149, p <= .005 in 66
+  beta interval holds 0 in 130; rho below 0 in 117
+  verdict 0 nothing to explain: 78
+  verdict 1 clocks are enough: 13
+  verdict 2 something is left, order of joining does not back a turn rule: 11
+  verdict 2 something is left, turn rule supported: 57
+  verdict 4 undecided: 41
+
+clocks plus a taste for joint starts, 200 data sets
+  median raw -0.22, beta +0.08, rho +0.05; median joined cases in the spaced sample 191.0
+  T36's rotation test gives p <= .05 in 59, p <= .005 in 18
+  beta interval holds 0 in 184; rho below 0 in 2
+  verdict 0 nothing to explain: 154
+  verdict 1 clocks are enough: 39
+  verdict 2 something is left, order of joining does not back a turn rule: 1
+  verdict 4 undecided: 6
+
+the same, joiner held back, rate x 0.35, 200 data sets
+  median raw -0.71, beta -0.51, rho -1.30; median joined cases in the spaced sample 190.0
+  T36's rotation test gives p <= .05 in 198, p <= .005 in 171
+  beta interval holds 0 in 50; rho below 0 in 196
+  verdict 0 nothing to explain: 13
+  verdict 1 clocks are enough: 7
+  verdict 2 something is left, order of joining does not back a turn rule: 2
+  verdict 2 something is left, turn rule supported: 148
+  verdict 4 undecided: 30

@@ -1,0 +1,7 @@
+roll at the surface beyond 30 degrees: 09_234a, 10_261m, 10_264m, 10_265m, 11_224a
+beyond 135 degrees without them: 12 tags, 226 rolls, by the left side 41%, spread 18.1 points, chance 12.0, p 0.0053
+   one tag left out in turn: the largest p is 0.0313, without 14_263m
+   rolls against full turns of the same tag, 11 tags: r +0.64, one-sided p 0.016
+beyond 90 degrees without them: 15 tags, 422 rolls, by the left side 40%, spread 19.6 points, chance 10.8, p 0.0007
+   one tag left out in turn: the largest p is 0.0007, without 09_234a
+   rolls against full turns of the same tag, 11 tags: r +0.63, one-sided p 0.015

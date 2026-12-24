@@ -1,0 +1,36 @@
+1. the clock of 091a
+   depth listed with the clicks before 6432 s, against pressure at the same second 0.05 m, 11.23 s earlier 6.10 m
+   depth listed with the clicks after 6432 s, against pressure at the same second 0.06 m, 11.23 s earlier 7.04 m
+   largest step in pressure from one second to the next below 20 m: 7.0 m at 6432 s, elsewhere at most 2.2 m
+   codas of both tags after 6432 s coincide when 091a is 2000.20 s ahead of 091b: 69 of them, 1 at the usual wrong offset
+   clicks of both tags after 6432 s coincide when 091a is 2011.47 s ahead of 091b: 610 of them, 282 at the usual wrong offset
+   091a: 9 dives, 1 after another whale's coda; start of sonar without the shift later by 0, 11, 11, 11, 11, 11, 11, 11, 11 s
+2. the score
+   as scored: 114 dives
+      another whale, same tag: 82 dives in 12 strata, 19 after a call; -8.2 s (-48 to +26), later p 0.6138
+      another whale, same tag and own calling: 51 dives in 10 strata, 13 after a call; +3.5 s (-30 to +38), later p 0.4428
+   without the shift on 091a: 114 dives
+      another whale, same tag: 82 dives in 12 strata, 19 after a call; -8.2 s (-48 to +26), later p 0.6122
+      another whale, same tag and own calling: 51 dives in 10 strata, 13 after a call; +3.5 s (-30 to +38), later p 0.4414
+   without 091a: 105 dives
+      another whale, same tag: 73 dives in 11 strata, 18 after a call; -8.4 s (-54 to +26), later p 0.6034
+      another whale, same tag and own calling: 42 dives in 9 strata, 12 after a call; +6.4 s (-28 to +40), later p 0.3855
+3. dives with sonar on by 60 s
+   sw103a: 1 of 6
+      2 s after 10 m at 12 m, 0 clicks listed in the minute before the dive
+   sw106a: 1 of 6
+      29 s after 10 m at 48 m, 0 clicks listed in the minute before the dive
+   sw106b: 5 of 8
+      26 s after 10 m at 41 m, 0 clicks listed in the minute before the dive
+      43 s after 10 m at 61 m, 0 clicks listed in the minute before the dive
+      56 s after 10 m at 74 m, 0 clicks listed in the minute before the dive
+      49 s after 10 m at 66 m, 0 clicks listed in the minute before the dive, another whale's coda
+      50 s after 10 m at 67 m, 0 clicks listed in the minute before the dive
+   sw114b: 1 of 7
+      44 s after 10 m at 75 m, 0 clicks listed in the minute before the dive
+   sw119a: 1 of 9
+      50 s after 10 m at 73 m, 0 clicks listed in the minute before the dive
+   106b keeps 3 dives, 0 after another whale's coda, starts 126, 228, 169 s
+   without 106b: 111 dives
+      another whale, same tag: 82 dives in 12 strata, 19 after a call; -8.2 s (-48 to +26), later p 0.6138
+      another whale, same tag and own calling: 51 dives in 10 strata, 13 after a call; +3.5 s (-30 to +38), later p 0.4428

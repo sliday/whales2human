@@ -1,0 +1,4 @@
+positive controls 116
+reverse, short, >=128, >=441, quality, whole, unique, plausible, >=1102 0 0 0 0 0 0 0 0 116
+reverse, short, >=128, >=441, quality, whole, unique, plausible, >=1102 1 0 0 0 0 0 0 0 0
+short synthetic finder tests 512

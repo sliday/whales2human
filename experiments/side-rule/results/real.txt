@@ -1,0 +1,6 @@
+mn09_122b no record in the frame of the whale
+mn10_132a left out, upside down too often
+VOTE, over onto the back by the LEFT: 32%, over half on 2 of 9 whales, one-sided p 0.9766
+   mn09_127a 20% (10), mn09_127b 67% (3), mn09_136a 0% (5), mn09_140a 25% (4), mn09_148a 50% (6), mn10_133a 14% (7), mn10_139b 54% (26), mn10_143a 12% (8), mn10_155a 50% (12)
+VOTE, lying on the RIGHT side: 66%, over half on 11 of 15 whales, one-sided p 0.0418
+   mn09_127a 93% (195), mn09_127b 18% (76), mn09_136a 99% (261), mn09_140a 70% (40), mn09_148a 91% (64), mn09_152a 97% (30), mn10_133a 97% (107), mn10_139a 92% (24), mn10_139b 69% (35), mn10_143a 74% (50), mn10_144a 57% (35), mn10_146a 4% (116), mn10_151a 73% (15), mn10_155a 24% (134), mn10_155b 26% (76)

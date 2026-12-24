@@ -1,0 +1,6 @@
+files 24, left out for missing axes 0
+1. first axis on the way down: -0.38 at most, in 24 of 24 files it points down, so Aw is the direction up and the first axis is the nose; third axis of a level whale +0.98
+2. dip of Mw against up: -38 degrees, below the horizon in 23 files
+3. second axis of a level whale lies +90 degrees from the nose by the compass of the file (+90 is right), in 24 files to the right
+4. with a positive roll the second axis points up (+0.71), so the RIGHT side is up and the whale lies on its LEFT
+5. fast turns (over 57 degrees in 8 s): positive roll goes with a turn to the right in 55% of 1863 s

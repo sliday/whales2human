@@ -79,6 +79,8 @@ With the excess of 2014–2016, about 8 starts would be expected in the last row
 
 **Others saw parts of this before.** [#737](https://github.com/DenisSergeevitch/whales2human/pull/737) (@Takexito) found 2.1 times the expected starts within 0.2 s in 2014–2016 and no excess in 2018 (7 against 6.9), and @aklto, in that PR, no peak and no gap around zero. #737 withdrew its own "too soon for a reply" after review, because no reaction time of a sperm whale is known. We say it again only for pairs told apart by pulse interval, and as a statement about timing, not as proof that nothing was heard. In [#902](https://github.com/DenisSergeevitch/whales2human/pull/902) (@maxoon-netizen) the wearer does not usually come second. In [#865](https://github.com/DenisSergeevitch/whales2human/pull/865) (@YevgeniyMovsesov) a start the wearer had not heard yet keeps most of the effect. In [#1002](https://github.com/DenisSergeevitch/whales2human/pull/1002) (@sergey-nechaev) joint starts do not build up during an exchange, as learning each other's beat would predict. New here: the size of the pull, and that joining survives once everything about the last rounds is known.
 
+**Later, 23 December 2026.** [T-2357](answering-alone.md) ([#2357](https://github.com/DenisSergeevitch/whales2human/pull/2357)) compared the starts within 0.15 s with planted whales that only answer: 2.40 against 1.06 (0.81 to 1.33), and 2.76 against 1.08 without 2 March 2015. Missed first clicks do not explain it, even if 80% were missed. The excess is not confirmed in May 2018, the remote recordings of 2022–23 or the birth of 2023.
+
 ## Limits
 
 - 2014–2016 labels were made without a documented audio check. A missed first click would make a real reaction look too fast, and we did not test for that.

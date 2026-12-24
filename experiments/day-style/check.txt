@@ -1,0 +1,56 @@
+LEFT OUT
+   CARIBBEAN gaps do not fit 3
+   CARIBBEAN no group or date 2357
+   CARIBBEAN other length 118
+   CARIBBEAN second copy 502
+   GREECE gaps do not fit 1
+   GREECE no group or date 2887
+   GREECE second copy 61
+   PACIFIC no group or date 718
+   PACIFIC other length 726
+   PACIFIC second copy 1612
+MAIN COUNTS
+   PACIFIC blocks 37 days 106 pairs of lengths 820 calls in such pairs 12094 all calls of kept lengths 12258 day-by-length values 537
+   CARIBBEAN blocks 18 days 42 pairs of lengths 151 calls in such pairs 4064 all calls of kept lengths 4505 day-by-length values 155
+   GREECE blocks 9 days 19 pairs of lengths 58 calls in such pairs 869 all calls of kept lengths 954 day-by-length values 70
+MAIN TEST, 4999 deals
+  all seas                                       link +0.0302  p 0.5606  (blocks 64, days 167)
+   chance: mean +0.0012, middle 95% -0.098 to +0.110
+  Pacific                                        link -0.0049  p 0.9350  (blocks 37, days 106)
+  Caribbean and Greece                           link +0.1724  p 0.0646  (blocks 27, days 61)
+  one click apart                                link +0.3600  p 0.0002  (blocks 64, days 174)
+  without the day that adds most                 link -0.0251  p 0.6404  (blocks 64, days 166)
+  without the block that adds most               link +0.0021  p 0.9714  (blocks 63, days 165)
+   weight: top 5 days 40%, top 13 days 67%; as good as 22 equal days
+   95% range over blocks -0.106 to +0.220
+ATTACKS, thought of by the reviewer after the score
+1. Link and 95% range over blocks
+   all seas +0.030 (-0.090 to +0.225)
+   Pacific -0.005 (-0.183 to +0.248)
+   Caribbean and Greece +0.172 (+0.054 to +0.311)
+2. The NO needs a link below +.09. Leave out one day at a time (the plan leaves out only the day that adds most)
+   without ('PALI', 'GAL', 0) 2013-02-13: -0.025
+   without ('PALI', 'GAL', 1) 2014-03-30: +0.005
+   without ('PALI', 'GAL', 0) 2013-02-15: +0.063
+   without ('FP', 'GAL', 0) 1989-04-21: +0.065
+   without ('PALI', 'GAL', 0) 2013-02-18: +0.094
+   one clan or sea at a time: CARIBBEAN +0.003, GREECE +0.025, FP +0.082, PALI +0.013, PO +0.029, REG +0.020, RI +0.033, SH +0.027, SI +0.031
+  Pacific without Galapagos                      link +0.1465  p 0.0796  (blocks 14, days 31)
+  all seas without Galapagos                     link +0.1656  p 0.0208  (blocks 41, days 92)
+3. Is it ONLY calls one click apart?
+  two apart, as planned                          link +0.1407  p 0.1314  (blocks 57, days 151)
+  two apart, each clan's own spread              link +0.2045  p 0.0018  (blocks 57, days 151)
+   one apart minus two apart, as planned +0.219 (+0.028 to +0.367)
+   one apart minus two apart, clan's own spread +0.181 (+0.085 to +0.273)
+4. How firm is the neighbour link?
+   range +0.360 (+0.239 to +0.433)
+  without the day that adds most                 link +0.3218  p 0.0002  (blocks 64, days 173)
+  without the block that adds most               link +0.3198  p 0.0004  (blocks 63, days 166)
+  without the three days that add most           link +0.2828  p 0.0012  (blocks 64, days 171)
+5. Speed under the five parts of the frozen rule
+  all seas (asked p <= .01)                      link +0.1356  p 0.0006  (blocks 64, days 167)
+  without the top day (.05)                      link +0.0888  p 0.0282  (blocks 64, days 166)
+  without the top block (.05)                    link +0.0659  p 0.1116  (blocks 63, days 161)
+  Pacific (.20)                                  link +0.1062  p 0.0148  (blocks 37, days 106)
+  Caribbean and Greece (.20)                     link +0.2548  p 0.0034  (blocks 27, days 61)
+   range +0.136 (+0.003 to +0.300)

@@ -1,0 +1,3 @@
+  ble508: 688 within 3 min of another's leaving, 81% found. 1312 from 3 to 20 min, 76% found
+  ble501: 1022 within 3 min of another's leaving, 82% found. 978 from 3 to 20 min, 81% found
+  ble705: 803 within 3 min of another's leaving, 82% found. 1197 from 3 to 20 min, 84% found

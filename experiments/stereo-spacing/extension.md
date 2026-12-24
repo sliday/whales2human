@@ -1,0 +1,9 @@
+# Additional file check after the main result
+
+2026-12-23. The 8 later scores cost 0.980633 ms. Three unmeasured returns cannot raise the gain above 0.168109 ms even under arbitrary completion. Five of 11 later assignments passed both frequency checks. No change to the original decision.
+
+The same [PAMGuard v1 archive](https://zenodo.org/records/15878143) has spermWhalesPlusSeismic.wav (SHA-256 8a8f0579b04bdfea1e5707b34030e262283adc90444eeeb90d2ef6baa24c0f3e). Saw header, checksum and tutorial warning of gated seismic noise, no detections or timing outcomes. Check all complete seconds [0,291) as one additional segment, same detector, bands, models, scoring, block checks, controls and thresholds as the [plan](plan.md), no adaptation. Same recorder setup cannot be assumed. No qualifying history would mean no test. Recount scores and frequency agreement when available.
+
+Check every nonconstant whole second at integer seconds in this file for an exact byte match at any sample offset in SpermSurvey on both channels together. A match rules out treating it as fresh. A miss cannot exclude processing, shared deployments or dates. Keep both in one uncertain group regardless.
+
+Also check the physical interpretation of the original delay split. On each original segment take unique centres of all marks in the issued three-click histories, by band. For each centre take 20 ms of channel 0 starting 1 ms before centre, first-difference (prepend first), subtract mean, autocorrelate, normalize by zero lag, average within band. Report the largest positive-lag value and lag in 2–10 ms inclusive and separately in odd/even chronological ranks. Different stable secondary peaks could support different pulse structures. They can also reflect multipath. No selection, reassignment, identity inference or outcome changes.

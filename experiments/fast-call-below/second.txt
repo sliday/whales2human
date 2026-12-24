@@ -1,0 +1,142 @@
+MAIN: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+ 23-037 slower ipi=2.708 own[not med0.010] last(of 2)[not med0.016] -> not below
+ 23-038 slower ipi=2.302 own[not med0.016] last(of 2)[not med0.018] -> not below
+ 23-070 FAST ipi=3.135 own[unclear med0.075] last(of 4)[not med0.043] -> not below
+ 23-086 FAST ipi=3.156 own[not med0.015] last(of 3)[under 8.75ms h0.48 med0.023] -> BELOW
+ 23-093 FAST ipi=3.312 own[unclear med0.059] last(of 7)[under 14.05ms h0.21 med0.031] -> BELOW
+23-093b FAST ipi=3.323 own[under 15.45ms h0.25 med0.041] last(of 2)[under 15.25ms h0.32 med0.043] -> BELOW
+ 23-104 slower ipi=3.188 own[not med0.011] last(of 3)[not med0.013] -> not below
+ 23-109 slower ipi=2.698 own[under 6.05ms h0.17 med0.017] last(of 4)[under 8.25ms h0.41 med0.041] -> BELOW
+ 23-116 slower ipi=2.708 own[not med0.005] last(of 1)[under 10.05ms h0.30 med0.013] -> BELOW
+ 23-131 FAST ipi=3.135 own[under 8.75ms h0.37 med0.069] last(of 4)[under 12.45ms h0.21 med0.054] -> BELOW
+ 23-184 FAST ipi=3.125 own[under 6.75ms h0.48 med0.032] last(of 7)[not med0.028] -> not below
+ 23-190 slower ipi=3.240 own[not med0.004] last(of 6)[not med0.007] -> not below
+ 23-192 slower ipi=2.677 own[under 13.25ms h0.28 med0.009] last(of 3)[under 12.95ms h0.22 med0.013] -> BELOW
+ 23-205 FAST ipi=2.698 own[under 6.05ms h0.22 med0.030] last(of 5)[not med0.013] -> not below
+ 23-213 FAST ipi=2.896 own[not med0.026] last(of 15)[not med0.017] -> not below
+23-213b FAST ipi=2.979 own[under 13.95ms h0.69 med0.075] last(of 3)[under 13.65ms h0.17 med0.008] -> BELOW
+ 23-221 slower ipi=2.750 own[not med0.018] last(of 2)[under 13.25ms h0.18 med0.021] -> BELOW
+ 23-222 slower ipi=2.854 own[not med0.015] last(of 14)[not med0.004] -> not below
+ 23-223 slower ipi=2.885 own[not med0.003] last(of 15)[not med0.011] -> not below
+ 23-224 slower ipi=3.500 own[not med0.010] last(of 23)[not med0.009] -> not below
+ 23-225 FAST ipi=2.719 own[under 6.65ms h0.13 med0.030] last(of 4)[under 10.35ms h0.24 med0.011] -> BELOW
+ 23-232 FAST ipi=3.292 own[under 13.45ms h0.33 med0.040] last(of 7)[under 13.85ms h0.49 med0.030] -> BELOW
+ 23-239 FAST ipi=3.365 own[not med0.014] last(of 10)[not med0.015] -> not below
+without a judged call: {'CETI23-181': {'no later call with the same pulse interval': 3, 'no pulse interval': 1, 'no call 10-60 s later': 3}}
+  trip 23-037+23-038 26 Feb slower not below
+  trip 23-070 28 Feb/1 Mar fast not below
+  trip 23-086 2 Mar fast BELOW
+  trip 23-093+23-093b 2/3 Mar fast BELOW
+  trip 23-104 3/4 Mar slower not below
+  trip 23-109 4 Mar slower BELOW
+  trip 23-116 4 Mar slower BELOW
+  trip 23-131 5 Mar fast BELOW
+  trip 23-184 9-10 Mar fast not below
+  trip 23-190 9-10 Mar slower not below
+  trip 23-192 9-10 Mar slower BELOW
+  trip 23-205 13 Mar fast not below
+  trip 23-213 13 Mar fast not below
+  trip 23-213b 13 Mar fast BELOW
+  trip 23-221 13 Mar slower BELOW
+  trip 23-222+23-223+23-224 13 Mar slower not below
+  trip 23-225 13 Mar fast BELOW
+  trip 23-232 15 Mar fast BELOW
+  trip 23-239 15 Mar fast not below
+  recordings: fast 7/12, slower 4/11, p=0.2632
+  days 9-10 Mar: fast 0/1, slower 1/2
+  days 13 Mar: fast 2/4, slower 1/2
+  days both: fast 2/5, slower 2/4
+
+WITH 163: trips fast 7/14, slower 4/8, p=0.6703, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+ 23-037 slower ipi=2.708 own[not med0.010] last(of 2)[not med0.016] -> not below
+ 23-038 slower ipi=2.302 own[not med0.016] last(of 2)[not med0.018] -> not below
+ 23-070 FAST ipi=3.135 own[unclear med0.075] last(of 4)[not med0.043] -> not below
+ 23-086 FAST ipi=3.156 own[not med0.015] last(of 3)[under 8.75ms h0.48 med0.023] -> BELOW
+ 23-093 FAST ipi=3.312 own[unclear med0.059] last(of 7)[under 14.05ms h0.21 med0.031] -> BELOW
+23-093b FAST ipi=3.323 own[under 15.45ms h0.25 med0.041] last(of 2)[under 15.25ms h0.32 med0.043] -> BELOW
+ 23-104 slower ipi=3.188 own[not med0.011] last(of 3)[not med0.013] -> not below
+ 23-109 slower ipi=2.698 own[under 6.05ms h0.17 med0.017] last(of 4)[under 8.25ms h0.41 med0.041] -> BELOW
+ 23-116 slower ipi=2.708 own[not med0.005] last(of 1)[under 10.05ms h0.30 med0.013] -> BELOW
+ 23-131 FAST ipi=3.135 own[under 8.75ms h0.37 med0.069] last(of 4)[under 12.45ms h0.21 med0.054] -> BELOW
+ 23-163 FAST ipi=3.573 own[under 14.35ms h0.56 med0.044] last(of 5)[not med0.018] -> not below
+23-163b FAST ipi=3.719 own[under 13.25ms h0.65 med0.026] last(of 3)[under 13.35ms h0.50 med0.025] -> BELOW
+23-163c FAST ipi=3.698 own[under 10.65ms h0.48 med0.039] last(of 4)[not med0.037] -> not below
+ 23-184 FAST ipi=3.125 own[under 6.75ms h0.48 med0.032] last(of 7)[not med0.028] -> not below
+ 23-190 slower ipi=3.240 own[not med0.004] last(of 6)[not med0.007] -> not below
+ 23-192 slower ipi=2.677 own[under 13.25ms h0.28 med0.009] last(of 3)[under 12.95ms h0.22 med0.013] -> BELOW
+ 23-205 FAST ipi=2.698 own[under 6.05ms h0.22 med0.030] last(of 5)[not med0.013] -> not below
+ 23-213 FAST ipi=2.896 own[not med0.026] last(of 15)[not med0.017] -> not below
+23-213b FAST ipi=2.979 own[under 13.95ms h0.69 med0.075] last(of 3)[under 13.65ms h0.17 med0.008] -> BELOW
+ 23-221 slower ipi=2.750 own[not med0.018] last(of 2)[under 13.25ms h0.18 med0.021] -> BELOW
+ 23-222 slower ipi=2.854 own[not med0.015] last(of 14)[not med0.004] -> not below
+ 23-223 slower ipi=2.885 own[not med0.003] last(of 15)[not med0.011] -> not below
+ 23-224 slower ipi=3.500 own[not med0.010] last(of 23)[not med0.009] -> not below
+ 23-225 FAST ipi=2.719 own[under 6.65ms h0.13 med0.030] last(of 4)[under 10.35ms h0.24 med0.011] -> BELOW
+ 23-232 FAST ipi=3.292 own[under 13.45ms h0.33 med0.040] last(of 7)[under 13.85ms h0.49 med0.030] -> BELOW
+ 23-239 FAST ipi=3.365 own[not med0.014] last(of 10)[not med0.015] -> not below
+without a judged call: {'CETI23-181': {'no later call with the same pulse interval': 3, 'no pulse interval': 1, 'no call 10-60 s later': 3}}
+  trip 23-037+23-038 26 Feb slower not below
+  trip 23-070 28 Feb/1 Mar fast not below
+  trip 23-086 2 Mar fast BELOW
+  trip 23-093+23-093b 2/3 Mar fast BELOW
+  trip 23-104 3/4 Mar slower not below
+  trip 23-109 4 Mar slower BELOW
+  trip 23-116 4 Mar slower BELOW
+  trip 23-131 5 Mar fast BELOW
+  trip 23-163 7-9 Mar fast not below
+  trip 23-163b 7-9 Mar fast BELOW
+  trip 23-163c 7-9 Mar fast not below
+  trip 23-184 9-10 Mar fast not below
+  trip 23-190 9-10 Mar slower not below
+  trip 23-192 9-10 Mar slower BELOW
+  trip 23-205 13 Mar fast not below
+  trip 23-213 13 Mar fast not below
+  trip 23-213b 13 Mar fast BELOW
+  trip 23-221 13 Mar slower BELOW
+  trip 23-222+23-223+23-224 13 Mar slower not below
+  trip 23-225 13 Mar fast BELOW
+  trip 23-232 15 Mar fast BELOW
+  trip 23-239 15 Mar fast not below
+  recordings: fast 8/15, slower 4/11, p=0.3241
+  days 9-10 Mar: fast 0/1, slower 1/2
+  days 13 Mar: fast 2/4, slower 1/2
+  days both: fast 2/5, slower 2/4
+
+all calls with a pulse interval, own interval: under/not/unclear; judged calls: (state at call) ; judged outcomes fast/slower
+ 23-037 rows  80 no-ipi  24 all [0, 56, 0]  judged 31 [0, 31, 0]  below: fast 0/0 slower 0/31
+ 23-038 rows  44 no-ipi  21 all [1, 21, 1]  judged 13 [0, 12, 1]  below: fast 0/4 slower 0/9
+ 23-070 rows   7 no-ipi   0 all [1, 5, 1]  judged 3 [0, 2, 1]  below: fast 0/3 slower 0/0
+ 23-086 rows   7 no-ipi   0 all [1, 5, 1]  judged 4 [0, 4, 0]  below: fast 4/4 slower 0/0
+ 23-093 rows  11 no-ipi   1 all [7, 1, 2]  judged 3 [0, 1, 2]  below: fast 3/3 slower 0/0
+23-093b rows   5 no-ipi   0 all [5, 0, 0]  judged 2 [2, 0, 0]  below: fast 2/2 slower 0/0
+ 23-104 rows   8 no-ipi   2 all [0, 6, 0]  judged 3 [0, 3, 0]  below: fast 0/1 slower 0/2
+ 23-109 rows  26 no-ipi  10 all [15, 1, 0]  judged 11 [10, 1, 0]  below: fast 2/3 slower 8/8
+ 23-116 rows   8 no-ipi   3 all [2, 3, 0]  judged 2 [0, 2, 0]  below: fast 0/0 slower 2/2
+ 23-131 rows   7 no-ipi   0 all [6, 1, 0]  judged 2 [2, 0, 0]  below: fast 2/2 slower 0/0
+ 23-163 rows  12 no-ipi   0 all [9, 3, 0]  judged 5 [4, 1, 0]  below: fast 1/3 slower 1/2
+23-163b rows   7 no-ipi   0 all [5, 2, 0]  judged 2 [2, 0, 0]  below: fast 2/2 slower 0/0
+23-163c rows   8 no-ipi   0 all [7, 1, 0]  judged 5 [5, 0, 0]  below: fast 0/4 slower 0/1
+ 23-181 rows   7 no-ipi   1 all [0, 6, 0]  judged 0 [0, 0, 0]  below: fast 0/0 slower 0/0
+ 23-184 rows  13 no-ipi   0 all [8, 5, 0]  judged 7 [5, 2, 0]  below: fast 0/7 slower 0/0
+ 23-190 rows  16 no-ipi   6 all [0, 10, 0]  judged 6 [0, 6, 0]  below: fast 0/0 slower 0/6
+ 23-192 rows   8 no-ipi   0 all [8, 0, 0]  judged 4 [4, 0, 0]  below: fast 0/0 slower 4/4
+ 23-205 rows  11 no-ipi   0 all [9, 2, 0]  judged 3 [3, 0, 0]  below: fast 0/2 slower 0/1
+ 23-213 rows  25 no-ipi   1 all [18, 6, 0]  judged 13 [9, 4, 0]  below: fast 11/13 slower 0/0
+23-213b rows   9 no-ipi   3 all [5, 1, 0]  judged 3 [2, 1, 0]  below: fast 3/3 slower 0/0
+ 23-221 rows   6 no-ipi   0 all [5, 1, 0]  judged 1 [0, 1, 0]  below: fast 0/0 slower 1/1
+ 23-222 rows 172 no-ipi  50 all [0, 122, 0]  judged 91 [0, 91, 0]  below: fast 0/13 slower 0/78
+ 23-223 rows 208 no-ipi  14 all [29, 164, 1]  judged 133 [19, 113, 1]  below: fast 2/23 slower 7/110
+ 23-224 rows  97 no-ipi   4 all [2, 89, 2]  judged 61 [2, 57, 2]  below: fast 0/18 slower 2/43
+ 23-225 rows  52 no-ipi   2 all [47, 3, 0]  judged 33 [30, 3, 0]  below: fast 10/11 slower 21/22
+ 23-232 rows  10 no-ipi   0 all [10, 0, 0]  judged 8 [8, 0, 0]  below: fast 8/8 slower 0/0
+ 23-239 rows  32 no-ipi   5 all [0, 27, 0]  judged 18 [0, 18, 0]  below: fast 0/1 slower 0/17
+
+alt binning=max_then_median: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+alt stretch=round: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+alt gap=end: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+alt minclick=used: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+alt shrink=False: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+alt lo=50: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+alt lo=80: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+main again: trips fast 6/11, slower 4/8, p=0.6050, FAILED {"fast23": false, "slow13": false, "p05": false, "days": false}
+state at the call itself: fast 7/12 slower 2/7 p=0.2199

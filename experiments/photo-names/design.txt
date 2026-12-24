@@ -1,0 +1,9 @@
+2015 {'two or more whales': 18, 'named': 24, 'no fluke within 240 s': 2, 'more than one adult in the cluster': 1, 'clicks at the wrong time for this dive': 1}
+2016 {'two or more whales': 12, 'named': 38, 'more than one adult in the cluster': 4, 'whale without a number': 1, 'no fluke within 240 s': 4}
+pass the gate 39 | can be scored 32 | whales 9 | whale-days 23 | dates 16
+Counter({'F&U': 10, 'J': 10, 'A': 7, 'R': 5}) candidates Counter({3: 16, 5: 7, 4: 5, 2: 4})
+gate 0.0 pass 61 scored 56
+gate 0.3 pass 49 scored 44
+gate 0.5 pass 28 scored 21
+clock 2015 files 46 best (20, -10980) best more than 5 min away (8, -14460)
+clock 2016 files 59 best (49, -20) best more than 5 min away (7, -10360)

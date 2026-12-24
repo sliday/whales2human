@@ -1,0 +1,41 @@
+dev points 2149 (cue 633), later points 264 (cue 51); scored dates 4; mean gain +2.8292
+
+## R1 level effect (frozen development rival; random labels 2000 draws)
+   2015-04-01: n=62 cue=14 mean y 5.3; rival residual all -1.5, cue -2.6, non-cue -1.2; gain -0.781, random-label gain -0.281; contrast -1.38 deg
+   2015-04-10: n=99 cue=23 mean y 5.8; rival residual all -2.3, cue -1.9, non-cue -2.4; gain +0.108, random-label gain -0.520; contrast +0.49 deg
+   2016-04-24: n=50 cue=7 mean y 40.8; rival residual all +22.6, cue +33.0, non-cue +21.0; gain +10.149, random-label gain +5.773; contrast +12.09 deg
+   2016-05-13: n=18 cue=7 mean y 7.7; rival residual all -0.3, cue +2.0, non-cue -1.7; gain +1.841, random-label gain -0.874; contrast +3.62 deg
+   mean gain +2.829; mean random-label gain +1.024; real minus random +1.805
+   level-free contrast, equal-date mean +3.71 deg; without 2016-04-24 +0.91 deg (2/3 positive)
+   rotation null (999): gain null mean +0.851, p 0.118; contrast null mean +0.46, 95th pct +9.58, p 0.260
+
+## R2 2016-04-24 (sw115b)
+   50 points at t = 50-295 s after tag-on; depth 49-275 m (median 165); pitch -7 to -39 deg; vertical speed > 0 (descending) at 50 of 50
+   mean y 40.8 deg, mean prior turn 40.8 deg; other later tags mean y 6.7
+   own codas (s after tag-on @ depth m): 67@67, 72@71, 77@76, 81@80, 86@85, 97@95, 101@100
+   first dive after tagging: below 10 m from 16 s to 3305 s, maximum 695 m at 1251 s
+   depth every 30 s from tag-on: nan 25 59 89 121 148 172 195 227 253 280 306
+
+## R3 what the surface indicators (P2) remove
+   2015-04-01: gain -0.781 -> -0.944, drop +0.163 (3% of the summed drop); points < 10 m 59/62, cue points < 10 m 13/14; shallowest point -1 m
+   2015-04-10: gain +0.108 -> +0.002, drop +0.106 (2% of the summed drop); points < 10 m 59/99, cue points < 10 m 23/23; shallowest point -0 m
+   2016-04-24: gain +10.149 -> +5.835, drop +4.314 (84% of the summed drop); points < 10 m 0/50, cue points < 10 m 0/7; shallowest point 49 m
+   2016-05-13: gain +1.841 -> +1.297, drop +0.544 (11% of the summed drop); points < 10 m 18/18, cue points < 10 m 7/7; shallowest point -0 m
+   summed drop +5.128; mean gain +2.829 -> +1.547
+   development cue coefficient: plan rival +1.428 deg, with surface indicators +0.997 deg
+
+## R4 future placebo minus real gain per scored date
+   2015-04-01: placebo +1.032, real -0.781, difference +1.814 (61% of the summed +2.960)
+   2015-04-10: placebo +0.803, real +0.108, difference +0.695 (23% of the summed +2.960)
+   2016-04-24: placebo +11.221, real +10.149, difference +1.072 (36% of the summed +2.960)
+   2016-05-13: placebo +1.221, real +1.841, difference -0.620 (-21% of the summed +2.960)
+   mean difference +0.740
+
+## R5 P1 with a shared offset
+   102 own codas flagged (P1 without the offset condition: 109)
+   sw090b/sw090a: 8 matched pairs, 8 at a shared offset (median -1449.8 s)
+   sw091b/sw091a: 11 matched pairs, 6 at a shared offset (median -2000.2 s); the other 5 at -9320, +5140, +12925, +20171, +20190 s
+   sw119b/sw119a: 39 matched pairs, 37 at a shared offset (median -1870.2 s); the other 2 at -1879, -1861 s
+   flagged by P1 only: 7 own codas (sw091a, sw091b); within 60 s before a scored point: 0
+   dev points 2149 (cue 584), later points 264 (cue 51; 0 cue labels changed); mean gain +3.5999 on 2/4 scored dates; rotation p 0.127 (999)
+   per date: 2015-04-01:-1.0073 2015-04-10:-0.1661 2016-04-24:+13.4330 2016-05-13:+2.1400

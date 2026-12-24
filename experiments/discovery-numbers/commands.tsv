@@ -1,0 +1,69 @@
+closing	closing.py --dominica {D}/S01/sperm-whale-dialogues.csv
+closing	closing.py --pacific {D}/S02/pacific_coda_data.csv
+closing	closing.py --galapagos {D}/S03/codasp.galapagos.20260423.csv
+closing	closing.py --birth {D}/S05/Haifa_annotations.csv
+closing	closing.py --may {D}/S04
+closing-ceiling	w01_long.py --pacific {D}/S02/pacific_coda_data.csv --dominica {D}/S01/sperm-whale-dialogues.csv --birth {D}/S05/Haifa_annotations.csv --csv {O}/w01-long-by-date.csv
+closing-ceiling	w01_long_check.py --pacific {D}/S02/pacific_coda_data.csv --dominica {D}/S01/sperm-whale-dialogues.csv --birth {D}/S05/Haifa_annotations.csv
+closing-ceiling	w01_long_robust.py --pacific {D}/S02/pacific_coda_data.csv --dominica {D}/S01/sperm-whale-dialogues.csv --boot 10000 --seed 184
+closing-clan-ceiling	w01_clan_ceiling.py --pacific {D}/S02/pacific_coda_data.csv --csv {O}/w01-clan-ceiling-by-date.csv --boot 10000 --seed 193
+closing-clan-ceiling	w01_clan_ceiling_check.py --pacific {D}/S02/pacific_coda_data.csv
+closing-gap-order	w01_gap_order.py --repo . dominica {D}/S01/sperm-whale-dialogues.csv
+closing-gap-order	w01_gap_order.py --repo . pacific {D}/S02/pacific_coda_data.csv
+closing-gap-order	w01_gap_order.py --repo . galapagos {D}/S03/codasp.galapagos.20260423.csv
+closing-retagged	retagged_closing.py {D}/S19A/retag.csv --csv {O}/retagged-closing-cases.csv --details
+ending-2005-2012	ending_2005_2012.py --input {D}/S01/DominicaCodas.csv --s82r {D}/S82R/Results.xlsx
+ending-2005-2012	closing.py --dominica {D}/S01/sperm-whale-dialogues.csv
+smooth-cut	smooth_cut.py {D}/S01/sperm-whale-dialogues.csv
+smooth-cut	smooth_cut.py {D}/S01/sperm-whale-dialogues.csv --details
+smooth-cut	pacific_cut.py {D}/S02/pacific_coda_data.csv
+smooth-cut	cut_scale.py {D}/S01/sperm-whale-dialogues.csv {D}/S02/pacific_coda_data.csv
+paired-starts	paired_starts.py
+paired-starts	w03_lag.py
+paired-starts	w03_landmark.py
+paired-starts	w03_dialogue_control.py {D}/S01/sperm-whale-dialogues.csv
+paired-starts	w03-part1-funnels.py {D}/S01/sperm-whale-dialogues.csv
+paired-starts	w03-part2-geography.py {D}/S01/sperm-whale-dialogues.csv
+paired-starts	w03-part3-tag-own-19.py experiments/paired-starts.csv
+paired-starts	w03-part5-date-split.py {D}/S01/sperm-whale-dialogues.csv {D}/S01/DominicaCodas.csv
+paired-starts	regular_deadline.py
+paired-starts-robustness	w03_robustness.py --csv {O}/w03-robustness-by-cutoff.csv
+paired-starts-robustness	w03_robustness_check.py
+fourth-click	fourth.py
+fourth-click-birth-robust	w04_birth_robust.py --birth {D}/S05/Haifa_annotations.csv --csv {O}/w04-birth-robust-by-date.csv --boot 10000 --seed 197
+fourth-click-birth-robust	w04_birth_robust_check.py --birth {D}/S05/Haifa_annotations.csv
+fourth-click-fifth	w04_fifth_click.py --dialogues {D}/S01/sperm-whale-dialogues.csv --vachon {D}/S28V/rsos211737_si_002.xlsx --older {D}/S01/DominicaCodas.csv --birth {D}/S05/Haifa_annotations.csv --pacific {D}/S02/pacific_coda_data.csv
+fourth-click-fifth	w04_fifth_click.py --dialogues {D}/S01/sperm-whale-dialogues.csv --calibrate
+fourth-click-fifth	w04_fifth_click_check.py {D}/S01/sperm-whale-dialogues.csv {D}/S28V/rsos211737_si_002.xlsx {D}/S01/DominicaCodas.csv {D}/S05/Haifa_annotations.csv {D}/S02/pacific_coda_data.csv
+fourth-click-idcall	idcall_w04.py {D}/S19/IDcallR_SpermWhaleCodas.csv --csv {O}/idcall-w04-cases.csv --details
+fourth-click-idcall	idcall_w04.py {D}/S19/IDcallR_SpermWhaleCodas.csv --group --csv {O}/idcall-w04-group-cases.csv --details
+fourth-click-idcall	idcall_w04_crosswalk.py {D}/S19/IDcallR_SpermWhaleCodas.csv {D}/S28V/rsos211737_si_002.xlsx --csv {O}/crosswalk.csv --reverse-csv {O}/missing.csv
+fourth-click-new-encounters	w04_transfer.py --dominica {D}/S01/DominicaCodas.csv --vachon {D}/S28V/rsos211737_si_002.xlsx --cases {O}/w04-transfer-cases.csv --by-date {O}/w04-transfer-by-date.csv --followups --units
+fourth-click-new-encounters	w04_transfer.py --med {D}/S28M/data_MedSpermWhales_RawCodas.csv
+fourth-click-new-encounters	w04_disjoint_peers.py
+fourth-click-new-encounters	w04_disjoint_peers_full.py {D}/S28V/rsos211737_si_002.xlsx
+fourth-click-tail-opening	w04_tail_opening.py --dialogues {D}/S01/sperm-whale-dialogues.csv --pacific {D}/S02/pacific_coda_data.csv --vachon {D}/S28V/rsos211737_si_002.xlsx --older {D}/S01/DominicaCodas.csv
+fourth-click-tail-opening	w04_tail_opening.py --dialogues {D}/S01/sperm-whale-dialogues.csv --pacific {D}/S02/pacific_coda_data.csv --vachon {D}/S28V/rsos211737_si_002.xlsx --older {D}/S01/DominicaCodas.csv --calibrate
+fourth-click-tail-opening	w04_tail_opening_check.py {D}/S01/sperm-whale-dialogues.csv {D}/S02/pacific_coda_data.csv {D}/S28V/rsos211737_si_002.xlsx {D}/S01/DominicaCodas.csv
+fourth-click-tail-transfer	w04_tail_transfer.py --dialogues {D}/S01/sperm-whale-dialogues.csv --calibrate
+fourth-click-tail-transfer	w04_tail_transfer.py --dialogues {D}/S01/sperm-whale-dialogues.csv --vachon {D}/S28V/rsos211737_si_002.xlsx --older {D}/S01/DominicaCodas.csv --birth {D}/S05/Haifa_annotations.csv
+fourth-click-tail-transfer	w04_tail_transfer_check.py {D}/S01/sperm-whale-dialogues.csv {D}/S01/DominicaCodas.csv {D}/S05/Haifa_annotations.csv {D}/S28V/rsos211737_si_002.xlsx
+fourth-click-tails	w04_tail_repeat.py {D}/S01/sperm-whale-dialogues.csv --calibrate
+fourth-click-tails	w04_tail_repeat.py {D}/S01/sperm-whale-dialogues.csv
+fourth-click-tails	w04_tail_repeat_check.py {D}/S01/sperm-whale-dialogues.csv
+galapagos-clan-mixture	galapagos_clan_mixture.py --pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv --csv {O}/galapagos.csv --pboot 300 --dboot 300 --seed 202
+galapagos-clan-mixture	galapagos_clan_mixture_check.py --pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv
+s03-misfit-diagnosis	s03_misfit_diagnosis.py --pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv --csv {O}/misfit.csv --boot 300 --seed 229
+s03-misfit-diagnosis	s03_misfit_diagnosis_check.py --pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv
+watkins-pace	watkins/within_coda.py {D}/S01/sperm-whale-dialogues.csv --train-only
+watkins-pace	watkins/within_coda.py {D}/S01/sperm-whale-dialogues.csv {D}/S19/IDcallR_SpermWhaleCodas.csv --csv {O}/watkins.csv
+balearic-pace	balearic/balearic.py {D}/S01/sperm-whale-dialogues.csv --train-only
+balearic-pace	balearic/balearic.py {D}/S01/sperm-whale-dialogues.csv {D}/S19/IDcallR_SpermWhaleCodas.csv --csv {O}/balearic.csv --training-lock {O}/60.txt
+closing	clan_timing.py --pacific {D}/S02/pacific_coda_data.csv --dominica {D}/S01/DominicaCodas.csv
+paired-starts	w03_voices.py {D}/S19A/retag.csv {D}/S01/sperm-whale-dialogues.csv
+paired-starts	w03-history-audit/score.py {D}/S01/sperm-whale-dialogues.csv {D}/S19A/retag.csv
+ending-2005-2012	ending_2005_2012.py --input {D}/S01/DominicaCodas.csv --years 2005-2012
+fourth-click	claims-multiplicity/w04.py {D}
+galapagos-clan-mixture	clan_mixture_gate.py --pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv
+galapagos-clan-mixture	clan_mixture_gate_posthoc.py --pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv
+closing	retagged_closing.py {D}/S19A/retag.csv

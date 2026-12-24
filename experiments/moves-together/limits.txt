@@ -1,0 +1,7 @@
+course of whales 3 km apart or more, 97.5%
+  as planned                               +0.91 (+0.16 to +1.73)   210 pairs on 13 days
+  less than 90 degrees apart               -0.86 (-2.86 to +0.16)   74 pairs on 11 days
+  90 degrees apart or more                 +1.14 (+0.38 to +2.32)   136 pairs on 11 days
+  without 11 September and 4 October 2018  +0.42 (-0.11 to +0.73)   150 pairs on 11 days
+  the same, every pair alike               +0.36 (-0.05 to +0.74)   150 pairs on 11 days
+  every day alike                          +0.97 (+0.02 to +1.89)   210 pairs on 13 days

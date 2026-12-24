@@ -1,0 +1,29 @@
+Six males of S148M whose slow clicks are not public: rows on the climb, still clicking, share after which they hunt again
+  sw08_152a   45   32 0.47
+  sw09_141a   67   30 0.03
+  sw09_142a  124   57 0.40
+  sw09_153a   63   56 0.62
+  sw09_160a  216  164 0.71
+  sw10_150a  184  104 0.60
+
+STILL CLICKING: 49 cases on 16 of 34 tags, hunted again 3, expected 17.5
+  where the rule was made: 41 cases on 13 tags, 0 v 14.3, every whale once: chance 0.0005
+  2005 and 2010: 8 cases on 3 tags, 3 v 3.3, every whale once: chance 0.5000
+  share of 2,000 draws in which it would hold, every whale once
+  tagged males    this effect   half of it   none
+             6             4%           1%     0%
+            10            32%          15%     2%
+            15            70%          31%     4%
+            20            87%          44%     5%
+            30            97%          58%     6%
+
+ALL, the rule of plan.md: 123 cases on 26 of 34 tags, hunted again 4, expected 22.6
+  where the rule was made: 88 cases on 20 tags, 0 v 16.2, every whale once: chance 0.0001
+  2005 and 2010: 35 cases on 6 tags, 4 v 6.5, every whale once: chance 0.0625
+  share of 2,000 draws in which it would hold, every whale once
+  tagged males    this effect   half of it   none
+             6            11%           5%     1%
+            10            59%          28%     6%
+            15            86%          45%     6%
+            20            92%          49%     7%
+            30            97%          57%     8%

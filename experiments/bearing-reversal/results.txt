@@ -1,0 +1,42 @@
+input 1297, abstained 0, step coefficient +0.02547995
+group           rows files days blocks  opposed aligned/zero   own      base       step        gain
+fit (in sample)  432   62   16   10    74/159    50/273   0.18032729 0.14195734 0.14198410 -0.00002676
+middle           427  108   22   13    72/165    71/262   0.21257044 0.19495285 0.19584371 -0.00089086
+late             438   93   16    9    79/177    57/261   0.29799818 0.27216146 0.27448787 -0.00232640
+later            865  201   38   22   151/342   128/523   0.24751815 0.22653819 0.22801632 -0.00147813
+stable           508  178   38   22    56/156    69/352   0.26227121 0.24360470 0.24596474 -0.00236004
+clear            278  109   31   17     41/78    42/200   0.20032620 0.17210203 0.17269236 -0.00059033
+later by row [0.22379906 0.21025261 0.21037732] gain -0.00012471
+later interval [-0.00455692  0.00084908]
+context vs own +0.02097996 [0.00163263 0.04108689]
+own missed switches 250 false alarms 41
+base missed switches 201 false alarms 60
+step missed switches 199 false alarms 66
+ble20181125  15/ 44 opposed  25 gain +0.00134445
+ble20181212   0/  6 opposed   2 gain +0.00274018
+ble20181218  30/ 69 opposed  30 gain +0.00020272
+ble20190406   1/  3 opposed   1 gain -0.00764391
+ble20190516   2/  4 opposed   1 gain -0.00091157
+ble20190616   3/  5 opposed   0 gain -0.00318981
+ble20190826  18/ 46 opposed  22 gain -0.00178858
+ble20191003  36/107 opposed  45 gain -0.00006483
+ble20191023   0/  8 opposed   0 gain -0.00104230
+ble20191028  33/110 opposed  34 gain +0.00035418
+sav20181130   4/ 17 opposed   3 gain +0.00284731
+sav20190424   1/  7 opposed   1 gain -0.00068800
+sav20190801   0/  1 opposed   1 gain -0.00374109
+residual contrast, 10 mixed blocks +0.09215792
+ble20200126   1/  1 opposed   0 gain -0.02780065
+ble20200317   3/  3 opposed   3 gain +0.01013607
+ble20200415   3/  6 opposed   1 gain -0.00031393
+ble20200503   4/ 10 opposed   8 gain -0.00310477
+ble20200607  48/155 opposed  78 gain +0.00037953
+ble20200621   0/  7 opposed   0 gain +0.00070388
+ble20200626  35/105 opposed  40 gain -0.00113551
+ble20200703  42/146 opposed  47 gain -0.00036440
+sav20200817   0/  5 opposed   0 gain +0.00056215
+residual contrast, 5 mixed blocks -0.02338921
+positive refits ['ble20180206', 'ble20180310', 'ble20180330']
+refit range -0.00764583 to +0.00352320, without ble20180909 (312) -0.00316489
+omit test range -0.00203119 to -0.00022468, without ble20200607 (155) -0.00156659
+BLE gains -0.00099995 -0.00268747, decoy minimum p95 +0.00461511

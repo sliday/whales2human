@@ -1,0 +1,3 @@
+2009 to 2014, windows below 30 m: 18 whales on 15 dates, right side 72% (95% over dates 65 to 78), over half on 13, exact one-sided p 0.0001
+   days of the whales of 2020: A113 2020-08-22, D21 2020-08-31/2020-09-01, D26 2020-08-31, I107 2020-08-25, I129 2020-08-30, I145 2020-08-30, L87 2020-09-10/2020-09-11
+2020: 7 whales on 5 dates, right side 76% (95% over dates 64 to 87), over half on 5, exact one-sided p 0.0312

@@ -1,0 +1,41 @@
+gate: 959 262 272 2.99 1.91 1.57 1.12 2.19 1.06 2.31
+gate PASS
+
+Part A, ratio 1.5659, delta 0.448444
+  published, dates, 1.96   SE 0.1712  1.1196 to 2.1901
+  published, whales, 1.96  SE 0.1979  1.0625 to 2.3077
+  independent starts       SE 0.0978  1.2927 to 1.8967
+  date sandwich            SE 0.1299
+  profile                             1.2925 to 1.8966
+  date sandwich, t                    1.1827 to 2.0732
+  date jackknife, t                   1.0818 to 2.2665
+  whale jackknife, t                  1.0243 to 2.3937
+replacement range: whale jackknife, t, 1.0243 to 2.3937
+no direction: both cues at HR 2.3286
+mean date-jackknife error by spread: 0.0 0.1046, 0.1 0.1217, 0.2 0.1449, 0.3 0.1694, 0.4 0.2126, 0.5 0.2767, 0.6 0.2917, 0.7 0.3077, 0.8 0.3841, 0.9 0.4481, 1.0 0.4520
+spread used: 0.3
+
+Part B, 2000 studies per world, 2.5% meant
+alike: true spread 0.1005, mean error by date 0.1098, by whale 0.1102
+  T-865's rule  says directional in 4.00% (3.23 to 4.95)  UNRESOLVED
+  dates, 1.96   says directional in 4.05% (3.27 to 5.01)
+  dates, t      says directional in 3.40% (2.69 to 4.29)
+  whales, 1.96  says directional in 4.00% (3.23 to 4.95)
+  whales, t     says directional in 3.15% (2.47 to 4.01)
+  calibrated p: by date 0.0150, by whale 0.0285
+dates differ: true spread 0.1828, mean error by date 0.1768, by whale 0.1770
+  T-865's rule  says directional in 6.10% (5.13 to 7.24)  TOO MANY
+  dates, 1.96   says directional in 6.35% (5.36 to 7.50)
+  dates, t      says directional in 5.45% (4.54 to 6.53)
+  whales, 1.96  says directional in 6.90% (5.87 to 8.10)
+  whales, t     says directional in 5.65% (4.72 to 6.75)
+  calibrated p: by date 0.0285, by whale 0.0500
+whales differ: true spread 0.1905, mean error by date 0.1800, by whale 0.1872
+  T-865's rule  says directional in 7.65% (6.56 to 8.90)  TOO MANY
+  dates, 1.96   says directional in 8.00% (6.89 to 9.27)
+  dates, t      says directional in 6.55% (5.55 to 7.72)
+  whales, 1.96  says directional in 7.60% (6.52 to 8.84)
+  whales, t     says directional in 6.45% (5.45 to 7.61)
+  calibrated p: by date 0.0440, by whale 0.0555
+
+VERDICT on directional: FRAGILE (largest calibrated p 0.0555)

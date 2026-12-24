@@ -1,0 +1,25 @@
+  planned                                +0.076 (-0.12 to +0.50), p 0.370  255 pair-minutes, 13 station-days
+  beside each other, not in the plan's cone -0.113 (-0.31 to -0.02), p 0.021  169 pair-minutes, 10 station-days
+  within 1,500 m                         -0.015 (-0.39 to +0.74), p 0.938  92 pair-minutes, 12 station-days
+  beyond 1,500 m                         +0.106 (-0.07 to +0.44), p 0.211  163 pair-minutes, 9 station-days
+  nearly in line, within 45 degrees      +0.060 (-0.22 to +0.57), p 0.615  160 pair-minutes, 13 station-days
+  any pair at least 200 m ahead          +0.033 (-0.13 to +0.34), p 0.631  355 pair-minutes, 14 station-days
+  at least 400 m ahead                   +0.074 (-0.12 to +0.51), p 0.383  236 pair-minutes, 11 station-days
+  course at least 0.2 m/s                +0.087 (-0.10 to +0.51), p 0.293  270 pair-minutes, 13 station-days
+  course at least 0.5 m/s                +0.053 (-0.17 to +0.68), p 0.601  196 pair-minutes, 12 station-days
+  no gap between last and next           +0.062 (-0.07 to +0.44), p 0.277  320 pair-minutes, 13 station-days
+  one minute later                       +0.034 (-0.26 to +0.61), p 0.682  176 pair-minutes, 13 station-days
+  two minutes later                      -0.014 (-0.35 to +0.81), p 0.879  115 pair-minutes, 12 station-days
+  one-minute rates                       +0.070 (-0.03 to +0.52), p 0.167  357 pair-minutes, 14 station-days
+  sideways movement instead of depth     -0.011 (-0.25 to +0.41), p 0.923  225 pair-minutes, 13 station-days
+  each station-day left out: +0.024 to +0.150. Days above 0: 9 of 13. Equal days: +0.191. Days that would weigh as much if equal: 3.9
+more station-days like these, front label at random: copied share seen
+  13 station-days, 0.2: 36%
+  13 station-days, 0.3: 71%
+  13 station-days, 0.5: 93%
+  26 station-days, 0.2: 81%
+  26 station-days, 0.3: 97%
+  26 station-days, 0.5: 100%
+  39 station-days, 0.2: 95%
+  39 station-days, 0.3: 100%
+  39 station-days, 0.5: 100%

@@ -1,0 +1,48 @@
+1. EARLIER WHALES 60 DEGREES AWAY OR MORE, 12 TO 45 MINUTES BEFORE. 95% intervals
+pace: 162 whales with an earlier one, 15 weeks, hat18 5, vac18 157
+   clock                against the usual value  +1.5% (-0.0% to +4.7%)
+   echosounder          against the usual value  +0.0% (-0.0% to +0.0%)
+   thermometer          against the usual value  +1.7% (+0.3% to +4.7%)
+   noise and loudness   against the usual value  +0.0% (+0.0% to +0.0%)
+   all instruments      against the usual value  +1.9% (+0.0% to +6.2%)
+   earlier whales       against the usual value  +0.9% (-1.5% to +3.5%)
+   both                 against the usual value  +2.6% (+0.0% to +5.6%)
+   earlier whales beyond all instruments     +0.6% (-1.9% to +3.6%)
+      hat18: all instruments -0.0% (-0.0% to -0.0%), earlier whales beyond them +11.8% (+10.6% to +24.9%)
+      vac18: all instruments +2.1% (+0.0% to +6.8%), earlier whales beyond them -0.2% (-2.6% to +2.3%)
+course: 197 whales with an earlier one, 19 weeks, hat18 9, vac18 188
+   one fixed course     against the usual value  +2.8% (+0.3% to +6.1%)
+   clock                against the usual value  +1.9% (+0.0% to +4.7%)
+   echosounder          against the usual value  +1.1% (-0.0% to +3.4%)
+   thermometer          against the usual value  +0.5% (-0.0% to +1.5%)
+   all instruments      against the usual value  +1.0% (-0.0% to +2.2%)
+   earlier whales       against the usual value  +2.3% (+0.1% to +6.9%)
+   both                 against the usual value  +2.1% (-0.0% to +7.7%)
+   earlier whales beyond all instruments     +1.0% (-1.9% to +6.9%)
+      hat18: all instruments +0.6% (-0.0% to +2.0%), earlier whales beyond them -0.6% (-2.0% to +0.0%)
+      vac18: all instruments +1.1% (-0.0% to +2.5%), earlier whales beyond them +1.3% (-2.1% to +8.2%)
+2. ONE RECORDING, THE OTHERS IN THE FIRST HALF, A WHALE IN THE SECOND. 95% intervals
+pace: 212 whales with an earlier one, 17 weeks, hat18 9, vac18 203
+   clock                against the usual value  +2.4% (-0.0% to +8.0%)
+   echosounder          against the usual value  +1.7% (-2.3% to +5.9%)
+   thermometer          against the usual value  -2.3% (-9.4% to +8.3%)
+   noise and loudness   against the usual value  +2.8% (-0.0% to +10.1%)
+   all instruments      against the usual value  -0.6% (-6.8% to +5.3%)
+   earlier whales       against the usual value  -11.4% (-23.5% to +0.3%)
+   both                 against the usual value  -11.9% (-24.5% to -0.2%)
+   earlier whales beyond all instruments     -11.4% (-21.0% to -2.0%)
+      hat18: all instruments -25.4% (-27.0% to +8.5%), earlier whales beyond them -35.3% (-48.4% to +168.4%)
+      vac18: all instruments +2.0% (-3.4% to +7.5%), earlier whales beyond them -9.6% (-18.6% to +0.2%)
+3. LIKENESS BY THE ANGLE BETWEEN TWO WHALES. 95% intervals
+   pace    same recording     12 to  30 degrees  +0.39 (+0.17 to +0.67)  101 pairs, 16 weeks
+   pace    same recording     30 to  60 degrees  +0.16 (+0.01 to +0.29)  70 pairs, 11 weeks
+   pace    same recording     60 to 180 degrees  +0.11 (-0.07 to +0.26)  72 pairs, 10 weeks
+   pace    0.2 to 1.5 hours   12 to  30 degrees  +0.35 (+0.23 to +0.52)  759 pairs, 34 weeks
+   pace    0.2 to 1.5 hours   30 to  60 degrees  +0.40 (+0.21 to +0.69)  660 pairs, 27 weeks
+   pace    0.2 to 1.5 hours   60 to 180 degrees  +0.11 (+0.01 to +0.25)  580 pairs, 16 weeks
+   course  same recording     12 to  30 degrees  +0.36 (+0.10 to +0.60)  125 pairs, 16 weeks
+   course  same recording     30 to  60 degrees  +0.30 (-0.06 to +0.66)  80 pairs, 13 weeks
+   course  same recording     60 to 180 degrees  +0.07 (-0.49 to +0.86)  96 pairs, 13 weeks
+   course  0.2 to 1.5 hours   12 to  30 degrees  +0.36 (+0.24 to +0.49)  924 pairs, 36 weeks
+   course  0.2 to 1.5 hours   30 to  60 degrees  +0.54 (+0.36 to +0.75)  802 pairs, 30 weeks
+   course  0.2 to 1.5 hours   60 to 180 degrees  +0.24 (-0.02 to +0.63)  724 pairs, 21 weeks

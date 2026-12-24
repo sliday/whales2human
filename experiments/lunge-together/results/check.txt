@@ -1,0 +1,4 @@
+Bm190916-TDR14 and Bm190916-TDR15, on the side: 17 windows of 2 h, median r 0.78 at a median lag of +3 s, other times 0.05 (95% 0.16), above that in 15
+Bm190916-TDR14 and Bm190916-TDR15, depth: 35 windows of 2 h, median r 0.98 at a median lag of +15 s, other times 0.05 (95% 0.30), above that in 35
+Bm160716-A20 and Bm160717-A21, on the side: 6 windows of 2 h, median r 0.04 at a median lag of +11 s, other times 0.04 (95% 0.12), above that in 0
+Bm160716-A20 and Bm160717-A21, depth: 6 windows of 2 h, median r 0.07 at a median lag of -60 s, other times 0.07 (95% 0.39), above that in 1

@@ -1,0 +1,7 @@
+1 published test: +0.0007 (-0.0072 to +0.0128), 18575 rows
+2 all whales turning as one: 0.0683 of the variance of the turning, so +0.0048 as fitted and +0.0157 at the upper limit
+3 neighbour, itself, ratio
+  both seasons       +0.305  +0.414  0.74 (0.51 to 0.99)  22194 rows, 30 encounters
+  2017-2018          +0.531  +0.659  0.81 (0.35 to 0.84)  4405 rows, 12 encounters
+  2019-2020          +0.238  +0.340  0.70 (0.41 to 1.12)  17789 rows, 18 encounters
+  15 degrees apart   +0.265  +0.420  0.63 (0.35 to 0.92)  17194 rows, 26 encounters

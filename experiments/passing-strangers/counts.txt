@@ -1,0 +1,4 @@
+whales {2002: 18, 2003: 15, 2004: 6, 2005: 12, 2011: 11, 2013: 6}
+steps that start within 20 km, by class {'no past': 50, 'companions': 401, 'strangers': 66, 'tied': 2, 'between': 43} ; dropped for speed 3
+strangers steps 66 pairs 29 meetings 13 days of meetings 21 steps 0-5, 5-10, 10-20 km [5, 17, 44] meetings by season {2002: 5, 2003: 5, 2005: 1, 2011: 1, 2013: 1} days of the longest [1, 2, 3, 6]
+companions steps 401 pairs 48 meetings 39 days of meetings 130 steps 0-5, 5-10, 10-20 km [243, 93, 65] meetings by season {2002: 13, 2003: 16, 2004: 1, 2005: 3, 2011: 3, 2013: 3} days of the longest [8, 12, 17, 34]

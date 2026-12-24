@@ -1,0 +1,85 @@
+1. What takes A down to C? One thing taken out at a time
+   size: spacing and its square                                  +0.08 (+0.03 to +0.13), 3250 pairs, 2654 trains, 193 weeks
+      explains 7.9% of the spread
+   crowd: clicks in the recording                                +0.14 (+0.07 to +0.20), 3250 pairs, 2654 trains, 193 weeks
+      explains 3.9% of the spread
+   noise                                                         +0.14 (+0.07 to +0.21), 3250 pairs, 2654 trains, 193 weeks
+      explains 0.1% of the spread
+   loudness of the train                                         +0.14 (+0.08 to +0.21), 3250 pairs, 2654 trains, 193 weeks
+      explains 0.3% of the spread
+   purity of the train                                           +0.15 (+0.08 to +0.22), 3250 pairs, 2654 trains, 193 weeks
+      explains 0.1% of the spread
+   size, crowd and purity                                        +0.07 (+0.03 to +0.12), 3250 pairs, 2654 trains, 193 weeks
+      explains 27.1% of the spread
+   all but the crowd                                             +0.08 (+0.03 to +0.13), 3250 pairs, 2654 trains, 193 weeks
+      explains 8.8% of the spread
+   time of day                                                   +0.14 (+0.08 to +0.21), 3250 pairs, 2654 trains, 193 weeks
+      explains 0.2% of the spread
+   everything, less different whales 1 to 3 days apart           +0.03 (-0.03 to +0.08), 3250 pairs, 2654 trains, 193 weeks
+   everything and time of day                                    +0.06 (+0.01 to +0.10), 3250 pairs, 2654 trains, 193 weeks
+2. The clock: different whales a day apart
+   at the same hour of the day, 22.5 to 25.5 h                   +0.04 (-0.05 to +0.14), 1467 pairs, 1362 trains, 102 weeks
+   A less that                                                   +0.10 (+0.01 to +0.20), 3250 pairs, 2654 trains, 193 weeks
+3. One whale taken for two? By how much the spacings differ
+   0.00 to 0.02 ms: 9.5% of the pairs, 5.4% of those days apart, likeness +0.14 (+0.05 to +0.24)
+   0.02 to 0.05 ms: 14.9% of the pairs, 9.1% of those days apart, likeness +0.22 (+0.13 to +0.30)
+   0.05 to 0.10 ms: 17.1% of the pairs, 13.0% of those days apart, likeness +0.13 (+0.06 to +0.21)
+   0.10 to 0.15 ms: 13.9% of the pairs, 10.8% of those days apart, likeness +0.20 (+0.12 to +0.29)
+   0.15 to 0.25 ms: 15.2% of the pairs, 13.6% of those days apart, likeness +0.18 (+0.11 to +0.25)
+   0.25 to 0.50 ms: 11.3% of the pairs, 13.6% of those days apart, likeness +0.18 (+0.09 to +0.27)
+   0.50 to 1.00 ms: 9.6% of the pairs, 17.5% of those days apart, likeness +0.10 (+0.00 to +0.20)
+   1.00 to 5.00 ms: 8.4% of the pairs, 17.0% of those days apart, likeness +0.15 (+0.01 to +0.31)
+4. Better trains
+   40 clicks or more                                             +0.18 (+0.09 to +0.28), 2252 pairs, 1975 trains, 171 weeks
+   60 clicks or more                                             +0.20 (+0.10 to +0.30), 1725 pairs, 1597 trains, 152 weeks
+   intervals within 3%                                           +0.21 (+0.11 to +0.31), 942 pairs, 941 trains, 123 weeks
+   spacing twice as clear as the next peak                       +0.18 (+0.09 to +0.27), 826 pairs, 970 trains, 147 weeks
+   purity above the middle                                       +0.29 (+0.18 to +0.41), 863 pairs, 949 trains, 144 weeks
+   fewer clicks in the recording than the middle                 +0.26 (+0.16 to +0.36), 889 pairs, 929 trains, 142 weeks
+5. Which weeks, places and years carry it?
+   any one week left out: A +0.13 to +0.16, lower end +0.06 or more; B +0.11 to +0.14, lower end +0.04 or more
+   without S1: A                                                 +0.14 (+0.07 to +0.22), 2901 pairs, 2349 trains, 164 weeks
+   without S1: B                                                 +0.11 (+0.04 to +0.19), 2901 pairs, 2349 trains, 164 weeks
+   without S3: A                                                 +0.14 (+0.06 to +0.22), 2464 pairs, 1981 trains, 132 weeks
+   without S3: B                                                 +0.10 (+0.01 to +0.18), 2464 pairs, 1981 trains, 132 weeks
+   without S6: A                                                 +0.19 (+0.11 to +0.27), 2100 pairs, 1794 trains, 151 weeks
+   without S6: B                                                 +0.17 (+0.08 to +0.25), 2100 pairs, 1794 trains, 151 weeks
+   without S7: A                                                 +0.14 (+0.08 to +0.21), 3247 pairs, 2648 trains, 190 weeks
+   without S7: B                                                 +0.11 (+0.04 to +0.18), 3247 pairs, 2648 trains, 190 weeks
+   without S9: A                                                 +0.11 (+0.04 to +0.19), 2288 pairs, 1844 trains, 135 weeks
+   without S9: B                                                 +0.11 (+0.03 to +0.19), 2288 pairs, 1844 trains, 135 weeks
+   November 2018 to spring 2019: A                               +0.17 (+0.09 to +0.26), 1301 pairs, 1096 trains, 74 weeks
+   November 2018 to spring 2019: B                               +0.16 (+0.06 to +0.27), 1301 pairs, 1096 trains, 74 weeks
+   spring to autumn 2019: A                                      +0.18 (+0.06 to +0.30), 1268 pairs, 1038 trains, 72 weeks
+   spring to autumn 2019: B                                      +0.16 (+0.04 to +0.28), 1268 pairs, 1038 trains, 72 weeks
+   autumn 2019 to June 2020: A                                   +0.01 (-0.08 to +0.12), 681 pairs, 520 trains, 47 weeks
+   autumn 2019 to June 2020: B                                   -0.09 (-0.21 to +0.02), 681 pairs, 520 trains, 47 weeks
+   ranks in place of paces                                       +0.19 (+0.12 to +0.26), 3250 pairs, 2654 trains, 193 weeks
+6. As a forecast that looks only back
+   against the usual pace of the recorder: squared error -2.8% (-6.2 to +0.5), 1742 trains, 192 weeks
+   after size, crowd, noise, loudness and purity: squared error -0.4% (-1.6 to +0.7), 1742 trains, 192 weeks
+7. The last deployments, autumn 2019 to June 2020, and trains above the middle of purity
+   A before autumn 2019 less A after it +0.17 (+0.04 to +0.29)
+  before autumn 2019
+      size taken out: A                                          +0.10 (+0.05 to +0.16), 2569 pairs, 2134 trains, 146 weeks
+      everything taken out: A                                    +0.07 (+0.02 to +0.12), 2569 pairs, 2134 trains, 146 weeks
+      everything taken out: B                                    +0.04 (-0.02 to +0.10), 2569 pairs, 2134 trains, 146 weeks
+      purer trains: A                                            +0.30 (+0.18 to +0.42), 680 pairs, 772 trains, 112 weeks
+      purer trains: B                                            +0.26 (+0.12 to +0.40), 680 pairs, 772 trains, 112 weeks
+      middle interval 0.510 s, middle spacing 3.07 ms, spread of the log interval 0.203, clicks in the recording 645
+  from autumn 2019
+      size taken out: A                                          -0.01 (-0.09 to +0.08), 681 pairs, 520 trains, 47 weeks
+      everything taken out: A                                    +0.01 (-0.06 to +0.09), 681 pairs, 520 trains, 47 weeks
+      everything taken out: B                                    -0.05 (-0.15 to +0.06), 681 pairs, 520 trains, 47 weeks
+      purer trains: A                                            +0.25 (-0.02 to +0.58), 183 pairs, 177 trains, 32 weeks
+      purer trains: B                                            +0.15 (-0.09 to +0.43), 183 pairs, 177 trains, 32 weeks
+      middle interval 0.516 s, middle spacing 3.06 ms, spread of the log interval 0.181, clicks in the recording 617
+   purer trains, size taken out: A                               +0.21 (+0.13 to +0.30), 863 pairs, 949 trains, 144 weeks
+   purer trains, size taken out: B                               +0.16 (+0.07 to +0.27), 863 pairs, 949 trains, 144 weeks
+   purer trains, everything taken out: A                         +0.16 (+0.08 to +0.25), 863 pairs, 949 trains, 144 weeks
+   purer trains, everything taken out: B                         +0.10 (+0.00 to +0.20), 863 pairs, 949 trains, 144 weeks
+   all trains, size taken out: B                                 +0.06 (+0.00 to +0.11), 3250 pairs, 2654 trains, 193 weeks
+8. Machines? Sounders and pingers of ships and moorings tick as evenly as a clock
+   trains whose intervals differ by less than 0.3%: 1 of 12173, by less than 1%: 29 of the 4180 with a clear spacing
+   without those under 1%: A                                     +0.14 (+0.08 to +0.21), 3226 pairs, 2636 trains, 193 weeks
+   without those under 1%: B                                     +0.11 (+0.04 to +0.18), 3226 pairs, 2636 trains, 193 weeks

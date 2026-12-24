@@ -1,0 +1,26 @@
+Test 1, Blake Escarpment
+1966 whales in 722 recordings, 64 station-days. Middle pace 0.56 s, with company 0.55 s
+  whales that hunt at the same time        +0.24  95% [-0.17, +0.60]  1693 pairs, 31 station-days, 20 of them above 0
+  whales of other days                     -0.04  95% below +0.19, p 0.0135
+  forecast, neighbours against the season's middle   -28.7% squared error less  95% [-66.0%, -2.7%]  681 whales, 29 station-days
+  forecast, neighbours beyond the own pace           +3.9% squared error less  95% [-4.5%, +9.9%]  681 whales, 29 station-days
+  ble                                      +0.24  95% [-0.17, +0.60]  1693 pairs, 31 station-days, 20 of them above 0
+  every pair counted once                  +0.20
+  without the two fullest days             +0.24  95% [-0.18, +0.60]  619 pairs, 29 station-days, 18 of them above 0
+  noise, loudness, gaps, clock taken out   +0.07  95% [-0.24, +0.40]  1693 pairs, 31 station-days, 19 of them above 0
+  12 to 45 degrees apart                   +0.39  95% [-0.00, +0.65]  962 pairs, 29 station-days, 17 of them above 0
+  45 to 180 degrees apart                  +0.09  95% [-0.31, +0.50]  731 pairs, 20 station-days, 13 of them above 0
+Test 2, the other sites
+422 whales in 283 recordings, 72 station-days. Middle pace 0.56 s, with company 0.51 s
+  whales that hunt at the same time        +0.63  95% [+0.21, +0.88]  54 pairs, 15 station-days, 12 of them above 0
+  whales of other days                     -0.34  95% below -0.03, p 0.0005
+  forecast, neighbours against the season's middle   +17.9% squared error less  95% [-58.0%, +65.8%]  45 whales, 12 station-days
+  forecast, neighbours beyond the own pace           +4.2% squared error less  95% [-38.9%, +41.4%]  45 whales, 12 station-days
+  chb                                      0 pairs
+  hat                                      +0.63  95% [+0.20, +0.89]  48 pairs, 13 station-days, 10 of them above 0
+  jax                                      +0.48  95% [+0.39, +0.60]  6 pairs, 2 station-days, 2 of them above 0
+  every pair counted once                  +0.81
+  without the two fullest days             +0.52  95% [-0.01, +0.85]  31 pairs, 13 station-days, 10 of them above 0
+  noise, loudness, gaps, clock taken out   +0.25  95% [-0.15, +0.69]  54 pairs, 15 station-days, 11 of them above 0
+  12 to 45 degrees apart                   +0.73  95% [+0.33, +0.93]  51 pairs, 13 station-days, 11 of them above 0
+  45 to 180 degrees apart                  +0.57  95% [-0.98, +1.00]  3 pairs, 3 station-days, 2 of them above 0

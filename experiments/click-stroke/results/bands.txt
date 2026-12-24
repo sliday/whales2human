@@ -1,0 +1,8 @@
+0.015 to 0.03 Hz           tags 21 gaps 416483 | once 0.04% (moved 0.05) at 282 | twice 0.01% (moved 0.05) at 177
+0.03 to 0.05 Hz            tags 21 gaps 374374 | once 0.05% (moved 0.05) at 155 | twice 0.01% (moved 0.08) at 7
+0.05 to 0.08 Hz            tags 21 gaps 330294 | once 0.26% (moved 0.06) at 119 | twice 0.04% (moved 0.11) at 120
+0.08 to 0.12 Hz            tags 21 gaps 326364 | once 0.48% (moved 0.09) at 114 | twice 0.19% (moved 0.08) at 137
+0.12 to 0.16 Hz            tags 21 gaps 357778 | once 0.74% (moved 0.11) at 101 | twice 0.32% (moved 0.06) at 108
+0.16 to 0.2 Hz             tags 21 gaps 336523 | once 0.47% (moved 0.10) at 92 | twice 0.20% (moved 0.05) at 98
+0.2 to 0.3 Hz              tags 21 gaps 271293 | once 0.16% (moved 0.08) at 71 | twice 0.04% (moved 0.05) at 40
+0.3 to 0.5 Hz              tags 21 gaps 130787 | once 0.62% (moved 0.10) at 164 | twice 0.17% (moved 0.06) at 162

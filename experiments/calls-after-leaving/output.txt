@@ -32,10 +32,10 @@ tag   date        register     codas  dives  leaving  whole dive in coda hours  
   spent, date already scored for this question: 24 whole dives, 29 by the moment of leaving alone
 
 $ cover.py S06 retag.csv
-tag above 5 m for two minutes, the companion's table lists a coda: 20 windows, the tag's own table shows any coda in 6 (30%, 95% 12% to 54% if independent)
-  078c beside 078a: 0 of 4, 090a beside 090b: 2 of 4, 090b beside 090a: 2 of 2, 091a beside 091b: 0 of 2, 091b beside 091a: 0 of 1, 119a beside 119b: 1 of 1, 119b beside 119a: 1 of 1, 133b beside 133a: 0 of 5
-tag above 2 m for two minutes, the companion's table lists a coda: 15 windows, the tag's own table shows any coda in 2 (13%, 95% 2% to 40% if independent)
-  078c beside 078a: 0 of 3, 090a beside 090b: 1 of 3, 091a beside 091b: 0 of 2, 091b beside 091a: 0 of 1, 119b beside 119a: 1 of 1, 133b beside 133a: 0 of 5
+tag above 5 m for two minutes, the companion's table lists a coda: 15 windows, the tag's own table shows any coda in 6 (40%, 95% 16% to 68% if independent)
+  078c beside 078a: 0 of 4, 090a beside 090b: 2 of 4, 090b beside 090a: 2 of 2, 091a beside 091b: 0 of 2, 091b beside 091a: 0 of 1, 119a beside 119b: 1 of 1, 119b beside 119a: 1 of 1
+tag above 2 m for two minutes, the companion's table lists a coda: 10 windows, the tag's own table shows any coda in 2 (20%, 95% 3% to 56% if independent)
+  078c beside 078a: 0 of 3, 090a beside 090b: 1 of 3, 091a beside 091b: 0 of 2, 091b beside 091a: 0 of 1, 119b beside 119a: 1 of 1
 
 $ supply.py plant
 1. The test as asked: one tag, two minutes before leaving against two minutes after. Share of worlds that pass.

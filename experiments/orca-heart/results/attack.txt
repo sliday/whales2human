@@ -1,0 +1,42 @@
+test tags, pieces of 1 to 2 s dealt anew: 23 stretches, mean height over chance +0.91 spreads, +4.4 standard errors; off the whale [1.44]
+test tags, pieces of 2 to 4 s dealt anew: 23 stretches, mean height over chance +0.67 spreads, +3.2 standard errors; off the whale [1.35]
+   09_235a 890: 16.7 (p 0.435), 09_235a 14589: 26.9 (p 0.668), 09_235a 14832: 10.2 (p 0.983), 09_235a 17596: 32.2 (p 0.053), 09_240a 5291: 18.8 (p 0.907), 09_240a 12024: 23.4 (p 0.651), 09_244a 12331: 10.6 (p 0.372), 09_244a 14680: 14.9 (p 0.738), 09_245b 2094: 12.0 (p 0.485), 09_245b 2499: 13.2 (p 0.399), 09_247a 399: 11.0 (p 0.193), 09_247a 2372: 13.2 (p 0.425), 09_247a 2491: 12.7 (p 0.359), 10_261a 7300: 10.0 (p 0.478), 10_261m 1145: 22.1 (p 0.020), 10_261m 1491: 20.8 (p 0.007), 10_265m 3625: 17.1 (p 0.917), 10_265m 12838: 23.0 (p 0.153), 11_245a 21356: 12.0 (p 0.432), 11_245a 27814: 15.2 (p 0.003), 11_245a 28221: 18.1 (p 0.047), 11_245a 29987: 18.1 (p 0.013), 14_263m 17997: 14.9 (p 0.150)
+   rates of one tag differ by 34% (20 pairs), dealt anew 38%, one-sided p 0.221
+   09_235a 890: beat 17, sway 11 a minute, power of the sway at the beat 3.8 and at half of it 16.6 of its median
+   09_235a 14589: beat 27, sway 10 a minute, power of the sway at the beat 1.8 and at half of it 21.1 of its median
+   09_235a 14832: beat 10, sway 10 a minute, power of the sway at the beat 62.7 and at half of it 44.6 of its median
+   09_235a 17596: beat 32, sway 10 a minute, power of the sway at the beat 2.5 and at half of it 3.7 of its median
+   09_240a 5291: beat 19, sway 10 a minute, power of the sway at the beat 2.1 and at half of it 33.9 of its median
+   09_240a 12024: beat 23, sway 11 a minute, power of the sway at the beat 1.9 and at half of it 8.2 of its median
+   09_244a 12331: beat 11, sway 16 a minute, power of the sway at the beat 4.6 and at half of it 19.6 of its median
+   09_244a 14680: beat 15, sway 10 a minute, power of the sway at the beat 7.4 and at half of it 31.5 of its median
+   09_245b 2094: beat 12, sway 14 a minute, power of the sway at the beat 7.3 and at half of it 8.5 of its median
+   09_245b 2499: beat 13, sway 10 a minute, power of the sway at the beat 16.0 and at half of it 31.1 of its median
+   09_247a 399: beat 11, sway 12 a minute, power of the sway at the beat 24.4 and at half of it 5.9 of its median
+   09_247a 2372: beat 13, sway 10 a minute, power of the sway at the beat 6.9 and at half of it 17.3 of its median
+   09_247a 2491: beat 13, sway 10 a minute, power of the sway at the beat 30.4 and at half of it 31.3 of its median
+   10_261a 7300: beat 10, sway 10 a minute, power of the sway at the beat 59.2 and at half of it 2.0 of its median
+   10_261m 1145: beat 22, sway 10 a minute, power of the sway at the beat 4.7 and at half of it 16.1 of its median
+   10_261m 1491: beat 21, sway 11 a minute, power of the sway at the beat 1.1 and at half of it 92.3 of its median
+   10_265m 3625: beat 17, sway 11 a minute, power of the sway at the beat 12.1 and at half of it 26.6 of its median
+   10_265m 12838: beat 23, sway 10 a minute, power of the sway at the beat 5.5 and at half of it 28.8 of its median
+   11_245a 21356: beat 12, sway 10 a minute, power of the sway at the beat 23.9 and at half of it 22.1 of its median
+   11_245a 27814: beat 15, sway 10 a minute, power of the sway at the beat 17.8 and at half of it 83.7 of its median
+   11_245a 28221: beat 18, sway 10 a minute, power of the sway at the beat 4.1 and at half of it 12.2 of its median
+   11_245a 29987: beat 18, sway 10 a minute, power of the sway at the beat 7.7 and at half of it 70.4 of its median
+   14_263m 17997: beat 15, sway 11 a minute, power of the sway at the beat 6.4 and at half of it 15.2 of its median
+tuning tags, pieces of 1 to 2 s dealt anew: 12 stretches, mean height over chance +0.27 spreads, +0.9 standard errors; off the whale [1.79]
+tuning tags, pieces of 2 to 4 s dealt anew: 12 stretches, mean height over chance +0.24 spreads, +0.8 standard errors; off the whale [1.86]
+   11_244a 320: 13.5 (p 0.698), 11_244a 1388: 16.4 (p 0.967), 11_244a 3372: 21.6 (p 0.136), 11_244a 4278: 18.8 (p 0.505), 11_244a 8057: 22.5 (p 0.113), 11_244a 8508: 20.8 (p 0.027), 11_244a 8587: 21.6 (p 0.575), 11_244a 9322: 22.1 (p 0.053), 11_244a 9438: 11.7 (p 0.462), 11_244b 1332: 16.1 (p 0.748), 11_244b 2286: 12.2 (p 0.704), 11_244b 3431: 12.7 (p 0.286)
+   11_244a 320: beat 13, sway 11 a minute, power of the sway at the beat 19.6 and at half of it 15.0 of its median
+   11_244a 1388: beat 16, sway 11 a minute, power of the sway at the beat 8.4 and at half of it 30.1 of its median
+   11_244a 3372: beat 22, sway 14 a minute, power of the sway at the beat 11.4 and at half of it 17.7 of its median
+   11_244a 4278: beat 19, sway 11 a minute, power of the sway at the beat 30.6 and at half of it 73.3 of its median
+   11_244a 8057: beat 23, sway 10 a minute, power of the sway at the beat 2.5 and at half of it 61.8 of its median
+   11_244a 8508: beat 21, sway 10 a minute, power of the sway at the beat 5.7 and at half of it 53.5 of its median
+   11_244a 8587: beat 22, sway 15 a minute, power of the sway at the beat 4.3 and at half of it 3.6 of its median
+   11_244a 9322: beat 22, sway 10 a minute, power of the sway at the beat 3.2 and at half of it 17.9 of its median
+   11_244a 9438: beat 12, sway 19 a minute, power of the sway at the beat 4.6 and at half of it 4.9 of its median
+   11_244b 1332: beat 16, sway 10 a minute, power of the sway at the beat 9.8 and at half of it 29.5 of its median
+   11_244b 2286: beat 12, sway 11 a minute, power of the sway at the beat 15.7 and at half of it 5.6 of its median
+   11_244b 3431: beat 13, sway 13 a minute, power of the sway at the beat 4.7 and at half of it 3.4 of its median

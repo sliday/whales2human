@@ -1,0 +1,6 @@
+2014-2016, echo tolerance 3 ms, 188 dropped: near 142, far 251, ratio 1.32 (1.04 to 2.02)
+2014-2016, echo tolerance 1 ms, 176 dropped: near 145, far 256, ratio 1.32 (1.04 to 2.02)
+2014-2016, echo tolerance 10 ms, 308 dropped: near 113, far 209, ratio 1.26 (0.98 to 1.88)
+planted, none: ratio 1.04 (0.81 to 1.29)
+planted, answers only: ratio 0.60 (0.49 to 0.76)
+planted, together: ratio 1.19 (0.99 to 1.45)

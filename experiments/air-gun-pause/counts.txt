@@ -1,0 +1,6 @@
+$ python3 development.py TABLES counts, with the tables of the test
+79862 recordings: 29652 with shots, 41306 without, 8904 unclear. 41853 with a whale
+16305 with both, in 6386 the shots are heard in the click band. Enough of both in 7965 of the others, on 529 station days
+In these 6567774 clicks, 0.56 s apart in the middle, and 486294 shots, in 48 calendar weeks
+13347 with shots and no whale, on 599 station days
+15992 without shots, a whale over four minutes, on 886 station days

@@ -1,0 +1,8 @@
+pairs 1183, tags 21, dates 14, sessions 93, unanswered 568, answered 615; left out {'more than 30 s': 28, 'two wearers': 106}
+same type: unanswered 459/568, answered 492/615; answered with overlap 511, without 104
+effect E +0.86 points, p 0.382; before +0.33, after -1.64; beyond neighbours Q +1.52, p 0.430
+chance: median -0.89, sd 1.96, 1.96 sd 3.85; rule |E| + 1.96 sd = 4.71 points; 2000 draws
+over dates: standard error 3.47; with 1.96: -5.9 to +7.7; with Student t on 13 df (2.16): -6.6 to +8.4
+without one date: -1.18 to +2.78; without 2015-03-02 -1.18
+over tags: standard error 3.28
+same number of clicks instead of type: E +2.33 points

@@ -1,0 +1,18 @@
+   tag  exchanges  inside  between  range
+sw061b         19    0.61     0.69   2.22
+sw078a          3    1.19     0.39   0.76
+sw078c          2    0.56     1.01   1.42
+sw085a          9    0.51     0.44   1.51
+sw090a          9    0.90     0.71   1.82
+sw090b          2    1.02     1.24   1.76
+sw091a          4    0.88     0.76   1.72
+sw091b          3    1.10     0.13   0.27
+sw100a          2    0.50     0.28   0.40
+sw100b          3    0.43     0.53   1.02
+sw103a          3    1.55     0.21   0.41
+sw106b          3    0.75     0.00   0.00
+sw114b          3    0.29     0.61   1.21
+sw133a          2    0.36     1.01   1.43
+sw134a          2    0.41     0.36   0.50
+median over 15 tags: inside an exchange 0.61%, between exchanges 0.53%, largest shift 2.2%
+15 named wearers from 2.83 to 3.89 ms; neighbors in this list differ by 1.7% in the median, 7 of 14 by less than 2%

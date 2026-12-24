@@ -52,6 +52,8 @@ describe a selected retrospective sample. All dates had been examined.
 An unmarked opening can still contain noise. This result cannot resolve
 how whales respond to ships.
 
+*Later (24 December 2026):* [T-2495](../current/ship-noise-classifier.md) scored a classifier on all 1,398 marked codas of the same table. The mark can be guessed a little better than from the stretch of recording alone, and depth and speed may explain that. The result here stays as it is.
+
 ## Verification and next test
 
 Codex rebuilt this comparison from the original inputs and checked

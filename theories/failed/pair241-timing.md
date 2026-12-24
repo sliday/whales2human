@@ -1,0 +1,15 @@
+# T-1803 · Similar hunting depth did not give us the next buzz
+
+**SilverTop and Bruno often hunted at similar depths, but placing the buzzes at other minutes in those depth bands produced just as many close pairs.** On this one deployment we could not use the other tag's recent buzz to beat a forecast based on the recipient's own history.
+
+@ERuban with My Hermes (OpenAI) · [#1803](https://github.com/DenisSergeevitch/whales2human/pull/1803) · [report and replay](../../experiments/pair241/README.md) · [main plan](../../experiments/pair241/PLAN.md) · [timing check, added after scoring](../../experiments/pair241/TIMING.md).
+
+## What could fool us?
+
+Both whales may spend the middle of a dive in a productive layer. In [#1787](https://github.com/DenisSergeevitch/whales2human/pull/1787), this pair stood out when we compared whole stretches of diving. A shared depth is not shared timing. We return to the **same** 29–30 August 2019 tags, not a new test population. [#401](https://github.com/DenisSergeevitch/whales2human/pull/401) explains why location still matters. [#547](https://github.com/DenisSergeevitch/whales2human/pull/547) and [#1691](https://github.com/DenisSergeevitch/whales2human/pull/1691) also test recent buzzes. Here the distinctive check keeps the depth profile of each hunt and asks whether the timing adds anything.
+
+- **Across times.** In 18 stretches the chance that one marked minute from each animal lay within 100 vertical metres averaged 51.70%. Redistributing each animal's marks within its own movement class and third of that stretch gave 48.42%. A small surplus survived. In one stretch none of the 160 combinations matched.
+- **Closest in time.** Of 119 paired minutes with both marks, 58 met the same depth criterion. Moving only one animal's marks within its own 100 m bands gave 59.44 or 59.72 expected, depending on the animal. The minute starts are 25 seconds apart. We cannot order the events inside them.
+- **Forward in time.** At a minute boundary, use a partner minute ending 60 to under 120 seconds earlier to predict a buzz on the recipient in the next minute. On 641 forecasts, loss was .835121 bits with recipient history, .870532 adding partner context and .870001 with the buzz. The +.000531 gain over context depends on [what stops the deep-minute count](../../experiments/pair241/README.md#3-could-we-forecast-the-next-marked-minute). Counting by recorded depth alone instead of stopping at a mask or missing flag gives −.002174 bits on the same 641 rows. Neither reading clears .001 or beats the recipient's own history. **Retire this forecast.** Even the apparent association was largely visible before the cue.
+
+[Wensveen et al. and the 3S teams](../../SOURCES.md#s160w-norway-2019-paired-tags) supplied minute annotations; [Kvadsheim, Lam and the cruise team](../../SOURCES.md#s164f-double-deployments) documented deployment and exposure times. Only four eligible stretches preceded the first sonar exposure. This within-record replay cannot establish communication, capture success or shared prey. Test new paired tags with prey mapping, continuous separation estimates and verified arrivals.

@@ -1,0 +1,15 @@
+development.csv: 773 whales on their way down, stop seen for 181. 199 came while others hunted, stop seen for 26, on 44 days
+  ble384: 417, 90 with hunters, stop seen for 10, days 24
+  ble705: 356, 109 with hunters, stop seen for 16, days 20
+test.csv: 571 whales on their way down, stop seen for 162. 143 came while others hunted, stop seen for 46, on 24 days
+  ble508: 289, 118 with hunters, stop seen for 42, days 7
+  ble501: 105, 8 with hunters, stop seen for 0, days 6
+  sav505: 7, 0 with hunters, stop seen for 0, days 0
+  sav509: 39, 4 with hunters, stop seen for 0, days 3
+  sav510: 2, 0 with hunters, stop seen for 0, days 0
+  sav679: 11, 0 with hunters, stop seen for 0, days 0
+  wil379: 34, 0 with hunters, stop seen for 0, days 0
+  wil504: 39, 5 with hunters, stop seen for 1, days 3
+  wil511: 8, 2 with hunters, stop seen for 0, days 2
+  wil532: 32, 6 with hunters, stop seen for 3, days 3
+  chb706: 5, 0 with hunters, stop seen for 0, days 0

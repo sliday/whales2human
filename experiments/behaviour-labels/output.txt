@@ -1,0 +1,40 @@
+4099 bouts, expanded they equal the labels of every second
+hours on the whale 187.5, 27 deployments, 14 dates, 11 encounters (dates up to 3 days apart joined)
+share of time by phase {'surface': 0.239, 'shallow': 0.083, 'descent': 0.142, 'bottom': 0.434, 'ascent': 0.101}
+share by behaviour {'unlabelled': 0.761, 'level_at_surface': 0.195, 'drift_rest': 0.044}
+hours by tag position {'ok': 143.6, 'moved': 31.6, 'unknown': 12.3}
+tags with moved stretches, hours {'sw14_119b': 1.9, 'sw15_061b': 0.9, 'sw15_078a': 3.4, 'sw15_078c': 2.7, 'sw15_090b': 9.0, 'sw15_090c': 5.8, 'sw15_091b': 1.8, 'sw15_100b': 1.4, 'sw16_115a': 4.7}
+phase, kappa 0.87 (dates 0.78 to 0.93, n=14) | 0.87 (encounters 0.78 to 0.93, n=11)
+phase, kappa where the tag position is ok 0.89 (dates 0.80 to 0.94, n=13)
+surface, overlap 0.98 (dates 0.95 to 1.00, n=14) | shifted 0.19 (dates 0.02 to 0.50, n=14)
+shallow, overlap 0.88 (dates 0.63 to 1.00, n=11) | shifted 0.28 (dates 0.07 to 0.58, n=11)
+descent, overlap 0.85 (dates 0.72 to 0.93, n=14) | shifted 0.06 (dates 0.01 to 0.10, n=14)
+bottom, overlap 0.88 (dates 0.47 to 0.95, n=14) | shifted 0.51 (dates 0.31 to 0.66, n=14)
+ascent, overlap 0.86 (dates 0.76 to 0.92, n=14) | shifted 0.04 (dates 0.00 to 0.14, n=14)
+level_at_surface, overlap 0.88 (dates 0.06 to 0.99, n=14) | shifted 0.11 (dates 0.00 to 0.27, n=14)
+drift_rest, overlap 0.97 (dates 0.93 to 1.00, n=7) | shifted 0.28 (dates 0.00 to 0.53, n=7) | 0.97 (encounters 0.93 to 0.99, n=6)
+strokes in deep dives, both sensors see them 0.83 (dates 0.58 to 0.94, n=14) | shifted 0.23 (dates 0.18 to 0.39, n=14)
+strokes in deep dives, one sensor nearly blind 0.60 (dates 0.36 to 0.76, n=14) | shifted 0.24 (dates 0.21 to 0.30, n=14)
+strokes in 30 s below the surface, within one 0.82 (dates 0.68 to 0.91, n=14) | shifted 0.52 (dates 0.41 to 0.60, n=14)
+turn, surface, rank correlation 0.68 (dates 0.52 to 0.83, n=14)
+turn, shallow, rank correlation 0.70 (dates 0.51 to 0.94, n=11)
+turn, descent, rank correlation 0.59 (dates 0.36 to 0.80, n=14)
+turn, bottom, rank correlation 0.45 (dates 0.29 to 0.82, n=14)
+turn, ascent, rank correlation 0.76 (dates 0.62 to 0.88, n=14)
+largest burst in 10 s, rank correlation 0.73 (dates 0.58 to 0.88, n=14)
+bottom phase: on its side 0.29, inverted 0.29 of the time
+
+LATER SAMPLES (lookahead.py)
+1097 cuts of 27 records
+phase, now: differs from the published label in 0.108 | surface 0.00 of 254, shallow 0.04 of 99, descent 0.24 of 148, bottom 0.00 of 476, ascent 0.66 of 120
+phase, ago10: differs from the published label in 0.108 | surface 0.00 of 251, shallow 0.05 of 102, descent 0.23 of 147, bottom 0.00 of 476, ascent 0.65 of 121
+phase, ago30: differs from the published label in 0.097 | surface 0.00 of 258, shallow 0.02 of 99, descent 0.19 of 150, bottom 0.00 of 471, ascent 0.64 of 119
+phase, ago60: differs from the published label in 0.081 | surface 0.00 of 257, shallow 0.02 of 98, descent 0.14 of 157, bottom 0.00 of 469, ascent 0.56 of 116
+phase, ago120: differs from the published label in 0.056 | surface 0.00 of 260, shallow 0.01 of 100, descent 0.03 of 155, bottom 0.00 of 464, ascent 0.47 of 118
+phase, dives finished 60 s before: 30 of 14411618 seconds differ
+behaviour, now: differs from the published label in 0.244 | unlabelled 0.00 of 829, level_at_surface 1.00 of 212, drift_rest 1.00 of 56
+behaviour, ago10: differs from the published label in 0.026 | unlabelled 0.01 of 831, level_at_surface 0.05 of 210, drift_rest 0.18 of 56
+behaviour, ago30: differs from the published label in 0.006 | unlabelled 0.00 of 828, level_at_surface 0.00 of 214, drift_rest 0.11 of 55
+behaviour, ago60: differs from the published label in 0.002 | unlabelled 0.00 of 831, level_at_surface 0.00 of 215, drift_rest 0.04 of 51
+behaviour, ago120: differs from the published label in 0.000 | unlabelled 0.00 of 831, level_at_surface 0.00 of 215, drift_rest 0.00 of 51
+behaviour, dives finished 60 s before: 11 of 14411618 seconds differ

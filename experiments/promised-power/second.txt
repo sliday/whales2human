@@ -1,0 +1,6 @@
+merged plans: 32 tests, 25.4 promised, 10 passed; chance of so few if independent 5.5e-13; cut 0.369 (0.230 to 0.522)
+open pull requests: 16 tests, 11.3 promised, 4 passed; chance of so few if independent 3.9e-06; cut 0.345 (0.136 to 0.615)
+foretold for them by the cut of the merged plans: 4.3, middle 95% 1 to 7
+4 or fewer at that cut: 0.558, in 200000 random draws 0.556
+both: 48 tests, 36.6 promised, 14 passed; chance of so few if independent below 1e-13; cut 0.363 (0.247 to 0.489)
+both with the plans found late: 55 tests, 40.6 promised, 17 passed; chance of so few if independent below 1e-13; cut 0.397 (0.283 to 0.522)

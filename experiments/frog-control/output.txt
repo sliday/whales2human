@@ -1,0 +1,213 @@
+=== gate
+fg080526 a among b: calls 3074, R 0.375, wrong clocks at most 0.218, mean position 0.39, in the middle half 0.72
+  fg080526 b among a: calls 2601, R 0.470, wrong clocks at most 0.235, mean position 0.63, in the middle half 0.71
+  fg080526 a among c: calls 2403, R 0.421, wrong clocks at most 0.179, mean position 0.44, in the middle half 0.76
+  fg080526 c among a: calls 2281, R 0.454, wrong clocks at most 0.192, mean position 0.56, in the middle half 0.76
+  fg080526 b among c: calls 2075, R 0.293, wrong clocks at most 0.218, mean position 0.53, in the middle half 0.68
+  fg080526 c among b: calls 2365, R 0.276, wrong clocks at most 0.187, mean position 0.47, in the middle half 0.70
+fg080526: mean R 0.382, wrong clocks 0.064, highest 0.148, clocks with no direction of 200 calls 59
+  fg080616 a among b: calls 1968, R 0.781, wrong clocks at most 0.215, mean position 0.48, in the middle half 0.94
+  fg080616 b among a: calls 1918, R 0.803, wrong clocks at most 0.222, mean position 0.52, in the middle half 0.94
+  fg080616 a among c: calls 1452, R 0.336, wrong clocks at most 0.134, mean position 0.49, in the middle half 0.71
+  fg080616 c among a: calls 1138, R 0.557, wrong clocks at most 0.172, mean position 0.51, in the middle half 0.81
+  fg080616 b among c: calls 3846, R 0.416, wrong clocks at most 0.156, mean position 0.37, in the middle half 0.70
+  fg080616 c among b: calls 3421, R 0.439, wrong clocks at most 0.178, mean position 0.66, in the middle half 0.67
+fg080616: mean R 0.555, wrong clocks 0.058, highest 0.135, clocks with no direction of 200 calls 0
+  fg080617 a among b: calls 3602, R 0.396, wrong clocks at most 0.168, mean position 0.40, in the middle half 0.78
+  fg080617 b among a: calls 3321, R 0.416, wrong clocks at most 0.181, mean position 0.60, in the middle half 0.77
+  fg080617 a among c: calls 5019, R 0.244, wrong clocks at most 0.195, mean position 0.61, in the middle half 0.63
+  fg080617 c among a: calls 5675, R 0.198, wrong clocks at most 0.156, mean position 0.40, in the middle half 0.63
+  fg080617 b among c: calls 4031, R 0.553, wrong clocks at most 0.180, mean position 0.63, in the middle half 0.76
+  fg080617 c among b: calls 4915, R 0.440, wrong clocks at most 0.150, mean position 0.39, in the middle half 0.76
+fg080617: mean R 0.375, wrong clocks 0.048, highest 0.140, clocks with no direction of 200 calls 0
+  fg090529 a among b: calls 1268, R 0.474, wrong clocks at most 0.149, mean position 0.51, in the middle half 0.80
+  fg090529 b among a: calls 1452, R 0.410, wrong clocks at most 0.144, mean position 0.49, in the middle half 0.79
+  fg090529 a among c: calls 1053, R 0.387, wrong clocks at most 0.174, mean position 0.69, in the middle half 0.65
+  fg090529 c among a: calls 1329, R 0.298, wrong clocks at most 0.133, mean position 0.35, in the middle half 0.67
+  fg090529 b among c: calls 3908, R 0.683, wrong clocks at most 0.244, mean position 0.56, in the middle half 0.87
+  fg090529 c among b: calls 4031, R 0.631, wrong clocks at most 0.231, mean position 0.44, in the middle half 0.86
+fg090529: mean R 0.481, wrong clocks 0.063, highest 0.193, clocks with no direction of 200 calls 8
+gate: above every wrong clock on 4 of 4 nights, PASSED
+
+=== frozen
+scale 1.6556, calls 46075, silences as they are
+minutes left out around shared clicks: {'fg080526a': 0, 'fg080526b': 0, 'fg080526c': 0, 'fg080616a': 1, 'fg080616b': 1, 'fg080616c': 0, 'fg080617a': 2, 'fg080617b': 1, 'fg080617c': 2, 'fg090529a': 0, 'fg090529b': 0, 'fg090529c': 0}
+timing: 216 wrong clocks, raw mean -0.3194 sd 0.1188, score sd 0.256, highest 0.73, 99th 0.63
+  TRUE CLOCK: raw 2.0879, score 5.86, p 0.0046 (upper), 1.0000 (lower)
+    new dates alone: score 5.86, p 0.0046 (upper), 1.0000 (lower)
+    fg080526: alone +2.90; without it 6.84, p 0.0046
+    fg080616: alone +6.90; without it 5.51, p 0.0046
+    fg080617: alone +8.80; without it 4.88, p 0.0046
+    fg090529: alone +4.84; without it 6.20, p 0.0046
+position: 216 wrong clocks, raw mean 2.0019 sd 0.6123, score sd 0.340, highest 1.10, 99th 0.89
+  TRUE CLOCK: raw 49.7085, score 28.75, p 0.0046 (upper), 1.0000 (lower)
+    new dates alone: score 28.75, p 0.0046 (upper), 1.0000 (lower)
+    fg080526: alone +21.36; without it 31.22, p 0.0046
+    fg080616: alone +37.14; without it 25.96, p 0.0046
+    fg080617: alone +34.54; without it 26.83, p 0.0046
+    fg090529: alone +21.98; without it 31.01, p 0.0046
+
+=== frozen stitch
+scale 1.6556, calls 46075, silences shortened
+minutes left out around shared clicks: {'fg080526a': 0, 'fg080526b': 0, 'fg080526c': 0, 'fg080616a': 1, 'fg080616b': 1, 'fg080616c': 0, 'fg080617a': 1, 'fg080617b': 1, 'fg080617c': 1, 'fg090529a': 0, 'fg090529b': 0, 'fg090529c': 0}
+timing: 216 wrong clocks, raw mean -0.5113 sd 0.1201, score sd 0.274, highest 0.72, 99th 0.64
+  TRUE CLOCK: raw 2.3124, score 6.94, p 0.0046 (upper), 1.0000 (lower)
+    new dates alone: score 6.94, p 0.0046 (upper), 1.0000 (lower)
+    fg080526: alone +4.73; without it 7.68, p 0.0046
+    fg080616: alone +7.86; without it 6.64, p 0.0046
+    fg080617: alone +8.85; without it 6.31, p 0.0046
+    fg090529: alone +6.34; without it 7.14, p 0.0046
+position: 216 wrong clocks, raw mean 3.1448 sd 0.7423, score sd 0.503, highest 1.51, 99th 1.25
+  TRUE CLOCK: raw 53.1056, score 34.98, p 0.0046 (upper), 1.0000 (lower)
+    new dates alone: score 34.98, p 0.0046 (upper), 1.0000 (lower)
+    fg080526: alone +22.49; without it 39.15, p 0.0046
+    fg080616: alone +42.66; without it 32.43, p 0.0046
+    fg080617: alone +35.34; without it 34.87, p 0.0046
+    fg090529: alone +39.45; without it 33.49, p 0.0046
+
+=== fair stitched
+stitched: 24 directions, 4 dates. Clicks that can be scored: true clock 48456, in stretches 48186, worlds 47274, wrong clocks 36999
+NOBODY ANSWERS, worlds at the true clock (2000). Wrong clocks say yes: timing 0.0%, position 100.0%
+  timing: mean score -0.69, sd 0.14, 99th percentile of wrong clocks 0.64
+  position: mean score +2.79, sd 0.21, 99th percentile of wrong clocks 1.25
+NOBODY ANSWERS, real partner 10 to 60 s off (12 clocks)
+  wrong clocks say yes: timing 0.0%, position 58.3%
+  two levels, timing: yes 0 of 12, scores +10:+0.14 -10:+0.05 +15:-0.09 -15:-0.21 +20:-0.02 -20:+0.06 +30:+0.53 -30:-0.15 +45:+0.41 -45:-0.30 +60:-0.46 -60:+0.48
+    wrong clocks, mean score by error: 120-300 s +0.15, 300-600 s +0.07, 600-900 s +0.13, 900-1200 s +0.04; sd 0.35, 99th 0.80, empty 0
+  two levels, position: yes 6 of 12, scores +10:+2.16 -10:+2.72 +15:+2.08 -15:+1.72 +20:+1.55 -20:+1.72 +30:+0.48 -30:+1.09 +45:-0.20 -45:+0.23 +60:-0.31 -60:-0.06
+    wrong clocks, mean score by error: 120-300 s -0.19, 300-600 s -0.16, 600-900 s -0.20, 900-1200 s -0.09; sd 0.44, 99th 0.88, empty 0
+TRUE CLOCK, wrong clocks as in T-429, timing: score 6.94, p 0.0046, one date left out at worst 0.0046, YES; dates +4.73 +7.86 +8.85 +6.34
+TRUE CLOCK, wrong clocks as in T-429, position: score 34.98, p 0.0046, one date left out at worst 0.0046, YES; dates +22.49 +42.66 +35.34 +39.45
+TRUE CLOCK, two levels, timing: score 11.79, p 0.0046, one date left out at worst 0.0046, YES; dates +7.44 +13.85 +13.59 +12.27
+TRUE CLOCK, two levels, position: score 35.07, p 0.0046, one date left out at worst 0.0046, YES; dates +22.86 +46.31 +42.48 +28.61
+  the whole rule: timing 100.0%, position 100.0%
+0 of 12 pairs coupled: yes in timing 0.4%, position 0.0%
+1 of 12 pairs coupled: yes in timing 3.6%, position 1.8%
+2 of 12 pairs coupled: yes in timing 52.0%, position 80.9%
+3 of 12 pairs coupled: yes in timing 86.8%, position 97.9%
+4 of 12 pairs coupled: yes in timing 98.0%, position 100.0%
+5 of 12 pairs coupled: yes in timing 99.9%, position 100.0%
+6 of 12 pairs coupled: yes in timing 100.0%, position 100.0%
+7 of 12 pairs coupled: yes in timing 100.0%, position 100.0%
+8 of 12 pairs coupled: yes in timing 100.0%, position 100.0%
+9 of 12 pairs coupled: yes in timing 100.0%, position 100.0%
+10 of 12 pairs coupled: yes in timing 100.0%, position 100.0%
+11 of 12 pairs coupled: yes in timing 100.0%, position 100.0%
+12 of 12 pairs coupled: yes in timing 100.0%, position 100.0%
+2% of stretches coupled: yes in timing 0.3%, position 0.1%
+5% of stretches coupled: yes in timing 5.1%, position 5.8%
+10% of stretches coupled: yes in timing 45.6%, position 58.9%
+25% of stretches coupled: yes in timing 100.0%, position 100.0%
+50% of stretches coupled: yes in timing 100.0%, position 100.0%
+stitched, 3 ms planted in every gap, 200 worlds: two levels yes in timing 0.0%, position 0.0%; wrong clocks timing 0.0%, position 100.0%; mean timing score 0.18
+stitched, 10 ms planted in every gap, 200 worlds: two levels yes in timing 41.0%, position 0.0%; wrong clocks timing 0.0%, position 100.0%; mean timing score 0.90
+stitched, 20 ms planted in every gap, 200 worlds: two levels yes in timing 100.0%, position 0.0%; wrong clocks timing 93.0%, position 100.0%; mean timing score 2.91
+stitched, 40 ms planted in every gap, 200 worlds: two levels yes in timing 100.0%, position 100.0%; wrong clocks timing 100.0%, position 100.0%; mean timing score 8.45
+
+=== fair asis, after the repair of 24 December
+asis: 24 directions, 4 dates. Clicks that can be scored: true clock 48510, in stretches 48240, worlds 47338, wrong clocks 7151
+NOBODY ANSWERS, worlds at the true clock (2000). Wrong clocks say yes: timing 0.0%, position 100.0%
+  timing: mean score -1.47, sd 0.14, 99th percentile of wrong clocks 0.63
+  position: mean score +3.37, sd 0.17, 99th percentile of wrong clocks 0.89
+NOBODY ANSWERS, real partner 10 to 60 s off (12 clocks)
+  wrong clocks say yes: timing 0.0%, position 66.7%
+  two levels, timing: yes 0 of 12, scores +10:+0.25 -10:-0.34 +15:-0.37 -15:-0.49 +20:-0.39 -20:-0.09 +30:-0.06 -30:-0.86 +45:+0.46 -45:-0.21 +60:+0.19 -60:+0.30
+    wrong clocks, mean score by error: 120-300 s +0.16, 300-600 s -0.60, 600-900 s +0.17, 900-1200 s +0.36; sd 1.63, 99th 3.74, empty 551
+  two levels, position: yes 0 of 12, scores +10:+3.23 -10:+3.35 +15:+2.68 -15:+2.19 +20:+1.40 -20:+1.55 +30:+1.29 -30:+1.97 +45:+0.36 -45:+0.50 +60:+0.80 -60:+0.49
+    wrong clocks, mean score by error: 120-300 s -0.01, 300-600 s -0.14, 600-900 s -0.22, 900-1200 s -0.17; sd 1.51, 99th 4.88, empty 551
+TRUE CLOCK, wrong clocks as in T-429, timing: score 5.86, p 0.0046, one date left out at worst 0.0046, YES; dates +2.90 +6.90 +8.80 +4.84
+TRUE CLOCK, wrong clocks as in T-429, position: score 28.75, p 0.0046, one date left out at worst 0.0046, YES; dates +21.36 +37.14 +34.54 +21.98
+TRUE CLOCK, two levels, timing: score 11.30, p 0.0046, one date left out at worst 0.0046, YES; dates +7.79 +12.12 +13.17 +12.13
+TRUE CLOCK, two levels, position: score 34.74, p 0.0046, one date left out at worst 0.0046, YES; dates +21.99 +46.29 +43.14 +27.55
+  the whole rule: timing 100.0%, position 100.0%
+
+=== fair whales clall.txt
+whales: 22 directions, 8 dates. Clicks that can be scored: true clock 267858, in stretches 267564, worlds 257124, wrong clocks 235569
+NOBODY ANSWERS, worlds at the true clock (2000). Wrong clocks say yes: timing 0.1%, position 0.0%
+  timing: mean score +0.02, sd 0.20, 99th percentile of wrong clocks 0.54
+  position: mean score -0.49, sd 0.20, 99th percentile of wrong clocks 0.62
+NOBODY ANSWERS, real partner 10 to 60 s off (12 clocks)
+  wrong clocks say yes: timing 0.0%, position 16.7%
+  two levels, timing: yes 0 of 12, scores +10:+0.74 -10:-0.25 +15:+1.01 -15:-0.07 +20:+0.52 -20:-0.50 +30:+0.35 -30:+0.12 +45:+0.15 -45:+0.07 +60:+0.11 -60:+0.02
+    wrong clocks, mean score by error: 120-300 s +0.20, 300-600 s +0.23, 600-900 s +0.23, 900-1200 s +0.16; sd 0.39, 99th 1.05, empty 0
+  two levels, position: yes 0 of 12, scores +10:+1.37 -10:+0.91 +15:+0.90 -15:+0.96 +20:+0.90 -20:+0.63 +30:+1.19 -30:+0.85 +45:+1.68 -45:+1.67 +60:+1.11 -60:+1.33
+    wrong clocks, mean score by error: 120-300 s +1.04, 300-600 s +1.19, 600-900 s +0.82, 900-1200 s +0.80; sd 0.44, 99th 1.91, empty 0
+TRUE CLOCK, wrong clocks as in T-429, timing: score 0.18, p 0.2442, one date left out at worst 0.3594, no; dates +0.57 +0.35 +0.78 -0.30 +0.75 -0.26 -0.16 -0.28
+TRUE CLOCK, wrong clocks as in T-429, position: score 0.35, p 0.2028, one date left out at worst 0.2535, no; dates +0.34 +0.35 +0.59 +0.97 +1.14 +0.91 +0.57 -2.05
+TRUE CLOCK, two levels, timing: score 0.28, p 0.3963, one date left out at worst 0.5899, no; dates +1.00 -0.27 +1.78 -1.29 +0.90 -1.33 +2.17 -0.72
+TRUE CLOCK, two levels, position: score 1.09, p 0.3733, one date left out at worst 0.5484, no; dates +0.35 +1.99 +1.55 +2.59 +2.38 +0.84 +1.55 -2.56
+  the whole rule: timing 0.0%, position 0.0%
+whales, 1 ms planted in every gap, 200 worlds: two levels yes in timing 0.0%, position 0.0%; wrong clocks timing 0.5%, position 0.0%; mean timing score 0.12
+whales, 2 ms planted in every gap, 200 worlds: two levels yes in timing 0.5%, position 0.0%; wrong clocks timing 24.5%, position 0.0%; mean timing score 0.58
+whales, 3 ms planted in every gap, 200 worlds: two levels yes in timing 83.0%, position 0.0%; wrong clocks timing 99.5%, position 0.0%; mean timing score 1.40
+whales, 5 ms planted in every gap, 200 worlds: two levels yes in timing 100.0%, position 0.0%; wrong clocks timing 100.0%, position 0.0%; mean timing score 4.12
+
+=== fair whales13 clall.txt
+whales13: 26 directions, 8 dates. Clicks that can be scored: true clock 346440, in stretches 346146, worlds 332759, wrong clocks 311812
+NOBODY ANSWERS, worlds at the true clock (2000). Wrong clocks say yes: timing 0.1%, position 0.0%
+  timing: mean score +0.00, sd 0.20, 99th percentile of wrong clocks 0.52
+  position: mean score -0.56, sd 0.19, 99th percentile of wrong clocks 0.64
+NOBODY ANSWERS, real partner 10 to 60 s off (12 clocks)
+  wrong clocks say yes: timing 0.0%, position 8.3%
+  two levels, timing: yes 0 of 12, scores +10:+0.52 -10:-0.24 +15:+0.54 -15:+0.02 +20:+0.45 -20:-0.01 +30:+0.36 -30:+0.22 +45:+0.10 -45:-0.04 +60:-0.09 -60:-0.03
+    wrong clocks, mean score by error: 120-300 s +0.18, 300-600 s +0.22, 600-900 s +0.25, 900-1200 s +0.20; sd 0.36, 99th 0.95, empty 0
+  two levels, position: yes 0 of 12, scores +10:+1.39 -10:+0.97 +15:+1.10 -15:+1.04 +20:+1.07 -20:+0.78 +30:+1.24 -30:+0.81 +45:+1.56 -45:+1.59 +60:+1.19 -60:+1.52
+    wrong clocks, mean score by error: 120-300 s +1.09, 300-600 s +1.22, 600-900 s +0.80, 900-1200 s +0.71; sd 0.43, 99th 1.76, empty 0
+TRUE CLOCK, wrong clocks as in T-429, timing: score 0.08, p 0.3548, one date left out at worst 0.5069, no; dates +0.57 +0.35 -0.01 -0.30 +0.75 -0.26 -0.16 -0.28
+TRUE CLOCK, wrong clocks as in T-429, position: score 0.32, p 0.2442, one date left out at worst 0.3088, no; dates +0.34 +0.35 +0.31 +0.97 +1.14 +0.91 +0.57 -2.05
+TRUE CLOCK, two levels, timing: score 0.11, p 0.5853, one date left out at worst 0.7650, no; dates +0.96 -0.37 +0.50 -1.25 +1.01 -1.37 +2.00 -0.59
+TRUE CLOCK, two levels, position: score 1.15, p 0.3272, one date left out at worst 0.4885, no; dates +0.34 +2.02 +1.46 +2.97 +2.50 +0.98 +1.54 -2.63
+  the whole rule: timing 0.0%, position 0.0%
+
+=== more
+times x 1.4, timing: score 6.80, p 0.0046, one date left out at worst 0.0046, YES; dates +4.35 +7.73 +9.38 +5.75
+times x 1.4, position: score 33.42, p 0.0046, one date left out at worst 0.0046, YES; dates +21.79 +39.85 +36.96 +35.10
+times x 2.0, timing: score 7.32, p 0.0046, one date left out at worst 0.0046, YES; dates +4.81 +8.14 +9.53 +6.79
+times x 2.0, position: score 35.97, p 0.0046, one date left out at worst 0.0046, YES; dates +21.81 +44.27 +39.28 +38.51
+only the true delay, timing: score 5.66, p 0.0046, one date left out at worst 0.0046, YES; dates +2.82 +5.06 +7.12 +7.63
+only the true delay, position: score 55.27, p 0.0046, one date left out at worst 0.0046, YES; dates +32.57 +63.60 +53.71 +71.18
+neighbours, 0.5 m, timing: score 8.01, p 0.0046, one date left out at worst 0.0046, YES; dates +4.66 +10.97 +7.93 +8.48
+neighbours, 0.5 m, position: score 39.15, p 0.0046, one date left out at worst 0.0046, YES; dates +21.90 +50.01 +37.68 +47.02
+ends of the row, 1 m, timing: score 4.83, p 0.0046, one date left out at worst 0.0046, YES; dates +4.86 +1.71 +10.70 +2.06
+ends of the row, 1 m, position: score 26.99, p 0.0046, one date left out at worst 0.0046, YES; dates +23.68 +29.42 +30.57 +24.31
+  fg080526a/b: calls less than 1 ms apart 45
+  fg080526a/c: calls less than 1 ms apart 24
+  fg080526b/c: calls less than 1 ms apart 22
+  fg080616a/b: calls less than 1 ms apart 10
+  fg080616a/c: calls less than 1 ms apart 5
+  fg080616b/c: calls less than 1 ms apart 74
+  fg080617a/b: calls less than 1 ms apart 33
+  fg080617a/c: calls less than 1 ms apart 119
+  fg080617b/c: calls less than 1 ms apart 56
+  fg090529a/b: calls less than 1 ms apart 25
+  fg090529a/c: calls less than 1 ms apart 20
+  fg090529b/c: calls less than 1 ms apart 23
+without 2730 calls within 5 ms (as published) of another frog's, taken out after the silences are cut, timing: score 6.18, p 0.0046, one date left out at worst 0.0046, YES; dates +3.06 +7.56 +7.87 +6.23
+without 2730 calls within 5 ms (as published) of another frog's, taken out after the silences are cut, position: score 33.24, p 0.0046, one date left out at worst 0.0046, YES; dates +22.89 +36.26 +32.64 +41.17
+the same, taken out before the silences are cut, timing: score 6.33, p 0.0046, one date left out at worst 0.0046, YES; dates +3.15 +7.56 +7.87 +6.76
+the same, taken out before the silences are cut, position: score 33.51, p 0.0046, one date left out at worst 0.0046, YES; dates +23.19 +36.26 +32.64 +41.96
+  left out as shared: {'fg080616a': 10, 'fg080616b': 10, 'fg080617a': 10, 'fg080617b': 10, 'fg080617c': 20}
+clock wrong by 0 s, score against wrong clocks: timing 6.94, position 34.98
+clock wrong by 0.5 s, score against wrong clocks: timing 6.26, position 35.47
+clock wrong by 1 s, score against wrong clocks: timing 6.69, position 34.22
+clock wrong by 2 s, score against wrong clocks: timing 5.61, position 30.28
+clock wrong by 5 s, score against wrong clocks: timing 1.44, position 11.39
+clock wrong by 11 s, score against wrong clocks: timing -0.47, position 3.38
+
+=== near
+the same error for both directions, wrong clocks, timing: yes 0 of 12, scores +10:-0.53 -10:-0.39 +15:-0.45 -15:-0.66 +20:-0.64 -20:-0.23 +30:-0.14 -30:-0.25 +45:-0.44 -45:-0.20 +60:-0.30 -60:-0.15; highest wrong clock 0.72
+  the same error for both directions, wrong clocks, position: yes 8 of 12, scores +10:+3.65 -10:+3.75 +15:+2.75 -15:+2.73 +20:+2.15 -20:+2.82 +30:+1.40 -30:+2.05 +45:+1.19 -45:+1.34 +60:+1.36 -60:+1.59; highest wrong clock 1.51
+
+=== near clall.txt
+the same error for both directions, wrong clocks, timing: yes 1 of 12, scores +10:+0.22 -10:+0.26 +15:+0.66 -15:+0.06 +20:+0.32 -20:-0.04 +30:+0.54 -30:-0.20 +45:+0.10 -45:+0.07 +60:+0.12 -60:-0.02; highest wrong clock 0.63
+  the same error for both directions, wrong clocks, position: yes 2 of 12, scores +10:+0.48 -10:+0.50 +15:+0.25 -15:+0.56 +20:+0.07 -20:+0.30 +30:+0.39 -30:+0.24 +45:+0.87 -45:+0.72 +60:+0.42 -60:+0.71; highest wrong clock 0.76
+
+=== part clall.txt
+5 ms in 25% of the partner's stretches: wrong clocks yes in timing 73.5%, position 0.0%
+5 ms in 50% of the partner's stretches: wrong clocks yes in timing 100.0%, position 0.0%
+10 ms in 10% of the partner's stretches: wrong clocks yes in timing 88.0%, position 0.0%
+10 ms in 25% of the partner's stretches: wrong clocks yes in timing 100.0%, position 0.0%
+20 ms in 5% of the partner's stretches: wrong clocks yes in timing 91.0%, position 0.0%
+20 ms in 10% of the partner's stretches: wrong clocks yes in timing 100.0%, position 0.0%
+40 ms in 5% of the partner's stretches: wrong clocks yes in timing 96.5%, position 9.0%
+40 ms in 10% of the partner's stretches: wrong clocks yes in timing 100.0%, position 60.0%

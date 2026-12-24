@@ -1,0 +1,24 @@
+ml
+  pull -0.3:   9.48 below the best | shared  172 m,  2.7 h | own   59 m,  1.1 h | noise  80 m
+  pull -0.2:   5.56 below the best | shared  159 m,  2.4 h | own   65 m,  1.1 h | noise  77 m
+  pull -0.1:   2.69 below the best | shared  147 m,  2.2 h | own   70 m,  1.1 h | noise  75 m
+  pull +0.0:   0.94 below the best | shared  134 m,  1.9 h | own   74 m,  1.1 h | noise  73 m
+  pull +0.1:   0.24 below the best | shared  123 m,  1.5 h | own   79 m,  1.2 h | noise  71 m
+  pull +0.2:   0.29 below the best | shared  112 m,  1.0 h | own   85 m,  1.2 h | noise  66 m
+  pull +0.3:   0.00 below the best | shared   99 m,  0.5 h | own   96 m,  1.4 h | noise  55 m
+  pull +0.4:   0.05 below the best | shared   97 m,  0.5 h | own   97 m,  1.3 h | noise  54 m
+  pull +0.5:   2.25 below the best | shared   96 m,  0.5 h | own   98 m,  1.2 h | noise  52 m
+  pull +0.6:   6.56 below the best | shared   96 m,  0.5 h | own  101 m,  1.1 h | noise  50 m
+  pull +0.7:  12.78 below the best | shared   99 m,  0.5 h | own  104 m,  1.1 h | noise  46 m
+reml
+  pull -0.3:   9.57 below the best | shared  182 m,  3.0 h | own   64 m,  1.5 h | noise  80 m
+  pull -0.2:   5.70 below the best | shared  168 m,  2.7 h | own   69 m,  1.4 h | noise  77 m
+  pull -0.1:   2.91 below the best | shared  154 m,  2.4 h | own   74 m,  1.4 h | noise  75 m
+  pull +0.0:   1.24 below the best | shared  140 m,  2.0 h | own   79 m,  1.4 h | noise  74 m
+  pull +0.1:   0.64 below the best | shared  127 m,  1.6 h | own   84 m,  1.4 h | noise  71 m
+  pull +0.2:   0.73 below the best | shared  113 m,  1.0 h | own   91 m,  1.5 h | noise  66 m
+  pull +0.3:   0.00 below the best | shared   99 m,  0.5 h | own  102 m,  1.8 h | noise  56 m
+  pull +0.4:   0.28 below the best | shared   98 m,  0.5 h | own  102 m,  1.6 h | noise  55 m
+  pull +0.5:   2.56 below the best | shared   98 m,  0.5 h | own  103 m,  1.4 h | noise  53 m
+  pull +0.6:   6.79 below the best | shared   99 m,  0.5 h | own  105 m,  1.3 h | noise  50 m
+  pull +0.7:  12.77 below the best | shared  102 m,  0.5 h | own  109 m,  1.2 h | noise  45 m

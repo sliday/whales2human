@@ -1,0 +1,4 @@
+T-429's score, 99th percentile of wrong clocks 0.54 (its own limit)
+dodge 30 ms within 15 ms: above that limit in 4 of 40, mean +0.12
+dodge 50 ms within 15 ms: above that limit in 28 of 40, mean +0.68
+dodge 80 ms within 40 ms: above that limit in 40 of 40, mean +16.16

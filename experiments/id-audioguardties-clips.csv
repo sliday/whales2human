@@ -1,0 +1,89 @@
+panel,clip,day,role,sets,baseline,lags,slots,sensitive
+duration,172,2005-02-01,reference,2,146,146,92,0
+duration,173,2005-02-01,reference,2,150,150,118,0
+duration,174,2005-02-01,reference,1,150,150,109,0
+duration,175,2005-02-01,reference,1,150,150,54,0
+duration,177,2005-02-01,reference,1,150,150,86,0
+duration,178,2005-02-01,reference,2,150,150,110,0
+duration,179,2005-02-01,reference,2,150,150,89,0
+duration,18,2005-01-23,reference,1,148,148,98,0
+duration,180,2005-02-01,reference,1,150,150,95,0
+duration,181,2005-02-01,reference,1,150,150,87,0
+duration,182,2005-02-01,reference,1,150,150,42,0
+duration,183,2005-02-01,reference,1,150,150,92,0
+duration,184,2005-02-01,reference,1,140,140,7,0
+duration,185,2005-02-01,reference,1,140,140,36,0
+duration,186,2005-02-01,reference,1,140,140,83,0
+duration,187,2005-02-01,reference,1,136,136,142,0
+duration,189,2005-02-01,reference,1,139,139,101,0
+duration,19,2005-01-23,reference,1,148,148,159,0
+duration,191,2005-02-01,reference,1,139,139,116,0
+duration,192,2005-02-01,reference,1,135,135,184,0
+duration,193,2005-02-01,reference,1,135,135,166,0
+duration,196,2005-02-01,reference,1,139,139,139,0
+duration,201,2005-02-02,reference,1,147,147,61,0
+duration,202,2005-02-02,reference,1,145,145,39,0
+duration,203,2005-02-02,reference,1,147,147,39,0
+duration,204,2005-02-02,reference,1,139,139,38,0
+duration,206,2005-02-02,reference,1,143,143,38,0
+duration,207,2005-02-02,reference,1,139,139,36,0
+duration,208,2005-02-02,reference,1,139,139,27,0
+duration,209,2005-02-03,query,1,112,112,75,0
+duration,210,2005-02-03,query,1,120,120,130,0
+duration,216,2005-02-03,query,1,145,145,113,0
+duration,217,2005-02-03,query,2,148,148,61,0
+duration,218,2005-02-03,query,1,148,148,92,0
+duration,22,2005-01-23,reference,3,148,144 148,165,23
+duration,234,2005-02-03,query,2,154,152 154,147,0
+duration,235,2005-02-03,query,3,150,150 152,143,82
+duration,236,2005-02-03,query,3,150,150 154,143,82
+duration,237,2005-02-03,query,3,150,150,148,0
+duration,238,2005-02-03,query,3,150,150,113,0
+duration,239,2005-02-03,query,1,150,150,121,0
+duration,24,2005-01-23,reference,2,148,148,150,0
+duration,240,2005-02-03,query,2,150,150,105,0
+duration,241,2005-02-03,query,2,150,150,61,0
+duration,242,2005-02-03,query,1,89,89,46,0
+duration,243,2005-02-03,query,2,150,149 150,46,37
+duration,244,2005-02-03,query,2,149,149,25,0
+duration,245,2005-02-03,query,1,149,149,28,0
+duration,256,2005-02-03,query,2,148,148,61,0
+duration,257,2005-02-03,query,2,148,148,25,0
+duration,26,2005-01-23,reference,1,150,150,12,0
+duration,278,2005-02-07,query,1,122,122,35,0
+duration,28,2005-01-23,reference,3,150,149 150,30,15
+duration,283,2005-02-07,query,1,149,149,35,0
+duration,29,2005-01-23,reference,2,150,150,30,0
+duration,30,2005-01-23,reference,3,150,150,24,0
+duration,31,2005-01-23,reference,2,150,150,110,0
+duration,32,2005-01-23,reference,2,150,150,24,0
+duration,33,2005-01-23,reference,3,146,146 149,30,3
+duration,53,2005-01-23,reference,1,124,124,48,0
+duration,54,2005-01-23,reference,1,123,123,24,0
+duration,55,2005-01-23,reference,1,123,123,55,0
+duration,56,2005-01-23,reference,1,123,123,55,0
+duration,57,2005-01-23,reference,1,125,125,48,0
+duration,60,2005-01-23,reference,1,123,123,57,0
+duration,61,2005-01-23,reference,1,122,122,47,0
+duration,62,2005-01-23,reference,1,118,118,33,0
+duration,69,2005-01-23,reference,2,121,118 121,33,0
+duration,70,2005-01-23,reference,1,125,125,48,0
+unmixed,201,2005-02-02,reference,1,147,147,12,0
+unmixed,202,2005-02-02,reference,1,145,145,4,0
+unmixed,203,2005-02-02,reference,1,147,147,4,0
+unmixed,204,2005-02-02,reference,1,139,139,10,0
+unmixed,206,2005-02-02,reference,1,143,143,10,0
+unmixed,216,2005-02-03,query,1,145,145,13,0
+unmixed,235,2005-02-03,query,3,150,150 152,13,2
+unmixed,241,2005-02-03,query,2,150,150,2,0
+unmixed,242,2005-02-03,query,1,89,89,2,0
+unmixed,243,2005-02-03,query,2,150,149 150,2,1
+unmixed,244,2005-02-03,query,2,149,149,2,0
+unmixed,31,2005-01-23,reference,2,150,150,14,0
+unmixed,53,2005-01-23,reference,1,124,124,2,0
+unmixed,55,2005-01-23,reference,1,123,123,2,0
+unmixed,56,2005-01-23,reference,1,123,123,2,0
+unmixed,57,2005-01-23,reference,1,125,125,2,0
+unmixed,60,2005-01-23,reference,1,123,123,2,0
+unmixed,61,2005-01-23,reference,1,122,122,2,0
+unmixed,70,2005-01-23,reference,1,125,125,2,0

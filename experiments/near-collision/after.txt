@@ -1,0 +1,38 @@
+real step score -0.179
+30 ms later, heard half of the time: as low as the real pairs in 0 of 60, mean +0.93
+50 ms later, heard half of the time: as low as the real pairs in 0 of 60, mean +2.67
+50 ms later, heard a quarter of the time: as low as the real pairs in 0 of 60, mean +1.38
+80 ms within 40 ms as in bats, heard a quarter of the time: as low as the real pairs in 0 of 60, mean +9.40
+80 ms within 40 ms as in bats, heard a tenth of the time: as low as the real pairs in 0 of 60, mean +4.08
+30 ms away from the arrival: as low as the real pairs in 18 of 60, mean -0.01
+50 ms away from the arrival: as low as the real pairs in 0 of 60, mean +0.91
+50 ms later in half of the cases: as low as the real pairs in 0 of 60, mean +0.74
+5 s instead of 30 s left out beside shared clicks:
+NOT FOUND {'step': 0.7926, 'step without one': 0.894, 'skip': 0.0323, 'skip without one': 0.1429, 'before': 0.553, 'before without one': 0.7972}
+step: score -0.18, far clocks 95th 0.39, 99th 0.52; p against clocks wrong by 10 to 110 s 0.488
+  sw14_119: +0.37, p alone 0.295; without it p 0.876
+  sw15_061: -1.60, p alone 0.986; without it p 0.442
+  sw15_078: +0.19, p alone 0.253; without it p 0.834
+  sw15_090: -0.59, p alone 0.783; without it p 0.687
+  sw15_091: -0.02, p alone 0.502; without it p 0.806
+  sw18_140: +0.84, p alone 0.092; without it p 0.894
+  sw19_241: -0.84, p alone 0.866; without it p 0.682
+  sw21_215: +0.21, p alone 0.373; without it p 0.829
+skip: score +0.44, far clocks 95th 0.41, 99th 0.53; p against clocks wrong by 10 to 110 s 0.116
+  sw14_119: +1.34, p alone 0.051; without it p 0.138
+  sw15_061: +0.44, p alone 0.263; without it p 0.060
+  sw15_078: +0.42, p alone 0.111; without it p 0.055
+  sw15_090: -0.69, p alone 0.825; without it p 0.009
+  sw15_091: +0.59, p alone 0.226; without it p 0.055
+  sw18_140: +0.47, p alone 0.253; without it p 0.041
+  sw19_241: +1.30, p alone 0.018; without it p 0.143
+  sw21_215: -0.32, p alone 0.654; without it p 0.018
+before: score -0.04, far clocks 95th 0.43, 99th 0.70; p against clocks wrong by 10 to 110 s 0.419
+  sw14_119: +1.25, p alone 0.051; without it p 0.797
+  sw15_061: -0.19, p alone 0.590; without it p 0.507
+  sw15_078: +0.24, p alone 0.226; without it p 0.599
+  sw15_090: -1.06, p alone 0.940; without it p 0.369
+  sw15_091: -0.46, p alone 0.710; without it p 0.461
+  sw18_140: -0.20, p alone 0.590; without it p 0.530
+  sw19_241: +0.50, p alone 0.244; without it p 0.664
+  sw21_215: -0.44, p alone 0.756; without it p 0.456

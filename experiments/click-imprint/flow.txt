@@ -1,0 +1,6 @@
+page 182 margin 0 s vertices 28 range 1.143 to 1.724 m/s largest gap 8.05 s
+page 182 margin 3 s vertices 28 range 1.143 to 1.724 m/s largest gap 8.05 s
+page 182 margin 60 s vertices 61 range 0.996 to 1.724 m/s largest gap 9.00 s
+page 195 margin 0 s vertices 27 range 1.637 to 2.020 m/s largest gap 9.00 s
+page 195 margin 3 s vertices 27 range 1.637 to 2.020 m/s largest gap 9.00 s
+page 195 margin 60 s vertices 59 range 1.621 to 2.308 m/s largest gap 10.08 s

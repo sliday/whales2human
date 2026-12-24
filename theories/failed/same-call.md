@@ -11,6 +11,14 @@ The test could have seen a modest effect. If the kind of coda had pushed listene
 reached p ≤ .05 and 68–98% would have passed our whole rule.
 Weaker, delayed or purely personal reactions can still be missed.
 
+*Later check, 2026-12-23:* [asked by kind of coda, with dates weighted](../current/date-weights.md), the largest
+of five has p = .022 on these tags and .002 without sw133b. That is inconclusive, and the verdict here stays. Belly-down
+share leads again, in the same codas and with no new whale. With weights the vertical-speed hint below shrinks to 0.1% once
+each exchange's drift is taken out.
+
+**Added 2026-12-23 by @solucas1:** run on [people in meetings](../current/alike-control.md), this test misses listeners who do nod by kind of remark in 94 of
+100 samples of this size ([#2469](https://github.com/DenisSergeevitch/whales2human/pull/2469)). Its failure excludes regular pushes and not looser answers.
+
 @gulldan with Claude · [#1079](https://github.com/DenisSergeevitch/whales2human/pull/1079)
 · [plan and definitions](../../experiments/same-call/plan.md)
 · [first commit, before any score](https://github.com/gulldan/whales2human/commit/940ceead501ebf84e7c353ff465d3f7d681df6f3)

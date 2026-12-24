@@ -1,0 +1,13 @@
+850 pairs, 730 checked
+  one delay            middle 0.24, moved 0.24, 99% of the moved below 0.33, pairs above it 0.2%
+  one steady train     middle 0.56, moved 0.53, 99% of the moved below 0.90, pairs above it 2.2%
+  all pairs                                +0.37  95% [+0.28, +0.46]  850 pairs, 186 station-days, 134 of them above 0
+  without unchecked and suspicious pairs   +0.36  95% [+0.26, +0.46]  726 pairs, 167 station-days, 116 of them above 0
+  kept, 12 to 20 degrees apart             +0.59  95% [+0.45, +0.71]  125 pairs, 71 station-days, 54 of them above 0
+      paces within 1%: 8.0%, within 3%: 19.2%
+  kept, 20 to 45 degrees apart             +0.33  95% [+0.17, +0.47]  200 pairs, 100 station-days, 70 of them above 0
+      paces within 1%: 4.0%, within 3%: 13.0%
+  kept, 45 to 90 degrees apart             +0.38  95% [+0.17, +0.57]  141 pairs, 68 station-days, 46 of them above 0
+      paces within 1%: 0.0%, within 3%: 8.5%
+  kept, 90 to 180 degrees apart            +0.20  95% [+0.04, +0.36]  260 pairs, 94 station-days, 53 of them above 0
+      paces within 1%: 2.7%, within 3%: 8.8%

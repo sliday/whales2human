@@ -1,0 +1,9 @@
+constant rate  noise 0.1: passes 1.00
+constant rate  noise 0.2: passes 0.99
+constant rate  noise 0.3: passes 0.87
+half way       noise 0.1: passes 0.99
+half way       noise 0.2: passes 0.71
+half way       noise 0.3: passes 0.36
+no tie         noise 0.1: passes 0.03
+no tie         noise 0.2: passes 0.07
+no tie         noise 0.3: passes 0.05

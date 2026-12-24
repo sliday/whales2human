@@ -1,0 +1,36 @@
+1. one dolphin or two, trains split by row number
+   KS from row 123: pops 32, 2.58, one animal 95% 1.30
+   RR from row 156: pops 18, 12.21, one animal 95% 1.42
+   told apart: 16 of 18 (score.py printed 15 of 17)
+
+2. share of steps that change animal while both pop
+   real 205 of 215 steps, 95.3%; lone trains at random: median 82.7%, 95% 88.3%, p 0.0002
+   one for one throughout: real 14 of 18; at random median 4, 95% 7, p 0.0002
+
+3. the odd interval of train 14
+   interval 2 of male 2: 0.1203 s, 1.91 times the middle of his others (0.0602 to 0.0648 s)
+   RR trains in the order of the two sheets: pairs of intervals in the table / intervals of male A, male B from the directions
+      row 156: 8 / 8, 8
+      row 175: 6 / 6, 6
+      row 190: 7 / 7, 6   <- one interval too many for one male
+      row 206: 3 / 3, 3
+      row 215: 2 / 2, 3
+      row 223: 3 / 3, 3
+      row 232: 2 / 2, 3
+      row 240: 3 / 3, 3
+      row 249: 2 / 3, 2
+      row 257: 3 / 3, 3
+   male 1 first: goes one for one if male 2 starts at +0.1 to +12.4 ms; then the middle of the odd interval is at most 6.8 ms from a pop of male 1
+   male 2 first: goes one for one if male 2 starts at -63.2 to -54.6 ms; then the middle of the odd interval is at most 5.5 ms from a pop of male 1
+
+4. the planned rule, 4,000 made-up tables
+   as released: strict +0.415 against +0.220, 95% +0.520, p 0.1147; loose +0.415 against +0.145, 95% +0.466, p 0.0757; mates +0.449 against +0.210, 95% +0.448, p 0.0492 -> NOT SHOWN
+   missed pop put back, later intervals move by one: strict +0.534 against +0.226, 95% +0.514, p 0.0410; loose +0.534 against +0.160, 95% +0.485, p 0.0297; mates +0.593 against +0.255, 95% +0.483, p 0.0055 -> UNDECIDED
+
+5. without train 14: average tempo and slow trend
+   distance of average tempo, strict: +0.052, chance median +0.097, p 0.0035
+   distance of average tempo, loose: +0.052, chance median +0.158, p 0.0002
+   distance of average tempo, mates: +0.057, chance median +0.104, p 0.0040
+   agreement of slopes, strict: +0.744, chance median +0.107, p 0.0057
+   agreement of slopes, loose: +0.744, chance median +0.048, p 0.0045
+   agreement of slopes, mates: +0.716, chance median -0.040, p 0.0045

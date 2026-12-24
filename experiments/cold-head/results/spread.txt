@@ -1,0 +1,42 @@
+codas 1321, more than 5% from the median of the tag 62: sw106a 20, sw100b 11, sw106b 9, sw103a 7, sw119a 6, sw061b 3, sw090a 3, sw078b 1, sw085a 1, sw119b 1
+within 5% of the median
+   tag  exchanges  inside  between  range
+sw061b         19    0.61     0.69   2.22
+sw078a          3    1.19     0.39   0.76
+sw078c          2    0.56     1.01   1.42
+sw085a          9    0.51     0.44   1.51
+sw090a          9    0.90     0.71   1.82
+sw090b          2    1.02     1.24   1.76
+sw091a          4    0.88     0.76   1.72
+sw091b          3    1.10     0.13   0.27
+sw100a          2    0.50     0.28   0.40
+sw100b          3    0.43     0.53   1.02
+sw103a          3    1.55     0.21   0.41
+sw106b          3    0.75     0.00   0.00
+sw114b          3    0.29     0.61   1.21
+sw133a          2    0.36     1.01   1.43
+sw134a          2    0.41     0.36   0.50
+  median over 15 tags: inside an exchange 0.61%, between exchanges 0.53%, largest shift 2.2%, above 2.5% on 0 tags
+all values
+   tag  exchanges  inside  between  range
+sw061b         19    0.62     0.69   2.22
+sw078a          3    1.19     0.39   0.76
+sw078c          2    0.56     1.01   1.42
+sw085a          9    0.66     0.46   1.51
+sw090a          9    0.90     0.69   1.70
+sw090b          2    1.02     1.24   1.76
+sw091a          4    0.88     0.76   1.72
+sw091b          3    1.10     0.13   0.27
+sw100a          2    0.50     0.28   0.40
+sw100b          3    0.43     0.20   0.39
+sw103a          4    5.81     2.11   4.61
+sw106a          3   11.69     6.94  12.33
+sw106b          3    0.75     0.04   0.07
+sw114b          3    0.29     0.61   1.21
+sw119a          3    2.26     3.71   6.99
+sw133a          2    0.36     1.01   1.43
+sw134a          2    0.41     0.36   0.50
+  median over 17 tags: inside an exchange 0.75%, between exchanges 0.69%, largest shift 12.3%, above 2.5% on 3 tags
+14 named wearers: SOURSOP 2.83, FRUIT 2.84, TWEAK 2.91, TBB 2.92, ATWOOD 3.09, SAM 3.09, SALLY 3.15, LAIUS 3.16, LADYO 3.18, SOPH 3.24, FORK 3.31, PINCHY 3.44, JOCASTA 3.48, NALGENE 3.89
+  neighbors in this list differ by 2.0% in the median, 6 of 13 by less than 2%
+sw106a after 30,000 s, median and range of the IPI by type: 1+1+3 3.24 (3.15 to 3.38, n 9), 1+31 3.25 (3.25 to 3.25, n 1), 10i 2.85 (2.85 to 2.85, n 1), 2+3 3.12 (3.12 to 3.12, n 1), 4R2 2.83 (2.17 to 2.96, n 9), 5R1 3.21 (3.17 to 8.97, n 5), 6i 3.12 (3.12 to 3.12, n 1)

@@ -1,0 +1,16 @@
+c r a s | fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671 | calls fast 22 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55- 64- 71+ 65+ 64+ 186+
+c r a n | fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671 | calls fast 22 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55- 64- 71+ 65+ 64+ 186+
+c r b s | fast 5 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0130 | calls fast 24 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55+ 64+ 71+ 80+ 88+ 186+
+c r b n | fast 5 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0130 | calls fast 24 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55+ 64+ 71+ 80+ 88+ 186+
+c m a s | fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671 | calls fast 19 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55- 64- 72+ 65+ 64+ 186+
+c m a n | fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671 | calls fast 19 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55- 64- 72+ 65+ 64+ 186+
+c m b s | fast 5 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0130 | calls fast 24 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55+ 64+ 71+ 80+ 88+ 186+
+c m b n | fast 5 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0130 | calls fast 24 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55+ 64+ 71+ 80+ 88+ 186+
+f r a s | fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671 | calls fast 22 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55- 64- 71+ 65+ 64+ 186+
+f r a n | fast 4 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0671 | calls fast 22 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55- 64- 71+ 65+ 64+ 186+
+f r b s | fast 5 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0130 | calls fast 24 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55+ 64+ 71+ 80+ 88+ 186+
+f r b n | fast 5 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0130 | calls fast 24 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55+ 64+ 71+ 80+ 88+ 186+
+f m a s | fast 3 of 4 deeper, slower 1 of 6, one-sided Fisher p 0.1190 | calls fast 19 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55- 64- 72+ 65+ 64+ 186+
+f m a n | fast 3 of 4 deeper, slower 1 of 6, one-sided Fisher p 0.1190 | calls fast 19 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55- 64- 72+ 65+ 64+ 186+
+f m b s | fast 5 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0130 | calls fast 24 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55+ 64+ 71+ 80+ 88+ 186+
+f m b n | fast 5 of 5 deeper, slower 1 of 6, one-sided Fisher p 0.0130 | calls fast 24 of 24 deeper, slower 6 of 58, one-sided Fisher p 0.0000 | a16 55+ 64+ 71+ 80+ 88+ 186+

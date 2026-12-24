@@ -1,0 +1,13 @@
+1. rests of two tags of one date on one clock: start, end, last coda before leaving, min
+   sw090a 78.8 to 96.0, 7.4 | sw090b 74.1 to 95.9, 7.3
+   sw090a 208.9 to 355.1, 110.5 | sw090b 208.9 to 355.0, 110.5
+   sw090a 476.9 to 496.2, 7.1 | sw090b 472.4 to 496.2, 6.8
+2. rests in which a window is filled by every turn, or by none
+   sw134a: 4.4 min, 5 codas, one to five minutes before is filled in 100%, truly True
+3. last minute | one to five minutes before
+   as scored, 19 rests: 0 against 4.96, p 0.0012 | 3 against 8.00, p 0.0056 -> silence starts long before leaving
+   one of each shared rest, first tag dropped, 16 rests: 0 against 4.22, p 0.0043 | 3 against 6.96, p 0.0187 -> silence starts long before leaving
+   one of each shared rest, second tag dropped, 16 rests: 0 against 4.20, p 0.0032 | 3 against 6.99, p 0.0159 -> silence starts long before leaving
+   without 134a, 18 rests: 0 against 4.43, p 0.0032 | 2 against 7.00, p 0.0049 -> silence starts long before leaving
+   without 134a, first tag dropped, 15 rests: 0 against 3.71, p 0.0072 | 2 against 5.98, p 0.0175 -> silence starts long before leaving
+   without 134a, second tag dropped, 15 rests: 0 against 3.69, p 0.0063 | 2 against 5.99, p 0.0191 -> silence starts long before leaving

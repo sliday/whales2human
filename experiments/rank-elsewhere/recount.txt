@@ -1,0 +1,9 @@
+592 moments
+(2007, '4400829') 6 days 100 moments -0.1593
+(2007, '4400837') 4 days 155 moments -0.0249
+(2008, '4700828') 6 days 72 moments +0.0473
+(2008, '4800837') 1 days 12 moments +0.3993
+(2008, '4705660') 1 days 4 moments +0.3209
+(2013, '2003GoM-Pma-00843') 17 days 207 moments -0.2060
+(2013, '2010GoM-Pma-05800') 3 days 9 moments +0.0596
+score -0.0237

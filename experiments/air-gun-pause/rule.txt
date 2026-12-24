@@ -1,0 +1,100 @@
+Stations 14 and 16, the first parts of 20 that were done when the plan was frozen: 9.
+Public log: https://github.com/lemonleks/whales2human/actions/runs/51508026894
+
+$ python3 rule.py count FOLDER
+nothing (45 studies): delay no 100.0%, pause no 97.8%, pause undecided 2.2%, verdict no 97.8%, verdict undecided 2.2%
+4 ms later after every shot (45 studies): delay no 77.8%, delay undecided 2.2%, delay yes 20.0%, pause no 97.8%, pause yes 2.2%, verdict no 75.6%, verdict undecided 2.2%, verdict yes 22.2%
+8 ms later (45 studies): delay yes 100.0%, pause no 97.8%, pause yes 2.2%, verdict yes 100.0%
+16 ms later (45 studies): delay yes 100.0%, pause no 97.8%, pause undecided 2.2%, verdict yes 100.0%
+8 ms sooner (45 studies): delay yes 100.0%, pause no 100.0%, verdict yes 100.0%
+8 ms later, two whales take turns (45 studies): delay no 22.2%, delay undecided 2.2%, delay yes 75.6%, pause no 100.0%, verdict no 22.2%, verdict undecided 2.2%, verdict yes 75.6%
+a pause after 1 shot in 40 (45 studies): delay no 95.6%, delay undecided 4.4%, pause no 86.7%, pause undecided 4.4%, pause yes 8.9%, verdict no 82.2%, verdict undecided 8.9%, verdict yes 8.9%
+a pause after 1 shot in 20 (45 studies): delay no 91.1%, delay undecided 8.9%, pause yes 100.0%, verdict yes 100.0%
+a pause after 1 shot in 10 (45 studies): delay no 97.8%, delay undecided 2.2%, pause yes 100.0%, verdict yes 100.0%
+a pause after 1 shot in 20, two whales take turns (45 studies): delay no 97.8%, delay undecided 2.2%, pause no 28.9%, pause undecided 40.0%, pause yes 31.1%, verdict no 28.9%, verdict undecided 40.0%, verdict yes 31.1%
+one whale in ten pauses after 1 shot in 6 (45 studies): delay no 91.1%, delay undecided 8.9%, pause undecided 13.3%, pause yes 86.7%, verdict undecided 13.3%, verdict yes 86.7%
+a rhythm of their own every 8 to 14 s (45 studies): delay no 100.0%, pause no 86.7%, pause undecided 13.3%, verdict no 86.7%, verdict undecided 13.3%
+a rhythm of their own at the pace of the shots (45 studies): delay no 100.0%, pause no 33.3%, pause undecided 46.7%, pause yes 20.0%, verdict no 33.3%, verdict undecided 46.7%, verdict yes 20.0%
+
+$ python3 rule.py judge FOLDER
+
+What the whales do: a pause after 1 shot in 20
+delay: undecided
+  heard: +0.0058 (1877 scores, 39 weeks with something to count, the largest holds 8.9%)
+  deaf: -0.0063 (2904 scores, 43 weeks with something to count, the largest holds 10.0%)
+  planted adds: +0.0469 (3754 scores, 39 weeks with something to count, the largest holds 8.9%)
+  heard over nothing: +0.0058 ± 0.0095, +0.61 errors
+  heard over deaf: +0.0121 ± 0.0137, +0.89 errors
+  planted adds more than the shots did, over nothing: +0.0411 ± 0.0166, +2.48 errors
+  planted adds more than the shots did, over deaf: +0.0348 ± 0.0187, +1.86 errors
+  planted adds: +0.0469 ± 0.0121, +3.87 errors
+  planted adds in deaf whales: +0.0615 ± 0.0118, +5.21 errors
+  deaf over nothing: -0.0063 ± 0.0088, -0.71 errors
+  heard over deaf by station: stn14 +0.0363, stn16 +0.0055
+pause: yes
+  heard: +0.0472 (1877 scores, 39 weeks with something to count, the largest holds 8.6%)
+  deaf: +0.0037 (2904 scores, 43 weeks with something to count, the largest holds 10.4%)
+  planted adds: +0.0267 (3754 scores, 39 weeks with something to count, the largest holds 9.0%)
+  heard over nothing: +0.0472 ± 0.0118, +4.01 errors
+  heard over deaf: +0.0435 ± 0.0134, +3.26 errors
+  planted adds more than the shots did, over nothing: -0.0205 ± 0.0127, -1.62 errors
+  planted adds more than the shots did, over deaf: -0.0168 ± 0.0136, -1.23 errors
+  planted adds: +0.0267 ± 0.0049, +5.51 errors
+  planted adds in deaf whales: +0.1270 ± 0.0144, +8.85 errors
+  deaf over nothing: +0.0037 ± 0.0077, +0.48 errors
+  heard over deaf by station: stn14 +0.0294, stn16 +0.0476
+verdict: yes
+
+What the whales do: nothing
+delay: undecided
+  heard: +0.0041 (1896 scores, 39 weeks with something to count, the largest holds 9.5%)
+  deaf: -0.0063 (2904 scores, 43 weeks with something to count, the largest holds 10.0%)
+  planted adds: +0.0456 (3792 scores, 39 weeks with something to count, the largest holds 9.5%)
+  heard over nothing: +0.0041 ± 0.0103, +0.39 errors
+  heard over deaf: +0.0104 ± 0.0145, +0.72 errors
+  planted adds more than the shots did, over nothing: +0.0415 ± 0.0177, +2.35 errors
+  planted adds more than the shots did, over deaf: +0.0352 ± 0.0203, +1.73 errors
+  planted adds: +0.0456 ± 0.0114, +4.01 errors
+  planted adds in deaf whales: +0.0615 ± 0.0118, +5.21 errors
+  deaf over nothing: -0.0063 ± 0.0088, -0.71 errors
+  heard over deaf by station: stn14 +0.0063, stn16 +0.0114
+pause: no
+  heard: -0.0035 (1896 scores, 39 weeks with something to count, the largest holds 10.3%)
+  deaf: +0.0037 (2904 scores, 43 weeks with something to count, the largest holds 10.4%)
+  planted adds: +0.0380 (3792 scores, 39 weeks with something to count, the largest holds 10.4%)
+  heard over nothing: -0.0035 ± 0.0074, -0.47 errors
+  heard over deaf: -0.0072 ± 0.0105, -0.69 errors
+  planted adds more than the shots did, over nothing: +0.0415 ± 0.0096, +4.31 errors
+  planted adds more than the shots did, over deaf: +0.0452 ± 0.0121, +3.73 errors
+  planted adds: +0.0380 ± 0.0048, +7.89 errors
+  planted adds in deaf whales: +0.1270 ± 0.0144, +8.85 errors
+  deaf over nothing: +0.0037 ± 0.0077, +0.48 errors
+  heard over deaf by station: stn14 -0.0043, stn16 -0.0080
+verdict: undecided
+
+What the whales do: 8 ms later
+delay: yes
+  heard: +0.0518 (1895 scores, 39 weeks with something to count, the largest holds 9.4%)
+  deaf: -0.0063 (2904 scores, 43 weeks with something to count, the largest holds 10.0%)
+  planted adds: +0.0362 (3790 scores, 39 weeks with something to count, the largest holds 9.4%)
+  heard over nothing: +0.0518 ± 0.0125, +4.13 errors
+  heard over deaf: +0.0581 ± 0.0163, +3.57 errors
+  planted adds more than the shots did, over nothing: -0.0156 ± 0.0159, -0.98 errors
+  planted adds more than the shots did, over deaf: -0.0219 ± 0.0191, -1.15 errors
+  planted adds: +0.0362 ± 0.0084, +4.30 errors
+  planted adds in deaf whales: +0.0615 ± 0.0118, +5.21 errors
+  deaf over nothing: -0.0063 ± 0.0088, -0.71 errors
+  heard over deaf by station: stn14 +0.0966, stn16 +0.0479
+pause: no
+  heard: -0.0033 (1895 scores, 38 weeks with something to count, the largest holds 10.5%)
+  deaf: +0.0037 (2904 scores, 43 weeks with something to count, the largest holds 10.4%)
+  planted adds: +0.0554 (3790 scores, 39 weeks with something to count, the largest holds 10.3%)
+  heard over nothing: -0.0033 ± 0.0082, -0.39 errors
+  heard over deaf: -0.0070 ± 0.0105, -0.66 errors
+  planted adds more than the shots did, over nothing: +0.0586 ± 0.0134, +4.39 errors
+  planted adds more than the shots did, over deaf: +0.0623 ± 0.0144, +4.32 errors
+  planted adds: +0.0554 ± 0.0063, +8.78 errors
+  planted adds in deaf whales: +0.1270 ± 0.0144, +8.85 errors
+  deaf over nothing: +0.0037 ± 0.0077, +0.48 errors
+  heard over deaf by station: stn14 +0.0019, stn16 -0.0094
+verdict: yes

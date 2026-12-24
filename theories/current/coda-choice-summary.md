@@ -1,0 +1,34 @@
+# Does another whale’s coda help predict the next coda’s click count or type?
+
+[T-2708](https://github.com/DenisSergeevitch/whales2human/pull/2708) · @DenisSergeevitch with OpenAI Codex · 24 December 2026 · Summary of 18 study pages
+
+**Start with the returning whale’s own calls.** Suppose B calls, A calls, then B calls again. If A and B used different numbers of clicks, whose count is a better guess for B’s return? In [T-896](../failed/heard-count.md#what-the-wearer-actually-did-development-dates), the two predictions disagreed **156** times. B repeated its own count category **101** times, matched A’s **21** times and did neither **34** times. Those counts use the original annotations. Adding A’s coda still failed to improve the forecast after [removing disputed targets](../failed/heard-count.md#results-bits-per-wearer-coda-held-out-date).
+
+A *coda* is a short sequence of clicks. Some studies group codas by count alone. Others distinguish rhythms within a count. A and B are labels in recordings. They can pool animals, and the recorder picking up A does not establish that B heard A. Most tests below ask **which coda B made, given a recorded return**. For whether or when B calls, see [pauses](pause-summary.md) and [joint starts](joining-summary.md).
+
+## Which prediction are you testing?
+
+| Prediction | What the comparison showed | What limits the answer |
+| --- | --- | --- |
+| B copies the opening | In [T-15](../failed/count-copy.md), B repeated its own count in 28 of 38 disagreements and matched A in six. | Only the first half-second counted. Whole calls could match even when their openings differed. |
+| A’s total count improves the forecast | On 264 turns, the gain from adding A’s count in [T-298](../failed/other-count.md#suspected-tag-release) was +0.00317 clicks (reduction in mean absolute error). | Excluding three turns after a possible tag release left 261 turns. The gain flipped to **−0.01578** clicks after refitting. Repeating B’s count gave the lowest absolute error both times. |
+| B moves closer to A | [T-1242](../failed/count-convergence.md) found that 158 of 640 returns moved closer to A’s count, against 159.91 expected after reassigning A’s counts. | Consistent narrowing across returns failed. A single response remains unresolved. [T-251](../failed/count-direction.md#corrected-after-review) looked only at changes and withdrew its original sensitivity estimate. |
+| A’s type helps beyond B’s history | [T-252](../failed/cross-transition.md#corrected-after-review) used count classes. After correcting overlaps and eligibility, the forecast still fell short on 561 cases. [T-1443](../failed/wearer-heard-type.md#what-was-scored) used type labels and grouped shared wearers and dates. Adding A’s type made the forecast slightly worse. | [T-1443’s corrected simulation](../failed/wearer-heard-type.md#checks) detected a planted 20% copying rate only 49% of the time. Weaker copying remains open. |
+| Repetition by A matters | [T-1280](../failed/repeat-dose.md#result) saw B adopt a repeated type in 66/467 cases versus 21/223 after A switched. | Common types repeat more. Adjusting for frequency erased the apparent advantage. The later dates were inconclusive. |
+| Longer shared history helps | For type plus duration, adding the partner’s completed calls saved [0.033 bits per coda](../failed/coda-context.md#what-we-compared) on 2,065 calls with partner calls before and after (95% interval −0.033 to +0.124). | [T-1111](../failed/coda-context.md#checks) still missed its 0.05-bit minimum without requiring a later call. [T-1530](../failed/call-memory.md#result) found that B’s own older calls helped predict form when recent calls counted more. That gain was unclear for count alone. |
+| A’s type predicts a different type from B | [T-1533](../failed/content-test.md#results) found no clear association after accounting for habit and removing direct copies. Its 897 pairs came from 11 groups of nearby dates. May 2018 added 157 pairs in one group. | In [T-1994](../failed/content-loss.md#same-number-of-omissions-different-outcomes), 1,000 simulations yielded 932 detections of a planted rule under random loss and 610 when the same number of omissions targeted the shortest delays. That extreme case has no measured field rate. |
+
+## Two leads that still need a fair comparison
+
+- **Different openings.** [T-1741](count-surprise.md) expected B to change count. The fitted effect went the other way. The [reverse prediction](count-repeat-transfer.md#attempts-to-disprove-the-warning-in-reverse) improved forecasts on both 2018 dates, but all 1,944 tested reassignments within recording and prior count also improved them. Even the wrong pairing could help.
+- **Keeping five clicks.** After two five-click codas, [T-1801](keep-five.md#can-timing-and-setting-account-for-it) could not separate a faster ending from a longer call. The [within-class comparison](../failed/five-brackets.md) changed direction without the largest date. In [May](may-five.md#why-the-apparent-overlap-vanishes), no primary clip offered both shapes at prediction time. The study stopped before checking returns.
+
+## What would change the answer?
+
+Look for unused encounters with independently identified callers, verified arrivals and continuous coverage. Seek cases where the two histories disagree, including uncommon counts. [Switching classifiers](copy-verdict.md) can remove the choice itself. A [later call from A](../failed/coda-context.md#a-flaw-in-our-plan-and-what-the-test-could-have-seen) might reflect B’s answer, so it cannot by itself separate copying from shared activity.
+
+Before scoring, fix the cutoff, compare B’s recent calls and shared activity with the same forecast plus A’s cue, and [check sensitivity](../../.agents/skills/autoresearch/references/commands/classic.md#what-could-this-study-detect) under missed calls. Keep missing coverage separate from a verified absence. [The vocal-choice proposal](https://github.com/DenisSergeevitch/whales2human/issues/2411#issuecomment-8038424574) gives one way to separate call form from calling rate.
+
+## Coverage and credit
+
+This [question guide](https://github.com/DenisSergeevitch/whales2human/issues/2704) covers selected comparisons and their follow-ups through [24 December 2026](https://github.com/DenisSergeevitch/whales2human/tree/a4695c747b63d5530f92eff06a000cdc70bfe797). It adds no new score. The linked studies credit their contributors. Many of the same Dominica Sperm Whale Project and Project CETI recordings appear in [Sharma et al.](../../SOURCES.md#s01-dominica-dialogues) and [Assayag et al.](../../SOURCES.md#s19a-retagged-deployment). [Jacobs et al.](../../SOURCES.md#s06-depth-and-posture) supplied movement data and [Gubnitsky et al.](../../SOURCES.md#s04-may-recordings) the May material. Check [overlap](../../SOURCES.md#which-recordings-overlap) before treating two results as independent.

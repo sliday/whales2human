@@ -1,0 +1,63 @@
+NEAR PAIRS
+date         hunts  doubtful  scored  whales  head start min: median (range)
+2002-09-11     10         4       3       2        4.7 (1.5 to 5.2)
+2003-07-16      0         0       0       0      -
+2003-07-25      5         0       4       2       26.0 (16.9 to 31.5)
+2003-09-10     23         2      11       3        6.6 (0.9 to 34.0)
+2010-08-10     15         1       8       2       21.9 (2.8 to 30.8)
+2010-08-16     31         8      12       2       17.1 (8.6 to 36.1)
+2014-04-16     10         1       1       1       44.4 (44.4 to 44.4)
+2014-04-24     10         4       4       2       27.6 (10.9 to 39.0)
+2014-04-29     12         2       6       2       23.5 (9.2 to 34.9)
+2015-03-02     11         3       3       2        4.2 (0.0 to 10.4)
+2015-03-19     40         2      19       4       10.8 (0.1 to 39.0)
+2015-03-31     11         7       1       1       12.9 (12.9 to 12.9)
+2015-04-01     14         6       5       2       22.2 (7.5 to 36.8)
+2015-04-10      8         0       1       1       12.2 (12.2 to 12.2)
+2018-05-20     15         3       8       2       22.7 (1.9 to 36.4)
+2021-08-03     16         2       8       2       26.2 (3.2 to 28.0)
+all: 94 rows, 89 from the 25 whales with at least two, on 12 dates
+
+FAR PAIRS, tens of km apart
+date         hunts  doubtful  scored  whales  head start min: median (range)
+2017-07-01      5         0       0       0      -
+2017-07-05     23         0      13       2       14.3 (1.1 to 44.5)
+all: 13 rows, 13 from the 2 whales with at least two, on 1 dates
+
+SCORE, minutes of hunt per minute of head start
+slope +0.012
+dealt hunts   mean -0.006, 5 to 95% -0.064 to +0.053, p 0.6918
+moved clocks  mean -0.009, 5 to 95% -0.083 to +0.062, p 0.6840
+95% range, dates drawn again: -0.033 to +0.087
+
+each date alone and the score without it
+  2002-09-11  weight   0%  alone -2.35  without +0.014
+  2003-07-25  weight   0%  alone -0.17  without +0.013
+  2003-09-10  weight  19%  alone -0.01  without +0.019
+  2010-08-10  weight   8%  alone +0.34  without -0.015
+  2010-08-16  weight  13%  alone -0.03  without +0.019
+  2014-04-24  weight   1%  alone +0.23  without +0.011
+  2014-04-29  weight   8%  alone +0.06  without +0.009
+  2015-03-02  weight   0%  alone -0.37  without +0.014
+  2015-03-19  weight  18%  alone +0.01  without +0.012
+  2015-04-01  weight  12%  alone -0.04  without +0.019
+  2018-05-20  weight   8%  alone -0.08  without +0.021
+  2021-08-03  weight  12%  alone -0.02  without +0.017
+
+forecast of a held-out date, squared error in square minutes
+  own history 20.17, with the head start 20.47, 89 hunts; better on 2 of 12 dates, equal-date gain -0.31
+
+planned checks, no decision
+  every whale the same weight                            94 rows  +0.026  dealt p 0.779
+  every companion a row                                 113 rows  +0.032  dealt p 0.901
+  clocks from clicks on both tags only                   61 rows  -0.012  dealt p 0.407
+  dates the silence test scored                          72 rows  +0.017  dealt p 0.714
+  the other dates                                        22 rows  -0.007  dealt p 0.464
+  head start 0 to 15 min                                 45 rows  -0.151  dealt p 0.282
+  head start 15 to 60 min                                49 rows  +0.022  dealt p 0.526
+  doubtful starts and ends kept                         121 rows  -0.025  dealt p 0.201
+  the hunt BEFORE, which the head start cannot change    79 rows  +0.044
+  own last hunt and time of day held fixed               79 rows  +0.011
+  far pair, 2017-07-05                                   13 rows  -0.130  dealt p 0.132
+
+by the frozen rule: NOT SUPPORTED, and a slope of -0.08 or steeper is outside the 95% range

@@ -1,0 +1,50 @@
+as planned                                                     share 0.5679  chance 0.5000  p 0.002  without 230 p 0.010
+listener's voice, as planned                                   share 0.5867  chance 0.5027  p 0.002  without 207 p 0.008
+order in the block, pause, length of voice taken out           share 0.5522  chance 0.4998  p 0.006  without 211 p 0.028
+   order, pause and length alone:
+   these seven numbers alone                                   share 0.5532  chance 0.5002  p 0.014  without 231 p 0.042
+calls with both bats there before and staying after: 3114 of 3256
+only these calls                                               share 0.5834  chance 0.4999  p 0.002  without 207 p 0.002
+only the sleeping cluster                                      share 0.5797  chance 0.5001  p 0.002  without 207 p 0.002
+ten voice scores taken out of the sound                        share 0.5497  chance 0.4986  p 0.008  without 230 p 0.032
+the voice test names the labelled caller in 63% of calls (nine bats)
+only calls whose voice is that of the labelled caller (2051)   share 0.5338  chance 0.5010  p 0.188  without 230 p 0.294
+   listener's voice in these                                   share 0.4970  chance 0.4984  p 0.506  without 210 p 0.622
+   across callers in these                                     share 0.4809  chance 0.5001  p 0.718  without 215 p 0.792
+only the half most like the labelled caller (1628)             share 0.5828  chance 0.5033  p 0.056  without 208 p 0.168
+first half of the voice read                                   share 0.5903  chance 0.5012  p 0.002  without 207 p 0.002
+   listener's voice in it                                      share 0.5990  chance 0.5006  p 0.002  without 208 p 0.002
+second half                                                    share 0.5494  chance 0.5006  p 0.006  without 215 p 0.034
+   listener's voice in it                                      share 0.5595  chance 0.5015  p 0.006  without 207 p 0.080
+how much could the listener's voice do? partners dealt again, then a share of calls replaced by calls of the partner
+  in  0% of calls: voice check 0.498 (sd 0.021), strict test 0.500 (sd 0.018), strict at 0.568 or more 0 of 40
+  in  5% of calls: voice check 0.518 (sd 0.022), strict test 0.501 (sd 0.018), strict at 0.568 or more 0 of 40
+  in 10% of calls: voice check 0.549 (sd 0.026), strict test 0.505 (sd 0.018), strict at 0.568 or more 0 of 40
+  in 15% of calls: voice check 0.570 (sd 0.025), strict test 0.517 (sd 0.019), strict at 0.568 or more 0 of 40
+  in 20% of calls: voice check 0.592 (sd 0.024), strict test 0.526 (sd 0.016), strict at 0.568 or more 1 of 40
+  in 30% of calls: voice check 0.633 (sd 0.021), strict test 0.560 (sd 0.021), strict at 0.568 or more 13 of 40
+  in 40% of calls: voice check 0.661 (sd 0.019), strict test 0.596 (sd 0.015), strict at 0.568 or more 39 of 40
+penalty 0.1                                                    share 0.5499  chance 0.5001  p 0.006  without 211 p 0.046
+penalty 0.3                                                    share 0.5641  chance 0.4998  p 0.004  without 230 p 0.014
+penalty 3.0                                                    share 0.5673  chance 0.4995  p 0.002  without 230 p 0.008
+penalty 10.0                                                   share 0.5804  chance 0.4993  p 0.002  without 211 p 0.002
+other split of the nights, 2                                   share 0.5682  chance 0.5010  p 0.002  without 230 p 0.006
+other split of the nights, 3                                   share 0.5676  chance 0.5003  p 0.002  without 230 p 0.008
+other split of the nights, 4                                   share 0.5665  chance 0.5011  p 0.002  without 207 p 0.008
+ten stretches of the calendar instead of drawn nights          share 0.5518  chance 0.5001  p 0.002  without 207 p 0.022
+partners of one sex    blocks 378, share 0.581, chance 0.501, p 0.004 (blocks pooled)
+a male and a female    blocks 282, share 0.558, chance 0.498, p 0.016 (blocks pooled)
+
+added: partner's voice filter against drops by lot, and the size needed
+ten voice scores and run number, first run, length taken out   share 0.5387  chance 0.4987  p 0.022  without 211 p 0.076
+the filter of the voice against dropping as many calls of each caller by lot; share right and how often p <= .05
+  real partners, dropped by lot: strict 0.554 (sd 0.034), yes 12 of 40, as low as the filter 11; across callers 0.519 (sd 0.029), yes 1, as low as the filter 3
+  planted sign of 0.05                     strict before 0.576, after the filter 0.558 (sd 0.036), yes 18 of 40
+  planted sign of 0.06                     strict before 0.612, after the filter 0.583 (sd 0.031), yes 26 of 40
+  planted partner's voice in 20% of calls  strict before 0.533, after the filter 0.494 (sd 0.051), yes 2 of 40
+  planted partner's voice in 30% of calls  strict before 0.556, after the filter 0.501 (sd 0.057), yes 0 of 40
+how many blocks does the strict test need? a sign of the published size (0.055), planted after dealing again, on a share of the nights
+  100% of nights: blocks 979, calls 3256, yes 40 of 40
+   50% of nights: blocks 501, calls 1671, yes 22 of 40
+   25% of nights: blocks 246, calls 816, yes 4 of 40
+   12% of nights: blocks 114, calls 377, yes 0 of 40

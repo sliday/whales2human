@@ -1,0 +1,12 @@
+with shots: 12082 recordings with a whale, the check leaves out 73%
+  clicks 7 to 10 dB above the background: 45% of 507
+  clicks 10 to 13 dB above the background: 54% of 3012
+  clicks 13 to 17 dB above the background: 70% of 3670
+  clicks 17 to 22 dB above the background: 87% of 3035
+  clicks 22 to 60 dB above the background: 96% of 1858
+without regular shots: 12775 recordings with a whale, the check leaves out 60%
+  clicks 7 to 10 dB above the background: 31% of 594
+  clicks 10 to 13 dB above the background: 39% of 3452
+  clicks 13 to 17 dB above the background: 56% of 3948
+  clicks 17 to 22 dB above the background: 77% of 2940
+  clicks 22 to 60 dB above the background: 92% of 1841

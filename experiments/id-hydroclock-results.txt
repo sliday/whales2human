@@ -1,0 +1,36 @@
+fit 9 1169 residual mean_r ratio_quartiles 30 -0.007333 [0.869  1.0174 1.084 ]
+fit 11 1406 residual mean_r ratio_quartiles 57 0.006574 [0.7977 1.0014 1.0848]
+fit 15 1527 residual mean_r ratio_quartiles -78 -0.005243 [1.1833 1.3963 1.4589]
+fixed 9 0 background 1828 abs_r msc rotation [0.03573  0.000507 0.036514 0.000442]
+fixed 9 0 pulse 34 abs_r msc rotation [0.035093 0.040066 0.026478 0.022291]
+local 9 0 34 lag quartiles abs_r quartiles [-42.   -24.   -19.25] [0.232378 0.26407  0.32284 ] exact max_fraction median_abs_raw 0 0.05 0.207352
+fixed 9 1 background 1848 abs_r msc rotation [0.037058 0.000498 0.036674 0.000518]
+fixed 9 1 pulse 44 abs_r msc rotation [0.046506 0.029006 0.033527 0.020629]
+local 9 1 44 lag quartiles abs_r quartiles [-138.25 -132.5  -117.75] [0.341934 0.399416 0.440846] exact max_fraction median_abs_raw 0 0.047917 0.203349
+slope 9 samples/s ppm -1.522208 -31.712659
+fixed 11 0 background 2140 abs_r msc rotation [0.035941 0.000476 0.035627 0.000427]
+fixed 11 0 pulse 34 abs_r msc rotation [0.045267 0.032347 0.041644 0.028834]
+local 11 0 34 lag quartiles abs_r quartiles [ 3.25 11.   15.75] [0.339332 0.379873 0.432809] exact max_fraction median_abs_raw 0 0.045833 0.238361
+fixed 11 1 background 2597 abs_r msc rotation [0.036134 0.000292 0.036184 0.000293]
+fixed 11 1 pulse 19 abs_r msc rotation [0.118624 0.045479 0.082407 0.038596]
+local 11 1 19 lag quartiles abs_r quartiles [50.5 54.  64. ] [0.3664   0.394709 0.423609] exact max_fraction median_abs_raw 0 0.045833 0.262355
+slope 11 samples/s ppm 0.513516 10.698248
+fixed 15 0 background 2349 abs_r msc rotation [0.036927 0.000512 0.036741 0.000392]
+fixed 15 0 pulse 33 abs_r msc rotation [0.052452 0.203504 0.040653 0.032247]
+local 15 0 33 lag quartiles abs_r quartiles [-10.  -8.  -6.] [0.575984 0.645131 0.712917] exact max_fraction median_abs_raw 0 0.0125 0.609221
+fixed 15 1 background 2302 abs_r msc rotation [0.035905 0.000371 0.037235 0.000401]
+fixed 15 1 pulse 30 abs_r msc rotation [0.020441 0.041643 0.012903 0.019291]
+local 15 1 30 lag quartiles abs_r quartiles [46. 48. 50.] [0.69598  0.750023 0.802231] exact max_fraction median_abs_raw 0 0.010417 0.521921
+slope 15 samples/s ppm 0.649328 13.527668
+replay 9 34 raw corrected inverse other 3.0 5.0 3.0 5.0
+replay 11 34 raw corrected inverse other 9.0 12.0 3.0 8.0
+replay 15 33 raw corrected inverse other 30.0 32.0 30.0 31.0
+replay May mean [0.17647 0.25    0.08824 0.19118] June [0.90909 0.9697  0.90909 0.93939]
+next 9 44 raw corrected inverse other 7.0 9.0 4.0 9.0
+next 11 19 raw corrected inverse other 3.0 4.0 2.0 3.0
+next 15 30 raw corrected inverse other 30.0 30.0 30.0 30.0
+next May mean [0.15849 0.20754 0.09809 0.18122] June [1. 1. 1. 1.]
+background 9 44 raw corrected inverse other 1.0 1.0 1.0 1.0
+background 11 19 raw corrected inverse other 1.0 2.0 1.0 1.0
+background 15 30 raw corrected inverse other 3.0 2.0 2.0 2.0
+background May mean [0.03768 0.064   0.03768 0.03768] June [0.1     0.06667 0.06667 0.06667]

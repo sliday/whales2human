@@ -1,0 +1,26 @@
+== demo none
+station-days 888 with whales 423 (0.48)
+mean product of surprises, neighbours: 1 day apart 0.020, 2 days 0.089, 3 or more 0.044
+day link -0.017  (yes from 0.2, no below 0.1)
+without one year: -0.054 (without 2004) to 0.022 (without 2003)
+without one section, east to west: -0.053 0.090 -0.010 -0.043
+only pairs inside a section 0.020
+neighbours 1 day     pairs  600: whales at the western one after whales at the eastern one 164 of 284 (0.58), after none 115 of 316 (0.36)
+neighbours 2 days    pairs  134: whales at the western one after whales at the eastern one 45 of 70 (0.64), after none 26 of 64 (0.41)
+neighbours 3 or more pairs  124: whales at the western one after whales at the eastern one 35 of 65 (0.54), after none 24 of 59 (0.41)
+neighbour pair, days between most often, mean product
+108-107:1d 0.26  107-106:1d -0.40  106-105:1d 0.05  105-104:2d 0.16  104-103:1d 0.05  103-102:1d 0.00  102-101:1d -0.17  101-100:1d -0.12  100-99:2d -0.16  99-98:1d 0.38  98-97:1d 0.20  97-96:6d -0.01  96-95:1d 0.31  95-94:1d -0.02  94-93:1d -0.16  93-92:2d 0.24  92-91:1d -0.13  91-90:1d 0.01  90-89:1d 0.02  89-88:4d 0.32  88-87:1d 0.15  87-86:3d -0.41  86-85:1d 0.06  85-84:1d 0.38  84-83:2d 0.47  83-82:1d -0.25  82-81:2d 0.18  81-80:1d -0.05  80-79:1d 0.02  79-78:1d -0.17  78-77:1d -0.06  77-76:1d -0.06
+VERDICT: NO
+== demo follow
+station-days 888 with whales 407 (0.46)
+mean product of surprises, neighbours: 1 day apart 0.402, 2 days 0.336, 3 or more 0.051
+day link 0.515  (yes from 0.2, no below 0.1)
+without one year: 0.431 (without 2025) to 0.553 (without 2021)
+without one section, east to west: 0.581 0.541 0.414 0.475
+only pairs inside a section 0.461
+neighbours 1 day     pairs  600: whales at the western one after whales at the eastern one 216 of 266 (0.81), after none 71 of 334 (0.21)
+neighbours 2 days    pairs  134: whales at the western one after whales at the eastern one 49 of 66 (0.74), after none 15 of 68 (0.22)
+neighbours 3 or more pairs  124: whales at the western one after whales at the eastern one 34 of 66 (0.52), after none 16 of 58 (0.28)
+neighbour pair, days between most often, mean product
+108-107:1d 0.24  107-106:1d -0.10  106-105:1d 0.18  105-104:2d 0.20  104-103:1d 0.04  103-102:1d 0.53  102-101:1d 0.57  101-100:1d 0.36  100-99:2d 0.20  99-98:1d 0.56  98-97:1d 0.57  97-96:6d 0.24  96-95:1d -0.08  95-94:1d 0.16  94-93:1d 0.85  93-92:2d 1.00  92-91:1d 0.36  91-90:1d 0.83  90-89:1d 0.66  89-88:4d 0.05  88-87:1d 0.02  87-86:3d 0.24  86-85:1d 0.32  85-84:1d 0.22  84-83:2d 0.10  83-82:1d 0.45  82-81:2d 0.08  81-80:1d 0.48  80-79:1d 0.28  79-78:1d 0.31  78-77:1d 0.43  77-76:1d 0.54
+VERDICT: YES

@@ -1,0 +1,42 @@
+A. Held-out log likelihood per clean interval: planned -4.1114, 0.05 -4.1044, 0.1 -4.0816, 0.2 -4.0788, 0.4 -4.0981
+   chosen: 0.2
+  companion joined: other next 98/262 = 0.374, clocks expect 139.1 = 0.531
+  nobody joined: other next 323/544 = 0.594, clocks expect 348.9 = 0.641
+   beta: -0.500  95% -0.847 to -0.154  (recordings -0.903 to -0.223, dates -0.847 to -0.154, one-sided low -0.833)
+  companion joined the wearer: other next 86/246 = 0.350, clocks expect 126.6 = 0.514
+  wearer joined the companion: other next 150/237 = 0.633, clocks expect 161.7 = 0.682
+   rho : -0.524  95% -1.083 to +0.034  (recordings -0.954 to -0.140, dates -1.083 to +0.034, one-sided low -0.981)
+
+B. Starts of one's own before anyone else calls, observed / expected, 498 pairs
+   wearer: opener 160/136.1 = 1.18, joiner 87/72.7 = 1.20
+   non-wearer: opener 129/121.4 = 1.06, joiner 64/108.5 = 0.59
+   joiner/opener, both classes: x 0.78 (95% 0.61 to 1.01)
+   joiner/opener, wearer: x 1.02 (95% 0.70 to 1.49)
+   joiner/opener, non-wearer: x 0.55 (95% 0.23 to 1.32)
+
+C. Second whale 1 to 2 s after the first
+  companion second: other next 12/54 = 0.222, clocks expect 20.5 = 0.381
+  wearer second: other next 37/45 = 0.822, clocks expect 36.5 = 0.812
+   rho: -0.986  95% -2.637 to +0.665  (recordings -2.368 to -0.122, dates -2.637 to +0.665, one-sided low -2.337)
+
+D. Real companions
+  companion joined the wearer: other next 47/120 = 0.392, clocks expect 64.6 = 0.538
+  wearer joined the companion: other next 90/131 = 0.687, clocks expect 90.4 = 0.690
+   rho, pulse intervals differ: -0.671  95% -1.265 to -0.077  (recordings -1.285 to -0.178, dates -1.265 to -0.077, one-sided low -1.173)
+  companion joined the wearer: other next 77/215 = 0.358, clocks expect 110.7 = 0.515
+  wearer joined the companion: other next 128/200 = 0.640, clocks expect 137.7 = 0.689
+   rho, voice heard twice before: -0.489  95% -1.104 to +0.126  (recordings -0.947 to -0.059, dates -1.104 to +0.126, one-sided low -0.992)
+
+READING: A not robust to sharper clocks
+
+Every width, for comparison
+   planned: beta: -0.520  95% -0.913 to -0.241  (recordings -0.913 to -0.241, dates -0.851 to -0.189, one-sided low -0.861)
+   planned: rho : -0.548  95% -1.020 to -0.076  (recordings -0.998 to -0.164, dates -1.020 to -0.076, one-sided low -0.934)
+   0.05: beta: -0.484  95% -0.874 to -0.203  (recordings -0.874 to -0.203, dates -0.811 to -0.157, one-sided low -0.813)
+   0.05: rho : -0.514  95% -0.998 to -0.030  (recordings -0.987 to -0.132, dates -0.998 to -0.030, one-sided low -0.910)
+   0.1: beta: -0.488  95% -0.887 to -0.211  (recordings -0.887 to -0.211, dates -0.813 to -0.163, one-sided low -0.821)
+   0.1: rho : -0.511  95% -1.009 to -0.013  (recordings -0.972 to -0.134, dates -1.009 to -0.013, one-sided low -0.918)
+   0.2: beta: -0.500  95% -0.847 to -0.154  (recordings -0.903 to -0.223, dates -0.847 to -0.154, one-sided low -0.833)
+   0.2: rho : -0.524  95% -1.083 to +0.034  (recordings -0.954 to -0.140, dates -1.083 to +0.034, one-sided low -0.981)
+   0.4: beta: -0.524  95% -0.891 to -0.157  (recordings -0.923 to -0.245, dates -0.891 to -0.157, one-sided low -0.860)
+   0.4: rho : -0.560  95% -1.153 to +0.033  (recordings -0.978 to -0.156, dates -1.153 to +0.033, one-sided low -1.045)

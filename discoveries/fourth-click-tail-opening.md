@@ -24,7 +24,7 @@ The library is gaps 4–6 of the 30 sharp sevens from Dominica 2014–2015. A ca
 | **Frozen verdict, quick-third controls** | **SPECIAL** (primary) | NOT SPECIAL |
 | **Frozen verdict, merges** | NOT MERGES | **LIKE MERGES** |
 
-Limits are for sets of the same size, drawn by date. Brackets are 95% intervals from resampled dates. The merge verdict was planned for the Pacific only.
+Limits are for sets of the same size, drawn by date. Brackets are 95% intervals from resampled dates. All 47 calls are [listed here](../experiments/plan-kept/found.txt), as the plan promised. The merge verdict was planned for the Pacific only.
 
 The plan warned that NOT SPECIAL would be weak evidence in the Pacific, because even perfect copies would often miss that limit. The result is not a near miss: 4,990 of 5,000 control sets were as close or closer. It is the Pacific *controls* that sit near the Caribbean rhythm (median .129).
 

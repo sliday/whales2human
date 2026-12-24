@@ -1,0 +1,40 @@
+2009 to 2014, tags
+   as scored: 71% on the right, 16 of 18, one-sided p 0.0006
+   zero of the roll moved by -20 degrees: 72% on the right, 16 of 19, one-sided p nan
+   zero of the roll moved by -10 degrees: 74% on the right, 15 of 17, one-sided p 0.0000
+   zero of the roll moved by +10 degrees: 65% on the right, 14 of 18, one-sided p 0.0036
+   zero of the roll moved by +20 degrees: 58% on the right, 15 of 18, one-sided p 0.0703
+   roll while upright and above 30 m, median: 09_234a +2, 09_235a +1, 09_237c +4, 09_237d -1, 09_239a +9, 09_240a +3, 09_244a +5, 09_245b -6, 09_247a -10, 10_256a -5, 10_261a -0, 10_261m -3, 10_264m +1, 10_265a +5, 10_265m -2, 11_224a +1, 11_224b +0, 11_244a -2, 11_244b -1, 11_245a +0, 11_246a -1, 11_248a -4, 11_248b +0, 14_263m -1, 14_264m +2
+   that taken as the zero: 75% on the right, 15 of 16, one-sided p 0.0000
+   one left out, largest p 0.0012
+   5 to 30 m: 42% on the right, 6 of 15, one-sided p 0.8579
+   30 to 60 m: 51% on the right, 8 of 17, one-sided p 0.4248
+   60 to 100 m: 67% on the right, 14 of 16, one-sided p 0.0033
+   100 to 400 m: 83% on the right, 15 of 15, one-sided p 0.0000
+   roll 20 to 45 degrees, below 30 m: 54% on the right, 13 of 20, one-sided p nan
+   roll 45 to 90 degrees, below 30 m: 70% on the right, 17 of 18, one-sided p 0.0009
+   roll 90 to 135 degrees, below 30 m: 73% on the right, 14 of 15, one-sided p 0.0001
+   roll 135 to 180 degrees, below 30 m: 49% on the right, 9 of 17, one-sided p 0.5982
+   of the time below 30 m on either side: median 32%
+2020, whales
+   as scored: 72% on the right, 6 of 7, one-sided p 0.0234
+   zero of the roll moved by -20 degrees: 87% on the right, 7 of 7, one-sided p 0.0078
+   zero of the roll moved by -10 degrees: 80% on the right, 6 of 7, one-sided p 0.0156
+   zero of the roll moved by +10 degrees: 65% on the right, 5 of 7, one-sided p 0.0781
+   zero of the roll moved by +20 degrees: 49% on the right, 5 of 8, one-sided p 0.5234
+   roll while upright and above 30 m, median: A100 -2, A113 +2, D21 -4, D26 -2, I107 -1, I129 -0, I145 -1, L87 +2, L88 -0, R48 -3, R58 +2
+   that taken as the zero: 73% on the right, 6 of 7, one-sided p 0.0234
+   one left out, largest p 0.0469
+   5 to 30 m: 39% on the right, 2 of 5, one-sided p 0.7500
+   30 to 60 m: 71% on the right, 4 of 6, one-sided p 0.0625
+   60 to 100 m: 78% on the right, 5 of 5, one-sided p 0.0312
+   100 to 400 m: 84% on the right, 6 of 7, one-sided p 0.0156
+   roll 20 to 45 degrees, below 30 m: 54% on the right, 6 of 9, one-sided p 0.2363
+   roll 45 to 90 degrees, below 30 m: 65% on the right, 5 of 7, one-sided p 0.0781
+   roll 90 to 135 degrees, below 30 m: 90% on the right, 5 of 5, one-sided p 0.0312
+   roll 135 to 180 degrees, below 30 m: 54% on the right, 4 of 5, one-sided p 0.0938
+   of the time below 30 m on either side: median 13%
+lean of the tag against the share, 2009 to 2014:
+   18 tags, r +0.19, two-sided p 0.49; tags on the left flank 64% (5), on the right 73% (13)
+2020, a dive has one voice (3 windows or more on a side), whales with 3 such dives or more:
+   72% on the right, 6 of 6, one-sided p 0.0156; A113 83 (3), D21 76 (9), D26 63 (6), I107 75 (40), I145 80 (10), L87 52 (11)

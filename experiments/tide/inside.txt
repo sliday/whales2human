@@ -1,0 +1,10 @@
+aeon1-necAMAR370    1436 whales, M2 explains 1.9% of the drifts, after moving the days at random 0.4% (95% below 0.9%), p 0.000
+aeon1-necAMAR700    2123 whales, M2 explains 3.8% of the drifts, after moving the days at random 0.3% (95% below 0.7%), p 0.000
+aeon1AMAR511        2203 whales, M2 explains 2.5% of the drifts, after moving the days at random 0.4% (95% below 0.8%), p 0.000
+aeon2-ecsAMAR507     572 whales, M2 explains 0.9% of the drifts, after moving the days at random 1.0% (95% below 2.1%), p 0.471
+aeon2-ecsAMAR705     230 whales, M2 explains 11.3% of the drifts, after moving the days at random 3.0% (95% below 7.1%), p 0.005
+aeon2AMAR507         405 whales, M2 explains 0.6% of the drifts, after moving the days at random 1.8% (95% below 4.0%), p 0.873
+aeon4-jobAMAR929     528 whales, M2 explains 3.0% of the drifts, after moving the days at random 2.6% (95% below 6.0%), p 0.322
+aeon4AMAR679         150 whales, M2 explains 7.7% of the drifts, after moving the days at random 4.2% (95% below 9.7%), p 0.127
+aeon5-wibAMAR504     198 whales, M2 explains 2.5% of the drifts, after moving the days at random 3.2% (95% below 7.3%), p 0.555
+wilAMAR371            79 whales, M2 explains 25.5% of the drifts, after moving the days at random 10.4% (95% below 20.5%), p 0.008

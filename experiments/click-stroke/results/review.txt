@@ -1,0 +1,18 @@
+clicks of sw15_061a on the file of sw15_061a: lag alone -0.25 s (error 1.70 m); lag and offset +1.00 s, offset +1.8 m (error 0.75 m), at lag 0 0.91 m
+clicks of sw15_061c on the file of sw15_061c: lag alone +0.00 s (error 0.19 m); lag and offset -0.25 s, offset -0.2 m (error 0.15 m), at lag 0 0.15 m
+clicks of sw16_115b on the file of sw16_115b: lag alone +3.75 s (error 7.46 m); lag and offset +0.00 s, offset +8.3 m (error 0.17 m), at lag 0 0.17 m
+clicks of sw16_134a on the file of sw16_134a: lag alone -640.75 s (error 200.20 m); lag and offset -1828.00 s, offset +235.5 m (error 60.79 m), at lag 0 99.95 m
+clicks of sw16_134ad on the file of sw16_134a: lag alone +4.75 s (error 7.99 m); lag and offset +0.75 s, offset +8.5 m (error 0.79 m), at lag 0 0.88 m
+Azores whale, dives begun 0 to 6 h: 8 dives, wave 10.3%, longest at 357 degrees
+Azores whale, dives begun 7 to 18 h: 15 dives, wave 6.6%, longest at 26 degrees
+Azores whale, dives begun 20 h on: 4 dives, wave 4.7%, longest at 85 degrees
+set B, all four: 3959 gaps, along the prediction -0.76%, p 0.93, chance limit 1.01%
+set B, without 134a: 3765 gaps, along the prediction -0.29%, p 0.71, chance limit 1.10%
+set B, 061a and 061c alone: 3579 gaps, along the prediction +1.22%, p 0.00, chance limit 0.68%
+four tags, lag and offset fitted: 4376 gaps, once 0.65% longest at 185, along the prediction +0.04% (chance limit 1.04%), p 0.5092
+four tags, no lags: 4368 gaps, once 0.23% longest at 195, along the prediction -0.03% (chance limit 0.88%), p 0.5175
+four tags, first repair, wrong: 4372 gaps, once 1.50% longest at 67, along the prediction +1.28% (chance limit 1.04%), p 0.0083
+sw15_061a: 742 gaps, once 2.33% longest at 87, along the prediction +2.29% (chance limit 1.20%), p 0.0100
+sw15_061c: 2838 gaps, once 1.57% longest at 74, along the prediction +1.44% (chance limit 0.68%), p 0.0050
+sw16_115b: 186 gaps, once 4.15% longest at 241, along the prediction -3.30% (chance limit 3.32%), p 0.9900
+sw16_134ad: 610 gaps, once 1.17% longest at 201, along the prediction -0.27% (chance limit 1.41%), p 0.7164

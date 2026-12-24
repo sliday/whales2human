@@ -82,6 +82,13 @@ Also chosen after the score, in [checks.py](../../experiments/silence-or-schedul
 - Nothing shows that a listener heard a particular stop. On the new date the two tags share 2,319 clicks, so sound passed between the whales that day.
 - The new date is from Norway, six of the eight reused ones from Dominica. A difference in habit could hide a real effect.
 
+## How many ends could still be predicted?
+
+[The warning-time audit](../failed/known-stop.md) reuses these nine dates.
+Twelve of the 13 endings had already happened by the time the full eight-minute
+gap could be identified. In the remaining pair both last clicks were shallower
+than 100 m. A response to an earlier interruption stays open.
+
 ## What would settle it
 
 First, decide from the sound which whale made the clicks that two tags share. Without that, dive starts on close pairs, the very pairs this question needs, cannot be trusted.

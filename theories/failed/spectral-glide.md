@@ -9,6 +9,10 @@ last turn beat both models. The fitted effect pointed toward **smaller**
 turns in all four training splits. A prediction in that direction
 would require a new test.
 
+A [follow-up on the same calls](spectral-order-turn.md) accounted for
+how much the clicks vary in any order and applied the 119b compass
+repair. The smaller-turn forecast also failed.
+
 ## What moved?
 
 On 31 March, a call appears on [Assayag et al.'s](../../SOURCES.md#s19a-retagged-deployment)

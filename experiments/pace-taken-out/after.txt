@@ -1,0 +1,10 @@
+Test 3, four taken out: unrelated whales that score at least as high as the real ones, 40,000 worlds, and worlds with a range as narrow as the real one
+  unevenness 0.0:  0.02%   as narrow 24.0%
+  unevenness 0.5:  0.42%   as narrow 13.3%
+  unevenness 0.8:  2.40%   as narrow  8.5%
+  unevenness 1.0:  4.79%   as narrow  6.9%
+  unevenness 1.2:  7.79%   as narrow  6.0%
+Score with one of them taken out
+  test 1: nothing +0.24, noise +0.24, loudness +0.25, gaps +0.10, clock +0.19, noise, loudness and clock +0.19, all four +0.07
+  test 2: nothing +0.63, noise +0.62, loudness +0.64, gaps +0.60, clock +0.59, noise, loudness and clock +0.52, all four +0.25
+  test 3: nothing +0.59, noise +0.56, loudness +0.59, gaps +0.52, clock +0.51, noise, loudness and clock +0.50, all four +0.41

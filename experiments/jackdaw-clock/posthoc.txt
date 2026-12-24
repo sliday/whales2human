@@ -1,0 +1,12 @@
+H1 size of the window effect: change of the hour slope for leaving 10 minutes later, dB/h
+   measured -8.9, window alone -4.0, left over -4.9
+   jackknife standard errors: measured 2.6, window alone 2.7, left over 3.6; share made by the window 45% +- 32
+H2 the planned effect without each single morning
+   lowest ['21.03.19 0.26 p 0.309', '07.03.19 0.45 p 0.117', '01.12.19 0.47 p 0.129'] highest ['11.12.18 0.62 p 0.065', '17.01.19 0.92 p 0.021', '19.01.19 1.02 p 0.018']
+   p at or under .05 without 2 of 30 mornings
+H3 own window less same clock, effect: measured 0.49. In 400 invented sets each:
+   none  0.0: middle -0.01, as large as measured in 1%; window alone 0.0 dB/h (95% -1.3 to 1.4)
+   early 0.0: middle 0.69, as large as measured in 76%; window alone -7.3 dB/h (95% -8.4 to -6.1)
+   calls 2.0: middle 0.01, as large as measured in 2%; window alone 0.2 dB/h (95% -1.2 to 1.6)
+   calls 3.3: middle 0.01, as large as measured in 1%; window alone 0.3 dB/h (95% -0.9 to 1.6)
+H4 cloud and rain alone, log odds of leaving next (per 30% cloud, rain): ['-2.02', '-1.59']

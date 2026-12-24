@@ -1,0 +1,49 @@
+calls 3256 runs 2472 blocks 979 nights 150
+
+1 STRICT TEST: share right 0.5679, chance 0.4997 (sd 0.0202), p 0.0010; without 230 p 0.0040  YES
+   bat 207: 0.609 against 0.500, p 0.055, weight 85
+   bat 208: 0.432 against 0.495, p 0.763, weight 41
+   bat 210: 0.535 against 0.499, p 0.304, weight 84
+   bat 211: 0.637 against 0.503, p 0.004, weight 170
+   bat 215: 0.590 against 0.501, p 0.002, weight 319
+   bat 216: 0.568 against 0.500, p 0.060, weight 185
+   bat 220: 0.534 against 0.503, p 0.361, weight 62
+   bat 230: 0.641 against 0.500, p 0.001, weight 283
+   bat 231: 0.565 against 0.497, p 0.043, weight 264
+   background before the voice: 0.5177, p 0.1930; voice over background p 0.0310
+
+2 ACROSS CALLERS: share right 0.5402, chance 0.5001 (sd 0.0183), p 0.0130; without 207 p 0.0550  not shown
+   bat 207: 0.610 against 0.502, p 0.018, weight 85
+   bat 208: 0.554 against 0.503, p 0.228, weight 41
+   bat 210: 0.519 against 0.499, p 0.369, weight 84
+   bat 211: 0.589 against 0.499, p 0.008, weight 170
+   bat 215: 0.597 against 0.499, p 0.001, weight 319
+   bat 216: 0.536 against 0.500, p 0.154, weight 185
+   bat 220: 0.383 against 0.497, p 0.960, weight 62
+   bat 230: 0.512 against 0.500, p 0.329, weight 283
+   bat 231: 0.562 against 0.501, p 0.023, weight 264
+
+3 LEARNED IN THE SLEEPING CLUSTER, TESTED ELSEWHERE: share right 0.5820, chance 0.5009 (sd 0.0426), p 0.0280; without 211 p 0.2070  not shown
+   bat 207: 0.652 against 0.501, p 0.071, weight 23
+   bat 208: 0.496 against 0.497, p 0.506, weight 19
+   bat 210: 0.562 against 0.505, p 0.375, weight 16
+   bat 211: 1.000 against 0.510, p 0.036, weight 5
+   bat 215: 0.491 against 0.497, p 0.534, weight 25
+   bat 216: 0.385 against 0.502, p 0.821, weight 13
+   bat 220: 0.429 against 0.495, p 0.709, weight 7
+   bat 230: 0.657 against 0.498, p 0.011, weight 42
+   bat 231: 0.567 against 0.503, p 0.238, weight 29
+
+4 THE LISTENER'S OWN VOICE IN THE CALL: share right 0.5867, chance 0.5004 (sd 0.0222), p 0.0010; without 207 p 0.0080  YES
+   bat 207: 0.784 against 0.500, p 0.001, weight 59
+   bat 208: 0.763 against 0.500, p 0.037, weight 19
+   bat 210: 0.635 against 0.502, p 0.017, weight 69
+   bat 211: 0.565 against 0.499, p 0.125, weight 92
+   bat 215: 0.507 against 0.500, p 0.387, weight 319
+   bat 216: 0.533 against 0.499, p 0.304, weight 103
+   bat 220: 0.499 against 0.501, p 0.529, weight 62
+   bat 230: 0.514 against 0.503, p 0.350, weight 257
+   bat 231: 0.480 against 0.500, p 0.629, weight 91
+
+5 PUBLISHED-STYLE, three commonest partners, share right in each class averaged: 0.4613, free deal 0.3246, p 0.005
+  same, labels dealt again inside the night: 0.4613 against 0.3941, p 0.005

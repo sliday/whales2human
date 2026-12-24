@@ -1,0 +1,9 @@
+S1  r inside a band of CI - CB, real and decoupled whales
+    up to 0.5000 s   real 0.985   decoupled 0.985  [0.976, 0.990]
+    up to 1.0000 s   real 0.949   decoupled 0.942  [0.921, 0.957]
+    up to 1.2733 s   real 0.934   decoupled 0.910  [0.885, 0.930]
+    up to 2.0000 s   real 0.870   decoupled 0.805  [0.762, 0.844]
+    S1 reproduced
+    mixture refitted on each draw: r [-0.311 -0.149 -0.025  0.117  0.76 ]  at or above .938: 0.0
+S2  starts together (g <= 1 s)     n  623  share 0.607  decoupled 0.256  excess +0.351  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.341 [+0.245, +0.429]  excess
+S3  from A's previous gap          n  632  share 0.595  decoupled 0.391  excess +0.204  p 0.001  without 2 March 0.001  dates up 12/12  mean +0.197 [+0.146, +0.249]  excess

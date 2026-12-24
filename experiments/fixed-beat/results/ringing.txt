@@ -1,0 +1,7 @@
+short gaps, 8.0 s: first 1.03, middle 0.98, last 1.06
+middle gaps, 10.0 s: first 1.01, middle 0.97, last 0.99
+long gaps, 12.6 s: first 0.95, middle 1.09, last 0.90
+middle over first, long gaps against short: x1.22 (95% x1.13 to x1.32); ringing asks for x1.00
+last over first, long gaps against short: x0.93 (95% x0.85 to x1.00); ringing asks for x1.00
+last over middle, long gaps against short: x0.76 (95% x0.69 to x0.83); ringing asks for x1.00
+beat by beat, rank correlations: first and middle +0.08, first and last +0.13, middle and last -0.22

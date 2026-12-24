@@ -1,0 +1,22 @@
+93 descents, 17 with a coda below the surface
+
+                                                              n  seen  expected    chance
+The rule                                                     89    13      8.49     0.074
+Verdict: NOT HELD 
+
+Same whale only                                              86    13      8.50      0.06
+Without 211                                                  77    11      5.65     0.021
+Without 222                                                  73     8      6.50      0.32
+Without 226                                                  72    10      6.31     0.091
+Without 228                                                  56    10      7.30      0.18
+Without 230                                                  74    13      7.89     0.043
+Only the five whales that call                               60    13      8.93     0.093
+Coda -7.5 to 37.5 m above                                    89    12      8.58      0.14
+Coda -7.5 to 52.5 m above                                    89    13      9.24      0.12
+Coda 7.5 to 37.5 m above                                     89    12      7.70     0.076
+Coda 7.5 to 67.5 m above                                     89    13      9.35      0.13
+Coda 7.5 to 82.5 m above                                     89    13      9.50      0.15
+Coda 7.5 to 112.5 m above                                    89    14     10.35      0.15
+Older codas only, none in the last 52.5 m                    89     2      3.96      0.93
+
+Starts after a coda, by whale: 211b 2 v 1.11, 222a 1 v 0.23, 222b 4 v 0.58, 226a 3 v 2.36, 228a 3 v 1.95,

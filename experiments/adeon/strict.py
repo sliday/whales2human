@@ -16,7 +16,7 @@ from lander import DEPTH, runmed
 
 
 def windows(x, depth, count, t0, after):
-    """sideways speed, error, bearing and range per 30 s, in the four minutes before t0 or the two minutes after it"""
+    """sideways speed, error, bearing and range per window, in the four minutes before t0 or the two minutes after it"""
     t = x["t"]
     side = t >= t0 if after else t < t0
     good, known = side & x["paired"], t < t0 - 4
@@ -25,8 +25,8 @@ def windows(x, depth, count, t0, after):
         return v
     a = np.interp(t, t[good], runmed(np.unwrap(np.radians(x["raw_az"][good])), 15))
     h = np.sqrt(np.maximum(x["r"] ** 2 - (depth - x["dep"]) ** 2, 0))
-    now = int(round(t0 / STEP))
-    for k in range(now, min(count, now + 4)) if after else range(max(0, now - 8), now):
+    now, back, ahead = int(round(t0 / STEP)), round(240 / STEP), round(120 / STEP)
+    for k in range(now, min(count, now + ahead)) if after else range(max(0, now - back), now):
         m = side & (t >= k * STEP) & (t < (k + 1) * STEP)
         near = known & (t > t0 - 120) if after else known & (t > k * STEP - 60) & (t < (k + 1) * STEP + 60)
         if m.sum() < 12 or np.ptp(t[m]) <= 0.7 * STEP or near.sum() < 8 or not 250 < np.median(h[near]) < 3500:

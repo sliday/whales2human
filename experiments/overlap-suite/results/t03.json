@@ -1,0 +1,33 @@
+{
+  "task_id": "T03",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 42,
+  "n_cue0": 385,
+  "mixed_dates": 4,
+  "dev_base": 0.38522,
+  "dev_cue": 0.392888,
+  "dev_gain": -0.007669,
+  "dev_rel_pct": -1.991,
+  "full_beta": -0.066109,
+  "sign_folds": "6/7",
+  "jk_min": -0.011203,
+  "jk_max": -0.00574,
+  "p_rot": 0.6124,
+  "placebo_gain": -0.009751,
+  "placebo_beta": -0.02147,
+  "later_n": 93,
+  "later_c1": 5,
+  "later_mixed": 3,
+  "later_gain": -0.001648,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": true,
+    "g5b": true
+  },
+  "task_name": "a_slower_overlap"
+}

@@ -1,0 +1,5 @@
+8 pairs on 7 days, 46 hunts that overlap: [('sw14_119a', 'b', 4), ('sw15_061b', 'c', 5), ('sw15_078a', 'c', 7), ('sw15_078c', 'd', 7), ('sw15_090a', 'b', 6), ('sw15_091a', 'b', 6), ('sw18_140a', 'b', 7), ('sw02_254a', 'c', 4)]
+  a shared part of 0: found in 6%
+  a shared part of 0.3: found in 40%
+  a shared part of 0.5: found in 74%
+  a shared part of 0.7: found in 100%

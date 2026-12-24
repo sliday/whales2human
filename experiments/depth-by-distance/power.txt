@@ -1,0 +1,2 @@
+  likeness 0.70 side by side, 0.45 at 2 km, 0.12 at 4 km: the plan holds in 83% of 300 draws
+  likeness 0.44 at every distance: the plan holds in 4% of 300 draws

@@ -1,0 +1,9 @@
+42 still stretches of 60 s or more; beats by the authors' way 394, gap 6.5 to 16.3 s, median 10.0
+peaks above 0.20 of the range: 466 beats, median gap 9.3 s, rate within 10% in 29 of 42 (69%)
+peaks above 0.25 of the range: 440 beats, median gap 9.6 s, rate within 10% in 30 of 42 (71%)
+peaks above 0.30 of the range: 411 beats, median gap 10.1 s, rate within 10% in 34 of 42 (81%)
+peaks above 0.35 of the range (the vote): 394 beats, median gap 10.0 s, rate within 10% in 33 of 41 (80%)
+peaks above 0.40 of the range: 370 beats, median gap 10.0 s, rate within 10% in 30 of 40 (75%)
+peaks above 0.45 of the range: 340 beats, median gap 10.8 s, rate within 10% in 29 of 39 (74%)
+peaks above 0.50 of the range: 297 beats, median gap 11.4 s, rate within 10% in 20 of 35 (57%)
+autocorrelation of the 400-sample record, no threshold: median gap 10.8 s, rate within 10% in 31 of 42 (74%)

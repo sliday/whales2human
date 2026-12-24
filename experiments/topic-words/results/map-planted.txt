@@ -1,0 +1,6 @@
+clans {'FP': 23, 'PALI': 26, 'PO': 15, 'REG': 32, 'RI': 11, 'SH': 39, 'SI': 10} pairs of clans 12 pairs of types compared 443
+   shared part 0% found 0.05
+   shared part 5% found 0.27
+   shared part 10% found 0.73
+   shared part 20% found 1.00
+   shared part 30% found 1.00

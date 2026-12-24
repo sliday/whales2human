@@ -1,0 +1,5 @@
+a steady turn of 0 degrees a minute added to rests of random sign: found in 5%
+a steady turn of 5 degrees a minute added to rests of random sign: found in 21%
+a steady turn of 8 degrees a minute added to rests of random sign: found in 58%
+a steady turn of 10 degrees a minute added to rests of random sign: found in 89%
+a steady turn of 15 degrees a minute added to rests of random sign: found in 100%

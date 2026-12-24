@@ -1,0 +1,4 @@
+8 whales whose resting axes scatter by 20 degrees round north and south: found in 100%
+8 whales whose resting axes scatter by 30 degrees round north and south: found in 84%
+8 whales whose resting axes scatter by 40 degrees round north and south: found in 46%
+8 whales whose resting axes scatter by 50 degrees round north and south: found in 23%

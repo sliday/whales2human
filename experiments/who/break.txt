@@ -1,0 +1,20 @@
+2023 and 2024
+  the same whales: its own pace alone                        +0.67 (+0.47 to +0.85)  144 whales, 33 weeks
+  the same whales: another's pace alone                      +0.16 (-0.24 to +0.47)  144 whales, 33 weeks
+  both                                                       +0.68 (+0.47 to +0.86), -0.05 (-0.21 to +0.15)  144 whales, 33 weeks
+  if another whale added 0.25, the test would see it in 94% of 400 trials
+  another whale only from 25 degrees away or more, both      +0.83 (+0.62 to +0.96), +0.02 (-0.15 to +0.28)  85 whales, 26 weeks
+  the same, another whale alone                              +0.21 (-0.19 to +0.49)  284 whales, 34 weeks
+  both from one and the same earlier recording               +0.79 (+0.53 to +0.93), +0.02 (-0.16 to +0.39)  71 whales, 19 weeks
+    another whale alone                                      +0.30 (-0.42 to +0.89)  71 whales, 19 weeks
+  hours between, middle: its own 0.67, another's 0.67
+2022 and 2023 and 2024
+  the same whales: its own pace alone                        +0.68 (+0.55 to +0.81)  324 whales, 53 weeks
+  the same whales: another's pace alone                      +0.28 (+0.05 to +0.46)  324 whales, 53 weeks
+  both                                                       +0.69 (+0.53 to +0.82), -0.02 (-0.12 to +0.11)  324 whales, 53 weeks
+  if another whale added 0.25, the test would see it in 100% of 400 trials
+  another whale only from 25 degrees away or more, both      +0.81 (+0.67 to +0.92), -0.07 (-0.17 to +0.06)  218 whales, 45 weeks
+  the same, another whale alone                              +0.24 (+0.02 to +0.42)  532 whales, 57 weeks
+  both from one and the same earlier recording               +0.75 (+0.57 to +0.89), -0.03 (-0.15 to +0.13)  201 whales, 36 weeks
+    another whale alone                                      +0.37 (+0.11 to +0.60)  201 whales, 36 weeks
+  hours between, middle: its own 0.67, another's 0.67

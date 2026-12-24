@@ -1,0 +1,15 @@
+200 worlds each. Average and range for a new season are of the seasons outside the Gulf of Mexico.
+covered = share of worlds in which one more season drawn from the same world has its true value inside the range
+alike everywhere at 0.8, no spread                                           GENERAL 100%  ONLY HERE   0%  UNDECIDED   0%  TOO FEW   0%  average +0.77  lower end +0.61  covered 98%
+alike everywhere at 0.8, seasons differ by 0.2                               GENERAL  94%  ONLY HERE   0%  UNDECIDED   6%  TOO FEW   0%  average +0.77  lower end +0.42  covered 89%
+alike everywhere at 0.8, seasons differ by 0.4                               GENERAL  44%  ONLY HERE   0%  UNDECIDED  56%  TOO FEW   0%  average +0.76  lower end -0.04  covered 92%
+alike everywhere at 0.5, seasons differ by 0.2                               GENERAL  32%  ONLY HERE   0%  UNDECIDED  68%  TOO FEW   0%  average +0.48  lower end +0.01  covered 86%
+0.8 in the Gulf of Mexico, 0.4 elsewhere, 0.2                                GENERAL   8%  ONLY HERE   3%  UNDECIDED  90%  TOO FEW   0%  average +0.38  lower end -0.10  covered 87%
+0.8 in the Gulf of Mexico, nothing elsewhere                                 GENERAL   0%  ONLY HERE  99%  UNDECIDED   1%  TOO FEW   0%  average +0.00  lower end -0.23
+0.8 in both gulfs, nothing off the Bahamas and the Azores                    GENERAL   0%  ONLY HERE   0%  UNDECIDED 100%  TOO FEW   0%  average +0.36  lower end -0.84
+0.8 in the Gulf of Mexico, nothing elsewhere, both positions share an error of 8 km GENERAL   0%  ONLY HERE  41%  UNDECIDED  59%  TOO FEW   0%  average +0.25  lower end +0.00
+whole tracks: each whale ignores the others                                  GENERAL   0%  ONLY HERE   0%  UNDECIDED   1%  TOO FEW  98%  average -0.05  lower end -0.75
+whole tracks: the same, each keeps its course (0.6)                          GENERAL   0%  ONLY HERE   0%  UNDECIDED   1%  TOO FEW  99%  average -0.03  lower end -0.76
+whole tracks: the same, all share a drift of 20 km a day                     GENERAL   0%  ONLY HERE   0%  UNDECIDED   1%  TOO FEW  98%  average +0.04  lower end -0.57
+whole tracks: the same, all are pulled home (0.3 a day)                      GENERAL   0%  ONLY HERE  54%  UNDECIDED  44%  TOO FEW   2%  average -0.00  lower end -0.50
+whole tracks: pulled home, drift, each keeps its course                      GENERAL   0%  ONLY HERE   2%  UNDECIDED  47%  TOO FEW  51%  average +0.11  lower end -0.58

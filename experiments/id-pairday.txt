@@ -1,0 +1,17 @@
+rows complete >=4 tags dates tag-pairs 3933 3919 3863 23 14 10
+direct and projected 1 0 0
+nonzero S19A ids per tag and REC
+Tag 21 1
+REC 144 1
+historical channel {'same component and stratum': 29, 'both known': 12, 'separate spans': 0}
+all 12 4 12
+shape 12 1
+duration 5 0.75
+shape_single 7.0 0.5803571428571428
+duration_single 8.0 0.75
+clear 6 3 6
+shape 6 1
+duration 3 0.6666666666666666
+shape_single 3.0 0.5
+duration_single 4.0 0.6666666666666666
+disjoint 0 0 0

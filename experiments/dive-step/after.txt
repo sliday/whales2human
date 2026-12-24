@@ -1,0 +1,24 @@
+How often a whale leaves the surface close to another's leaving. 1 = as at any other time
+  as planned, within 3 minutes                         0.85 (0.67 to 1.26), 136 pairs, 50 days
+  within 1 minute                                      0.94 (0.69 to 1.43), 51 pairs, 50 days
+  within 2 minutes                                     0.94 (0.70 to 1.44), 100 pairs, 50 days
+  within 5 minutes                                     0.84 (0.69 to 1.19), 210 pairs, 50 days
+  against pairs 5 to 20 minutes apart, within 5        0.84 (0.69 to 1.19), 210 pairs, 50 days
+  against pairs 3 to 10 minutes apart                  0.88 (0.70 to 1.24), 136 pairs, 50 days
+  every day alike                                      1.47 (0.92 to 2.33), 136 pairs, 50 days
+  one day left out                                     0.82 to 0.98, most without ble508 20180910, least without sav509 20190611
+  moment well known: first depth above 300 m, 100 s    0.64 (0.42 to 1.16), 49 pairs, 24 days
+  less than 1 km apart                                 1.08 (0.70 to 1.77), 42 pairs, 31 days
+  1 to 2.5 km                                          0.85 (0.63 to 1.34), 55 pairs, 31 days
+  2.5 km or more                                       0.69 (0.47 to 1.43), 39 pairs, 14 days
+  test and development together                        0.87 (0.70 to 1.15), 193 pairs, 74 days
+    within 1 minute                                    0.85 (0.66 to 1.16), 66 pairs, 74 days
+    every day alike                                    1.20 (0.82 to 1.72), 193 pairs, 74 days
+    less than 1 km apart                               1.00 (0.69 to 1.49), 54 pairs, 45 days
+Share of the pairs less than 20 minutes apart that are less than 3 apart, by the number of pairs on that day
+  test, 1 or 2                                         18 of 31 = 58%, by chance 40%
+  test, 3 to 9                                         34 of 73 = 47%, by chance 40%
+  test, 10 or more                                     84 of 270 = 31%, by chance 40%
+  development, 1 or 2                                         5 of 15 = 33%, by chance 43%
+  development, 3 to 9                                         14 of 34 = 41%, by chance 43%
+  development, 10 or more                                     38 of 82 = 46%, by chance 43%

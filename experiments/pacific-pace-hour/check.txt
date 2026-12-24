@@ -1,0 +1,51 @@
+1. COUNTS
+site-days 6798, with sound 6450; windows 34525, with a row 1480
+days with sound that have a row in some window: 1033 = 1 in 6.2
+deployments 27; paces 768, below 0.8 s 576
+units 427: by day 228, evening 199; weeks of a place 264; units with all paces 558
+
+2. THE PLANNED COMPARISON
+interval by day against evening +1.0% (-1.5% to +3.5%); deployments that count 22, shorter by day in 10
+verdict by rule 9: 4% or more faster by day is excluded | not faster by day
+all paces, no vote: -3.5% (-7.6% to +1.4%)
+  wake    +0.6%  by day 46, evening 37 | without it +1.2%
+  saipan  +2.1%  by day 99, evening 97 | without it +0.2%
+  phr     -0.3%  by day 80, evening 59 | without it +1.7%
+  kauai   +5.2%  by day 3, evening 6 | without it +1.0%
+
+3. DO THE DEPLOYMENTS DIFFER MORE THAN WEEKS SAY?
+whole deployments drawn: +1.0% (-1.5% to +3.7%)
+spread between deployments: Q 32.3 on 21 degrees of freedom
+heaviest deployment pipan_saipan_03: 10% of the weight; without any one deployment +0.4% to +1.7%
+
+4. WHAT THE CUT AT 0.8 s DOES
+If every whale left less time between clicks by day, slow ones would cross the cut and join the day.
+  true change of all -2%: seen below the cut -1.8%; slow share 28% evening, 28% by day
+  true change of all -4%: seen below the cut -3.3%; slow share 28% evening, 27% by day
+  true change of all -5%: seen below the cut -4.2%; slow share 28% evening, 27% by day
+  true change of all -6%: seen below the cut -4.9%; slow share 28% evening, 26% by day
+  true change of all -8%: seen below the cut -6.6%; slow share 28% evening, 25% by day
+  true change of all -9%: seen below the cut -7.2%; slow share 28% evening, 25% by day
+slow share of units here: by day 20%, evening 30%
+
+5. IS 'NEVER OFF BY MORE THAN 8%' IN COMPANY A TEST? (plant.txt: error against the nearest planted interval)
+  0 others: a pace drawn blindly is off by more than 8% in 64%
+  1 others: a pace drawn blindly is off by more than 8% in 42%
+  2 others: a pace drawn blindly is off by more than 8% in 29%
+  4 others: a pace drawn blindly is off by more than 8% in 16%
+
+6. THE SECOND MEASURE AND PIECES WITH FEW SOUNDS (see check_noise.py: random sounds pass its limit when they are few)
+  all                                        1056 pieces, 674 units, +1.0% (-1.2% to +3.2%)
+  no pace in the first program                720 pieces, 526 units, +1.9% (-0.9% to +4.4%)
+  no pace, fewer than 30 sounds               372 pieces, 316 units, +2.6% (-1.7% to +5.9%)
+  no pace, 30 sounds or more                  348 pieces, 288 units, +2.0% (-0.8% to +5.1%)
+  all but no pace with fewer than 30 sounds   684 pieces, 490 units, +0.5% (-1.7% to +2.7%)
+
+7. THE SAME SOUND TWICE
+rows of pieces.csv 3155, different places in the sound 3151, listed twice 4
+
+8. IS THE EVENING MORE CROWDED OR NOISIER? (all pieces read after a row)
+  by day: 1672 pieces, a pace in 22%, middle number of sounds 42, middle noise 10.3 dB
+  evening: 1483 pieces, a pace in 27%, middle number of sounds 34, middle noise 12.0 dB
+  by day: a steady row in 4.7% of windows
+  evening: a steady row in 3.9% of windows

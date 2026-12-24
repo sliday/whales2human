@@ -1,0 +1,6 @@
+ceiling, one clan against itself on other days, as heard: +0.235, shuffled 97.5% +0.105, z 4.3
+ceiling, one clan against itself on other days, likeness of sound taken out: +0.102, shuffled 97.5% +0.095, z 1.9
+1. as heard: agreement of companions between clans +0.231 over 1489 comparisons, shuffled 97.5% +0.055, p 0.0033, z 8.4
+   FP-PALI -0.08, FP-PO +0.02, FP-REG -0.14, FP-RI +0.29, FP-SH +0.21, FP-SI +0.45, PALI-PO +0.30, PALI-REG +0.24, PALI-RI +0.58, PALI-SH +0.04, PALI-SI +0.16, PO-REG +0.10, PO-RI +0.53, PO-SH +0.43, PO-SI +0.08, REG-RI +0.35, REG-SH +0.12, REG-SI +0.16, RI-SH +0.33, RI-SI +0.34, SH-SI +0.51
+2. likeness of sound taken out: agreement of companions between clans +0.077 over 1489 comparisons, shuffled 97.5% +0.054, p 0.0100, z 3.0
+   FP-PALI -0.25, FP-PO -0.05, FP-REG -0.25, FP-RI -0.06, FP-SH +0.05, FP-SI +0.24, PALI-PO +0.17, PALI-REG +0.14, PALI-RI +0.32, PALI-SH -0.08, PALI-SI -0.00, PO-REG +0.01, PO-RI +0.20, PO-SH +0.31, PO-SI +0.14, REG-RI +0.25, REG-SH +0.05, REG-SI -0.04, RI-SH +0.17, RI-SI +0.15, SH-SI +0.26

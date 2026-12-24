@@ -11,6 +11,8 @@ Both rules made the same three correct predictions. We needed ten
 per scene, both recipients represented and at least five disagreements
 with reversal. Only scene 3 qualified.
 
+[Later timestamp audit](../failed/sparring-raw.md) · [#2545](https://github.com/DenisSergeevitch/whales2human/pull/2545) on the same pair and date. Without the plot screen, copying scored 71/157 and 27/49 against 92 and 28 for reversal. The plot counts below stand.
+
 ## What the pictures let us test
 
 [Berkenbaum et al.](../../SOURCES.md#s130-mauritius-sparring) assigned

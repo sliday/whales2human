@@ -1,0 +1,37 @@
+THE RULE                                       cases  35  whales 6  seen    4  expected   6.46  chance 0.04043  smallest without one whale   1.30
+     sw05_196a cases 18 seen 3 expected 4.16
+     sw05_199a cases 1 seen 0 expected 0.25
+     sw05_199b cases 1 seen 0 expected 0.00
+     sw05_199c cases 1 seen 0 expected 0.00
+     sw10_147a cases 11 seen 1 expected 1.65
+     sw10_149a cases 3 seen 0 expected 0.40
+     lower 4, higher 0, exact sign chance 0.0625
+only going down again                          cases  35  whales 6  seen    1  expected   2.00  chance 0.10534  smallest without one whale   0.44
+     sw05_196a cases 18 seen 1 expected 1.56
+     sw05_199a cases 1 seen 0 expected 0.17
+     sw05_199b cases 1 seen 0 expected 0.00
+     sw05_199c cases 1 seen 0 expected 0.00
+     sw10_147a cases 11 seen 0 expected 0.27
+     sw10_149a cases 3 seen 0 expected 0.00
+     lower 3, higher 0, exact sign chance 0.1250
+only a buzz                                    cases  35  whales 6  seen    4  expected   6.39  chance 0.04728  smallest without one whale   1.30
+     sw05_196a cases 18 seen 3 expected 4.09
+     sw05_199a cases 1 seen 0 expected 0.25
+     sw05_199b cases 1 seen 0 expected 0.00
+     sw05_199c cases 1 seen 0 expected 0.00
+     sw10_147a cases 11 seen 1 expected 1.65
+     sw10_149a cases 3 seen 0 expected 0.40
+     lower 4, higher 0, exact sign chance 0.0625
+VERDICT HELD
+--- also reported
+2005                                           cases  21  whales 4  seen    3  expected   4.41  chance 0.07183  smallest without one whale   0.25
+2010                                           cases  14  whales 2  seen    1  expected   2.05  chance 0.13867  smallest without one whale   0.40
+without sw05_196a                              cases  17  whales 5  seen    1  expected   2.30  chance 0.12487  smallest without one whale   0.65
+alike also in regular clicking                 cases  33  whales 5  seen    4  expected   3.10  chance 0.36516  smallest without one whale  -1.30
+alike also in last buzz                        cases  33  whales 6  seen    4  expected   5.96  chance 0.06180  smallest without one whale   0.72
+alike also in time into the dive               cases  33  whales 6  seen    4  expected   5.15  chance 0.19833  smallest without one whale   0.43
+alike also in climb so far                     cases  33  whales 6  seen    4  expected   5.45  chance 0.07710  smallest without one whale   0.65
+alike also in pitch the minute before          cases  33  whales 5  seen    4  expected   5.93  chance 0.08389  smallest without one whale   1.12
+alike also in pitch in the same minute         cases  33  whales 6  seen    4  expected   4.62  chance 0.29569  smallest without one whale   0.25
+without sound sessions                         cases  35  whales 6  seen    4  expected   6.46  chance 0.04012  smallest without one whale   1.30
+circles at their middle                        cases  32  whales 6  seen    4  expected   5.63  chance 0.06523  smallest without one whale   0.97

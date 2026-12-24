@@ -1,0 +1,63 @@
+Known values again. Days, and runs of days at most 2 apart, with how many equal ones they are worth
+  course 2017-2018                known +0.422 (+0.349 to +0.520)  here +0.422  26 days like  3.3  18 runs like  1.8, longest 4, factor x1.96
+  course 2019-2020                known +0.173 (+0.062 to +0.263)  here +0.173  31 days like  5.8  24 runs like  4.4, longest 3, factor x1.83
+  side by side 2019-2020          known -0.496 (-0.602 to -0.281)  here -0.496  25 days like  5.8  21 runs like  5.3, longest 3, factor x1.67
+  depth 2017-2018                 known +0.23 (+0.16 to +0.57)     here +0.227  24 days like  2.9  18 runs like  1.6, longest 3, factor x2.09
+  depth 2018-2019                 known +0.42 (+0.20 to +0.65)     here +0.416  37 days like  9.8  26 runs like  5.7, longest 6, factor x1.73
+  depth 2019-2020                 known +0.14 (-0.13 to +0.55)     here +0.136  26 days like  5.4  20 runs like  4.0, longest 3, factor x1.86
+  forecast beside own movement    known +0.23 (+0.14 to +0.32)     here +0.225  54 days like 16.2  35 runs like  9.5, longest 5, factor x1.40
+  forecast and older course       known +0.10 (+0.05 to +0.16)     here +0.100  54 days like 16.2  35 runs like  9.5, longest 5, factor x1.40
+  DAYS ALIKE course 2017-2018     known +0.466 (+0.165 to +0.791)  here +0.466  26 days like 26.0  18 runs like 13.0, longest 4, factor x1.40
+  DAYS ALIKE depth, three seasons known +0.290 (+0.130 to +0.443)  here +0.290  87 days like 87.0  64 runs like 47.0, longest 6, factor x1.13
+  DAYS ALIKE forecast beside own  known +0.560 (+0.341 to +0.775)  here +0.560  37 days like 27.2  25 runs like 17.1, longest 4, factor x1.33
+  DAYS ALIKE forecast and older   known +0.310 (+0.060 to +0.561)  here +0.310  37 days like 26.5  25 runs like 16.7, longest 4, factor x1.34
+Made-up days, 4,000 worlds each. s: part of the spread that days of one run share. How often the interval holds the truth, %
+                                    s     days  days widened   runs  runs widened   likeness seen (p <= 0.05)
+  course 2017-2018                 0.0    88.8          98.1   87.9          97.7
+  course 2017-2018                 0.3    83.3          96.3   85.9          97.4
+  course 2017-2018                 0.6    77.3          93.6   85.9          97.9
+  course 2017-2018                 1.0    66.4          85.4   86.8          98.2
+  course 2019-2020                 0.0    89.5          97.8   87.4          98.4
+  course 2019-2020                 0.3    85.5          97.2   87.1          98.3
+  course 2019-2020                 0.6    83.6          96.0   87.5          98.4
+  course 2019-2020                 1.0    78.0          93.0   86.6          98.1
+  side by side 2019-2020           0.0    88.9          97.7   88.0          97.7
+  side by side 2019-2020           0.3    89.2          97.5   89.9          98.0
+  side by side 2019-2020           0.6    85.7          96.7   87.4          97.9
+  side by side 2019-2020           1.0    84.7          95.9   87.8          98.0
+  depth 2017-2018                  0.0    88.8          98.0   87.0          97.2
+  depth 2017-2018                  0.3    85.8          96.9   87.8          97.9
+  depth 2017-2018                  0.6    80.2          95.1   86.0          97.2
+  depth 2017-2018                  1.0    70.3          87.8   87.0          97.9
+  depth 2018-2019                  0.0    89.6          98.3   87.8          98.4
+  depth 2018-2019                  0.3    84.7          95.7   86.4          98.4
+  depth 2018-2019                  0.6    80.2          93.8   87.4          98.6
+  depth 2018-2019                  1.0    73.8          89.4   87.0          98.1
+  depth 2019-2020                  0.0    87.8          98.0   86.2          97.9
+  depth 2019-2020                  0.3    85.7          97.2   87.9          98.2
+  depth 2019-2020                  0.6    81.4          95.9   86.9          98.1
+  depth 2019-2020                  1.0    77.9          92.3   86.9          97.9
+  forecast beside own movement     0.0    91.8          97.8   91.5          98.2
+  forecast beside own movement     0.3    88.1          96.0   91.1          97.9
+  forecast beside own movement     0.6    85.8          94.5   91.9          98.3
+  forecast beside own movement     1.0    79.4          90.7   91.2          98.0
+  forecast and older course        0.0    91.8          97.8   91.5          98.2
+  forecast and older course        0.3    88.1          96.0   91.1          97.9
+  forecast and older course        0.6    85.8          94.5   91.9          98.3
+  forecast and older course        1.0    79.4          90.7   91.2          98.0
+  DAYS ALIKE course 2017-2018      0.0    93.6          97.5   92.7          98.2           5.0
+  DAYS ALIKE course 2017-2018      0.3    88.3          94.2   91.0          97.5          23.8
+  DAYS ALIKE course 2017-2018      0.6    84.9          91.6   90.7          98.0          44.5
+  DAYS ALIKE course 2017-2018      1.0    79.0          88.2   91.5          97.9          80.5
+  DAYS ALIKE depth, three seasons  0.0    94.7          96.1   94.5          96.9           5.2
+  DAYS ALIKE depth, three seasons  0.3    91.0          93.2   93.4          96.2          36.0
+  DAYS ALIKE depth, three seasons  0.6    88.1          90.4   93.6          96.1          82.8
+  DAYS ALIKE depth, three seasons  1.0    83.5          86.4   93.1          96.5         100.0
+  DAYS ALIKE forecast beside own   0.0    93.3          97.0   92.8          97.5           5.5
+  DAYS ALIKE forecast beside own   0.3    89.8          95.3   92.1          97.5          23.8
+  DAYS ALIKE forecast beside own   0.6    88.0          94.1   92.3          98.0          57.2
+  DAYS ALIKE forecast beside own   1.0    84.0          91.0   92.0          97.9          96.5
+  DAYS ALIKE forecast and older    0.0    93.6          96.6   92.5          97.7           5.5
+  DAYS ALIKE forecast and older    0.3    89.5          94.8   91.8          97.8          23.8
+  DAYS ALIKE forecast and older    0.6    87.8          93.1   92.4          97.8          57.2
+  DAYS ALIKE forecast and older    1.0    83.2          89.8   91.8          98.0          96.5

@@ -1,0 +1,254 @@
+# monterey_accuracy.py DATA score
+
+== judge3; 1 half-minutes left out
+blank {'no': 47, 'unsure': 1}
+listed {'click': 67, 'no': 31, 'unsure': 42}
+own {'click': 52, 'no': 66, 'unsure': 56}
+planted {'click': 15, 'no': 13, 'unsure': 12}
+planted at 12 dB or more: 13/27, fainter: 2/13; blank: 0/48
+judging usable: False
+all: 236 half-minutes, 97 units, listed are real 47% (33 to 58) real are listed 37% (22 to 59)
+2015: 58 half-minutes, 16 units, listed are real 45% (22 to 62) real are listed 59% (50 to 79)
+2016: 60 half-minutes, 27 units, listed are real 56% (24 to 78) real are listed 63% (52 to 89)
+2017: 59 half-minutes, 28 units, listed are real 30% (15 to 43) real are listed 33% (22 to 68)
+2018: 59 half-minutes, 27 units, listed are real 52% (27 to 68) real are listed 22% (6 to 61)
+no visit: 48 half-minutes, 31 units, listed are real nan% (nan to nan) real are listed nan% (nan to nan)
+silent: 48 half-minutes, 35 units, listed are real nan% (nan to nan) real are listed 0% (0 to 0)
+1-9: 45 half-minutes, 33 units, listed are real 37% (20 to 53) real are listed 31% (22 to 51)
+10-19: 48 half-minutes, 30 units, listed are real 34% (18 to 51) real are listed 53% (33 to 73)
+20+: 47 half-minutes, 31 units, listed are real 69% (49 to 84) real are listed 81% (74 to 88)
+-99 to 12 dB: 236 half-minutes, 97 units, listed are real 24% (2 to 49) real are listed 100% (100 to 100)
+12 to 15 dB: 236 half-minutes, 97 units, listed are real 46% (28 to 63) real are listed 20% (9 to 51)
+15 to 18 dB: 236 half-minutes, 97 units, listed are real 38% (20 to 56) real are listed 53% (28 to 87)
+18 to 99 dB: 236 half-minutes, 97 units, listed are real 70% (50 to 88) real are listed 59% (39 to 90)
+no visit with a real click of ours: 0 of 48
+silent with a real click of ours: 2 of 48
+listed time to our peak: 2037 clicks, median 6.6 ms, SD 3.6, 5 to 95%: -0.3 12.1
+listed clicks that our finder has: 2037 of 2186
+daily 16 kHz file against 256 kHz file, s: {-3.01: 2, -2.01: 5, -1.01: 25, -0.01: 176, 0.99: 21, 1.99: 6, 5.99: 1}
+
+== judge1; 1 half-minutes left out
+blank {'no': 48}
+listed {'click': 127, 'no': 8, 'unsure': 5}
+own {'click': 107, 'no': 10, 'unsure': 57}
+planted {'click': 28, 'no': 4, 'unsure': 8}
+planted at 12 dB or more: 26/27, fainter: 2/13; blank: 0/48
+judging usable: True
+all: 236 half-minutes, 97 units, listed are real 87% (77 to 94) real are listed 9% (4 to 36)
+2015: 58 half-minutes, 16 units, listed are real 85% (66 to 100) real are listed 6% (1 to 53)
+2016: 60 half-minutes, 27 units, listed are real 86% (62 to 100) real are listed 16% (6 to 64)
+2017: 59 half-minutes, 28 units, listed are real 79% (59 to 93) real are listed 32% (22 to 53)
+2018: 59 half-minutes, 27 units, listed are real 96% (86 to 100) real are listed 5% (1 to 53)
+no visit: 48 half-minutes, 31 units, listed are real nan% (nan to nan) real are listed 0% (0 to 0)
+silent: 48 half-minutes, 35 units, listed are real nan% (nan to nan) real are listed 0% (0 to 0)
+1-9: 45 half-minutes, 33 units, listed are real 77% (59 to 91) real are listed 21% (13 to 32)
+10-19: 48 half-minutes, 30 units, listed are real 96% (89 to 100) real are listed 42% (32 to 54)
+20+: 47 half-minutes, 31 units, listed are real 85% (68 to 100) real are listed 72% (66 to 78)
+-99 to 12 dB: 236 half-minutes, 97 units, listed are real 56% (30 to 85) real are listed 100% (100 to 100)
+12 to 15 dB: 236 half-minutes, 97 units, listed are real 74% (56 to 92) real are listed 3% (1 to 17)
+15 to 18 dB: 236 half-minutes, 97 units, listed are real 100% (100 to 100) real are listed 49% (32 to 76)
+18 to 99 dB: 236 half-minutes, 97 units, listed are real 100% (100 to 100) real are listed 66% (49 to 93)
+no visit with a real click of ours: 1 of 48
+silent with a real click of ours: 4 of 48
+listed time to our peak: 2037 clicks, median 6.6 ms, SD 3.6, 5 to 95%: -0.3 12.1
+listed clicks that our finder has: 2037 of 2186
+daily 16 kHz file against 256 kHz file, s: {-3.01: 2, -2.01: 5, -1.01: 25, -0.01: 176, 0.99: 21, 1.99: 6, 5.99: 1}
+
+== judge2; 1 half-minutes left out
+blank {'click': 3, 'no': 44, 'unsure': 1}
+listed {'click': 64, 'no': 51, 'unsure': 25}
+own {'click': 50, 'no': 92, 'unsure': 32}
+planted {'click': 15, 'no': 20, 'unsure': 5}
+planted at 12 dB or more: 13/27, fainter: 2/13; blank: 3/48
+judging usable: False
+all: 236 half-minutes, 97 units, listed are real 44% (32 to 56) real are listed 39% (22 to 63)
+2015: 58 half-minutes, 16 units, listed are real 45% (22 to 62) real are listed 45% (35 to 85)
+2016: 60 half-minutes, 27 units, listed are real 52% (21 to 75) real are listed 61% (51 to 86)
+2017: 59 half-minutes, 28 units, listed are real 30% (15 to 43) real are listed 33% (22 to 69)
+2018: 59 half-minutes, 27 units, listed are real 47% (22 to 62) real are listed 26% (6 to 87)
+no visit: 48 half-minutes, 31 units, listed are real nan% (nan to nan) real are listed nan% (nan to nan)
+silent: 48 half-minutes, 35 units, listed are real nan% (nan to nan) real are listed 0% (0 to 0)
+1-9: 45 half-minutes, 33 units, listed are real 37% (20 to 52) real are listed 35% (22 to 65)
+10-19: 48 half-minutes, 30 units, listed are real 32% (15 to 49) real are listed 46% (26 to 68)
+20+: 47 half-minutes, 31 units, listed are real 63% (44 to 80) real are listed 78% (72 to 85)
+-99 to 12 dB: 236 half-minutes, 97 units, listed are real 24% (2 to 49) real are listed 100% (100 to 100)
+12 to 15 dB: 236 half-minutes, 97 units, listed are real 35% (20 to 51) real are listed 19% (7 to 54)
+15 to 18 dB: 236 half-minutes, 97 units, listed are real 36% (19 to 52) real are listed 50% (27 to 86)
+18 to 99 dB: 236 half-minutes, 97 units, listed are real 76% (58 to 90) real are listed 61% (41 to 91)
+no visit with a real click of ours: 0 of 48
+silent with a real click of ours: 1 of 48
+listed time to our peak: 2037 clicks, median 6.6 ms, SD 3.6, 5 to 95%: -0.3 12.1
+listed clicks that our finder has: 2037 of 2186
+daily 16 kHz file against 256 kHz file, s: {-3.01: 2, -2.01: 5, -1.01: 25, -0.01: 176, 0.99: 21, 1.99: 6, 5.99: 1}
+
+== judge1 and judge2; 1 half-minutes left out
+blank {'no click': 3, 'no no': 44, 'no unsure': 1}
+listed {'click click': 64, 'click no': 39, 'click unsure': 24, 'no no': 8, 'unsure no': 4, 'unsure unsure': 1}
+own {'click click': 44, 'click no': 42, 'click unsure': 21, 'no no': 8, 'no unsure': 2, 'unsure click': 6, 'unsure no': 42, 'unsure unsure': 9}
+planted {'click click': 14, 'click no': 9, 'click unsure': 5, 'no no': 4, 'unsure click': 1, 'unsure no': 7}
+planted at 12 dB or more: 18/27, fainter: 2/13; blank: 0/48
+judging usable: False
+all: 236 half-minutes, 97 units, listed are real 59% (47 to 70) real are listed 34% (22 to 53)
+2015: 58 half-minutes, 16 units, listed are real 57% (30 to 77) real are listed 21% (14 to 82)
+2016: 60 half-minutes, 27 units, listed are real 65% (33 to 83) real are listed 57% (44 to 81)
+2017: 59 half-minutes, 28 units, listed are real 53% (33 to 69) real are listed 32% (21 to 71)
+2018: 59 half-minutes, 27 units, listed are real 60% (35 to 76) real are listed 26% (9 to 71)
+no visit: 48 half-minutes, 31 units, listed are real nan% (nan to nan) real are listed nan% (nan to nan)
+silent: 48 half-minutes, 35 units, listed are real nan% (nan to nan) real are listed 0% (0 to 0)
+1-9: 45 half-minutes, 33 units, listed are real 49% (30 to 66) real are listed 29% (22 to 47)
+10-19: 48 half-minutes, 30 units, listed are real 56% (39 to 71) real are listed 39% (27 to 57)
+20+: 47 half-minutes, 31 units, listed are real 72% (53 to 88) real are listed 78% (72 to 84)
+-99 to 12 dB: 236 half-minutes, 97 units, listed are real 30% (8 to 55) real are listed 100% (100 to 100)
+12 to 15 dB: 236 half-minutes, 97 units, listed are real 41% (24 to 58) real are listed 14% (7 to 34)
+15 to 18 dB: 236 half-minutes, 97 units, listed are real 64% (44 to 82) real are listed 44% (23 to 78)
+18 to 99 dB: 236 half-minutes, 97 units, listed are real 91% (79 to 100) real are listed 64% (47 to 92)
+no visit with a real click of ours: 0 of 48
+silent with a real click of ours: 2 of 48
+listed time to our peak: 2037 clicks, median 6.6 ms, SD 3.6, 5 to 95%: -0.3 12.1
+listed clicks that our finder has: 2037 of 2186
+daily 16 kHz file against 256 kHz file, s: {-3.01: 2, -2.01: 5, -1.01: 25, -0.01: 176, 0.99: 21, 1.99: 6, 5.99: 1}
+
+== judge3, unsure counted as click; 1 half-minutes left out
+blank {'no': 47, 'unsure': 1}
+listed {'click': 67, 'no': 31, 'unsure': 42}
+own {'click': 52, 'no': 66, 'unsure': 56}
+planted {'click': 15, 'no': 13, 'unsure': 12}
+planted at 12 dB or more: 23/27, fainter: 4/13; blank: 1/48
+judging usable: True
+all: 236 half-minutes, 97 units, listed are real 76% (67 to 84) real are listed 2% (1 to 7)
+2015: 58 half-minutes, 16 units, listed are real 71% (41 to 96) real are listed 2% (0 to 18)
+2016: 60 half-minutes, 27 units, listed are real 85% (68 to 95) real are listed 1% (0 to 68)
+2017: 59 half-minutes, 28 units, listed are real 71% (53 to 88) real are listed 2% (1 to 18)
+2018: 59 half-minutes, 27 units, listed are real 70% (57 to 80) real are listed 2% (0 to 15)
+no visit: 48 half-minutes, 31 units, listed are real nan% (nan to nan) real are listed 0% (0 to 0)
+silent: 48 half-minutes, 35 units, listed are real nan% (nan to nan) real are listed 0% (0 to 0)
+1-9: 45 half-minutes, 33 units, listed are real 71% (54 to 87) real are listed 22% (13 to 38)
+10-19: 48 half-minutes, 30 units, listed are real 70% (56 to 85) real are listed 38% (28 to 51)
+20+: 47 half-minutes, 31 units, listed are real 85% (70 to 96) real are listed 76% (69 to 83)
+-99 to 12 dB: 236 half-minutes, 97 units, listed are real 54% (26 to 79) real are listed 100% (100 to 100)
+12 to 15 dB: 236 half-minutes, 97 units, listed are real 62% (45 to 79) real are listed 1% (0 to 4)
+15 to 18 dB: 236 half-minutes, 97 units, listed are real 81% (69 to 93) real are listed 1% (0 to 52)
+18 to 99 dB: 236 half-minutes, 97 units, listed are real 96% (88 to 100) real are listed 5% (1 to 67)
+no visit with a real click of ours: 9 of 48
+silent with a real click of ours: 12 of 48
+listed time to our peak: 2037 clicks, median 6.6 ms, SD 3.6, 5 to 95%: -0.3 12.1
+listed clicks that our finder has: 2037 of 2186
+daily 16 kHz file against 256 kHz file, s: {-3.01: 2, -2.01: 5, -1.01: 25, -0.01: 176, 0.99: 21, 1.99: 6, 5.99: 1}
+
+== Added after review: weights from the chance of being drawn, one half-minute per visit and cell
+judge3: listed are real 49% (35 to 61), real are listed 37% (22 to 58)
+   without background of a moment or date of the pilot: planted at 12 dB or more 13/27, blank 0/47
+   without background of a month of the pilot: planted at 12 dB or more 3/7, blank 0/45
+judge1: listed are real 87% (78 to 95), real are listed 9% (4 to 35)
+   without background of a moment or date of the pilot: planted at 12 dB or more 26/27, blank 0/47
+   without background of a month of the pilot: planted at 12 dB or more 6/7, blank 0/45
+judge2: listed are real 46% (32 to 58), real are listed 38% (22 to 61)
+   without background of a moment or date of the pilot: planted at 12 dB or more 13/27, blank 3/47
+   without background of a month of the pilot: planted at 12 dB or more 3/7, blank 3/45
+judge1 and judge2: listed are real 62% (49 to 72), real are listed 31% (21 to 52)
+   without background of a moment or date of the pilot: planted at 12 dB or more 18/27, blank 0/47
+   without background of a month of the pilot: planted at 12 dB or more 4/7, blank 0/45
+judge3, unsure counted as click: listed are real 78% (68 to 85), real are listed 2% (1 to 7)
+   without background of a moment or date of the pilot: planted at 12 dB or more 23/27, blank 1/47
+   without background of a month of the pilot: planted at 12 dB or more 5/7, blank 1/45
+
+# monterey_accuracy.py DATA pulses
+listed clicks where our finder has a pulse: 2037/2186 = 0.93 (0.91 to 0.95)
+the same moved by 0.2-0.4 s: 19/2186 = 0.01 (0.00 to 0.01)
+  2015 503/525 = 0.96 (0.92 to 0.98)
+  2016 500/580 = 0.86 (0.77 to 0.91)
+  2017 501/531 = 0.94 (0.90 to 0.97)
+  2018 533/550 = 0.97 (0.93 to 0.99)
+our pulses of 12 dB or more, up to the next step:
+  no visit: 3.7 per half-minute, listed 0/177 = 0.00 (0.00 to 0.00) | raw detections 14/177 = 0.08 (0.03 to 0.10)
+  silent: 6.3 per half-minute, listed 0/302 = 0.00 (0.00 to 0.00) | raw detections 139/302 = 0.46 (0.28 to 0.55)
+  1-9: 20.6 per half-minute, listed 103/929 = 0.11 (0.08 to 0.15) | raw detections 455/929 = 0.49 (0.43 to 0.56)
+  10-19: 20.0 per half-minute, listed 204/959 = 0.21 (0.16 to 0.28) | raw detections 499/959 = 0.52 (0.45 to 0.62)
+  20+: 15.2 per half-minute, listed 354/715 = 0.50 (0.39 to 0.63) | raw detections 487/715 = 0.68 (0.56 to 0.81)
+our pulses of 15 dB or more, up to the next step:
+  no visit: 0.8 per half-minute, listed 0/38 = 0.00 (0.00 to 0.00) | raw detections 3/38 = 0.08 (0.00 to 0.50)
+  silent: 2.2 per half-minute, listed 0/104 = 0.00 (0.00 to 0.00) | raw detections 78/104 = 0.75 (0.00 to 1.00)
+  1-9: 5.6 per half-minute, listed 66/252 = 0.26 (0.17 to 0.39) | raw detections 221/252 = 0.88 (0.80 to 0.94)
+  10-19: 10.3 per half-minute, listed 238/495 = 0.48 (0.37 to 0.61) | raw detections 441/495 = 0.89 (0.83 to 0.95)
+  20+: 13.4 per half-minute, listed 503/632 = 0.80 (0.72 to 0.88) | raw detections 596/632 = 0.94 (0.91 to 0.98)
+our pulses of 18 dB or more, up to the next step:
+  no visit: 0.5 per half-minute, listed 0/23 = 0.00 (0.00 to 0.00) | raw detections 4/23 = 0.17 (0.00 to 1.00)
+  silent: 2.2 per half-minute, listed 0/104 = 0.00 (0.00 to 0.00) | raw detections 87/104 = 0.84 (0.75 to 1.00)
+  1-9: 2.0 per half-minute, listed 28/88 = 0.32 (0.18 to 0.55) | raw detections 75/88 = 0.85 (0.76 to 0.98)
+  10-19: 7.2 per half-minute, listed 157/346 = 0.45 (0.31 to 0.66) | raw detections 281/346 = 0.81 (0.69 to 0.97)
+  20+: 10.8 per half-minute, listed 391/506 = 0.77 (0.65 to 0.88) | raw detections 496/506 = 0.98 (0.96 to 0.99)
+
+# monterey_table_rule.py DATA
+1. rule rebuilt 415537 rows; released rows not rebuilt 0, rebuilt rows not released 0
+2. planted trains: jitter of gaps, clicks missed, strays per s: share kept, spread kept, kept gaps too long
+0.02 0.00 0.00: 0.81, 0.019, 0.000; pace near a rounding edge 0.57, away from it 0.98; under 1 s 0.87, slower 0.76
+0.05 0.00 0.00: 0.64, 0.040, 0.000; pace near a rounding edge 0.32, away from it 0.82; under 1 s 0.79, slower 0.47
+0.10 0.00 0.00: 0.31, 0.060, 0.000; pace near a rounding edge 0.12, away from it 0.44; under 1 s 0.51, slower 0.12
+0.15 0.00 0.00: 0.17, 0.077, 0.000; pace near a rounding edge 0.07, away from it 0.23; under 1 s 0.28, slower 0.03
+0.20 0.00 0.00: 0.08, 0.089, 0.000; pace near a rounding edge 0.04, away from it 0.10; under 1 s 0.15, slower 0.01
+0.05 0.05 0.00: 0.51, 0.039, 0.000; pace near a rounding edge 0.24, away from it 0.66; under 1 s 0.61, slower 0.39
+0.05 0.10 0.00: 0.40, 0.039, 0.000; pace near a rounding edge 0.18, away from it 0.53; under 1 s 0.49, slower 0.29
+0.05 0.20 0.00: 0.20, 0.039, 0.000; pace near a rounding edge 0.07, away from it 0.29; under 1 s 0.27, slower 0.14
+0.05 0.00 0.05: 0.55, 0.040, 0.000; pace near a rounding edge 0.24, away from it 0.73; under 1 s 0.72, slower 0.36
+0.05 0.00 0.10: 0.47, 0.040, 0.000; pace near a rounding edge 0.23, away from it 0.61; under 1 s 0.64, slower 0.28
+0.05 0.00 0.30: 0.24, 0.043, 0.000; pace near a rounding edge 0.10, away from it 0.33; under 1 s 0.39, slower 0.09
+3. real runs steady within 1.25: 92 units with 100 or more such gaps, mean share released 0.73 (0.70 to 0.75)
+spread within runs, median over 92 units: ours 0.052, released 0.039; released lower in 85 units
+share released by median gap of the run, s:
+  0.400-0.462: 1.00 of 25065
+  0.462-0.523: 0.98 of 58498
+  0.523-0.585: 0.86 of 46228
+  0.585-0.646: 0.46 of 40435
+  0.646-0.708: 0.79 of 44114
+  0.708-0.770: 0.91 of 47220
+  0.770-0.831: 0.78 of 48198
+  0.831-0.893: 0.43 of 53299
+  0.893-0.954: 0.67 of 48762
+  0.954-1.016: 0.84 of 37882
+  1.016-1.078: 0.71 of 22464
+  1.078-1.139: 0.39 of 15888
+  1.139-1.201: 0.53 of 11496
+  1.201-1.263: 0.71 of 10377
+  1.263-1.324: 0.62 of 9919
+  1.324-1.386: 0.36 of 8085
+  1.386-1.447: 0.52 of 6953
+  1.447-1.509: 0.67 of 5919
+  1.509-1.571: 0.65 of 5067
+  1.571-1.632: 0.41 of 3838
+  1.632-1.694: 0.46 of 3224
+  1.694-1.755: 0.71 of 2577
+  1.755-1.817: 0.60 of 2020
+  1.817-1.879: 0.31 of 1477
+  1.879-1.940: 0.46 of 1313
+  1.940-2.002: 0.75 of 865
+  2.002-2.063: 0.88 of 468
+  2.063-2.125: 0.96 of 165
+4. released runs of 10 or more gaps with SD up to 8 ms: 487 runs, 7612 clicks (1.8% of the table) on 123 dates; by mean gap, s:
+   0.50: 3894, 1.00: 275, 0.55: 239, 0.86: 181, 0.52: 164, 0.44: 149, 0.48: 144, 0.46: 139, 0.53: 136, 0.43: 133
+   gap within 3 ms of 0.5 s: 3873 clicks on 2015-11-30 2016-07-25 2016-07-26 2016-07-27 2016-07-28 2017-01-09 2017-01-10 2017-12-12 2018-04-10
+5. added after review: runs, clicks and SD of the gaps (ms, median) on each of these dates:
+   2015-11-30: 1, 11, 7.7
+   2016-07-25: 14, 265, 4.0
+   2016-07-26: 1, 10, 4.0
+   2016-07-27: 26, 466, 3.9
+   2016-07-28: 159, 3060, 4.0
+   2017-01-09: 1, 13, 7.6
+   2017-01-10: 1, 15, 7.1
+   2017-12-12: 1, 14, 7.4
+   2018-04-10: 1, 19, 6.9
+   the same runs within 3 ms of other gaps, s: runs, clicks, dates
+   0.44: 7, 106, 7
+   0.45: 5, 52, 5
+   0.46: 6, 66, 6
+   0.47: 7, 80, 7
+   0.48: 4, 43, 3
+   0.49: 6, 73, 5
+   0.50: 205, 3873, 9
+   0.51: 4, 50, 4
+   0.52: 7, 97, 7
+   0.53: 7, 93, 5
+   0.54: 8, 107, 8
+   0.55: 15, 217, 7
+   0.56: 4, 44, 3
+   0.57: 3, 35, 3
+   0.58: 4, 48, 4

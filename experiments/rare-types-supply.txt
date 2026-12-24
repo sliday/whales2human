@@ -1,0 +1,150 @@
+type, codas | rows made by errors in 5% of all codas: missed, added | share of errors needed to make the whole type: missed, added
+    41   22 |   3.8   0.5 |    29.0%   237.8%
+   410   37 |  21.5   0.4 |     8.6%   422.9%
+    44   92 |   7.4   5.5 |    62.2%    84.0%
+    46  168 |   3.1   1.6 |   267.5%   516.9%
+    47  111 |   2.3  16.9 |   237.2%    32.8%
+    48  117 |   2.1   1.0 |   285.4%   585.0%
+    49  156 |  20.6   5.3 |    37.8%   146.8%
+   511  176 |  10.8  12.7 |    81.4%    69.5%
+   512  233 |   7.9   6.8 |   148.3%   170.4%
+   513  292 |  34.1  33.9 |    42.9%    43.1%
+   514  244 |   4.4  18.2 |   277.3%    67.1%
+    52  324 |  26.6  39.5 |    60.9%    41.0%
+    53  270 |  10.2  16.9 |   132.6%    79.7%
+    54  149 |  13.9   2.2 |    53.6%   342.5%
+    55  116 |  14.6   7.9 |    39.6%    73.1%
+    56   76 |   1.4   3.1 |   263.6%   124.6%
+    57  237 |   9.2   3.4 |   128.6%   344.7%
+    58  152 |   1.0   3.0 |   741.5%   252.3%
+   612   92 |   7.7   0.7 |    59.6%   634.5%
+    65   43 |   0.2   0.2 |  1254.2%   905.3%
+    67   92 |   6.5  16.9 |    70.3%    27.2%
+    69   96 |   1.1   2.0 |   430.8%   238.5%
+   710  104 |   1.5  14.2 |   355.6%    36.7%
+   713   40 |   0.5   0.6 |   421.1%   355.6%
+   714   55 |   0.6   3.7 |   478.3%    73.6%
+    75    2 |   0.0   0.0 | 200000000000.0%   400.0%
+    76   82 |  16.6  19.9 |    24.7%    20.6%
+    78   57 |   5.5   3.6 |    51.6%    78.6%
+    87   39 |   0.6   4.3 |   319.1%    45.6%
+nearest coda
+  errors in 2.7% of codas, never more than a type holds: missed 127 rows (3.5%), added 133 (3.6%), the worse of the two for each type 175 (4.8%)
+  errors in 5.0% of codas, never more than a type holds: missed 236 rows (6.4%), added 246 (6.7%), the worse of the two for each type 325 (8.8%)
+  errors in 10.0% of codas, never more than a type holds: missed 466 rows (12.7%), added 491 (13.4%), the worse of the two for each type 644 (17.5%)
+  errors in 20.0% of codas, never more than a type holds: missed 894 rows (24.3%), added 982 (26.7%), the worse of the two for each type 1250 (34.0%)
+  errors in 30.0% of codas, never more than a type holds: missed 1304 rows (35.5%), added 1430 (38.9%), the worse of the two for each type 1813 (49.3%)
+nearest median
+  errors in 2.7% of codas, never more than a type holds: missed 147 rows (4.0%), added 151 (4.1%), the worse of the two for each type 210 (5.7%)
+  errors in 5.0% of codas, never more than a type holds: missed 267 rows (7.3%), added 280 (7.6%), the worse of the two for each type 383 (10.4%)
+  errors in 10.0% of codas, never more than a type holds: missed 497 rows (13.5%), added 558 (15.2%), the worse of the two for each type 727 (19.8%)
+  errors in 20.0% of codas, never more than a type holds: missed 958 rows (26.1%), added 1024 (27.9%), the worse of the two for each type 1326 (36.1%)
+  errors in 30.0% of codas, never more than a type holds: missed 1406 rows (38.3%), added 1439 (39.2%), the worse of the two for each type 1874 (51.0%)
+  rare types with any match, missed: best click {'inner': 7, 'last': 4, 'first': 8}, ends expected if any click 5.9
+  rare types with any match, added: best click {'first': 10, 'inner': 8, 'last': 7}, ends expected if any click 9.8
+  common types with any match, missed: best click {'first': 16, 'last': 19, 'inner': 5}, ends expected if any click 10.9
+  common types with any match, added: best click {'last': 21, 'first': 20, 'inner': 3}, ends expected if any click 14.3
+added after the review: other assumptions about the errors
+nearest coda
+  errors in 2.7%, any click alike: worse of missed and added 175 (4.8%), both together 260 (7.1%)
+  errors in 2.7%, inner clicks only: worse of missed and added 235 (6.4%), both together 325 (8.9%)
+  errors in 2.7%, first, last or inner click, worst for each type: worse of missed and added 265 (7.2%), both together 380 (10.3%)
+  errors in 2.7%, worst click for each type: worse of missed and added 427 (11.6%), both together 575 (15.7%)
+  errors in 2.7% of each click count, any click alike, missed or added split freely: at most 224 (6.1%)
+  errors in 2.7% of each click count, split freely between clicks, missed or added: at most 320 (8.7%)
+  errors in 5.0%, any click alike: worse of missed and added 325 (8.8%), both together 481 (13.1%)
+  errors in 5.0%, inner clicks only: worse of missed and added 434 (11.8%), both together 603 (16.4%)
+  errors in 5.0%, first, last or inner click, worst for each type: worse of missed and added 490 (13.3%), both together 703 (19.1%)
+  errors in 5.0%, worst click for each type: worse of missed and added 759 (20.6%), both together 1034 (28.1%)
+  errors in 5.0% of each click count, any click alike, missed or added split freely: at most 415 (11.3%)
+  errors in 5.0% of each click count, split freely between clicks, missed or added: at most 569 (15.5%)
+  errors in 10.0%, any click alike: worse of missed and added 644 (17.5%), both together 956 (26.0%)
+  errors in 10.0%, inner clicks only: worse of missed and added 834 (22.7%), both together 1152 (31.4%)
+  errors in 10.0%, first, last or inner click, worst for each type: worse of missed and added 946 (25.8%), both together 1353 (36.8%)
+  errors in 10.0%, worst click for each type: worse of missed and added 1420 (38.7%), both together 1900 (51.7%)
+  errors in 10.0% of each click count, any click alike, missed or added split freely: at most 822 (22.4%)
+  errors in 10.0% of each click count, split freely between clicks, missed or added: at most 1108 (30.2%)
+  type, codas | at 5.0%: any click alike, worse of the two | worst click, both together
+      41   22 |   3.8   17% |  19.2   87%
+     410   37 |  21.5   58% | 108.2  292%
+      44   92 |   7.4    8% |  42.0   46%
+      46  168 |   3.1    2% |  13.0    8%
+      47  111 |  17.9   16% |  40.4   36%
+      48  117 |   2.1    2% |  10.8    9%
+      49  156 |  20.6   13% |  60.6   39%
+     511  176 |  11.5    7% |  34.7   20%
+     512  233 |   7.9    3% |  36.6   16%
+     513  292 |  34.1   12% | 125.6   43%
+     514  244 |  17.8    7% |  41.2   17%
+      52  324 |  39.4   12% | 117.6   36%
+      53  270 |  18.4    7% |  44.5   16%
+      54  149 |  13.9    9% |  35.2   24%
+      55  116 |  14.6   13% |  43.5   37%
+      56   76 |   3.3    4% |   8.7   11%
+      57  237 |   9.2    4% |  50.2   21%
+      58  152 |   2.7    2% |   6.8    4%
+     612   92 |   7.7    8% |  35.6   39%
+      65   43 |   0.2    1% |   2.0    5%
+      67   92 |  16.4   18% |  44.1   48%
+      69   96 |   2.5    3% |   6.6    7%
+     710  104 |  14.9   14% |  25.2   24%
+     713   40 |   0.6    1% |   2.7    7%
+     714   55 |   3.5    6% |  14.2   26%
+      75    2 |   0.0    1% |   0.1    2%
+      76   82 |  19.9   24% |  80.4   98%
+      78   57 |   5.5   10% |  46.1   81%
+      87   39 |   4.4   11% |   9.7   25%
+nearest median
+  errors in 2.7%, any click alike: worse of missed and added 210 (5.7%), both together 298 (8.1%)
+  errors in 2.7%, inner clicks only: worse of missed and added 287 (7.8%), both together 351 (9.5%)
+  errors in 2.7%, first, last or inner click, worst for each type: worse of missed and added 344 (9.4%), both together 479 (13.0%)
+  errors in 2.7%, worst click for each type: worse of missed and added 436 (11.9%), both together 614 (16.7%)
+  errors in 2.7% of each click count, any click alike, missed or added split freely: at most 254 (6.9%)
+  errors in 2.7% of each click count, split freely between clicks, missed or added: at most 350 (9.5%)
+  errors in 5.0%, any click alike: worse of missed and added 383 (10.4%), both together 542 (14.8%)
+  errors in 5.0%, inner clicks only: worse of missed and added 500 (13.6%), both together 606 (16.5%)
+  errors in 5.0%, first, last or inner click, worst for each type: worse of missed and added 605 (16.5%), both together 834 (22.7%)
+  errors in 5.0%, worst click for each type: worse of missed and added 776 (21.1%), both together 1064 (29.0%)
+  errors in 5.0% of each click count, any click alike, missed or added split freely: at most 459 (12.5%)
+  errors in 5.0% of each click count, split freely between clicks, missed or added: at most 615 (16.7%)
+  errors in 10.0%, any click alike: worse of missed and added 727 (19.8%), both together 1012 (27.5%)
+  errors in 10.0%, inner clicks only: worse of missed and added 879 (23.9%), both together 1084 (29.5%)
+  errors in 10.0%, first, last or inner click, worst for each type: worse of missed and added 1088 (29.6%), both together 1520 (41.4%)
+  errors in 10.0%, worst click for each type: worse of missed and added 1395 (38.0%), both together 1894 (51.6%)
+  errors in 10.0% of each click count, any click alike, missed or added split freely: at most 847 (23.1%)
+  errors in 10.0% of each click count, split freely between clicks, missed or added: at most 1096 (29.8%)
+  type, codas | at 5.0%: any click alike, worse of the two | worst click, both together
+      41   22 |   3.7   17% |  16.2   74%
+     410   37 |  42.8  116% | 219.3  593%
+      44   92 |  46.8   51% | 129.6  141%
+      46  168 |   7.0    4% |  31.9   19%
+      47  111 |  12.1   11% |  39.2   35%
+      48  117 |   7.0    6% |  32.7   28%
+      49  156 |  17.7   11% |  49.9   32%
+     511  176 |   7.8    4% |  23.0   13%
+     512  233 |  37.1   16% | 119.5   51%
+     513  292 |   8.4    3% |  31.9   11%
+     514  244 |  11.1    5% |  25.6   10%
+      52  324 |   8.2    3% |  25.3    8%
+      53  270 |  13.3    5% |  26.5   10%
+      54  149 |  17.6   12% |  52.8   35%
+      55  116 |  12.3   11% |  51.6   44%
+      56   76 |  13.2   17% |  31.1   41%
+      57  237 |   8.5    4% |  35.1   15%
+      58  152 |  27.1   18% |  53.9   35%
+     612   92 |  13.1   14% |  52.5   57%
+      65   43 |   0.9    2% |   4.8   11%
+      67   92 |  21.4   23% |  55.6   60%
+      69   96 |   9.7   10% |  25.7   27%
+     710  104 |   9.4    9% |  19.9   19%
+     713   40 |   4.1   10% |  10.0   25%
+     714   55 |   5.8   10% |  22.8   41%
+      75    2 |   0.1    2% |   0.1    5%
+      76   82 |   8.9   11% |  26.3   32%
+      78   57 |   8.8   15% |  59.9  105%
+      87   39 |   4.9   12% |  15.0   38%
+nothing assumed about which codas are wrong, how, or where they land: every wrong coda of the table is a rare one
+  errors in 2.7% of all 24237 codas: at most 654 (17.8%)
+  errors in 5.0% of all 24237 codas: at most 1211 (33.0%)
+  errors in 10.0% of all 24237 codas: at most 2423 (65.9%)
+  all 3674 rare rows need errors in at least 15.2% of all codas, half of them 7.6%

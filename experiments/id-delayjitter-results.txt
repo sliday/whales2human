@@ -1,0 +1,44 @@
+channelcheck -8 n base integer both offset coarse
+early {'fraction': 162, 'one': 1}
+late {'fraction': 38}
+all 19 0.87083 0.74583 0.84583 0.84583 0.87083 gain 0.1 {'same': 18, 'offset': 1} no_peak_change_flips 0 WLT_to_WLT 15/0/0 0/2/0 0/1/1
+20190415 5 1.00000 0.50000 1.00000 1.00000 1.00000 gain 0.5 {'same': 5} no_peak_change_flips 0 WLT_to_WLT 5/0/0 0/0/0 0/0/0
+omit_20190415 14 0.82778 0.82778 0.79444 0.79444 0.82778 gain -0.033333 {'same': 13, 'offset': 1} no_peak_change_flips 0 WLT_to_WLT 10/0/0 0/2/0 0/1/1
+20200620 6 0.58333 0.58333 0.58333 0.58333 0.58333 gain 0.0 {'same': 6} no_peak_change_flips 0 WLT_to_WLT 3/0/0 0/2/0 0/0/1
+omit_20200620 13 0.96667 0.80000 0.93333 0.93333 0.96667 gain 0.133333 {'same': 12, 'offset': 1} no_peak_change_flips 0 WLT_to_WLT 12/0/0 0/0/0 0/1/0
+20200703 5 0.90000 0.90000 0.80000 0.80000 0.90000 gain -0.1 {'offset': 1, 'same': 4} no_peak_change_flips 0 WLT_to_WLT 4/0/0 0/0/0 0/1/0
+omit_20200703 14 0.86111 0.69444 0.86111 0.86111 0.86111 gain 0.166667 {'same': 14} no_peak_change_flips 0 WLT_to_WLT 11/0/0 0/2/0 0/0/1
+20200704 3 1.00000 1.00000 1.00000 1.00000 1.00000 gain 0.0 {'same': 3} no_peak_change_flips 0 WLT_to_WLT 3/0/0 0/0/0 0/0/0
+omit_20200704 16 0.82778 0.66111 0.79444 0.79444 0.82778 gain 0.133333 {'same': 15, 'offset': 1} no_peak_change_flips 0 WLT_to_WLT 12/0/0 0/2/0 0/1/1
+channelcheck 8 n base integer both offset coarse
+early {'fraction': 163}
+late {'fraction': 38}
+all 19 0.87083 0.74583 0.87083 0.87083 0.87083 gain 0.125 {'same': 19} no_peak_change_flips 0 WLT_to_WLT 15/0/0 0/2/0 0/0/2
+20190415 5 1.00000 0.50000 1.00000 1.00000 1.00000 gain 0.5 {'same': 5} no_peak_change_flips 0 WLT_to_WLT 5/0/0 0/0/0 0/0/0
+omit_20190415 14 0.82778 0.82778 0.82778 0.82778 0.82778 gain 0.0 {'same': 14} no_peak_change_flips 0 WLT_to_WLT 10/0/0 0/2/0 0/0/2
+20200620 6 0.58333 0.58333 0.58333 0.58333 0.58333 gain 0.0 {'same': 6} no_peak_change_flips 0 WLT_to_WLT 3/0/0 0/2/0 0/0/1
+omit_20200620 13 0.96667 0.80000 0.96667 0.96667 0.96667 gain 0.166667 {'same': 13} no_peak_change_flips 0 WLT_to_WLT 12/0/0 0/0/0 0/0/1
+20200703 5 0.90000 0.90000 0.90000 0.90000 0.90000 gain 0.0 {'same': 5} no_peak_change_flips 0 WLT_to_WLT 4/0/0 0/0/0 0/0/1
+omit_20200703 14 0.86111 0.69444 0.86111 0.86111 0.86111 gain 0.166667 {'same': 14} no_peak_change_flips 0 WLT_to_WLT 11/0/0 0/2/0 0/0/1
+20200704 3 1.00000 1.00000 1.00000 1.00000 1.00000 gain 0.0 {'same': 3} no_peak_change_flips 0 WLT_to_WLT 3/0/0 0/0/0 0/0/0
+omit_20200704 16 0.82778 0.66111 0.82778 0.82778 0.82778 gain 0.166667 {'same': 16} no_peak_change_flips 0 WLT_to_WLT 12/0/0 0/2/0 0/0/2
+delayreplicate -8 n base integer both offset coarse
+early {'fraction': 112, 'one': 2, 'jump': 1}
+late {'fraction': 66}
+all 33 0.85213 0.72180 0.85213 0.85213 0.85213 gain 0.130326 {'same': 33} no_peak_change_flips 0 WLT_to_WLT 26/0/0 0/3/0 0/0/4
+20190131 7 1.00000 0.92857 1.00000 1.00000 1.00000 gain 0.071429 {'same': 7} no_peak_change_flips 0 WLT_to_WLT 7/0/0 0/0/0 0/0/0
+omit_20190131 26 0.77820 0.61842 0.77820 0.77820 0.77820 gain 0.159774 {'same': 26} no_peak_change_flips 0 WLT_to_WLT 19/0/0 0/3/0 0/0/4
+20190410 19 0.84211 0.73684 0.84211 0.84211 0.84211 gain 0.105263 {'same': 19} no_peak_change_flips 0 WLT_to_WLT 14/0/0 0/1/0 0/0/4
+omit_20190410 14 0.85714 0.71429 0.85714 0.85714 0.85714 gain 0.142857 {'same': 14} no_peak_change_flips 0 WLT_to_WLT 12/0/0 0/2/0 0/0/0
+20200616 7 0.71429 0.50000 0.71429 0.71429 0.71429 gain 0.214286 {'same': 7} no_peak_change_flips 0 WLT_to_WLT 5/0/0 0/2/0 0/0/0
+omit_20200616 26 0.92105 0.83271 0.92105 0.92105 0.92105 gain 0.088346 {'same': 26} no_peak_change_flips 0 WLT_to_WLT 21/0/0 0/1/0 0/0/4
+delayreplicate 8 n base integer both offset coarse
+early {'fraction': 114, 'one': 1}
+late {'fraction': 66}
+all 33 0.85213 0.72180 0.85213 0.85213 0.85213 gain 0.130326 {'same': 33} no_peak_change_flips 0 WLT_to_WLT 26/0/0 0/3/0 0/0/4
+20190131 7 1.00000 0.92857 1.00000 1.00000 1.00000 gain 0.071429 {'same': 7} no_peak_change_flips 0 WLT_to_WLT 7/0/0 0/0/0 0/0/0
+omit_20190131 26 0.77820 0.61842 0.77820 0.77820 0.77820 gain 0.159774 {'same': 26} no_peak_change_flips 0 WLT_to_WLT 19/0/0 0/3/0 0/0/4
+20190410 19 0.84211 0.73684 0.84211 0.84211 0.84211 gain 0.105263 {'same': 19} no_peak_change_flips 0 WLT_to_WLT 14/0/0 0/1/0 0/0/4
+omit_20190410 14 0.85714 0.71429 0.85714 0.85714 0.85714 gain 0.142857 {'same': 14} no_peak_change_flips 0 WLT_to_WLT 12/0/0 0/2/0 0/0/0
+20200616 7 0.71429 0.50000 0.71429 0.71429 0.71429 gain 0.214286 {'same': 7} no_peak_change_flips 0 WLT_to_WLT 5/0/0 0/2/0 0/0/0
+omit_20200616 26 0.92105 0.83271 0.92105 0.92105 0.92105 gain 0.088346 {'same': 26} no_peak_change_flips 0 WLT_to_WLT 21/0/0 0/1/0 0/0/4

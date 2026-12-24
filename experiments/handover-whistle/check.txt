@@ -1,0 +1,6 @@
+A next whistle has another name                n 5049 effect +0.038; borrowed forms reach it in 0.0010
+B another name starts                          n 7684 effect +0.002; borrowed forms reach it in 0.4655
+M B minus its mirror                           n 7684 effect -0.001; borrowed forms reach it in 0.7253
+own name again (after the score)               n 7684 effect +0.058; borrowed forms reach it in 0.0010
+B with touching sounds kept (after the score)  n 8326 effect +0.020; borrowed forms reach it in 0.0120
+M with touching sounds kept (after the score)  n 8326 effect +0.007; borrowed forms reach it in 0.2627

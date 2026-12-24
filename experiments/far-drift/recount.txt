@@ -1,0 +1,8 @@
+near  all   19 pair-days 215 matches  +0.5541  p 0.0005
+near  March 12 pair-days 182 matches  +0.5697  p 0.0005
+near  April  7 pair-days  33 matches  +0.0932  p 0.4185
+apart all   15 pair-days 161 matches  +0.2093  p 0.1040
+apart March  2 pair-days  10 matches  +0.4931  p 0.0820
+apart April 13 pair-days 151 matches  +0.0177  p 0.4290
+far   all   13 pair-days 134 matches  -0.2739  p 0.9825
+far   April  2 pair-days  27 matches  -0.2126  p 0.7725

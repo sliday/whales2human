@@ -138,3 +138,7 @@ reviewing logs. For a listener test, independently locate two
 whales and start a forecast when the first slow click reaches
 a receiver still producing regular clicks. Require continuous
 coverage on both sides and compare with its own recent gaps.
+
+[The follow-up](adrift-effort-edges.md) tests whether regular interval
+endpoints concentrate at changes in published effort. Its combined result
+was inconclusive.

@@ -1,0 +1,1 @@
+23 recordings; all clicks: 10957 turns, p <= .05 in 21; without bearings of exactly 90 degrees: 3199 turns, p <= .05 in 2

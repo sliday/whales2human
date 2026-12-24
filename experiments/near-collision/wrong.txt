@@ -1,0 +1,7 @@
+30 ms later, every clock off by 1 s: as low as the real pairs in 0 of 60, above the 97.5% limit in 60, mean +1.68
+30 ms later, every clock off by 2 s: as low as the real pairs in 0 of 60, above the 97.5% limit in 57, mean +0.76
+30 ms later, every clock off by 3 s: as low as the real pairs in 29 of 60, above the 97.5% limit in 0, mean -0.15
+30 ms later, only the three pairs checked at one time of day off by 11 s: as low as the real pairs in 0 of 60, above the 97.5% limit in 60, mean +1.44
+30 ms later, those three and Norway off by 11 s: as low as the real pairs in 0 of 60, above the 97.5% limit in 60, mean +1.03
+30 ms later, heard a quarter of the time: as low as the real pairs in 1 of 60, above the 97.5% limit in 42, mean +0.54
+30 ms later, heard a tenth of the time: as low as the real pairs in 1 of 60, above the 97.5% limit in 8, mean +0.20

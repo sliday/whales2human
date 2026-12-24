@@ -1,0 +1,17 @@
+20191028T184618Z {}
+20191029T134618Z {}
+20191030T084618Z {'collisions': 0, 'trials': 6, 'issues': 2, 'unverified': 1, 'eligible': 2, 'shifted': 16, 'nonempty': 16, 'false': 0}
+20191030T100618Z {'trials': 32, 'issues': 19, 'unverified': 12, 'eligible': 10, 'shifted': 80, 'nonempty': 80, 'false': 0, 'collisions': 4}
+20191030T104618Z {'trials': 13, 'unverified': 2, 'issues': 5, 'collisions': 0, 'eligible': 7, 'shifted': 56, 'nonempty': 56, 'false': 0}
+20191031T094618Z {'trials': 26, 'issues': 18, 'eligible': 14, 'shifted': 112, 'nonempty': 112, 'false': 0, 'collisions': 0, 'unverified': 4}
+20191031T100618Z {'trials': 23, 'issues': 7, 'eligible': 8, 'shifted': 64, 'nonempty': 64, 'false': 1, 'unverified': 3, 'collisions': 0}
+20191031T104618Z {'trials': 14, 'unverified': 0, 'issues': 3, 'eligible': 3, 'shifted': 24, 'nonempty': 24, 'false': 0, 'collisions': 0}
+20191102T054618Z {}
+20191102T180618Z {'trials': 11, 'unverified': 1, 'collisions': 0, 'issues': 2, 'eligible': 2, 'shifted': 16, 'nonempty': 16, 'false': 0}
+20191102T184618Z {'trials': 7, 'unverified': 0, 'collisions': 0}
+20191105T174618Z {'trials': 25, 'eligible': 18, 'shifted': 144, 'nonempty': 144, 'false': 0, 'issues': 15, 'unverified': 1, 'collisions': 0}
+20191105T180618Z {'collisions': 0, 'trials': 3, 'unverified': 0}
+20191105T184618Z {'trials': 27, 'unverified': 0, 'collisions': 0}
+all {'collisions': 4, 'trials': 187, 'issues': 71, 'unverified': 24, 'eligible': 64, 'shifted': 512, 'nonempty': 512, 'false': 1}
+query mean hit and error [0.67168899 0.        ] always correct 40 ever wrong 0
+target mean hit and error [0.6844781 0.       ] always correct 39 ever wrong 0

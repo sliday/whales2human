@@ -1,0 +1,9 @@
+turns, s into the rest: 078a 499, 078a 378, 078a 292, 085a 335, 085a 219, 085a 197, 085a 196, 090a 339, 090a 478, 090a 325, 090a 442, 090a 450, 090b 531, 090b 416, 090b 537, 090b 586, 090b 388
+usable turns on accepted tags: 12 of 12; on 090b 5 of 5
+rests without a turn 10, places 209: change -2.4%, spread 4.6%
+accepted tags: read 12 of 12, change at the turn +8.7%, against rests without a turn +11.4% (95% of chance within 2.7), two-sided p 0.0000
+   078a -1%, 078a +4%, 078a +9%, 085a +6%, 085a +8%, 085a +18%, 085a +21%, 090a +11%, 090a +3%, 090a +6%, 090a +8%, 090a +11%
+   against later places in the same rest, 10 rests: +7.9%, two-sided p 0.0059
+090b, weak: read 1 of 5, change at the turn -5.7%, against rests without a turn -4.3% (95% of chance within 18.8), two-sided p 0.2989
+   090b +nan%, 090b +nan%, 090b -6%, 090b +nan%, 090b +nan%
+   against later places in the same rest, 1 rests: +15.1%, two-sided p 1.0000

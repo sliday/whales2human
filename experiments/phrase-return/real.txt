@@ -1,0 +1,39 @@
+== Dominica, one caller: 184 runs of three different codas, 12 group dates, 87 can trade
+  all: 184 runs, returns 19, shuffled 16.9 (14 to 20), ratio 1.12, p 0.1479
+      Dominica: 184 runs, 19 v 16.9, p 0.172
+      without the largest date Dominica 2015-03-02: 6 v 4.6, p 0.0869
+      8R > 5R1 > 6i (Dominica): 3 dates, shuffled 3.0, p over all phrases 1.000
+  neighbours at least 2 clicks apart: 8 runs, returns 1, shuffled 1.0 (1 to 1), ratio 1.00, p 1.0000
+      Dominica: 8 runs, 1 v 1.0, p 1.000
+      without the largest date Dominica 2015-03-02: 1 v 1.0, p 1.0000
+== Pacific, all callers: 10617 runs of three different codas, 193 group dates, 5837 can trade
+  all: 10617 runs, returns 4934, shuffled 4899.3 (4707 to 5085), ratio 1.01, p 0.3516
+      FP: 1047 runs, 40 v 38.8, p 0.399
+      PALI: 974 runs, 20 v 17.9, p 0.253
+      PO: 1030 runs, 148 v 146.4, p 0.419
+      REG: 3352 runs, 4356 v 4299.8, p 0.271
+      RI: 1046 runs, 39 v 51.2, p 0.994
+      SH: 2583 runs, 283 v 287.2, p 0.665
+      SI: 585 runs, 48 v 51.1, p 0.836
+      without the largest date REG 2000-04-09: 3175 v 3165.1, p 0.3986
+      81.0 > 71.0 > 74.0 (REG): 3 dates, shuffled 1.1, p over all phrases 0.998
+      33.0 > 313.0 > 312.0 (SH): 3 dates, shuffled 1.6, p over all phrases 0.998
+      96.0 > 62.0 > 51.0 (REG): 3 dates, shuffled 1.2, p over all phrases 1.000
+      62.0 > 74.0 > 109.0 (REG): 3 dates, shuffled 1.3, p over all phrases 1.000
+      74.0 > 81.0 > 71.0 (REG): 4 dates, shuffled 1.9, p over all phrases 1.000
+      81.0 > 96.0 > 51.0 (REG): 6 dates, shuffled 4.7, p over all phrases 1.000
+  neighbours at least 2 clicks apart: 826 runs, returns 81, shuffled 76.3 (71 to 81), ratio 1.06, p 0.1159
+      FP: 39 runs, 0 v 0.0, p 1.000
+      PALI: 95 runs, 0 v 0.0, p 1.000
+      PO: 98 runs, 7 v 6.5, p 0.537
+      REG: 240 runs, 65 v 60.7, p 0.156
+      RI: 89 runs, 2 v 2.3, p 1.000
+      SH: 208 runs, 7 v 7.0, p 1.000
+      SI: 57 runs, 0 v 0.0, p 1.000
+      without the largest date PO 1987-04-18: 79 v 74.8, p 0.1668
+      92.0 > 71.0 > 51.0 (REG): 6 dates, shuffled 5.5, p over all phrases 1.000
+      92.0 > 51.0 > 71.0 (REG): 3 dates, shuffled 2.5, p over all phrases 1.000
+      71.0 > 51.0 > 109.0 (REG): 3 dates, shuffled 3.0, p over all phrases 1.000
+      51.0 > 92.0 > 71.0 (REG): 4 dates, shuffled 4.0, p over all phrases 1.000
+      71.0 > 51.0 > 92.0 (REG): 3 dates, shuffled 3.0, p over all phrases 1.000
+      81.0 > 62.0 > 108.0 (REG): 3 dates, shuffled 3.0, p over all phrases 1.000

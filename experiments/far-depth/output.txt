@@ -1,0 +1,50 @@
+$ far_depth.py GOC --plan
+3 to 20 km apart: 166 cases {'4405883-4405910': 130, '4400829-4405883': 12, '4400829-4405922': 7, '4405910-4405922': 7, '4400829-4405910': 5, '4405883-4405922': 5}
+  one closes 0% of the distance: score +0.000; share too 4%, weaker 96%, undecided 0%
+  one closes 10% of the distance: score -0.018; share too 52%, weaker 48%, undecided 0%
+  one closes 15% of the distance: score -0.028; share too 88%, weaker 12%, undecided 0%
+  one closes 20% of the distance: score -0.039; share too 99%, weaker 1%, undecided 0%
+  one closes 30% of the distance: score -0.064; share too 100%, weaker 0%, undecided 0%
+over 20 km apart: 143 cases {'4405883-4405963': 57, '4405910-4405963': 48, '4405883-4405910': 22, '4400829-4405963': 11, '4405922-4405963': 4, '4405883-4405922': 1}
+  one closes 0% of the distance: score +0.002; share too 5%, weaker 95%, undecided 0%
+  one closes 10% of the distance: score -0.010; share too 26%, weaker 74%, undecided 0%
+  one closes 15% of the distance: score -0.017; share too 44%, weaker 55%, undecided 0%
+  one closes 20% of the distance: score -0.023; share too 70%, weaker 30%, undecided 0%
+  one closes 30% of the distance: score -0.038; share too 99%, weaker 1%, undecided 0%
+
+$ far_depth.py GOC
+3 to 20 km apart: 166 cases {'4405883-4405910': 130, '4400829-4405883': 12, '4400829-4405922': 7, '4405910-4405922': 7, '4400829-4405910': 5, '4405883-4405922': 5}
+  score +0.0137 log units, chance +0.0001 (-0.020 to +0.020), one-sided p 0.9076, close companions had -0.048 -> weaker than for close companions
+over 20 km apart: 143 cases {'4405883-4405963': 57, '4405910-4405963': 48, '4405883-4405910': 22, '4400829-4405963': 11, '4405922-4405963': 4, '4405883-4405922': 1}
+  score +0.0014 log units, chance +0.0001 (-0.021 to +0.022), one-sided p 0.5454, close companions had -0.048 -> weaker than for close companions
+
+$ checks.py GOC   (rerun after review: the pair filter under 3 km was missing)
+  3 to 20 km apart: as planned                     166 cases, +0.0137, chance -0.020 to +0.020, p 0.9005, opposite side 0.1000
+  3 to 20 km apart: greatest depth                 166 cases, +0.0143, chance -0.020 to +0.020, p 0.9180, opposite side 0.0825
+  3 to 20 km apart: metres                         166 cases, +5.6697, chance -11.331 to +11.096, p 0.8150, opposite side 0.1855
+  3 to 20 km apart: dives from 100 m               176 cases, +0.0164, chance -0.020 to +0.019, p 0.9515, opposite side 0.0490
+  3 to 20 km apart: overlap 30%                    181 cases, +0.0130, chance -0.019 to +0.019, p 0.9080, opposite side 0.0925
+  3 to 20 km apart: overlap 70%                    127 cases, -0.0081, chance -0.025 to +0.026, p 0.2570, opposite side 0.7435
+  3 to 20 km apart: only 4405883 and 4405910       130 cases, +0.0156, chance -0.021 to +0.022, p 0.9185, opposite side 0.0820
+  3 to 20 km apart: without that pair               36 cases, +0.0065, chance -0.041 to +0.043, p 0.6275, opposite side 0.3730
+  3 to 20 km apart: slow drift taken out           166 cases, leftovers go together -0.03, chance -0.15 to +0.16, p 0.6800
+  over 20 km apart: as planned                     143 cases, +0.0014, chance -0.022 to +0.022, p 0.5485, opposite side 0.4520
+  over 20 km apart: greatest depth                 143 cases, +0.0021, chance -0.021 to +0.022, p 0.5835, opposite side 0.4170
+  over 20 km apart: metres                         143 cases, +0.7389, chance -11.302 to +11.296, p 0.5565, opposite side 0.4440
+  over 20 km apart: dives from 100 m               220 cases, +0.0061, chance -0.016 to +0.017, p 0.7605, opposite side 0.2400
+  over 20 km apart: overlap 30%                    159 cases, +0.0013, chance -0.021 to +0.020, p 0.5500, opposite side 0.4505
+  over 20 km apart: overlap 70%                    105 cases, +0.0112, chance -0.027 to +0.026, p 0.7930, opposite side 0.2075
+  over 20 km apart: only 4405883 and 4405910        22 cases, -0.0264, chance -0.064 to +0.065, p 0.2040, opposite side 0.7965
+  over 20 km apart: without that pair              121 cases, +0.0064, chance -0.023 to +0.023, p 0.7115, opposite side 0.2890
+  over 20 km apart: slow drift taken out           143 cases, leftovers go together +0.02, chance -0.18 to +0.19, p 0.4365
+  under 3 km: only 4405883 and 4405910              21 cases, -0.0070, chance -0.058 to +0.059, p 0.4070, opposite side 0.5935
+  under 3 km: all pairs                             35 cases, -0.0149, chance -0.038 to +0.039, p 0.2190, opposite side 0.7815
+  2 to 20 km                                       181 cases, +0.0114, chance -0.019 to +0.019, p 0.8780, opposite side 0.1225
+  5 to 20 km                                       126 cases, +0.0143, chance -0.023 to +0.024, p 0.8780, opposite side 0.1225
+  3 to 6 km                                         71 cases, +0.0013, chance -0.028 to +0.030, p 0.5205, opposite side 0.4800
+  6 to 20 km                                        95 cases, +0.0229, chance -0.028 to +0.029, p 0.9385, opposite side 0.0620
+
+$ recount.py GOC
+3 km and more: 166 cases, score +0.0137, p 0.9092
+20 km and more: 143 cases, score +0.0014, p 0.5382
+

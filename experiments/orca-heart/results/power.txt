@@ -1,0 +1,7 @@
+2 mg: test1 0% test2 0%, common rate right in 21% of tags
+3 mg: test1 0% test2 0%, common rate right in 18% of tags
+4 mg: test1 8% test2 8%, common rate right in 28% of tags
+6 mg: test1 67% test2 67%, common rate right in 46% of tags
+8 mg: test1 100% test2 100%, common rate right in 67% of tags
+12 mg: test1 100% test2 100%, common rate right in 78% of tags
+20 mg: test1 100% test2 100%, common rate right in 90% of tags

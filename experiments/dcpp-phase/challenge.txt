@@ -1,0 +1,36 @@
+Delayed model, refit outside each phase. Date order 11, 12, 14.
+0 [13, 54, 6] 0.06608923 0.05435494 +0.01173428 +17.755% positive_A=3/3
+5 [13, 55, 6] 0.06028705 0.04513743 +0.01514962 +25.129% positive_A=3/3
+10 [13, 55, 6] 0.06002494 0.03155650 +0.02846843 +47.428% positive_A=3/3
+15 [12, 58, 4] 0.06104332 0.04174637 +0.01929695 +31.612% positive_A=3/3
+20 [12, 59, 3] 0.04809203 0.03466550 +0.01342653 +27.918% positive_A=3/3
+25 [12, 62, 0] abstain
+30 [10, 63, 0] abstain
+35 [10, 62, 0] abstain
+40 [11, 63, 0] abstain
+45 [9, 61, 0] abstain
+50 [11, 60, 0] abstain
+55 [10, 58, 2] 0.04621820 0.05516115 -0.00894295 -19.349% positive_A=1/3
+60 [12, 56, 3] 0.04530892 0.05198472 -0.00667580 -14.734% positive_A=1/3
+65 [13, 55, 6] 0.05241416 0.06306988 -0.01065572 -20.330% positive_A=1/3
+70 [14, 54, 6] 0.04269498 0.04686551 -0.00417053 -9.768% positive_A=2/3
+At least nominal: 5 of 9
+Dec 11: 0.05618443 0.03103453 gain=+0.02514990 beta=+0.02769338
+refit without 11 0.15199555 0.17821667 -0.02622112 -17.251% positive_A=1/2
+Dec 12: 0.12756416 0.11745271 gain=+0.01011145 beta=+0.16832038
+refit without 12 0.02919933 0.04511016 -0.01591083 -54.490% positive_A=1/2
+Dec 14: 0.01451909 0.01457759 gain=-0.00005850 beta=+0.08648798
+refit without 14 0.09724405 0.08022846 +0.01701559 +17.498% positive_A=2/2
+ten-row minimum 0.09724405 0.08022846 +0.01701559 +17.498% positive_A=2/2
+deletions 1 s, valid 73 abstain 0 negative 1
+min -6.3487% removing 1 near Dec 12 t=1340
+max +33.7498% removing 1 near Dec 11 t=50
+deletions 40 s, valid 73 abstain 0 negative 4
+min -6.9292% removing 4 near Dec 12 t=1310
+max +43.8815% removing 2 near Dec 11 t=50
+Dec 12 t=1340: squared errors 0.43409373 0.15266326
+remove score only 0.06416137 0.05413349 +15.6291%
+remove and refit 0.06168189 0.06559787 -0.00391597 -6.349% positive_A=2/3
+refit slopes -0.01193964 +0.16832038 +0.06656916
+Matched direction test [3, 21, 0] delayed 0.08113336 0.09318204 -0.01204869 -14.850% positive_A=0/2
+Future placebo 0.08113336 0.08931534 -0.00818198 -10.085% positive_A=1/2

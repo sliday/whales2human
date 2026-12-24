@@ -1,0 +1,5 @@
+sector +- 0 degrees: 0 of 57 pairs fit one whale, 57 are left. The other way round 0 of 29 fit the same geometry by chance, 29 are left
+sector +- 3 degrees: 10 of 57 pairs fit one whale, 47 are left. The other way round 5 of 29 fit the same geometry by chance, 24 are left
+sector +- 6 degrees: 18 of 57 pairs fit one whale, 39 are left. The other way round 10 of 29 fit the same geometry by chance, 19 are left
+sector +- 9 degrees: 27 of 57 pairs fit one whale, 30 are left. The other way round 14 of 29 fit the same geometry by chance, 15 are left
+sector +-12 degrees: 42 of 57 pairs fit one whale, 15 are left. The other way round 22 of 29 fit the same geometry by chance, 7 are left

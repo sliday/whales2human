@@ -1,0 +1,32 @@
+SHA-256 verified: 96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf
+  41   22 | missed none click 1    0, any    0 | added none click 1    0, any    0
+ 410   37 | missed none click 1    0, any    0 | added  312 click 1    2, any    2
+  44   92 | missed   59 click 2    2, any    4 | added   33 click 2   39, any   73
+  46  168 | missed none click 1    0, any    0 | added   33 click 4  120, any  159
+  47  111 | missed none click 1    0, any    0 | added  312 click 2   26, any   68
+  48  117 | missed none click 1    0, any    0 | added   39 click 4   15, any   30
+  49  156 | missed none click 1    0, any    0 | added   35 click 4   36, any   84
+ 511  176 | missed  614 click 6    4, any    8 | added   43 click 2   13, any   32
+ 512  233 | missed   62 click 6  157, any  172 | added   42 click 1   43, any   72
+ 513  292 | missed   66 click 6   15, any   41 | added  414 click 1   32, any  100
+ 514  244 | missed  610 click 4    3, any   10 | added  411 click 1   34, any   88
+  52  324 | missed  613 click 1   25, any   79 | added  411 click 1   26, any  114
+  53  270 | missed   64 click 1   23, any   34 | added   45 click 1   21, any   78
+  54  149 | missed  611 click 1   37, any   67 | added   43 click 5   24, any   32
+  55  116 | missed  610 click 2    3, any   10 | added   43 click 3    9, any   17
+  56   76 | missed   64 click 5    5, any    6 | added   45 click 3    4, any   11
+  57  237 | missed  611 click 1    6, any    9 | added   42 click 5   52, any   80
+  58  152 | missed   66 click 1   44, any   61 | added   42 click 5   14, any   18
+ 612   92 | missed   74 click 1    6, any    7 | added   51 click 1    1, any    1
+  65   43 | missed none click 1    0, any    0 | added none click 1    0, any    0
+  67   92 | missed   79 click 1    6, any   10 | added   51 click 5    3, any    9
+  69   96 | missed   77 click 1    6, any    7 | added   51 click 2    1, any    1
+ 710  104 | missed   83 click 8    1, any    1 | added  611 click 1   19, any   40
+ 713   40 | missed none click 1    0, any    0 | added   61 click 3    6, any   10
+ 714   55 | missed none click 1    0, any    0 | added  611 click 7   18, any   23
+  75    2 | missed none click 1    0, any    0 | added none click 1    0, any    0
+  76   82 | missed   89 click 3    2, any    4 | added   66 click 7    1, any    5
+  78   57 | missed   84 click 2   28, any   31 | added   62 click 1   34, any   38
+  87   39 | missed   93 click 8    1, any    1 | added none click 1    0, any    0
+matched by any: {'missed': 562, 'added': 1185}
+wrong counts in 5% of all 24237 codas: at most 1211 of 3674 rare rows (33.0%)

@@ -1,0 +1,6 @@
+nbda.csv: 188365 rows, 17 families
+  first photograph at the lines, families by year: 2005 7, 2006 3, 2007 3, 2008 1, 2009 1, 2013 2
+  families photographed away from the lines on an earlier day: 2 of 17 (CR063, CR128)
+global.csv: 158743 rows, 17 families
+  first photograph at the lines, families by year: 2005 7, 2006 3, 2007 3, 2008 1, 2009 1, 2013 2
+  families photographed away from the lines on an earlier day: 0 of 17 ()

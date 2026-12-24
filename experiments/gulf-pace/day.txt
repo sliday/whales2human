@@ -1,0 +1,16 @@
+TEST  both arrays, all hours       -2% (-5% to +0%), 305 whales by day in 30 weeks, 558 in the evening in 22 weeks
+  -> not confirmed
+every day once                     -2% (-7% to +3%), 305 whales by day in 30 weeks, 558 in the evening in 22 weeks
+Canyon 2018                        -3% (-6% to +0%), 247 whales by day in 13 weeks, 521 in the evening in 11 weeks
+Canyon and Slope 2019 to 2020      -3% (-13% to +5%), 58 whales by day in 17 weeks, 37 in the evening in 11 weeks
+intervals below 0.8 s              -3% (-6% to -0%), 302 whales by day in 30 weeks, 557 in the evening in 22 weeks
+   0 to  3 hours:  +2.7%, 240 whales
+   3 to  6 hours:  +3.7%, 91 whales
+   6 to  9 hours:  +2.4%, 49 whales
+   9 to 12 hours:  -3.1%, 112 whales
+  12 to 15 hours:  -3.5%, 144 whales
+  15 to 18 hours:  -0.8%, 156 whales
+  18 to 21 hours:  +0.3%, 266 whales
+  21 to 24 hours:  -0.2%, 292 whales
+likeness of whales heard at once, before the curve of the day is taken out: +0.26 (+0.12 to +0.42)
+likeness of whales heard at once, after the curve of the day is taken out: +0.27 (+0.14 to +0.42)

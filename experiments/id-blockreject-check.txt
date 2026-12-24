@@ -1,0 +1,22 @@
+all 15 folds. trials issued stable equal-count
+absent 190 39 10 11
+right 331 124 17 16
+wrong 62 2 0 0
+2005-01-23 1 1
+2005-01-26 0 0
+2005-02-03 5 6
+2005-02-07 2 2
+2005-02-17 2 2
+2005-02-18 0 0
+clean 14 folds. trials issued stable equal-count
+absent 111 14 2 2
+right 166 43 11 11
+wrong 27 0 0 0
+2005-01-23 0 0
+2005-01-26 0 0
+2005-02-03 1 1
+2005-02-07 0 0
+2005-02-17 1 1
+2005-02-18 0 0
+all masked names retained 39 correct names lost 30
+clean masked names retained 14 correct names lost 3

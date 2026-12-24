@@ -1,0 +1,71 @@
+1. THE PLAN, RECOUNTED
+days 376, follows 484, steps 5618
+3 or more                          clock 1.13 (0.57 to 2.24)      followed 1.11 (0.86 to 1.43)    | 398 steps on, 135 days
+4 or more                          clock 2.79 (1.24 to 6.28)      followed 0.93 (0.68 to 1.27)    | 213 steps on, 63 days
+5 or more                          clock 3.15 (1.25 to 7.97)      followed 0.88 (0.60 to 1.30)    | 139 steps on, 41 days
+exactly 3                          clock 0.29 (0.13 to 0.65)      followed 1.54 (1.14 to 2.09)    | 189 steps on, 107 days
+
+2. HOW FIRM IS EACH SIZE UNDER THE SAME CHANGES?   clock, 16.5 h against 7.5 h
+3 or more
+    as planned                         1.13 (0.57 to 2.24)
+    clock alone                        1.24 (0.74 to 2.07)
+    same day only                      1.96 (1.00 to 3.85)
+    first hour of a follow             2.05 (0.90 to 4.67)
+    follow ends after 1 h              1.40 (0.82 to 2.39)
+    follow ends after 4 h              0.56 (0.26 to 1.20)
+    since the first photo of the day   0.47 (0.20 to 1.13)
+    against 6 to 9 h, at equal time followed 12 to 15 h 2.55 (1.21 to 5.38)    15 to 18 h 1.71 (0.74 to 3.94)
+    against 6 to 9 h, clock alone            12 to 15 h 2.47 (1.20 to 5.09)    15 to 18 h 1.73 (0.84 to 3.58)
+4 or more
+    as planned                         2.79 (1.24 to 6.28)
+    clock alone                        2.48 (1.31 to 4.71)
+    same day only                      5.14 (1.77 to 14.96)
+    first hour of a follow             4.36 (1.28 to 14.82)
+    follow ends after 1 h              2.88 (1.48 to 5.62)
+    follow ends after 4 h              1.08 (0.37 to 3.15)
+    since the first photo of the day   0.99 (0.29 to 3.40)
+    against 6 to 9 h, at equal time followed 12 to 15 h 6.75 (2.23 to 20.44)   15 to 18 h 5.82 (1.89 to 17.92)
+    against 6 to 9 h, clock alone            12 to 15 h 5.90 (1.86 to 18.68)   15 to 18 h 4.94 (1.66 to 14.66)
+5 or more
+    as planned                         3.15 (1.25 to 7.97)
+    clock alone                        2.59 (1.18 to 5.70)
+    same day only                      9.26 (2.06 to 41.61)
+    first hour of a follow             5.77 (1.31 to 25.45)
+    follow ends after 1 h              3.34 (1.48 to 7.52)
+    follow ends after 4 h              0.77 (0.19 to 3.10)
+    since the first photo of the day   0.59 (0.11 to 3.19)
+    against 6 to 9 h, at equal time followed 12 to 15 h 18.55 (2.51 to 137.31) 15 to 18 h 19.38 (3.43 to 109.55)
+    against 6 to 9 h, clock alone            12 to 15 h 14.66 (1.63 to 131.50) 15 to 18 h 14.66 (2.07 to 103.82)
+exactly 3
+    as planned                         0.29 (0.13 to 0.65)
+    clock alone                        0.56 (0.29 to 1.08)
+    same day only                      0.80 (0.39 to 1.64)
+    first hour of a follow             0.93 (0.36 to 2.40)
+    follow ends after 1 h              0.61 (0.31 to 1.22)
+    follow ends after 4 h              0.27 (0.10 to 0.68)
+    since the first photo of the day   0.21 (0.08 to 0.56)
+    against 6 to 9 h, at equal time followed 12 to 15 h 1.00 (0.42 to 2.37)    15 to 18 h 0.42 (0.16 to 1.09)
+    against 6 to 9 h, clock alone            12 to 15 h 1.27 (0.58 to 2.80)    15 to 18 h 0.66 (0.29 to 1.50)
+
+3. CLUSTER NUMBERS USED TWICE
+  day 38385 (2005): 1 numbers come back after other clusters and over 30 min, steps with 3 or more adults 1 -> 1
+  day 40242 (2010): 9 numbers come back after other clusters and over 30 min, steps with 3 or more adults 16 -> 5
+  day 42472 (2016): 1 numbers come back after other clusters and over 30 min, steps with 3 or more adults 0 -> 0
+  day 42490 (2016): 1 numbers come back after other clusters and over 30 min, steps with 3 or more adults 1 -> 1
+3 or more, numbers that come back split clock 1.25 (0.65 to 2.40)      followed 1.13 (0.88 to 1.46)    | 387 steps on, 135 days
+4 or more, numbers that come back split clock 2.79 (1.24 to 6.28)      followed 0.93 (0.68 to 1.27)    | 213 steps on, 63 days
+5 or more, numbers that come back split clock 3.15 (1.25 to 7.97)      followed 0.88 (0.60 to 1.30)    | 139 steps on, 41 days
+exactly 3, numbers that come back split clock 0.33 (0.15 to 0.73)      followed 1.60 (1.19 to 2.17)    | 178 steps on, 107 days
+3 or more, count of the row, no spans clock 1.29 (0.66 to 2.55)      followed 1.14 (0.88 to 1.47)    | 373 steps on, 135 days
+4 or more, count of the row, no spans clock 3.06 (1.32 to 7.09)      followed 0.94 (0.69 to 1.29)    | 199 steps on, 63 days
+5 or more, count of the row, no spans clock 3.61 (1.37 to 9.51)      followed 0.89 (0.60 to 1.34)    | 126 steps on, 41 days
+exactly 3, count of the row, no spans clock 0.37 (0.17 to 0.79)      followed 1.55 (1.15 to 2.07)    | 177 steps on, 108 days
+
+4. HOW OFTEN CHANCE SAYS CLOCK
+3 or more: false CLOCK 6.5% of 1000 rounds; ratio to error as large as the real one, upwards p 0.508, either way p 0.753
+4 or more: false CLOCK 8.0% of 1000 rounds; ratio to error as large as the real one, upwards p 0.041, either way p 0.042
+5 or more: false CLOCK 6.0% of 1000 rounds; ratio to error as large as the real one, upwards p 0.029, either way p 0.033
+
+5. GALAPAGOS 2023, planned side row
+4 or more adults                   clock 0.50 (0.19 to 1.32)      followed 0.73 (0.42 to 1.30)    | 641 steps on, 25 days
+socialising or resting             clock 0.74 (0.31 to 1.80)      followed 0.79 (0.51 to 1.23)    | 557 steps on, 24 days

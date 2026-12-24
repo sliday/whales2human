@@ -1,0 +1,9 @@
+mn23_201: answers: 12 of 15 keep the lag within 1.5 ms, median change 0.5 ms | same caller: 296 of 345 keep the lag within 1.5 ms, median change 0.1 ms | caller changes: 26 of 27 keep the lag within 1.5 ms, median change 0.2 ms | a minute apart: 461 of 1402 keep the lag within 1.5 ms, median change 2.4 ms
+mn23_204: answers: 7 of 11 keep the lag within 1.5 ms, median change 0.9 ms | same caller: 264 of 299 keep the lag within 1.5 ms, median change 0.2 ms | caller changes: 12 of 18 keep the lag within 1.5 ms, median change 0.4 ms | a minute apart: 185 of 722 keep the lag within 1.5 ms, median change 3.3 ms
+mn24_202: answers: 4 of 4 keep the lag within 1.5 ms, median change 0.2 ms | same caller: 105 of 121 keep the lag within 1.5 ms, median change 0.2 ms | caller changes: 6 of 10 keep the lag within 1.5 ms, median change 0.8 ms | a minute apart: 73 of 337 keep the lag within 1.5 ms, median change 4.4 ms
+mn25_174: answers: 1 of 6 keep the lag within 1.5 ms, median change 6.0 ms | same caller: 189 of 205 keep the lag within 1.5 ms, median change 0.2 ms | caller changes: 2 of 12 keep the lag within 1.5 ms, median change 5.9 ms | a minute apart: 198 of 921 keep the lag within 1.5 ms, median change 3.8 ms
+mn25_176: answers: 0 of 1 keep the lag within 1.5 ms, median change 5.0 ms | same caller: 174 of 202 keep the lag within 1.5 ms, median change 0.4 ms | caller changes: 1 of 2 keep the lag within 1.5 ms, median change 1.3 ms | a minute apart: 107 of 389 keep the lag within 1.5 ms, median change 3.0 ms
+ALL, answers: 24 of 37 keep the lag (65%)
+ALL, same caller: 1028 of 1172 keep the lag (88%)
+ALL, caller changes: 47 of 69 keep the lag (68%)
+ALL, a minute apart: 1024 of 3771 keep the lag (27%)

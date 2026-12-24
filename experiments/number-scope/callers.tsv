@@ -1,0 +1,44 @@
+command	program	result	words	p crosses .05	p values	other wording
+1	experiments/pair_voice_check.py	same	inconclusive	0	0	0
+2	experiments/change_following.py	numbers	FAIL	0	3	0
+3	experiments/recipient_latency.py	numbers		0	2	7
+4	experiments/recipient_latency.py	numbers		0	2	7
+5	experiments/count_direction.py	numbers	FAIL	0	3	0
+6	experiments/floor_windows.py	no output				exit 1 ValueError: Check #255 training data
+7	experiments/cross_transition.py	numbers	FAIL	0	2	0
+8	experiments/count_order.py	same		0	0	0
+9	experiments/ending_following.py	numbers	INCONCLUSIVE	0	3	0
+10	experiments/reciprocity.py	numbers	inconclusive inconclusive	0	0	0
+11	experiments/listener_identity.py	same		0	0	0
+12	experiments/fast_invites.py	numbers	FAIL	0	4	0
+13	experiments/floor_holding.py	numbers	INCONCLUSIVE	0	4	2
+14	experiments/heard_coda.py	same	supported supported	0	0	0
+15	experiments/heard_coda.py	same	supported supported	0	0	0
+16	experiments/interrupted_yields.py	numbers	FAIL	0	4	0
+17	experiments/matched_repeats.py	numbers	FAIL	0	3	0
+18	experiments/opener_invites.py	numbers	FAIL	0	4	0
+19	experiments/opening_pause_invites.py	numbers	FAIL	0	4	0
+20	experiments/quick_answer_quick_return.py	numbers	FAIL	0	4	0
+21	experiments/rare_answers_rare.py	numbers	INCONCLUSIVE	0	3	0
+22	experiments/rare_invites.py	numbers	FAIL	0	4	0
+23	experiments/regular_invites.py	numbers	FAIL	0	4	0
+24	experiments/regularity_following.py	numbers	FAIL	0	3	0
+25	experiments/reply_gap_anchor.py	numbers	inconclusive inconclusive inconclusive	0	0	1
+26	experiments/reply_gap_anchor.py	numbers	inconclusive inconclusive inconclusive	0	0	0
+27	experiments/reply_peak.py	same	supported	0	0	0
+28	experiments/reply_peak.py	same	supported	0	0	0
+29	experiments/phase_response.py	numbers		0	0	6
+30	experiments/phase_response.py	numbers		0	0	0
+31	experiments/phase_response.py	numbers		0	0	0
+32	experiments/phase_response.py	numbers		0	0	0
+33	experiments/speedup_invites.py	numbers	FAIL	0	4	0
+34	experiments/trio_replies.py	numbers	unresolved unresolved	0	0	91
+35	experiments/sync_buildup.py	numbers		2	12	0
+36	experiments/stereotyped_run.py	numbers	FAIL	0	4	0
+37	experiments/switch_contagion.py	numbers	FAIL	0	3	0
+38	experiments/tempo_following.py	numbers	INCONCLUSIVE	1	3	0
+39	experiments/long_coda_long_pause.py	numbers	FAIL	0	3	0
+40	experiments/final_slowdown.py	numbers	FAIL	0	0	0
+41	experiments/three_click_acceleration.py	numbers		0	0	4
+42	experiments/personal_pause.py	numbers		0	0	0
+43	experiments/w01_listener_start.py	same		0	2	0

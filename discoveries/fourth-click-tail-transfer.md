@@ -38,13 +38,13 @@ All 12 primary calls have a library call within a factor of 1.25. The same holds
 
 Added after scoring, at the maintainer's request in review. The frozen verdict above stays as scored.
 
-In the library, gaps 4–6 total 244–542 ms. Of the 70 intact calls with other openings, 44 are shorter than that, 5 are longer and 21 lie inside. Those 21 have a median distance of .093. **About 24% of random sets of 12 from them are as close as the primary group** (.080). Some of the 21 may be the same call on two tags. With copies matched within 10 ms removed, 18 calls remain, with a median of .100 and 12% of sets.
+In the library, gaps 4–6 total 244–542 ms. Of the 70 intact calls with other openings, 44 are shorter than that, 5 are longer and 21 lie inside. Those 21 have a median distance of .093. **About a quarter of the sets of 12 from them (.245, all 293,930 sets counted) are as close as the primary group** (.080). Some of the 21 may be the same call on two tags. With copies matched within 10 ms removed, 18 calls remain, with a median of .100 and 12% of sets.
 
 So the primary group is unlike ordinary merges and not clearly separated from intact calls of similar tempo. None of 20,000 sets of ten reached the birth group's .057, but that is one encounter, and four of its ten calls do not fit.
 
 ## Four birth calls do not fit
 
-The ten birth calls split. Six lie within .06 of the library. Rows 1535, 1853, 3570 and 3649 are .37 to .87 away. They may be merged, mis-marked or another type. These rows were annotated automatically.
+The ten birth calls split. Six lie within .06 of the library. Rows 1535, 1853, 3570 and 3649 are .37 to .87 away. They may be merged, mis-marked or another type. These rows were annotated automatically. All ten are [listed here](../experiments/plan-kept/found.txt), as the plan promised.
 
 If those four do not count as sevens, W04's matched birth score falls from 10/21 to **6/21 vs 1.67** expected. Applying the same rule to mild sevens gives 6/21 vs 1.00. Scores in the other two groups do not change: 7/19 vs .33 and 4/7 vs 1.00. This count was made after scoring.
 
@@ -52,9 +52,11 @@ If those four do not count as sevens, W04's matched birth score falls from 10/21
 
 This check was added after scoring. The 24 mild sevens in the three groups have a median distance of .101, close to the sharp ones: .082 for 1981–2020, .101 for 2005–2012 and .228 at the birth. So the rhythm is not special to a sharp opening. Whether it marks a call type is open, because intact calls of similar tempo come close to it too. What W04 adds is that a sharp fourth click makes such a call more likely than a mild one does.
 
+*Corrected 23 December 2026 ([check](../experiments/discovery-numbers/README.md#what-was-wrong-on-my-pages)): an earlier version of this page said "about 24% of random sets", and gave 157 of 2,000 and 7 of 2,000 below without saying that they depend on the random start.*
+
 ## What this cannot exclude
 
-- **Selective merging.** Random merges chosen to slow smoothly also lie near the library: 157 of 2,000 sets were as close as the primary group, and 7 of 2,000 as close as the birth group. The plan set this comparison aside because intact calls would rarely clear it. An annotator who merged only pairs that sound like one call remains possible.
+- **Selective merging.** Random merges chosen to slow smoothly also lie near the library: 157 of 2,000 sets were as close as the primary group, and 7 of 2,000 as close as the birth group. That count hangs on the random start: 40 others give a median of 80.5 sets (24 to 164) and 2.5 sets (0 to 14). The plan set this comparison aside because intact calls would rarely clear it. An annotator who merged only pairs that sound like one call remains possible.
 - **A rhythm that follows any quick third gap.** This page has no control for it. [#1323](https://github.com/DenisSergeevitch/whales2human/pull/1323) adds one. There the Caribbean difference becomes much weaker once the third gap is matched, and Pacific calls with the same opening do not share the rhythm.
 - **A minority of merges.** With a quarter of rows merged the test would still pass about every second time.
 - **The same whales.** All recordings are Caribbean. Units and individuals may repeat, and one laboratory's conventions may run through the manual tables. This is transfer across dates, not across populations.

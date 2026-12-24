@@ -1,0 +1,77 @@
+solo trains 279, intervals 2413; localised trains 21, pairs of intervals 96
+
+1. published number: r = +0.913
+   RR as released : trains 7, pairs 33, r +0.91, chance 95% +0.10, p 0.0001
+   RR rows in step: trains 7, pairs 33, r +0.91, chance 95% +0.73, p 0.0001
+   KS as released : trains 3, pairs 16, r +0.72, chance 95% +0.43, p 0.0010
+   KS rows in step: trains 3, pairs 16, r +0.72, chance 95% +0.80, p 0.1689
+   PB as released : trains 2, pairs 6, r +0.72, chance 95% +0.51, p 0.0038
+   PB rows in step: trains 2, pairs 6, r +0.72, chance 95% +0.93, p 0.2618
+   SB as released : trains 3, pairs 18, r +0.62, chance 95% +0.19, p 0.0001
+   SB rows in step: trains 3, pairs 18, r +0.62, chance 95% +0.58, p 0.0270
+   AC as released : trains 1, pairs 13, r +0.05, chance 95% +0.17, p 0.5038
+   AC rows in step: trains 1, pairs 13, r +0.05, chance 95% +0.17, p 0.5003
+
+2. how often two solo trains pop one for one by luck (accepted / tried)
+   2 intervals: 42.31% strictly, 61.55% same count in the same time
+   3 intervals: 30.44% strictly, 50.52% same count in the same time
+   5 intervals: 18.29% strictly, 33.81% same count in the same time
+   6 intervals: 14.27% strictly, 30.48% same count in the same time
+   7 intervals: 11.70% strictly, 25.84% same count in the same time
+   8 intervals: 9.51% strictly, 20.23% same count in the same time
+   13 intervals: 3.15% strictly, 13.32% same count in the same time
+
+3. following within a train, and the published r, against pairs that know nothing of each other
+   strict: trains 21, following +0.415, chance median +0.221 95% +0.508 97.5% +0.586, p 0.1137 | r +0.913, chance median +0.867 95% +0.925, p 0.1137
+   mates: trains 19, following +0.449, chance median +0.211 95% +0.451 97.5% +0.492, p 0.0522 | r +0.914, chance median +0.767 95% +0.879, p 0.0065
+   loose: trains 21, following +0.415, chance median +0.167 95% +0.493 97.5% +0.576, p 0.0980 | r +0.913, chance median +0.763 95% +0.872, p 0.0065
+   free pairs: following chance median +0.086 95% +0.391 | r chance median -0.011 95% +0.412
+   each train: dyad, intervals, own correlation of logs, spread of male 1 and male 2 (SD of logs)
+     PB  3 -0.99 0.057 0.115
+     PB  3 +1.00 0.141 0.148
+     PB  2 +1.00 0.084 0.315
+     SB  6 -0.23 0.044 0.040
+     SB  6 +0.77 0.198 0.119
+     SB  6 +0.64 0.198 0.166
+     AC 13 +0.04 0.077 0.034
+     KS  2 +1.00 0.096 0.049
+     KS  6 +0.29 0.079 0.100
+     KS  5 +0.86 0.094 0.100
+     KS  5 -0.24 0.049 0.026
+     RR  8 +0.15 0.036 0.100
+     RR  6 +0.62 0.085 0.033
+     RR  7 -0.07 0.083 0.247
+     RR  3 +0.12 0.022 0.026
+     RR  2 -1.00 0.022 0.031
+     RR  3 +1.00 0.139 0.065
+     RR  2 +1.00 0.198 0.174
+     RR  3 +0.55 0.159 0.090
+     RR  2 +1.00 0.072 0.133
+     RR  3 +0.92 0.113 0.040
+   male 1 against male 2 -1 pop(s) later: +0.176 (10 trains)
+   male 1 against male 2 +0 pop(s) later: +0.348 (10 trains)
+   male 1 against male 2 +1 pop(s) later: +0.348 (10 trains)
+
+4. one dolphin or two: step to the next pop over step to the next but one
+   SB pops 15, changes of animal 14/14: 4.46, one animal 95% 1.48 two
+   SB pops 14, changes of animal 10/13: 2.35, one animal 95% 1.51 two
+   SB pops 12, changes of animal 11/11: 3.68, one animal 95% 1.55 two
+   AC pops 39, changes of animal 33/38: 2.07, one animal 95% 1.25 two
+   PB pops 8, changes of animal 6/7: 1.99, one animal 95% 1.81 two
+   PB pops 2: too short, not counted
+   PB pops 2: too short, not counted
+   PB pops 7, changes of animal 4/6: 0.97, one animal 95% 1.88 not told apart
+   KS pops 13, changes of animal 12/12: 15.33, one animal 95% 1.53 two
+   KS pops 50, changes of animal 42/49: 4.23, one animal 95% 1.22 two
+   RR pops 14, changes of animal 13/13: 2.93, one animal 95% 1.51 two
+   RR pops 15, changes of animal 14/14: 1.80, one animal 95% 1.48 two
+   RR pops 8, changes of animal 7/7: 1.17, one animal 95% 1.81 not told apart
+   RR pops 7, changes of animal 6/6: 53.88, one animal 95% 1.88 two
+   RR pops 8, changes of animal 7/7: 43.55, one animal 95% 1.81 two
+   RR pops 7, changes of animal 6/6: 16.67, one animal 95% 1.88 two
+   RR pops 8, changes of animal 7/7: 45.42, one animal 95% 1.81 two
+   RR pops 7, changes of animal 6/6: 15.25, one animal 95% 1.88 two
+   RR pops 8, changes of animal 7/7: 25.77, one animal 95% 1.81 two
+   told apart: 15 of 17
+
+VERDICT: NOT SHOWN

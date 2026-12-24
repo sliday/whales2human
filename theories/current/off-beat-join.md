@@ -110,6 +110,8 @@ the 722 starts.
 and both forecasts lost. On 19 March 2015 it was 3 against 4.01 expected. sw061b supplies 47 of the
 91 off-beat cases.
 
+**Later audit, [#1797](https://github.com/DenisSergeevitch/whales2human/pull/1797).** The [second-tag probes](../failed/off-beat-audit.md) reproduce the counts above but cover none of the 91 forward or 73 reverse off-beat events. Applying that masking estimate to the scored cases requires an assumption about detection across exchanges. The off-beat flag also lost 0.00064 nats per start when the comparison already knew the last second’s onset count.
+
 ## What this changes
 
 | Explanation for starting together | Status here |

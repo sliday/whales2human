@@ -1,0 +1,33 @@
+{
+  "task_id": "T34",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 387,
+  "n_cue1": 113,
+  "n_cue0": 274,
+  "mixed_dates": 5,
+  "dev_base": 0.079442,
+  "dev_cue": 0.079671,
+  "dev_gain": -0.00023,
+  "dev_rel_pct": -0.289,
+  "full_beta": 0.008664,
+  "sign_folds": "5/7",
+  "jk_min": -0.000488,
+  "jk_max": 7e-06,
+  "p_rot": 0.1918,
+  "placebo_gain": null,
+  "placebo_beta": null,
+  "later_n": 76,
+  "later_c1": 24,
+  "later_mixed": 6,
+  "later_gain": 8.6e-05,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": true,
+    "g5b": true
+  },
+  "name": "next_b_tempo_shift"
+}

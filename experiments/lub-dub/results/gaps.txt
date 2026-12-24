@@ -1,0 +1,9 @@
+sw15_078a: gaps 4.67 and 6.10 s, the push lasts 2.20 and 2.20 s, slope +0.00 (95% -0.08 to +0.17)
+sw14_114a: gaps 3.25 and 4.88 s, the push lasts 2.25 and 2.00 s, slope -0.29 (95% -0.70 to +0.41)
+sw15_078b: gaps 4.42 and 6.50 s, the push lasts 2.42 and 2.48 s, slope +0.05 (95% -0.03 to +0.11)
+sw15_085a: gaps 4.08 and 5.03 s, the push lasts 2.27 and 2.25 s, slope -0.05 (95% -0.49 to +0.32)
+sw15_090a: gaps 3.42 and 4.88 s, the push lasts 1.98 and 1.70 s, slope -0.42 (95% -0.57 to -0.08)
+sw15_090b: gaps 3.87 and 6.19 s, the push lasts 1.57 and 1.93 s, slope +0.43 (95% +0.14 to +0.87)
+sw15_100a: gaps 3.46 and 4.38 s, the push lasts 1.52 and 1.60 s, slope +0.20 (95% +0.07 to +0.34)
+sw15_100b: gaps 3.54 and 5.46 s, the push lasts 2.17 and 2.15 s, slope -0.03 (95% -0.21 to +0.41)
+mean slope inside a tag -0.01 (95% over tags -0.18 to +0.16); a heart asks for about 0 to +0.3, a sway for +1

@@ -1,0 +1,2 @@
+development: near +0.635 (868 pairs), far +0.164 (457 pairs), difference +0.471
+test: near +0.439 (550 pairs), far +0.311 (385 pairs), difference +0.128

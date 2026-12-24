@@ -1,0 +1,5 @@
+share of full turns the positive way: 14_106a 74 (39), 14_106b 48 (42), 14_114a 71 (38), 14_114b 26 (38), 14_119a 70 (47), 14_119b 41 (49), 15_061b 74 (38), 15_061c 65 (48), 15_078a 57 (63), 15_078b 84 (19), 15_078c 53 (62), 15_085a 67 (49), 15_090a 67 (51), 15_090b 81 (31), 15_091a 69 (26), 15_091b 86 (43), 15_097a 52 (33), 15_100a 67 (18), 15_100b 83 (47), 16_103a 69 (35), 16_133a 75 (69), 16_134a 65 (26)
+sound tags 19: mean 69.9, spread 9.6, lowest 51.5
+sw14_106b: as published 47.6, that low in 0 of 19 sound tags; mirrored 52.4, that low in 1
+sw14_114b: as published 26.3, that low in 0 of 19 sound tags; mirrored 73.7, that low in 13
+sw14_119b: as published 40.8, that low in 0 of 19 sound tags; mirrored 59.2, that low in 3

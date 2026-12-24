@@ -1,0 +1,6 @@
+roll   0 to  30: 17 tags, toward back or belly 41%, above half on 2
+roll  30 to  60: 17 tags, toward back or belly 47%, above half on 6
+roll  60 to 120: 15 tags, toward back or belly 62%, above half on 14
+roll 120 to 150: 13 tags, toward back or belly 45%, above half on 2
+roll 150 to 180: 14 tags, toward back or belly 30%, above half on 0
+on a side above upright on 15 of 15 tags

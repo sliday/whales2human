@@ -1,0 +1,13 @@
+invented data, 2000 worlds each
+type unrelated to phase                              excess  -0.3 points  p<=.05 0.0410  p<=.01 0.0080  MORE 0.0055  RESTATES 0.8690  INCONCLUSIVE 0.1255
+   the same, state after the buzz known too          excess  -0.3 points  p<=.05 0.0430  p<=.01 0.0065  MORE 0.0040  RESTATES 0.8610  INCONCLUSIVE 0.1350
+phase drives both                                    excess  -0.9 points  p<=.05 0.0300  p<=.01 0.0055  MORE 0.0015  RESTATES 0.9295  INCONCLUSIVE 0.0690
+   the same, state after the buzz known too          excess  -0.8 points  p<=.05 0.0320  p<=.01 0.0060  MORE 0.0025  RESTATES 0.9210  INCONCLUSIVE 0.0765
+phase drives both, by a step                         excess  +2.4 points  p<=.05 0.1650  p<=.01 0.0425  MORE 0.0030  RESTATES 0.7755  INCONCLUSIVE 0.2215
+   the same, state after the buzz known too          excess  +2.1 points  p<=.05 0.1435  p<=.01 0.0380  MORE 0.0040  RESTATES 0.7975  INCONCLUSIVE 0.1985
+phase, and B goes with the end (push 0.55)           excess +11.9 points  p<=.05 0.9735  p<=.01 0.8565  MORE 0.6730  RESTATES 0.0130  INCONCLUSIVE 0.3140
+   the same, state after the buzz known too          excess +12.0 points  p<=.05 0.9730  p<=.01 0.8470  MORE 0.6785  RESTATES 0.0130  INCONCLUSIVE 0.3085
+phase, and B goes with the end (push 0.8)            excess +16.3 points  p<=.05 1.0000  p<=.01 0.9950  MORE 0.9760  RESTATES 0.0000  INCONCLUSIVE 0.0240
+   the same, state after the buzz known too          excess +16.4 points  p<=.05 1.0000  p<=.01 0.9925  MORE 0.9705  RESTATES 0.0000  INCONCLUSIVE 0.0295
+ascent begins during the buzz                        excess +12.4 points  p<=.05 0.9640  p<=.01 0.8315  MORE 0.7010  RESTATES 0.0185  INCONCLUSIVE 0.2805
+   the same, state after the buzz known too          excess  -2.2 points  p<=.05 0.0220  p<=.01 0.0065  MORE 0.0015  RESTATES 0.9625  INCONCLUSIVE 0.0360

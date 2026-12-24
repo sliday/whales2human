@@ -1,0 +1,15 @@
+calls of the seven known families that make the scale
+4 clicks: 47 calls on 5 dates, 28 of the fast families
+5 clicks: 1857 calls on 21 dates, 425 of the fast families
+6 clicks: 240 calls on 18 dates, 117 of the fast families
+7 clicks: 172 calls on 13 dates, 98 of the fast families
+8 clicks: 98 calls on 11 dates, 68 of the fast families
+clicks 4,5,6,7,8 | 21 -0.08, 22 -0.15, 3 +1.00, 6 +0.28, EE +1.75, H +0.60 | between 3
+clicks 5,6,7,8 | 21 -0.20, 22 -0.08, 3 +0.94, 6 +0.71, EE +1.18, H +0.49 | between 3
+clicks 5,6,7 | 21 -0.03, 22 -0.08, 3 +0.94, 6 +1.01, EE +1.18, H +0.97 | between 2
+clicks 5,6 | 21 -0.04, 22 -0.08, 3 +0.94, 6 +1.00, EE +1.18, H +0.76 | between 2
+clicks 4 | 21 +0.58, 22 -0.39, 3 +1.23, 6 -2.12, EE +3.60, H +1.27 | between 1
+clicks 5 | 21 +0.29, 22 +0.39, 3 +1.00, 6 +1.08, EE +1.47, H +0.86 | between 2
+clicks 6 | 21 -0.39, 22 -0.59, 3 +0.87, 6 +0.93, EE +0.87, H +0.64 | between 1
+clicks 7 | 21 -0.01, 22 none, 3 none, 6 +1.03, EE none, H +1.62 | between 1
+clicks 8 | 21 -0.77, 22 none, 3 none, 6 -0.32, EE none, H -1.22 | between 1

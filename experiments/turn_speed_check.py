@@ -41,7 +41,7 @@ def without_replies(bouts, rng):
     out = []
     for bout in bouts:
         new = []
-        for v in {c[1] for c in bout}:
+        for v in sorted({c[1] for c in bout}):
             own = [c for c in bout if c[1] == v]
             waits = [b[0] - a[0] for a, b in zip(own, own[1:])]
             rng.shuffle(waits)

@@ -1,0 +1,4 @@
+no link    S2 excess 0/20 (none 18)  S3 excess 0/20 (none 17)  lowest r 0.894  pairs 731  pass
+join       S2 excess 19/20 (none 0)  S3 excess 0/20 (none 19)  lowest r 0.916  pairs 628  pass
+past lock  S2 excess 0/20 (none 17)  S3 excess 15/20 (none 1)  lowest r 0.915  pairs 631  pass
+gate 2 passed

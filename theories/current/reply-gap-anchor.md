@@ -40,6 +40,8 @@ The [first plan](../../experiments/reply-gap-anchor-plan.md) used whole windows 
 
 Whole windows (the original rule): 13 dates 488/717.15 = **0.680** after the end against 460/671.84 = **0.685** after the start, D +0.004 [−0.097, +0.038]. Development dates: 0.732 against 0.764, D +0.032 [−0.013, +0.069]. Both are inconclusive. S05: 3,123/2,460.69 = **1.269** against 1.284.
 
+*Added 24 December 2026 ([T-2618](number-two.md)):* on 2 March 2015 the role numbers start again in each conversation. With each number read inside one conversation, the whole-window shortage on 13 dates is 489/764.8 = 0.64 in place of 0.68. With chance also taken inside the conversation it is 485/927.5 = 0.52. The choice between last and first click stays inconclusive.
+
 **What this shows.**
 
 1. **The shortage is real in S01, and it does not move with the end of the coda.** Whole-window O/E is about 0.68, consistent with #124's 0.49–0.50 on a related table and a different null. Both anchors capture it equally well, so the end of the coda adds no timing information beyond its start in this sample.

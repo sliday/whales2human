@@ -1,0 +1,12 @@
+course 2017-2018                +0.422  18 runs (+0.360 to +0.576)
+course 2019-2020                +0.173  24 runs (+0.033 to +0.270)
+side by side 2019-2020          -0.496  21 runs (-0.597 to -0.268)
+depth 2017-2018                 +0.227  18 runs (+0.176 to +0.512)
+depth 2018-2019                 +0.416  26 runs (+0.180 to +0.577)
+depth 2019-2020                 +0.136  20 runs (-0.156 to +0.638)
+forecast beside own movement    +0.225  35 runs (+0.128 to +0.314)
+forecast and older course       +0.100  35 runs (+0.049 to +0.160)
+DAYS ALIKE course 2017-2018     +0.466  18 runs (+0.180 to +0.861)  likeness of 10 pairs -0.104, p 0.677
+DAYS ALIKE depth, three seasons +0.290  64 runs (+0.132 to +0.445)  likeness of 27 pairs -0.114, p 0.634
+DAYS ALIKE forecast beside own  +0.560  25 runs (+0.349 to +0.784)  likeness of 15 pairs -0.022, p 0.399
+DAYS ALIKE forecast and older   +0.310  25 runs (+0.069 to +0.576)  likeness of 15 pairs -0.016, p 0.404

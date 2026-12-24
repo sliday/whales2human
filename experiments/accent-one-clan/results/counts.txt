@@ -1,0 +1,7 @@
+15  calls  224, dates 2: 2020-01-22, 2020-02-01; numbers of clicks 4, 5, 6, 7, 8, 9, 10
+16  calls  405, dates 3: 2020-01-29, 2020-03-01, 2020-03-12; numbers of clicks 5, 6, 7, 8, 9
+4   calls  362, dates 3: 2019-02-19, 2019-04-02, 2020-02-14; numbers of clicks 4, 5, 6, 7, 8, 9, 10
+5   calls  163, dates 2: 2019-02-20, 2019-04-03; numbers of clicks 4, 5, 6, 7, 8, 9, 10
+K   calls  637, dates 6: 2012-06-02, 2012-06-03, 2019-03-27, 2020-01-21, 2020-01-27, 2020-02-13; numbers of clicks 4, 5, 6, 7, 8, 9, 10
+P   calls  380, dates 3: 2008-04-24, 2008-04-25, 2011-03-05; numbers of clicks 4, 5, 6, 7, 8, 9, 10
+X   calls  365, dates 2: 2018-03-30, 2019-03-19; numbers of clicks 5, 6, 7

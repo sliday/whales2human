@@ -1,0 +1,6 @@
+zero of the roll on the whale: 09_234a -1, 09_235a -3, 09_237c -4, 09_237d -0, 09_239a +1, 09_240a +3, 09_244a -4, 09_245b +2, 09_247a +7, 10_256a +3, 10_261a +2, 10_261m -0, 10_264m -0, 10_265a -2, 10_265m +4, 11_224a +1, 11_224b -3, 11_244a +3, 11_244b +2, 11_245a +3, 11_246a -3, 11_248a +4, 11_248b +5, 14_263m +5, 14_264m -1
+as scored: 16 tags, 298 rolls, by the left 46% (p 0.52); spread 18.3 against 12.8 points, p 0.0033; southern 71% (4), northern 38% (12), exact p 0.009
+zero on the whale: 16 tags, 301 rolls, by the left 46% (p 0.47); spread 17.9 against 12.6 points, p 0.0040; southern 69% (4), northern 38% (12), exact p 0.012
+first 10 minutes left out: 15 tags, 281 rolls, by the left 42% (p 0.15); spread 16.7 against 11.9 points, p 0.0093; southern 60% (3), northern 38% (12), exact p 0.086
+rolls one way within 10 s count once: 15 tags, 288 rolls, by the left 43% (p 0.22); spread 16.6 against 11.8 points, p 0.0113; southern 64% (3), northern 38% (12), exact p 0.044
+all three: 15 tags, 284 rolls, by the left 42% (p 0.12); spread 16.1 against 11.8 points, p 0.0153; southern 58% (3), northern 38% (12), exact p 0.105

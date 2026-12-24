@@ -1,0 +1,6 @@
+next roll by the same side 56.6%, by chance 53.7%, two-sided p 0.0134  (sides dealt within the tag, the vote)
+next roll by the same side 56.6%, by chance 54.7%, two-sided p 0.0766  (sides dealt within the dive)
+   2 rolls on: 55.9%, by chance 53.6%, p 0.0625
+   3 rolls on: 55.0%, by chance 53.7%, p 0.3158
+   5 rolls on: 52.5%, by chance 53.6%, p 0.4778
+   by whale: +3.0 points, above chance in 12 of 18, p 0.1274

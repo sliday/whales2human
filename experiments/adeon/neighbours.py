@@ -17,15 +17,20 @@ SHIFTS = np.r_[-40:-4:1.0, 5:41:1.0]
 # The old and the new lander of a site recorded side by side for up to three weeks, so the first dates of a test
 # deployment hold the same whales as the development data. First independent date of each test deployment:
 START = {"ble/adeon_ble_amar705.1-2-3-4.16": "20191117", "sav/adeon_sav_amar679.1-2-3-4.16": "20191027",
-         "wil/adeon_wil_amar532.1-2-3-4.16": "20191025", "hat/adeon_hat_amar378.1-2-3-4.16": "20191024"}
+         "wil/adeon_wil_amar532.1-2-3-4.16": "20191025", "hat/adeon_hat_amar378.1-2-3-4.16": "20191024",
+         # first season: the day after the change of recorder
+         "ble/adeon_ble_amar508": "20180611", "sav/adeon_sav_amar505": "20180615", "wil/adeon_wil_amar379": "20180616"}
+
+# The 2017-2018 recorders stopped when the development recorders started. Last date used, two days before the change:
+LAST = {"ble/adeon_ble_amar508": "20181103", "wil/adeon_wil_amar379": "20181107"}
 
 
 def tracks(path):
     """Tables written by scan.py on this machine, without the dates shared with a development deployment."""
     with open(path, "rb") as f:
         d = pickle.load(f)
-    first = START.get(d["station"], "")
-    d["files"] = {k: v for k, v in d["files"].items() if k.split(".")[-2][:8] >= first}
+    first, last = START.get(d["station"], ""), LAST.get(d["station"], "9")
+    d["files"] = {k: v for k, v in d["files"].items() if first <= k.split(".")[-2][:8] <= last}
     return d
 
 
@@ -318,6 +323,7 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("tracks", nargs="+")
     p.add_argument("--inject", action="store_true")
+    p.add_argument("--metres", type=float, default=20.0, help="planted approach")
     a = p.parse_args()
     data = []
     for path in a.tracks:
@@ -339,7 +345,7 @@ def main():
     r = pause_test(data, 0.05 * k)
     print(f"3 pauses within 10 s: {r['observed']} observed, {r['expected']:.1f} expected, ratio {r['ratio']:.3f} "
           f"95% {r['ci'].round(3)}, {r['days']} days")
-    r = approach_test(data, strength=20.0 * k)
+    r = approach_test(data, strength=a.metres * k)
     print(f"4 approach in 60 s from 400-1000 m: {r['gain']:+.1f} m, shifted {r['null']:+.1f} sd {r['sd']:.1f}, {r['events']} events")
 
 

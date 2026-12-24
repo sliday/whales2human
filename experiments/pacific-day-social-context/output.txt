@@ -1,0 +1,14 @@
+GAL acoustic days 123 visual survey days 74 candidate matches 52
+dropped (first failure) {'clan': 4}
+eligible 48 by year {1985: 7, 1987: 15, 1995: 7, 2013: 7, 2014: 12}
+eligible by clan {'FP': 2, 'PALI': 7, 'PO': 4, 'REG': 20, 'RI': 2, 'SH': 12, 'SI': 1}
+year n baseline_MSE augmented_MSE unconstrained_D_coefficient
+1985 7 0.09476471 0.09476471 -0.00340059
+1987 15 0.05709676 0.06725462 +0.03881709
+1995 7 0.00604709 0.00673899 +0.00288332
+2013 7 0.06906497 0.06906497 -0.01960540
+2014 12 0.06580359 0.06580359 -0.04169202
+equal-year baseline=0.05855542 augmented=0.06072538 relative_gain=-3.705813% wins=0/5
+permutation movable days 41 of 48
+shuffles at least observed=130/199 corrected_p=0.655
+NOT SUPPORTED

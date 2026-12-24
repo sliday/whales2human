@@ -1,0 +1,66 @@
+$ heard.py D --plan
+   2003-09-10 Mediterranean   03_253a buzzes, 03_253b moves         30 clicks on both lists, 24 at the worst wrong clock: left out
+   2003-09-10 Mediterranean   03_253a buzzes, 03_253c moves         18 clicks on both lists, 0 at the worst wrong clock: 0 buzzes within 5 min, 32 not, left out
+   2003-09-10 Mediterranean   03_253b buzzes, 03_253a moves         30 clicks on both lists, 24 at the worst wrong clock: left out
+   2003-09-10 Mediterranean   03_253b buzzes, 03_253c moves         20 clicks on both lists, 10 at the worst wrong clock: left out
+   2003-09-10 Mediterranean   03_253c buzzes, 03_253a moves         18 clicks on both lists, 0 at the worst wrong clock: 2 buzzes within 5 min, 38 not, left out
+   2003-09-10 Mediterranean   03_253c buzzes, 03_253b moves         20 clicks on both lists, 10 at the worst wrong clock: left out
+   2018-05-20 Dominica        18_140a buzzes, 18_140b moves        404 clicks on both lists, 40 at the worst wrong clock: 12 buzzes within 5 min, 81 not
+   2018-05-20 Dominica        18_140b buzzes, 18_140a moves        404 clicks on both lists, 40 at the worst wrong clock: 11 buzzes within 5 min, 82 not
+   2019-08-29 Norway          19_241a buzzes, 19_241b moves       4638 clicks on both lists, 10 at the worst wrong clock: 102 buzzes within 5 min, 139 not
+   2019-08-29 Norway          19_241b buzzes, 19_241a moves       4638 clicks on both lists, 10 at the worst wrong clock: 62 buzzes within 5 min, 63 not
+   2021-08-03 Azores          21_215a buzzes, 21_215b moves         58 clicks on both lists, 10 at the worst wrong clock: left out
+   2021-08-03 Azores          21_215b buzzes, 21_215a moves         58 clicks on both lists, 10 at the worst wrong clock: left out
+   2005-07-18 Norway          05_199c buzzes, 05_199b moves          0 clicks on both lists, 0 at the worst wrong clock: left out
+   2019-09-12 Norway          19_255b buzzes, 19_255c moves          0 clicks on both lists, 10 at the worst wrong clock: left out
+   2019-09-12 Norway          19_255c buzzes, 19_255b moves          0 clicks on both lists, 10 at the worst wrong clock: left out
+   2019-09-16 Norway          19_259a buzzes, 19_259b moves         10 clicks on both lists, 10 at the worst wrong clock: left out
+   2019-09-16 Norway          19_259b buzzes, 19_259a moves         10 clicks on both lists, 10 at the worst wrong clock: left out
+   heard: spread over random steps 2.57 m, a pull of 4.2 m is found in half, 6.4 m in 80% of worlds
+   heard less the rest: spread over random steps 3.03 m, a pull of 5.0 m is found in half, 7.5 m in 80% of worlds
+
+$ heard.py D
+   2003-09-10 Mediterranean   03_253a buzzes, 03_253b moves         30 clicks on both lists, 24 at the worst wrong clock: left out
+   2003-09-10 Mediterranean   03_253a buzzes, 03_253c moves         18 clicks on both lists, 0 at the worst wrong clock: 0 buzzes within 5 min, 32 not, left out
+   2003-09-10 Mediterranean   03_253b buzzes, 03_253a moves         30 clicks on both lists, 24 at the worst wrong clock: left out
+   2003-09-10 Mediterranean   03_253b buzzes, 03_253c moves         20 clicks on both lists, 10 at the worst wrong clock: left out
+   2003-09-10 Mediterranean   03_253c buzzes, 03_253a moves         18 clicks on both lists, 0 at the worst wrong clock: 2 buzzes within 5 min, 38 not, left out
+   2003-09-10 Mediterranean   03_253c buzzes, 03_253b moves         20 clicks on both lists, 10 at the worst wrong clock: left out
+   2018-05-20 Dominica        18_140a buzzes, 18_140b moves        404 clicks on both lists, 40 at the worst wrong clock: 12 buzzes within 5 min, 81 not
+   2018-05-20 Dominica        18_140b buzzes, 18_140a moves        404 clicks on both lists, 40 at the worst wrong clock: 11 buzzes within 5 min, 82 not
+   2019-08-29 Norway          19_241a buzzes, 19_241b moves       4638 clicks on both lists, 10 at the worst wrong clock: 102 buzzes within 5 min, 139 not
+   2019-08-29 Norway          19_241b buzzes, 19_241a moves       4638 clicks on both lists, 10 at the worst wrong clock: 62 buzzes within 5 min, 63 not
+   2021-08-03 Azores          21_215a buzzes, 21_215b moves         58 clicks on both lists, 10 at the worst wrong clock: left out
+   2021-08-03 Azores          21_215b buzzes, 21_215a moves         58 clicks on both lists, 10 at the worst wrong clock: left out
+   2005-07-18 Norway          05_199c buzzes, 05_199b moves          0 clicks on both lists, 0 at the worst wrong clock: left out
+   2019-09-12 Norway          19_255b buzzes, 19_255c moves          0 clicks on both lists, 10 at the worst wrong clock: left out
+   2019-09-12 Norway          19_255c buzzes, 19_255b moves          0 clicks on both lists, 10 at the worst wrong clock: left out
+   2019-09-16 Norway          19_259a buzzes, 19_259b moves         10 clicks on both lists, 10 at the worst wrong clock: left out
+   2019-09-16 Norway          19_259b buzzes, 19_259a moves         10 clicks on both lists, 10 at the worst wrong clock: left out
+   heard, the score                               187 buzzes   -2.54 m (95% -7.50 to +2.40) p 0.8338   minute before -0.19 m, p 0.525, after beyond before p 0.747
+      the rest +2.85 m, p 0.035. Heard less the rest -5.39 m (95% -11.31 to +0.35), p 0.9664
+   only 2018-05-20 Dominica                        23 buzzes   +6.24 m (95% -3.35 to +16.12) p 0.1120   minute before +8.44 m, p 0.053, after beyond before p 0.598
+      the rest +2.45 m, p 0.107. Heard less the rest +3.79 m (95% -6.43 to +14.03), p 0.2345
+   only 2019-08-29 Norway                         164 buzzes   -3.79 m (95% -9.13 to +1.48) p 0.9145   minute before -1.23 m, p 0.679, after beyond before p 0.745
+      the rest +3.24 m, p 0.084. Heard less the rest -7.02 m (95% -14.34 to -0.04), p 0.9750
+   within 2 min of such a click                    76 buzzes   -2.20 m (95% -10.76 to +6.09) p 0.7025   minute before -5.98 m, p 0.912, after beyond before p 0.273
+      the rest +0.01 m, p 0.502. Heard less the rest -2.21 m (95% -11.80 to +6.88), p 0.6780
+   within 10 min of such a click                  272 buzzes   -0.22 m (95% -4.48 to +3.98) p 0.5290   minute before -0.37 m, p 0.562, after beyond before p 0.476
+      the rest +2.31 m, p 0.095. Heard less the rest -2.53 m (95% -7.96 to +2.73), p 0.8125
+   next 30 s                                      187 buzzes   -1.26 m (95% -3.48 to +1.02) p 0.8595   minute before -2.67 m, p 0.789, after beyond before p 0.332
+      the rest +1.64 m, p 0.015. Heard less the rest -2.90 m (95% -5.64 to -0.20), p 0.9800
+   next 120 s                                     182 buzzes   -1.81 m (95% -12.01 to +7.94) p 0.6265   minute before +6.52 m, p 0.060, after beyond before p 0.875
+      the rest +3.14 m, p 0.149. Heard less the rest -4.95 m (95% -16.68 to +6.17), p 0.7860
+   18_140a buzzes, 18_140b moves                   12 buzzes   +2.48 m (95% -11.14 to +16.46) p 0.3800   minute before +11.69 m, p 0.074, after beyond before p 0.775
+      the rest -2.44 m, p 0.848. Heard less the rest +4.92 m (95% -10.48 to +19.87), p 0.2815
+   18_140b buzzes, 18_140a moves                   11 buzzes  +10.23 m (95% -1.51 to +20.93) p 0.0585   minute before +4.39 m, p 0.232, after beyond before p 0.277
+      the rest +7.33 m, p 0.006. Heard less the rest +2.90 m (95% -10.03 to +15.03), p 0.3380
+   19_241a buzzes, 19_241b moves                  102 buzzes   +0.08 m (95% -6.97 to +6.59) p 0.5000   minute before -2.19 m, p 0.722, after beyond before p 0.319
+      the rest +0.36 m, p 0.442. Heard less the rest -0.28 m (95% -8.83 to +7.91), p 0.5215
+   19_241b buzzes, 19_241a moves                   62 buzzes   -9.92 m (95% -18.37 to -0.97) p 0.9865   minute before -0.10 m, p 0.494, after beyond before p 0.940
+      the rest +9.02 m, p 0.044. Heard less the rest -18.94 m (95% -32.12 to -5.50), p 0.9965
+
+$ recount.py D --heard
+187 buzzes -2.47 m, p 0.8362
+365 buzzes +2.84 m, p 0.0366
+heard less the rest -5.31 m, p 0.9616

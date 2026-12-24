@@ -1,0 +1,23 @@
+MAIN  Gulf of Mexico, each doubling                  -3.2% (-4.5 to -2.1), 1010 whales, 99 days
+CONTROL  whales with nobody else at the same time    -5.1% (-8.2 to -2.1), 199 whales, 91 days
+Without a vote
+  no other whale within 0.08 in angle                -3.1% (-5.2 to -1.1), 253 whales, 94 days
+  others at the same time instead of half an hour    -3.1% (-4.6 to -1.9), 1010 whales, 99 days
+  intervals below 0.8 s                              -2.4% (-3.5 to -1.6), 994 whales, 96 days
+  three others or more                               -1.8% (-3.6 to -0.0), 751 whales, 36 days
+  rest2018                                           -2.7% (-4.1 to -1.6), 873 whales, 52 days
+  canyon2019                                         -5.3% (-8.0 to +9.0), 90 whales, 37 days
+  slope2019                                          -6.8% (-17.0 to +0.9), 47 whales, 18 days
+  every day once, correlation of its means -0.43 (-0.56 to -0.28)
+  0 to 0 others: middle interval 0.544 s, 108 whales on 74 days
+  1 to 2 others: middle interval 0.479 s, 151 whales on 44 days
+  3 to 5 others: middle interval 0.477 s, 132 whales on 29 days
+  6 to 10 others: middle interval 0.468 s, 164 whales on 23 days
+  11 to 999 others: middle interval 0.464 s, 455 whales on 18 days
+  -> MAIN HELD
+Northeast Channel                                    +0.2% (-1.5 to +2.1), 4992 whales, 437 days
+  -> not confirmed
+Inside the Gulf of Maine                             -0.9% (-7.3 to +5.0), 1885 whales, 280 days
+  -> not confirmed
+Off Virginia to Florida                              -2.3% (-3.6 to -1.2), 8459 whales, 714 days
+  -> HELD

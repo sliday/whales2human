@@ -1,0 +1,536 @@
+== main.py
+-- main reading
+   DT rec h 40841.0 (slots 490092) effort h 40819.4 episodes 53 ok 37 weeks 33 fail before only 4 after only 5 both 7 group h/d overall 0.933
+   GC rec h 47485.3 (slots 569824) effort h 47453.4 episodes 70 ok 57 weeks 30 fail before only 3 after only 3 both 7 group h/d overall 3.115
+   MC rec h 46954.1 (slots 563449) effort h 46943.7 episodes 144 ok 74 weeks 59 fail before only 22 after only 26 both 22 group h/d overall 7.476
+   total ep 267 ok 168 site-weeks 122
+VOTE                                           n=168 wk=122 (any  98, differ  98) before 4.665 after 4.958 h/d ratio 1.063 [0.893, 1.270] p=0.49336
+VOTE other seed                                n=168 wk=122 (any  98, differ  98) before 4.665 after 4.958 h/d ratio 1.063 [0.894, 1.267] p=0.49582
+VOTE strat boot                                n=168 wk=122 (any  98, differ  98) before 4.665 after 4.958 h/d ratio 1.063 [0.894, 1.268] p=0.49336
+-- 149.999 rounded to 150
+   DT rec h 40859.7 (slots 490316) effort h 40819.4 episodes 53 ok 37 weeks 33 fail before only 4 after only 5 both 7 group h/d overall 0.933
+   GC rec h 47499.0 (slots 569988) effort h 47453.4 episodes 70 ok 57 weeks 30 fail before only 3 after only 3 both 7 group h/d overall 3.114
+   MC rec h 46966.6 (slots 563599) effort h 46943.7 episodes 144 ok 75 weeks 60 fail before only 23 after only 25 both 21 group h/d overall 7.475
+   total ep 267 ok 169 site-weeks 123
+  rounded                                      n=169 wk=123 (any  99, differ  99) before 4.675 after 4.973 h/d ratio 1.064 [0.893, 1.271] p=0.48460
+-- after window from start of last slot
+   DT rec h 40841.0 (slots 490092) effort h 40819.4 episodes 53 ok 37 weeks 33 fail before only 4 after only 5 both 7 group h/d overall 0.933
+   GC rec h 47485.3 (slots 569824) effort h 47453.4 episodes 70 ok 56 weeks 30 fail before only 3 after only 4 both 7 group h/d overall 3.115
+   MC rec h 46954.1 (slots 563449) effort h 46943.7 episodes 144 ok 74 weeks 59 fail before only 21 after only 26 both 23 group h/d overall 7.476
+   total ep 267 ok 167 site-weeks 122
+  endshift0                                    n=167 wk=122 (any  98, differ  98) before 4.692 after 4.990 h/d ratio 1.063 [0.894, 1.272] p=0.48909
+-- large flags only in recorded slots
+   DT rec h 40841.0 (slots 490092) effort h 40819.4 episodes 53 ok 37 weeks 33 fail before only 4 after only 5 both 7 group h/d overall 0.933
+   GC rec h 47485.3 (slots 569824) effort h 47453.4 episodes 70 ok 57 weeks 30 fail before only 3 after only 3 both 7 group h/d overall 3.115
+   MC rec h 46954.1 (slots 563449) effort h 46943.7 episodes 144 ok 74 weeks 59 fail before only 22 after only 26 both 22 group h/d overall 7.476
+   total ep 267 ok 168 site-weeks 122
+  recflags                                     n=168 wk=122 (any  98, differ  98) before 4.665 after 4.958 h/d ratio 1.063 [0.893, 1.270] p=0.49336
+-- join end->start 12h (145)
+   DT rec h 40841.0 (slots 490092) effort h 40819.4 episodes 53 ok 37 weeks 33 fail before only 4 after only 5 both 7 group h/d overall 0.933
+   GC rec h 47485.3 (slots 569824) effort h 47453.4 episodes 70 ok 57 weeks 30 fail before only 3 after only 3 both 7 group h/d overall 3.115
+   MC rec h 46954.1 (slots 563449) effort h 46943.7 episodes 143 ok 74 weeks 58 fail before only 22 after only 25 both 22 group h/d overall 7.476
+   total ep 266 ok 168 site-weeks 121
+  join145                                      n=168 wk=121 (any  97, differ  97) before 4.697 after 4.958 h/d ratio 1.056 [0.887, 1.263] p=0.54118
+week by last flag                              n=168 wk=124 (any  99, differ  99) before 4.665 after 4.958 h/d ratio 1.063 [0.893, 1.271] p=0.49369
+week by middle                                 n=168 wk=124 (any  99, differ  99) before 4.665 after 4.958 h/d ratio 1.063 [0.893, 1.271] p=0.49369
+site DT                                        n= 37 wk= 33 (any  12, differ  12) before 0.994 after 1.006 h/d ratio 1.012 [0.433, 3.082] p=0.98005
+without DT                                     n=131 wk= 89 (any  86, differ  86) before 5.702 after 6.074 h/d ratio 1.065 [0.894, 1.281] p=0.48919
+site GC                                        n= 57 wk= 30 (any  28, differ  28) before 2.287 after 3.302 h/d ratio 1.443 [0.965, 2.323] p=0.09735
+without GC                                     n=111 wk= 92 (any  70, differ  70) before 5.886 after 5.809 h/d ratio 0.987 [0.816, 1.197] p=0.89118
+site MC                                        n= 74 wk= 59 (any  58, differ  58) before 8.333 after 8.210 h/d ratio 0.985 [0.809, 1.196] p=0.88216
+without MC                                     n= 94 wk= 63 (any  40, differ  40) before 1.778 after 2.398 h/d ratio 1.348 [0.935, 2.034] p=0.12769
+(*) lines
+*1 quiet 3h both_sides                         n= 65 wk= 54 (any  29, differ  29) before 1.575 after 1.485 h/d ratio 0.943 [0.524, 1.706] p=0.84035
+*1 quiet 3h outside_incl                       n= 71 wk= 58 (any  34, differ  34) before 1.469 after 1.619 h/d ratio 1.102 [0.620, 1.983] p=0.72723
+*1 quiet 3h outside                            n= 71 wk= 58 (any  34, differ  34) before 1.469 after 1.619 h/d ratio 1.102 [0.620, 1.983] p=0.72723
+*1 quiet 3h outside_and_inside                 n= 62 wk= 52 (any  26, differ  26) before 1.401 after 1.468 h/d ratio 1.048 [0.564, 1.967] p=0.88082
+*2 clicks w/o mid/large = group                n=168 wk=122 (any 118, differ 118) before 5.967 after 6.446 h/d ratio 1.080 [0.937, 1.245] p=0.29091
+*2b small flag OR clicks w/o mid/large         n=168 wk=122 (any 118, differ 118) before 5.984 after 6.457 h/d ratio 1.079 [0.936, 1.243] p=0.29725
+years {'DT': {2010: 1, 2011: 4, 2012: 4, 2013: 9, 2014: 5, 2015: 6, 2016: 8}, 'GC': {2011: 3, 2012: 3, 2016: 41, 2017: 10}, 'MC': {2010: 2, 2011: 4, 2012: 33, 2013: 21, 2014: 5, 2015: 5, 2016: 4}}
+*3 without GC 2016                             n=127 wk=106 (any  82, differ  82) before 5.573 after 5.672 h/d ratio 1.018 [0.848, 1.224] p=0.85179
+*4 without MC 2012                             n=135 wk= 97 (any  73, differ  73) before 3.885 after 4.237 h/d ratio 1.091 [0.879, 1.381] p=0.44120
+top weeks [('MC', '2013-02-22', np.float64(24.75), np.float64(5.92)), ('MC', '2012-06-22', np.float64(31.97), np.float64(13.99)), ('MC', '2012-05-11', np.float64(0.0), np.float64(17.5)), ('GC', '2016-09-30', np.float64(1.18), np.float64(16.74)), ('MC', '2011-11-25', np.float64(23.49), np.float64(9.22)), ('MC', '2010-08-13', np.float64(1.02), np.float64(15.08)), ('MC', '2013-01-04', np.float64(25.67), np.float64(11.92)), ('MC', '2010-10-22', np.float64(13.96), np.float64(0.61))]
+*5 without 3 weeks most different              n=162 wk=119 (any  95, differ  95) before 4.488 after 4.911 h/d ratio 1.094 [0.925, 1.295] p=0.28910
+middle
+mid heard before/after LARGE episodes          n=168 wk=122 (any  44, differ  43) before 0.362 after 0.256 h/d ratio 0.707 [0.379, 1.322] p=0.31579
+mid episodes 438 238 {'DT': 57, 'GC': 73, 'MC': 108}
+small before/after MID episodes                n=238 wk=179 (any 144, differ 144) before 5.145 after 5.322 h/d ratio 1.034 [0.891, 1.205] p=0.66249
+   DT                                          n= 57 wk= 46 (any  17, differ  17) before 1.106 after 1.195 h/d ratio 1.080 [0.420, 2.086] p=0.84424
+   GC                                          n= 73 wk= 54 (any  51, differ  51) before 4.438 after 4.362 h/d ratio 0.983 [0.700, 1.336] p=0.91358
+   MC                                          n=108 wk= 79 (any  76, differ  76) before 7.754 after 8.148 h/d ratio 1.051 [0.884, 1.259] p=0.58993
+w48                                            n=149 wk=105 (any  88, differ  88) before 4.722 after 4.955 h/d ratio 1.049 [0.900, 1.227] p=0.54086
+w12                                            n=159 wk=118 (any  88, differ  88) before 4.563 after 5.065 h/d ratio 1.110 [0.887, 1.400] p=0.35670
+j6                                             n=194 wk=124 (any 100, differ 100) before 4.511 after 4.805 h/d ratio 1.065 [0.905, 1.257] p=0.44979
+j24                                            n=150 wk=122 (any  98, differ  98) before 5.066 after 5.326 h/d ratio 1.051 [0.876, 1.264] p=0.58884
+j50                                            n=122 wk=114 (any  92, differ  92) before 5.517 after 5.477 h/d ratio 0.993 [0.810, 1.223] p=0.94392
+
+== dep.py
+by deployment block
+DT 2010-08-09 2010-10-26   78 d, small 0.07 h/d, nolabel 0.447 of click slots, large eps 2 = 2.6 per 100 d, counted 1 b 0.0 a 0.0
+DT 2011-03-04 2011-06-24  109 d, small 1.52 h/d, nolabel 0.110 of click slots, large eps 5 = 4.6 per 100 d, counted 1 b 0.0 a 0.0
+DT 2011-07-13 2011-11-14  122 d, small 0.32 h/d, nolabel 0.197 of click slots, large eps 2 = 1.6 per 100 d, counted 2 b 0.0 a 0.0
+DT 2011-12-14 2012-01-09   26 d, small 0.37 h/d, nolabel 0.224 of click slots, large eps 1 = 3.8 per 100 d, counted 1 b 0.0 a 0.0
+DT 2012-05-27 2012-12-07  190 d, small 1.36 h/d, nolabel 0.069 of click slots, large eps 4 = 2.1 per 100 d, counted 4 b 2.4 a 1.1
+DT 2012-12-07 2013-08-18  251 d, small 0.96 h/d, nolabel 0.157 of click slots, large eps 10 = 4.0 per 100 d, counted 8 b 0.6 a 1.5
+DT 2013-11-01 2014-08-17  270 d, small 0.52 h/d, nolabel 0.175 of click slots, large eps 10 = 3.7 per 100 d, counted 6 b 1.3 a 0.5
+DT 2014-09-28 2015-07-15  268 d, small 1.38 h/d, nolabel 0.121 of click slots, large eps 6 = 2.2 per 100 d, counted 2 b 2.6 a 5.7
+DT 2015-08-02 2016-03-15  219 d, small 0.68 h/d, nolabel 0.089 of click slots, large eps 8 = 3.7 per 100 d, counted 7 b 0.6 a 0.9
+DT 2016-06-22 2016-12-08  169 d, small 1.27 h/d, nolabel 0.076 of click slots, large eps 5 = 3.0 per 100 d, counted 5 b 1.0 a 0.0
+GC 2010-07-15 2010-10-11   87 d, small 2.22 h/d, nolabel 0.047 of click slots, large eps 0 = 0.0 per 100 d, counted 0 
+GC 2010-11-08 2011-02-02   86 d, small 3.54 h/d, nolabel 0.032 of click slots, large eps 1 = 1.2 per 100 d, counted 1 b 0.1 a 0.0
+GC 2011-03-23 2011-08-08  134 d, small 4.55 h/d, nolabel 0.087 of click slots, large eps 0 = 0.0 per 100 d, counted 0 
+GC 2011-09-23 2012-02-17  145 d, small 5.23 h/d, nolabel 0.036 of click slots, large eps 2 = 1.4 per 100 d, counted 2 b 8.2 a 7.5
+GC 2012-02-28 2012-12-12  273 d, small 2.93 h/d, nolabel 0.055 of click slots, large eps 5 = 1.8 per 100 d, counted 3 b 1.0 a 2.4
+GC 2012-12-12 2013-07-18  206 d, small 3.00 h/d, nolabel 0.065 of click slots, large eps 2 = 1.0 per 100 d, counted 0 
+GC 2013-08-05 2013-09-10   33 d, small 4.51 h/d, nolabel 0.125 of click slots, large eps 0 = 0.0 per 100 d, counted 0 
+GC 2014-01-13 2014-09-29  234 d, small 2.14 h/d, nolabel 0.074 of click slots, large eps 4 = 1.7 per 100 d, counted 0 
+GC 2014-10-19 2015-05-30  211 d, small 1.94 h/d, nolabel 0.045 of click slots, large eps 0 = 0.0 per 100 d, counted 0 
+GC 2015-08-07 2016-05-23  274 d, small 1.87 h/d, nolabel 0.073 of click slots, large eps 2 = 0.7 per 100 d, counted 0 
+GC 2016-07-20 2017-05-17  297 d, small 4.50 h/d, nolabel 0.134 of click slots, large eps 54 = 18.2 per 100 d, counted 51 b 2.2 a 3.3
+MC 2010-05-16 2010-08-28   91 d, small 7.13 h/d, nolabel 0.101 of click slots, large eps 10 = 10.9 per 100 d, counted 1 b 1.0 a 15.1
+MC 2010-09-07 2010-12-04   81 d, small 11.04 h/d, nolabel 0.085 of click slots, large eps 8 = 9.9 per 100 d, counted 1 b 14.0 a 0.6
+MC 2010-12-05 2010-12-19   13 d, small 12.30 h/d, nolabel 0.042 of click slots, large eps 1 = 7.8 per 100 d, counted 0 
+MC 2010-12-20 2011-03-21   89 d, small 8.53 h/d, nolabel 0.022 of click slots, large eps 2 = 2.2 per 100 d, counted 1 b 19.1 a 21.6
+MC 2011-03-22 2011-04-09   16 d, small 8.14 h/d, nolabel 0.073 of click slots, large eps 0 = 0.0 per 100 d, counted 0 
+MC 2011-04-27 2011-08-15  106 d, small 8.31 h/d, nolabel 0.043 of click slots, large eps 4 = 3.8 per 100 d, counted 2 b 5.1 a 7.2
+MC 2011-09-21 2012-02-21  148 d, small 10.89 h/d, nolabel 0.019 of click slots, large eps 7 = 4.7 per 100 d, counted 4 b 13.6 a 10.3
+MC 2012-02-29 2012-12-11  274 d, small 7.81 h/d, nolabel 0.148 of click slots, large eps 53 = 19.4 per 100 d, counted 30 b 7.6 a 7.6
+MC 2012-12-11 2013-02-03   53 d, small 8.65 h/d, nolabel 0.067 of click slots, large eps 7 = 13.2 per 100 d, counted 6 b 13.0 a 11.0
+MC 2013-02-21 2013-08-03  155 d, small 7.84 h/d, nolabel 0.117 of click slots, large eps 24 = 15.5 per 100 d, counted 15 b 7.9 a 6.6
+MC 2014-04-23 2014-09-28  151 d, small 7.20 h/d, nolabel 0.030 of click slots, large eps 7 = 4.6 per 100 d, counted 1 b 4.5 a 9.9
+MC 2014-09-29 2015-07-15  278 d, small 6.79 h/d, nolabel 0.020 of click slots, large eps 7 = 2.5 per 100 d, counted 6 b 5.8 a 4.9
+MC 2015-08-07 2016-03-11  209 d, small 8.59 h/d, nolabel 0.030 of click slots, large eps 8 = 3.8 per 100 d, counted 4 b 9.2 a 12.7
+MC 2016-07-20 2017-05-16  292 d, small 3.47 h/d, nolabel 0.069 of click slots, large eps 6 = 2.1 per 100 d, counted 3 b 5.5 a 9.8
+rank corr nolabel share v episodes per day 0.16, n=35
+MC before / after the 2014 move of 15 km
+MC to 2013                                     n= 60 wk= 45 (any  45, differ  45) before 8.737 after 8.130 h/d ratio 0.931 [0.755, 1.139] p=0.49595
+MC from 2014                                   n= 14 wk= 14 (any  13, differ  13) before 6.599 after 8.552 h/d ratio 1.296 [0.733, 2.325] p=0.38306
+episodes whose windows hold large flags of another episode 42
+length h quantiles [ 0.08  0.42  2.25  5.48 42.5 ] one-flag 1 small flag inside or same slot 64
+largest week shares of all hours
+0.284 top 10 weeks; effective weeks by hours 60, by squared differences 33
+>=5 flags                                      n=119 wk= 95 (any  77, differ  77) before 4.780 after 4.896 h/d ratio 1.024 [0.833, 1.267] p=0.81940
+
+== maxt2.py
+looks 1593 with p<=.05: 219  p<=.01: 70
+== whole grid 1593 looks, p<=.05 in 219
+  join6h 1-3 h un >=2014 n=108 wk=59 before 3.32 after 6.77 ratio 2.04 z=3.55 p=0.0003 family p=0.0406
+  join6h 0-3 h un >=2014 n=96 wk=56 before 4.55 after 7.84 ratio 1.72 z=3.53 p=0.0001 family p=0.0440
+  join12h 1-3 h un >=2014 n=93 wk=56 before 3.32 after 6.82 ratio 2.05 z=3.45 p=0.0004 family p=0.0602
+  join12h 0-3 h un >=2014 n=81 wk=54 before 4.61 after 7.92 ratio 1.72 z=3.29 p=0.0004 family p=0.1075
+  join6h 0-3 h small >=2014 n=96 wk=33 before 1.35 after 4.15 ratio 3.07 z=3.20 p=0.0007 family p=0.1471
+  join6h 0-6 h un GC n=55 wk=25 before 3.28 after 6.29 ratio 1.92 z=3.14 p=0.0008 family p=0.1846
+== join12 only 531 looks, p<=.05 in 76
+  join12h 1-3 h un >=2014 n=93 wk=56 before 3.32 after 6.82 ratio 2.05 z=3.45 p=0.0004 family p=0.0353
+  join12h 0-3 h un >=2014 n=81 wk=54 before 4.61 after 7.92 ratio 1.72 z=3.29 p=0.0004 family p=0.0650
+  join12h 1-3 h small >=2014 n=93 wk=31 before 1.65 after 4.28 ratio 2.60 z=2.85 p=0.0031 family p=0.2875
+  join12h 1-7 h small noMC n=79 wk=22 before 0.62 after 2.50 ratio 4.03 z=2.83 p=0.0022 family p=0.3077
+  join12h 1-7 h un noMC n=79 wk=45 before 1.75 after 3.91 ratio 2.23 z=2.80 p=0.0033 family p=0.3307
+  join12h 0-3 h small >=2014 n=81 wk=33 before 1.62 after 4.21 ratio 2.59 z=2.80 p=0.0038 family p=0.3356
+== join12, small label 134 looks, p<=.05 in 20
+  join12h 1-3 h small >=2014 n=93 wk=31 before 1.65 after 4.28 ratio 2.60 z=2.85 p=0.0031 family p=0.1437
+  join12h 1-7 h small noMC n=79 wk=22 before 0.62 after 2.50 ratio 4.03 z=2.83 p=0.0022 family p=0.1543
+  join12h 0-3 h small >=2014 n=81 wk=33 before 1.62 after 4.21 ratio 2.59 z=2.80 p=0.0038 family p=0.1703
+  join12h 0-6 h small noMC n=77 wk=23 before 0.69 after 2.49 ratio 3.60 z=2.76 p=0.0032 family p=0.1890
+  join12h 1-4 h small >=2014 n=84 wk=30 before 1.58 after 4.12 ratio 2.61 z=2.65 p=0.0074 family p=0.2513
+  join12h 0-6 h small >=2014 n=70 wk=33 before 1.65 after 4.10 ratio 2.49 z=2.60 p=0.0082 family p=0.2862
+== asked: join12, small, 0-6 & 1-7, all+3 sites 8 looks, p<=.05 in 2
+  join12h 0-6 h small GC n=43 wk=18 before 0.99 after 3.70 ratio 3.73 z=2.58 p=0.0056 family p=0.0278
+  join12h 1-7 h small GC n=46 wk=17 before 0.95 after 3.64 ratio 3.84 z=2.53 p=0.0070 family p=0.0325
+  join12h 1-7 h small all n=149 wk=77 before 4.24 after 5.40 ratio 1.27 z=1.66 p=0.0946 family p=0.4020
+  join12h 0-6 h small all n=142 wk=74 before 4.20 after 5.11 ratio 1.22 z=1.37 p=0.1636 family p=0.6376
+  join12h 1-7 h small DT n=33 wk=5 before 0.16 after 0.90 ratio 5.57 z=1.30 p=0.3124 family p=0.6834
+  join12h 0-6 h small DT n=34 wk=5 before 0.31 after 0.97 ratio 3.09 z=1.00 p=0.3726 family p=0.8100
+looks beyond own 5% line: 227, chance gives median 63, 95% below 202, p=0.031
+of the looks beyond the line for small/un: more after 129 less after 1
+
+== robust.py
+  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+  arrmean = um.true_divide(arrmean, div, out=arrmean,
+  ret = ret.dtype.type(ret / rcount)
+  q=res[:,1]>=150; print(' with >=150 episodes',q.sum(),'sd log %.3f'%lr[q].std(),'cover',((res[q,5]<=1)&(res[q,6]>=1)).mean())
+  ret = ret.dtype.type(ret / rcount)
+obs 1.0627543363139995
+turning-test interval, all: 0.903 1.281
+   DT 0.386 4.515
+   GC 0.912 2.528
+   MC 0.817 1.206
+jackknife se log ratio 0.090 -> 0.889 1.270
+blocks of 2 weeks                              n=168 wk=100 (any  81, differ  81) before 4.665 after 4.958 h/d ratio 1.063 [0.905, 1.257] p=0.46283
+blocks of 4 weeks                              n=168 wk= 76 (any  60, differ  60) before 4.665 after 4.958 h/d ratio 1.063 [0.916, 1.248] p=0.42900
+blocks of 8 weeks                              n=168 wk= 57 (any  43, differ  43) before 4.665 after 4.958 h/d ratio 1.063 [0.915, 1.250] p=0.43964
+blocks = site-year                             n=168 wk= 18 (any  16, differ  16) before 4.665 after 4.958 h/d ratio 1.063 [0.932, 1.331] p=0.42455
+moved by >=30 days, >=100 episodes left: 78 ways; episodes median 107.0 weeks that differ median 61.0 h/d 5.233088541617423
+ ratio 2.5/50/97.5 %: [0.775 0.999 1.188] ; sd log 0.107; interval covers 1 in 0.962; p<=.05 in 0.038; mean half-width log 0.199
+ with >=150 episodes 0 sd log nan cover nan
+real corr before/after by week 0.62
+   DT corr 0.27
+   GC corr 0.44
+   MC corr 0.51
+
+== more.py
+ANY small flag right beside the episode (all episodes with recording there; and the 168)
+15min all ep n 251 before 53 after 62 only before 28 only after 37 p 0.2982 weeks 53 (+30 -23) | {'DT': (1, 2, 49, np.float64(1.0)), 'GC': (7, 12, 70, np.float64(0.3347)), 'MC': (45, 48, 132, np.float64(0.7532))}
+15min 168 n 162 before 33 after 40 only before 17 only after 24 p 0.3254 weeks 34 (+20 -14) | {'DT': (1, 1, 35, np.float64(1.0)), 'GC': (5, 12, 57, np.float64(0.1199)), 'MC': (27, 27, 70, np.float64(1.0))}
+30min all ep n 241 before 62 after 76 only before 28 only after 42 p 0.1042 weeks 61 (+37 -24) | {'DT': (1, 2, 48, np.float64(1.0)), 'GC': (9, 12, 67, np.float64(0.6589)), 'MC': (52, 62, 126, np.float64(0.1658))}
+30min 168 n 158 before 38 after 51 only before 16 only after 29 p 0.0657 weeks 40 (+26 -14) | {'DT': (1, 1, 35, np.float64(1.0)), 'GC': (6, 12, 55, np.float64(0.2139)), 'MC': (31, 38, 68, np.float64(0.2264))}
+1h all ep n 217 before 60 after 82 only before 24 only after 46 p 0.0095 weeks 56 (+38 -18) | {'DT': (1, 2, 45, np.float64(1.0)), 'GC': (10, 14, 61, np.float64(0.5104)), 'MC': (49, 66, 111, np.float64(0.0141))}
+1h 168 n 146 before 39 after 53 only before 16 only after 30 p 0.0426 weeks 36 (+24 -12) | {'DT': (1, 1, 34, np.float64(1.0)), 'GC': (7, 14, 51, np.float64(0.1491)), 'MC': (31, 38, 61, np.float64(0.2091))}
+3h all ep n 168 before 58 after 80 only before 19 only after 41 p 0.0057 weeks 48 (+34 -14) | {'DT': (2, 4, 39, np.float64(0.6321)), 'GC': (8, 19, 49, np.float64(0.042)), 'MC': (48, 57, 80, np.float64(0.1472))}
+3h 168 n 127 before 42 after 59 only before 14 only after 31 p 0.0134 weeks 34 (+24 -10) | {'DT': (1, 3, 31, np.float64(0.6321)), 'GC': (7, 19, 46, np.float64(0.0206)), 'MC': (34, 37, 50, np.float64(0.6051))}
+6h all ep n 142 before 56 after 76 only before 13 only after 33 p 0.0061 weeks 38 (+27 -11) | {'DT': (2, 4, 34, np.float64(0.6361)), 'GC': (7, 22, 43, np.float64(0.0042)), 'MC': (47, 50, 65, np.float64(0.6498))}
+6h 168 n 119 before 46 after 63 only before 10 only after 27 p 0.0134 weeks 31 (+22 -9) | {'DT': (2, 4, 29, np.float64(0.6361)), 'GC': (7, 22, 43, np.float64(0.0042)), 'MC': (37, 37, 47, np.float64(1.0))}
+removal: 0-6 h, 1-7 h, 0-3 h; own coverage
+0-6 GC                                         n= 43 wk= 24 (any  18, differ  18) before 0.992 after 3.698 h/d ratio 3.727 [1.615, 14.084] p=0.00584
+     minus top 1 week                          n= 40 wk= 23 (any  17, differ  17) before 0.875 after 3.158 h/d ratio 3.610 [1.482, 18.823] p=0.01126
+     minus top 3 weeks                         n= 36 wk= 21 (any  15, differ  15) before 0.972 after 2.565 h/d ratio 2.638 [1.100, 12.411] p=0.04530
+0-6 >=2014                                     n= 70 wk= 50 (any  33, differ  33) before 1.648 after 4.101 h/d ratio 2.489 [1.337, 5.180] p=0.00788
+     minus top 1 week                          n= 67 wk= 49 (any  32, differ  32) before 1.607 after 3.797 h/d ratio 2.363 [1.262, 5.581] p=0.01456
+     minus top 3 weeks                         n= 65 wk= 47 (any  30, differ  30) before 1.579 after 3.221 h/d ratio 2.039 [1.011, 4.732] p=0.04839
+0-6 >=2014 no GC2016                           n= 40 wk= 37 (any  23, differ  23) before 2.467 after 4.693 h/d ratio 1.902 [0.866, 4.715] p=0.12139
+     minus top 1 week                          n= 39 wk= 36 (any  22, differ  22) before 2.530 after 4.275 h/d ratio 1.690 [0.768, 4.359] p=0.20333
+     minus top 3 weeks                         n= 37 wk= 34 (any  20, differ  20) before 2.532 after 3.353 h/d ratio 1.324 [0.546, 3.491] p=0.51967
+0-6 GC w/o 2016                                n= 13 wk= 11 (any   8, differ   8) before 2.000 after 4.590 h/d ratio 2.295 [0.587, nan] p=0.28860
+     minus top 1 week                          n= 11 wk= 10 (any   7, differ   7) before 2.364 after 3.788 h/d ratio 1.603 [0.371, nan] p=0.54620
+     minus top 3 weeks                         n=  8 wk=  8 (any   5, differ   5) before 3.250 after 1.792 h/d ratio 0.551 [0.127, 11.750] p=0.43607
+0-6 all                                        n=142 wk=114 (any  74, differ  74) before 4.200 after 5.107 h/d ratio 1.216 [0.934, 1.641] p=0.17308
+     minus top 1 week                          n=139 wk=113 (any  73, differ  73) before 4.235 after 4.982 h/d ratio 1.176 [0.897, 1.596] p=0.25394
+     minus top 3 weeks                         n=136 wk=111 (any  71, differ  71) before 3.892 after 4.999 h/d ratio 1.284 [0.984, 1.736] p=0.07509
+0-6 GC, blocks of 4 weeks                      n= 43 wk= 14 (any  12, differ  12) before 0.992 after 3.698 h/d ratio 3.727 [1.689, 10.157] p=0.00906
+1-7 GC                                         n= 46 wk= 25 (any  17, differ  17) before 0.949 after 3.645 h/d ratio 3.840 [1.619, 15.384] p=0.00689
+     minus top 1 week                          n= 43 wk= 24 (any  16, differ  16) before 0.930 after 3.186 h/d ratio 3.425 [1.396, 23.484] p=0.01359
+     minus top 3 weeks                         n= 39 wk= 22 (any  14, differ  14) before 1.026 after 2.504 h/d ratio 2.442 [1.055, 12.338] p=0.05397
+1-7 >=2014                                     n= 74 wk= 51 (any  32, differ  32) before 1.667 after 3.920 h/d ratio 2.352 [1.310, 4.799] p=0.01095
+     minus top 1 week                          n= 71 wk= 50 (any  31, differ  31) before 1.685 after 3.654 h/d ratio 2.168 [1.151, 4.675] p=0.02042
+     minus top 3 weeks                         n= 68 wk= 48 (any  29, differ  29) before 1.760 after 3.182 h/d ratio 1.808 [0.978, 3.752] p=0.06872
+1-7 >=2014 no GC2016                           n= 42 wk= 38 (any  23, differ  23) before 2.556 after 4.462 h/d ratio 1.746 [0.801, 4.386] p=0.16007
+     minus top 1 week                          n= 41 wk= 37 (any  22, differ  22) before 2.618 after 4.018 h/d ratio 1.535 [0.736, 3.763] p=0.27567
+     minus top 3 weeks                         n= 37 wk= 35 (any  20, differ  20) before 2.901 after 3.389 h/d ratio 1.168 [0.521, 2.758] p=0.68652
+1-7 GC w/o 2016                                n= 14 wk= 12 (any   8, differ   8) before 1.976 after 4.643 h/d ratio 2.349 [0.600, nan] p=0.31822
+     minus top 1 week                          n= 12 wk= 11 (any   7, differ   7) before 2.306 after 3.722 h/d ratio 1.614 [0.400, nan] p=0.62189
+     minus top 3 weeks                         n=  9 wk=  9 (any   5, differ   5) before 1.037 after 2.111 h/d ratio 2.036 [0.160, nan] p=0.62519
+1-7 all                                        n=149 wk=115 (any  77, differ  77) before 4.244 after 5.400 h/d ratio 1.272 [0.967, 1.725] p=0.09584
+     minus top 1 week                          n=147 wk=114 (any  76, differ  76) before 4.027 after 5.412 h/d ratio 1.344 [1.017, 1.803] p=0.03908
+     minus top 3 weeks                         n=142 wk=112 (any  74, differ  74) before 4.105 after 5.150 h/d ratio 1.254 [0.967, 1.693] p=0.10456
+1-7 GC, blocks of 4 weeks                      n= 46 wk= 15 (any  13, differ  13) before 0.949 after 3.645 h/d ratio 3.840 [1.609, 13.322] p=0.01340
+0-3 GC                                         n= 49 wk= 27 (any  18, differ  18) before 1.442 after 3.306 h/d ratio 2.292 [0.976, 6.876] p=0.08067
+     minus top 1 week                          n= 48 wk= 26 (any  17, differ  17) before 1.472 after 2.903 h/d ratio 1.972 [0.794, 5.711] p=0.14906
+     minus top 3 weeks                         n= 42 wk= 24 (any  15, differ  15) before 1.190 after 2.810 h/d ratio 2.360 [1.071, 6.821] p=0.05967
+0-3 >=2014                                     n= 81 wk= 55 (any  33, differ  33) before 1.621 after 4.206 h/d ratio 2.594 [1.388, 5.305] p=0.00468
+     minus top 1 week                          n= 80 wk= 54 (any  32, differ  32) before 1.642 after 3.975 h/d ratio 2.421 [1.311, 4.961] p=0.00730
+     minus top 3 weeks                         n= 74 wk= 52 (any  30, differ  30) before 1.486 after 4.009 h/d ratio 2.697 [1.459, 5.526] p=0.00303
+0-3 >=2014 no GC2016                           n= 46 wk= 40 (any  23, differ  23) before 2.261 after 5.043 h/d ratio 2.231 [1.011, 5.500] p=0.05420
+     minus top 1 week                          n= 45 wk= 39 (any  22, differ  22) before 2.311 after 4.652 h/d ratio 2.013 [0.917, 5.257] p=0.09540
+     minus top 3 weeks                         n= 43 wk= 37 (any  20, differ  20) before 1.922 after 4.388 h/d ratio 2.282 [1.034, 6.116] p=0.05445
+0-3 GC w/o 2016                                n= 14 wk= 12 (any   8, differ   8) before 3.095 after 3.810 h/d ratio 1.231 [0.169, 15.513] p=0.82864
+     minus top 1 week                          n= 13 wk= 11 (any   7, differ   7) before 3.333 after 2.359 h/d ratio 0.708 [0.000, 6.212] p=0.72032
+     minus top 3 weeks                         n= 10 wk=  9 (any   5, differ   5) before 2.267 after 1.600 h/d ratio 0.706 [0.000, nan] p=0.81255
+0-3 all                                        n=168 wk=128 (any  80, differ  79) before 4.008 after 5.355 h/d ratio 1.336 [1.020, 1.798] p=0.04409
+     minus top 1 week                          n=166 wk=127 (any  79, differ  78) before 3.988 after 5.187 h/d ratio 1.301 [0.974, 1.728] p=0.06763
+     minus top 3 weeks                         n=164 wk=125 (any  77, differ  76) before 4.037 after 4.982 h/d ratio 1.234 [0.942, 1.643] p=0.13851
+0-3 GC, blocks of 4 weeks                      n= 49 wk= 14 (any  12, differ  12) before 1.442 after 3.306 h/d ratio 2.292 [0.919, 5.191] p=0.09834
+what falls are seen: moved episodes (>=30 d), whole visits cut
+ on the real 168 episodes, taken as a world without effect (ratio 1.063):
+  cut 11%: mean ratio 0.95, sd log 0.034, p<=.05 in 0%
+  cut 20%: mean ratio 0.85, sd log 0.048, p<=.05 in 18%
+  cut 30%: mean ratio 0.74, sd log 0.064, p<=.05 in 92%
+  cut 50%: mean ratio 0.53, sd log 0.092, p<=.05 in 100%
+sites weighted equally
+ geometric mean of 3 ratios 1.129 [0.821 1.677]
+ GC/MC ratio of ratios 1.47 [0.92 2.43]
+
+== faults.py
+by site-year: rec days, h/d clicks, small, mid, large, no label share of click slots, S&L slots, median clicks in click slots, share 1-click, large episodes
+DT 2010    78 d clk 0.41 S 0.07 M 0.14 L 0.028 | nolab 0.44 of clicks, S&L 0 S&M 0 M&L 0, med clicks 5, one-click 0.181, 2+clicks nolab median clicks 2, L median clicks 40, S med 4, ep 2
+DT 2011   249 d clk 1.18 S 0.84 M 0.16 L 0.028 | nolab 0.13 of clicks, S&L 0 S&M 1 M&L 0, med clicks 9, one-click 0.113, 2+clicks nolab median clicks 3, L median clicks 24, S med 11, ep 8
+DT 2012   222 d clk 1.39 S 1.23 M 0.05 L 0.015 | nolab 0.07 of clicks, S&L 0 S&M 0 M&L 0, med clicks 13, one-click 0.121, 2+clicks nolab median clicks 3, L median clicks 26, S med 16, ep 4
+DT 2013   286 d clk 1.39 S 0.95 M 0.23 L 0.023 | nolab 0.14 of clicks, S&L 1 S&M 0 M&L 0, med clicks 10, one-click 0.140, 2+clicks nolab median clicks 3, L median clicks 29, S med 15, ep 11
+DT 2014   295 d clk 0.68 S 0.33 M 0.14 L 0.045 | nolab 0.23 of clicks, S&L 0 S&M 0 M&L 0, med clicks 10, one-click 0.141, 2+clicks nolab median clicks 2, L median clicks 29, S med 15, ep 10
+DT 2015   333 d clk 1.80 S 1.38 M 0.19 L 0.036 | nolab 0.10 of clicks, S&L 0 S&M 3 M&L 0, med clicks 15, one-click 0.090, 2+clicks nolab median clicks 3, L median clicks 23, S med 21, ep 9
+DT 2016   239 d clk 1.51 S 1.14 M 0.19 L 0.062 | nolab 0.08 of clicks, S&L 0 S&M 6 M&L 0, med clicks 18, one-click 0.077, 2+clicks nolab median clicks 4, L median clicks 56, S med 22, ep 9
+GC 2010   140 d clk 3.43 S 3.18 M 0.13 L 0.000 | nolab 0.04 of clicks, S&L 0 S&M 6 M&L 0, med clicks 27, one-click 0.077, 2+clicks nolab median clicks 3, L median clicks 0, S med 31, ep 0
+GC 2011   264 d clk 5.30 S 4.64 M 0.28 L 0.023 | nolab 0.07 of clicks, S&L 0 S&M 10 M&L 0, med clicks 25, one-click 0.074, 2+clicks nolab median clicks 3, L median clicks 41, S med 29, ep 3
+GC 2012   339 d clk 3.40 S 2.94 M 0.27 L 0.042 | nolab 0.04 of clicks, S&L 0 S&M 0 M&L 0, med clicks 17, one-click 0.085, 2+clicks nolab median clicks 3, L median clicks 30, S med 19, ep 5
+GC 2013   220 d clk 3.90 S 3.39 M 0.19 L 0.005 | nolab 0.08 of clicks, S&L 5 S&M 3 M&L 0, med clicks 18, one-click 0.082, 2+clicks nolab median clicks 3, L median clicks 62, S med 21, ep 2
+GC 2014   300 d clk 2.52 S 1.95 M 0.23 L 0.164 | nolab 0.07 of clicks, S&L 1 S&M 5 M&L 0, med clicks 17, one-click 0.097, 2+clicks nolab median clicks 3, L median clicks 80, S med 19, ep 4
+GC 2015   283 d clk 2.73 S 2.33 M 0.23 L 0.012 | nolab 0.06 of clicks, S&L 0 S&M 7 M&L 0, med clicks 22, one-click 0.069, 2+clicks nolab median clicks 3, L median clicks 16, S med 26, ep 2
+GC 2016   297 d clk 4.16 S 3.20 M 0.23 L 0.136 | nolab 0.15 of clicks, S&L 12 S&M 4 M&L 2, med clicks 25, one-click 0.059, 2+clicks nolab median clicks 4, L median clicks 13, S med 39, ep 44
+GC 2017   134 d clk 4.89 S 4.09 M 0.30 L 0.071 | nolab 0.09 of clicks, S&L 1 S&M 3 M&L 0, med clicks 26, one-click 0.065, 2+clicks nolab median clicks 3, L median clicks 15, S med 33, ep 10
+MC 2010   197 d clk 10.08 S 8.84 M 0.34 L 0.090 | nolab 0.08 of clicks, S&L 6 S&M 79 M&L 2, med clicks 36, one-click 0.055, 2+clicks nolab median clicks 4, L median clicks 33, S med 43, ep 19
+MC 2011   297 d clk 10.01 S 9.54 M 0.16 L 0.015 | nolab 0.03 of clicks, S&L 2 S&M 20 M&L 0, med clicks 37, one-click 0.055, 2+clicks nolab median clicks 4, L median clicks 29, S med 39, ep 10
+MC 2012   344 d clk 9.59 S 7.97 M 0.34 L 0.136 | nolab 0.12 of clicks, S&L 37 S&M 48 M&L 20, med clicks 26, one-click 0.065, 2+clicks nolab median clicks 4, L median clicks 28, S med 34, ep 56
+MC 2013   188 d clk 9.70 S 8.21 M 0.32 L 0.145 | nolab 0.11 of clicks, S&L 17 S&M 57 M&L 4, med clicks 33, one-click 0.055, 2+clicks nolab median clicks 5, L median clicks 38, S med 40, ep 31
+MC 2014   240 d clk 7.35 S 7.06 M 0.04 L 0.017 | nolab 0.03 of clicks, S&L 1 S&M 0 M&L 0, med clicks 40, one-click 0.045, 2+clicks nolab median clicks 4, L median clicks 10, S med 43, ep 11
+MC 2015   330 d clk 8.11 S 7.72 M 0.19 L 0.007 | nolab 0.02 of clicks, S&L 1 S&M 22 M&L 0, med clicks 43, one-click 0.041, 2+clicks nolab median clicks 4, L median clicks 10, S med 47, ep 9
+MC 2016   228 d clk 6.22 S 5.24 M 0.62 L 0.032 | nolab 0.05 of clicks, S&L 4 S&M 19 M&L 1, med clicks 40, one-click 0.052, 2+clicks nolab median clicks 4, L median clicks 48, S med 47, ep 7
+MC 2017   131 d clk 2.73 S 2.44 M 0.16 L 0.011 | nolab 0.04 of clicks, S&L 0 S&M 5 M&L 0, med clicks 21, one-click 0.066, 2+clicks nolab median clicks 3, L median clicks 35, S med 24, ep 1
+repeated stretches of counts
+DT 0 []
+GC 0 []
+MC 0 []
+between sites 0
+data blocks (gap>1 day)
+DT 2010-08-09 00:35 2010-10-26 10:05 22449 missing inside 0.006
+DT 2011-03-04 00:35 2011-06-24 08:25 31496 missing inside 0.026
+DT 2011-07-13 00:35 2011-11-14 10:05 35285 missing inside 0.015
+DT 2011-12-14 00:35 2012-01-09 08:05 7536 missing inside 0.006
+DT 2012-05-27 05:55 2013-08-18 03:05 127327 missing inside 0.013
+DT 2013-11-01 06:00 2014-08-17 15:15 79026 missing inside 0.052
+DT 2014-09-28 23:35 2015-07-15 08:15 78654 missing inside 0.056
+DT 2015-08-02 17:35 2016-03-15 19:15 63534 missing inside 0.024
+DT 2016-06-22 00:00 2016-12-08 12:35 48667 missing inside 0.003
+GC 2010-07-15 00:35 2010-10-11 20:05 25208 missing inside 0.015
+GC 2010-11-08 02:35 2011-02-02 17:05 24716 missing inside 0.009
+GC 2011-03-23 00:35 2011-08-08 13:55 38811 missing inside 0.027
+GC 2011-09-23 08:40 2012-02-17 05:25 41866 missing inside 0.010
+GC 2012-02-28 00:35 2013-07-18 12:30 139787 missing inside 0.042
+GC 2013-08-05 14:30 2013-09-10 18:35 9653 missing inside 0.073
+GC 2014-01-13 18:35 2014-09-29 22:20 69006 missing inside 0.075
+GC 2014-10-19 10:00 2015-05-30 04:25 61520 missing inside 0.041
+GC 2015-08-07 18:35 2016-05-23 03:15 79883 missing inside 0.041
+GC 2016-07-20 08:05 2017-05-17 01:35 85786 missing inside 0.010
+MC 2010-05-16 00:35 2010-08-28 19:10 27187 missing inside 0.099
+MC 2010-09-07 00:35 2011-04-09 07:40 58168 missing inside 0.058
+MC 2011-04-27 10:35 2011-08-15 08:30 30651 missing inside 0.032
+MC 2011-09-21 21:40 2012-02-21 14:30 42917 missing inside 0.024
+MC 2012-02-29 00:30 2013-02-03 17:55 94833 missing inside 0.034
+MC 2013-02-21 22:05 2013-08-03 16:15 45215 missing inside 0.035
+MC 2014-04-23 00:30 2015-07-15 14:10 124898 missing inside 0.033
+MC 2015-08-07 00:35 2016-03-11 00:00 60572 missing inside 0.031
+MC 2016-07-20 00:00 2017-05-16 01:50 84612 missing inside 0.021
+first 10 slots where data start earlier than the table
+GC [('09-23 08:40', [0.0, 162.3952, -1.0, -1.0, -1.0]), ('09-23 08:45', [1.0, 145.8784, 1.0, 0.0, 0.0]), ('09-23 08:50', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 08:55', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:00', [0.0, 293.3586, -1.0, -1.0, -1.0]), ('09-23 09:05', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:10', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:15', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:20', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:25', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:30', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:35', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:40', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-23 09:45', [0.0, 300.0, -1.0, -1.0, -1.0])]
+   first real 300s slot run 2011-09-23 09:05
+MC [('09-21 21:40', [1.0, nan, 0.0, 0.0, 0.0]), ('09-21 22:05', [1.0, nan, 0.0, 0.0, 0.0]), ('09-21 22:15', [0.0, 270.6755, -1.0, -1.0, -1.0]), ('09-21 22:20', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 22:25', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 22:30', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 22:35', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 22:40', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 22:45', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 22:50', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 22:55', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 23:00', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 23:05', [0.0, 300.0, -1.0, -1.0, -1.0]), ('09-21 23:10', [0.0, 300.0, -1.0, -1.0, -1.0])]
+   first real 300s slot run 2011-09-21 22:20
+DT [('05-27 05:55', [0.0, 170.3505, -1.0, -1.0, -1.0]), ('05-27 06:00', [0.0, nan, -1.0, -1.0, -1.0]), ('05-27 06:05', [0.0, nan, -1.0, -1.0, -1.0]), ('05-27 06:10', [0.0, nan, -1.0, -1.0, -1.0]), ('05-27 06:25', [0.0, nan, -1.0, -1.0, -1.0]), ('05-27 06:30', [0.0, 0.37194, -1.0, -1.0, -1.0]), ('05-27 06:35', [0.0, 300.0, -1.0, -1.0, -1.0]), ('05-27 06:40', [0.0, 300.0, -1.0, -1.0, -1.0]), ('05-27 06:45', [0.0, 300.0, -1.0, -1.0, -1.0]), ('05-27 06:50', [0.0, 300.0, -1.0, -1.0, -1.0]), ('05-27 06:55', [0.0, 300.0, -1.0, -1.0, -1.0]), ('05-27 07:00', [0.0, 300.0, -1.0, -1.0, -1.0]), ('05-27 07:05', [0.0, 300.0, -1.0, -1.0, -1.0]), ('05-27 07:10', [0.0, 300.0, -1.0, -1.0, -1.0])]
+   first real 300s slot run 2012-05-27 06:35
+GC [('07-20 08:05', [0.0, 4.999, -1.0, -1.0, -1.0]), ('07-20 08:30', [0.0, 89.999, -1.0, -1.0, -1.0]), ('07-20 08:35', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 08:40', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 08:45', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 08:50', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 08:55', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 09:00', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 09:05', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 09:10', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 09:15', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 09:20', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 09:25', [0.0, 300.0, -1.0, -1.0, -1.0]), ('07-20 09:30', [0.0, 300.0, -1.0, -1.0, -1.0])]
+   first real 300s slot run 2016-07-20 08:35
+large flags in odd places: distance to edge of data block <25h
+gap pattern: time between gaps (h), DT/GC/MC 2012
+DT median h between gaps 2.0833333333333335 pct [ 0.3  0.6  6.8 24.3] n 3872
+GC median h between gaps 3.1666666666666665 pct [ 0.2  0.7  8.5 17.5] n 6572
+MC median h between gaps 3.75 pct [ 0.2  0.8 10.8 23.4] n 5437
+
+== hours.py, labels and midnight
+A. change of flag between neighbours that both carry a label; all sites
+small midnight 48/806 = 0.060; other 287: 830/248682 = 0.0033; max of others 0.0135 top [('00:00', 48, 806, np.float64(0.06)), ('00:05', 11, 813, np.float64(0.014)), ('23:55', 8, 847, np.float64(0.009)), ('12:55', 7, 778, np.float64(0.009)), ('10:25', 7, 813, np.float64(0.009)), ('00:10', 7, 816, np.float64(0.009))]
+mid midnight 48/806 = 0.060; other 287: 691/248682 = 0.0028; max of others 0.0088 top [('00:00', 48, 806, np.float64(0.06)), ('05:25', 8, 914, np.float64(0.009)), ('11:15', 6, 700, np.float64(0.009)), ('12:40', 6, 766, np.float64(0.008)), ('03:50', 7, 894, np.float64(0.008)), ('12:55', 6, 778, np.float64(0.008))]
+large midnight 14/806 = 0.017; other 287: 376/248682 = 0.0015; max of others 0.0111 top [('00:00', 14, 806, np.float64(0.017)), ('00:05', 9, 813, np.float64(0.011)), ('00:15', 5, 806, np.float64(0.006)), ('11:30', 4, 699, np.float64(0.006)), ('06:00', 5, 891, np.float64(0.006)), ('06:50', 5, 918, np.float64(0.005))]
+   any change by hour of boundary (midnight boundary taken out):
+   [8.1 4.7 3.3 4.  3.6 6.8 7.8 5.4 5.5 4.2 6.2 7.  6.4 5.8 3.  4.3 3.8 4.5
+ 4.6 4.9 4.4 4.2 1.7 3.2] per 1000; total changes 1258.0 at midnight 56.0 expected there 3.9
+B. by site, any label change
+DT midnight 12/52 = 0.231 others 28/18949 = 0.0015
+    2010-08-09 midnight   0/  0 others    0/  160 = 0.0000 | episodes 2 start 00:00 0 end 24:00 0
+    2011-03-04 midnight   1/  6 others    0/ 1969 = 0.0000 | episodes 5 start 00:00 0 end 24:00 1
+    2011-07-13 midnight   0/  1 others    8/  423 = 0.0189 | episodes 2 start 00:00 0 end 24:00 0
+    2011-12-14 midnight   0/  0 others    0/   82 = 0.0000 | episodes 1 start 00:00 0 end 24:00 0
+    2012-05-27 midnight   1/  9 others    0/ 2650 = 0.0000 | episodes 4 start 00:00 0 end 24:00 0
+    2012-12-07 midnight   2/  5 others    2/ 2711 = 0.0007 | episodes 10 start 00:00 1 end 24:00 0
+    2013-11-01 midnight   2/  6 others    0/ 2122 = 0.0000 | episodes 10 start 00:00 0 end 24:00 0
+    2014-09-28 midnight   2/  9 others    8/ 4275 = 0.0019 | episodes 6 start 00:00 0 end 24:00 1
+    2015-08-02 midnight   0/  6 others    1/ 1928 = 0.0005 | episodes 8 start 00:00 0 end 24:00 0
+    2016-06-22 midnight   4/ 10 others    9/ 2629 = 0.0034 | episodes 5 start 00:00 3 end 24:00 0
+GC midnight 15/218 = 0.069 others 163/68927 = 0.0024
+    2010-07-15 midnight   1/  8 others    2/ 1973 = 0.0010 | episodes 0 start 00:00 0 end 24:00 0
+    2010-11-08 midnight   0/  8 others    9/ 3392 = 0.0027 | episodes 1 start 00:00 0 end 24:00 0
+    2011-03-23 midnight   1/ 25 others   18/ 6619 = 0.0027 | episodes 0 start 00:00 0 end 24:00 0
+    2011-09-23 midnight   1/ 18 others   17/ 8414 = 0.0020 | episodes 2 start 00:00 1 end 24:00 0
+    2012-02-28 midnight   1/ 24 others    2/ 8640 = 0.0002 | episodes 5 start 00:00 0 end 24:00 0
+    2012-12-12 midnight   2/ 26 others   18/ 6884 = 0.0026 | episodes 2 start 00:00 0 end 24:00 0
+    2013-08-05 midnight   0/  2 others    0/ 1619 = 0.0000 | episodes 0 start 00:00 0 end 24:00 0
+    2014-01-13 midnight   1/ 24 others   16/ 6034 = 0.0027 | episodes 4 start 00:00 0 end 24:00 0
+    2014-10-19 midnight   0/ 16 others    0/ 4570 = 0.0000 | episodes 0 start 00:00 0 end 24:00 0
+    2015-08-07 midnight   1/ 20 others   17/ 6193 = 0.0027 | episodes 2 start 00:00 0 end 24:00 0
+    2016-07-20 midnight   7/ 47 others   64/14589 = 0.0044 | episodes 54 start 00:00 1 end 24:00 2
+MC midnight 29/536 = 0.054 others 1011/160806 = 0.0063
+    2010-05-16 midnight   1/ 18 others   46/ 6876 = 0.0067 | episodes 10 start 00:00 1 end 24:00 0
+    2010-09-07 midnight   3/ 29 others  104/10064 = 0.0103 | episodes 8 start 00:00 1 end 24:00 0
+    2010-12-05 midnight   0/  5 others    5/ 1751 = 0.0029 | episodes 1 start 00:00 0 end 24:00 0
+    2010-12-20 midnight   0/ 18 others   17/ 8283 = 0.0021 | episodes 2 start 00:00 0 end 24:00 0
+    2011-03-22 midnight   1/  7 others   12/ 1447 = 0.0083 | episodes 0 start 00:00 0 end 24:00 0
+    2011-04-27 midnight   3/ 30 others   23/ 9241 = 0.0025 | episodes 4 start 00:00 0 end 24:00 0
+    2011-09-21 midnight   3/ 62 others   44/17713 = 0.0025 | episodes 7 start 00:00 1 end 24:00 0
+    2012-02-29 midnight   7/ 73 others  369/23107 = 0.0160 | episodes 53 start 00:00 2 end 24:00 1
+    2012-12-11 midnight   1/ 16 others   40/ 5094 = 0.0079 | episodes 7 start 00:00 0 end 24:00 0
+    2013-02-21 midnight   4/ 37 others  173/13234 = 0.0131 | episodes 24 start 00:00 2 end 24:00 0
+    2014-04-23 midnight   0/ 38 others    4/11587 = 0.0003 | episodes 7 start 00:00 0 end 24:00 0
+    2014-09-29 midnight   0/ 84 others    2/20213 = 0.0001 | episodes 7 start 00:00 0 end 24:00 0
+    2015-08-07 midnight   4/ 74 others   82/20131 = 0.0041 | episodes 8 start 00:00 0 end 24:00 1
+    2016-07-20 midnight   2/ 45 others   90/12065 = 0.0075 | episodes 6 start 00:00 0 end 24:00 0
+C. clicks at each boundary: both slots recorded
+  click slot on/off change         00:00 0.0475; 23:30-00:30 neighbours 0.0498; others mean 0.0513 sd 0.0029 min 0.0430 max 0.0587; rank of midnight from top 257/288 top [('07:55', np.float64(0.059)), ('05:25', np.float64(0.058)), ('03:25', np.float64(0.058))]
+  abs log2 count ratio (both>0)    00:00 1.1347; 23:30-00:30 neighbours 1.0985; others mean 1.0918 sd 0.0496 min 0.9474 max 1.2328; rank of midnight from top 59/288 top [('12:10', np.float64(1.233)), ('09:15', np.float64(1.212)), ('10:35', np.float64(1.202))]
+  click slot share (slot after)    00:00 0.1777; 23:30-00:30 neighbours 0.1803; others mean 0.1915 sd 0.0118 min 0.1581 max 0.2079; rank of midnight from top 250/288 top [('05:20', np.float64(0.208)), ('16:20', np.float64(0.207)), ('19:40', np.float64(0.207))]
+  count in slot after              00:00 18.4583; 23:30-00:30 neighbours 18.8006; others mean 21.2190 sd 2.2653 min 14.7158 max 24.7155; rank of midnight from top 253/288 top [('15:45', np.float64(24.716)), ('15:50', np.float64(24.681)), ('20:15', np.float64(24.613))]
+  recorded slot after              00:00 0.9546; 23:30-00:30 neighbours 0.9570; others mean 0.9584 sd 0.0030 min 0.9500 max 0.9669; rank of midnight from top 248/288 top [('16:40', np.float64(0.967)), ('16:45', np.float64(0.966)), ('17:20', np.float64(0.965))]
+D. large episodes over the day
+all 267 first flag by hour [39, 14, 8, 16, 16, 22, 14, 9, 11, 13, 7, 10, 9, 1, 7, 5, 5, 5, 6, 13, 8, 6, 11, 12] slot 00:00 exactly: 13
+    last flag by hour [17, 13, 4, 14, 13, 12, 15, 15, 11, 13, 13, 13, 16, 7, 7, 9, 9, 8, 10, 7, 7, 7, 7, 20] slot 23:55 exactly: 6 both 0 either 19
+      DT n 53 start 00:00 4 end 23:55 2 either 6
+      GC n 70 start 00:00 2 end 23:55 2 either 4
+      MC n 144 start 00:00 7 end 23:55 2 either 9
+    commonest first [('00:00', 13), ('00:05', 8), ('00:10', 5)]
+    commonest last [('23:55', 6), ('06:30', 4), ('17:45', 4)]
+168 first flag by hour [25, 7, 6, 13, 8, 17, 7, 6, 7, 10, 7, 6, 4, 1, 2, 2, 4, 3, 2, 6, 6, 2, 10, 7] slot 00:00 exactly: 8
+    last flag by hour [10, 5, 2, 12, 10, 10, 7, 11, 3, 10, 8, 13, 11, 4, 5, 3, 6, 7, 5, 3, 3, 4, 5, 11] slot 23:55 exactly: 4 both 0 either 12
+      DT n 37 start 00:00 3 end 23:55 0 either 3
+      GC n 57 start 00:00 2 end 23:55 2 either 4
+      MC n 74 start 00:00 3 end 23:55 2 either 5
+    commonest first [('00:00', 8), ('00:05', 4), ('00:10', 4)]
+    commonest last [('23:55', 4), ('17:45', 4), ('00:10', 3)]
+GC10 54 1 2
+E. what the slots next to midnight carry: 00:00 start -> slots before; 23:55 end -> slots after (first 12 slots)
+   before 00:00 starts all n 13 {' ': 0.064, '.': 0.173, 'M': 0.301, 'S': 0.353, 'u': 0.109}
+   before 00:00 starts GC n 2 {'.': 0.333, 'S': 0.458, 'u': 0.208}
+   after 23:55 ends all n 6 {' ': 0.139, '.': 0.431, 'M': 0.042, 'S': 0.333, 'u': 0.056}
+   after 23:55 ends GC n 2 {'.': 0.5, 'S': 0.375, 'u': 0.125}
+   before other starts all n 254 {' ': 0.031, '.': 0.521, 'M': 0.036, 'S': 0.157, 'u': 0.255}
+   before other starts GC n 68 {' ': 0.016, '.': 0.706, 'S': 0.069, 'u': 0.21}
+   after other ends all n 261 {' ': 0.042, '.': 0.476, 'M': 0.026, 'S': 0.186, 'u': 0.27}
+   after other ends GC n 68 {' ': 0.026, '.': 0.599, 'S': 0.119, 'u': 0.256}
+F. transitions at midnight and elsewhere (both slots labelled, single label each)
+  midnight {'LL': 1, 'LM': 1, 'LS': 2, 'ML': 5, 'MM': 16, 'MS': 20, 'SL': 6, 'SM': 22, 'SS': 733}
+  elsewhere {'LL': 2225, 'LM': 32, 'LS': 165, 'ML': 31, 'MM': 11449, 'MS': 323, 'SL': 148, 'SM': 303, 'SS': 234006}
+
+== hours2.py, labels and midnight
+1. label before -> next label, up to 3 h apart, silence allowed: every clock boundary crossed by the pair
+DT pairs spanning 00:00 that differ 21 of 99 = 0.212; other boundaries mean 0.007, max 0.087 at 00:05
+GC pairs spanning 00:00 that differ 40 of 397 = 0.101; other boundaries mean 0.015, max 0.054 at 23:55
+MC pairs spanning 00:00 that differ 79 of 901 = 0.088; other boundaries mean 0.021, max 0.059 at 00:05
+all 140 of 1397 = 0.100; others mean 0.0177 sd 0.0063 max 0.058; ranks of 23:50..00:10 [0.04  0.053 0.1   0.058 0.051]
+2. 24 h windows holding more than one class, by where the 24 h begin (0 = UTC day)
+   DT UTC day: mixed 24 of 448 labelled days = 0.054; begun at other hours mean 0.096 min 0.086 (at 21:00) max 0.108 | days with large that also have small 0.158, other begins mean 0.181 min 0.148
+   GC UTC day: mixed 118 of 1155 labelled days = 0.102; begun at other hours mean 0.139 min 0.121 (at 01:00) max 0.149 | days with large that also have small 0.600, other begins mean 0.654 min 0.610
+   MC UTC day: mixed 265 of 1689 labelled days = 0.157; begun at other hours mean 0.185 min 0.171 (at 23:30) max 0.194 | days with large that also have small 0.887, other begins mean 0.944 min 0.884
+   all UTC day: mixed 407 of 3292 labelled days = 0.124; begun at other hours mean 0.156 min 0.143 (at 23:30) max 0.165 | days with large that also have small 0.663, other begins mean 0.719 min 0.664
+3. episodes whose edge IS the day edge: first large = first label of the UTC day with small/mid in the X h before 00:00; last large = last label of the day with small/mid in the X h after 24:00
+   all 267 start cut 30 end cut 12 both 0 | with small only: start 20 end 8
+   168 168 start cut 17 end cut 6 both 0 | with small only: start 9 end 6
+   GC 57 start cut 2 end cut 4 both 0 | with small only: start 2 end 4
+   GC10 51 start cut 1 end cut 4 both 0 | with small only: start 1 end 4
+   MC 74 start cut 10 end cut 2 both 0 | with small only: start 7 end 2
+   DT 37 start cut 5 end cut 0 both 0 | with small only: start 0 end 0
+   placebo, day begun at 01..23 h: start cut mean 3.9 max 7; end cut mean 3.8 max 8
+4. filters on the vote and on the first hours
+24 h none                                      n=168 wk=122 (any  98, differ  98) before 4.665 after 4.958 h/d ratio 1.063 [0.894, 1.277] p=0.49250
+24 h drop start-cut or end-cut (reads small    n=145 wk=109 (any  87, differ  87) before 4.544 after 4.861 h/d ratio 1.070 [0.884, 1.300] p=0.48285
+24 h drop start-cut only                       n=151 wk=111 (any  89, differ  89) before 4.536 after 5.069 h/d ratio 1.118 [0.940, 1.340] p=0.23215
+24 h drop end-cut only                         n=162 wk=120 (any  96, differ  96) before 4.678 after 4.768 h/d ratio 1.019 [0.854, 1.226] p=0.84125
+24 h clock: first 00-01 or last 23-24          n=132 wk=100 (any  80, differ  80) before 4.174 after 4.720 h/d ratio 1.131 [0.923, 1.414] p=0.25310
+24 h clock: first or last within 1 h of 00:    n=128 wk= 98 (any  78, differ  78) before 4.225 after 4.786 h/d ratio 1.133 [0.913, 1.418] p=0.24765
+24 h clock: within 3 h, either side            n= 98 wk= 78 (any  63, differ  63) before 3.860 after 4.289 h/d ratio 1.111 [0.872, 1.430] p=0.41365
+0-6 h none                                     n=142 wk=114 (any  74, differ  74) before 4.200 after 5.107 h/d ratio 1.216 [0.926, 1.621] p=0.17085
+      GC10 only                                n= 39 wk= 20 (any  16, differ  16) before 0.675 after 3.803 h/d ratio 5.633 [2.689, 18.349] p=0.00250
+0-6 h drop start-cut or end-cut (reads small   n=124 wk=100 (any  67, differ  67) before 4.137 after 5.343 h/d ratio 1.292 [0.988, 1.760] p=0.07860
+      GC10 only                                n= 36 wk= 19 (any  15, differ  15) before 0.731 after 3.611 h/d ratio 4.937 [2.320, 17.975] p=0.00330
+0-6 h drop start-cut only                      n=130 wk=103 (any  68, differ  68) before 4.049 after 5.312 h/d ratio 1.312 [0.991, 1.799] p=0.06240
+0-6 h drop end-cut only                        n=136 wk=111 (any  73, differ  73) before 4.287 after 5.127 h/d ratio 1.196 [0.906, 1.605] p=0.21290
+0-6 h clock: first 00-01 or last 23-24         n=113 wk= 92 (any  61, differ  61) before 3.003 after 5.009 h/d ratio 1.668 [1.201, 2.394] p=0.00370
+      GC10 only                                n= 36 wk= 20 (any  16, differ  16) before 0.731 after 3.685 h/d ratio 5.038 [2.399, 17.190] p=0.00265
+0-6 h clock: first or last within 1 h of 00:   n=111 wk= 91 (any  60, differ  60) before 3.057 after 5.024 h/d ratio 1.643 [1.181, 2.418] p=0.00390
+      GC10 only                                n= 34 wk= 19 (any  15, differ  15) before 0.775 after 3.657 h/d ratio 4.722 [2.138, 16.653] p=0.00510
+0-6 h clock: within 3 h, either side           n= 87 wk= 71 (any  45, differ  45) before 2.579 after 4.493 h/d ratio 1.742 [1.127, 2.755] p=0.01470
+      GC10 only                                n= 28 wk= 15 (any  11, differ  11) before 0.548 after 3.214 h/d ratio 5.870 [1.905, nan] p=0.01495
+1-7 h none                                     n=149 wk=115 (any  77, differ  77) before 4.244 after 5.400 h/d ratio 1.272 [0.958, 1.700] p=0.09425
+      GC10 only                                n= 41 wk= 20 (any  14, differ  14) before 0.593 after 3.829 h/d ratio 6.452 [2.752, 32.389] p=0.00180
+1-7 h drop start-cut or end-cut (reads small   n=131 wk=104 (any  71, differ  71) before 4.115 after 5.465 h/d ratio 1.328 [0.999, 1.798] p=0.05110
+      GC10 only                                n= 38 wk= 19 (any  13, differ  13) before 0.640 after 3.439 h/d ratio 5.370 [2.357, 27.865] p=0.00355
+1-7 h drop start-cut only                      n=137 wk=107 (any  72, differ  72) before 4.012 after 5.472 h/d ratio 1.364 [1.028, 1.852] p=0.02985
+1-7 h drop end-cut only                        n=143 wk=112 (any  76, differ  76) before 4.347 after 5.391 h/d ratio 1.240 [0.941, 1.670] p=0.13910
+1-7 h clock: first 00-01 or last 23-24         n=117 wk= 92 (any  62, differ  62) before 3.094 after 5.314 h/d ratio 1.718 [1.251, 2.449] p=0.00205
+      GC10 only                                n= 38 wk= 20 (any  14, differ  14) before 0.640 after 3.614 h/d ratio 5.644 [2.495, 28.644] p=0.00230
+1-7 h clock: first or last within 1 h of 00:   n=114 wk= 90 (any  60, differ  60) before 3.155 after 5.255 h/d ratio 1.666 [1.197, 2.400] p=0.00345
+      GC10 only                                n= 36 wk= 19 (any  13, differ  13) before 0.676 after 3.657 h/d ratio 5.411 [2.291, 25.867] p=0.00385
+1-7 h clock: within 3 h, either side           n= 91 wk= 74 (any  47, differ  47) before 2.732 after 4.597 h/d ratio 1.682 [1.147, 2.596] p=0.01415
+      GC10 only                                n= 29 wk= 15 (any   9, differ   9) before 0.678 after 2.874 h/d ratio 4.237 [1.517, nan] p=0.04470
+   the affected episodes alone, 24 h
+start-cut                                      n= 17 wk= 17 (any  13, differ  13) before 5.815 after 3.970 h/d ratio 0.683 [0.342, 1.146] p=0.20300
+end-cut                                        n=  6 wk=  6 (any   6, differ   6) before 4.332 after 10.093 h/d ratio 2.330 [1.517, 3.879] p=0.03240
+   any clicks (label ignored)
+24 h any clicks all                            n=168 wk=122 (any 119, differ 119) before 6.436 after 6.774 h/d ratio 1.053 [0.919, 1.210] p=0.46855
+24 h any clicks GC10                           n= 51 wk= 24 (any  24, differ  24) before 3.572 after 5.051 h/d ratio 1.414 [1.053, 1.878] p=0.03380
+0-6 h any clicks all                           n=142 wk=114 (any 114, differ 110) before 7.983 after 8.543 h/d ratio 1.070 [0.910, 1.269] p=0.41865
+0-6 h any clicks GC10                          n= 39 wk= 20 (any  20, differ  20) before 2.786 after 6.292 h/d ratio 2.258 [1.440, 3.699] p=0.00510
+1-7 h any clicks all                           n=149 wk=115 (any 108, differ 107) before 6.944 after 8.104 h/d ratio 1.167 [0.964, 1.415] p=0.12500
+1-7 h any clicks GC10                          n= 41 wk= 20 (any  18, differ  17) before 1.880 after 5.699 h/d ratio 3.031 [1.832, 5.872] p=0.00110
+
+== hours3.py, labels and midnight
+== as recorded on 0% of days | episodes 168 start-cut 12 end-cut 12
+    24h none 1.000; both-cut 1.000; start-cut 1.045; end-cut 0.957; clock 1h 1.000; clock 3h 1.000; GC none 1.000
+    0-6h none 1.000; both-cut 1.000; start-cut 1.040; end-cut 0.961; clock 1h 1.000; clock 3h 1.000; GC none 1.000
+    1-7h none 1.000; both-cut 1.000; start-cut 1.038; end-cut 0.963; clock 1h 1.000; clock 3h 1.000; GC none 1.000
+== first label of the day kept all day on 30% of days | episodes 143 start-cut 12 end-cut 13
+    24h none 1.005; both-cut 1.007; start-cut 1.072; end-cut 0.941; clock 1h 0.995; clock 3h 1.005; GC none 1.014
+    0-6h none 1.035; both-cut 0.998; start-cut 1.096; end-cut 0.940; clock 1h 0.997; clock 3h 0.985; GC none 1.186
+    1-7h none 1.028; both-cut 0.999; start-cut 1.089; end-cut 0.941; clock 1h 0.995; clock 3h 0.989; GC none 1.143
+== first label of the day kept all day on 100% of days | episodes 86 start-cut 12 end-cut 16
+    24h none 1.069; both-cut 0.989; start-cut 1.618; end-cut 0.633; clock 1h 0.865; clock 3h 0.961; GC none 0.940
+    0-6h none 2.298; both-cut 0.000; start-cut 47.045; end-cut 0.000; clock 1h 2.000; clock 3h 0.000; GC none 5.055
+    1-7h none 2.087; both-cut 1.286; start-cut 17.655; end-cut 0.155; clock 1h 1.435; clock 3h 1.286; GC none 2.747
+== commonest label of the day on 30% of days | episodes 137 start-cut 11 end-cut 11
+    24h none 0.994; both-cut 0.991; start-cut 1.053; end-cut 0.936; clock 1h 0.995; clock 3h 0.995; GC none 1.013
+    0-6h none 1.000; both-cut 1.001; start-cut 1.063; end-cut 0.941; clock 1h 1.004; clock 3h 0.998; GC none 1.005
+    1-7h none 0.996; both-cut 0.993; start-cut 1.058; end-cut 0.935; clock 1h 0.996; clock 3h 0.986; GC none 0.998
+== commonest label of the day on 100% of days | episodes 62 start-cut 6 end-cut 6
+    24h none 1.000; both-cut 1.000; start-cut 1.588; end-cut 0.630; clock 1h 1.000; clock 3h 1.000; GC none 1.000
+    0-6h none 1.000; end-cut 0.000; clock 1h 1.000; GC none 1.000
+    1-7h none 1.000; both-cut 1.000; start-cut 24.667; end-cut 0.041; clock 1h 1.000; clock 3h 1.000; GC none 1.000
+== LARGE kept to the end of the day once given on 30% of days | episodes 167 start-cut 11 end-cut 24
+    24h none 0.991; both-cut 0.959; start-cut 1.039; end-cut 0.909; clock 1h 0.970; clock 3h 0.948; GC none 0.962
+    0-6h none 0.978; both-cut 0.842; start-cut 1.015; end-cut 0.811; clock 1h 0.843; clock 3h 0.806; GC none 0.994
+    1-7h none 0.973; both-cut 0.859; start-cut 1.011; end-cut 0.829; clock 1h 0.865; clock 3h 0.827; GC none 0.965
+== LARGE kept to the end of the day once given on 100% of days | episodes 162 start-cut 10 end-cut 52
+    24h none 0.966; both-cut 0.767; start-cut 1.023; end-cut 0.696; clock 1h 0.865; clock 3h 0.753; GC none 0.865
+    0-6h none 0.907; both-cut 0.022; start-cut 0.931; end-cut 0.021; clock 1h 0.217; clock 3h 0.022; GC none 0.869
+    1-7h none 0.909; both-cut 0.063; start-cut 0.942; end-cut 0.058; clock 1h 0.304; clock 3h 0.069; GC none 0.843
+== SMALL kept to the end of the day once given on 30% of days | episodes 147 start-cut 13 end-cut 10
+    24h none 1.030; both-cut 1.053; start-cut 1.103; end-cut 0.983; clock 1h 1.058; clock 3h 1.069; GC none 1.051
+    0-6h none 1.099; both-cut 1.148; start-cut 1.190; end-cut 1.060; clock 1h 1.181; clock 3h 1.211; GC none 1.290
+    1-7h none 1.099; both-cut 1.143; start-cut 1.186; end-cut 1.058; clock 1h 1.171; clock 3h 1.201; GC none 1.199
+== SMALL kept to the end of the day once given on 100% of days | episodes 97 start-cut 17 end-cut 6
+    24h none 1.241; both-cut 1.716; start-cut 1.850; end-cut 1.158; clock 1h 1.575; clock 3h 1.600; GC none 1.199
+    0-6h none 2.401; both-cut 59.481; start-cut 62.270; end-cut 2.312; clock 1h 15.065; clock 3h 59.475; GC none 2.729
+    1-7h none 2.372; both-cut 24.343; start-cut 26.060; end-cut 2.243; clock 1h 11.263; clock 3h 25.521; GC none 2.084
+
+== hours4.py, labels and midnight
+30 v 12 p 0.0079; 13 v 6 p 0.167; 17 v 6 p 0.035; 39 v 20 p 0.018
+13 starts in one slot of 288 when 267/288 expected: 2.5e-11; 6 ends 4.0e-04
+
+== hours5.py, labels and midnight
+large->small and small->large, next label within 6 h (middle labels skipped)
+  GC10          inside a UTC day L>S  63 S>L  46 (p 0.125) | across 00:00 L>S 4 S>L 3
+  GC before     inside a UTC day L>S  13 S>L  11 (p 0.839) | across 00:00 L>S 1 S>L 1
+  MC            inside a UTC day L>S 287 S>L 259 (p 0.248) | across 00:00 L>S 4 S>L 29
+  MC to 2013    inside a UTC day L>S 269 S>L 243 (p 0.269) | across 00:00 L>S 3 S>L 27
+  MC from 2014  inside a UTC day L>S  18 S>L  16 (p 0.864) | across 00:00 L>S 1 S>L 2
+  DT            inside a UTC day L>S   8 S>L   5 (p 0.581) | across 00:00 L>S 0 S>L 0
+days holding both small and large: which comes first
+  GC10          UTC day: n 40, L first S last 20, S first L last 7, L..L 6, S..S 7 (p 0.019) | days begun at other hours, mean: n 46.7, L first 21.3, S first 8.9
+  GC before     UTC day: n 8, L first S last 4, S first L last 2, L..L 0, S..S 2 (p 0.688) | days begun at other hours, mean: n 9.9, L first 4.4, S first 3.3
+  MC            UTC day: n 134, L first S last 51, S first L last 13, L..L 4, S..S 66 (p 0.000) | days begun at other hours, mean: n 156.1, L first 35.1, S first 31.1
+  MC to 2013    UTC day: n 113, L first S last 43, S first L last 9, L..L 3, S..S 58 (p 0.000) | days begun at other hours, mean: n 130.2, L first 27.1, S first 23.7
+  MC from 2014  UTC day: n 21, L first S last 8, S first L last 4, L..L 1, S..S 8 (p 0.388) | days begun at other hours, mean: n 25.9, L first 8.0, S first 7.5
+  DT            UTC day: n 9, L first S last 5, S first L last 1, L..L 0, S..S 3 (p 0.219) | days begun at other hours, mean: n 10.6, L first 4.8, S first 2.3
+GC10: excess in the first 0-6 h, split by whether both windows lie in the same UTC day as the episode edge
+   start: 6 h before in same day n 27 small before 0.57 h/d
+   start: 6 h before cross 00:00 n 12 small before 0.92 h/d
+   end: 6 h after in same day n 32 small after 3.48 h/d
+   end: 6 h after cross 00:00 n 7 small after 5.29 h/d
+   slots on the same UTC day as the edge: before 64 of 2506 = 0.61 h/d, after 352 of 2458 = 3.44 h/d
+   slots beyond 00:00: before 15 of 302 = 1.19 h/d, after 93 of 348 = 6.41 h/d
+MC to 2013: L first minus S first, by hour the day begins
+   [34, 14, 18, 20, 17, 17, 8, -4, -6, -6, -5, -10, -9, -8, -2, -1, -12, -1, 2, 4, 6, 5, 16, 16]
+GC10 same
+   [13, 13, 14, 18, 13, 12, 15, 15, 16, 12, 9, 11, 9, 13, 12, 13, 10, 12, 11, 11, 10, 12, 11, 14]
+DT first large flag by hour, all [7, 4, 3, 3, 4, 1, 4, 1, 2, 1, 1, 1, 1, 0, 1, 1, 2, 0, 2, 4, 1, 3, 4, 2] last [1, 4, 1, 6, 3, 5, 3, 4, 2, 1, 0, 2, 3, 1, 2, 0, 2, 0, 2, 1, 1, 1, 2, 6]
+GC first large flag by hour, all [3, 2, 1, 6, 5, 7, 2, 2, 2, 4, 3, 4, 3, 1, 3, 1, 1, 2, 4, 3, 1, 1, 4, 5] last [2, 0, 0, 3, 4, 2, 2, 3, 3, 4, 2, 5, 6, 3, 3, 2, 5, 4, 2, 2, 3, 2, 4, 4]
+MC first large flag by hour, all [29, 8, 4, 7, 7, 14, 8, 6, 7, 8, 3, 5, 5, 0, 3, 3, 2, 3, 0, 6, 6, 2, 3, 5] last [14, 9, 3, 5, 6, 5, 10, 8, 6, 8, 11, 6, 7, 3, 2, 7, 2, 4, 6, 4, 3, 4, 1, 10]
+GC10 first [2, 1, 1, 6, 2, 7, 2, 2, 2, 3, 2, 3, 2, 1, 2, 0, 1, 1, 2, 2, 0, 1, 4, 5] last [2, 0, 0, 2, 4, 1, 2, 2, 3, 4, 1, 5, 5, 2, 3, 2, 3, 4, 0, 1, 1, 1, 2, 4]
+MC all                                         n= 74 wk= 59 (any  58, differ  58) before 8.333 after 8.210 h/d ratio 0.985 [0.809, 1.193] p=0.88350
+MC first flag 00-01                            n= 16 wk= 16 (any  16, differ  16) before 8.938 after 5.913 h/d ratio 0.662 [0.377, 1.030] p=0.09880
+MC last flag 23-24                             n=  5 wk=  4 (any   4, differ   4) before 12.365 after 13.142 h/d ratio 1.063 [0.639, 1.755] p=1.00000
+MC neither                                     n= 53 wk= 45 (any  44, differ  44) before 7.769 after 8.438 h/d ratio 1.086 [0.857, 1.384] p=0.48575
+GC10 neither                                   n= 45 wk= 23 (any  22, differ  22) before 2.076 after 2.895 h/d ratio 1.395 [0.797, 2.776] p=0.28200

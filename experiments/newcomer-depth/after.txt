@@ -1,0 +1,15 @@
+  development                                  slope +0.50 (+0.21 to +0.69), 199 newcomers with hunters, stop seen for 26, 44 days
+  test                                         slope +0.17 (-0.11 to +0.51), 143 newcomers with hunters, stop seen for 46, 24 days
+  all seasons together                         slope +0.35 (+0.19 to +0.60), 342 newcomers with hunters, stop seen for 72, 68 days
+  ble384                                       slope +0.33 (-0.10 to +0.65), 90 newcomers with hunters, stop seen for 10, 24 days
+  ble705                                       slope +0.32 (-0.05 to +0.48), 109 newcomers with hunters, stop seen for 16, 20 days
+  ble508                                       slope +0.08 (-0.64 to +0.32), 118 newcomers with hunters, stop seen for 42, 7 days
+  test without ble508                          slope +0.89 (+0.04 to +1.60), 25 newcomers with hunters, stop seen for 4, 17 days
+  newcomer and hunters within 3 km, all        slope +0.43 (+0.17 to +0.76), 160 newcomers with hunters, stop seen for 23, 50 days
+  ble50820180710: 3 newcomers, hunters at 579 m, stop seen for 3 at 425 m, the others followed to nan m
+  ble50820180909: 3 newcomers, hunters at 265 m, stop seen for 0, the others followed to 195 m
+  ble50820180910: 66 newcomers, hunters at 622 m, stop seen for 30 at 413 m, the others followed to 270 m
+  ble50820180911: 28 newcomers, hunters at 544 m, stop seen for 6 at 592 m, the others followed to 332 m
+  ble50820180912: 3 newcomers, hunters at 335 m, stop seen for 1 at 365 m, the others followed to 276 m
+  ble50820181004: 10 newcomers, hunters at 708 m, stop seen for 0, the others followed to 568 m
+  ble50820181006: 5 newcomers, hunters at 829 m, stop seen for 2 at 572 m, the others followed to 574 m

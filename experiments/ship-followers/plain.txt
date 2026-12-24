@@ -1,0 +1,6 @@
+real survey: extra points 1 day apart 31, 3 or more 19, difference 12; 1000 made-up surveys a line
+no following, roam 60 km             1 day  22, 3 or more  17, difference   5 (middle 95% -14 to 25) | as large as the real difference 0.261 | 1 day as low as real 0.976, as high 0.024
+no following, groups of 3            1 day  34, 3 or more  29, difference   5 (middle 95% -13 to 22) | as large as the real difference 0.255 | 1 day as low as real 0.236, as high 0.764
+5% follow, .9 a day, lost in port    1 day  31, 3 or more  21, difference  10 (middle 95% -10 to 30) | as large as the real difference 0.435 | 1 day as low as real 0.513, as high 0.487
+30% follow, .9 a day, lost in port   1 day  57, 3 or more  26, difference  31 (middle 95% 10 to 50) | as large as the real difference 0.968 | 1 day as low as real 0.000, as high 1.000
+30% follow, .9 a day, kept in port   1 day  62, 3 or more  48, difference  15 (middle 95% -4 to 36) | as large as the real difference 0.617 | 1 day as low as real 0.000, as high 1.000

@@ -1,0 +1,3 @@
+# Secondary channel-only check after the support audit
+
+No disjoint-span historical cases survive. All 12 otherwise eligible historical comparisons use overlapping F 1+1+3 on a common mono receiver. Before calculating their scores, retain all 12 as a separate channel-only sensitivity. Flag any shared 441-sample click windows across all optimal mark sets from markambiguity. Also report the subset with no possible window overlap. Keep the same earlier template rule. Show all combinations, components and equal-date results. This does not relax the original primary rule or establish separate sources.

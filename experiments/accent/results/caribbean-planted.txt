@@ -1,0 +1,4 @@
+groups: 12 (5 dates), 15 (2 dates), 16 (3 dates), 4 (3 dates), 5 (2 dates), EC1 (64 dates), K (6 dates), P (3 dates), X (2 dates)
+   speed: moved toward the namesake by 0 found 0.00, 0.5 found 0.00, 1 found 0.39
+   last: moved toward the namesake by 0 found 0.00, 0.5 found 0.62, 1 found 0.97
+   first: moved toward the namesake by 0 found 0.03, 0.5 found 0.30, 1 found 1.00

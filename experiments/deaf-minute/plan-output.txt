@@ -1,0 +1,36 @@
+== rest ends at the last second above 2 m (planned)
+22 tags, 120 rests, 38.3 h; share of rest time by depth <.5, .5-1, 1-2, 2+ m: [0.71 0.04 0.01 0.25]
+any whale: 19 rests with a listed coda, 1586 codas, 11 tags, 9 dates
+   every second equal: expected rests with a coda in the last minute 3.55, one to five minutes before 7.59
+      made-up sea 'hold' x1: the last minute is not shown to be short of codas 99%; only the last minute is short of codas 1%
+      made-up sea 'hold' x0.5: the last minute is not shown to be short of codas 88%; only the last minute is short of codas 12%; silence starts long before leaving 1%
+      made-up sea 'hold' x0.19: the last minute is not shown to be short of codas 63%; only the last minute is short of codas 35%; silence starts long before leaving 1%
+      made-up sea 'over' x0.19: the last minute is not shown to be short of codas 84%; silence starts long before leaving 12%; only the last minute is short of codas 5%
+      made-up sea 'over' x0.05: the last minute is not shown to be short of codas 56%; silence starts long before leaving 44%; only the last minute is short of codas 0%
+   by listing: expected rests with a coda in the last minute 5.45, one to five minutes before 8.40
+      made-up sea 'hold' x1: the last minute is not shown to be short of codas 97%; only the last minute is short of codas 3%
+      made-up sea 'hold' x0.5: the last minute is not shown to be short of codas 75%; only the last minute is short of codas 24%; silence starts long before leaving 1%
+      made-up sea 'hold' x0.19: only the last minute is short of codas 69%; the last minute is not shown to be short of codas 23%; silence starts long before leaving 8%
+      made-up sea 'over' x0.19: the last minute is not shown to be short of codas 49%; silence starts long before leaving 41%; only the last minute is short of codas 10%
+      made-up sea 'over' x0.05: silence starts long before leaving 85%; the last minute is not shown to be short of codas 14%; only the last minute is short of codas 1%
+another whale: 19 rests with a listed coda, 1109 codas, 11 tags, 9 dates
+   every second equal: expected rests with a coda in the last minute 3.35, one to five minutes before 7.35
+      made-up sea 'hold' x1: the last minute is not shown to be short of codas 98%; only the last minute is short of codas 2%; silence starts long before leaving 0%
+      made-up sea 'hold' x0.5: the last minute is not shown to be short of codas 90%; only the last minute is short of codas 9%; silence starts long before leaving 1%
+      made-up sea 'hold' x0.19: the last minute is not shown to be short of codas 60%; only the last minute is short of codas 38%; silence starts long before leaving 2%
+      made-up sea 'over' x0.19: the last minute is not shown to be short of codas 78%; silence starts long before leaving 18%; only the last minute is short of codas 5%
+      made-up sea 'over' x0.05: the last minute is not shown to be short of codas 53%; silence starts long before leaving 47%; only the last minute is short of codas 1%
+   by listing: expected rests with a coda in the last minute 5.02, one to five minutes before 8.05
+      made-up sea 'hold' x1: the last minute is not shown to be short of codas 98%; only the last minute is short of codas 2%
+      made-up sea 'hold' x0.5: the last minute is not shown to be short of codas 89%; only the last minute is short of codas 10%; silence starts long before leaving 2%
+      made-up sea 'hold' x0.19: the last minute is not shown to be short of codas 47%; only the last minute is short of codas 46%; silence starts long before leaving 7%
+      made-up sea 'over' x0.19: the last minute is not shown to be short of codas 75%; silence starts long before leaving 22%; only the last minute is short of codas 3%
+      made-up sea 'over' x0.05: silence starts long before leaving 63%; the last minute is not shown to be short of codas 37%
+== rest ends at the 10 m crossing (comparison)
+22 tags, 121 rests, 38.8 h; share of rest time by depth <.5, .5-1, 1-2, 2+ m: [0.7  0.04 0.01 0.26]
+any whale: 24 rests with a listed coda, 1607 codas, 13 tags, 10 dates
+   every second equal: expected rests with a coda in the last minute 4.23, one to five minutes before 10.22
+   by listing: expected rests with a coda in the last minute 7.55, one to five minutes before 10.41
+another whale: 23 rests with a listed coda, 1124 codas, 12 tags, 9 dates
+   every second equal: expected rests with a coda in the last minute 3.89, one to five minutes before 9.40
+   by listing: expected rests with a coda in the last minute 6.71, one to five minutes before 9.18

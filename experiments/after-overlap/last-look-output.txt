@@ -1,0 +1,28 @@
+E. Own next starts, observed / expected, by time since the own start
+   wearer opener: 0-4 s 66/40.1 = 1.65, 4-8 s 147/131.1 = 1.12, 8-30 s 21/24.5 = 0.86
+   wearer joiner: 0-4 s 91/32.1 = 2.83, 4-8 s 109/111.4 = 0.98, 8-30 s 23/27.0 = 0.85
+   non-wearer opener: 0-4 s 74/58.2 = 1.27, 4-8 s 125/117.0 = 1.07, 8-30 s 22/25.2 = 0.87
+   non-wearer joiner: 0-4 s 59/64.8 = 0.91, 4-8 s 135/128.9 = 1.05, 8-30 s 32/34.1 = 0.94
+
+F. Companion's starts moved earlier
+  0.1 s
+  companion joined: other next 96/243 = 0.395, clocks expect 129.1 = 0.531
+  nobody joined: other next 351/571 = 0.615, clocks expect 362.6 = 0.635
+   beta: -0.529  95% -0.885 to -0.196  (recordings -0.885 to -0.196, dates -0.851 to -0.207, one-sided low -0.826)
+  companion joined the wearer: other next 85/230 = 0.370, clocks expect 119.1 = 0.518
+  wearer joined the companion: other next 174/263 = 0.662, clocks expect 176.1 = 0.670
+   rho : -0.641  95% -1.199 to -0.083  (recordings -1.028 to -0.240, dates -1.199 to -0.083, one-sided low -1.097)
+  0.2 s
+  companion joined: other next 84/209 = 0.402, clocks expect 110.9 = 0.531
+  nobody joined: other next 390/606 = 0.644, clocks expect 385.7 = 0.637
+   beta: -0.632  95% -1.137 to -0.128  (recordings -0.945 to -0.311, dates -1.137 to -0.128, one-sided low -1.045)
+  companion joined the wearer: other next 73/196 = 0.372, clocks expect 101.0 = 0.515
+  wearer joined the companion: other next 200/285 = 0.702, clocks expect 190.9 = 0.670
+   rho : -0.818  95% -1.515 to -0.122  (recordings -1.207 to -0.444, dates -1.515 to -0.122, one-sided low -1.388)
+  0.3 s
+  companion joined: other next 71/173 = 0.410, clocks expect 91.6 = 0.530
+  nobody joined: other next 431/644 = 0.669, clocks expect 410.9 = 0.638
+   beta: -0.711  95% -1.134 to -0.288  (recordings -1.096 to -0.325, dates -1.134 to -0.288, one-sided low -1.057)
+  companion joined the wearer: other next 60/160 = 0.375, clocks expect 81.6 = 0.510
+  wearer joined the companion: other next 223/308 = 0.724, clocks expect 204.0 = 0.662
+   rho : -0.941  95% -1.545 to -0.337  (recordings -1.343 to -0.493, dates -1.545 to -0.337, one-sided low -1.435)

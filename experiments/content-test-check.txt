@@ -1,0 +1,6 @@
+S19A pairs 897 recordings 75 | ninth and tenth symbol: [('3D', 41), ('10R', 21)]
+  S19A: pairs 897, statistic 28.187, p 0.2360 (4999 turns)
+  S19A without sw061: pairs 518, statistic 19.937, p 0.7932 (4999 turns)
+S04 pairs 157 recordings 13 | ninth and tenth symbol: [('8D', 7), ('10i', 7)]
+  S04: pairs 157, statistic 20.887, p 0.1106 (4999 turns)
+  S04 without sw140: pairs 50, statistic 3.584, p 0.6060 (4999 turns)

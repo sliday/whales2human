@@ -1,0 +1,44 @@
+panel,sheet,date,n,profile,median
+systematic recordings,A,2023-03-01,5,2.0,1.0
+systematic recordings,A,2023-03-02,4,4.0,2.0
+systematic recordings,A,2023-03-04,5,2.0,2.0
+systematic recordings,A,2023-03-05,6,2.0,2.0
+systematic recordings,A,2023-03-06,1,0.0,0.0
+systematic recordings,A,2023-03-07,6,4.0,3.0
+systematic recordings,A,2023-03-09,4,1.0,0.0
+systematic recordings,A,2023-03-10,4,1.0,1.0
+systematic recordings,A,2023-03-11,4,2.0,0.0
+systematic recordings,F&U,2023-03-15,6,1.0,4.0
+systematic recordings,F&U,2023-03-17,3,3.0,3.0
+systematic recordings,R,2023-03-13,6,1.0,2.0
+1st clicks,A,2023-03-01,3,1.0,2.0
+1st clicks,A,2023-03-02,3,2.0,2.0
+1st clicks,A,2023-03-03,1,1.0,1.0
+1st clicks,A,2023-03-04,5,2.0,2.0
+1st clicks,A,2023-03-05,1,0.0,0.0
+1st clicks,A,2023-03-06,1,0.0,0.0
+1st clicks,A,2023-03-07,6,2.0,3.0
+1st clicks,A,2023-03-08,3,0.0,0.0
+1st clicks,A,2023-03-09,5,1.0,1.0
+1st clicks,A,2023-03-10,4,1.0,2.0
+1st clicks,A,2023-03-11,6,2.0,2.0
+1st clicks,F&U,2023-03-03,1,0.0,0.0
+1st clicks,F&U,2023-03-06,3,0.0,1.0
+1st clicks,F&U,2023-03-15,4,0.0,3.0
+1st clicks,R,2023-03-13,12,3.0,0.0
+matched first,A,2023-03-01,1,0.0,0.0
+matched first,A,2023-03-02,1,1.0,1.0
+matched first,A,2023-03-03,1,1.0,1.0
+matched first,A,2023-03-04,2,1.0,1.0
+matched first,A,2023-03-07,1,1.0,1.0
+matched first,A,2023-03-10,2,1.0,1.0
+matched first,F&U,2023-03-15,1,0.0,1.0
+matched first,R,2023-03-13,3,1.0,1.0
+Remote,A,2023-03-01,1,0.0,0.0
+Remote,A,2023-03-02,1,0.0,0.0
+Remote,A,2023-03-03,1,0.0,0.0
+Remote,A,2023-03-04,2,2.0,2.0
+Remote,A,2023-03-07,1,0.0,0.0
+Remote,A,2023-03-10,2,1.0,1.0
+Remote,F&U,2023-03-15,1,0.0,1.0
+Remote,R,2023-03-13,3,1.0,0.0

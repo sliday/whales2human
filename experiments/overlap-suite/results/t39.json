@@ -1,0 +1,33 @@
+{
+  "task_id": "T39",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 121,
+  "n_cue0": 306,
+  "mixed_dates": 5,
+  "dev_base": 0.209633,
+  "dev_cue": 0.205997,
+  "dev_gain": 0.003636,
+  "dev_rel_pct": 1.734,
+  "full_beta": -0.002026,
+  "sign_folds": "6/7",
+  "jk_min": -0.00382,
+  "jk_max": 0.015818,
+  "p_rot": 0.556444,
+  "n_rot": 1000,
+  "placebo_gain": null,
+  "placebo_beta": null,
+  "later_n": 93,
+  "later_c1": 28,
+  "later_mixed": 6,
+  "later_gain": 0.009076,
+  "gates": {
+    "g1": true,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5b": true
+  },
+  "name": "rev_depth_vspeed"
+}

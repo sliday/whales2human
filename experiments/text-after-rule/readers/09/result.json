@@ -1,0 +1,412 @@
+{
+ "counts": {
+  "dates": 9,
+  "pairs": 14,
+  "stretches": 100,
+  "hours": 47.256376795,
+  "hours_kept": 45.361389,
+  "per_date": {
+   "sw02_254": {
+    "stretches": 27,
+    "seconds": 48699,
+    "left_out_share": 0.013183022,
+    "seconds_kept": 48057,
+    "first_silent": 6758,
+    "second_silent": 7675,
+    "both_silent_seen": 1409
+   },
+   "sw14_119": {
+    "stretches": 6,
+    "seconds": 8174,
+    "left_out_share": 0.054930267,
+    "seconds_kept": 7725,
+    "first_silent": 668,
+    "second_silent": 775,
+    "both_silent_seen": 58
+   },
+   "sw15_061": {
+    "stretches": 5,
+    "seconds": 10491,
+    "left_out_share": 0.046230102,
+    "seconds_kept": 10006,
+    "first_silent": 1469,
+    "second_silent": 1088,
+    "both_silent_seen": 155
+   },
+   "sw15_078": {
+    "stretches": 13,
+    "seconds": 16252,
+    "left_out_share": 0.008491263,
+    "seconds_kept": 16114,
+    "first_silent": 2082,
+    "second_silent": 1598,
+    "both_silent_seen": 198
+   },
+   "sw15_090": {
+    "stretches": 6,
+    "seconds": 13273,
+    "left_out_share": 0.031492504,
+    "seconds_kept": 12855,
+    "first_silent": 1704,
+    "second_silent": 1641,
+    "both_silent_seen": 216
+   },
+   "sw15_091": {
+    "stretches": 7,
+    "seconds": 10882,
+    "left_out_share": 0.056515346,
+    "seconds_kept": 10267,
+    "first_silent": 1351,
+    "second_silent": 1506,
+    "both_silent_seen": 194
+   },
+   "sw18_140": {
+    "stretches": 8,
+    "seconds": 13543,
+    "left_out_share": 0.016909104,
+    "seconds_kept": 13314,
+    "first_silent": 810,
+    "second_silent": 881,
+    "both_silent_seen": 64
+   },
+   "sw19_241": {
+    "stretches": 22,
+    "seconds": 41765,
+    "left_out_share": 0.089692326,
+    "seconds_kept": 38019,
+    "first_silent": 6386,
+    "second_silent": 9978,
+    "both_silent_seen": 2024
+   },
+   "sw21_215": {
+    "stretches": 6,
+    "seconds": 6991,
+    "left_out_share": 0.006722929,
+    "seconds_kept": 6944,
+    "first_silent": 619,
+    "second_silent": 567,
+    "both_silent_seen": 162
+   }
+  },
+  "per_pair": {
+   "sw02_254ab": {
+    "stretches": 8,
+    "shared_clicks_first": 20,
+    "shared_clicks_second": 20
+   },
+   "sw02_254ac": {
+    "stretches": 10,
+    "shared_clicks_first": 85,
+    "shared_clicks_second": 82
+   },
+   "sw02_254bc": {
+    "stretches": 9,
+    "shared_clicks_first": 41,
+    "shared_clicks_second": 41
+   },
+   "sw14_119ab": {
+    "stretches": 6,
+    "shared_clicks_first": 519,
+    "shared_clicks_second": 519
+   },
+   "sw15_061bc": {
+    "stretches": 5,
+    "shared_clicks_first": 536,
+    "shared_clicks_second": 536
+   },
+   "sw15_078ab": {
+    "stretches": 4,
+    "shared_clicks_first": 0,
+    "shared_clicks_second": 0
+   },
+   "sw15_078ac": {
+    "stretches": 2,
+    "shared_clicks_first": 30,
+    "shared_clicks_second": 34
+   },
+   "sw15_078bc": {
+    "stretches": 2,
+    "shared_clicks_first": 6,
+    "shared_clicks_second": 6
+   },
+   "sw15_078cd": {
+    "stretches": 5,
+    "shared_clicks_first": 42,
+    "shared_clicks_second": 42
+   },
+   "sw15_090ab": {
+    "stretches": 6,
+    "shared_clicks_first": 493,
+    "shared_clicks_second": 493
+   },
+   "sw15_091ab": {
+    "stretches": 7,
+    "shared_clicks_first": 597,
+    "shared_clicks_second": 597
+   },
+   "sw18_140ab": {
+    "stretches": 8,
+    "shared_clicks_first": 202,
+    "shared_clicks_second": 202
+   },
+   "sw19_241ab": {
+    "stretches": 22,
+    "shared_clicks_first": 2319,
+    "shared_clicks_second": 2319
+   },
+   "sw21_215ab": {
+    "stretches": 6,
+    "shared_clicks_first": 29,
+    "shared_clicks_second": 29
+   }
+  },
+  "hunting_dives_per_tag": {
+   "sw02_254a": 12,
+   "sw02_254b": 9,
+   "sw02_254c": 10,
+   "sw14_119a": 9,
+   "sw14_119b": 5,
+   "sw15_061b": 7,
+   "sw15_061c": 6,
+   "sw15_078a": 8,
+   "sw15_078b": 3,
+   "sw15_078c": 8,
+   "sw15_078d": 25,
+   "sw15_090a": 7,
+   "sw15_090b": 6,
+   "sw15_091a": 9,
+   "sw15_091b": 7,
+   "sw18_140a": 9,
+   "sw18_140b": 9,
+   "sw19_241a": 24,
+   "sw19_241b": 18,
+   "sw21_215a": 10,
+   "sw21_215b": 8
+  },
+  "draws": 19999
+ },
+ "scores": {
+  "ratio": 1.104611328,
+  "lower_limit": 1.017569714,
+  "upper_limit": 1.199098371,
+  "sd_log": 0.041875706,
+  "p_low": 0.99425,
+  "p_high": 0.0058,
+  "ratio_buzz_dates": 1.364977663,
+  "buzz_dates": {
+   "ratio": 1.364977663,
+   "low": 1.1600417,
+   "high": 1.606118142,
+   "sd_log": 0.083001077,
+   "p_low": 1.0,
+   "p_high": 5e-05
+  },
+  "six_other_dates": {
+   "ratio": 0.993691253,
+   "low": 0.906456885,
+   "high": 1.089320763,
+   "sd_log": 0.046879123,
+   "p_low": 0.49705,
+   "p_high": 0.503
+  },
+  "ratio_without_date": {
+   "sw02_254": 1.099321793,
+   "sw14_119": 1.127305594,
+   "sw15_061": 1.124398997,
+   "sw15_078": 1.125171371,
+   "sw15_090": 1.120437633,
+   "sw15_091": 1.119520797,
+   "sw18_140": 1.108164264,
+   "sw19_241": 1.092818848,
+   "sw21_215": 1.028034385
+  },
+  "per_date": {
+   "sw02_254": {
+    "seen": 1409,
+    "expected": 1219.779238962,
+    "ratio": 1.14785422,
+    "low": 1.002103683,
+    "high": 1.31480338,
+    "sd_log": 0.069282056,
+    "p_low": 0.98405,
+    "p_high": 0.01655
+   },
+   "sw14_119": {
+    "seen": 58,
+    "expected": 65.698434922,
+    "ratio": 0.938754727,
+    "low": 0.724301553,
+    "high": 1.21670378,
+    "sd_log": 0.132319604,
+    "p_low": 0.34255,
+    "p_high": 0.68045
+   },
+   "sw15_061": {
+    "seen": 155,
+    "expected": 164.345117256,
+    "ratio": 0.958344905,
+    "low": 0.755148535,
+    "high": 1.216217624,
+    "sd_log": 0.121578201,
+    "p_low": 0.3838,
+    "p_high": 0.62985
+   },
+   "sw15_078": {
+    "seen": 198,
+    "expected": 210.697134857,
+    "ratio": 0.953094683,
+    "low": 0.773409744,
+    "high": 1.174525512,
+    "sd_log": 0.106584323,
+    "p_low": 0.3433,
+    "p_high": 0.67055
+   },
+   "sw15_090": {
+    "seen": 216,
+    "expected": 219.97879894,
+    "ratio": 0.985788928,
+    "low": 0.771325683,
+    "high": 1.259882604,
+    "sd_log": 0.125169164,
+    "p_low": 0.4744,
+    "p_high": 0.53765
+   },
+   "sw15_091": {
+    "seen": 194,
+    "expected": 195.979748987,
+    "ratio": 0.992265994,
+    "low": 0.787351617,
+    "high": 1.25051093,
+    "sd_log": 0.11801851,
+    "p_low": 0.48925,
+    "p_high": 0.5244
+   },
+   "sw18_140": {
+    "seen": 64,
+    "expected": 55.177958898,
+    "ratio": 1.076594873,
+    "low": 0.812016887,
+    "high": 1.427379822,
+    "sd_log": 0.143896585,
+    "p_low": 0.73145,
+    "p_high": 0.2878
+   },
+   "sw19_241": {
+    "seen": 2024,
+    "expected": 1671.401120056,
+    "ratio": 1.203649447,
+    "low": 1.070191896,
+    "high": 1.35374973,
+    "sd_log": 0.059959272,
+    "p_low": 0.99995,
+    "p_high": 0.0001
+   },
+   "sw21_215": {
+    "seen": 162,
+    "expected": 53.11720586,
+    "ratio": 1.962566157,
+    "low": 1.343153173,
+    "high": 2.867629693,
+    "sd_log": 0.193486182,
+    "p_low": 1.0,
+    "p_high": 5e-05
+   }
+  },
+  "other_readings_after_first_count": {
+   "as_taken": {
+    "stretches": 100,
+    "hours": 47.256376795,
+    "verdict": "Silent together",
+    "buzz": 1.364977663,
+    "without_min": 1.028034385,
+    "without_max": 1.127305594,
+    "ratio": 1.104611328,
+    "low": 1.017569714,
+    "high": 1.199098371,
+    "sd_log": 0.041875706,
+    "p_low": 0.99425,
+    "p_high": 0.0058
+   },
+   "roll_on_the_clock": {
+    "stretches": 100,
+    "hours": 47.256376795,
+    "verdict": "Silent together",
+    "buzz": 1.372907011,
+    "without_min": 1.038208891,
+    "without_max": 1.138579662,
+    "ratio": 1.114293807,
+    "low": 1.024474908,
+    "high": 1.211987408,
+    "sd_log": 0.042877883,
+    "p_low": 0.9967,
+    "p_high": 0.00335
+   },
+   "complete_dives": {
+    "stretches": 86,
+    "hours": 40.586263842,
+    "verdict": "Silent together",
+    "buzz": 1.391861472,
+    "without_min": 1.041780159,
+    "without_max": 1.141363242,
+    "ratio": 1.117795244,
+    "low": 1.027459153,
+    "high": 1.21607385,
+    "sd_log": 0.042994541,
+    "p_low": 0.9975,
+    "p_high": 0.00255
+   },
+   "no_air_gun_hours_2002": {
+    "stretches": 84,
+    "hours": 40.212064368,
+    "verdict": "Silent together",
+    "buzz": 1.364529524,
+    "without_min": 1.021072682,
+    "without_max": 1.119814981,
+    "ratio": 1.098054157,
+    "low": 1.012079001,
+    "high": 1.19133282,
+    "sd_log": 0.041598486,
+    "p_low": 0.99285,
+    "p_high": 0.0072
+   },
+   "complete_and_no_air_gun_hours": {
+    "stretches": 73,
+    "hours": 34.438662998,
+    "verdict": "Silent together",
+    "buzz": 1.392113319,
+    "without_min": 1.027802472,
+    "without_max": 1.126455501,
+    "ratio": 1.104784985,
+    "low": 1.01468906,
+    "high": 1.202880676,
+    "sd_log": 0.043402302,
+    "p_low": 0.99405,
+    "p_high": 0.006
+   },
+   "no_shared_click_rule_2002_2019": {
+    "stretches": 100,
+    "hours": 47.256376795,
+    "verdict": "Silent together",
+    "buzz": 1.383339934,
+    "without_min": 1.033392673,
+    "without_max": 1.1331813,
+    "ratio": 1.109727555,
+    "low": 1.022468073,
+    "high": 1.204433937,
+    "sd_log": 0.041783242,
+    "p_low": 0.996,
+    "p_high": 0.00405
+   }
+  }
+ },
+ "verdict": "Silent together",
+ "verdict_reason": "Ratio 1.104611 (limits 1.017570 to 1.199098), high side p = 0.0058 (<= .025); above 1 without any one date (lowest 1.028034, without sw21_215); above 1 on the three dates with buzzes (1.364978 together; 1.076595, 1.203649 and 1.962566 one by one).",
+ "linked_used": {
+  "experiments__companion-stop__plan.md": "usual clicks, dives, hunting dive (600 s, median depth 200 m), clock offsets of eight dates, five-in-a-row rule for shared clicks, dive limits for sw15_078c",
+  "theories__failed__coda-1147.md": "clock offset 4230.11 s of sw19_241a/b (also in experiments__gap-fragmentation-plan.md)",
+  "theories__current__hunt-together.md": "which nine dates and 14 pairs, among them c/d and not a/d or b/d on 2015-03-19"
+ },
+ "blocked": null,
+ "not_computed": "Far control pairs sw17_182a/b and sw17_186a/b: no clock offset in any text given. They do not decide.",
+ "saw_published_result": false
+}

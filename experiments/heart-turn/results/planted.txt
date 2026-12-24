@@ -1,0 +1,8 @@
+turns, s into the rest: 078a 499, 078a 378, 078a 292, 085a 335, 085a 219, 085a 197, 085a 196, 090a 339, 090a 478, 090a 325, 090a 442, 090a 450, 090b 531, 090b 416, 090b 537, 090b 586, 090b 388
+usable turns on accepted tags: 12 of 12; on 090b 5 of 5
+rests without a turn 10, places 209: change -2.4%, spread 4.6%
+beat 0% faster after the turn: found 0.05
+beat 3% faster after the turn: found 0.66
+beat 5% faster after the turn: found 0.84
+beat 8% faster after the turn: found 1.00
+beat 12% faster after the turn: found 1.00

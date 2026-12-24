@@ -52,3 +52,10 @@ python3 -I experiments/w04_fifth_click.py --dialogues "$D/S01/sperm-whale-dialog
   --vachon "$D/S28V/rsos211737_si_002.xlsx" --older "$D/S01/DominicaCodas.csv" \
   --birth "$D/S05/Haifa_annotations.csv" --pacific "$D/S02/pacific_coda_data.csv"
 ```
+
+## Added 24 December, after the result
+
+Rules of the program that this plan left open ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)). No result changes.
+
+- The odds ratio has no correction for empty cells, so it can be infinite in a resampled set of dates.
+- The logistic forecast uses the logarithms of the gaps, standardized on S01, with a ridge penalty of 1 on every weight but the constant.

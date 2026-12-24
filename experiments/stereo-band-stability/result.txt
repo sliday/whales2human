@@ -1,0 +1,9 @@
+# T-1968 bandwise stereo result
+
+With the S07 and S19A hashes verified, 115 codas passed the fixed two-band measurement screen. Sixty common targets met the prior-pool rule in five existing clusters (26, 6, 7, 1, 20). The equal-cluster median absolute difference between 4–12 and 16–32 kHz endpoint shifts was 0.7813 µs, above the #914 same-coda 0.59 µs reference; 23/60 differences were within 0.59 µs and 9/60 shifts had opposite signs outside the near-zero allowance. The bands selected the same prior coda for 32/60 targets.
+
+On these 60 targets, equal-cluster mean squared error per coordinate was 0.004205071 for the single-opening baseline, 0.005058215 after lower-band delay selection, 0.005519502 after upper-band delay selection, and 0.004638850 after nearest-level selection. The corresponding summed-coordinate errors from the replay were 0.126152136, 0.151746462, 0.165585072 and 0.139165499. Errors therefore rose 20.3%, 31.3% and 10.3% versus the single-opening baseline. The endpoint band-gap median was 2.0182 µs versus 1.7578 µs for opening clicks. Absolute change in the channel RMS ratio in dB, measured on the original unfiltered 10 ms profile crop at each click, was weakly associated with the band-shift gap (Spearman ρ = 0.1068).
+
+Matched post hoc controls on the same four clicks and 60 codas gave equal-cluster medians 0.9766 and 0.5859 µs, against the observed 0.7813 µs. The paired exploratory Wilcoxon reference p values are .300 and .557. Each band chose a different prior from the level rule in 25 cases. Among those cases, delay beat single opening in 8 lower-band and 7 upper-band cases, and beat level in 7 cases per band.
+
+Interpretation: neither band improved the ending-profile forecast. At this within-coda variation scale, band stability remains unresolved. One reused tag/date, a 60-target subset of the original 111 targets and uneven clusters limit interpretation. See the [finding](../../theories/failed/stereo-band-stability.md).

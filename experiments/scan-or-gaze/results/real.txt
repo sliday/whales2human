@@ -1,0 +1,4 @@
+18 tags on 13 dates, 739 windows; speed 1.55 m/s, scatter within dives 24%, trust of the speed 0.92
+turning sideways on the gap -0.43 (-0.87 to -0.10); on the speed as measured -0.21 (-0.37 to -0.06)
+THE VOTE, error of the speed allowed for: -0.23 (95% over dates -0.41 to -0.07) -> not the speed: no gaze, no curved path; above zero on 4 of 18 tags
+   14_106a -0.05 (41), 14_114a +0.07 (32), 14_119a -0.34 (72), 15_061b -0.12 (33), 15_078a -0.95 (63), 15_078b -0.41 (36), 15_078c -0.51 (29), 15_085a -0.16 (27), 15_090a +0.21 (52), 15_090c -0.78 (28), 15_091a -0.04 (47), 15_091b -0.17 (35), 15_097a -0.48 (63), 15_100b -0.13 (40), 16_103a -0.47 (27), 16_133a +0.12 (33), 16_134a -0.24 (30), 15_061c +0.31 (51)

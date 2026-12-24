@@ -1,0 +1,633 @@
+{
+  "verdict": "BROAD_15S_LOCAL",
+  "S01": {
+    "corpus": "S01_keep_one",
+    "load_counts": {
+      "total_rows": 3840,
+      "drop_bad_ici": 22,
+      "drop_within_rec_dup": 30,
+      "drop_invalid": 14,
+      "drop_cross_tag_dup": 346,
+      "kept_rows": 3428
+    },
+    "contrasts": {
+      "W_0_5": {
+        "days": 13,
+        "episodes": 98,
+        "calls": 1963,
+        "d_near": 0.29794,
+        "d_ref": 0.35022,
+        "step": 0.05228,
+        "ci95": [
+          0.02004,
+          0.09207
+        ],
+        "null_mean": 0.00548,
+        "excess": 0.0468,
+        "p_perm_centered": 0.001,
+        "p_perm_raw": 0.001,
+        "pos_days": 9,
+        "call_eq": 0.0549,
+        "lodo": [
+          0.0368,
+          0.05953
+        ]
+      },
+      "W_5_10": {
+        "days": 13,
+        "episodes": 99,
+        "calls": 1844,
+        "d_near": 0.30117,
+        "d_ref": 0.34809,
+        "step": 0.04693,
+        "ci95": [
+          0.015,
+          0.08838
+        ],
+        "null_mean": 0.00167,
+        "excess": 0.04526,
+        "p_perm_centered": 0.002,
+        "p_perm_raw": 0.002,
+        "pos_days": 10,
+        "call_eq": 0.04788,
+        "lodo": [
+          0.03098,
+          0.05861
+        ]
+      },
+      "W_10_15": {
+        "days": 13,
+        "episodes": 103,
+        "calls": 1765,
+        "d_near": 0.30384,
+        "d_ref": 0.34045,
+        "step": 0.03661,
+        "ci95": [
+          0.01678,
+          0.0582
+        ],
+        "null_mean": -0.00435,
+        "excess": 0.04097,
+        "p_perm_centered": 0.002,
+        "p_perm_raw": 0.013,
+        "pos_days": 10,
+        "call_eq": 0.04097,
+        "lodo": [
+          0.03122,
+          0.04356
+        ]
+      },
+      "W_5_15": {
+        "days": 13,
+        "episodes": 104,
+        "calls": 2180,
+        "d_near": 0.3012,
+        "d_ref": 0.34337,
+        "step": 0.04216,
+        "ci95": [
+          0.01523,
+          0.0721
+        ],
+        "null_mean": -0.00259,
+        "excess": 0.04475,
+        "p_perm_centered": 0.001,
+        "p_perm_raw": 0.001,
+        "pos_days": 10,
+        "call_eq": 0.04424,
+        "lodo": [
+          0.03213,
+          0.05225
+        ]
+      },
+      "W_1_5": {
+        "days": 13,
+        "episodes": 94,
+        "calls": 1672,
+        "d_near": 0.30946,
+        "d_ref": 0.34973,
+        "step": 0.04027,
+        "ci95": [
+          -0.00388,
+          0.09381
+        ],
+        "null_mean": 0.00829,
+        "excess": 0.03198,
+        "p_perm_centered": 0.011,
+        "p_perm_raw": 0.006,
+        "pos_days": 8,
+        "call_eq": 0.05571,
+        "lodo": [
+          0.0205,
+          0.05197
+        ]
+      },
+      "W_0_5_postend": {
+        "days": 13,
+        "episodes": 93,
+        "calls": 1686,
+        "d_near": 0.30322,
+        "d_ref": 0.35037,
+        "step": 0.04715,
+        "ci95": [
+          0.01012,
+          0.08771
+        ],
+        "null_mean": 0.00446,
+        "excess": 0.04269,
+        "p_perm_centered": 0.001,
+        "p_perm_raw": 0.001,
+        "pos_days": 9,
+        "call_eq": 0.05496,
+        "lodo": [
+          0.03352,
+          0.05839
+        ]
+      },
+      "step_imm": {
+        "days": 13,
+        "episodes": 92,
+        "calls": 1715,
+        "d_near": 0.28821,
+        "d_ref": 0.29819,
+        "step": 0.00998,
+        "ci95": [
+          -0.00462,
+          0.02474
+        ],
+        "null_mean": -0.00024,
+        "excess": 0.01021,
+        "p_perm_centered": 0.452,
+        "p_perm_raw": 0.461,
+        "pos_days": 9,
+        "call_eq": 0.01147,
+        "lodo": [
+          0.00595,
+          0.01624
+        ]
+      },
+      "step_imm_1_5": {
+        "days": 13,
+        "episodes": 90,
+        "calls": 1485,
+        "d_near": 0.29668,
+        "d_ref": 0.29352,
+        "step": -0.00316,
+        "ci95": [
+          -0.03227,
+          0.01866
+        ],
+        "null_mean": 0.00069,
+        "excess": -0.00386,
+        "p_perm_centered": 0.781,
+        "p_perm_raw": 0.818,
+        "pos_days": 9,
+        "call_eq": 0.01067,
+        "lodo": [
+          -0.0067,
+          0.00874
+        ]
+      },
+      "step_imm_postend": {
+        "days": 13,
+        "episodes": 89,
+        "calls": 1496,
+        "d_near": 0.29525,
+        "d_ref": 0.3048,
+        "step": 0.00956,
+        "ci95": [
+          -0.00522,
+          0.02194
+        ],
+        "null_mean": 0.00036,
+        "excess": 0.0092,
+        "p_perm_centered": 0.479,
+        "p_perm_raw": 0.467,
+        "pos_days": 10,
+        "call_eq": 0.01116,
+        "lodo": [
+          0.00713,
+          0.01568
+        ]
+      }
+    }
+  },
+  "S19A": {
+    "corpus": "S19A_keep_one",
+    "load_counts": {
+      "total_rows": 3933,
+      "drop_bad_ici": 62,
+      "drop_within_tag_dup": 60,
+      "drop_cross_tag_dup": 326,
+      "kept_rows": 3485
+    },
+    "contrasts": {
+      "W_0_5": {
+        "days": 14,
+        "episodes": 129,
+        "calls": 1920,
+        "d_near": 0.29333,
+        "d_ref": 0.33838,
+        "step": 0.04506,
+        "ci95": [
+          0.01314,
+          0.08238
+        ],
+        "null_mean": 0.00399,
+        "excess": 0.04107,
+        "p_perm_centered": 0.001,
+        "p_perm_raw": 0.001,
+        "pos_days": 10,
+        "call_eq": 0.03877,
+        "lodo": [
+          0.02988,
+          0.05056
+        ]
+      },
+      "W_5_10": {
+        "days": 14,
+        "episodes": 132,
+        "calls": 1798,
+        "d_near": 0.296,
+        "d_ref": 0.33506,
+        "step": 0.03906,
+        "ci95": [
+          0.00042,
+          0.083
+        ],
+        "null_mean": 0.00123,
+        "excess": 0.03783,
+        "p_perm_centered": 0.009,
+        "p_perm_raw": 0.009,
+        "pos_days": 10,
+        "call_eq": 0.03164,
+        "lodo": [
+          0.02247,
+          0.05245
+        ]
+      },
+      "W_10_15": {
+        "days": 14,
+        "episodes": 137,
+        "calls": 1714,
+        "d_near": 0.30493,
+        "d_ref": 0.33246,
+        "step": 0.02753,
+        "ci95": [
+          0.00073,
+          0.05146
+        ],
+        "null_mean": -0.00467,
+        "excess": 0.03221,
+        "p_perm_centered": 0.031,
+        "p_perm_raw": 0.081,
+        "pos_days": 11,
+        "call_eq": 0.02649,
+        "lodo": [
+          0.02116,
+          0.03705
+        ]
+      },
+      "W_5_15": {
+        "days": 14,
+        "episodes": 138,
+        "calls": 2144,
+        "d_near": 0.29843,
+        "d_ref": 0.33346,
+        "step": 0.03503,
+        "ci95": [
+          0.0027,
+          0.0669
+        ],
+        "null_mean": -0.00297,
+        "excess": 0.038,
+        "p_perm_centered": 0.005,
+        "p_perm_raw": 0.008,
+        "pos_days": 11,
+        "call_eq": 0.02898,
+        "lodo": [
+          0.02403,
+          0.04625
+        ]
+      },
+      "W_1_5": {
+        "days": 14,
+        "episodes": 123,
+        "calls": 1619,
+        "d_near": 0.30199,
+        "d_ref": 0.333,
+        "step": 0.031,
+        "ci95": [
+          -0.01652,
+          0.08296
+        ],
+        "null_mean": 0.00528,
+        "excess": 0.02572,
+        "p_perm_centered": 0.054,
+        "p_perm_raw": 0.03,
+        "pos_days": 9,
+        "call_eq": 0.03996,
+        "lodo": [
+          0.01163,
+          0.04178
+        ]
+      },
+      "W_0_5_postend": {
+        "days": 14,
+        "episodes": 123,
+        "calls": 1623,
+        "d_near": 0.29495,
+        "d_ref": 0.33485,
+        "step": 0.0399,
+        "ci95": [
+          0.00442,
+          0.07586
+        ],
+        "null_mean": 0.00356,
+        "excess": 0.03635,
+        "p_perm_centered": 0.005,
+        "p_perm_raw": 0.004,
+        "pos_days": 11,
+        "call_eq": 0.04004,
+        "lodo": [
+          0.02675,
+          0.04835
+        ]
+      },
+      "step_imm": {
+        "days": 14,
+        "episodes": 121,
+        "calls": 1665,
+        "d_near": 0.28085,
+        "d_ref": 0.29387,
+        "step": 0.01302,
+        "ci95": [
+          -0.00026,
+          0.02418
+        ],
+        "null_mean": -0.00088,
+        "excess": 0.0139,
+        "p_perm_centered": 0.315,
+        "p_perm_raw": 0.351,
+        "pos_days": 11,
+        "call_eq": 0.01187,
+        "lodo": [
+          0.00919,
+          0.01758
+        ]
+      },
+      "step_imm_1_5": {
+        "days": 14,
+        "episodes": 118,
+        "calls": 1432,
+        "d_near": 0.28806,
+        "d_ref": 0.28676,
+        "step": -0.00131,
+        "ci95": [
+          -0.03049,
+          0.01851
+        ],
+        "null_mean": -0.00037,
+        "excess": -0.00094,
+        "p_perm_centered": 0.957,
+        "p_perm_raw": 0.935,
+        "pos_days": 10,
+        "call_eq": 0.01033,
+        "lodo": [
+          -0.00453,
+          0.01091
+        ]
+      },
+      "step_imm_postend": {
+        "days": 14,
+        "episodes": 118,
+        "calls": 1434,
+        "d_near": 0.28671,
+        "d_ref": 0.29929,
+        "step": 0.01258,
+        "ci95": [
+          0.00082,
+          0.02228
+        ],
+        "null_mean": 0.00043,
+        "excess": 0.01216,
+        "p_perm_centered": 0.383,
+        "p_perm_raw": 0.365,
+        "pos_days": 11,
+        "call_eq": 0.01136,
+        "lodo": [
+          0.01054,
+          0.01659
+        ]
+      }
+    }
+  },
+  "S19A_no_within_tag_dedup": {
+    "corpus": "S19A_no_within_tag_dedup",
+    "load_counts": {
+      "total_rows": 3933,
+      "drop_bad_ici": 62,
+      "drop_cross_tag_dup": 344,
+      "kept_rows": 3527
+    },
+    "contrasts": {
+      "W_0_5": {
+        "days": 14,
+        "episodes": 129,
+        "calls": 1956,
+        "d_near": 0.28988,
+        "d_ref": 0.3359,
+        "step": 0.04602,
+        "ci95": [
+          0.01361,
+          0.08461
+        ],
+        "null_mean": 0.00389,
+        "excess": 0.04213,
+        "p_perm_centered": 0.001,
+        "p_perm_raw": 0.001,
+        "pos_days": 10,
+        "call_eq": 0.03729,
+        "lodo": [
+          0.03093,
+          0.05181
+        ]
+      },
+      "W_5_10": {
+        "days": 14,
+        "episodes": 131,
+        "calls": 1833,
+        "d_near": 0.29138,
+        "d_ref": 0.3346,
+        "step": 0.04323,
+        "ci95": [
+          0.00907,
+          0.08514
+        ],
+        "null_mean": 0.00067,
+        "excess": 0.04255,
+        "p_perm_centered": 0.002,
+        "p_perm_raw": 0.002,
+        "pos_days": 11,
+        "call_eq": 0.03206,
+        "lodo": [
+          0.02699,
+          0.0534
+        ]
+      },
+      "W_10_15": {
+        "days": 14,
+        "episodes": 136,
+        "calls": 1747,
+        "d_near": 0.30615,
+        "d_ref": 0.33721,
+        "step": 0.03106,
+        "ci95": [
+          0.007,
+          0.05329
+        ],
+        "null_mean": -0.00442,
+        "excess": 0.03549,
+        "p_perm_centered": 0.007,
+        "p_perm_raw": 0.028,
+        "pos_days": 12,
+        "call_eq": 0.02777,
+        "lodo": [
+          0.02504,
+          0.03989
+        ]
+      },
+      "W_5_15": {
+        "days": 14,
+        "episodes": 137,
+        "calls": 2176,
+        "d_near": 0.29839,
+        "d_ref": 0.33475,
+        "step": 0.03635,
+        "ci95": [
+          0.00542,
+          0.067
+        ],
+        "null_mean": -0.00335,
+        "excess": 0.0397,
+        "p_perm_centered": 0.001,
+        "p_perm_raw": 0.002,
+        "pos_days": 11,
+        "call_eq": 0.02954,
+        "lodo": [
+          0.02552,
+          0.04705
+        ]
+      },
+      "W_1_5": {
+        "days": 14,
+        "episodes": 123,
+        "calls": 1649,
+        "d_near": 0.29581,
+        "d_ref": 0.33308,
+        "step": 0.03726,
+        "ci95": [
+          -0.00492,
+          0.08637
+        ],
+        "null_mean": 0.00517,
+        "excess": 0.03209,
+        "p_perm_centered": 0.002,
+        "p_perm_raw": 0.001,
+        "pos_days": 9,
+        "call_eq": 0.03913,
+        "lodo": [
+          0.0184,
+          0.04715
+        ]
+      },
+      "W_0_5_postend": {
+        "days": 14,
+        "episodes": 123,
+        "calls": 1658,
+        "d_near": 0.29042,
+        "d_ref": 0.33237,
+        "step": 0.04194,
+        "ci95": [
+          0.0061,
+          0.07762
+        ],
+        "null_mean": 0.00293,
+        "excess": 0.03901,
+        "p_perm_centered": 0.001,
+        "p_perm_raw": 0.001,
+        "pos_days": 10,
+        "call_eq": 0.03844,
+        "lodo": [
+          0.02895,
+          0.05119
+        ]
+      },
+      "step_imm": {
+        "days": 14,
+        "episodes": 122,
+        "calls": 1704,
+        "d_near": 0.2779,
+        "d_ref": 0.28932,
+        "step": 0.01143,
+        "ci95": [
+          -0.00076,
+          0.02195
+        ],
+        "null_mean": -0.00057,
+        "excess": 0.01199,
+        "p_perm_centered": 0.348,
+        "p_perm_raw": 0.371,
+        "pos_days": 12,
+        "call_eq": 0.0106,
+        "lodo": [
+          0.00754,
+          0.01586
+        ]
+      },
+      "step_imm_1_5": {
+        "days": 14,
+        "episodes": 119,
+        "calls": 1465,
+        "d_near": 0.28424,
+        "d_ref": 0.28206,
+        "step": -0.00218,
+        "ci95": [
+          -0.02823,
+          0.01552
+        ],
+        "null_mean": -0.00035,
+        "excess": -0.00183,
+        "p_perm_centered": 0.888,
+        "p_perm_raw": 0.863,
+        "pos_days": 10,
+        "call_eq": 0.00854,
+        "lodo": [
+          -0.00509,
+          0.00867
+        ]
+      },
+      "step_imm_postend": {
+        "days": 14,
+        "episodes": 119,
+        "calls": 1472,
+        "d_near": 0.2829,
+        "d_ref": 0.29271,
+        "step": 0.00981,
+        "ci95": [
+          -0.00078,
+          0.019
+        ],
+        "null_mean": 0.00045,
+        "excess": 0.00936,
+        "p_perm_centered": 0.463,
+        "p_perm_raw": 0.441,
+        "pos_days": 10,
+        "call_eq": 0.00951,
+        "lodo": [
+          0.00758,
+          0.01363
+        ]
+      }
+    }
+  }
+}

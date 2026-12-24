@@ -1,0 +1,4 @@
+calls 18947: own distance with the type held 16694, to another clan 12468, both 10538
+type held, calls with both distances        +0.20 usual spreads, p 0.4538  (near 33, far 49)
+number of clicks held, on the same calls    -0.52 usual spreads, p 0.0244  (near 33, far 49)
+number of clicks held, all calls with both  -0.60 usual spreads, p 0.0091  (near 33, far 49)

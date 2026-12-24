@@ -1,0 +1,4 @@
+10% of listeners 10 dB fainter: mean -0.37 dB, found 16%
+20% of listeners 10 dB fainter: mean -0.72 dB, found 60%
+30% of listeners 10 dB fainter: mean -1.07 dB, found 95%
+20% of listeners silent: mean -1.06 dB, found 94%

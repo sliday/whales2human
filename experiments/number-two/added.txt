@@ -1,0 +1,42 @@
+T-1805
+  as published     33 sequences, 2930 calls, 1005 without repeats; order still takes +0.222 bits, p 0.0050; with repeats 0.89; forward against backward p 0.0242  [own verdict holds: True]
+  by conversation  33 sequences, 1690 calls, 484 without repeats; order still takes +0.271 bits, p 0.0050; with repeats 0.78; forward against backward p 0.2965  [own verdict holds: True]
+  2 March only     42 sequences, 2390 calls, 743 without repeats; order still takes +0.260 bits, p 0.0050; with repeats 0.80; forward against backward p 0.0278  [own verdict holds: True]
+  file split       33 sequences, 2930 calls, 1005 without repeats; order still takes +0.222 bits, p 0.0050; with repeats 0.89; forward against backward p 0.0242  [own verdict holds: True]
+  wrong cuts       40 draws, effect +0.256 (+0.222 to +0.301), cases 531, own verdict holds in 40, as low as the real cuts 33
+  effect +0.2215 -> +0.2715, cases 1005 -> 484. READING: stands
+
+T-1388 near
+  as published     to 10 s: +0.343, p 0.005, 3069 pairs; 10-30 s: +0.218, p 0.005, 5094 pairs; 30-100 s: +0.090, p 0.015, 8764 pairs; 100-1,000 s: +0.056, p 0.124, 30575 pairs  [own verdict holds: True]
+  by conversation  to 10 s: +0.343, p 0.005, 3058 pairs; 10-30 s: +0.217, p 0.005, 4911 pairs; 30-100 s: +0.098, p 0.015, 6482 pairs; 100-1,000 s: +0.085, p 0.040, 5880 pairs  [own verdict holds: True]
+  2 March only     to 10 s: +0.343, p 0.005, 3058 pairs; 10-30 s: +0.217, p 0.005, 4911 pairs; 30-100 s: +0.098, p 0.015, 6482 pairs; 100-1,000 s: +0.085, p 0.040, 5880 pairs  [own verdict holds: True]
+  file split       to 10 s: +0.343, p 0.005, 3055 pairs; 10-30 s: +0.218, p 0.005, 4880 pairs; 30-100 s: +0.093, p 0.030, 6206 pairs; 100-1,000 s: +0.053, p 0.124, 1533 pairs  [own verdict holds: True]
+  wrong cuts       40 draws, effect +0.342 (+0.341 to +0.345), cases 2988, own verdict holds in 40, as low as the real cuts 26
+  effect +0.3426 -> +0.3428, cases 3069 -> 3058. READING: stands
+
+T-1388 far
+  as published     +0.056, p 0.100, 30575 pairs of one caller  [own verdict holds: True]; a planted lasting habit is found in 82.5% of 200 tables
+  by conversation  +0.085, p 0.015, 5880 pairs of one caller  [own verdict holds: False]; a planted lasting habit is found in 84.5% of 200 tables
+  2 March only     +0.085, p 0.015, 5880 pairs of one caller  [own verdict holds: False]
+  file split       +0.053, p 0.129, 1533 pairs of one caller  [own verdict holds: True]
+  wrong cuts       40 draws, effect +0.082 (+0.078 to +0.088), cases 6592, own verdict holds in 0, as low as the real cuts 36
+  effect +0.0556 -> +0.0852, cases 30575 -> 5880. READING: cannot be told
+
+tempo_loop.py
+  published: excluded Counter({'order': 2023, 'trailing': 283, 'A not faster': 56, 'history or ties': 50, 'late': 3}) | common 37 [8, 6] | all mean 0.10810810810810811 0.1828169303416828 tail 0.401
+  talk: excluded Counter({'order': 2024, 'trailing': 283, 'A not faster': 54, 'history or ties': 52, 'late': 2}) | common 34 [8, 6] | all mean 0.10810810810810811 0.19175836502569177 tail 0.49
+  split: excluded Counter({'order': 1926, 'trailing': 381, 'A not faster': 54, 'history or ties': 52, 'late': 2}) | common 34 [8, 6] | all mean 0.10810810810810811 0.19112181488419114 tail 0.4953
+
+conductor.py
+  published: excluded Counter({'history': 2037, 'already late': 211, 'missing': 52, 'tie': 32}) recordings 5 | all7 mean 0.16043083900226757 0.13969450743260267 0.13207545981355504 | all7 gain 0 0.020736331569664902 omit [0.01857142857142857, 0.03610449735449736, 0.00753306878306878] | all7 gain 2 -0.007619047619047632 omit [-0.009523809523809539, -0.001904761904761909, -0.011428571428571448]
+  talk: excluded Counter({'history': 2045, 'already late': 209, 'missing': 47, 'tie': 32}) recordings 5 | all7 mean 0.15646788310339713 0.13485981308411216 0.1294392523364486 | all7 gain 0 0.021608070019284963 omit [0.019761904761904762, 0.03622162883845126, 0.00884067645749887] | all7 gain 2 -0.0054205607476635565 omit [-0.007142857142857152, -0.0009879839786381822, -0.008130841121495334]
+  split: excluded Counter({'history': 2055, 'already late': 200, 'missing': 47, 'tie': 32}) recordings 12 | all7 mean 0.15730757711889787 0.1355884995507637 0.1312713387241689 | all7 gain 0 0.021719077568134165 omit [0.019761904761904762, 0.03638814016172506, 0.009007187780772676] | all7 gain 2 -0.004317160826594793 omit [-0.007142857142857152, 0.0006671159029649626, -0.00647574123989219]
+
+interleaved.py
+  published: all [(0, 0), (0, 0), (0, 0), (3, 10), (5, 6), (0, 0), (0, 0)] 0.5666666666666667 | null mean 0.3223777639307942 upper tail 0.17457114026236126 | draws reaching observed coverage 0 | rotation mean cases 9.63063063063063 reaching observed 119
+  talk: all [(0, 0), (0, 0), (0, 0), (3, 10), (5, 6), (0, 0), (0, 0)] 0.5666666666666667 | null mean 0.32008363645117943 upper tail 0.1696969696969697 | draws reaching observed coverage 0 | rotation mean cases 11.063063063063064 reaching observed 210
+  split: all [(0, 0), (0, 0), (0, 0), (3, 10), (5, 6), (0, 0), (0, 0)] 0.5666666666666667 | null mean 0.32332902689865356 upper tail 0.1905241935483871 | draws reaching observed coverage 0 | rotation mean cases 14.815815815815816 reaching observed 419
+
+T-1388 far, pairs of one caller at 100 to 1,000 s by tag
+  published: sw061b others -0.000 in 25335; sw061b wearer +0.267 in 4780; sw078a others +0.402 in 16; sw078a wearer -0.092 in 63; sw085a others -0.439 in 9; sw085a wearer +0.135 in 189; sw090a others -0.056 in 8; sw090a wearer +0.241 in 23; sw100b others -0.113 in 138; sw103a others -0.097 in 9; sw106a wearer -0.712 in 5
+  talk: sw061b others -0.079 in 640; sw061b wearer +0.267 in 4780; sw078a others +0.402 in 16; sw078a wearer -0.092 in 63; sw085a others -0.439 in 9; sw085a wearer +0.135 in 189; sw090a others -0.056 in 8; sw090a wearer +0.241 in 23; sw100b others -0.113 in 138; sw103a others -0.097 in 9; sw106a wearer -0.712 in 5

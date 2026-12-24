@@ -1,0 +1,21 @@
+078a 4039 ITS jump at turn 0.74 pre slope/min -0.19 post slope/min 0.1 | common slope jump 0.48 | placebo within pre [0.85 1.1  1.4 ] post [0.15 0.45 0.15]
+078a 5667 ITS jump at turn 0.35 pre slope/min 0.36 post slope/min -0.16 | common slope jump 0.8 | placebo within pre [1.75] post [-0.65 -0.4  -0.5   0.25]
+078a 7292 ITS jump at turn 0.33 pre slope/min 0.21 post slope/min -0.06 | common slope jump 0.56 | placebo within pre [] post [-0.9   0.1   0.6   0.65]
+085a 5839 ITS jump at turn 0.94 pre slope/min 0.51 post slope/min -0.33 | common slope jump 1.67 | placebo within pre [] post [-0.85 -0.2   0.25  0.35]
+085a 7282 ITS jump at turn 0.92 pre slope/min 0.8 post slope/min -0.22 | common slope jump 1.94 | placebo within pre [] post [-0.15  0.  ]
+085a 15190 ITS jump at turn 1.6 pre slope/min 0.68 post slope/min -0.09 | common slope jump 2.23 | placebo within pre [] post []
+085a 16251 ITS jump at turn 4.39 pre slope/min 0.07 post slope/min -0.43 | common slope jump 4.78 | placebo within pre [] post []
+090a 13494 ITS jump at turn 0.43 pre slope/min 0.06 post slope/min -0.16 | common slope jump 0.62 | placebo within pre [1.2] post [-0.25  0.15  0.55 -0.4  -0.2   0.35  0.  ]
+090a 15104 ITS jump at turn 2.04 pre slope/min -0.17 post slope/min -0.15 | common slope jump 2.01 | placebo within pre [ 0.5  -0.25  0.65] post [ 0.2  -0.35  0.55]
+090a 16542 ITS jump at turn 1.42 pre slope/min 0.34 post slope/min -0.09 | common slope jump 1.79 | placebo within pre [1.6] post [-0.05 -0.9  -0.35  0.    0.55]
+090a 18086 ITS jump at turn 2.43 pre slope/min -0.6 post slope/min -0.03 | common slope jump 1.92 | placebo within pre [0.   0.3  0.65] post [-0.4   0.35  0.4   0.   -0.55 -0.7 ]
+090a 19728 ITS jump at turn 2.91 pre slope/min -0.71 post slope/min -0.02 | common slope jump 2.47 | placebo within pre [ 1.    0.85 -0.25] post []
+ITS mean/sem [12.44  1.54  0.11 -0.13 12.15  1.77 -0.11] [0.43 0.35 0.14 0.04 0.4  0.34 0.03]
+within-rest post placebo n 38 mean -0.05 sd 0.44 max 0.65
+pre placebo n 15 mean 0.76 max 1.75
+base steps [ 0.8 -0.2  1.3  0.9  1.6  2.   2.3  0.9  0.8  0.7  0.   1.4] mean 1.07 med 0.92 later 0.77
+x steps [ 0.6 -1.5  1.4  0.7  1.5  1.9  2.5  0.6  1.   1.3  1.8  1.6] mean 1.13 med 1.35 later 0.95
+y steps [ 0.5 -0.1  1.2  1.1  1.2  1.7  2.1  1.5  0.9  0.2 -0.1  0.6] mean 0.92 med 1.02 later 0.75
+z steps [ 1.   1.2  1.1  0.7  1.1  2.4  1.   1.  -0.3  2.7 -0.4  2.3] mean 1.16 med 1.1 later 0.67
+1-2Hz steps [ 0.7 -0.9  1.   0.2  1.2  2.1  2.5  0.4  0.7  0.7 -0.8  1.5] mean 0.8 med 0.72 later 0.82
+2-4.6Hz steps [ 0.5 -0.1  1.3  0.6  1.4  1.9  2.6  1.1  1.3  2.   0.3  1.8] mean 1.23 med 1.32 later 0.95

@@ -1,0 +1,111 @@
+== spring: April to June 2024, limits chosen here
+1577 files on 87 dates; both hydrophones in 150
+dates with a whale 72 of 87 (83%); in two files or more 65
+both hydrophones, files with a whale 61 of 150 (41%); possible 11; whale or possible by the first rule 76
+knocking 21 of 150 (14%); flagged on 105 alone 20 of 150 (13%)
+105 alone without guard: both 61, 105 only 3, pair only 11
+105 alone with guard: both 58, 105 only 0, pair only 14
+whole minutes 743; with a whale 268; with two or more 105 of 268 (39%); most at once 4
+noise, median 52.1 dB; files with a whale by noise 40 to 46: 94 of 236 (40%); 46 to 52: 231 of 497 (46%); 52 to 58: 300 of 784 (38%)
+stays 12
+  2024-04: dates 20 of 29 (69%); files 151 of 507 (30%)
+  2024-05: dates 27 of 30 (90%); files 223 of 525 (42%)
+  2024-06: dates 25 of 28 (89%); files 260 of 545 (48%)
+== autumn: October to December 2023, untouched check of the first rule, then used to correct it
+606 files on 67 dates; both hydrophones in 606
+dates with a whale 22 of 67 (33%); in two files or more 15
+both hydrophones, files with a whale 61 of 606 (10%); possible 31; whale or possible by the first rule 157
+knocking 102 of 606 (17%); flagged on 105 alone 141 of 606 (23%)
+105 alone without guard: both 61, 105 only 6, pair only 31
+105 alone with guard: both 57, 105 only 1, pair only 35
+whole minutes 2953; with a whale 229; with two or more 59 of 229 (26%); most at once 4
+noise, median 51.4 dB; files with a whale by noise 40 to 46: 2 of 105 (2%); 46 to 52: 28 of 197 (14%); 52 to 58: 26 of 230 (11%)
+stays 14
+  2023-10: dates 8 of 27 (30%); files 18 of 248 (7%)
+  2023-11: dates 10 of 26 (38%); files 32 of 215 (15%)
+  2023-12: dates 4 of 14 (29%); files 11 of 143 (8%)
+== third: 5 July to 15 August 2024 and one file of September 2023, untouched check of the corrected rule
+357 files on 42 dates; both hydrophones in 357
+dates with a whale 30 of 42 (71%); in two files or more 25
+both hydrophones, files with a whale 172 of 357 (48%); possible 48; whale or possible by the first rule 239
+knocking 47 of 357 (13%); flagged on 105 alone 53 of 357 (15%)
+105 alone without guard: both 172, 105 only 6, pair only 48
+105 alone with guard: both 153, 105 only 0, pair only 67
+whole minutes 1758; with a whale 802; with two or more 475 of 802 (59%); most at once 4
+noise, median 49.9 dB; files with a whale by noise 40 to 46: 50 of 68 (74%); 46 to 52: 92 of 187 (49%); 52 to 58: 26 of 92 (28%)
+stays 8
+  2023-09: dates 0 of 1 (0%); files 0 of 1 (0%)
+  2024-07: dates 18 of 26 (69%); files 115 of 227 (51%)
+  2024-08: dates 12 of 15 (80%); files 57 of 129 (44%)
+== stays
+  S01 2023-10-07 09:50 to 2023-10-08 03:10, 6 files
+  S02 2023-10-09 16:00 to 2023-10-09 20:20, 3 files
+  S03 2023-10-11 11:20 to 2023-10-11 13:30, 2 files
+  S04 2023-10-15 10:40 to 2023-10-15 17:10, 3 files
+  S05 2023-10-16 23:30 to 2023-10-17 23:20, 3 files
+  S06 2023-10-19 23:00 to 2023-10-19 23:00, 1 files
+  S07 2023-11-01 12:10 to 2023-11-02 03:20, 6 files
+  S08 2023-11-03 16:10 to 2023-11-03 20:30, 3 files
+  S09 2023-11-07 22:00 to 2023-11-08 02:20, 3 files
+  S10 2023-11-19 11:20 to 2023-11-19 13:30, 2 files
+  S11 2023-11-23 21:30 to 2023-11-26 14:30, 18 files
+  S12 2023-12-20 08:20 to 2023-12-20 08:20, 1 files
+  S13 2023-12-25 03:10 to 2023-12-26 00:50, 7 files
+  S14 2023-12-30 08:50 to 2023-12-30 13:10, 3 files
+  S15 2024-04-08 11:50 to 2024-04-09 21:25, 15 files
+  S16 2024-04-13 19:40 to 2024-04-30 15:45, 136 files
+  S17 2024-05-03 20:40 to 2024-05-04 06:25, 8 files
+  S18 2024-05-05 12:45 to 2024-05-06 14:45, 9 files
+  S19 2024-05-07 17:50 to 2024-05-22 11:00, 177 files
+  S20 2024-05-23 22:45 to 2024-05-27 02:35, 27 files
+  S21 2024-05-28 20:50 to 2024-05-29 03:20, 2 files
+  S22 2024-06-01 14:45 to 2024-06-02 00:30, 9 files
+  S23 2024-06-05 18:25 to 2024-06-05 18:25, 1 files
+  S24 2024-06-07 12:40 to 2024-06-09 06:55, 14 files
+  S25 2024-06-10 21:55 to 2024-06-11 06:35, 8 files
+  S26 2024-06-12 11:50 to 2024-06-28 21:05, 228 files
+  S27 2024-07-05 21:00 to 2024-07-06 18:40, 10 files
+  S28 2024-07-13 17:30 to 2024-07-13 17:30, 1 files
+  S29 2024-07-15 02:00 to 2024-07-15 04:10, 2 files
+  S30 2024-07-16 06:10 to 2024-07-19 20:50, 38 files
+  S31 2024-07-20 22:50 to 2024-07-25 22:00, 41 files
+  S32 2024-07-28 06:20 to 2024-08-05 02:50, 56 files
+  S33 2024-08-06 04:50 to 2024-08-09 08:40, 19 files
+  S34 2024-08-11 14:50 to 2024-08-13 01:30, 5 files
+== planted trains found
+  spring, no whale: pair 234 of 252 (93%), by the first rule 242; 105 alone 148; pair by loudness under 18 dB 45/56, 18 to 20 dB 60/63, 20 to 24 dB 66/67, over 24 dB 63/66
+  spring, whales or knocking: pair 39 of 54 (72%), by the first rule 40; 105 alone 11; pair by loudness under 18 dB 11/16, 18 to 20 dB 6/10, 20 to 24 dB 9/14, over 24 dB 13/14
+  autumn, no whale by the first rule: pair 231 of 252 (92%), by the first rule 235; 105 alone 146; pair by loudness under 18 dB 50/57, 18 to 20 dB 57/61, 20 to 24 dB 62/66, over 24 dB 62/68
+== false trains in shuffled copies, pair
+  spring, first rule, no whale and no dense sound: 2 in 111 h, 0.18 per 10 h, 95% interval 0.02 to 0.65 if independent
+  spring, first rule, dense sound that is no whale: 9 in 21.7 h, 4.15 per 10 h, 95% interval 1.90 to 7.87 if independent
+  autumn, first rule, no whale and no dense sound: 108 in 608 h, 1.78 per 10 h, 95% interval 1.46 to 2.14 if independent
+  autumn, first rule, dense sound that is no whale: 48 in 140 h, 3.43 per 10 h, 95% interval 2.53 to 4.55 if independent
+  spring, corrected rule, no whale and no dense sound: 0 in 103 h, 0.00 per 10 h, 95% interval 0.00 to 0.36 if independent; from 0 of 62 files, most from one 0
+  spring, corrected rule, dense sound that is no whale: 14 in 26.7 h, 5.24 per 10 h, 95% interval 2.87 to 8.80 if independent, 1.13 to 11.63 with whole files redrawn; from 7 of 16 files, most from one 8
+  autumn, corrected rule, no whale and no dense sound: 59 in 643 h, 0.92 per 10 h, 95% interval 0.70 to 1.18 if independent, 0.40 to 1.57 with whole files redrawn; from 17 of 386 files, most from one 13
+  autumn, corrected rule, dense sound that is no whale: 77 in 213 h, 3.62 per 10 h, 95% interval 2.85 to 4.52 if independent, 1.45 to 6.23 with whole files redrawn; from 14 of 128 files, most from one 17
+  third, corrected rule, no whale and no dense sound: 17 in 173 h, 0.98 per 10 h, 95% interval 0.57 to 1.57 if independent, 0.23 to 2.15 with whole files redrawn; from 7 of 105 files, most from one 8
+  third, corrected rule, dense sound that is no whale: 57 in 53 h, 10.75 per 10 h, 95% interval 8.15 to 13.93 if independent, 3.94 to 19.13 with whole files redrawn; from 15 of 32 files, most from one 16
+== blind judges: label by judge A / judge B
+  spring, knocking: nothing / other: 1
+  spring, knocking: nothing / unsure: 1
+  spring, knocking: other / other: 7
+  spring, knocking: unsure / unsure: 1
+  spring, no train: nothing / nothing: 9
+  spring, no train: unsure / nothing: 1
+  spring, train: sperm / sperm: 20
+  third, no train: nothing / nothing: 7
+  third, no train: other / other: 2
+  third, no train: sperm / sperm: 1
+  third, rejected train: nothing / other: 3
+  third, rejected train: other / other: 3
+  third, rejected train: sperm / sperm: 3
+  third, rejected train: unsure / unsure: 1
+  third, train, 105 alone finds it too: sperm / sperm: 10
+  third, train, only the pair finds it: nothing / nothing: 1
+  third, train, only the pair finds it: nothing / other: 1
+  third, train, only the pair finds it: other / other: 3
+  third, train, only the pair finds it: other / unsure: 1
+  third, train, only the pair finds it: sperm / sperm: 3
+  third, train, only the pair finds it: unsure / unsure: 1

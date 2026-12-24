@@ -39,6 +39,8 @@ So the side of a published turn is close to a coin toss. Depth, pitch and the si
 We tried to decide it by how the tags sit. The long axis of a tag should point to the whale's head, and on all 23 sound tags it does. We wrote [the rule](../experiments/compass-repair/plan.md#which-sensor-has-the-wrong-sign-written-2026-12-22-before-the-placement-of-the-three-tags-was-looked-at) before looking at the three.
 They disagree: 106b and 114b point to the accelerometer (-0.48 and -0.62), 119b to the magnetometer (+0.95). **By that rule it is undecided.** The people who built and calibrated the tags could settle it.
 
+*Added on 24 December 2026 ([#2118](https://github.com/DenisSergeevitch/whales2human/pull/2118)).* A test by @ponikarovskii [points to the accelerometer on all three](../experiments/compass-audit/README.md#which-sensor-the-companions-say-the-accelerometer). Whales tagged on one day tend to swim the same way, and only after that repair do the three swim like their companions. It is exploratory, and on 119b it contradicts the placement.
+
 ## Does it change what was found here?
 
 We ran the published programs without a change, first on the original files, where all of them gave the published numbers, then on the repaired ones.
@@ -58,7 +60,7 @@ The verdict that changes is one half of a finding whose own page says that it is
 ## Limits
 
 - All dates were used before. This corrects inputs and adds no new evidence about listeners.
-- We planned only the first page of the table. The other tests were chosen because they ran with these files and one command. About 40 more programs and recounts name one of the three tags and read a heading. We did not run them. Results on the *side* of a turn deserve a second look first.
+- We planned only the first page of the table. The other tests were chosen because they ran with these files and one command. About 40 more programs and recounts name one of the three tags and read a heading. We did not run them. Results on the *side* of a turn deserve a second look first. They [have been run since](../experiments/compass-audit/README.md): five more verdicts depend on which sensor is wrong. If it is the accelerometer, three stay and T-945 is open instead of retired. The fifth, T-1614, would then pass, but it cannot claim that.
 - Our plan first quoted only a part of the rule for prediction 1. By that part it would have passed. The [plan](../experiments/compass-repair/plan.md#outcome-2026-12-22) says so.
 - We have not asked the authors of the data. The error may lie in the public files only, and we say nothing about their paper.
 

@@ -1,0 +1,7 @@
+below 30 m: 18 tags, 8172 windows of 2 s on a side, on the RIGHT 71%, over half in 16, two-sided p 0.0013; 09_234a 71 (142), 09_235a 73 (240), 09_237d 90 (832), 09_240a 81 (646), 09_244a 48 (691), 09_245b 72 (256), 10_256a 85 (1553), 10_261a 86 (222), 10_261m 59 (27), 10_265a 85 (420), 10_265m 78 (1252), 11_224a 68 (166), 11_244a 0 (23), 11_244b 80 (20), 11_245a 79 (344), 11_246a 62 (395), 14_263m 82 (564), 14_264m 71 (379)
+below 30 m, 60 to 120 degrees: 15 tags, 5636 windows of 2 s on a side, on the RIGHT 77%, over half in 14, two-sided p 0.0001; 09_234a 71 (79), 09_235a 73 (161), 09_237d 93 (652), 09_240a 83 (449), 09_244a 49 (441), 09_245b 76 (171), 10_256a 88 (1060), 10_261a 86 (138), 10_265a 89 (292), 10_265m 79 (952), 11_224a 66 (115), 11_245a 75 (197), 11_246a 70 (236), 14_263m 85 (417), 14_264m 74 (276)
+5 to 30 m of the same dives: 10 tags, 763 windows of 2 s on a side, on the RIGHT 40%, over half in 4, two-sided p 0.2734; 09_234a 40 (40), 09_235a 10 (20), 09_240a 80 (101), 09_244a 60 (193), 09_245b 8 (38), 10_256a 40 (82), 10_265a 72 (60), 10_265m 66 (80), 11_246a 6 (33), 14_263m 14 (116)
+8 whales like these would pass in 63% of draws
+9 whales like these would pass in 61% of draws
+10 whales like these would pass in 65% of draws
+11 whales like these would pass in 77% of draws

@@ -1,0 +1,14 @@
+test: 1234 pairs on 52 days
+  0 to 2 km apart: 550 pairs on 48 days, the heaviest day has 29% of the weight
+  2 to 3 km apart: 299 pairs on 17 days, the heaviest day has 46% of the weight
+  3 to 20 km apart: 385 pairs on 10 days, the heaviest day has 52% of the weight
+  ble508: 1003 pairs, 376 near, 364 far
+  ble501: 108 pairs, 67 near, 17 far
+  sav505: 0 pairs, 0 near, 0 far
+  sav509: 43 pairs, 36 near, 4 far
+  sav510: 0 pairs, 0 near, 0 far
+  sav679: 10 pairs, 8 near, 0 far
+  wil379: 4 pairs, 3 near, 0 far
+  wil504: 28 pairs, 27 near, 0 far
+  wil511: 5 pairs, 5 near, 0 far
+  wil532: 33 pairs, 28 near, 0 far

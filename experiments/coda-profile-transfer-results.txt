@@ -1,0 +1,77 @@
+{
+  "counts": {
+    "bad_date_or_count": 36,
+    "collapsed_repeat": 725,
+    "missing_context": 1408,
+    "rows": 24237,
+    "target_cells": 3706,
+    "valid_vectors": 22068
+  },
+  "score": {
+    "dates": 195,
+    "eligible_cells": 3304,
+    "gain_ci95_year_resampling_equal_date_weight": {
+      "count_only_minus_exact": [
+        0.08638158340039435,
+        0.10827434846304652
+      ],
+      "zero_minus_exact": [
+        0.06535436891852102,
+        0.11531658808540692
+      ]
+    },
+    "gain_ci95_year_resampling_equal_year_sensitivity": {
+      "count_only_minus_exact": [
+        0.08383660505829778,
+        0.11372193048201358
+      ],
+      "zero_minus_exact": [
+        0.08565691573942366,
+        0.12027402922645138
+      ]
+    },
+    "loss_mae_equal_date": {
+      "count_only_mean_form_cells_per_context_sensitivity": 0.20711032043826616,
+      "count_only_median_form_cells_per_context": 0.20543979390394468,
+      "count_only_pooled_unique_vectors_sensitivity": 0.21227355297564202,
+      "exact_form": 0.10974685295035908,
+      "zero": 0.1985270436334413
+    },
+    "meets_floor": true,
+    "omission": {
+      "clan": {
+        "min_exact_minus_count_gain": 0.09189512952814144,
+        "min_exact_minus_zero_gain": 0.07297760544847354,
+        "n": 7
+      },
+      "date": {
+        "min_exact_minus_count_gain": 0.09404798526920038,
+        "min_exact_minus_zero_gain": 0.08710645974757569,
+        "n": 195
+      },
+      "year": {
+        "min_exact_minus_count_gain": 0.09301424563442366,
+        "min_exact_minus_zero_gain": 0.0844361526288299,
+        "n": 21
+      }
+    },
+    "paired_cell_wins": {
+      "count_only": {
+        "exact_losses": 870,
+        "exact_wins": 2434,
+        "ties": 0
+      },
+      "zero": {
+        "exact_losses": 1069,
+        "exact_wins": 2235,
+        "ties": 0
+      }
+    },
+    "sign_agreement": {
+      "count_only_median_form_cells_per_context": 0.7551452784503632,
+      "exact_form": 0.8126513317191283
+    },
+    "target_clans": 7,
+    "years": 21
+  }
+}

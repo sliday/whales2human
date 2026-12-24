@@ -1,0 +1,19 @@
+1. planned verdict with random seeds 1 to 200: {'undecided': 105, 'no reaction of a tenth': 95}
+   lower end of the near range 0.8921 to 0.9071, middle 0.8997
+2. slow with slow, calls 10 to 30 s after arrival, observed / due
+usual level from 2 to 5 minutes away
+   5-10 km: 215 / 307 = 0.70 (0.54 to 0.85), 146 days
+   10-20 km: 1537 / 2945 = 0.52 (0.47 to 0.57), 245 days
+   20-30 km: 3697 / 6351 = 0.58 (0.54 to 0.62), 288 days
+   30-45 km: 6409 / 8588 = 0.75 (0.72 to 0.77), 304 days
+   45-60 km: 4504 / 5224 = 0.86 (0.83 to 0.89), 278 days
+   60-90 km: 1457 / 1629 = 0.89 (0.85 to 0.94), 213 days
+   10-45 km: 11643 / 17884 = 0.65 (0.62 to 0.68), 321 days
+usual level from all 5 minutes either side
+   5-10 km: 215 / 283 = 0.76 (0.60 to 0.90), 146 days
+   10-20 km: 1537 / 2652 = 0.58 (0.53 to 0.63), 245 days
+   20-30 km: 3697 / 5973 = 0.62 (0.58 to 0.65), 288 days
+   30-45 km: 6409 / 8390 = 0.76 (0.74 to 0.79), 304 days
+   45-60 km: 4504 / 5161 = 0.87 (0.84 to 0.90), 278 days
+   60-90 km: 1457 / 1606 = 0.91 (0.86 to 0.96), 213 days
+   10-45 km: 11643 / 17015 = 0.68 (0.66 to 0.71), 321 days

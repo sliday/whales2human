@@ -1,0 +1,33 @@
+panel rule group masked(n issued kept control) known(n issued kept control) correct(issued kept control) unseen(n issued kept control)
+all joint known 0 0 0 0 137 116 95 95 97 82 81 0 0 0 0
+all joint masked 137 57 31 32 0 0 0 0 0 0 0 0 0 0 0
+all joint 5130 0 0 0 0 0 0 0 0 0 0 0 16 0 0 0
+all joint ch1 0 0 0 0 0 0 0 0 0 0 0 13 8 6 6
+all joint ch2 0 0 0 0 0 0 0 0 0 0 0 13 8 6 6
+all scores known 0 0 0 0 137 116 104 104 97 87 88 0 0 0 0
+all scores masked 137 57 55 54 0 0 0 0 0 0 0 0 0 0 0
+all scores 5130 0 0 0 0 0 0 0 0 0 0 0 16 0 0 0
+all scores ch1 0 0 0 0 0 0 0 0 0 0 0 13 8 8 8
+all scores ch2 0 0 0 0 0 0 0 0 0 0 0 13 8 8 8
+all radius known 0 0 0 0 137 116 105 105 97 91 89 0 0 0 0
+all radius masked 137 57 31 30 0 0 0 0 0 0 0 0 0 0 0
+all radius 5130 0 0 0 0 0 0 0 0 0 0 0 16 0 0 0
+all radius ch1 0 0 0 0 0 0 0 0 0 0 0 13 8 6 6
+all radius ch2 0 0 0 0 0 0 0 0 0 0 0 13 8 6 6
+all blocked by joint [(('known', 'both'), 1), (('known', 'radius'), 9), (('known', 'scores'), 11), (('masked', 'both'), 2), (('masked', 'radius'), 24)]
+clean joint known 0 0 0 0 82 74 65 65 62 57 57 0 0 0 0
+clean joint masked 82 38 16 16 0 0 0 0 0 0 0 0 0 0 0
+clean joint 5130 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0
+clean joint ch1 0 0 0 0 0 0 0 0 0 0 0 13 8 6 6
+clean joint ch2 0 0 0 0 0 0 0 0 0 0 0 13 8 6 6
+clean scores known 0 0 0 0 82 74 74 74 62 62 62 0 0 0 0
+clean scores masked 82 38 37 37 0 0 0 0 0 0 0 0 0 0 0
+clean scores 5130 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0
+clean scores ch1 0 0 0 0 0 0 0 0 0 0 0 13 8 8 8
+clean scores ch2 0 0 0 0 0 0 0 0 0 0 0 13 8 8 8
+clean radius known 0 0 0 0 82 74 65 65 62 57 57 0 0 0 0
+clean radius masked 82 38 16 16 0 0 0 0 0 0 0 0 0 0 0
+clean radius 5130 0 0 0 0 0 0 0 0 0 0 0 3 0 0 0
+clean radius ch1 0 0 0 0 0 0 0 0 0 0 0 13 8 6 6
+clean radius ch2 0 0 0 0 0 0 0 0 0 0 0 13 8 6 6
+clean blocked by joint [(('known', 'radius'), 9), (('masked', 'both'), 1), (('masked', 'radius'), 21)]

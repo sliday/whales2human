@@ -1,0 +1,39 @@
+S01 n 59
+all movable/groups 8 2 ms gain rotated specific bound peak; factor 0.256515 0.341117 -0.084602 0.210922 0.550799 2277/3200 specific on movable -0.742675
+091b movable/groups 8 2 ms gain rotated specific bound peak; factor 0.367473 0.473226 -0.105752 0.263653 0.716435 2277/3200 specific on movable -0.742675
+097a movable/groups 8 2 ms gain rotated specific bound peak; factor 0.278374 0.384127 -0.105752 0.263653 0.659710 259/440 specific on movable -0.742675
+100b movable/groups 4 1 ms gain rotated specific bound peak; factor 0.374311 0.521400 -0.147090 0.198578 0.722971 2277/3200 specific on movable -2.353438
+115b movable/groups 8 2 ms gain rotated specific bound peak; factor 0.016018 0.121771 -0.105752 0.263653 0.039283 135250/176143 specific on movable -0.742675
+133b movable/groups 4 1 ms gain rotated specific bound peak; factor 0.246397 0.205059 0.041337 0.065074 0.625842 259/440 specific on movable 0.868088
+inventory vectors log2 ever simultaneous gain range 24 4.58496 8 8 0.190375 0.491858
+replay vectors log2 ever simultaneous gain range 12 3.58496 6 6 0.190375 0.273787
+order vectors log2 ever simultaneous gain range 12 3.58496 6 6 0.190375 0.273787
+highest level, n, REC, flips (A,B,old sign) (2, 4, 'sw100b001_131', ((2972, 2973, -1), (2974, 2975, -1), (2976, 2977, 1), (2993, 2994, 1)))
+rejected (0, 2, 'sw133b002_8905', ((3745, 3746, 1), (3758, 3759, -1)))
+S19A n 57
+all movable/groups 8 2 ms gain rotated specific bound peak; factor 0.317877 0.402479 -0.084602 0.210922 0.594893 2277/3200 specific on movable -0.742675
+091b movable/groups 8 2 ms gain rotated specific bound peak; factor 0.405168 0.510920 -0.105752 0.263653 0.743257 2277/3200 specific on movable -0.742675
+097a movable/groups 8 2 ms gain rotated specific bound peak; factor 0.317383 0.423135 -0.105752 0.263653 0.686717 2277/3200 specific on movable -0.742675
+100b movable/groups 4 1 ms gain rotated specific bound peak; factor 0.451013 0.598103 -0.147090 0.198578 0.778088 2277/3200 specific on movable -2.353438
+115b movable/groups 8 2 ms gain rotated specific bound peak; factor 0.092721 0.198473 -0.105752 0.263653 0.098616 135250/176143 specific on movable -0.742675
+133b movable/groups 4 1 ms gain rotated specific bound peak; factor 0.323099 0.281762 0.041337 0.065074 0.672598 2277/3200 specific on movable 0.868088
+inventory vectors log2 ever simultaneous gain range 24 4.58496 8 8 0.251737 0.553221
+replay vectors log2 ever simultaneous gain range 12 3.58496 6 6 0.251737 0.335149
+order vectors log2 ever simultaneous gain range 12 3.58496 6 6 0.251737 0.335149
+highest level, n, REC, flips (A,B,old sign) (2, 4, 'sw100b001_131', ((2934, 2935, -1), (2936, 2937, -1), (2938, 2939, 1), (2955, 2956, 1)))
+rejected (0, 2, 'sw133b002_8905', ((3838, 3839, 1), (3851, 3852, -1)))
+May n 22
+all movable/groups 0 0 ms gain rotated specific bound peak; factor 0.166681 0.166681 0.000000 0.000000 0.303251 256675/105847 specific on movable NA
+140b movable/groups 0 0 ms gain rotated specific bound peak; factor -0.855462 -0.855462 0.000000 0.000000 0.000000 0 specific on movable NA
+143a movable/groups 0 0 ms gain rotated specific bound peak; factor 1.188824 1.188824 0.000000 0.000000 3.550827 19169/4400 specific on movable NA
+inventory vectors log2 ever simultaneous gain range 1 0.00000 0 0 0.166681 0.166681
+replay vectors log2 ever simultaneous gain range 1 0.00000 0 0 0.166681 0.166681
+order vectors log2 ever simultaneous gain range 1 0.00000 0 0 0.166681 0.166681
+May-alt n 15
+all movable/groups 2 1 ms gain rotated specific bound peak; factor -0.690028 -0.696902 0.006875 0.045825 0.000000 0 specific on movable 0.068750
+140a movable/groups 0 0 ms gain rotated specific bound peak; factor -0.855462 -0.855462 0.000000 0.000000 0.000000 0 specific on movable NA
+143a movable/groups 2 1 ms gain rotated specific bound peak; factor -0.524593 -0.538343 0.013750 0.091650 0.000000 0 specific on movable 0.068750
+inventory vectors log2 ever simultaneous gain range 2 1.00000 2 2 -0.703777 -0.690028
+replay vectors log2 ever simultaneous gain range 2 1.00000 2 2 -0.703777 -0.690028
+order vectors log2 ever simultaneous gain range 2 1.00000 2 2 -0.703777 -0.690028
+highest level, n, REC, flips (A,B,old sign) (2, 2, 'sw140a_Coda_3', ((3, 4, -1), (5, 6, 1)))

@@ -1,0 +1,34 @@
+components [np.int64(59), np.int64(64), np.int64(66), np.int64(83), np.int64(85), np.int64(97), np.int64(98), np.int64(101), np.int64(122), np.int64(123), np.int64(125), np.int64(130), np.int64(132), np.int64(133), np.int64(138), np.int64(161)]
+kind variant pos pairs_changed first_hits rerank_hits base_hits base_wrong gate_hits gate_wrong
+delete 000 21 0 28 28 27 0 27 0
+delete 001 21 0 28 27 27 0 26 0
+delete 010 21 0 28 28 25 0 25 0
+delete 011 21 0 28 27 25 0 24 0
+delete 100 0 8 28 28 3 0 3 0
+delete 101 0 8 28 27 3 0 3 0
+delete 110 0 8 28 28 3 0 3 0
+delete 111 0 8 28 27 3 0 3 0
+fixed all 0 8 28 28 5 0 5 0
+fixed positive 0 6 28 28 4 0 4 0
+fixed negative 21 5 28 28 27 0 27 0
+delete 105 alternative components 15
+first_hits 28 28.0 28 block mean 28.0
+rerank_hits 28 28.0 28 block mean 28.0
+base_hits 27 27.0 28 block mean 27.038
+base_wrong 0 0.0 0 block mean 0.0
+gate_hits 27 27.0 28 block mean 27.038
+gate_wrong 0 0.0 0 block mean 0.0
+fit_swap 21 alternative components 15
+first_hits 28 28.0 28 block mean 28.0
+rerank_hits 28 28.0 28 block mean 28.0
+base_hits 26 28.0 28 block mean 27.8
+base_wrong 0 0.0 0 block mean 0.0
+gate_hits 26 28.0 28 block mean 27.8
+gate_wrong 0 0.0 0 block mean 0.0
+all_swap 21 alternative components 15
+first_hits 28 28.0 28 block mean 28.0
+rerank_hits 27 28.0 28 block mean 27.867
+base_hits 15 28.0 28 block mean 27.133
+base_wrong 0 0.0 0 block mean 0.0
+gate_hits 15 28.0 28 block mean 27.033
+gate_wrong 0 0.0 0 block mean 0.0

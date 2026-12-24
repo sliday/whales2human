@@ -1,0 +1,75 @@
+same adult photographed again 2 to 20 min after this code (2015 left out)
+  F      2334 cases    1.7%
+  NNF     815 cases    1.1%
+  ESCF    173 cases    3.5%
+  FF       38 cases    0.0%
+  ESF      18 cases    0.0%
+  SLOWF    11 cases    9.1%
+  SF      166 cases   34.9%
+  LD      117 cases   52.1%
+  RD      122 cases   50.8%
+  LOB      42 cases   59.5%
+
+F only, the frozen rule
+  2 adults: calf 29 of 57 = 51%, no calf 239 of 347 = 69%
+  3 adults: calf 2 of 20 = 10%, no calf 25 of 59 = 42%
+  main: calf beside them, all adults gone in 60 s        -0.182  (-0.292 to -0.072)  p 0.0012  77 against 406, 220 days
+  not matched: calf here against calf elsewhere that day -0.107  (-0.250 to +0.035)  p 0.1409  77 against 102, 103 days
+  company of calves: calf elsewhere against none         -0.040  (-0.150 to +0.070)  p 0.4798  102 against 304, 200 days
+  three or more adults: does a second one follow         -0.432  (-0.607 to -0.256)  p 0.0000  50 against 80, 89 days
+
+F, NNF, ESCF
+  2 adults: calf 139 of 230 = 60%, no calf 239 of 347 = 69%
+  3 adults: calf 17 of 60 = 28%, no calf 25 of 59 = 42%
+  main: calf beside them, all adults gone in 60 s        -0.094  (-0.176 to -0.013)  p 0.0234  290 against 406, 267 days
+  not matched: calf here against calf elsewhere that day -0.058  (-0.176 to +0.060)  p 0.3368  290 against 102, 174 days
+  company of calves: calf elsewhere against none         -0.040  (-0.150 to +0.070)  p 0.4798  102 against 304, 200 days
+  three or more adults: does a second one follow         -0.235  (-0.373 to -0.097)  p 0.0008  98 against 80, 115 days
+
+nine codes of a deep dive
+  2 adults: calf 153 of 235 = 65%, no calf 244 of 353 = 69%
+  3 adults: calf 17 of 60 = 28%, no calf 27 of 64 = 42%
+  main: calf beside them, all adults gone in 60 s        -0.050  (-0.129 to +0.028)  p 0.2100  295 against 417, 268 days
+  not matched: calf here against calf elsewhere that day -0.004  (-0.114 to +0.105)  p 0.9360  295 against 106, 175 days
+  company of calves: calf elsewhere against none         -0.046  (-0.156 to +0.063)  p 0.4050  106 against 311, 202 days
+  three or more adults: does a second one follow         -0.227  (-0.355 to -0.099)  p 0.0005  98 against 85, 115 days
+
+the nine and SF (not a deep dive)
+  2 adults: calf 153 of 241 = 63%, no calf 246 of 373 = 66%
+  3 adults: calf 18 of 66 = 27%, no calf 28 of 74 = 38%
+  main: calf beside them, all adults gone in 60 s        -0.030  (-0.107 to +0.046)  p 0.4399  307 against 447, 270 days
+  not matched: calf here against calf elsewhere that day +0.013  (-0.090 to +0.115)  p 0.8083  307 against 116, 176 days
+  company of calves: calf elsewhere against none         -0.050  (-0.156 to +0.056)  p 0.3581  116 against 331, 207 days
+  three or more adults: does a second one follow         -0.170  (-0.299 to -0.042)  p 0.0095  118 against 102, 122 days
+
+nine codes of a deep dive, main row, cut in other ways
+  two adults only                                        -0.033  (-0.120 to +0.054)  p 0.4555  235 against 353, 255 days
+  three adults only                                      -0.170  (-0.353 to +0.014)  p 0.0701  60 against 64, 91 days
+  the calf did not dive too                              -0.066  (-0.148 to +0.015)  p 0.1106  270 against 417, 264 days
+  without 2015                                           -0.050  (-0.142 to +0.042)  p 0.2838  264 against 332, 234 days
+  2005 to 2011                                           -0.065  (-0.160 to +0.030)  p 0.1809  212 against 265, 191 days
+  2012 to 2016                                           +0.003  (-0.141 to +0.146)  p 0.9693  83 against 152, 77 days
+  without family ?                                       -0.048  (-0.137 to +0.041)  p 0.2889  219 against 328, 214 days
+  without family A                                       -0.057  (-0.140 to +0.026)  p 0.1761  238 against 376, 242 days
+  without family D                                       -0.053  (-0.132 to +0.027)  p 0.1943  290 against 415, 267 days
+  without family F                                       -0.063  (-0.154 to +0.029)  p 0.1809  217 against 324, 212 days
+  without family J                                       -0.045  (-0.128 to +0.037)  p 0.2841  273 against 366, 247 days
+  without family N                                       -0.050  (-0.129 to +0.029)  p 0.2151  293 against 416, 268 days
+  without family R                                       -0.064  (-0.148 to +0.020)  p 0.1346  276 against 387, 254 days
+  without family S                                       -0.051  (-0.132 to +0.029)  p 0.2078  293 against 371, 254 days
+  without family T                                       -0.045  (-0.124 to +0.033)  p 0.2586  281 against 394, 265 days
+  without family U                                       -0.032  (-0.118 to +0.054)  p 0.4666  275 against 380, 261 days
+
+lone adult beside a calf dives: 664 times on 230 days, the calf photographed diving too in 94
+
+made-up dives on these clusters
+made-up world                                                YES    NO     ?   OPP | same<0  elsewh<0  second<0
+no link                                                      2.8  94.8   0.0   2.4 |   3.2       4.6       4.2
+no link, families with calves dive together less             2.0  93.4   0.0   4.6 |   2.4       3.0       4.0
+no link, second dive missed in 10% more calf cases          36.6  63.4   0.0   0.0 |  25.0       2.6      11.2
+no link, second dive missed in 25% more calf cases          96.0   4.0   0.0   0.0 |  79.4       4.4      44.8
+whales that keep calves always dive together less (25%)     71.8  28.2   0.0   0.0 |   3.8      76.8      27.8
+1 in 7 holds back                                           66.4  33.6   0.0   0.0 |  43.8       5.0       3.8
+1 in 4 holds back                                           96.6   3.4   0.0   0.0 |  79.0       3.6       4.2
+1 in 3 holds back                                          100.0   0.0   0.0   0.0 |  93.4       2.2       4.6
+1 in 2 holds back                                          100.0   0.0   0.0   0.0 | 100.0       3.6       3.0

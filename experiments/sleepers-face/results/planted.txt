@@ -1,0 +1,4 @@
+spread 20 degrees: companion found 0.99, compass found 1.00
+spread 40 degrees: companion found 0.85, compass found 0.85
+spread 60 degrees: companion found 0.31, compass found 0.31
+spread random degrees: companion found 0.04, compass found 0.02

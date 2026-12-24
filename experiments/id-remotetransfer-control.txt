@@ -1,0 +1,35 @@
+older A/F&U/R 0.312862 0.323771
+older A/R/F&U 0.454983 0.576801
+older F&U/A/R 0.158822 0.093131
+older F&U/R/A 0.292761 0.318283
+older R/A/F&U 0.394377 0.357946
+older R/F&U/A 0.386195 0.330067
+ranks older 4 4
+systematic recordings A/F&U/R 0.390741 0.469753
+systematic recordings A/R/F&U 0.362963 0.13642
+systematic recordings F&U/A/R 0.14321 0.275309
+systematic recordings F&U/R/A 0.337654 0.275309
+systematic recordings R/A/F&U 0.271605 0.254938
+systematic recordings R/F&U/A 0.493827 0.588272
+ranks systematic recordings 2 2
+1st clicks A/F&U/R 0.189899 0.249663
+1st clicks A/R/F&U 0.319529 0.277441
+1st clicks F&U/A/R 0.342088 0.353704
+1st clicks F&U/R/A 0.43468 0.437037
+1st clicks R/A/F&U 0.375421 0.3133
+1st clicks R/F&U/A 0.338384 0.368855
+ranks 1st clicks 6 6
+matched A/F&U/R 0.333333 0.666667
+matched A/R/F&U 0.555556 0.333333
+matched F&U/A/R 0.111111 0.138889
+matched F&U/R/A 0.555556 0.138889
+matched R/A/F&U 0.111111 0.194444
+matched R/F&U/A 0.333333 0.527778
+ranks matched 3 1
+Remote A/F&U/R 0.194444 0.416667
+Remote A/R/F&U 0.416667 0.194444
+Remote F&U/A/R 0.111111 0.25
+Remote F&U/R/A 0.555556 0.472222
+Remote R/A/F&U 0.25 0.111111
+Remote R/F&U/A 0.472222 0.555556
+ranks Remote 5 3

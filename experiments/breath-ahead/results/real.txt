@@ -1,0 +1,9 @@
+875 rests between hunts on 87 tags, 70 dates; rest 13.8 min (middle half 10.5 to 18.1), hunt 37.5 min (31.7 to 42.4); by place Azores 23, Dominica 17, GoM 10, Mediterranean 4, Norway 9, not named 24
+THE VOTE, length of the next hunt: 87 tags, 875 rests, slope -0.07 (95% -0.28 to +0.17), one-sided p 0.7542
+greatest depth of the next hunt, km: 87 tags, 875 rests, slope +0.15 (95% +0.02 to +0.33), one-sided p 0.0096
+   Azores: 23 tags, 223 rests, slope +0.40 (95% -0.13 to +1.33), one-sided p 0.0186
+   Dominica: 17 tags, 113 rests, slope +0.15 (95% -0.11 to +0.45), one-sided p 0.0530
+   GoM: 10 tags, 77 rests, slope +0.30 (95% +0.02 to +0.57), one-sided p 0.0210
+   Norway: 9 tags, 105 rests, slope -0.29 (95% -0.59 to +0.57), one-sided p 0.8928
+   not named: 24 tags, 327 rests, slope -0.38 (95% -0.75 to -0.08), one-sided p 0.9876
+the rest itself, by the last hunt (log), its depth (km), last click (km), first click of the next (km), place in the record: -0.052 +0.171 +0.594 +0.629 +0.001

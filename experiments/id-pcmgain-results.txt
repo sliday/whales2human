@@ -1,0 +1,9 @@
+reverse, candidate pairs, attempted keys, verified 0 9468 2152137 109
+reverse, candidate pairs, attempted keys, verified 1 9320 2157560 0
+known >=4096, verified, missed 109 109 []
+outside all exact edges, outside components 0 0
+verified by day Counter({'same': 67, 'unknown': 42})
+gain, n, eligible, indexed, recovered, eligible recovered 0.5 362 278 362 278 278
+gain, n, eligible, indexed, recovered, eligible recovered -0.5 362 278 362 278 278
+gain, n, eligible, indexed, recovered, eligible recovered 1.5 362 330 362 330 330
+gain, n, eligible, indexed, recovered, eligible recovered -1.5 362 330 362 330 330

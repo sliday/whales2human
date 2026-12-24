@@ -1,8 +1,38 @@
 # T-63 · Are the seven W04 transfer hits real seven-click codas?
 
-**Status: open. No target located, no clip cut, nothing counted.** The [frozen plan](../../experiments/w04-blind-recount-plan.md) is unchanged. Under its identification rule, none of the four matched cases on tapes with public cuts was located, and five of the seven hits were not identified in the public audio checked. Owner [@vsem-azamat](https://github.com/vsem-azamat) · [#63](https://github.com/DenisSergeevitch/whales2human/pull/63).
+**Status: open. No target located, no clip cut, nothing counted.** The [frozen plan](../../experiments/w04-blind-recount-plan.md) is unchanged. Under its identification rule, none of the four matched cases on tapes with public cuts was located, and five of the seven hits were not identified in the public audio checked. On the museum's whole-tape masters of all 11 Watkins tapes ([#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818)), the same rule again located none of the 19 matched cases. What is missing now is where each coda sits on its tape, not the audio. Owner [@vsem-azamat](https://github.com/vsem-azamat) · [#63](https://github.com/DenisSergeevitch/whales2human/pull/63), [#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818).
 
 **Question.** [#28](https://github.com/DenisSergeevitch/whales2human/pull/28) scored the frozen [W04](../../discoveries/fourth-click.md) rule on Caribbean encounters outside the published W04 comparison ([Vachon et al. 2022](../../SOURCES.md#s28v-caribbean-repertoires)). **7 of 19** matched sharp openings reached seven clicks, against **0.33 expected** from mild peers. Each of those seven is a row in an annotation table, with 7–10 annotated clicks. Are they single codas of at least seven clicks from one caller? A row could also be two codas run together, a coda plus another whale's clicks, or a coda plus echoes. If the hits are boundary artefacts, the transfer measures where an annotator closed a coda ([T03](endings.md)). This audits the annotation of #28's encounters. Any novelty belongs to the published W04 comparison, not to this check.
+
+## On the museum's master tapes
+
+*[#1818](https://github.com/DenisSergeevitch/whales2human/pull/1818), 2026-12-23. [Plan](../../experiments/w04-master-recount-plan.md) committed at `9efd2e7` before any coda was located, with dated notes before and after the run. [Full output](../../experiments/w04-master-recount-locate.txt).*
+
+On 22 December @ponikarovskii [found](https://github.com/DenisSergeevitch/whales2human/issues/1062#issuecomment-7968125548) that the New Bedford Whaling Museum's catalogue holds digitised master files of the Watkins tapes ([S1818M](../../SOURCES.md#s1818m-watkins-master-tapes)). Each is a whole tape of 25–30 minutes per hydrophone channel, not a short cut. The museum has masters for all 11 tapes in #28's design, including the five with no public cut (81031, 81032, 84015, 90036, 90040). We searched 39 channel files, one digitisation per tape, with #63's frozen rule: the same detector, the annotated interval pattern within 3 ms, exactly one fitting event, and the 5 % decoy gate. Reading A used the annotated gaps as given. Reading B used one time scale per tape, chosen on ordinary codas only.
+
+**Result: none of the 7 hits and none of the 19 matched cases was located under either reading. No clip was cut and nothing was counted.** The plan had named this outcome as uninformative.
+
+| Hit (coda#) | Tape | Reading A | Reading B |
+| --- | --- | --- | --- |
+| 19810347 | 81032 | Fits once; unreliable | Fits once; unreliable |
+| 19900339 | 90009 | No fit | Fits once; unreliable |
+| 19900668 | 90040 | Ambiguous, 2 events | Ambiguous, 3 events |
+| 19900686 | 90033 | No fit | No fit |
+| 20180873, 20181060, 20181071 | `DSWP18_` files | No master | No master |
+
+"Unreliable" means that codas with the same click count from other years, which cannot be on the tape, were also located once on that tape in 5 % of searches or more. The six matched non-hits on Watkins tapes were ambiguous (2–12 events) or fit once but unreliably. The 20 peers on Watkins tapes and the one unmatched sharp case there were ambiguous, unreliable or without a fit. Of the 788 annotated codas of these 11 tapes, 7 were located under reading A and 11 under reading B; six of them, under either reading, are on tape 81032.
+
+**Two separate failures.** Lack of specificity explains the ambiguous and the unreliable hits (19810347 and 19900668, and 19900339 under reading B). It does not explain why 19900339 and 19900686 have no fit under reading A. **The cause of those two is unknown.** The tape and the annotation may run on different time bases, the detector may have missed a click, or the file may not cover the part of the tape that holds the coda.
+
+**The choice of digitisation matters.** For each tape we searched the files with the highest sample rate. A later exploratory test, kept out of this result ([#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095)), found that the codas of 90033 line up in number order at scale 1 on the museum's 60.6 kHz file of channel 4, which we had set aside, but not on the 192 kHz files searched here. The 192 kHz files of 90033 therefore probably run on another time base than the annotation. The same may hold for 90007, 90008, 90009 and 90011.
+
+**Why the rule is not specific on whole tapes.** The detector finds 2.8–10.1 peaks per second on each channel. Over 25–30 minutes and 2–4 channels, a 3 ms match to a pattern of five to eight clicks is no longer specific. Under reading A, codas from other years fit exactly once in **14–35 %** of searches at 6 clicks and **8.5–35 %** at 7 clicks. At 9–12 clicks the rate is below 5 % on 9 of the 11 tapes (0.4–7.3 % overall), and at 8 clicks on three: 81031 (30/603), 81032 (16/603) and 90011 (23/627). It is also below 5 % at 5 clicks on 90007, 90033, 90036 and 90040 (0.04–2.2 %), but not because the search is selective there: nearly every such search fits at two or more places and is ambiguous. The public cuts failed the same way on a smaller scale ([below](#which-audio-we-could-not-obtain-or-align)).
+
+**Reading B carries no information about the time base.** On every tape, 92–100 % of ordinary own codas fit somewhere, but so did 72–100 % of 5-click codas from other years. The chosen scales (0.9225–1.1175) do not agree with those fitted on the public cuts of the same tapes: 90007 1.045 against 1.070, 90009 0.9225 against 1.075, 90033 1.1175 against 1.095, 90039 0.9875 against 1.055. As the maintainer noted in review, the plan's 60 % rule needs a margin over the foreign rate. Any margin above 0.07 makes reading B equal to reading A on all 11 tapes, so the outcome stays the same.
+
+**What the masters do and do not give.** They are a new copy of the four tapes that hold 4 of the 7 hits: 81032, 90009, 90033 and 90040. The 1984 tape, the April 1990 tapes and 90033 are at 192 kHz, the others at 60.6 kHz. Whether each file covers its whole tape is not known. Even with all four located, the hits would stay below #63's guard of 5 of 7, so no verdict on #28 can come from these tapes alone. A per-hit count needs a time anchor: the start or click times of the annotated codas on their tapes. With those, a coda could be searched within a few seconds instead of half an hour.
+
+**Not tried here.** Two exploratory routes remained, each needing its own plan and decoy test. If S28V coda numbers follow tape time, the tape's codas could be aligned in order; [#2095](https://github.com/DenisSergeevitch/whales2human/pull/2095) takes this up. On 90009 and 90033, the search could be limited to the spans covered by the public cuts.
 
 ## Which audio we could not obtain or align
 
@@ -43,8 +73,8 @@ At scale 1 the same counts were 5/78 against 25/400, 12/46 against 99/400, 15/77
 
 | Still needed | Why | Holder |
 | --- | --- | --- |
-| Tapes 81032 and 90040 (hits), and 81031, 84015, 90036 for the full design, as digitised for S28V | No cut in the public copies checked | Watkins database curators (WHOI) and the S28V authors |
-| The time base or click times behind the S28V 1990 annotation | The public cuts of 90009 and 90033 differ in time base. The frozen rule did not locate their targets | S28V authors |
+| ~~Tapes 81032 and 90040 (hits), and 81031, 84015, 90036 for the full design~~ | Obtained on 2026-12-23 as museum masters ([above](#on-the-museums-master-tapes), [S1818M](../../SOURCES.md#s1818m-watkins-master-tapes)) | — |
+| The start or click times of the S28V codas on the Watkins tapes, or the time base behind them | Neither the public cuts nor the whole-tape masters let the frozen rule locate the targets by pattern alone | S28V authors |
 | The three `DSWP18_` files of the hits, the `ST_` and 2019–2020 files for the full design | Not identified in the public snippets checked | Dominica Sperm Whale Project; the 2019–2020 surveys are the S28V authors' own |
 
 A verdict needs at least **5 of the 7 hits** located. The request is for local analysis only. Clips would stay outside the repository, and only per-case verdicts and aggregate counts would be published, with credit.

@@ -1,0 +1,6 @@
+archive times + 0 h  all losses      losses 117  meetings 38  watched 719  by accident 27.3 (10.6 to 47.3)  ratio 1.39  p 0.145
+archive times + 0 h  lasting losses  losses  53  meetings 13  watched 341  by accident 11.4 (0.0 to 27.5)  ratio 1.14  p 0.373
+   by the planned rule: UNDECIDED
+archive times + 6 h  all losses      losses 117  meetings 39  watched 715  by accident 27.5 (10.9 to 47.7)  ratio 1.42  p 0.125
+archive times + 6 h  lasting losses  losses  53  meetings 13  watched 337  by accident 11.5 (0.0 to 27.2)  ratio 1.13  p 0.376
+   by the planned rule: UNDECIDED

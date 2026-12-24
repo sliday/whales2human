@@ -1,0 +1,31 @@
+locator counts Counter({'link': 14, 'other': 11, 'weak': 8, 'margin': 6})
+four-click candidates on files, full, off-locator full 39 23 3
+blind discordant, masked raw unique 0 2 2
+placebos clip line similar [(273, 883, '0')]
+all proposal dates, id, type, status, count
+2005-01-23 5561 4-NOISE link 1
+2005-01-23 5703 4R1 link 1
+2005-02-01 5130 4D link 2
+2005-02-07 5130 4D link 2
+2005-02-07 5130 4D weak 5
+2005-02-11 5722 4D weak 3
+2005-02-15 5130 4D link 1
+2005-02-15 5722 4D link 4
+2005-02-15 5722 4D margin 2
+2005-02-27 5722 4D link 3
+2005-02-27 5722 4D margin 4
+linked files, components, touch prior, lone, no other eligible 14 14 3 10 13
+35 35 2 0 2005-01-23 5703 1
+36 36 2 1 2005-01-23 5561 1
+165 165 2 1 2005-02-01 5130 1
+166 166 2 1 2005-02-01 5130 2
+273 273 1 0 2005-02-07 5130 1
+274 274 1 0 2005-02-07 5130 1
+296 296 1 0 2005-02-15 5722 1
+297 297 1 0 2005-02-15 5722 1
+300 300 1 0 2005-02-15 5722 1
+301 301 1 0 2005-02-15 5722 1
+302 302 1 0 2005-02-15 5130 1
+353 353 1 0 2005-02-27 5722 1
+354 354 1 0 2005-02-27 5722 1
+358 358 1 0 2005-02-27 5722 1

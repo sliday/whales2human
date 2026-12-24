@@ -1,0 +1,9 @@
+whales {'aeon1': 0, 'aeon2': 858, 'aeon3': 42, 'aeon4': 477, 'aeon5': 128} · stations 85 km apart or more
+  one recording, two whales for certain   +0.41 (+0.21 to +0.63)  452 pairs, 63 blocks of two days
+  same station, 12 hours                  +0.26 (+0.16 to +0.40)  15630 pairs, 117 blocks of two days
+  another station, 12 hours               +0.03 (-0.03 to +0.10)  17500 pairs, 111 blocks of two days
+  one recording less another station      +0.38 (+0.18 to +0.58)
+  same station less another station       +0.23 (+0.12 to +0.36)
+  planted, a part of 10% common to all stations for 12 hours: another station +0.04, interval above 0 in 70%
+  planted, a part of 20% common to all stations for 12 hours: another station +0.09, interval above 0 in 98%
+  planted, a part of 30% common to all stations for 12 hours: another station +0.14, interval above 0 in 100%

@@ -1,0 +1,39 @@
+102 displayed 94.76 0.7108 slots 95
+blank slots 0 93 94, worst residual ms 0.57445
+unconstrained rank 2 best (8574, 5) 0.8022332 target, other, disjoint 0.7867645 0.3281106 0.3876322
+best, target slots and table start difference 0 1 -1
+102 stored 94.76 0.7114 slots 95
+stored rank 5512 best (8551, 2) 0.2841166 target, other, disjoint -0.0317702 0.0472964 0.2841166
+literal rank 1 best (8610, 1) 0.7294051 target, other, disjoint 0.7294051 0.3728038 0.3758397
+active rank 1 best (8610, 1) 0.7867645 target, other, disjoint 0.7867645 0.3281106 0.3281106
+frame fixed rank 1 best (8610, 1) 0.7896289 target, other, disjoint 0.7896289 0.3255685 0.3255685
+within rank 1
+half target, other [ 0.770126 -0.010338]
+half target, other [0.836804 0.574021]
+within rank 1
+half target, other [ 0.770126 -0.010338]
+half target, other [0.836804 0.574021]
+omission ranks [1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]
+middle, detrend False 0.796858 best rotation 0.051122
+middle, detrend True 0.798153 best rotation 0.091419
+103 displayed 94.78 0.7028 slots 95
+blank slots 0 93 94, worst residual ms 0.75817
+unconstrained rank 2 best (8515, 5) 0.8252083 target, other, disjoint 0.8236996 0.4315782 0.4881978
+best, target slots and table start difference 0 1 -1
+103 stored 94.78 0.7027 slots 95
+stored rank 3526 best (6648, 4) 0.3761623 target, other, disjoint 0.0280907 -0.0437066 0.3761623
+literal rank 1 best (8516, 1) 0.7491322 target, other, disjoint 0.7491322 0.4473672 0.4473672
+active rank 1 best (8516, 1) 0.8237369 target, other, disjoint 0.8237369 0.4316079 0.4316079
+frame fixed rank 1 best (8516, 1) 0.8336593 target, other, disjoint 0.8336593 0.4261631 0.4261631
+within rank 1
+half target, other [0.800475 0.124048]
+half target, other [0.839357 0.639841]
+within rank 1
+half target, other [0.800572 0.124089]
+half target, other [0.839357 0.639841]
+omission ranks [1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1]
+middle, detrend False 0.789563 best rotation 0.095353
+middle, detrend True 0.789125 best rotation 0.072574
+between tables
+middle, detrend False 0.327236 best rotation 0.127283
+middle, detrend True 0.336108 best rotation 0.135596

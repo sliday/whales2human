@@ -1,0 +1,49 @@
+965 overlapping pairs, 355 usable, 23 recordings, 10 dates
+1. Planned: false second voices
+  all: 355 pairs, one whale 113, if two 55.7, if one 220.8, false share 0.347 (0.062 to 0.546)
+  without 2 March 2015: 102 pairs, one whale 10, if two 2.9, if one 68.3, false share 0.109 (-0.032 to 0.368)
+  verdict: undecided
+  starts within 0.15 s: 88 pairs, one whale 25, if two 15.0, if one 56.8, false share 0.240 (-0.031 to 0.527)
+2. Planned: misfiled clicks
+  all: 22 of 1043, expected 3.1, excess 0.0181 (0.0009 to 0.0375)
+  without 2 March 2015: 12 of 562, expected 0.1, excess 0.0211 (0.0083 to 0.0412)
+3. Planned: copied rhythm
+  9 of 946 [(869, 870), (899, 900), (901, 902), (1086, 1087), (2832, 2833), (3755, 3756), (3783, 3784), (3785, 3786), (3798, 3799)]
+A. Which dates carry the pairs that sound like one whale outside 2 March
+   (2014, 4, 16) 7 pairs, sound like one 0 false share -0.695
+   (2014, 4, 24) 8 pairs, sound like one 0 false share 0.0
+   (2015, 3, 19) 8 pairs, sound like one 0 false share 0.0
+   (2015, 3, 26) 34 pairs, sound like one 3 false share 0.18
+   (2015, 3, 31) 13 pairs, sound like one 0 false share -0.066
+   (2015, 4, 1) 8 pairs, sound like one 0 false share 0.0
+   (2015, 4, 10) 14 pairs, sound like one 1 false share 0.107
+   (2016, 4, 12) 8 pairs, sound like one 6 false share 4.355
+   (2016, 5, 12) 2 pairs, sound like one 0 false share 0.0
+  without 2 March 2015 and 12 April 2016: 94 pairs, one whale 4, if two 2.2, if one 66.4, false share 0.028 (-0.054 to 0.168)
+B. The mark check, split at 1 ms, with ranges for each part
+  all, 965 pairs: 0 to 20 ms 475 of 471.7 = 1.01 (0.96 to 1.08) | 1 to 20 ms 324 of 457.9 = 0.71 (0.62 to 0.82) | under 1 ms 223 of 35.7 = 6.25 (5.00 to 7.25) | clicks under 1 ms per pair with any: {1: 186, 2: 31, 3: 5, 4: 1}
+  sound like one whale, 113 pairs: 0 to 20 ms 48 of 50.0 = 0.96 (0.85 to 1.24) | 1 to 20 ms 29 of 48.4 = 0.60 (0.41 to 1.09) | under 1 ms 23 of 4.2 = 5.54 (1.45 to 7.57) | clicks under 1 ms per pair with any: {1: 21, 2: 2}
+  sound as credited, 101 pairs: 0 to 20 ms 46 of 47.2 = 0.97 (0.81 to 1.20) | 1 to 20 ms 33 of 45.6 = 0.72 (0.47 to 1.03) | under 1 ms 16 of 3.0 = 5.25 (1.60 to 10.00) | clicks under 1 ms per pair with any: {1: 14, 2: 2}
+  starts within 0.15 s, 262 pairs: 0 to 20 ms 160 of 151.6 = 1.06 (0.97 to 1.15) | 1 to 20 ms 130 of 147.3 = 0.88 (0.78 to 1.00) | under 1 ms 65 of 11.8 = 5.49 (4.10 to 6.84) | clicks under 1 ms per pair with any: {1: 52, 2: 11, 3: 2}
+C. Planted single whales put through the same mark check: share with marks within 20 ms / 1 to 20 ms
+   cut in two: 31 / 11 of 1320
+   cut in two, one click given to both: 1291 / 11 of 1291
+   listed twice, marks 0.3 ms off: 1948 / 13 of 1948
+F. Pairs of marks under 1 ms: do the two rows give the same pulse interval for that click (within 0.01 ms)?
+   under 0.1 ms: 275 of 276 = 1.00
+   0.1 to 1 ms: 1 of 2 = 0.50
+   1 to 20 ms: 52 of 508 = 0.10
+   further: 2070 of 30093 = 0.07
+D. The sound, stereo block of 2 March: 45 tested pairs, 22 sound like one whale
+   other voices in tested pairs that sound like one whale: wearer's interval in 20 of 22
+   other voices in tested pairs that sound like one whale, clicks clear of the wearer only: wearer's interval in 20 of 22
+   other voices in all tested pairs: wearer's interval in 28 of 45
+   other voices in all tested pairs, clicks clear of the wearer only: wearer's interval in 27 of 45
+   other voices, lone codas: wearer's interval in 19 of 54
+   other voices, lone codas, clicks clear of the wearer only: wearer's interval in 19 of 54
+   by label: other voice in pairs that sound like one whale, and the same label heard alone (table own interval; sound of its lone codas)
+   sw061b001_124/2: 12 pairs; own interval 2.74; 6 lone codas, 6 with sound: [3.2, 3.2, 3.14, 3.13, 3.17, 3.12], table [3.23, 3.17, 1.49, 2.22, 2.33, 3.16]
+   sw061b001_3872/2: 10 pairs; own interval 2.58; 4 lone codas, 4 with sound: [2.14, 3.17, 3.2, 3.17], table [2.02, 1.57, 3.16, 3.13]
+E. All 57 pairs of wearer and other in the block: the other coda's own table reading is the wearer's in 28; of these, in the planned test and sounding like one whale: 22
+   direction, other coda's table reading is the wearer's: {'two': 24, 'unresolved': 2, 'same': 2}; by recording {('sw061b001_124', 'two'): 12, ('sw061b001_513', 'two'): 3, ('sw061b001_513', 'unresolved'): 1, ('sw061b001_629', 'two'): 1, ('sw061b001_3872', 'two'): 7, ('sw061b001_3872', 'unresolved'): 1, ('sw061b001_3872', 'same'): 2, ('sw061b001_4333', 'two'): 1}
+   direction, it is not: {'two': 26, 'unresolved': 1, 'unmeasured': 1, 'same': 1}; by recording {('sw061b001_124', 'two'): 6, ('sw061b001_513', 'two'): 1, ('sw061b001_629', 'two'): 1, ('sw061b001_3872', 'two'): 5, ('sw061b001_3872', 'unresolved'): 1, ('sw061b001_3872', 'unmeasured'): 1, ('sw061b001_4333', 'two'): 2, ('sw061b001_7071', 'two'): 4, ('sw061b001_7071', 'same'): 1, ('sw061b001_7223', 'two'): 7}

@@ -1,0 +1,15 @@
+March: comings up that count {'4400837': 76, '4405841': 77, '4405843': 22, '4405963': 55}, dive times in min {'4400837': '23 (19 to 26)', '4405841': '29 (22 to 33)', '4405843': '23 (16 to 26)', '4405963': '37 (32 to 41)'}
+  by chance 13.1 within 2 min of a companion's from dives begun within 5 min, 19.4 (sd 3.9) from dives begun further apart; pairs begun within 5 min: 102
+April: comings up that count {'4400829': 17, '4405883': 281, '4405910': 210, '4405922': 8}, dive times in min {'4400829': '40 (32 to 44)', '4405883': '25 (20 to 31)', '4405910': '27 (23 to 34)', '4405922': '37 (33 to 42)'}
+  by chance 10.4 within 2 min of a companion's from dives begun within 5 min, 18.1 (sd 4.0) from dives begun further apart; pairs begun within 5 min: 72
+whales that meet with chance 0.16 give 19.7 begun together and 29.9 begun apart, floor 22
+no link, whole records slid      together  9.3 by chance  8.7, apart 20.2 by chance 20.3   THEY MEET 1%, ONLY DIVES BEGUN TOGETHER 2%, UNDECIDED 96%
+starts kept, times dealt         together 13.0 by chance 12.7, apart 19.0 by chance 19.0   THEY MEET 3%, ONLY DIVES BEGUN TOGETHER 0%, UNDECIDED 96%
+they meet, 0.16                  together 19.8 by chance 12.8, apart 29.6 by chance 19.2   THEY MEET 62%, ONLY DIVES BEGUN TOGETHER 0%, UNDECIDED 37%
+they meet, 0.30                  together 25.2 by chance 12.9, apart 39.1 by chance 19.5   THEY MEET 98%, ONLY DIVES BEGUN TOGETHER 0%, UNDECIDED 2%
+only dives begun together, 0.5   together 33.6 by chance 13.6, apart 19.8 by chance 18.8   THEY MEET 4%, ONLY DIVES BEGUN TOGETHER 70%, UNDECIDED 26%
+only dives begun together, 0.8   together 45.7 by chance 14.2, apart 20.6 by chance 18.7   THEY MEET 6%, ONLY DIVES BEGUN TOGETHER 60%, UNDECIDED 34%
+same food, half                  together 10.9 by chance 11.4, apart 20.2 by chance 18.1   THEY MEET 4%, ONLY DIVES BEGUN TOGETHER 0%, UNDECIDED 96%
+same food, 0.8                   together  9.8 by chance 11.2, apart 20.5 by chance 17.9   THEY MEET 4%, ONLY DIVES BEGUN TOGETHER 0%, UNDECIDED 96%
+wait at the surface, 0.5         together 10.4 by chance  9.5, apart 19.0 by chance 19.2   THEY MEET 2%, ONLY DIVES BEGUN TOGETHER 0%, UNDECIDED 98%
+wait at the surface, 0.9         together 10.8 by chance  9.9, apart 18.3 by chance 18.5   THEY MEET 2%, ONLY DIVES BEGUN TOGETHER 4%, UNDECIDED 94%

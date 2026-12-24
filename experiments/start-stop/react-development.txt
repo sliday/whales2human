@@ -1,0 +1,14 @@
+PACE, 1096 starts and 1175 stops of another whale, 47 weeks. Longer gaps or louder clicks are positive. 97.5% intervals
+  after a start  +0.28% (-0.62 to +1.55)
+  after a stop   -0.24% (-1.38 to +0.64)
+  company        +0.26% (-0.42 to +1.22)
+  -> UNDECIDED
+     BLE: company +0.45 (-0.80 to +2.67), 738 cases, 23 weeks
+     NEC: company +0.15 (-0.51 to +1.11), 1533 cases, 24 weeks
+LOUDNESS, 2475 starts and 2632 stops of another whale, 70 weeks. Longer gaps or louder clicks are positive. 97.5% intervals
+  after a start  +0.07 dB (+0.01 to +0.17)
+  after a stop   +0.03 dB (-0.05 to +0.14)
+  company        +0.02 dB (-0.04 to +0.08)
+  -> NO REACTION beyond the limit
+     BLE: company +0.03 (-0.03 to +0.08), 2451 cases, 38 weeks
+     NEC: company +0.02 (-0.08 to +0.10), 2656 cases, 32 weeks

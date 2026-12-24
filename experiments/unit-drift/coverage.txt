@@ -1,0 +1,20 @@
+
+1+1+3: dates per unit-year A2009:1 A2010:5 A2014:1 A2015:1 A2018:1 A2019:2 D2008:2 D2010:3 F2005:4 F2010:2 F2015:2 J2007:1 J2008:2 J2009:1 J2010:3 J2014:1 J2015:1 J2016:2 J2019:1 N2010:1 N2019:1 R2008:1 R2018:1 S2014:1 S2015:1 T2010:3 U2010:2 U2015:3 V2010:3
+34 early and 19 late unit-dates
+units with two or more usable years: ['A', 'D', 'F', 'J', 'N', 'R', 'S', 'U'] | with two or more dates in each: ['A', 'D', 'F', 'J', 'U']
+all dates: 11 pairs with two common years {'AF': [2010, 2015], 'AJ': [2009, 2010, 2014, 2015, 2019], 'AN': [2010, 2019], 'AS': [2014, 2015], 'AU': [2010, 2015], 'DJ': [2008, 2010], 'FJ': [2010, 2015], 'FU': [2010, 2015], 'JN': [2010, 2019], 'JS': [2014, 2015], 'JU': [2010, 2015]}
+   year t and t+1 both usable: {'AJ': [2009, 2014], 'AS': [2014], 'JS': [2014]}
+dates apart only: 10 pairs with two common years {'AF': [2010, 2015], 'AJ': [2009, 2010, 2014, 2015, 2019], 'AN': [2010, 2019], 'AS': [2014, 2015], 'AU': [2010, 2015], 'DJ': [2008, 2010], 'FJ': [2010, 2015], 'JN': [2010, 2019], 'JS': [2014, 2015], 'JU': [2010, 2015]}
+   year t and t+1 both usable: {'AJ': [2009, 2014], 'AS': [2014], 'JS': [2014]}
+units differ within a year, 2005-2010: p 0.402
+dates of a unit up to 3 days apart joined: 31 early and 17 late encounters, units differ within a year p 0.4907; late A2014:1 A2015:1 A2018:1 A2019:1 F2015:2 J2014:1 J2015:1 J2016:1 J2019:1 N2019:1 R2018:1 S2014:1 S2015:1 U2015:3
+
+5R1: dates per unit-year A2014:1 A2015:1 A2016:1 A2019:2 D2008:2 D2010:4 F2005:3 F2008:1 F2010:2 F2015:1 J2007:1 J2008:1 J2009:1 J2010:2 J2014:1 J2015:1 J2016:2 N2009:1 N2010:1 N2019:2 R2008:2 R2018:1 S2014:1 S2015:2 T2010:7 U2009:1 U2010:3 U2015:2 V2010:3
+35 early and 18 late unit-dates
+units with two or more usable years: ['A', 'D', 'F', 'J', 'N', 'R', 'S', 'U'] | with two or more dates in each: ['D', 'F', 'J', 'U']
+all dates: 10 pairs with two common years {'AJ': [2014, 2015, 2016], 'AS': [2014, 2015], 'DF': [2008, 2010], 'DJ': [2008, 2010], 'FJ': [2008, 2010, 2015], 'FU': [2010, 2015], 'JN': [2009, 2010], 'JS': [2014, 2015], 'JU': [2009, 2010, 2015], 'NU': [2009, 2010]}
+   year t and t+1 both usable: {'AJ': [2014, 2015], 'AS': [2014], 'JN': [2009], 'JS': [2014], 'JU': [2009], 'NU': [2009]}
+dates apart only: 10 pairs with two common years {'AJ': [2014, 2015, 2016], 'AS': [2014, 2015], 'DF': [2008, 2010], 'DJ': [2008, 2010], 'FJ': [2008, 2010, 2015], 'FU': [2010, 2015], 'JN': [2009, 2010], 'JS': [2014, 2015], 'JU': [2009, 2010, 2015], 'NU': [2009, 2010]}
+   year t and t+1 both usable: {'AJ': [2014, 2015], 'AS': [2014], 'JN': [2009], 'JS': [2014], 'JU': [2009], 'NU': [2009]}
+units differ within a year, 2005-2010: p 0.006
+dates of a unit up to 3 days apart joined: 31 early and 17 late encounters, units differ within a year p 0.0008; late A2014:1 A2015:1 A2016:1 A2019:2 F2015:1 J2014:1 J2015:1 J2016:1 N2019:2 R2018:1 S2014:1 S2015:2 U2015:2

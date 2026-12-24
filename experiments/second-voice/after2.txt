@@ -1,0 +1,13 @@
+a. one lone coda cut in two at random: marks within 20 ms in 21 of 1305
+   all overlapping: 965 pairs, seen over expected 1.00 (0.95 to 1.08)
+   sound like one whale: 113 pairs, seen over expected 0.95 (0.83 to 1.20)
+   starts within 0.15 s: 262 pairs, seen over expected 1.06 (0.97 to 1.16)
+   all, without 2 March: 592 pairs, seen over expected 1.06 (0.99 to 1.12)
+b. wearer alone: sound agrees with the table within 0.10 ms in 49 of 51
+b. others alone: sound agrees with the table within 0.10 ms in 35 of 54
+   other whale, table reads like the wearer: 22 codas; the sound reads like herself 0, like the wearer 20, neither 2
+   other whale, table reads neither: 20 codas; the sound reads like herself 4, like the wearer 8, neither 8
+   other whale, table reads like herself: 3 codas; the sound reads like herself 2, like the wearer 0, neither 1
+   others alone: the sound reads like the wearer (3.09 ms) in 19 of 54, the table in 15; where they differ the table is lower in 16, higher in 2
+c. misfiled clicks: how many of them have a mark of the partner
+   22 clicks read like the partner; the partner has a mark within 1 ms in 15, within 20 ms in 19

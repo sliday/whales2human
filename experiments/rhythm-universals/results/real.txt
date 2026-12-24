@@ -1,0 +1,4 @@
+all codas | any turn: closeness -4.071, turned -5.195 (best of 4000 -4.788), +11.2 sd, one-sided p 0.00025
+all codas | trend kept: closeness -4.071, turned -4.342 (best of 4000 -4.211), +7.9 sd, one-sided p 0.00025
+without codas that look like an even one with a lost click | any turn: closeness -4.123, turned -5.188 (best of 4000 -4.768), +11.2 sd, one-sided p 0.00025
+without codas that look like an even one with a lost click | trend kept: closeness -4.123, turned -4.328 (best of 4000 -4.210), +6.8 sd, one-sided p 0.00025

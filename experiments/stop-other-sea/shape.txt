@@ -1,0 +1,29 @@
+listener's hunt after the companion's end, any start
+  all                                                  173 cases  effect -0.95 min  p 0.0015
+  without hunts ending within 1 min of each other      156 cases  effect -0.89 min  p 0.0005
+  without hunts ending within 2 min of each other      137 cases  effect -0.72 min  p 0.0080
+  without hunts ending within 3 min of each other      128 cases  effect -0.77 min  p 0.0060
+  without hunts ending within 5 min of each other      109 cases  effect -0.88 min  p 0.0055
+  counted from 3 min before the companion's end        190 cases  effect -0.71 min  p 0.0125
+  counted from 5 min before the companion's end        185 cases  effect -0.23 min  p 0.2000
+  counted from 10 min before the companion's end       182 cases  effect +0.36 min  p 0.9315
+  listener began later                                 116 cases  effect -1.30 min  p 0.0010
+  listener began earlier                                57 cases  effect -0.24 min  p 0.3225
+  under 3 min apart                                     54 cases  effect -1.62 min  p 0.0050
+  under 3 min apart, not ending within 2                45 cases  effect -1.40 min  p 0.0175
+  3 to 15 min apart, not ending within 2                67 cases  effect -0.75 min  p 0.0850
+  hours 6 to 24                                         90 cases  effect -0.80 min  p 0.0120
+  hours 24 to 99                                        81 cases  effect -1.11 min  p 0.0150
+  without 4405963                                       67 cases  effect -1.10 min  p 0.0090
+  without 4405841                                       68 cases  effect -1.09 min  p 0.0015
+  without 4405843                                      146 cases  effect -0.97 min  p 0.0025
+  without 4400837                                       65 cases  effect -0.58 min  p 0.1220
+time between the ends of two hunts that overlap, pairs of whales: seen against expected
+     0 to  1 min:  17 against  10.9  p more 0.0485  p fewer 0.9685
+     1 to  2 min:  19 against  11.6  p more 0.0265  p fewer 0.9900
+     2 to  3 min:   9 against  11.2  p more 0.7995  p fewer 0.3065
+     3 to  5 min:  22 against  23.5  p more 0.6640  p fewer 0.4175
+     5 to  8 min:  32 against  34.0  p more 0.6685  p fewer 0.4000
+     8 to 12 min:  36 against  40.4  p more 0.8010  p fewer 0.2460
+    12 to 20 min:  52 against  57.7  p more 0.8325  p fewer 0.2070
+    20 to 60 min:  34 against  38.0  p more 0.8325  p fewer 0.2250

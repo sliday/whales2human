@@ -1,0 +1,221 @@
+label: initial fast/slow, return of initially fast/slow, meetings
+bounds: observed min max max-moved min@move max@move unchanged-hits-in-min@move
+witness: fast before/after rows, slow before/after rows -> substitute slow rows in same excerpt
+
+# train 190 meetings 39 {'1+1+3': 35, '10i': 1, '4R2': 1, '5R2': 1, '8D': 1}
+label 1+1+3 38 86 71 90 35
+label 10R 2 0 0 2 0
+label 10i 39 0 25 6 1
+label 2+3 4 0 4 0 0
+label 3D 5 11 6 10 0
+label 3R 3 0 1 0 0
+label 4D 2 0 1 0 0
+label 4R1 6 1 2 4 0
+label 4R2 24 58 27 51 1
+label 5R1 26 4 27 3 0
+label 5R2 17 7 10 7 1
+label 5R3 1 1 0 0 0
+label 6R 5 3 1 3 0
+label 6i 10 8 9 6 0
+label 7D1 1 2 1 2 0
+label 7D2 1 5 0 2 0
+label 7i 0 0 1 0 0
+label 8D 0 0 1 1 1
+label 8R 2 2 1 1 0
+label 9R 0 1 1 2 0
+label 9i 4 1 1 0 0
+distinct initial-fast and initial-slow transitions 166 181
+day any 39 6 76 187 6 74 1 count-floor 5
+day 1+1+3 35 6 56 187 6 56 1 count-floor 5
+local any 39 31 55 150 33 51 16 count-floor 29
+local 1+1+3 35 29 45 150 31 42 14 count-floor 27
+typed any 39 38 45 106 38 44 27 count-floor 38
+typed 1+1+3 35 34 39 106 34 38 24 count-floor 34
+
+# boundary 16 meetings 1 {'1+1+3': 1}
+label 1+1+3 0 3 2 4 1
+label 10i 2 3 2 3 0
+label 5R1 9 0 9 0 0
+label 5R2 2 9 1 9 0
+label 8R 2 0 1 0 0
+label 9i 1 1 1 0 0
+distinct initial-fast and initial-slow transitions 16 16
+day any 1 0 2 16 0 2 0 count-floor 0
+day 1+1+3 1 0 2 16 0 2 0 count-floor 0
+local any 1 1 1 14 1 1 0 count-floor 1
+local 1+1+3 1 1 1 14 1 1 0 count-floor 1
+typed any 1 1 1 10 1 1 0 count-floor 1
+typed 1+1+3 1 1 1 10 1 1 0 count-floor 1
+
+# later 69 meetings 8 {'1+1+3': 7, '5R1': 1}
+label 1+1+3 1 57 9 57 7
+label 1+31 0 1 0 0 0
+label 10R 4 0 2 0 0
+label 10i 7 0 5 0 0
+label 2+3 4 0 2 0 0
+label 3D 0 6 0 6 0
+label 4R2 0 0 0 1 0
+label 5R1 32 2 32 3 1
+label 6i 2 1 2 0 0
+label 7C 3 0 3 0 0
+label 7D2 0 2 0 2 0
+label 7i 2 0 3 0 0
+label 8D 0 0 1 0 0
+label 8R 12 0 8 0 0
+label 9R 1 0 1 0 0
+label 9i 1 0 1 0 0
+distinct initial-fast and initial-slow transitions 61 64
+day any 8 6 10 66 6 10 2 count-floor 5
+day day sw091b 8 1 0 2 8 0 2 0
+day day sw097a 2 0 0 0 0 0 0 0
+day day sw100b 24 2 1 3 24 1 3 0
+day day sw115b 6 0 0 0 6 0 0 0
+day day sw133b 18 2 2 2 18 2 2 0
+day day sw134a 11 2 2 2 10 2 2 1
+day 1+1+3 7 5 9 66 5 9 1 count-floor 4
+forced-in local sw097a001_480 1 2 size 1 target-margins 0 0 floor-any 1
+forced-in local sw100b001_131 2 1 size 7 target-margins 1 7 floor-any 1
+forced-in local sw100b003 1 2 size 2 target-margins 1 2 floor-any 1
+forced-in local sw133b001_5956 3 2 size 4 target-margins 1 4 floor-any 1
+forced-in local sw133b002_8905 3 2 size 4 target-margins 1 4 floor-any 1
+forced-in local sw134a001_10 1 2 size 3 target-margins 2 3 floor-any 2
+local any 8 7 10 62 9 9 2 count-floor 7
+day local sw091b 8 1 0 2 8 1 1 0
+witness sw091b004_27401 2820 2823 2819 2821 -> 2821 2822 was/now 1 0
+witness sw091b004_27401 2820 2823 2821 2822 -> 2819 2821 was/now 0 1
+day local sw097a 2 0 0 0 0 0 0 0
+day local sw100b 24 2 2 3 24 3 3 0
+witness sw100b001_131 2976 2979 2977 2978 -> 2982 2984 was/now 1 1
+witness sw100b002 3015 3017 3016 3018 -> 3013 3016 was/now 0 1
+witness sw100b003 3121 3123 3120 3122 -> 3115 3117 was/now 1 1
+day local sw115b 6 0 0 0 5 0 0 0
+day local sw133b 18 2 2 2 17 2 2 0
+witness sw133b001_5956 3727 3729 3726 3728 -> 3724 3726 was/now 1 1
+witness sw133b002_8905 3757 3759 3756 3758 -> 3755 3756 was/now 1 1
+day local sw134a 11 2 2 2 8 2 2 1
+witness sw134a001_10 3804 3805 3803 3806 -> 3802 3803 was/now 1 1
+witness sw134a001_10 3809 3811 3808 3810 -> 3808 3810 was/now 1 1
+local 1+1+3 7 6 9 62 8 8 1 count-floor 6
+forced-in typed sw091b004_27401 1 2 2+3 7D2 size 2 target-margins 1 2 floor-any 1
+forced-in typed sw097a001_480 1 2 8R 5R1 size 1 target-margins 0 0 floor-any 1
+forced-in typed sw100b001_131 2 1 5R1 1+1+3 size 7 target-margins 1 7 floor-any 1
+forced-in typed sw100b003 1 2 6i 1+1+3 size 1 target-margins 1 1 floor-any 1
+forced-in typed sw133b001_5956 3 2 5R1 1+1+3 size 3 target-margins 1 3 floor-any 1
+forced-in typed sw133b002_8905 3 2 10i 1+1+3 size 4 target-margins 1 4 floor-any 1
+forced-in typed sw134a001_10 1 2 1+1+3 1+31 size 1 target-margins 1 1 floor-any 1
+forced-in typed sw134a001_10 1 2 9R 1+1+3 size 1 target-margins 1 1 floor-any 1
+typed any 8 8 9 49 9 9 5 count-floor 8
+day typed sw091b 8 1 1 1 6 1 1 1
+day typed sw097a 2 0 0 0 0 0 0 0
+day typed sw100b 24 2 2 3 18 3 3 1
+day typed sw115b 6 0 0 0 5 0 0 0
+day typed sw133b 18 2 2 2 15 2 2 0
+day typed sw134a 11 2 2 2 5 2 2 2
+typed 1+1+3 7 7 8 49 8 8 4 count-floor 7
+
+# retag 68 meetings 8 {'1+1+3': 7, '5R1': 1}
+label 1+1+3 1 57 9 57 7
+label 1+31 0 1 0 0 0
+label 10R 4 0 2 0 0
+label 10i 7 0 5 0 0
+label 2+3 4 0 2 0 0
+label 3D 0 5 0 5 0
+label 4R2 0 0 0 1 0
+label 5R1 32 2 31 3 1
+label 6i 2 1 2 0 0
+label 7C 3 0 3 0 0
+label 7D2 0 2 0 2 0
+label 7i 1 0 3 0 0
+label 8D 0 0 1 0 0
+label 8R 12 0 8 0 0
+label 9R 1 0 1 0 0
+label 9i 1 0 1 0 0
+distinct initial-fast and initial-slow transitions 60 63
+day any 8 6 10 65 6 10 2 count-floor 5
+day 1+1+3 7 5 9 65 5 9 1 count-floor 4
+local any 8 7 10 60 9 9 3 count-floor 7
+local 1+1+3 7 6 9 60 8 8 2 count-floor 6
+typed any 8 8 9 49 9 9 5 count-floor 8
+typed 1+1+3 7 7 8 49 8 8 4 count-floor 7
+
+# extra 10 meetings 1 {'5R3': 1}
+label 10R 4 0 4 0 0
+label 3D 3 0 3 0 0
+label 4R2 1 6 1 5 0
+label 5R3 1 4 1 4 1
+label 6i 0 0 0 1 0
+label 9R 1 0 1 0 0
+distinct initial-fast and initial-slow transitions 9 10
+day any 1 1 2 9 1 2 1 count-floor 0
+day 1+1+3 0 0 0 9 0 0 0 count-floor 0
+local any 1 1 2 9 1 1 1 count-floor 1
+local 1+1+3 0 0 0 9 0 0 0 count-floor 0
+typed any 1 1 2 7 1 2 1 count-floor 1
+typed 1+1+3 0 0 0 7 0 0 0 count-floor 0
+
+# strict 54 meetings 7 {'1+1+3': 6, '5R1': 1}
+label 1+1+3 1 42 7 43 6
+label 1+31 0 1 0 0 0
+label 10R 2 0 1 0 0
+label 10i 5 0 4 0 0
+label 2+3 4 0 2 0 0
+label 3D 0 6 0 6 0
+label 5R1 31 2 31 3 1
+label 6i 1 1 2 0 0
+label 7D2 0 2 0 2 0
+label 7i 2 0 3 0 0
+label 8R 6 0 2 0 0
+label 9R 1 0 1 0 0
+label 9i 1 0 1 0 0
+distinct initial-fast and initial-slow transitions 49 50
+day any 7 6 8 51 6 8 2 count-floor 5
+day 1+1+3 6 5 7 51 5 7 1 count-floor 4
+local any 7 6 8 47 7 7 2 count-floor 6
+local 1+1+3 6 5 7 47 6 6 1 count-floor 5
+typed any 7 7 7 38 7 7 4 count-floor 7
+typed 1+1+3 6 6 6 38 6 6 3 count-floor 6
+
+# clean 47 meetings 7 {'1+1+3': 6, '5R1': 1}
+label 1+1+3 1 35 6 37 6
+label 1+31 0 1 0 0 0
+label 10R 2 0 1 0 0
+label 10i 3 0 3 0 0
+label 2+3 3 0 2 0 0
+label 3D 0 6 0 6 0
+label 5R1 25 2 25 3 1
+label 6i 1 1 1 0 0
+label 7C 2 0 1 0 0
+label 7D2 0 2 0 1 0
+label 7i 2 0 2 0 0
+label 8R 7 0 5 0 0
+label 9R 1 0 1 0 0
+distinct initial-fast and initial-slow transitions 42 42
+day any 7 6 7 45 6 7 2 count-floor 4
+day 1+1+3 6 5 6 45 5 6 1 count-floor 3
+local any 7 6 7 39 6 7 2 count-floor 6
+local 1+1+3 6 5 6 39 5 6 1 count-floor 5
+typed any 7 7 7 29 7 7 5 count-floor 7
+typed 1+1+3 6 6 6 29 6 6 4 count-floor 6
+
+# spaced 32 meetings 2 {'1+1+3': 1, '5R1': 1}
+label 1+1+3 0 27 1 26 1
+label 10R 2 0 0 0 0
+label 10i 2 0 2 0 0
+label 2+3 1 0 1 0 0
+label 3D 0 3 0 3 0
+label 5R1 16 1 17 2 1
+label 6i 1 1 2 0 0
+label 7C 0 0 2 0 0
+label 7D2 0 0 0 1 0
+label 7i 1 0 2 0 0
+label 8D 0 0 1 0 0
+label 8R 8 0 3 0 0
+label 9R 0 0 1 0 0
+label 9i 1 0 0 0 0
+distinct initial-fast and initial-slow transitions 32 32
+day any 2 2 2 27 2 2 1 count-floor 1
+day 1+1+3 1 1 1 27 1 1 0 count-floor 0
+local any 2 2 2 20 2 2 1 count-floor 2
+local 1+1+3 1 1 1 20 1 1 0 count-floor 1
+typed any 2 2 2 13 2 2 2 count-floor 2
+typed 1+1+3 1 1 1 13 1 1 1 count-floor 1

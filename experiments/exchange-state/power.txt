@@ -1,0 +1,4 @@
+a perfect reader ranks 50% right: found 6%, repeated on the held-out encounters 4%
+a perfect reader ranks 71% right: found 39%, repeated on the held-out encounters 29%
+a perfect reader ranks 79% right: found 72%, repeated on the held-out encounters 57%
+a perfect reader ranks 85% right: found 93%, repeated on the held-out encounters 82%

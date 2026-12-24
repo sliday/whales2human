@@ -1,0 +1,13 @@
+the March group, under 3 km: 12 pairs and dates, 3 dates, 182 matches, 10 whales and dates, 226 hunts, 219 with a floor
+
+POWER, 200 made-up seas each, 199 shifted floors in each. The common part is .6 of the variance.
+Place off: how far the true place of a hunt is from the place we use. Chart wrong: an error of the chart shared by the group.
+company memory 1 h, place off 0.0 km, chart wrong   0 m: agreement +0.53, floor out +0.52, follow +0.01 | rule says NOT THE SEA FLOOR 100%
+company memory 3 h, place off 0.0 km, chart wrong   0 m: agreement +0.56, floor out +0.54, follow +0.01 | rule says NOT THE SEA FLOOR 99%, UNDECIDED 1%
+floor   memory 1 h, place off 0.5 km, chart wrong   0 m: agreement +0.56, floor out -0.02, follow +0.79 | rule says THE SEA FLOOR 100%
+floor   memory 3 h, place off 0.5 km, chart wrong   0 m: agreement +0.59, floor out -0.03, follow +0.82 | rule says THE SEA FLOOR 99%, UNDECIDED 1%
+floor   memory 1 h, place off 1.0 km, chart wrong   0 m: agreement +0.47, floor out -0.01, follow +0.72 | rule says THE SEA FLOOR 100%
+floor   memory 1 h, place off 0.5 km, chart wrong  50 m: agreement +0.56, floor out +0.08, follow +0.76 | rule says THE SEA FLOOR 98%, UNDECIDED 2%
+floor   memory 1 h, place off 1.0 km, chart wrong 100 m: agreement +0.50, floor out +0.21, follow +0.63 | rule says THE SEA FLOOR 66%, UNDECIDED 32%, NOT THE SEA FLOOR 2%
+both    memory 1 h, place off 0.5 km, chart wrong   0 m: agreement +0.54, floor out +0.36, follow +0.58 | rule says UNDECIDED 60%, NOT THE SEA FLOOR 25%, THE SEA FLOOR 15%
+both    memory 3 h, place off 0.5 km, chart wrong   0 m: agreement +0.57, floor out +0.36, follow +0.61 | rule says UNDECIDED 48%, NOT THE SEA FLOOR 27%, THE SEA FLOOR 24%

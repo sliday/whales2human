@@ -1,0 +1,19 @@
+whales of different dates in the same stretches, 300 times: median ratio 1.00, middle 95% 0.94-1.07, called low 3%, called high 4%
+near pairs 1.09: as high in 0.7% of them, as low in 99.3%; spread 0.034 against 0.043 from rolling
+longest times with both silent, s:
+    124 (sw21_215, 1844 of 1991), 77 (sw19_241, 2317 of 2461), 60 (sw19_241, 2213 of 2387), 59 (sw19_241, 2281 of 2387), 38 (sw19_241, 1838 of 2104), 36 (sw19_241, 2153 of 2217), 34 (sw19_241, 2138 of 2387), 31 (sw19_241, 1857 of 1982)
+near, without the last 3 minutes          35.0 h in  86 stretches on 9 dates | both silent   2843 s vs   2612 s | ratio 1.02 (0.95-1.10), p low 0.7558, high 0.2443
+   without one date: {'sw02_254': 1.01, 'sw14_119': 1.03, 'sw15_061': 1.03, 'sw15_078': 1.05, 'sw15_090': 1.03, 'sw15_091': 1.01, 'sw18_140': 1.03, 'sw19_241': 1.0, 'sw21_215': 1.01}
+near, only the last 3 minutes              4.1 h in  86 stretches on 9 dates | both silent    868 s vs    288 s | ratio 1.36 (1.16-1.59), p low 1.0000, high 0.0001
+near, without the last 5 minutes          32.3 h in  86 stretches on 9 dates | both silent   2383 s vs   2255 s | ratio 0.99 (0.92-1.07), p low 0.4715, high 0.5285
+   without one date: {'sw02_254': 0.98, 'sw14_119': 0.99, 'sw15_061': 0.99, 'sw15_078': 1.02, 'sw15_090': 0.99, 'sw15_091': 0.98, 'sw18_140': 1.01, 'sw19_241': 0.97, 'sw21_215': 0.97}
+near, only the last 5 minutes              6.8 h in  86 stretches on 9 dates | both silent   1328 s vs   1007 s | ratio 1.19 (1.02-1.38), p low 0.9927, high 0.0074
+near, silences up to 60 s only            39.0 h in  86 stretches on 9 dates | both silent   2849 s vs   2521 s | ratio 1.04 (0.96-1.12), p low 0.8600, high 0.1400
+   without one date: {'sw02_254': 1.03, 'sw14_119': 1.05, 'sw15_061': 1.04, 'sw15_078': 1.05, 'sw15_090': 1.04, 'sw15_091': 1.04, 'sw18_140': 1.04, 'sw19_241': 1.01, 'sw21_215': 1.03}
+near, silences up to 30 s only            39.0 h in  86 stretches on 9 dates | both silent   2283 s vs   2140 s | ratio 1.01 (0.94-1.10), p low 0.7022, high 0.2979
+   without one date: {'sw02_254': 1.01, 'sw14_119': 1.02, 'sw15_061': 1.01, 'sw15_078': 1.03, 'sw15_090': 1.02, 'sw15_091': 1.01, 'sw18_140': 1.01, 'sw19_241': 1.0, 'sw21_215': 1.01}
+near, silences of 10 s or more            39.0 h in  86 stretches on 9 dates | both silent   1506 s vs   1064 s | ratio 1.14 (1.02-1.27), p low 0.9943, high 0.0057
+near, rolled by 30 to 120 s               39.0 h in  86 stretches on 9 dates | both silent   3711 s vs   3367 s | ratio 1.05 (0.97-1.15), p low 0.9274, high 0.0727
+far, rolled by 30 to 120 s                 5.6 h in  13 stretches on 2 dates | both silent    960 s vs   1014 s | ratio 0.83 (0.70-0.98), p low 0.0019, high 0.9982
+near, rolled by 120 to 600 s              39.0 h in  86 stretches on 9 dates | both silent   3711 s vs   3172 s | ratio 1.10 (1.02-1.19), p low 0.9957, high 0.0043
+far, rolled by 120 to 600 s                5.6 h in  13 stretches on 2 dates | both silent    960 s vs    986 s | ratio 0.84 (0.67-1.05), p low 0.0658, high 0.9343

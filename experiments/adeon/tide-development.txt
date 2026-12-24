@@ -1,0 +1,26 @@
+tide-development.csv: 958 whales, 61 station-days, 427905 pairs more than a day apart
+  M2 12.42 h  -0.0065, without a tide 0 with sd 0.0074, p 0.770. Excluded from 0.01 up
+  S2 12.00 h  -0.0057, without a tide 0 with sd 0.0080, p 0.715. Excluded from 0.02 up
+  N2 12.66 h  -0.0079, without a tide 0 with sd 0.0079, p 0.858. Excluded from 0.01 up
+  K1 23.93 h  -0.0009, without a tide 0 with sd 0.0062, p 0.500. Excluded from 0.02 up
+  O1 25.82 h  +0.0124, without a tide 0 with sd 0.0063, p 0.045. Excluded from 0.05 up
+tide-development.csv: 958 whales, 61 station-days, 427905 pairs more than a day apart
+   0.3 to  1.5 h  +0.096 (+0.026 to +0.158)  7799 pairs, 28 runs of days
+   1.5 to  4.0 h  +0.053 (-0.014 to +0.110)  6483 pairs, 23 runs of days
+   4.0 to  5.2 h  -0.035 (-0.070 to -0.012)  1331 pairs, 15 runs of days
+   5.2 to  7.2 h  -0.032 (-0.106 to +0.009)  2982 pairs, 10 runs of days
+   7.2 to 11.4 h  -0.023 (-0.037 to +0.048)  4644 pairs, 10 runs of days
+  11.4 to 13.4 h  +0.137 (+0.001 to +0.152)  1383 pairs, 7 runs of days
+  13.4 to 17.6 h  +0.107 (-0.074 to +0.128)  1921 pairs, 6 runs of days
+  17.6 to 19.6 h  -0.126 (-0.368 to +0.049)  439 pairs, 4 runs of days
+  19.6 to 23.5 h  +0.022 (+0.012 to +0.033)  1173 pairs, 3 runs of days
+  23.5 to 26.0 h  +0.105 (-0.016 to +0.107)  1285 pairs, 3 runs of days
+  26.0 to 48.0 h  -0.130 (-0.143 to +0.019)  4385 pairs, 4 runs of days
+  12.4 h minus 6.2 h  +0.170 (-0.003 to +0.224), 10 runs of days
+  M2 planted 0.00: mean +0.001, 90% of draws -0.011 to +0.016
+  M2 planted 0.03: mean +0.027, 90% of draws +0.004 to +0.063
+  M2 planted 0.06: mean +0.057, 90% of draws +0.022 to +0.112
+  M2 planted 0.09: mean +0.089, 90% of draws +0.032 to +0.159
+  M2 planted 0.12: mean +0.118, 90% of draws +0.060 to +0.202
+  M2 planted 0.17: mean +0.171, 90% of draws +0.105 to +0.264
+  M2 planted 0.25: mean +0.254, 90% of draws +0.143 to +0.394

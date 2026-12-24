@@ -1,0 +1,4 @@
+378 beats; gap before: short 0.90 s (132), long 1.29 s (128)
+true exponent 0: found +0.00, spread 0.05, 5 to 95% -0.09 to +0.08
+true exponent 0.25: found +0.25, spread 0.05, 5 to 95% +0.16 to +0.32
+true exponent 0.5: found +0.50, spread 0.04, 5 to 95% +0.44 to +0.58

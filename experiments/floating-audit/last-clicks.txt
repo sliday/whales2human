@@ -1,0 +1,17 @@
+sw14_106a: last marked click  -3230 s from the moment,     0 clicks in the ten minutes before,    0 after
+sw14_106b: last marked click    +64 s from the moment,  1035 clicks in the ten minutes before,  129 after
+sw14_114b: last marked click    +60 s from the moment,   961 clicks in the ten minutes before,  103 after
+sw14_119a: last marked click    +23 s from the moment,   940 clicks in the ten minutes before,   41 after
+sw14_119b: last marked click  -3207 s from the moment,     0 clicks in the ten minutes before,    0 after
+sw15_061b: last marked click     +4 s from the moment,  1088 clicks in the ten minutes before,   10 after
+sw15_061c: last marked click  -1124 s from the moment,     0 clicks in the ten minutes before,    0 after
+sw15_078a: last marked click    +25 s from the moment,   833 clicks in the ten minutes before,   37 after
+sw15_085a: last marked click   -250 s from the moment,   677 clicks in the ten minutes before,    0 after
+sw15_090b: last marked click   -132 s from the moment,   108 clicks in the ten minutes before,    0 after
+sw15_090c: last marked click  -2267 s from the moment,     0 clicks in the ten minutes before,    0 after
+sw15_091a: last marked click    +42 s from the moment,  1099 clicks in the ten minutes before,   71 after
+sw15_091b: last marked click     +5 s from the moment,  1042 clicks in the ten minutes before,    9 after
+sw15_097a: last marked click    +35 s from the moment,  1083 clicks in the ten minutes before,   77 after
+sw15_100b: last marked click    +40 s from the moment,   999 clicks in the ten minutes before,   81 after
+sw16_133a: last marked click    -70 s from the moment,  1180 clicks in the ten minutes before,    0 after
+within 70 s on 9 of 16 tags

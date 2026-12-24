@@ -1,0 +1,380 @@
+fixed rule; in-fit train, separated boundary, spent evaluation panels
+
+# train 352/571 Y 39 groups 6
+X 0 attrition {'invalid': 1, 'missing': 126, 'ok': 225, 'unlabelled': 21} Y 28 of 225 expected pooled C/P 38.7983071 38.7983071
+X 1 attrition {'missing': 68, 'ok': 127, 'unlabelled': 3} Y 11 of 127 expected pooled C/P 18.4996634 30.6632020
+all 352 39 H C P always older gain 0.1338298 0.1192350 0.1206874 0.1315279 0.1186435 -0.0014524
+different 190 39 H C P always older gain 0.2068792 0.1867091 0.1596993 0.1586774 0.1568368 0.0270098
+gain a b hindsight-lambda max -0.0014524 0.0051577 0.0066101 0.3901391 0.0010061
+movable rot-mean rot-tail 261.0000000 -0.0014243 0.5048000
+sw061b 257 26 H C P always older gain 0.1053673 0.1028650 0.1140920 0.1368064 0.1172415 -0.0112270
+  sw061b Y/X flagged 9 99 no usable history either side 3 dest {'fast': 11, 'kept': 65, 'other': 42, 'same-start': 120, 'slow': 14, 'swap': 4, 'third': 1}
+sw078a 26 4 H C P always older gain 0.1373248 0.1348995 0.1417678 0.1452569 0.1403147 -0.0068683
+  sw078a Y/X flagged 0 8 no usable history either side 0 dest {'kept': 3, 'other': 8, 'same-start': 11, 'slow': 4}
+sw085a 51 6 H C P always older gain 0.1273601 0.1235370 0.1383559 0.1691869 0.1313983 -0.0148189
+  sw085a Y/X flagged 1 14 no usable history either side 1 dest {'fast': 1, 'kept': 15, 'other': 1, 'same-start': 29, 'slow': 5}
+sw106a 8 0 H C P always older gain 0.0043060 0.0042505 0.0134769 0.0138019 0.0064746 -0.0092264
+  sw106a Y/X flagged 0 4 no usable history either side 0 dest {'kept': 4, 'other': 4}
+sw114b 2 1 H C P always older gain 0.2746035 0.2570494 0.2236231 0.2236231 0.2236231 0.0334263
+  sw114b Y/X flagged 1 2 no usable history either side 0 dest {'fast': 1, 'same-start': 1}
+sw119a 8 2 H C P always older gain 0.1540170 0.0928089 0.0928089 0.1004925 0.0928089 0.0000000
+  sw119a Y/X flagged 0 0 no usable history either side 2 dest {'kept': 5, 'same-start': 1, 'slow': 2}
+omit sw061b 95 13 H C P always older gain 0.1395223 0.1225090 0.1220065 0.1304722 0.1189239 0.0005025
+omit sw078a 326 35 H C P always older gain 0.1331308 0.1161021 0.1164713 0.1287821 0.1143093 -0.0003692
+omit sw085a 301 33 H C P always older gain 0.1351237 0.1183746 0.1171537 0.1239961 0.1160926 0.0012209
+omit sw106a 344 39 H C P always older gain 0.1597345 0.1422319 0.1421295 0.1550731 0.1410773 0.0001024
+omit sw114b 350 38 H C P always older gain 0.1056750 0.0916722 0.1001003 0.1131089 0.0976476 -0.0084281
+omit sw119a 344 37 H C P always older gain 0.1297923 0.1245203 0.1262631 0.1377350 0.1238104 -0.0017429
+outcomes {'fast': 13, 'kept': 92, 'other': 55, 'same-start': 162, 'slow': 25, 'swap': 4, 'third': 1}
+bits 0 0 131 {'fast': 7, 'kept': 61, 'other': 40, 'slow': 20, 'swap': 2, 'third': 1}
+bits 1 0 37 {'fast': 4, 'kept': 21, 'other': 7, 'slow': 4, 'swap': 1}
+bits 0 1 16 {'fast': 2, 'kept': 5, 'other': 7, 'slow': 1, 'swap': 1}
+bits 1 1 6 {'kept': 5, 'other': 1}
+switch-to slow 3 target and other opportunities {'empty': 1, 'no': 7, 'yes': 17} {'empty': 9, 'no': 112, 'unknown': 11, 'yes': 33}
+switch-to slow all target and other opportunities {'empty': 1, 'no': 6, 'yes': 18} {'empty': 9, 'no': 66, 'unknown': 23, 'yes': 67}
+switch-to fast 3 target and other opportunities {'empty': 1, 'no': 3, 'unknown': 1, 'yes': 8} {'empty': 12, 'no': 136, 'unknown': 6, 'yes': 23}
+switch-to fast all target and other opportunities {'empty': 1, 'no': 1, 'yes': 11} {'empty': 12, 'no': 77, 'unknown': 27, 'yes': 61}
+literal last3 {'empty': 2, 'no': 10, 'unknown': 1, 'yes': 25} {'empty': 21, 'no': 248, 'unknown': 17, 'yes': 56}
+literal all {'empty': 2, 'no': 7, 'yes': 29} {'empty': 21, 'no': 143, 'unknown': 50, 'yes': 128}
+joiner starts >20ms before keeper clicks 1/2/3, total 14 18 21 38
+directions predicted correctly/one-way flags 6 53
+
+# boundary 21/33 Y 1 groups 1
+X 0 attrition {'missing': 9, 'ok': 16} Y 1 of 16 expected pooled C/P 1.0369944 1.0369944
+X 1 attrition {'missing': 3, 'ok': 5} Y 0 of 5 expected pooled C/P 1.0677375 1.7047744
+all 21 1 H C P always older gain 0.0990798 0.0507206 0.0701031 0.0708873 0.0668431 -0.0193825
+different 16 1 H C P always older gain 0.0987129 0.0492226 0.0495138 0.0495968 0.0492226 -0.0002912
+gain a b hindsight-lambda max -0.0193825 -0.0150103 0.0043722 0.0000000 -0.0000000
+movable rot-mean rot-tail 5.0000000 -0.0079088 1.0000000
+sw090a 21 1 H C P always older gain 0.0990798 0.0507206 0.0701031 0.0708873 0.0668431 -0.0193825
+  sw090a Y/X flagged 0 5 no usable history either side 2 dest {'kept': 12, 'other': 3, 'same-start': 5, 'slow': 1}
+omit sw090a no scores
+outcomes {'kept': 12, 'other': 3, 'same-start': 5, 'slow': 1}
+bits 0 0 15 {'kept': 11, 'other': 3, 'slow': 1}
+bits 1 0 1 {'kept': 1}
+bits 0 1 0 {}
+bits 1 1 0 {}
+switch-to slow 3 target and other opportunities {'no': 1} {'empty': 3, 'no': 8, 'unknown': 3, 'yes': 1}
+switch-to slow all target and other opportunities {'yes': 1} {'empty': 3, 'no': 6, 'unknown': 5, 'yes': 1}
+switch-to fast 3 target and other opportunities {} {'empty': 1, 'no': 12, 'unknown': 3}
+switch-to fast all target and other opportunities {} {'empty': 1, 'no': 10, 'unknown': 5}
+literal last3 {'no': 1} {'empty': 4, 'no': 20, 'unknown': 6, 'yes': 1}
+literal all {'yes': 1} {'empty': 4, 'no': 16, 'unknown': 10, 'yes': 1}
+joiner starts >20ms before keeper clicks 1/2/3, total 1 1 1 1
+directions predicted correctly/one-way flags 0 1
+
+# later 83/113 Y 8 groups 5
+X 0 attrition {'missing': 23, 'ok': 64, 'tie': 1} Y 6 of 64 expected pooled C/P 8.3280475 8.3280475
+X 1 attrition {'missing': 6, 'ok': 19} Y 2 of 19 expected pooled C/P 1.6350784 2.9239692
+all 83 8 H C P always older gain 0.1576262 0.1522559 0.1536291 0.1645774 0.1523335 -0.0013732
+different 69 8 H C P always older gain 0.1655556 0.1648181 0.1663685 0.1755801 0.1657693 -0.0015505
+gain a b hindsight-lambda max -0.0013732 -0.0002044 0.0011689 0.0000000 -0.0000000
+movable rot-mean rot-tail 37.0000000 -0.0038553 0.0550000
+sw091b 16 1 H C P always older gain 0.0743372 0.0488582 0.0511583 0.0480811 0.0551595 -0.0023001
+  sw091b Y/X flagged 0 3 no usable history either side 0 dest {'kept': 4, 'other': 3, 'same-start': 8, 'third': 1}
+sw097a 2 1 H C P always older gain 0.4646365 0.4989292 0.5052428 0.5016707 0.4989292 -0.0063136
+  sw097a Y/X flagged 0 1 no usable history either side 1 dest {'kept': 1, 'slow': 1}
+sw100b 26 2 H C P always older gain 0.1000843 0.0990352 0.1056295 0.1299049 0.0965864 -0.0065943
+  sw100b Y/X flagged 0 9 no usable history either side 0 dest {'kept': 12, 'other': 10, 'same-start': 2, 'slow': 2}
+sw115b 6 0 H C P always older gain 0.0328711 0.0005662 0.0005662 0.0021024 0.0005662 0.0000000
+  sw115b Y/X flagged 0 0 no usable history either side 0 dest {'kept': 5, 'other': 1}
+sw133b 20 2 H C P always older gain 0.1012094 0.1015302 0.0877661 0.1297633 0.0958139 0.0137641
+  sw133b Y/X flagged 2 6 no usable history either side 1 dest {'kept': 12, 'other': 4, 'same-start': 2, 'slow': 2}
+sw134a 13 2 H C P always older gain 0.1392673 0.1329073 0.1329073 0.1586115 0.1329073 0.0000000
+  sw134a Y/X flagged 0 0 no usable history either side 1 dest {'fast': 1, 'kept': 6, 'other': 3, 'same-start': 2, 'slow': 1}
+omit sw091b 67 7 H C P always older gain 0.1784485 0.1781054 0.1792469 0.1937014 0.1766270 -0.0011415
+omit sw097a 81 7 H C P always older gain 0.0808736 0.0655876 0.0657257 0.0803040 0.0656846 -0.0001381
+omit sw100b 57 6 H C P always older gain 0.1720117 0.1655611 0.1656291 0.1732455 0.1662703 -0.0000680
+omit sw115b 77 8 H C P always older gain 0.1888150 0.1901784 0.1918949 0.2051961 0.1902754 -0.0017165
+omit sw133+134 50 4 H C P always older gain 0.1679823 0.1618472 0.1656492 0.1704398 0.1628103 -0.0038020
+outcomes {'fast': 1, 'kept': 40, 'other': 21, 'same-start': 14, 'slow': 6, 'third': 1}
+bits 0 0 52 {'fast': 1, 'kept': 27, 'other': 19, 'slow': 4, 'third': 1}
+bits 1 0 7 {'kept': 4, 'other': 2, 'slow': 1}
+bits 0 1 7 {'kept': 7}
+bits 1 1 3 {'kept': 2, 'slow': 1}
+switch-to slow 3 target and other opportunities {'empty': 1, 'no': 3, 'yes': 2} {'empty': 6, 'no': 39, 'unknown': 2, 'yes': 16}
+switch-to slow all target and other opportunities {'empty': 1, 'no': 3, 'yes': 2} {'empty': 6, 'no': 32, 'yes': 25}
+switch-to fast 3 target and other opportunities {'yes': 1} {'empty': 6, 'no': 47, 'unknown': 3, 'yes': 12}
+switch-to fast all target and other opportunities {'yes': 1} {'empty': 6, 'no': 28, 'unknown': 17, 'yes': 17}
+literal last3 {'empty': 1, 'no': 3, 'yes': 3} {'empty': 12, 'no': 86, 'unknown': 5, 'yes': 28}
+literal all {'empty': 1, 'no': 3, 'yes': 3} {'empty': 12, 'no': 60, 'unknown': 17, 'yes': 42}
+joiner starts >20ms before keeper clicks 1/2/3, total 3 6 7 7
+directions predicted correctly/one-way flags 1 14
+events and flags, initial-fast initial-slow next-fast-role next-slow-role; gaps in us
+case sw091b004_27401 (2820, 2819, 2823, 2821) (0, 0) third - () 0.1603425 0.1603425 guard 1 1
+case sw091b004_28079 (2835, 2836, 2838, 2837) (0, 1) kept - () 0.0859214 0.1582461 guard 1 1
+case sw091b004_28079 (2838, 2837, 2839, 2840) (0, 1) kept - () 0.0714123 0.1333050 guard 1 1
+case sw091b004_28079 (2839, 2840, 2842, 2841) (0, 1) kept - () 0.0495969 0.0945066 guard 1 1
+case sw097a001_480 (2866, 2867, 2868, 2869) (0, 0) slow ('empty', 'empty') (-805800, -892167, -986150) 0.0036176 0.0036176 guard 1 1
+case sw097a001_524 (2886, 2887, 2888, 2889) (0, 1) kept - () 0.0712778 0.1330707 guard 0 1
+case sw100b001_131 (2972, 2973, 2974, 2975) (0, 1) kept - () 0.0762722 0.1417340 guard 0 1
+case sw100b001_131 (2974, 2975, 2976, 2977) (0, 1) kept - () 0.0612907 0.1155023 guard 0 1
+case sw100b001_131 (2976, 2977, 2979, 2978) (0, 0) slow ('no', 'no') (351800, 136920, -92478) 0.0957616 0.0957616 guard 1 1
+case sw100b001_131 (2983, 2982, 2985, 2984) (1, 0) kept - () 0.0491904 0.0937682 guard 1 1
+case sw100b001_131 (2985, 2984, 2987, 2986) (1, 0) kept - () 0.1773699 0.3012985 guard 0 1
+case sw100b001_131 (2987, 2986, 2989, 2988) (1, 0) kept - () 0.1435989 0.2511351 guard 0 1
+case sw100b001_93 (2963, 2962, 2965, 2964) (1, 0) other - () 0.0075623 0.0150111 guard 1 1
+case sw100b002 (3023, 3022, 3024, 3025) (1, 1) same-start - () 0.0505191 0.0961793 guard 0 0
+case sw100b002 (3025, 3026, 3028, 3027) (1, 0) other - () 0.0916048 0.1678351 guard 0 0
+case sw100b003 (3101, 3100, 3103, 3102) (1, 0) same-start - () 0.0718479 0.1340635 guard 1 0
+case sw100b003 (3121, 3120, 3123, 3122) (0, 0) slow ('no', 'no') (80800, -137770, -366843) 0.0064640 0.0064640 guard 1 0
+case sw133b001_5956 (3717, 3718, 3719, 3720) (1, 1) kept - () 0.0517909 0.0984814 guard 1 1
+case sw133b001_5956 (3719, 3720, 3721, 3722) (0, 1) kept - () 0.0691209 0.1293043 guard 1 1
+case sw133b001_5956 (3725, 3724, 3727, 3726) (1, 1) kept - () 0.0202436 0.0396838 guard 1 1
+case sw133b001_5956 (3727, 3726, 3729, 3728) (1, 1) slow ('yes', 'yes') (123100, -102840, -325816) 0.0934291 0.1708920 guard 1 1
+case sw133b002_8905 (3754, 3755, 3757, 3756) (1, 0) kept - () 0.1418027 0.2483838 guard 0 1
+case sw133b002_8905 (3757, 3756, 3759, 3758) (1, 0) slow ('yes', 'yes') (314300, -29706, -377546) 0.2512266 0.4015684 guard 0 1
+case sw134a001_10 (3804, 3803, 3805, 3806) (0, 0) slow ('no', 'no') (-3025400, -3371177, -3686736) 0.3001979 0.3001979 guard 1 1
+case sw134a001_10 (3809, 3808, 3811, 3810) (0, 0) fast ('yes', 'yes') (-504100, -746124, -997420) 0.1661217 0.1661217 guard 1 1
+
+# retag 82/112 Y 8 groups 5
+X 0 attrition {'missing': 23, 'ok': 63, 'tie': 1} Y 6 of 63 expected pooled C/P 8.3384150 8.3384150
+X 1 attrition {'missing': 6, 'ok': 19} Y 2 of 19 expected pooled C/P 1.6350784 2.9239692
+all 82 8 H C P always older gain 0.1580253 0.1517734 0.1531466 0.1636899 0.1518510 -0.0013732
+different 68 8 H C P always older gain 0.1659062 0.1642942 0.1658447 0.1746148 0.1652454 -0.0015505
+gain a b hindsight-lambda max -0.0013732 -0.0002044 0.0011689 0.0000000 -0.0000000
+movable rot-mean rot-tail 37.0000000 -0.0038553 0.0504000
+sw091b 16 1 H C P always older gain 0.0743372 0.0488582 0.0511583 0.0480811 0.0551595 -0.0023001
+  sw091b Y/X flagged 0 3 no usable history either side 0 dest {'kept': 4, 'other': 3, 'same-start': 8, 'third': 1}
+sw097a 2 1 H C P always older gain 0.4646365 0.4989292 0.5052428 0.5016707 0.4989292 -0.0063136
+  sw097a Y/X flagged 0 1 no usable history either side 1 dest {'kept': 1, 'slow': 1}
+sw100b 26 2 H C P always older gain 0.0971746 0.0965573 0.1031516 0.1252339 0.0941086 -0.0065943
+  sw100b Y/X flagged 0 9 no usable history either side 1 dest {'kept': 12, 'other': 10, 'same-start': 2, 'slow': 2}
+sw115b 5 0 H C P always older gain 0.0377761 0.0006312 0.0006312 0.0023360 0.0006312 0.0000000
+  sw115b Y/X flagged 0 0 no usable history either side 0 dest {'kept': 5}
+sw133b 20 2 H C P always older gain 0.1012094 0.1015302 0.0877661 0.1297633 0.0958139 0.0137641
+  sw133b Y/X flagged 2 6 no usable history either side 1 dest {'kept': 12, 'other': 4, 'same-start': 2, 'slow': 2}
+sw134a 13 2 H C P always older gain 0.1392673 0.1329073 0.1329073 0.1586115 0.1329073 0.0000000
+  sw134a Y/X flagged 0 0 no usable history either side 1 dest {'fast': 1, 'kept': 6, 'other': 3, 'same-start': 2, 'slow': 1}
+omit sw091b 66 7 H C P always older gain 0.1789473 0.1775021 0.1786437 0.1925921 0.1760238 -0.0011415
+omit sw097a 80 7 H C P always older gain 0.0813724 0.0649844 0.0651225 0.0791947 0.0650814 -0.0001381
+omit sw100b 56 6 H C P always older gain 0.1732379 0.1655774 0.1656453 0.1733039 0.1662866 -0.0000680
+omit sw115b 77 8 H C P always older gain 0.1880875 0.1895589 0.1912754 0.2040284 0.1896559 -0.0017165
+omit sw133+134 49 4 H C P always older gain 0.1684811 0.1612440 0.1650460 0.1693304 0.1622071 -0.0038020
+outcomes {'fast': 1, 'kept': 40, 'other': 20, 'same-start': 14, 'slow': 6, 'third': 1}
+bits 0 0 51 {'fast': 1, 'kept': 27, 'other': 18, 'slow': 4, 'third': 1}
+bits 1 0 7 {'kept': 4, 'other': 2, 'slow': 1}
+bits 0 1 7 {'kept': 7}
+bits 1 1 3 {'kept': 2, 'slow': 1}
+switch-to slow 3 target and other opportunities {'empty': 2, 'no': 2, 'yes': 2} {'empty': 5, 'no': 39, 'unknown': 2, 'yes': 16}
+switch-to slow all target and other opportunities {'empty': 2, 'no': 2, 'yes': 2} {'empty': 5, 'no': 32, 'yes': 25}
+switch-to fast 3 target and other opportunities {'yes': 1} {'empty': 8, 'no': 45, 'unknown': 2, 'yes': 12}
+switch-to fast all target and other opportunities {'yes': 1} {'empty': 8, 'no': 31, 'unknown': 11, 'yes': 17}
+literal last3 {'empty': 2, 'no': 2, 'yes': 3} {'empty': 13, 'no': 84, 'unknown': 4, 'yes': 28}
+literal all {'empty': 2, 'no': 2, 'yes': 3} {'empty': 13, 'no': 63, 'unknown': 11, 'yes': 42}
+joiner starts >20ms before keeper clicks 1/2/3, total 3 6 7 7
+directions predicted correctly/one-way flags 1 14
+
+# extra 11/21 Y 1 groups 1
+X 0 attrition {'missing': 8, 'ok': 7} Y 0 of 7 expected pooled C/P 0.6398754 0.6398754
+X 1 attrition {'missing': 2, 'ok': 4} Y 1 of 4 expected pooled C/P 0.1471108 0.2830523
+all 11 1 H C P always older gain 0.0983918 0.0922052 0.0860284 0.1030119 0.0854268 0.0061768
+different 10 1 H C P always older gain 0.1081558 0.1013985 0.0946040 0.1132078 0.0938642 0.0067945
+gain a b hindsight-lambda max 0.0061768 0.0066243 0.0004475 1.0000000 0.0061768
+movable rot-mean rot-tail 6.0000000 0.0039247 0.4714000
+sw103a 11 1 H C P always older gain 0.0983918 0.0922052 0.0860284 0.1030119 0.0854268 0.0061768
+  sw103a Y/X flagged 1 4 no usable history either side 1 dest {'fast': 1, 'kept': 4, 'other': 5, 'same-start': 1}
+omit sw103a no scores
+outcomes {'fast': 1, 'kept': 4, 'other': 5, 'same-start': 1}
+bits 0 0 6 {'kept': 3, 'other': 3}
+bits 1 0 2 {'kept': 1, 'other': 1}
+bits 0 1 1 {'other': 1}
+bits 1 1 1 {'fast': 1}
+switch-to slow 3 target and other opportunities {} {'empty': 1, 'no': 6, 'yes': 3}
+switch-to slow all target and other opportunities {} {'empty': 1, 'no': 5, 'yes': 4}
+switch-to fast 3 target and other opportunities {'yes': 1} {'empty': 2, 'no': 6, 'yes': 1}
+switch-to fast all target and other opportunities {'yes': 1} {'empty': 2, 'no': 6, 'yes': 1}
+literal last3 {'yes': 1} {'empty': 3, 'no': 12, 'yes': 4}
+literal all {'yes': 1} {'empty': 3, 'no': 11, 'yes': 5}
+joiner starts >20ms before keeper clicks 1/2/3, total 1 1 1 1
+directions predicted correctly/one-way flags 0 3
+
+# strict 66/113 Y 7 groups 5
+X 0 attrition {'missing': 23, 'ok': 50, 'screened': 14, 'tie': 1} Y 5 of 50 expected pooled C/P 6.1398114 6.1398114
+X 1 attrition {'missing': 6, 'ok': 16, 'screened': 3} Y 2 of 16 expected pooled C/P 1.4211066 2.5258912
+all 66 7 H C P always older gain 0.1604491 0.1527702 0.1557616 0.1601939 0.1516381 -0.0029914
+different 54 7 H C P always older gain 0.1668877 0.1637461 0.1669673 0.1692584 0.1636351 -0.0032213
+gain a b hindsight-lambda max -0.0029914 -0.0013872 0.0016042 0.0000000 -0.0000000
+movable rot-mean rot-tail 23.0000000 -0.0035437 0.4308000
+sw091b 16 1 H C P always older gain 0.0743372 0.0488582 0.0511583 0.0480811 0.0551595 -0.0023001
+  sw091b Y/X flagged 0 3 no usable history either side 0 dest {'kept': 4, 'other': 3, 'same-start': 8, 'third': 1}
+sw097a 2 1 H C P always older gain 0.4646365 0.4989292 0.5052428 0.5016707 0.4989292 -0.0063136
+  sw097a Y/X flagged 0 1 no usable history either side 1 dest {'kept': 1, 'slow': 1}
+sw100b 9 1 H C P always older gain 0.1141988 0.1016066 0.1162916 0.1079873 0.0931090 -0.0146850
+  sw100b Y/X flagged 0 6 no usable history either side 0 dest {'kept': 7, 'other': 1, 'slow': 1}
+sw115b 6 0 H C P always older gain 0.0328711 0.0005662 0.0005662 0.0021024 0.0005662 0.0000000
+  sw115b Y/X flagged 0 0 no usable history either side 0 dest {'kept': 5, 'other': 1}
+sw133b 20 2 H C P always older gain 0.1012094 0.1015302 0.0877661 0.1297633 0.0958139 0.0137641
+  sw133b Y/X flagged 2 6 no usable history either side 1 dest {'kept': 12, 'other': 4, 'same-start': 2, 'slow': 2}
+sw134a 13 2 H C P always older gain 0.1392673 0.1329073 0.1329073 0.1586115 0.1329073 0.0000000
+  sw134a Y/X flagged 0 0 no usable history either side 1 dest {'fast': 1, 'kept': 6, 'other': 3, 'same-start': 2, 'slow': 1}
+omit sw091b 50 6 H C P always older gain 0.1819771 0.1787482 0.1819124 0.1882220 0.1757577 -0.0031642
+omit sw097a 64 6 H C P always older gain 0.0844022 0.0662305 0.0683913 0.0748247 0.0648153 -0.0021608
+omit sw100b 57 6 H C P always older gain 0.1720117 0.1655611 0.1656291 0.1732455 0.1662703 -0.0000680
+omit sw115b 60 7 H C P always older gain 0.1923436 0.1908212 0.1945604 0.1997167 0.1894060 -0.0037392
+omit sw133+134 33 3 H C P always older gain 0.1715109 0.1624900 0.1683147 0.1649604 0.1619410 -0.0058247
+outcomes {'fast': 1, 'kept': 35, 'other': 12, 'same-start': 12, 'slow': 5, 'third': 1}
+bits 0 0 38 {'fast': 1, 'kept': 22, 'other': 11, 'slow': 3, 'third': 1}
+bits 1 0 6 {'kept': 4, 'other': 1, 'slow': 1}
+bits 0 1 7 {'kept': 7}
+bits 1 1 3 {'kept': 2, 'slow': 1}
+switch-to slow 3 target and other opportunities {'empty': 1, 'no': 2, 'yes': 2} {'empty': 5, 'no': 32, 'yes': 12}
+switch-to slow all target and other opportunities {'empty': 1, 'no': 2, 'yes': 2} {'empty': 5, 'no': 30, 'yes': 14}
+switch-to fast 3 target and other opportunities {'yes': 1} {'empty': 6, 'no': 34, 'unknown': 1, 'yes': 12}
+switch-to fast all target and other opportunities {'yes': 1} {'empty': 6, 'no': 26, 'unknown': 4, 'yes': 17}
+literal last3 {'empty': 1, 'no': 2, 'yes': 3} {'empty': 11, 'no': 66, 'unknown': 1, 'yes': 24}
+literal all {'empty': 1, 'no': 2, 'yes': 3} {'empty': 11, 'no': 56, 'unknown': 4, 'yes': 31}
+joiner starts >20ms before keeper clicks 1/2/3, total 3 5 6 6
+directions predicted correctly/one-way flags 1 13
+
+# clean 57/113 Y 7 groups 5
+X 0 attrition {'missing': 23, 'ok': 47, 'screened': 17, 'tie': 1} Y 6 of 47 expected pooled C/P 5.2554340 5.2554340
+X 1 attrition {'missing': 6, 'ok': 10, 'screened': 9} Y 1 of 10 expected pooled C/P 0.5701158 1.0672621
+all 57 7 H C P always older gain 0.2641970 0.2640756 0.2639049 0.2683824 0.2635423 0.0001707
+different 47 7 H C P always older gain 0.2723755 0.2773724 0.2774441 0.2785328 0.2777255 -0.0000717
+gain a b hindsight-lambda max 0.0001707 0.0005259 0.0003552 0.7403098 0.0001946
+movable rot-mean rot-tail 22.0000000 -0.0019117 0.1020000
+sw091b 14 1 H C P always older gain 0.0842821 0.0549708 0.0575994 0.0521351 0.0621723 -0.0026287
+  sw091b Y/X flagged 0 3 no usable history either side 0 dest {'kept': 4, 'other': 2, 'same-start': 7, 'third': 1}
+sw097a 1 1 H C P always older gain 0.9267198 0.9927778 0.9927778 0.9856336 0.9927778 0.0000000
+  sw097a Y/X flagged 0 0 no usable history either side 1 dest {'slow': 1}
+sw100b 13 2 H C P always older gain 0.1534811 0.1451743 0.1466629 0.1475859 0.1402769 -0.0014886
+  sw100b Y/X flagged 0 3 no usable history either side 0 dest {'kept': 6, 'other': 4, 'same-start': 1, 'slow': 2}
+sw115b 6 0 H C P always older gain 0.0328711 0.0005662 0.0005662 0.0021024 0.0005662 0.0000000
+  sw115b Y/X flagged 0 0 no usable history either side 0 dest {'kept': 5, 'other': 1}
+sw133b 14 1 H C P always older gain 0.0827590 0.0951465 0.0869803 0.1324966 0.0869803 0.0081662
+  sw133b Y/X flagged 1 4 no usable history either side 0 dest {'kept': 10, 'other': 2, 'same-start': 1, 'slow': 1}
+sw134a 9 2 H C P always older gain 0.1872096 0.1762660 0.1762660 0.1886131 0.1762660 0.0000000
+  sw134a Y/X flagged 0 0 no usable history either side 1 dest {'fast': 1, 'kept': 5, 'other': 1, 'same-start': 1, 'slow': 1}
+omit sw091b 43 6 H C P always older gain 0.3091758 0.3163518 0.3154813 0.3224443 0.3138847 0.0008705
+omit sw097a 56 6 H C P always older gain 0.0985663 0.0819001 0.0816867 0.0890697 0.0812334 0.0002134
+omit sw100b 44 5 H C P always older gain 0.2918760 0.2938009 0.2932154 0.2985816 0.2943586 0.0005855
+omit sw115b 51 7 H C P always older gain 0.3220285 0.3299530 0.3297396 0.3349524 0.3292863 0.0002134
+omit sw133+134 34 4 H C P always older gain 0.2993385 0.2983723 0.2994016 0.2968643 0.2989483 -0.0010293
+outcomes {'fast': 1, 'kept': 30, 'other': 10, 'same-start': 10, 'slow': 5, 'third': 1}
+bits 0 0 38 {'fast': 1, 'kept': 23, 'other': 9, 'slow': 4, 'third': 1}
+bits 1 0 2 {'kept': 1, 'other': 1}
+bits 0 1 4 {'kept': 4}
+bits 1 1 3 {'kept': 2, 'slow': 1}
+switch-to slow 3 target and other opportunities {'empty': 1, 'no': 3, 'yes': 1} {'empty': 4, 'no': 29, 'unknown': 1, 'yes': 8}
+switch-to slow all target and other opportunities {'empty': 1, 'no': 3, 'yes': 1} {'empty': 4, 'no': 23, 'yes': 15}
+switch-to fast 3 target and other opportunities {'yes': 1} {'empty': 5, 'no': 31, 'unknown': 1, 'yes': 9}
+switch-to fast all target and other opportunities {'yes': 1} {'empty': 5, 'no': 19, 'unknown': 10, 'yes': 12}
+literal last3 {'empty': 1, 'no': 3, 'yes': 2} {'empty': 9, 'no': 60, 'unknown': 2, 'yes': 17}
+literal all {'empty': 1, 'no': 3, 'yes': 2} {'empty': 9, 'no': 42, 'unknown': 10, 'yes': 27}
+joiner starts >20ms before keeper clicks 1/2/3, total 3 5 6 6
+directions predicted correctly/one-way flags 0 6
+
+# spaced 42/52 Y 2 groups 5
+X 0 attrition {'missing': 9, 'ok': 33} Y 2 of 33 expected pooled C/P 3.6537465 3.6537465
+X 1 attrition {'missing': 1, 'ok': 9} Y 0 of 9 expected pooled C/P 0.4701164 0.8852970
+all 42 2 H C P always older gain 0.1285277 0.1265812 0.1288832 0.1447572 0.1297238 -0.0023021
+different 32 2 H C P always older gain 0.1262648 0.1297517 0.1323634 0.1504441 0.1357018 -0.0026117
+gain a b hindsight-lambda max -0.0023021 -0.0016035 0.0006986 0.0000000 -0.0000000
+movable rot-mean rot-tail 7.0000000 -0.0038546 0.1158000
+sw091b 8 0 H C P always older gain 0.0314640 0.0052556 0.0068394 0.0161776 0.0148420 -0.0015838
+  sw091b Y/X flagged 0 1 no usable history either side 0 dest {'kept': 2, 'other': 1, 'same-start': 5}
+sw097a 2 1 H C P always older gain 0.4646365 0.4989292 0.5052428 0.5016707 0.4989292 -0.0063136
+  sw097a Y/X flagged 0 1 no usable history either side 1 dest {'kept': 1, 'slow': 1}
+sw100b 13 1 H C P always older gain 0.1045387 0.0953323 0.0984339 0.1245018 0.1009477 -0.0031016
+  sw100b Y/X flagged 0 5 no usable history either side 0 dest {'kept': 6, 'other': 4, 'same-start': 2, 'slow': 1}
+sw115b 3 0 H C P always older gain 0.0165390 0.0002131 0.0002131 0.0008248 0.0002131 0.0000000
+  sw115b Y/X flagged 0 0 no usable history either side 0 dest {'kept': 2, 'other': 1}
+sw133b 10 0 H C P always older gain 0.0320208 0.0400670 0.0408851 0.0928844 0.0408851 -0.0008181
+  sw133b Y/X flagged 0 2 no usable history either side 1 dest {'kept': 5, 'other': 3, 'same-start': 2}
+sw134a 6 0 H C P always older gain 0.0145262 0.0216901 0.0216901 0.0601557 0.0216901 0.0000000
+  sw134a Y/X flagged 0 0 no usable history either side 1 dest {'kept': 3, 'other': 2, 'same-start': 1}
+omit sw091b 34 2 H C P always older gain 0.1527937 0.1569125 0.1593942 0.1769021 0.1584442 -0.0024816
+omit sw097a 40 1 H C P always older gain 0.0445005 0.0334942 0.0347933 0.0555288 0.0374224 -0.0012992
+omit sw100b 29 1 H C P always older gain 0.1345250 0.1343934 0.1364956 0.1498210 0.1369178 -0.0021022
+omit sw115b 39 2 H C P always older gain 0.1565249 0.1581732 0.1610508 0.1807403 0.1621015 -0.0028776
+omit sw133+134 26 2 H C P always older gain 0.1542946 0.1499325 0.1526823 0.1607937 0.1537330 -0.0027498
+outcomes {'kept': 19, 'other': 11, 'same-start': 10, 'slow': 2}
+bits 0 0 25 {'kept': 13, 'other': 10, 'slow': 2}
+bits 1 0 2 {'kept': 1, 'other': 1}
+bits 0 1 3 {'kept': 3}
+bits 1 1 2 {'kept': 2}
+switch-to slow 3 target and other opportunities {'empty': 1, 'no': 1} {'empty': 4, 'no': 17, 'unknown': 2, 'yes': 7}
+switch-to slow all target and other opportunities {'empty': 1, 'no': 1} {'empty': 4, 'no': 14, 'yes': 12}
+switch-to fast 3 target and other opportunities {} {'empty': 5, 'no': 19, 'unknown': 2, 'yes': 6}
+switch-to fast all target and other opportunities {} {'empty': 5, 'no': 10, 'unknown': 8, 'yes': 9}
+literal last3 {'empty': 1, 'no': 1} {'empty': 9, 'no': 36, 'unknown': 4, 'yes': 13}
+literal all {'empty': 1, 'no': 1} {'empty': 9, 'no': 24, 'unknown': 8, 'yes': 21}
+joiner starts >20ms before keeper clicks 1/2/3, total 1 2 2 2
+directions predicted correctly/one-way flags 0 5
+
+# minus 85/113 Y 9 groups 5
+X 0 attrition {'missing': 22, 'ok': 66} Y 7 of 66 expected pooled C/P 8.1715532 8.1715532
+X 1 attrition {'missing': 6, 'ok': 19} Y 2 of 19 expected pooled C/P 1.6669715 2.9751487
+all 85 9 H C P always older gain 0.1668248 0.1619547 0.1632846 0.1733522 0.1620168 -0.0013299
+different 71 9 H C P always older gain 0.1830504 0.1830933 0.1843156 0.1926764 0.1838489 -0.0012223
+gain a b hindsight-lambda max -0.0013299 -0.0001768 0.0011531 0.0000000 -0.0000000
+movable rot-mean rot-tail 38.0000000 -0.0037604 0.0428000
+sw091b 17 2 H C P always older gain 0.1273789 0.1046867 0.1068725 0.1038173 0.1106469 -0.0021858
+  sw091b Y/X flagged 0 3 no usable history either side 1 dest {'fast': 1, 'kept': 4, 'other': 3, 'same-start': 8, 'third': 1}
+sw097a 2 1 H C P always older gain 0.4643075 0.4987440 0.5046712 0.5010849 0.4987440 -0.0059273
+  sw097a Y/X flagged 0 1 no usable history either side 1 dest {'kept': 1, 'slow': 1}
+sw100b 27 2 H C P always older gain 0.0927877 0.0916460 0.0985242 0.1183414 0.0894608 -0.0068782
+  sw100b Y/X flagged 0 9 no usable history either side 0 dest {'kept': 12, 'other': 11, 'same-start': 2, 'slow': 2}
+sw115b 6 0 H C P always older gain 0.0331537 0.0005694 0.0005694 0.0021142 0.0005694 0.0000000
+  sw115b Y/X flagged 0 0 no usable history either side 0 dest {'kept': 5, 'other': 1}
+sw133b 20 2 H C P always older gain 0.1012094 0.1015302 0.0877661 0.1297633 0.0958139 0.0137641
+  sw133b Y/X flagged 2 6 no usable history either side 1 dest {'kept': 12, 'other': 4, 'same-start': 2, 'slow': 2}
+sw134a 13 2 H C P always older gain 0.1400146 0.1335080 0.1335080 0.1593106 0.1335080 0.0000000
+  sw134a Y/X flagged 0 0 no usable history either side 1 dest {'fast': 1, 'kept': 6, 'other': 3, 'same-start': 2, 'slow': 1}
+omit sw091b 68 7 H C P always older gain 0.1766863 0.1762717 0.1773876 0.1907359 0.1748593 -0.0011159
+omit sw097a 83 8 H C P always older gain 0.0924542 0.0777574 0.0779380 0.0914190 0.0778351 -0.0001805
+omit sw100b 58 7 H C P always older gain 0.1853341 0.1795319 0.1794747 0.1871049 0.1801559 0.0000572
+omit sw115b 79 9 H C P always older gain 0.2002426 0.2023011 0.2039634 0.2161617 0.2023787 -0.0016623
+omit sw133+134 52 5 H C P always older gain 0.1794070 0.1739115 0.1776594 0.1813394 0.1748553 -0.0037478
+outcomes {'fast': 2, 'kept': 40, 'other': 22, 'same-start': 14, 'slow': 6, 'third': 1}
+bits 0 0 54 {'fast': 2, 'kept': 27, 'other': 20, 'slow': 4, 'third': 1}
+bits 1 0 7 {'kept': 4, 'other': 2, 'slow': 1}
+bits 0 1 7 {'kept': 7}
+bits 1 1 3 {'kept': 2, 'slow': 1}
+switch-to slow 3 target and other opportunities {'empty': 1, 'no': 3, 'yes': 2} {'empty': 7, 'no': 42, 'yes': 16}
+switch-to slow all target and other opportunities {'empty': 1, 'no': 3, 'yes': 2} {'empty': 7, 'no': 33, 'yes': 25}
+switch-to fast 3 target and other opportunities {'empty': 1, 'yes': 1} {'empty': 6, 'no': 50, 'unknown': 1, 'yes': 12}
+switch-to fast all target and other opportunities {'empty': 1, 'yes': 1} {'empty': 6, 'no': 39, 'unknown': 6, 'yes': 18}
+literal last3 {'empty': 2, 'no': 3, 'yes': 3} {'empty': 13, 'no': 92, 'unknown': 1, 'yes': 28}
+literal all {'empty': 2, 'no': 3, 'yes': 3} {'empty': 13, 'no': 72, 'unknown': 6, 'yes': 43}
+joiner starts >20ms before keeper clicks 1/2/3, total 4 7 8 8
+directions predicted correctly/one-way flags 1 14
+
+# plus 85/116 Y 9 groups 5
+X 0 attrition {'missing': 25, 'ok': 65} Y 6 of 65 expected pooled C/P 8.1825492 8.1825492
+X 1 attrition {'missing': 6, 'ok': 20} Y 3 of 20 expected pooled C/P 1.7012856 3.0405941
+all 85 9 H C P always older gain 0.1620064 0.1567595 0.1578974 0.1678043 0.1568324 -0.0011379
+different 71 9 H C P always older gain 0.1698192 0.1694229 0.1704895 0.1785476 0.1703777 -0.0010666
+gain a b hindsight-lambda max -0.0011379 0.0000576 0.0011955 0.0241016 0.0000007
+movable rot-mean rot-tail 39.0000000 -0.0039390 0.0296000
+sw091b 16 1 H C P always older gain 0.0741251 0.0488225 0.0510823 0.0480147 0.0550733 -0.0022598
+  sw091b Y/X flagged 0 3 no usable history either side 0 dest {'kept': 4, 'other': 3, 'same-start': 8, 'third': 1}
+sw097a 2 1 H C P always older gain 0.4649602 0.4990986 0.5057591 0.5022015 0.4990986 -0.0066606
+  sw097a Y/X flagged 0 1 no usable history either side 1 dest {'kept': 1, 'slow': 1}
+sw100b 28 3 H C P always older gain 0.1224534 0.1216527 0.1267638 0.1458784 0.1192309 -0.0051111
+  sw100b Y/X flagged 1 10 no usable history either side 0 dest {'kept': 12, 'other': 11, 'same-start': 2, 'slow': 3}
+sw115b 6 0 H C P always older gain 0.0325800 0.0005628 0.0005628 0.0020904 0.0005628 0.0000000
+  sw115b Y/X flagged 0 0 no usable history either side 0 dest {'kept': 5, 'other': 1}
+sw133b 20 2 H C P always older gain 0.1012094 0.1015302 0.0877661 0.1297633 0.0958139 0.0137641
+  sw133b Y/X flagged 2 6 no usable history either side 1 dest {'kept': 12, 'other': 4, 'same-start': 2, 'slow': 2}
+sw134a 13 2 H C P always older gain 0.1385351 0.1323240 0.1323240 0.1578730 0.1323240 0.0000000
+  sw134a Y/X flagged 0 0 no usable history either side 1 dest {'fast': 1, 'kept': 6, 'other': 3, 'same-start': 2, 'slow': 1}
+omit sw091b 69 8 H C P always older gain 0.1839767 0.1837438 0.1846012 0.1977518 0.1822722 -0.0008574
+omit sw097a 83 8 H C P always older gain 0.0862680 0.0711748 0.0709320 0.0842051 0.0712659 0.0002428
+omit sw100b 57 6 H C P always older gain 0.1718947 0.1655362 0.1656809 0.1732858 0.1662328 -0.0001446
+omit sw115b 79 9 H C P always older gain 0.1943630 0.1958087 0.1972311 0.2092328 0.1958999 -0.0014224
+omit sw133+134 52 5 H C P always older gain 0.1735297 0.1675341 0.1710420 0.1745462 0.1684914 -0.0035079
+outcomes {'fast': 1, 'kept': 40, 'other': 22, 'same-start': 14, 'slow': 7, 'third': 1}
+bits 0 0 53 {'fast': 1, 'kept': 27, 'other': 20, 'slow': 4, 'third': 1}
+bits 1 0 7 {'kept': 4, 'other': 2, 'slow': 1}
+bits 0 1 7 {'kept': 7}
+bits 1 1 4 {'kept': 2, 'slow': 2}
+switch-to slow 3 target and other opportunities {'empty': 1, 'no': 3, 'yes': 3} {'empty': 6, 'no': 42, 'yes': 16}
+switch-to slow all target and other opportunities {'empty': 1, 'no': 3, 'yes': 3} {'empty': 6, 'no': 33, 'yes': 25}
+switch-to fast 3 target and other opportunities {'yes': 1} {'empty': 6, 'no': 51, 'unknown': 1, 'yes': 12}
+switch-to fast all target and other opportunities {'yes': 1} {'empty': 6, 'no': 40, 'unknown': 6, 'yes': 18}
+literal last3 {'empty': 1, 'no': 3, 'yes': 4} {'empty': 12, 'no': 93, 'unknown': 1, 'yes': 28}
+literal all {'empty': 1, 'no': 3, 'yes': 4} {'empty': 12, 'no': 73, 'unknown': 6, 'yes': 43}
+joiner starts >20ms before keeper clicks 1/2/3, total 3 7 8 8
+directions predicted correctly/one-way flags 1 14

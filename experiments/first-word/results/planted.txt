@@ -1,0 +1,6 @@
+129 exchanges of 22 tags on 14 dates; calls in one: median 21, a quarter above 38, one call alone 6; places {'surface': 59, 'down': 43, 'up or level': 27}; first call of 6 clicks or more 40%
+each click more in the first call makes the exchange 0% longer: found in 1%
+each click more in the first call makes the exchange 5% longer: found in 6%
+each click more in the first call makes the exchange 11% longer: found in 24%
+each click more in the first call makes the exchange 16% longer: found in 50%
+each click more in the first call makes the exchange 22% longer: found in 77%

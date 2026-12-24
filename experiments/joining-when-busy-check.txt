@@ -1,0 +1,12 @@
+13 days: 756 starts, slope -0.1327, error by date 0.2547 (9), by wearer 0.2875 (12)
+1. without the suspicious calls: 436 starts, slope -0.5900
+9. inside 02-03-2015: 784 starts, slope -0.1796
+post hoc, all 14 days: slope -0.1621, error by date 0.0547, by wearer 0.0615
+8. 13 days, no other call : joins 115, expected   70.72, ratio 1.63
+8. 13 days, one or two    : joins  18, expected   10.36, ratio 1.74
+8. 13 days, three or more : joins  25, expected   17.19, ratio 1.45
+8. 02-03-2015, no other call : joins  47, expected   26.60, ratio 1.77
+8. 02-03-2015, one or two    : joins   3, expected    3.42, ratio 0.88
+8. 02-03-2015, three or more : joins  61, expected   49.25, ratio 1.24
+no slope, days differ: calibrated p by date 0.3155, by wearer 0.3220
+no slope, wearers differ: calibrated p by date 0.3395, by wearer 0.3385

@@ -4,6 +4,8 @@ T-754 · [#754](https://github.com/DenisSergeevitch/whales2human/pull/754) · [T
 
 **Retired.** Pacific peaks at triplet boundaries reached 17.60% vs 17.09% one place outward. Copying either separator duration or internal shape increased error.
 
+[The interior-break follow-up](../../experiments/interior-break-balance/README.md) allowed both separators to move. Pacific observed groups were less balanced than the crossed groups, with too few eligible Mediterranean pairs for a basin estimate under the plan. [#2365](https://github.com/DenisSergeevitch/whales2human/pull/2365)
+
 [Plan before scoring](https://github.com/weals-theater/whales2human/blob/8df50f6168986544e152e58da186e3f311ebc55e/experiments/triplet-plan.md) · [Code](../../experiments/triplet.py) · [Replay](../../experiments/README.md#triplet)
 
 [#671](https://github.com/DenisSergeevitch/whales2human/pull/671) selected long fourth gaps, [#703](https://github.com/DenisSergeevitch/whales2human/pull/703) aligned different lengths, [#745](https://github.com/DenisSergeevitch/whales2human/pull/745) masked spectral labels. Here the positions come from click counts alone. Exploratory reuse of familiar tables. No change to the rule, gates or split after scoring. Codex designed, ran and independently checked the calculation.

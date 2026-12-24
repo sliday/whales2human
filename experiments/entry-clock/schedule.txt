@@ -1,0 +1,32 @@
+S01
+upper 78 101 witness 78 101 fallback []
+all n 181 correct 148 large/any 78 101 groups ['061b', '078a', '090a', '100b', '106a', '133b'] ['061b', '078a', '090a', '097a', '100b', '106a', '133b']
+disjoint n 129 correct 109 large/any 49 64 groups ['061b', '078a', '090a', '100b', '106a', '133b'] ['061b', '078a', '090a', '097a', '100b', '106a', '133b']
+original TP FP FN TN 81 15 18 67
+translated TP FP FN TN 81 15 18 67
+changed only TP FP FN TN 51 8 5 37
+largest ('sw085a003_20590', (1919, 1920, 1921, 1922)) old/new 128500 497000 change 368500 prior/current duration contrasts -48256 -71120 predicted/actual False False
+S19A
+upper 75 97 witness 75 97 fallback []
+all n 170 correct 140 large/any 75 97 groups ['061b', '078a', '090a', '100b', '106a', '133b'] ['061b', '078a', '090a', '097a', '100b', '106a', '133b']
+disjoint n 122 correct 104 large/any 49 63 groups ['061b', '078a', '090a', '100b', '106a', '133b'] ['061b', '078a', '090a', '097a', '100b', '106a', '133b']
+original TP FP FN TN 76 13 17 64
+translated TP FP FN TN 76 13 17 64
+changed only TP FP FN TN 49 7 5 36
+largest ('sw085a003_20590', (1886, 1887, 1888, 1889)) old/new 128500 497000 change 368500 prior/current duration contrasts -48256 -71120 predicted/actual False False
+May
+upper 2 5 witness 2 5 fallback []
+all n 11 correct 9 large/any 2 5 groups ['140b'] ['140b']
+disjoint n 8 correct 7 large/any 1 3 groups ['140b'] ['140b']
+original TP FP FN TN 7 2 0 2
+translated TP FP FN TN 7 2 0 2
+changed only TP FP FN TN 3 2 0 0
+largest ('sw140b_Coda_13', (13, 12, 15, 14)) old/new 368334 465615 change 97281 prior/current duration contrasts 8005 -27266 predicted/actual True False
+May-alt
+upper 2 2 witness 2 2 fallback []
+all n 7 correct 5 large/any 2 2 groups ['140a'] ['140a']
+disjoint n 6 correct 4 large/any 1 1 groups ['140a'] ['140a']
+original TP FP FN TN 3 1 1 2
+translated TP FP FN TN 3 1 1 2
+changed only TP FP FN TN 2 0 0 0
+largest ('sw140a_Coda_3', (3, 4, 5, 6)) old/new 459967 315561 change -144406 prior/current duration contrasts 232703 277283 predicted/actual True True

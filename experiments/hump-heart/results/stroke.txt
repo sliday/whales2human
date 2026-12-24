@@ -1,0 +1,21 @@
+stretches with a beat at p < .01:
+  mn09_151a 11.0 a minute,  36 m deep, slow movement  5.1 mg, coherence with it 0.30, by chance as high in 5%
+  mn10_132a  9.7 a minute,  25 m deep, slow movement 14.3 mg, coherence with it 0.08, by chance as high in 96%
+  mn10_139a 15.9 a minute,  23 m deep, slow movement 10.2 mg, coherence with it 0.48, by chance as high in 4%
+  mn10_139b 18.8 a minute,  29 m deep, slow movement 13.5 mg, coherence with it 0.33, by chance as high in 7%
+  mn10_146a 10.1 a minute,  23 m deep, slow movement  4.4 mg, coherence with it 0.15, by chance as high in 50%
+  mn10_151a 10.4 a minute,  43 m deep, slow movement  8.0 mg, coherence with it 0.28, by chance as high in 12%
+  mn10_151a 10.2 a minute,  47 m deep, slow movement 12.4 mg, coherence with it 0.15, by chance as high in 66%
+  mn10_151a  9.4 a minute,  49 m deep, slow movement 11.0 mg, coherence with it 0.20, by chance as high in 13%
+  mn10_151a 11.0 a minute,  41 m deep, slow movement 10.0 mg, coherence with it 0.34, by chance as high in 12%
+  mn10_151a 14.4 a minute,  17 m deep, slow movement 12.6 mg, coherence with it 0.39, by chance as high in 55%
+  mn10_151a 12.6 a minute,  28 m deep, slow movement  9.2 mg, coherence with it 0.62, by chance as high in 0%
+  mn10_151a 12.7 a minute,  46 m deep, slow movement 12.3 mg, coherence with it 0.29, by chance as high in 19%
+  mn10_151a 11.1 a minute,  39 m deep, slow movement 12.1 mg, coherence with it 0.25, by chance as high in 39%
+  mn10_151a 11.8 a minute,  19 m deep, slow movement 16.6 mg, coherence with it 0.62, by chance as high in 0%
+bursts go with the slow movement (chance below 5%): 3 of 14 with a beat, 15 of 42 without
+without those: rate 10 to 16 in 22 of 38 (58%), a beat in 11 (29%) on 5 whales
+stiller half: slow movement up to 11.1 mg, 28 stretches, rate 10 to 16 in 68%, a beat in 25%
+less still half: slow movement up to 27.1 mg, 28 stretches, rate 10 to 16 in 46%, a beat in 25%
+deeper than 25 m: slow movement up to 24.2 mg, 33 stretches, rate 10 to 16 in 58%, a beat in 30%
+above 25 m: slow movement up to 27.1 mg, 23 stretches, rate 10 to 16 in 57%, a beat in 17%

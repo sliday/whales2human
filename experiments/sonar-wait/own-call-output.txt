@@ -1,0 +1,39 @@
+the wearer's own coda in the first 60 s of a dive and its sonar
+   start after 10 m: 87 dives in 13 strata, 18 after a call; -77 s, two-sided p 0.0004
+   the same, without depth at 60 s: 87 dives in 13 strata, 18 after a call; -27 s, two-sided p 0.3400
+   the same, without starts that were capped: 83 dives in 13 strata, 18 after a call; -47 s, two-sided p 0.0086
+   depth at the start: 87 dives in 13 strata, 18 after a call; -91 m, two-sided p 0.0002
+   depth at the start, without depth at 60 s: 87 dives in 13 strata, 18 after a call; -57 m, two-sided p 0.0246
+   start after passing 50 m: 87 dives in 13 strata, 18 after a call; -76 s, two-sided p 0.0008
+   start after passing 50 m, without depth at 60 s: 87 dives in 13 strata, 18 after a call; -30 s, two-sided p 0.2752
+   second it passes 50 m: 87 dives in 13 strata, 18 after a call; +3 s, two-sided p 0.0046
+   depth at 60 s: 87 dives in 13 strata, 18 after a call; -9 m, two-sided p 0.0002
+   is a coda mistaken for sonar? own coda within 5 s of the start in 2 of 18 dives with an own coda
+   own codas with a listed click within 0.05 s of the first click: 2 of 1422
+   both neighbours: start less the mean of the dives before and after: 79 dives in 12 strata, 16 after a call; -86 s, two-sided p 0.0050
+   without sw061: 80 dives in 12 strata, 15 after a call; -90 s, two-sided p 0.0004
+   without sw078: 79 dives in 12 strata, 17 after a call; -75 s, two-sided p 0.0026
+   without sw085: 80 dives in 12 strata, 16 after a call; -80 s, two-sided p 0.0010
+   without sw090: 80 dives in 12 strata, 17 after a call; -75 s, two-sided p 0.0026
+   without sw091: 80 dives in 12 strata, 16 after a call; -85 s, two-sided p 0.0002
+   without sw097: 80 dives in 12 strata, 17 after a call; -78 s, two-sided p 0.0012
+   without sw100: 76 dives in 11 strata, 16 after a call; -84 s, two-sided p 0.0002
+   without sw103: 82 dives in 12 strata, 16 after a call; -90 s, two-sided p 0.0002
+   without sw106: 82 dives in 12 strata, 17 after a call; -71 s, two-sided p 0.0010
+   without sw114: 87 dives in 13 strata, 18 after a call; -77 s, two-sided p 0.0002
+   without sw119: 71 dives in 11 strata, 16 after a call; -41 s, two-sided p 0.0570
+   without sw133: 80 dives in 12 strata, 17 after a call; -74 s, two-sided p 0.0018
+by tag: median start after an own coda, and without one
+   sw061b: 164 (3) against 149 (4)
+   sw078a: 148 (1) against 153 (7)
+   sw085a: 159 (2) against 143 (5)
+   sw090b: 159 (1) against 153 (6)
+   sw091b: 157 (2) against 209 (5)
+   sw097a: 247 (1) against 268 (6)
+   sw100a: 201 (1) against 334 (2)
+   sw100b: 491 (1) against 238 (7)
+   sw103a: 202 (2) against 265 (3)
+   sw106a: 161 (1) against 126 (4)
+   sw119a: 117 (1) against 262 (7)
+   sw119b: 108 (1) against 403 (7)
+   sw133a: 165 (1) against 215 (6)

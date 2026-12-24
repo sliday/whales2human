@@ -1,0 +1,10 @@
+made-up world                              share |  SAME TURNS NEITH UNDEC | both>=5s SAME  today>other | record  LAST  OPPO
+no link at all                             0.498 |   1.5   1.7  74.2  22.7 |      1.3              1.5 | 0.498    1.0   5.5
+pairs change order in 2 of 3 dives         0.362 |   0.0  51.3  12.8  35.8 |      0.0              0.0 | 0.502    1.0   3.0
+pairs change order in 3 of 4 dives         0.292 |   0.0  90.5   0.5   9.0 |      0.0              0.0 | 0.494    0.0   3.5
+pairs keep order in 3 of 4 dives           0.713 |  91.2   0.0   0.5   8.3 |     64.2             86.0 | 0.505    2.5   2.0
+a lead that lasts the day, spread 2        0.641 |  56.8   0.0  13.0  30.2 |     48.3             49.8 | 0.504    1.0   3.5
+a lasting lead, spread 1                   0.560 |  12.3   0.0  54.0  33.7 |     13.0              2.5 | 0.608   72.5   0.0
+a lasting lead, spread 1.5                 0.604 |  35.2   0.0  29.3  35.5 |     26.7              2.3 | 0.653   97.5   0.0
+camera takes one side first under 5 s      0.583 |  23.0   0.0  42.5  34.5 |      2.3             22.3 | 0.495    2.0   2.5
+camera takes one side first under 10 s     0.772 |  99.7   0.0   0.0   0.3 |     19.3             99.2 | 0.502    1.0   3.0

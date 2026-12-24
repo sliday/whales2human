@@ -1,0 +1,12 @@
+real survey: day link -0.042, likeness 1 day apart 0.132, 3 or more 0.291; 400 made-up surveys a line
+no following (author: roam 60 km)                        days 0.44 | link -0.01 | YES 0.010 NO 0.892 | 1 day 0.05, 3+ 0.06 | as low as real, 1 day 0.955; 3+ as high as real 0.020
+30% follow, .9 a day, lost in port (author)              days 0.45 | link  0.36 | YES 0.863 NO 0.010 | 1 day 0.42, 3+ 0.13 | as low as real, 1 day 0.000; 3+ as high as real 0.083
+30% follow, .7 a day (about 3 days)                      days 0.45 | link  0.22 | YES 0.557 NO 0.135 | 1 day 0.28, 3+ 0.10 | as low as real, 1 day 0.005; 3+ as high as real 0.043
+30% follow, .5 a day (about 2 days)                      days 0.44 | link  0.12 | YES 0.200 NO 0.430 | 1 day 0.19, 3+ 0.08 | as low as real, 1 day 0.175; 3+ as high as real 0.015
+30% follow, .9, each seen on half its days               days 0.45 | link  0.17 | YES 0.370 NO 0.263 | 1 day 0.17, 3+ 0.04 | as low as real, 1 day 0.242; 3+ as high as real 0.015
+30% follow, .9, each seen 1 day in 4                     days 0.46 | link  0.10 | YES 0.135 NO 0.495 | 1 day 0.07, 3+ 0.00 | as low as real, 1 day 0.907; 3+ as high as real 0.005
+30% follow, .9, whales reach the ship from 30 km         days 0.45 | link  0.31 | YES 0.800 NO 0.035 | 1 day 0.47, 3+ 0.21 | as low as real, 1 day 0.000; 3+ as high as real 0.230
+30% follow, .9, reach 30 km, roam 100 km                 days 0.45 | link  0.34 | YES 0.873 NO 0.018 | 1 day 0.46, 3+ 0.16 | as low as real, 1 day 0.000; 3+ as high as real 0.107
+PLANT 30% follow, long-gap places alike, 1 in 3 copied   days 0.43 | link  0.24 | YES 0.583 NO 0.115 | 1 day 0.41, 3+ 0.32 | as low as real, 1 day 0.000; 3+ as high as real 0.562
+PLANT 30% follow, long-gap places alike, 1 in 2 copied   days 0.48 | link  0.19 | YES 0.380 NO 0.230 | 1 day 0.41, 3+ 0.40 | as low as real, 1 day 0.000; 3+ as high as real 0.810
+PLANT no following, long-gap places alike, 1 in 3        days 0.46 | link -0.11 | YES 0.000 NO 0.990 | 1 day 0.05, 3+ 0.28 | as low as real, 1 day 0.968; 3+ as high as real 0.420

@@ -1,0 +1,11 @@
+1. ARE THESE THE TRIALS OF THE COGSCI PAPER? only trials with two presses
+  females, all phases: 396 trials, chi-square 13.14, deviance 14.82 | published 396 trials, 13.14
+  males, all phases: 505 trials, chi-square 15.35, deviance 14.08 | published -
+  males, phases 0 to 5: 294 trials, chi-square 18.32, deviance 16.97 | published 294 trials, 18.32
+
+2. SLOW MOODS MATCHED TO THE LINK OF QUESTION 1 (3.14), 400 sets each; the whistle does nothing
+  memory | strength | Q1 mean | Q2 yes | lead as large as the real one | whole rule yes
+  0.95 | 2.80 | 3.10 | 14% | 14% | 14%
+  0.90 | 2.15 | 3.12 | 20% | 13% | 19%
+  0.80 | 1.75 | 3.19 | 34% | 22% | 34%
+  0.50 | 1.46 | 3.14 | 80% | 66% | 80%

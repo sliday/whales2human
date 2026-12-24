@@ -1,0 +1,11 @@
+Team AU, 2014-2016. Time between fluke photographs of one whale on one day, s: 20-39: 2, 60-79: 2, 100-119: 1, 120-139: 1, 140-159: 31, 160-179: 3, 280-299: 2, 300-319: 3, 320-339: 1, 340-359: 2
+138 to 152 s, by day: {'2015-02-13': [142], '2015-02-14': [142], '2015-02-15': [142], '2015-02-20': [145, 145, 145, 145], '2015-02-26': [146, 147], '2015-03-02': [145, 145, 146, 147, 148, 148, 148, 148, 148, 149, 149, 149, 149, 149], '2015-03-03': [145, 146, 147, 148], '2015-03-09': [151, 151]} | 18 whale-days
+Straight line through the days: 141.8 s on 13 February, +0.35 s a day. Carried on: 2015-03-02 148 s, 2015-03-19 154 s, 2015-03-26 156 s
+   2015-03-02 sw061b: the photograph that did not fit is +149 s from its dive by the clock of the others
+   2015-03-19 sw078b: the photograph that did not fit is -154 s from its dive by the clock of the others
+   2015-03-26 sw085a: the photograph that did not fit is -157 s from its dive by the clock of the others
+Order of dives with gaps of 3 to 60 s only, which two clocks 142 to 157 s apart cannot make from whales less than 80 s apart:
+   all: right 63.4% of 247 joint dives, one-sided p 0.0015, 54 pairs, 116 days
+   without Knife and without 2015: right 51.1% of 175 joint dives, one-sided p 0.4252, 39 pairs, 82 days
+   2015 without Knife: right 74.1% of 27 joint dives, one-sided p 0.0673, 11 pairs, 15 days
+   Knife first in 33 of 37

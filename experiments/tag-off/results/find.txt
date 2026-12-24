@@ -1,0 +1,27 @@
+sw14_106a | 30720 to 31440 s, 217 to 20 m, 0.27 m/s, deepest after it 3 m | record ends at 32880 s
+sw14_106b | 32220 to 34200 s, 451 to 16 m, 0.22 m/s, deepest after it -0 m | record ends at 39360 s
+sw14_114a | none | record ends at 40860 s
+sw14_114b | 23460 to 25440 s, 480 to 19 m, 0.23 m/s, deepest after it 5 m | record ends at 41040 s
+sw14_119a | 33540 to 35160 s, 426 to 21 m, 0.25 m/s, deepest after it 6 m | record ends at 41340 s
+sw14_119b | 31680 to 33480 s, 446 to 18 m, 0.24 m/s, deepest after it 4 m | record ends at 40800 s
+sw15_061b | 26880 to 28500 s, 404 to 22 m, 0.24 m/s, deepest after it 8 m | record ends at 35040 s
+sw15_078a | 35640 to 38160 s, 596 to 17 m, 0.23 m/s, deepest after it 2 m | record ends at 43560 s
+sw15_078b | none | record ends at 18900 s
+sw15_078c | none | record ends at 43800 s
+sw15_085a | 34260 to 34680 s, 131 to 12 m, 0.28 m/s, deepest after it -0 m | record ends at 37860 s
+sw15_090a | none | record ends at 39780 s
+sw15_090b | 32580 to 34200 s, 388 to 16 m, 0.23 m/s, deepest after it 1 m | record ends at 36120 s
+sw15_090c | 30240 to 32040 s, 441 to 21 m, 0.23 m/s, deepest after it 6 m | record ends at 37800 s
+sw15_091a | 31620 to 33480 s, 526 to 14 m, 0.27 m/s, deepest after it -0 m | record ends at 40260 s
+sw15_091b | 29640 to 31680 s, 479 to 14 m, 0.23 m/s, deepest after it 0 m | record ends at 35640 s
+sw15_097a | 23160 to 25140 s, 544 to 17 m, 0.27 m/s, deepest after it 1 m | record ends at 26520 s
+sw15_100a | none | record ends at 21000 s
+sw15_100b | 34020 to 36300 s, 533 to 20 m, 0.22 m/s, deepest after it 6 m | record ends at 38220 s
+sw16_103a | none | record ends at 44640 s
+sw16_115b | none | record ends at 9480 s
+sw16_133a | 22380 to 23700 s, 364 to 22 m, 0.26 m/s, deepest after it 8 m | record ends at 29940 s
+sw16_133b | 16380 to 16740 s, 121 to 22 m, 0.27 m/s, deepest after it 291 m | record ends at 32880 s
+sw16_134a | none | record ends at 26160 s
+sw15_061a | none | record ends at 15060 s
+sw15_061c | 21960 to 22500 s, 168 to 10 m, 0.29 m/s, deepest after it -1 m | record ends at 24180 s
+sw16_115a | none | record ends at 37200 s

@@ -1,0 +1,41 @@
+folds, boundary ties 20 0
+masked baseline n true robust pure leader robust pure options pure_options 0 gate 144 77 77 83 83 [(1, 29), (2, 11), (4, 103), (5, 1)] [(1, 29), (2, 11), (3, 103), (4, 1)]
+rule issued hits known_error natural hidden abstain
+original 34 31 0 3 0 110
+two 33 31 0 2 0 111
+three 2 2 0 0 0 142
+daily 28 27 0 1 0 116
+robust 6 4 0 2 0 138
+pure 6 4 0 2 0 138
+score 6 4 0 2 0 138
+margin 6 4 0 2 0 138
+masked baseline n true robust pure leader robust pure options pure_options 0 base 144 77 77 83 83 [(1, 29), (2, 11), (4, 103), (5, 1)] [(1, 29), (2, 11), (3, 103), (4, 1)]
+rule issued hits known_error natural hidden abstain
+original 43 32 3 8 0 101
+two 36 32 2 2 0 108
+three 2 2 0 0 0 142
+daily 29 27 1 1 0 115
+robust 9 5 2 2 0 135
+pure 9 5 2 2 0 135
+score 9 5 2 2 0 135
+margin 9 5 3 1 0 135
+masked baseline n true robust pure leader robust pure options pure_options 1 gate 305 123 123 235 223 [(1, 29), (2, 97), (3, 151), (4, 28)] [(1, 29), (2, 247), (3, 29)]
+rule issued hits known_error natural hidden abstain
+original 54 38 0 3 13 251
+two 54 38 0 3 13 251
+three 2 0 0 0 2 303
+daily 39 32 0 1 6 266
+robust 27 11 0 3 13 278
+pure 27 11 0 3 13 278
+score 27 11 0 3 13 278
+margin 27 11 0 3 13 278
+masked baseline n true robust pure leader robust pure options pure_options 1 base 305 123 123 235 223 [(1, 29), (2, 97), (3, 151), (4, 28)] [(1, 29), (2, 247), (3, 29)]
+rule issued hits known_error natural hidden abstain
+original 60 38 2 6 14 245
+two 58 38 2 4 14 247
+three 2 0 0 0 2 303
+daily 41 32 2 1 6 264
+robust 30 11 1 4 14 275
+pure 29 11 1 4 13 276
+score 30 11 1 4 14 275
+margin 30 11 1 4 14 275

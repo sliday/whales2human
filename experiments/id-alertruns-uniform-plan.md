@@ -1,0 +1,2 @@
+# Post hoc equal-budget controls
+The 52 vs 36 result is known. A low score-only yield could simply reflect redundant high-scoring alerts. Compare the observed primary episode count with the exact expected distinct count under uniform sampling without replacement at the same per-file quotas and separately at the same global count. Show expected exact matches and repeat without CETI23-203. No inference of sampling uncertainty or individual identity. Reuse fixed alerts and episode IDs.

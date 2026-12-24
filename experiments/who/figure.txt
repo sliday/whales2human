@@ -1,0 +1,8 @@
+2023 and 2024 Its own earlier pace [2] +0.67 (+0.56 to +0.77)
+2023 and 2024 Another whale's earlier pace [3] +0.25 (+0.02 to +0.45)
+2023 and 2024 Its own earlier pace [2, 3] +0.68 (+0.47 to +0.86)
+2023 and 2024 Another whale's earlier pace [2, 3] -0.05 (-0.21 to +0.15)
+2022 Its own earlier pace [2] +0.69 (+0.60 to +0.79)
+2022 Another whale's earlier pace [3] +0.38 (+0.18 to +0.54)
+2022 Its own earlier pace [2, 3] +0.69 (+0.44 to +0.87)
+2022 Another whale's earlier pace [2, 3] +0.01 (-0.14 to +0.22)

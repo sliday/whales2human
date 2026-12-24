@@ -1,0 +1,32 @@
+schedule model issues hidden natural hits wrong
+primary global cutoff 0.8744934694018098 fraction 1.0
+primary fixed 50 11 0 37 2
+primary prior 30 0 0 28 2
+primary strict 22 0 0 21 1
+primary matched 30.0 2 0 27.0 1.0
+5560 fixed 1 0 0 0 1
+5560 prior 1 0 0 0 1
+5560 strict 1 0 0 0 1
+5560 matched 1 0 0 0 1
+5561 fixed 19 11 0 8 0
+5561 prior 0 0 0 0 0
+5561 strict 0 0 0 0 0
+5561 matched 4.0 2 0 2.0 0.0
+5703 fixed 0 0 0 0 0
+5703 prior 0 0 0 0 0
+5703 strict 0 0 0 0 0
+5703 matched 0 0 0 0 0
+5727 fixed 30 0 0 29 1
+5727 prior 29 0 0 28 1
+5727 strict 21 0 0 21 0
+5727 matched 25 0 0 25 0
+schedule global cutoff 0.8470815700675891 fraction 1.0
+schedule fixed 60 14 6 38 2
+schedule prior 40 3 6 29 2
+schedule strict 23 0 1 21 1
+schedule matched 40.0 5 4.0 30 1
+natural global cutoff 0.8017768708505357 fraction 1.0
+natural fixed 43 0 8 32 3
+natural prior 42 0 8 31 3
+natural strict 24 0 2 22 0
+natural matched 42.0 0 8 32 2.0

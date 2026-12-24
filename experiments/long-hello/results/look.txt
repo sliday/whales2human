@@ -1,0 +1,15 @@
+first call against the others: 104 exchanges on 14 dates, +1.27 clicks, one-sided p 0.0002; mean of dates +1.02, above zero on 10
+   first three: 104 exchanges on 14 dates, +0.93 clicks, one-sided p 0.0002; mean of dates +0.65, above zero on 12
+   last call: 104 exchanges on 14 dates, +0.31 clicks, one-sided p 0.0860; mean of dates +1.01, above zero on 7
+   a silence of 30 s ends an exchange: 114 exchanges on 14 dates, +1.22 clicks, one-sided p 0.0002; mean of dates +0.95, above zero on 11
+   a silence of 120 s: 96 exchanges on 14 dates, +1.34 clicks, one-sided p 0.0002; mean of dates +1.07, above zero on 10
+   clicks above 10 counted as 10: 104 exchanges on 14 dates, +0.85 clicks, one-sided p 0.0002; mean of dates +0.89, above zero on 11
+   without calls one click longer than the usual call of the exchange (Sharma's ornaments): 103 exchanges on 14 dates, +1.23 clicks, one-sided p 0.0002; mean of dates +1.07, above zero on 10
+   calls of the first caller role alone, wearer or other: 91 exchanges on 14 dates, +1.21 clicks, one-sided p 0.0002; mean of dates +1.01, above zero on 10
+begins near the surface: 52 exchanges on 10 dates, +1.49 clicks, one-sided p 0.0030; mean of dates +0.52, above zero on 5
+      first calls 1+1+3 25 (later 70%), 10i 10 (later 5%), 5R2 6 (later 3%), 6i 2 (later 2%), 3R 2 (later 0%)
+begins going down: 34 exchanges on 14 dates, +1.63 clicks, one-sided p 0.0002; mean of dates +1.35, above zero on 10
+      first calls 8R 9 (later 4%), 9i 7 (later 3%), 6i 4 (later 5%), 7i 4 (later 2%), 5R2 3 (later 9%)
+begins going up: 16 exchanges on 8 dates, -0.07 clicks, one-sided p 0.4756; mean of dates +0.07, above zero on 2
+      first calls 1+1+3 13 (later 67%), 5R3 2 (later 5%), 6i 1 (later 6%)
+begins and stays going down: only calls made on the way down: 34 exchanges on 14 dates, +1.63 clicks, one-sided p 0.0002; mean of dates +1.35, above zero on 10

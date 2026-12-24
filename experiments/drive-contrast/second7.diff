@@ -1,0 +1,8 @@
+--- cuts.py
++++ cuts.py
+@@ -88 +88 @@
+-            todo.append((j, v.id.get_offset() + 12 * RATE * 4))
++            todo.append((j, v.id.get_offset() + 7 * RATE * 4))
+@@ -103 +103 @@
+-            save(root / f"v{j:03}.f32", trace(v[12 * RATE : 13 * RATE]))
++            save(root / f"v{j:03}.f32", trace(v[7 * RATE : 8 * RATE]))

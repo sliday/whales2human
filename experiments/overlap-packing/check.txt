@@ -1,0 +1,13 @@
+variable O 0 positive / total 0 2
+variable O 1 positive / total 2 10
+363 contribution 0.00714040
+n prevalence M MO MQ MQres MQO negative_slopes
+92 0.72965008 0.86444717 0.82530268 0.82556469 0.84025563 0.82349195 4
+variable O 0 positive / total 0 1
+variable O 1 positive / total 1 1
+n prevalence M MO MQ MQres MQO negative_slopes
+33 0.76192510 0.80917304 0.81394943 0.81455502 0.79765663 0.81581181 0
+variable O 0 positive / total 0 1
+variable O 1 positive / total 2 10
+n prevalence M MO MQ MQres MQO negative_slopes
+91 0.72856490 0.87290102 0.83448728 0.83408285 0.83759058 0.83242716 8

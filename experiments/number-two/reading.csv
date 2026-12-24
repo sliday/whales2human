@@ -1,0 +1,208 @@
+page,place,links_from_other_pages,own_program,longest_join,why,standing_answer,done
+discoveries/paired-starts.md,README table,126,source_replay.py,short window,"last coda of a number within 16 s, or its next clicks within 1 s",not read,left out
+discoveries/dive.md,README table,96,source_replay.py,short window,"last coda of a number within 16 s, or its next clicks within 1 s",not read,left out
+discoveries/closing.md,README table,79,moved_boundary.py,short window,"last coda of a number within 16 s, or its next clicks within 1 s",not read,left out
+discoveries/pulse-views.md,README table,27,pulse_views.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/audio-ipi.md,README table,19,audio_ipi.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+discoveries/side-by-side.md,README table,6,adeon/others.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+discoveries/fourth-click-fifth.md,discoveries,7,w04_fifth_click_check.py,no sequence of a number,the number is read and never used,not read,left out
+discoveries/fourth-click-dominica.md,discoveries,4,retagged_w04.py,no sequence of a number,its own program never reads the number (first sorted by the program of T-209),not read,left out
+discoveries/dive-measurement.md,discoveries,2,recipient/spectra.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+discoveries/dive-overlap.md,discoveries,2,recipient/wham.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+discoveries/dive-right-edge.md,discoveries,2,w02_overlap.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+discoveries/fourth-click-tail-opening.md,discoveries,2,w04_tail_opening.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+discoveries/fourth-click-tails.md,discoveries,2,w04_tail_repeat.py,short window,two calls of two numbers within 0.3 s,not read,left out
+discoveries/fourth-click-tail-transfer.md,discoveries,1,discovery-numbers/smooth_starts.py,short window,"next coda of the number, scored within seconds",not read,left out
+discoveries/t01-deeper-endpoint.md,discoveries,1,listener_dive.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/shared-rhythm.md,current,716,category_age.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/endings.md,current,91,endings_followup.py,short window,"next coda of the number, scored within seconds",not read,left out
+theories/current/voice-marker.md,current,51,ipi_roles.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/coda-clock.md,current,25,paired_clock.py,others pooled or one moment,"one caller is a tagged whale, and the pair is one moment",not read,left out
+theories/current/two-tag-order.md,current,25,two_tag_order.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/stereo-caller-label.md,current,22,stereo_caller_label.py,short window,"next coda of the number within 60 s, in sound clips",not read,left out
+theories/current/role-free.md,current,20,role_free.py,whole file or tag,expected overlaps count every coda of another number in the file,yes,re-run
+theories/current/alternating-voices.md,current,18,alternating_voices.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/caller-audio.md,current,16,caller_audio.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/join-cycle.md,current,14,join_cycle.py,whole file only in the baseline or chance model,a silence ends within 60 s; the baseline of a number pools its silences in the file,"yes, weakened later","re-run, one baseline per number"
+theories/current/lead-placebo.md,current,14,opening_memory.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/partner-switch.md,current,14,partner_switch.py,short window,"the last few codas, 60 s or less (partner-switch 180 s)",not read,left out
+theories/current/reply-gap.md,current,13,reply_direction.py,others pooled or one moment,"all whales without the tag are taken together, or the last coda within 20 s",not read,left out
+theories/current/pair-voice.md,current,12,pair_voice_check.py,others pooled or one moment,"all whales without the tag are taken together, or the last coda within 20 s",not read,left out
+theories/current/two-tag-labels.md,current,12,caller_audio.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/annotation-coverage.md,current,11,recipient/omissions.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/off-beat-join.md,current,11,off-beat/score.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/wrong-labels.md,current,11,miscredit_direction.py,others pooled or one moment,"all whales without the tag are taken together, or the last coda within 20 s",not read,left out
+theories/current/audience-identity.md,current,10,audience_identity.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/last-gap.md,current,10,last-gap/habit.py,whole file or tag,compares calls of one number up to 1000 s apart in a recording; labels are shuffled in the whole recording,yes,re-run after the review of the plan
+theories/current/one-minute-departure.md,current,10,listener_dive.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/quietjoin.md,current,10,quietjoin_march.py,no sequence of a number,works on sound files,not read,left out
+theories/current/injected-response.md,current,9,injected_response.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/agreement-scale.md,current,8,agreement_scale.py,whole file or tag,other numbers over 15 s away in the file are other whales,yes,T-2595 re-read it: same verdict
+theories/current/shared-pause.md,current,8,shared_pause.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/split-switch.md,current,8,split_switch.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,none: inconclusive,left out
+theories/current/tempo-agreement-scale.md,current,8,tempo-agreement-scale/score.py,whole file or tag,other numbers over 15 s away in the file are other whales,yes,T-2595 re-read it: same verdict
+theories/current/may-own-cycle.md,current,7,third_click_transfer.py,no sequence of a number,"the page rests on other data (GPS, S04, Mediterranean); the program is only mentioned",not read,left out
+theories/current/moved-boundary.md,current,7,moved_boundary.py,short window,"last coda of a number within 16 s, or its next clicks within 1 s",not read,left out
+theories/current/count-surprise.md,current,6,count-surprise/transfer_audio.py,no sequence of a number,works on sound files,not read,left out
+theories/current/joint-quiet.md,current,6,joint_quiet_thirdparty.py,others pooled or one moment,"all whales without the tag are taken together, or the last coda within 20 s",not read,left out
+theories/current/listener-rule.md,current,6,listener_rule_addendum.py,short window,"the commonest number among the codas of one bout, cut at silences of 30 s",not read,left out
+theories/current/may-join.md,current,6,third_click_transfer.py,no sequence of a number,"the page rests on other data (GPS, S04, Mediterranean); the program is only mentioned",not read,left out
+theories/current/tempo-following.md,current,6,tempo_following.py,whole file only in the baseline or chance model,the last coda within 60 s; the chance model turns the row of a number in the file,none: not established,left out
+theories/current/count-repeat-transfer.md,current,5,count-surprise/transfer_audio.py,no sequence of a number,works on sound files,not read,left out
+theories/current/joiner-tempo.md,current,5,joiner_tempo.py,others pooled or one moment,"all whales without the tag are taken together, or the last coda within 20 s",not read,left out
+theories/current/offset.md,current,5,offset.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/pause-floor.md,current,5,pause_floor.py,short window,runs of codas with steps of 10 s or less,not read,left out
+theories/current/dive-windows.md,current,4,recipient/related.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/first-beat.md,current,4,first_beat.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/fourth-turn.md,current,4,bend.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/hidden-beat.md,current,4,hidden_beat_check.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/rhythm-return.md,current,4,rhythm_return.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/skipped-turns.md,current,4,skipped.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/spectrum-depth.md,current,4,spectrum_depth.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/third-pulse.md,current,4,pace_following.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/typical-pace.md,current,4,typical-pace/check.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/voice-dependence.md,current,4,voice_dependence.py,whole file or tag,the whole row of a number in a file is shifted as one voice,yes,re-run
+theories/current/yield-turn.md,current,4,yield_turn.py,whole file only in the baseline or chance model,the last codas within 60 s; one check pairs the forecasts of two numbers anew over the file,none: test lacked informative endings,left out
+theories/current/after-overlap.md,current,3,after-overlap/check.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/atwood-return-level.md,current,3,atwood-return-level/gain_guard.py,others pooled or one moment,"one caller is a tagged whale, and the pair is one moment",not read,left out
+theories/current/call-entropy.md,current,3,call-entropy/score.py,whole file or tag,one row of codas for each number and date,yes,re-run after the review of the plan
+theories/current/coda-1389.md,current,3,coda_1389.py,whole file or tag,the longer number is foretold for its next coda; the rivals are all its earlier codas in the file,"yes, exploratory",re-run
+theories/current/dialogue-return.md,current,3,listener.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/fourth-cross.md,current,3,fourth_cross_alternate.py,no sequence of a number,"fixed short chains of codas, or number 2 in a short chain",not read,left out
+theories/current/missed-click-slope.md,current,3,missed_click_slope.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/ornament-change.md,current,3,ornament_change.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/partner-fluke.md,current,3,reply_direction.py,others pooled or one moment,"all whales without the tag are taken together, or the last coda within 20 s",not read,left out
+theories/current/previous-cue.md,current,3,previous_cue.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/role-arrival.md,current,3,role_arrival.py,whole file only in the baseline or chance model,two calls within 10 s; the chance model mixes the labels of a file,"yes, in one recording",run after the review
+theories/current/role-recovery.md,current,3,role_recovery.py,short window,"the last few codas, 60 s or less (partner-switch 180 s)",not read,left out
+theories/current/stereo-bands.md,current,3,stereo_bands.py,no sequence of a number,works on sound files,not read,left out
+theories/current/switch-flag.md,current,3,switch_flag.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/third-contour.md,current,3,third_contour.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/closing-voice.md,current,2,tail_voice.py,whole file or tag,pulse interval of a number is its middle value in the file,none: inconclusive,left out
+theories/current/coda-1440.md,current,2,coda_1440.py,whole file or tag,"as T-1389, with the history of a number in the file",none: too few cases,left out
+theories/current/contact-calls.md,current,2,contact_duet.py,whole file or tag,earlier codas of the number on the whole tag,none: open question,left out
+theories/current/entry-phase.md,current,2,entry_phase.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/extra-click.md,current,2,extra-click/score.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,none: inconclusive,left out
+theories/current/file-split.md,current,2,cue-timing/clock_audit.py,no sequence of a number,"the page rests on other data (GPS, S04, Mediterranean); the program is only mentioned",not read,left out
+theories/current/heard-coda.md,current,2,heard_coda.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/intervening-call.md,current,2,intervening-call/check.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/minimal-vowels.md,current,2,category_age.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/one-whale-ranges.md,current,2,one_whale_ranges_check.py,whole file only in the baseline or chance model,a silence ends within 60 s; the baseline of a number pools its silences in the file,no effect not excluded,"not re-run: widens the range of T-548, read it with that row"
+theories/current/other-shortage.md,current,2,other_shortage.py,whole file only in the baseline or chance model,a silence ends within 60 s; the baseline of a number pools its silences in the file,none: inconclusive,left out
+theories/current/paired-descent-sources.md,current,2,paired_descent_sources.py,others pooled or one moment,"one caller is a tagged whale, and the pair is one moment",not read,left out
+theories/current/pause-and-role.md,current,2,pause-and-role.py,short window,"the last few codas, 60 s or less (partner-switch 180 s)",not read,left out
+theories/current/phase-clock.md,current,2,phase_clock_roster.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/prolong.md,current,2,prolong.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/reciprocity.md,current,2,reciprocity.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,none: open,left out
+theories/current/reply-tempo.md,current,2,reply-tempo/score.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/role-clocks.md,current,2,role_clocks.py,short window,"the last few codas, 60 s or less (partner-switch 180 s)",not read,left out
+theories/current/turns-long.md,current,2,turns_long.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/turns-onset.md,current,2,turns_onset.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/turns-rhythm.md,current,2,turns_rhythm.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/w03-shared-marks.md,current,2,w03_shared_marks.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/w04-recent-lengths.md,current,2,w04_recent_lengths.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/young-tilt.md,current,2,young_tilt.py,no sequence of a number,the number marks two views of one coda,not read,left out
+theories/current/age-spectrum.md,current,1,age_spectrum.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/bout-opening-repeat.md,current,1,bout_opening_repeat.py,conversation already in the key,the number is followed inside one conversation,not read,left out
+theories/current/calf-path.md,current,1,calf_path.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/clarification-repeat.md,current,1,clarification-repeat/repair.py,whole file only in the baseline or chance model,the last few codas; one check turns the cue of a number in the file,none: inconclusive,left out
+theories/current/coda-order-reversibility.md,current,1,coda_order_reversibility.py,whole file or tag,one sequence per date and number,"no, for S19A by number",re-run
+theories/current/copy-verdict.md,current,1,copy_verdict.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/course-error.md,current,1,caller_audio.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/divergent-clock.md,current,1,divergent_clock.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/doublets.md,current,1,opening_memory.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/expected-turn.md,current,1,expected_turn.py,whole file only in the baseline or chance model,a return within 0.6 s; one check turns the marks of a number over the file,none: cannot tell,left out
+theories/current/fast-call-deeper.md,current,1,fast-call-deeper/rehearse.py,no sequence of a number,the number only puts sound clips in order,not read,left out
+theories/current/fourth-return.md,current,1,fourth-return/run.py,no sequence of a number,"fixed short chains of codas, or number 2 in a short chain",not read,left out
+theories/current/ipi-reference-date.md,current,1,ipi-reference-date/score.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/join-cycle-opportunity-cap.md,current,1,join_cycle_opportunity_cap.py,whole file only in the baseline or chance model,a silence ends within 60 s; the baseline of a number pools its silences in the file,none: audit of T-548,left out
+theories/current/join-order.md,current,1,join_order.py,short window,last and next coda of the number within 60 s,not read,left out
+theories/current/joining-when-busy.md,current,1,joining_when_busy_check.py,whole file only in the baseline or chance model,a silence ends within 60 s; the baseline of a number pools its silences in the file,none: too little data,left out
+theories/current/linked-answers.md,current,1,missed_beat.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,none: methods check,left out
+theories/current/overdue.md,current,1,overdue.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/overlap-reversal.md,current,1,overlap_reversal.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/paired-clocks.md,current,1,paired_clocks.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/paired-interruption.md,current,1,paired_interruption.py,others pooled or one moment,"one caller is a tagged whale, and the pair is one moment",not read,left out
+theories/current/pause-across-tags.md,current,1,pause_across_tags.py,short window,"last coda within 10 s, same number or another",not read,left out
+theories/current/projected-clash.md,current,1,paired_posture.py,others pooled or one moment,"one caller is a tagged whale, and the pair is one moment",not read,left out
+theories/current/reply-gap-anchor.md,current,1,reply_gap_anchor.py,whole file only in the baseline or chance model,starts within 2 s of a coda; the expected count turns the row of a number in the file,yes for the shortage; inconclusive for the anchor,run after the review
+theories/current/shared-turn.md,current,1,tempo-agreement-scale/score.py,no sequence of a number,"the page rests on other data (GPS, S04, Mediterranean); the program is only mentioned",not read,left out
+theories/current/ship-noise.md,current,1,ship_noise.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/side-roll.md,current,1,side_roll.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/sign-ceiling.md,current,1,w02_overlap.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/silent-repeat.md,current,1,silent_repeat.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/three-role-order.md,current,1,three-order/coordination.py,whole file only in the baseline or chance model,"three codas in a row; the chance model mixes the numbers of a file, or the pauses of a number between breaks of 10 s",none: cannot settle,left out
+theories/current/turn-path.md,current,1,ipi_roles.py,no sequence of a number,"label or clock check, wearers only, or an inventory",not read,left out
+theories/current/two-animals-tempo.md,current,1,two-animals-tempo/score.py,conversation already in the key,reads the conversation (S19A),not read,left out
+theories/current/w03-delayed-pick.md,current,1,w03_delayed_pick.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/wearer-pace-persistence.md,current,1,wearer-pace-persistence.py,short window,"four codas in 24 s, and a median inside a run with steps of 8 s or less",not read,left out
+theories/current/width-library.md,current,1,width-library.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/alternating-cadence.md,current,0,alternating-cadence/score.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/arrows.md,current,0,arrows.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/before-answer.md,current,0,before-answer/score.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/california-codas.md,current,0,california_second_look.py,no sequence of a number,works on sound files,not read,left out
+theories/current/coda-1095.md,current,0,coda_1095.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/coda-1106.md,current,0,quietjoin_calibration.py,no sequence of a number,works on sound files,not read,left out
+theories/current/competing-voices.md,current,0,competing_voices.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/conductor.md,current,0,conductor.py,whole file only in the baseline or chance model,forecast from the last 30 s; its control turns the cue in the row of a number in the file,none: inconclusive,left out
+theories/current/crossclan.md,current,0,s07_pulse_shape.py,no sequence of a number,the number only puts sound clips in order,not read,left out
+theories/current/fair-chance-replay.md,current,0,fair-chance-replay/reach.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/follower-age.md,current,0,follower_age.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/head-hold.md,current,0,head_hold.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/id-cepstrum.md,current,0,id_cepstrum_march.py,no sequence of a number,works on sound files,not read,left out
+theories/current/id-partitiontag.md,current,0,id_partitiontag.py,no sequence of a number,works on sound files,not read,left out
+theories/current/id-stream.md,current,0,id_stream.py,no sequence of a number,works on sound files,not read,left out
+theories/current/id-transfer.md,current,0,id_transfer.py,no sequence of a number,works on sound files,not read,left out
+theories/current/idle-roles.md,current,0,idle_roles.py,whole file or tag,"rhythm of a number before and after an exchange, and the count of numbers in a file","yes, two predictions",re-run
+theories/current/interference.md,current,0,interference.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,none: inconclusive,left out
+theories/current/interleaved.md,current,0,interleaved.py,whole file only in the baseline or chance model,forecast from the last 60 s; its second control turns the row of a number in the file,none: unresolved,left out
+theories/current/joint-switch.md,current,0,joint_switch.py,whole file or tag,each number is followed from coda to coda through the file,no (not shown),T-2595 re-read it; repeated here as a check with a known answer
+theories/current/keep-five.md,current,0,keep-five/score.py,whole file only in the baseline or chance model,the last few codas; the chance model turns the cue of a number in the file,none: inconclusive,left out
+theories/current/long-hello.md,current,0,long-hello/join_check.py,others pooled or one moment,any other number within 10 s after the first call,not read,left out
+theories/current/matched-phase.md,current,0,matched_phase.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/midpoint.md,current,0,midpoint_check.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/ntp-rangefinder-controls.md,current,0,ntp_rangefinder_controls.py,conversation already in the key,reads the conversation (S19A),not read,left out
+theories/current/offset-effort.md,current,0,offset-effort/geometry.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/one-click-edit.md,current,0,one_click_edit.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/opening-credit.md,current,0,off-beat/score.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/overlap-boundaries.md,current,0,overlap_boundaries.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,count of T-129 with moved boundaries,not re-run: read it with T-129
+theories/current/paired-bearing.md,current,0,paired_bearing.py,others pooled or one moment,"one caller is a tagged whale, and the pair is one moment",not read,left out
+theories/current/paired-evenness.md,current,0,paired_evenness.py,others pooled or one moment,"one caller is a tagged whale, and the pair is one moment",not read,left out
+theories/current/paired-gates.md,current,0,gate_brier.py,no sequence of a number,"fixed short chains of codas, or number 2 in a short chain",not read,left out
+theories/current/paired-smooth.md,current,0,paired_smooth.py,others pooled or one moment,"one caller is a tagged whale, and the pair is one moment",not read,left out
+theories/current/past-context-links.md,current,0,risk-availability/reference.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,none: failed screen of a method,left out
+theories/current/pause-alignment.md,current,0,lead-runs/context.py,short window,two codas of two numbers within 1.5 s,not read,left out
+theories/current/peak-returns.md,current,0,peak_returns_check.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/pre-pair-onset-grid.md,current,0,co_onset.py,others pooled or one moment,"all whales without the tag are taken together, or the last coda within 20 s",not read,left out
+theories/current/prefix-order.md,current,0,prefix-order/analyze.py,conversation already in the key,reads the conversation (S19A),not read,left out
+theories/current/reply-power.md,current,0,reply_power_check.py,whole file only in the baseline or chance model,the last coda within 60 s; the chance model turns the row of a number in the file,"no, for 16 of 20 tests","not re-run: number used within 60 s and in rotations only, needs 1,000 worlds for each of 20 programs"
+theories/current/return-bounds.md,current,0,return_bounds_check.py,no sequence of a number,"fixed short chains of codas, or number 2 in a short chain",not read,left out
+theories/current/role-holdout.md,current,0,role_holdout.py,short window,"the last few codas, 60 s or less (partner-switch 180 s)",not read,left out
+theories/current/role-renaming.md,current,0,role_renaming.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/role-transfer.md,current,0,role_transfer.py,short window,"the last few codas, 60 s or less (partner-switch 180 s)",not read,left out
+theories/current/second-return.md,current,0,second_return.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/shared-search.md,current,0,recipient_turn.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/skipped-turn.md,current,0,skipped_turn.py,short window,last codas of the number within 8 s,not read,left out
+theories/current/slower-retries.md,current,0,slower_retries.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/spacing-change.md,current,0,spacing_change.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/spectral-imitation.md,current,0,spectral_imitation.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/stereo-lead.md,current,0,stereo-lead.py,short window,"next coda of the number within 60 s, in sound clips",not read,left out
+theories/current/stereo-tail-steering.md,current,0,stereo-tail-steering/run.py,no sequence of a number,the number only puts sound clips in order,not read,left out
+theories/current/stretch.md,current,0,stretch.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/surface-pairs.md,current,0,recipient_pace.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/tempo-agreement-windows.md,current,0,tempo-agreement-windows/score.py,whole file or tag,other numbers over 15 s away in the file are other whales,yes,re-run
+theories/current/tempo-loop.md,current,0,tempo_loop.py,whole file only in the baseline or chance model,steps of 30 s or less; the chance model turns the row of a number in the file,none: inconclusive,left out
+theories/current/tempo-roles.md,current,0,tempo-roles/run.py,others pooled or one moment,"all whales without the tag are taken together, or the last coda within 20 s",not read,left out
+theories/current/tempo-view-agreement.md,current,0,tempo_view_agreement.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/tempoalias.md,current,0,tempoalias.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/terminal-censoring.md,current,0,w02_overlap.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/terminal-ornament.md,current,0,ornament_audit.py,no sequence of a number,"the number marks one coda, or a double view of it",not read,left out
+theories/current/threshold-transfer.md,current,0,threshold_transfer_check.py,no sequence of a number,"fixed short chains of codas, or number 2 in a short chain",not read,left out
+theories/current/turns-boundaries.md,current,0,turns_boundaries.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/uneven-return.md,current,0,uneven-return/run.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/variety-next.md,current,0,variety_next.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,none: inconclusive,left out
+theories/current/w02-before-crossing.md,current,0,ending-change/score.py,no sequence of a number,wearers only; the program found belongs to another study,not read,left out
+theories/current/w03-short-gap.md,current,0,w03_short_gap.py,short window,"last few codas of the number, 60 s or less",not read,left out
+theories/current/wait-count-power.md,current,0,wait-count-power/power.py,whole file only in the baseline or chance model,calls within 60 s; whole file only in the chance model or a block average,none: simulation,left out
+theories/current/warning-expiry.md,current,0,first_beat.py,short window,next or last coda of the number within 30 s,not read,left out
+theories/current/window-padding.md,current,0,s07_window_edge.py,no sequence of a number,the number only puts sound clips in order,not read,left out

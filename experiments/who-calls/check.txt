@@ -1,0 +1,5 @@
+plain 48.666666666666664 15.526315789473685 18 19
+same whistle: n 9, mean +32.722, p = 3/512 = 0.0059
+same listeners: n 6, mean +28.694, p = 1/64 = 0.0156
+first of the day: n 7, mean +36.500, p = 2/128 = 0.0156
+trials of each kind for 80% power, two-sided 5%, independent trials: seconds (at most 60) 9.4; turning, 90% against 60%: 31.5

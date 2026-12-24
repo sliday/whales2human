@@ -1,0 +1,12 @@
+sw14_106a: 5 hunts, end not seen 0, minutes 45 (42 to 51), starts 3 to 15 min from one of the companion: 2
+sw14_106b: 7 hunts, end not seen 1, minutes 34 (30 to 36), starts 3 to 15 min from one of the companion: 2
+sw14_114a: 6 hunts, end not seen 0, minutes 37 (34 to 40), starts 3 to 15 min from one of the companion: 1
+sw14_114b: 6 hunts, end not seen 1, minutes 46 (38 to 52), starts 3 to 15 min from one of the companion: 1
+sw15_100a: 3 hunts, end not seen 0, minutes 33 (31 to 37), starts 3 to 15 min from one of the companion: 2
+sw15_100b: 7 hunts, end not seen 1, minutes 32 (26 to 36), starts 3 to 15 min from one of the companion: 2
+cases by chance 5.0
+   0% of listeners stop within 3 min: effect +0.0 min, found in 3%
+   25% of listeners stop within 3 min: effect -3.2 min, found in 36%
+   50% of listeners stop within 3 min: effect -5.9 min, found in 66%
+   75% of listeners stop within 3 min: effect -9.1 min, found in 94%
+   100% of listeners stop within 3 min: effect -12.0 min, found in 100%

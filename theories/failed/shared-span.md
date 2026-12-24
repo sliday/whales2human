@@ -22,6 +22,8 @@ than those two extremes. Here we test the range inference specifically.
 We leave #429's next-click test and [#401](https://github.com/DenisSergeevitch/whales2human/pull/401)'s
 sonar-based evidence unchanged.
 
+*Added 2026-12-24 ([#2481](https://github.com/DenisSergeevitch/whales2human/pull/2481)):* 241a/b, the only pair of two whales here, and the control 248a/b were in sonar experiments ([S164F](../../SOURCES.md#s164f-double-deployments)). Without them nothing of this result is left. It speaks for whales in such an experiment ([sonar audit](../../experiments/sonar-audit/README.md)).
+
 ## Which sounds match?
 
 Use the detection times in [Marques's supplement](../../SOURCES.md#s429c-click-times-of-tagged-sperm-whales).

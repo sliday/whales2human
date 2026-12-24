@@ -1,0 +1,43 @@
+
+14 calls of the whale with the tag
+clip  row | marks, least like the call | after the gap, least like the clicks before | marks of others, most like the call | copies found of 120 after the end, between the marks | loudest later than 20 ms, dB | unmarked
+1204    2 |  17 0.92 | 2 0.97 | 0      | 120, 264 of 264 | -46 | none
+1205    3 |  20 0.95 | 2 0.98 | 0      | 120, 309 of 309 | -49 | none
+1223   38 |  19 0.99 | 2 0.99 | 0      | 120, 353 of 353 | -51 | none
+1224   39 |  20 0.93 | 3 0.93 | 4 0.75 | 120, 356 of 356 | -52 | none
+1225   42 |  17 0.96 | 3 0.96 | 4 0.74 | 120, 356 of 357 | -43 | none
+1226   45 |  17 0.98 | 3 0.99 | 4 0.69 | 120, 324 of 324 | -49 | none
+1227   46 |  19 0.94 | 2 0.95 | 4 0.68 | 120, 329 of 329 | -55 | none
+1228   48 |  17 0.95 | 2 0.99 | 4 0.50 | 120, 289 of 289 | -53 | none
+1229   50 |  18 0.98 | 2 0.99 | 0      | 120, 322 of 322 | -52 | none
+1230   51 |  19 0.95 | 2 0.99 | 0      | 120, 319 of 319 | -52 | none
+1305  119 |  18 0.93 | 3 0.98 | 4 0.55 | 120, 340 of 340 | -58 | none
+1306  121 |  19 0.96 | 3 0.98 | 4 0.64 | 120, 377 of 377 | -53 | none
+1307  123 |  18 0.98 | 2 0.99 | 4 0.67 | 120, 303 of 303 | -52 | none
+1308  124 |  19 0.99 | 1 0.99 | 4 0.67 | 120, 286 of 286 | -54 | none
+257 marks, likeness 0.92 or more | 32 clicks after the gap, 0.93 or more | 36 marks of others, 0.75 or less | copies between the marks 4527 of 4528
+marks that meet a click of the caller: in place 257, 25 ms earlier 0, 25 ms later 0, 50 ms earlier 18, 50 ms later 24, gaps reversed 39
+
+2 calls of other whales
+clip  row | marks, least like the call | after the gap, least like the clicks before | marks of others, most like the call | copies found of 120 after the end, between the marks | loudest later than 20 ms, dB | unmarked
+1257   52 |  21 0.95 | 2 0.94 | 5 0.54 | 120, 404 of 420 | -34 | 1
+1335  129 |  20 0.86 | 1 0.88 | 5 0.57 | 114, 313 of 321 | -7 | 1
+41 marks, likeness 0.86 or more | 3 clicks after the gap, 0.88 or more | 10 marks of others, 0.57 or less | copies between the marks 717 of 741
+marks that meet a click of the caller: in place 41, 25 ms earlier 0, 25 ms later 0, 50 ms earlier 2, 50 ms later 2, gaps reversed 4
+
+2 calls without a forecast
+clip  row | marks, least like the call | after the gap, least like the clicks before | marks of others, most like the call | copies found of 120 after the end, between the marks | loudest later than 20 ms, dB | unmarked
+1258   56 |   9 0.95 | none   | 0      | 120, 97 of 97 | -34 | none
+1357  155 |   9 0.96 | none   | 0      | 120, 80 of 80 | -20 | none
+18 marks, likeness 0.95 or more | copies between the marks 177 of 177
+marks that meet a click of the caller: in place 18, 25 ms earlier 1, 25 ms later 0, 50 ms earlier 4, 50 ms later 7, gaps reversed 6
+
+The unmarked clicks
+clip 1257, row 52: at 1.5739 s, -271.3 ms from the last mark, likeness 0.98, +2.7 dB, delay -18.6 us, the marks before and after it -17.7, -18.9, the clicks of row 53 -5.5 to -3.4, the nearest of them -7.3 ms away
+  last gaps 63, 73, 83, 93, 112, 159 ms. The forecast stays at the same click: True. Clicks left 1, by the marks 1
+clip 1335, row 129: at 1.7893 s, +171.7 ms from the last mark, likeness 0.88, -1.8 dB, delay -26.4 us, the marks before and after it -26.6, the clicks of row 130 3.3 to 3.6, the nearest of them +1.9 ms away
+  last gaps 54, 58, 64, 77, 107, 172 ms. The forecast stays at the same click: True. Clicks left 1, by the marks 0
+last four gaps each longer than the one before: by the marks 15 of 16, with the unmarked clicks 16
+
+clip 1219, row 28, the control of #1450: 5 marks, in place 5, 25 ms earlier 0, 25 ms later 0, 50 ms earlier 0, 50 ms later 0, gaps reversed 2
+clip 1399, row 212, where the likeness does not tell two whales apart: marks 0.99 or more, marks of others 0.82, 0.84, 0.85

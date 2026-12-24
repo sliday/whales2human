@@ -1,0 +1,18 @@
+60000 Hz window mean -0.071764 in-band % 0.02494
+eligible 18 median injected peak at +30 dB 2.2781
+dB paired gaps_at_0 gaps_at_18 added_pp missing_pair peak_limit_at_18
+24 18 0 6 33.3 [] 18
+27 18 0 3 16.7 [] 18
+30 18 0 2 11.1 [] 18
+5 peak_ms 282.3 max/outer_dB 10.43 middle_margin_dB -0.42
+9 peak_ms 616.3 max/outer_dB 11.88 middle_margin_dB -1.86
+26 peak_ms 840.12 max/outer_dB 9.8 middle_margin_dB 0.19
+33 18 0 0 0.0 [] 18
+96000 Hz window mean 0.000243 in-band % 96.7247
+second 13 closest original pick to 560 ms 567.948
+eligible 18 median injected peak at +30 dB 0.0506
+dB paired gaps_at_0 gaps_at_18 added_pp missing_pair peak_limit_at_18
+24 17 0 13 76.5 [13] 6
+27 17 0 1 5.9 [13] 6
+30 17 0 0 0.0 [13] 6
+33 17 0 0 0.0 [13] 6

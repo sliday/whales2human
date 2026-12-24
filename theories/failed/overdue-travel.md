@@ -27,6 +27,8 @@ possible A mark to the latest possible B return. That is 1.4 P, at most
 2.1 seconds. A predictive association could instead reflect earlier clicks,
 shared activity or the way the records were annotated.
 
+*Added 2026-12-24 ([#2481](https://github.com/DenisSergeevitch/whales2human/pull/2481)):* these deployments, 182a/b and 186a/b, were part of sonar experiments ([S299R](../../SOURCES.md#s299r-regular-search-trains)). This page has no other whales ([sonar audit](../../experiments/sonar-audit/README.md)).
+
 We used the two Norwegian 3S deployments on 1–2 and 5–6 July 2017,
 called 182 and 186. [#385 by @9yocat-rgb](https://github.com/9yocat-rgb/whales2human/blob/865dd196a9e7988838f724badaa30f42023c1da3/theories/failed/buzz-arrival.md)
 tested buzz onsets against endings of search trains on the same pairs.

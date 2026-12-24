@@ -1,0 +1,38 @@
+After the score. S19A, OVERLAP. p from 1,999 rotations, one-sided; range from 1,999 draws of whole dates.
+
+   Tempo within the class of the plan
+      reading          codas   short step   p        long step    p        long / short
+      dates equal       1494   +0.0620     0.0015   +0.0162     0.2425    0.26
+      codas equal       1494   +0.0302     0.0005   +0.0170     0.0180    0.56
+      four big dates    1203   +0.0245     0.0005   +0.0258     0.0015    1.05
+      other dates        291   +0.0535     0.0020   -0.0193     0.7925   -0.36
+      codas equal, 95% range: short [+0.0166, +0.0524], long [-0.0109, +0.0299]
+      dates equal, long / short, 95% range: [-0.44, 0.99]
+
+   Tempo within the listed coda type
+      reading          codas   short step   p        long step    p        long / short
+      dates equal       1494   +0.0253     0.0165   +0.0204     0.0755    0.81
+      codas equal       1494   +0.0160     0.0005   +0.0246     0.0005    1.53
+      four big dates    1203   +0.0159     0.0030   +0.0314     0.0005    1.97
+      other dates        291   +0.0167     0.0575   -0.0033     0.5945   -0.20
+      codas equal, 95% range: short [+0.0068, +0.0311], long [+0.0010, +0.0383]
+      dates equal, long / short, 95% range: [-1.43, 6.41]
+
+   The same readings in the made worlds of the plan (class of the plan, mean of 200 worlds)
+      world   reading          short step   long step   long / short
+      SHORT   dates equal      +0.0452      -0.0013     -0.03
+      SHORT   codas equal      +0.0429      +0.0047      0.11
+      SHORT   four big dates   +0.0422      +0.0061      0.14
+      SHORT   other dates      +0.0456      -0.0010     -0.02
+      SLOW    dates equal      +0.0413      +0.0348      0.84
+      SLOW    codas equal      +0.0417      +0.0386      0.93
+      SLOW    four big dates   +0.0413      +0.0396      0.96
+      SLOW    other dates      +0.0436      +0.0346      0.79
+      LINE    dates equal      +0.0311      +0.0757      2.43
+      LINE    codas equal      +0.0284      +0.1003      3.53
+      LINE    four big dates   +0.0272      +0.1051      3.87
+      LINE    other dates      +0.0335      +0.0802      2.39
+      NONE    dates equal      -0.0004      -0.0026         -
+      NONE    codas equal      -0.0000      +0.0004         -
+      NONE    four big dates   +0.0000      +0.0008         -
+      NONE    other dates      -0.0004      -0.0014         -

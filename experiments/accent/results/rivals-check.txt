@@ -1,0 +1,8 @@
+1. inside shared types ['FP', 'PALI', 'PO', 'REG', 'RI', 'SH', 'SI']
+   speed      mean rank link +0.52, one-sided p 0.0060
+   last gap   mean rank link +0.51, one-sided p 0.0188
+   first gap  mean rank link +0.21, one-sided p 0.0615
+2. eras, all calls ['FP', 'PALI', 'REG', 'RI', 'SH', 'SI']
+   speed      mean rank link +0.57, one-sided p 0.0097
+   last gap   mean rank link +0.69, one-sided p 0.0208
+   first gap  mean rank link +0.42, one-sided p 0.0417

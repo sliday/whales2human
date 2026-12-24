@@ -1,0 +1,8 @@
+ceiling, one clan against itself on other days, as heard: +0.160, shuffled 97.5% +0.118, z 2.5
+ceiling, one clan against itself on other days, likeness of sound taken out: -0.019, shuffled 97.5% +0.089, z -0.3
+1. as heard: agreement of companions between clans +0.239 over 933 comparisons, shuffled 97.5% +0.089, p 0.0033, z 6.2
+2. likeness of sound taken out: agreement of companions between clans +0.029 over 933 comparisons, shuffled 97.5% +0.076, p 0.1728, z 0.8
+ceiling, one clan against itself on other days, as heard: +0.229, shuffled 97.5% +0.092, z 4.7
+ceiling, one clan against itself on other days, likeness of sound taken out: +0.171, shuffled 97.5% +0.084, z 3.8
+1. as heard: agreement of companions between clans +0.141 over 1754 comparisons, shuffled 97.5% +0.048, p 0.0033, z 5.4
+2. likeness of sound taken out: agreement of companions between clans +0.056 over 1754 comparisons, shuffled 97.5% +0.047, p 0.0133, z 2.3

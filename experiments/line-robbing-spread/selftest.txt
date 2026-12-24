@@ -1,0 +1,20 @@
+worlds per line 200 seed 1 ; real table used blind to the order of years
+no spread: fixed map: 2014 result in 0.040, its slope median 57; given it, later minus early p10 -16 median 30 p90 75 km; p <= .05/.015/.01: 0.100/0.010/0.010; yes: 0.010
+no spread: fixed map, more clumped: 2014 result in 0.040, its slope median 63; given it, later minus early p10 -20 median 37 p90 114 km; p <= .05/.015/.01: 0.145/0.055/0.040; yes: 0.050
+no spread: map wanders, forgets at once: 2014 result in 0.034, its slope median 64; given it, later minus early p10 -9 median 46 p90 113 km; p <= .05/.015/.01: 0.110/0.045/0.030; yes: 0.040
+no spread: map wanders, keeps 0.6 a year: 2014 result in 0.053, its slope median 63; given it, later minus early p10 -15 median 61 p90 132 km; p <= .05/.015/.01: 0.220/0.100/0.070; yes: 0.085
+no spread: map wanders, keeps 0.85 a year: 2014 result in 0.051, its slope median 58; given it, later minus early p10 9 median 74 p90 170 km; p <= .05/.015/.01: 0.395/0.200/0.165; yes: 0.165
+spread 60 km a year from 150 km, edge 60 km: 2014 result in 0.778, its slope median 42; given it, later minus early p10 146 median 185 p90 227 km; p <= .05/.015/.01: 0.985/0.960/0.920; yes: 0.960
+spread 81.3 km a year from 150 km, edge 60 km: 2014 result in 0.733, its slope median 47; given it, later minus early p10 106 median 149 p90 195 km; p <= .05/.015/.01: 0.980/0.865/0.800; yes: 0.865
+spread 81.3 km a year from 150 km, edge 120 km: 2014 result in 0.382, its slope median 41; given it, later minus early p10 73 median 124 p90 170 km; p <= .05/.015/.01: 0.885/0.705/0.615; yes: 0.705
+spread 120 km a year from 100 km, edge 60 km: 2014 result in 0.662, its slope median 53; given it, later minus early p10 85 median 129 p90 170 km; p <= .05/.015/.01: 0.890/0.620/0.520; yes: 0.620
+worlds per line 130 seed 2 ; real table used blind to the order of years
+no spread: fixed map: 2014 result in 0.043, its slope median 55; given it, later minus early p10 -25 median 32 p90 89 km; p <= .05/.015/.01: 0.154/0.062/0.046; yes: 0.062
+no spread: fixed map, more clumped: 2014 result in 0.043, its slope median 61; given it, later minus early p10 -38 median 38 p90 107 km; p <= .05/.015/.01: 0.123/0.031/0.023; yes: 0.031
+no spread: map wanders, forgets at once: 2014 result in 0.033, its slope median 62; given it, later minus early p10 -11 median 47 p90 114 km; p <= .05/.015/.01: 0.131/0.038/0.023; yes: 0.038
+no spread: map wanders, keeps 0.6 a year: 2014 result in 0.052, its slope median 65; given it, later minus early p10 -20 median 60 p90 163 km; p <= .05/.015/.01: 0.246/0.131/0.115; yes: 0.115
+no spread: map wanders, keeps 0.85 a year: 2014 result in 0.048, its slope median 61; given it, later minus early p10 -16 median 59 p90 151 km; p <= .05/.015/.01: 0.223/0.131/0.108; yes: 0.115
+spread 60 km a year from 150 km, edge 60 km: 2014 result in 0.844, its slope median 44; given it, later minus early p10 149 median 192 p90 230 km; p <= .05/.015/.01: 1.000/0.992/0.954; yes: 0.992
+spread 81.3 km a year from 150 km, edge 60 km: 2014 result in 0.823, its slope median 46; given it, later minus early p10 106 median 152 p90 204 km; p <= .05/.015/.01: 0.985/0.892/0.792; yes: 0.892
+spread 81.3 km a year from 150 km, edge 120 km: 2014 result in 0.380, its slope median 46; given it, later minus early p10 71 median 123 p90 167 km; p <= .05/.015/.01: 0.862/0.708/0.600; yes: 0.708
+spread 120 km a year from 100 km, edge 60 km: 2014 result in 0.691, its slope median 52; given it, later minus early p10 82 median 124 p90 172 km; p <= .05/.015/.01: 0.892/0.685/0.554; yes: 0.685

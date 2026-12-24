@@ -1,0 +1,60 @@
+How often it followed, all whales on one clock
+  trained on: companion on record; companion came up: 838 cases, -0.2 points above a moved companion (-1.9 to +1.5), p two-sided 0.819
+  trained on: companion on record; companion went down: 345 cases, +4.7 points above a moved companion (+2.0 to +9.2), p two-sided 0.005
+  trained on: every minute; companion came up: 838 cases, -0.3 points above a moved companion (-1.9 to +1.4), p two-sided 0.769
+  trained on: every minute; companion went down: 345 cases, +4.5 points above a moved companion (+1.7 to +9.1), p two-sided 0.005
+
+The planned score and all planned rows, minutes as planned, trained on every minute
+                                                      cases days  wrong/100  gain, % of squared error        wrong forecasts fewer per 100
+PLANNED SCORE                                          1183   24   14.6    +0.5 ( -1.5 to  +2.6)  p 0.141   +0.18 (-0.58 to +0.95)   TOO SMALL TO MATTER
+  companion came up: 840 cases, followed 36.0%, own forecast 35.7%, told 36.2%; added to the log odds +0.04 (-0.00 to +0.19)
+  companion went down: 343 cases, followed 71.1%, own forecast 65.4%, told 71.0%; added to the log odds +0.40 (+0.33 to +0.47)
+  left out: {'this whale already in the new state': 1225, 'this whale or its next minutes unknown': 95}
+  the own forecast itself takes 51% off the squared error of always naming the usual share
+every date: cases, wrong by the own forecast, wrong ones avoided, % of squared error gained, the same for moved companions
+  bah12 2012-04-28        2    0   +0  +30.3   +0.1
+  bah12 2012-04-29       23    1   +0   -8.7   +1.5
+  bah12 2012-04-30        7    0   +0  +15.7   -0.1
+  bah12 2012-05-01        4    2   +0   +8.2   +1.7
+  bah13 2013-06-03        2    1   +0  -14.4   -9.3
+  bah13 2013-06-04       35    2   +0   -2.5   +0.1
+  dom14_106               9    2   +1   -1.4   -2.9
+  dom14_114              12    1   +0  -39.0   -1.9
+  dom14_119              15    0   +0   +7.7   +1.6
+  dom15_078              13    0   +0  +39.0   +2.7
+  dom15_090               7    0   +0  +35.8   -1.8
+  dom15_091              12    0   +0  +29.9   +2.0
+  dom15_100               5    1   +1   +2.2   -4.2
+  gulf07 2007-03-27      12    1   +0   +4.4   +1.7
+  gulf07 2007-03-28     289   38   +1   +2.4   -0.4
+  gulf07 2007-03-29     171   25   +2   +0.3   +0.2
+  gulf07 2007-03-30      72    8   +0   +4.6   +0.9
+  gulf07 2007-04-03     192   34   -3   -5.0   -2.1
+  gulf07 2007-04-04      39   10   +1   +3.2   -0.1
+  gulf07 2007-04-05      38    9   +0   -6.9   -1.0
+  gulf07 2007-04-06      82   22   +0   -1.8   +0.2
+  gulf07 2007-04-07      71    8   +0   +4.7   +0.4
+  gulf07 2007-04-08      70    8   -1   +0.3   -0.7
+  gulf07 2007-04-09       1    0   +0   +2.8   -4.0
+planned rows, no vote
+                                                      cases days  wrong/100  gain, % of squared error        wrong forecasts fewer per 100
+after a companion came up                               840   24   14.3    -0.4 ( -1.6 to  +0.4)  p 0.785   -0.01 (-0.83 to +0.67)   TOO SMALL TO MATTER
+after a companion went down                             343   22   15.5    +2.3 ( -1.8 to  +8.3)  p 0.010   +0.68 (-0.72 to +2.77)   UNDECIDED
+the same moves moved by 10 to 30 min                   1183   24   14.6    +0.4 ( -1.7 to  +2.5)  p 0.255   +0.10 (-0.77 to +0.96)   TOO SMALL TO MATTER
+companion of another day, same hour (gulf only)        1037   11   15.7    +0.2 ( -3.1 to  +3.7)  p 0.510   +0.21 (-0.85 to +1.05)   TOO SMALL TO MATTER
+told three minutes later                               1149   23   16.2    -0.5 ( -2.1 to  +0.5)  p 0.875   -0.06 (-0.53 to +0.69)   TOO SMALL TO MATTER
+companions within 5 km (gulf by satellite)              922   23   12.1    +1.2 ( -1.3 to  +3.3)  p 0.080   +0.40 (-0.43 to +1.12)   TOO SMALL TO MATTER
+one more number: how sure the own forecast was         1183   24   14.6    +0.6 ( -1.6 to  +2.6)  p 0.190   -0.41 (-1.03 to +0.23)   TOO SMALL TO MATTER
+cases of Dominica                                        73    7    5.5    +6.7 ( -8.9 to +26.2)  p 0.010   +3.00 (+0.08 to +8.70)   UNDECIDED
+whales of Dominica left out                            1110   17   15.3    +0.3 ( -1.6 to  +2.2)  p 0.285   +0.18 (-0.44 to +0.92)   TOO SMALL TO MATTER
+cases of Gulf of California                            1037   11   15.7    +0.3 ( -1.8 to  +2.5)  p 0.260   -0.03 (-0.94 to +0.69)   TOO SMALL TO MATTER
+whales of Gulf of California left out                   146   13    8.2    +7.6 ( -5.3 to +17.2)  p 0.040   -0.47 (-2.54 to +0.39)   UNDECIDED
+cases of Bahamas                                         73    6    8.2    +0.5 ( -8.2 to  +9.7)  p 0.405   -0.03 (-0.56 to +0.58)   UNDECIDED
+whales of Bahamas left out                             1110   18   14.8    +0.6 ( -1.9 to  +3.2)  p 0.070   -0.06 (-0.69 to +0.54)   TOO SMALL TO MATTER
+trained on other encounters, not only other dates      1183   24   25.3   +11.6 ( +8.7 to +13.9)  p 0.020   +5.16 (+3.20 to +6.75)   HELPS
+without the first three hours of each record           1134   22   14.6    +0.5 ( -1.5 to  +2.4)  p 0.160   +0.13 (-0.88 to +0.89)   TOO SMALL TO MATTER
+every date with 10 cases or more alike                 1183   16   11.4    +0.1 ( -2.5 to  +2.9)  p 0.295   +0.05 (-0.40 to +0.54)   TOO SMALL TO MATTER
+within 5 minutes                                       1183   24   13.4    +0.5 ( -1.8 to  +2.3)  p 0.190   -0.76 (-2.26 to +0.25)   TOO SMALL TO MATTER
+within 15 minutes                                      1182   24   15.1    +1.1 ( -1.5 to  +3.0)  p 0.030   +1.04 (+0.05 to +1.74)   TOO SMALL TO MATTER
+time turned round                                      1159   24   14.2    +1.8 ( -0.2 to  +3.8)  p 0.005   +0.29 (-0.19 to +0.69)   TOO SMALL TO MATTER
+without any one date: gain -0.2 to +1.4

@@ -1,0 +1,11 @@
+44 tags on 35 dates, 382 hunts; length 7.9 to 15.6 m; Azores 15, Norway 9, GoM 5, Mediterranean 5, Dominica 5, Kaikoura 3, Delaware 2
+THE VOTE: gap +0.65 (+0.28 to +0.93); time -0.19 (-0.65 to +0.30); number +0.38 (-0.44 to +0.98) -> neither
+place taken out: gap +0.48 (-0.68 to +0.99); time +0.21 (-1.02 to +1.03); number +0.04 (-1.22 to +2.31)
+depth of the hunts taken out: gap +0.61 (+0.31 to +0.98); time -0.11 (-0.48 to +0.29); number +0.44 (-0.47 to +1.01)
+   Azores: 15 tags, median length 9.0 m, gap 0.57 s, hunt 35 min, 3316 clicks
+   Delaware: 2 tags, median length 8.5 m, gap 0.50 s, hunt 33 min, 3425 clicks
+   Dominica: 5 tags, median length 9.1 m, gap 0.48 s, hunt 38 min, 5815 clicks
+   GoM: 5 tags, median length 9.1 m, gap 0.44 s, hunt 36 min, 4292 clicks
+   Kaikoura: 3 tags, median length 12.0 m, gap 0.51 s, hunt 45 min, 4705 clicks
+   Mediterranean: 5 tags, median length 10.1 m, gap 0.60 s, hunt 34 min, 4740 clicks
+   Norway: 9 tags, median length 12.7 m, gap 0.75 s, hunt 28 min, 4396 clicks

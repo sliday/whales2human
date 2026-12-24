@@ -1,0 +1,24 @@
+S04 verified 391 original probabilities and decisions
+Remote verified 146 original probabilities and decisions
+lost {'budget': 135, 'suppressed': 16}
+two-row subset, count, mean quieter louder recovery, quiet wins ties loud wins
+all 35 0.4419 0.7381 8 8 19
+only2005-01-23 12 0.18472 0.61111 2 2 8
+omit2005-01-23 23 0.57609 0.80435 6 6 11
+only2005-02-01 6 0.38889 1.0 0 1 5
+omit2005-02-01 29 0.45287 0.68391 8 7 14
+only2005-02-02 2 0.16667 0.83333 0 0 2
+omit2005-02-02 33 0.45859 0.73232 8 8 17
+only2005-02-03 12 0.63194 0.67361 5 3 4
+omit2005-02-03 23 0.34275 0.77174 3 5 15
+only2005-02-07 2 1.0 0.875 1 1 0
+omit2005-02-07 33 0.40808 0.7298 7 7 19
+only2005-02-17 1 1.0 1.0 0 1 0
+omit2005-02-17 34 0.42549 0.73039 8 7 19
+reference spacing <=50ms 51 returned fewer than seven 26
+long 67 matches full at 44/88/176 [(215, 3), (231, 4), (260, 7)] extra linked clip 181 10 0
+S04 oracle 26 23.0 2 0.88462 search 26 3.0 3 0.11538 shift 25 22.0 2 0.88 composition timing retained new 20.0 0.0 3.0 0.0
+Remote oracle 18 16.0 1 0.88889 search 22 3.0 2 0.13636 shift 16 14.0 1 0.875 composition timing retained new 13.0 0.0 3.0 0.0
+long double 35 matches full at 44/88/176 [(119, 3), (133, 4), (147, 6)] extra linked clip 111 5 0
+S04 oracle 23 23.0 0 1.0 search 22 3.0 0 0.13636 shift 22 22.0 0 1.0 composition timing retained new 20.0 0.0 3.0 0.0
+Remote oracle 16 16.0 0 1.0 search 19 3.0 0 0.15789 shift 14 14.0 0 1.0 composition timing retained new 13.0 0.0 3.0 0.0

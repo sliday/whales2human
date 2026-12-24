@@ -1,0 +1,24 @@
+as scored: 32 exchanges, 17 encounters, +0.78 clicks, above zero on 13, one-sided p 0.0002 and 0.0013
+marks within 0 ms taken as one: 32 exchanges, 17 encounters, +0.56 clicks, above zero on 10, one-sided p 0.0005 and 0.0245
+marks within 15 ms taken as one: 32 exchanges, 17 encounters, +0.74 clicks, above zero on 12, one-sided p 0.0002 and 0.0021
+marks within 40 ms taken as one: 32 exchanges, 17 encounters, +0.71 clicks, above zero on 14, one-sided p 0.0002 and 0.0005
+files within 1 numbers as one encounter: 32 exchanges, 21 encounters, +0.62 clicks, above zero on 17, one-sided p 0.0002 and 0.0041
+files within 15 numbers as one encounter: 32 exchanges, 6 encounters, +1.09 clicks, above zero on 6, one-sided p 0.0002 and 0.0156
+calls one click longer than the usual one of the exchange left out: 30 exchanges, 17 encounters, +0.79 clicks, above zero on 13, one-sided p 0.0007 and 0.0013
+clicks above 7 counted as 7: 32 exchanges, 17 encounters, +0.78 clicks, above zero on 13, one-sided p 0.0002 and 0.0012
+exchanges of 10 calls or more: 21 exchanges, 13 encounters, +0.97 clicks, above zero on 12, one-sided p 0.0002 and 0.0005
+exchanges of fewer than 20 calls: 20 exchanges, 14 encounters, +0.44 clicks, above zero on 10, one-sided p 0.0270 and 0.0366
+the first call left out, the second against the rest: 31 exchanges, 17 encounters, +0.02 clicks, above zero on 11, one-sided p 0.4239 and 0.4607
+clicks of the first calls: 6 7 7 7 5 5 5 5 5 5 6 5 5 6 5 5 7 5 5 5 5 4 7 5 5 5 7 5 5 5 7 7; usual call of each exchange: 5 5 5 5 4 5 5 5 5 5 4 6 5 3 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+share of calls of 7 clicks or more: first 25%, later 11%
+   CETI22-027: first call of 7 clicks, gaps 0.08 to 0.25 s
+   CETI23-037: first call of 6 clicks, gaps 0.14 to 0.24 s
+   CETI23-038: first call of 7 clicks, gaps 0.14 to 0.47 s
+   CETI23-070: first call of 7 clicks, gaps 0.04 to 0.07 s
+   CETI23-086: first call of 7 clicks, gaps 0.03 to 0.08 s
+   CETI23-163: first call of 6 clicks, gaps 0.04 to 0.05 s
+   CETI23-164: first call of 6 clicks, gaps 0.05 to 0.06 s
+   CETI23-190: first call of 7 clicks, gaps 0.15 to 0.17 s
+   CETI23-213: first call of 7 clicks, gaps 0.04 to 0.05 s
+   CETI23-223: first call of 7 clicks, gaps 0.11 to 0.25 s
+   CETI23-239: first call of 7 clicks, gaps 0.04 to 0.08 s

@@ -1,0 +1,16 @@
+078a 4039 step over smooth trend % 2.2 tau 480 gain at turn 0.1
+078a 5667 step over smooth trend % 8.6 tau 30 gain at turn 0.6
+078a 7292 step over smooth trend % 9.2 tau 30 gain at turn 1.5
+085a 5839 step over smooth trend % -1.0 tau 120 gain at turn -0.0
+085a 7282 step over smooth trend % 12.2 tau 60 gain at turn 1.0
+085a 15190 step over smooth trend % 12.7 tau 30 gain at turn 1.4
+085a 16251 step over smooth trend % 31.7 tau 480 gain at turn 5.2
+090a 13494 step over smooth trend % 12.4 tau 60 gain at turn -0.4
+090a 15104 step over smooth trend % 7.9 tau 480 gain at turn 0.7
+090a 16542 step over smooth trend % 15.1 tau 60 gain at turn 2.9
+090a 18086 step over smooth trend % 5.6 tau 60 gain at turn -0.5
+090a 19728 step over smooth trend % 10.6 tau 60 gain at turn 1.1
+mean step % 10.6 sem 2.3 median 9.9
+delta [-150, -120, -90, -60, -30, 0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330]
+summed gain [9.1, 13.0, 4.8, 6.9, 4.3, 13.6, 1.9, 5.4, 4.8, 8.7, 9.4, 7.9, 7.3, 8.2, 8.6, 3.8, 2.1]
+no-turn same model: n 116 mean -0.6 sd 8.4 | z of mean of 12 vs null sd/sqrt12 4.6

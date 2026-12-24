@@ -1,0 +1,14 @@
+18 rests, 8 to 160 minutes long, median 18
+
+seconds before leaving   rests with a coda   turned: by chance, p   earlier moments: by chance, p
+ 60 to  0                          0               3.06 0.031                   2.87 0.035
+300 to 60                          2               6.80 0.010                   6.58 0.007
+
+whole last 5 minutes: 2 rests with a coda, 7.36 by chance, a ratio of counts of 0.27
+the rate of leaving within 5 minutes of a coda, against later, that fits best: 0.115 (95% 0.017 to 0.457)
+rests with a coda expected if that rate is 0.115: 2.00, 0.28: 3.78, 0.5: 5.31
+
+Made-up codas in rests of these lengths, no effect. Found by mistake in 1000 studies (5% is right): turned, earlier moments
+60 to 0 s                  0.046 0.051
+300 to 60 s                0.061 0.053
+both, the claim of T-1606  0.012 0.016

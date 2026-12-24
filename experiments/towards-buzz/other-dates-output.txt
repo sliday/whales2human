@@ -1,0 +1,46 @@
+$ other_dates.py D --plan
+   sw19_241a: 0 s is 1567067565.4, depths differ by 0.01 m at the median of 844 minutes, known 1567067565.2
+   sw19_241b: 0 s is 1567071795.4, depths differ by 0.01 m at the median of 785 minutes, known 1567071795.2
+   sw05_199a: 0 s is 1121684746.4, depths differ by 0.02 m at the median of 65 minutes
+   sw05_199b: 0 s is 1121690594.4, depths differ by 0.02 m at the median of 224 minutes
+   sw05_199c: 0 s is 1121698627.9, depths differ by 8.02 m at the median of 260 minutes
+   sw19_255b: 0 s is 1568272302.4, depths differ by 0.01 m at the median of 632 minutes
+   sw19_255c: 0 s is 1568275394.4, depths differ by 0.02 m at the median of 429 minutes
+   sw19_259a: 0 s is 1568625922.4, depths differ by 0.01 m at the median of 251 minutes
+   sw19_259b: 0 s is 1568629726.4, depths differ by 0.01 m at the median of 862 minutes
+   2005-07-18 Norway    05_199c buzzes, 05_199b moves        0.7 h both hunting deep,   34 buzzes, spread of a score 25.5 m
+   2019-09-12 Norway    19_255b buzzes, 19_255c moves        2.3 h both hunting deep,   91 buzzes, spread of a score 34.9 m
+   2019-09-12 Norway    19_255c buzzes, 19_255b moves        2.6 h both hunting deep,  148 buzzes, spread of a score 31.0 m
+   2019-09-16 Norway    19_259a buzzes, 19_259b moves        2.2 h both hunting deep,   99 buzzes, spread of a score 33.1 m
+   2019-09-16 Norway    19_259b buzzes, 19_259a moves        2.2 h both hunting deep,  112 buzzes, spread of a score 27.7 m
+   484 buzzes
+   spread of the mean score over random steps 1.25 m: a pull of 2.1 m is found in half, 3.1 m in 80% of worlds
+
+$ other_dates.py D
+   three other dates, the score                   484 buzzes   -1.74 m (95% -4.19 to +0.75) p 0.9190   minute before +0.56 m, p 0.324, after beyond before p 0.904
+
+$ other_dates.py D --checks
+   only 2005-07-18 Norway                          34 buzzes   -2.20 m (95% -12.32 to +6.11) p 0.6475   minute before -0.67 m, p 0.508, after beyond before p 0.586
+   only 2019-09-12 Norway                         239 buzzes   -0.39 m (95% -3.74 to +3.06) p 0.5960   minute before -0.00 m, p 0.506, after beyond before p 0.583
+   only 2019-09-16 Norway                         211 buzzes   -3.10 m (95% -6.77 to +0.43) p 0.9575   minute before +1.38 m, p 0.233, after beyond before p 0.956
+   without 2005-07-18 Norway                      450 buzzes   -1.67 m (95% -4.35 to +0.90) p 0.8900   minute before +0.65 m, p 0.307, after beyond before p 0.898
+   without 2019-09-12 Norway                      245 buzzes   -3.02 m (95% -6.70 to +0.39) p 0.9610   minute before +1.12 m, p 0.256, after beyond before p 0.945
+   without 2019-09-16 Norway                      273 buzzes   -0.67 m (95% -3.80 to +2.49) p 0.6620   minute before -0.09 m, p 0.519, after beyond before p 0.602
+   next 30 s                                      491 buzzes   -0.64 m (95% -1.78 to +0.46) p 0.8625   minute before +3.98 m, p 0.072, after beyond before p 0.954
+   next 120 s                                     477 buzzes   -2.67 m (95% -7.66 to +2.23) p 0.8350   minute before -5.70 m, p 0.899, after beyond before p 0.297
+   starting 15 s after the buzz                   481 buzzes   -1.51 m (95% -4.06 to +0.93) p 0.8825   minute before +1.00 m, p 0.220, after beyond before p 0.922
+   30 to 150 m apart in depth                      99 buzzes   -0.67 m (95% -5.41 to +4.26) p 0.6080   minute before +4.31 m, p 0.044, after beyond before p 0.883
+   150 m or more apart                            384 buzzes   -2.25 m (95% -5.11 to +0.64) p 0.9440   minute before -0.33 m, p 0.588, after beyond before p 0.821
+   listener not buzzing itself                    396 buzzes   -1.84 m (95% -4.52 to +0.74) p 0.9150   minute before +0.29 m, p 0.430, after beyond before p 0.848
+   all seven dates together                      1307 buzzes   +0.15 m (95% -1.47 to +1.76) p 0.4294   minute before -0.20 m, p 0.589, after beyond before p 0.377
+   2005-07-18 05_199c buzzes, 05_199b moves        34 buzzes   -2.16 m (95% -12.32 to +6.16) p 0.6490   minute before -0.88 m, p 0.530, after beyond before p 0.569
+   2019-09-12 19_255b buzzes, 19_255c moves        91 buzzes   +0.72 m (95% -5.03 to +7.14) p 0.4280   minute before -2.85 m, p 0.837, after beyond before p 0.209
+   2019-09-12 19_255c buzzes, 19_255b moves       148 buzzes   -1.17 m (95% -5.38 to +3.06) p 0.6780   minute before +1.77 m, p 0.172, after beyond before p 0.857
+   2019-09-16 19_259a buzzes, 19_259b moves        99 buzzes   -3.55 m (95% -8.43 to +1.09) p 0.9180   minute before +2.14 m, p 0.197, after beyond before p 0.928
+   2019-09-16 19_259b buzzes, 19_259a moves       112 buzzes   -2.74 m (95% -8.84 to +2.25) p 0.8240   minute before +0.50 m, p 0.437, after beyond before p 0.821
+
+$ recount.py D --other
+7217 moments, 484 buzzes
+raw score -2.8534 m, by chance -1.1626, difference -1.69, p 0.9174
+minute before +0.58 m, p 0.3206; after beyond before p 0.9014
+

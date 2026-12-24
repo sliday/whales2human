@@ -1,0 +1,68 @@
+1. IS IT THE DISTANCE OR THE GROUP?
+March group, under 1 km                               9 pair-days  3 dates 116 links  +0.57 (chance +0.00) p 0.0001   each pair-day the same +0.52
+March group, 1 to 3 km                                7 pair-days  3 dates  55 links  +0.60 (chance -0.00) p 0.0001   each pair-day the same +0.49
+March group, near, under 3 km                        12 pair-days  3 dates 182 links  +0.57 (chance +0.00) p 0.0001   each pair-day the same +0.64
+March group, apart, 3 to 20 km                        2 pair-days  1 dates  10 links  +0.49 (chance +0.00) p 0.0830   each pair-day the same +0.45
+March group, far, over 20 km                         no pair has three matched hunts
+April group, under 1 km                               1 pair-days  1 dates   5 links  -0.62 (chance -0.00) p 0.9076   each pair-day the same -0.62
+April group, 1 to 3 km                                5 pair-days  4 dates  24 links  +0.08 (chance -0.02) p 0.4288   each pair-day the same -0.14
+April group, near, under 3 km                         7 pair-days  5 dates  33 links  +0.09 (chance -0.02) p 0.4195   each pair-day the same -0.10
+April group, apart, 3 to 20 km                       13 pair-days  7 dates 151 links  +0.02 (chance -0.00) p 0.4149   each pair-day the same -0.07
+April group, far, over 20 km                          2 pair-days  2 dates  27 links  -0.21 (chance +0.00) p 0.7780   each pair-day the same -0.15
+one of each, under 1 km                              no pair has three matched hunts
+one of each, 1 to 3 km                               no pair has three matched hunts
+one of each, near, under 3 km                        no pair has three matched hunts
+one of each, apart, 3 to 20 km                       no pair has three matched hunts
+one of each, far, over 20 km                         11 pair-days  4 dates 107 links  -0.31 (chance -0.00) p 0.9855   each pair-day the same -0.17
+March group, one by one, 3 to 20 km:
+  2007-03-29 4400837-4405841 +0.55 on 5 matches
+  2007-03-29 4400837-4405963 +0.36 on 5 matches
+near minus apart, 95% by date
+  as planned         near +0.55, apart +0.21, difference +0.34 (+0.08 to +0.71), dates near 8, apart 8
+  without 29 March   near +0.60, apart +0.02, difference +0.58 (+0.02 to +0.81), dates near 7, apart 7
+  March group only   near +0.57, apart +0.49, difference +0.08 (+0.01 to +0.09), dates near 3, apart 1
+  April group only   near +0.09, apart +0.02, difference +0.08 (-0.31 to +0.29), dates near 5, apart 7
+
+2. ONE DIVE OR HOURS? The partner's hunts moved by whole places, near pairs. 0 is the score
+  -5 hunts: -0.08  p 0.8850
+  -4 hunts: +0.03  p 0.3415
+  -3 hunts: +0.07  p 0.1710
+  -2 hunts: +0.22  p 0.0045
+  -1 hunts: +0.26  p 0.0040
+  +0 hunts: +0.55  p 0.0005
+  +1 hunts: +0.25  p 0.0055
+  +2 hunts: +0.24  p 0.0025
+  +3 hunts: +0.16  p 0.0285
+  +4 hunts: +0.09  p 0.1150
+  +5 hunts: -0.05  p 0.7305
+
+3. EACH WHALE OF THE MARCH GROUP LEFT OUT, under 3 km
+without 4400837                                       5 pair-days  3 dates  82 links  +0.57 (chance +0.00) p 0.0004   each pair-day the same +0.64
+without 4405841                                       5 pair-days  3 dates  63 links  +0.51 (chance +0.00) p 0.0006   each pair-day the same +0.68
+without 4405843                                       9 pair-days  3 dates 163 links  +0.57 (chance +0.00) p 0.0002   each pair-day the same +0.60
+without 4405963                                       5 pair-days  3 dates  56 links  +0.68 (chance +0.00) p 0.0002   each pair-day the same +0.68
+
+4. OTHER WAYS TO TAKE THE HUNTING DEPTH, planned arms
+greatest depth, near, under 3 km                     19 pair-days  8 dates 215 links  +0.57 (chance +0.00) p 0.0005   each pair-day the same +0.40
+greatest depth, apart, 3 to 20 km                    15 pair-days  8 dates 161 links  +0.24 (chance +0.00) p 0.0710   each pair-day the same -0.04
+greatest depth, far, over 20 km                      13 pair-days  5 dates 134 links  -0.26 (chance -0.00) p 0.9770   each pair-day the same -0.22
+dives from 300 m, near, under 3 km                   11 pair-days  7 dates  81 links  +0.60 (chance +0.00) p 0.0005   each pair-day the same +0.26
+dives from 300 m, apart, 3 to 20 km                   8 pair-days  7 dates  69 links  +0.22 (chance +0.00) p 0.2005   each pair-day the same +0.00
+dives from 300 m, far, over 20 km                     5 pair-days  3 dates  33 links  +0.22 (chance +0.00) p 0.1850   each pair-day the same +0.10
+median below 60%, near, under 3 km                   19 pair-days  8 dates 215 links  +0.56 (chance -0.00) p 0.0005   each pair-day the same +0.38
+median below 60%, apart, 3 to 20 km                  15 pair-days  8 dates 161 links  +0.16 (chance -0.00) p 0.1655   each pair-day the same -0.02
+median below 60%, far, over 20 km                    13 pair-days  5 dates 134 links  -0.28 (chance -0.00) p 0.9830   each pair-day the same -0.17
+no shortest hunt, near, under 3 km                   20 pair-days  9 dates 235 links  +0.56 (chance +0.00) p 0.0005   each pair-day the same +0.37
+no shortest hunt, apart, 3 to 20 km                  15 pair-days  8 dates 173 links  +0.20 (chance -0.00) p 0.1015   each pair-day the same -0.01
+no shortest hunt, far, over 20 km                    13 pair-days  5 dates 149 links  -0.22 (chance +0.00) p 0.9550   each pair-day the same -0.20
+
+5. COULD APRIL ALONE HAVE SHOWN IT? 300 made-up seas each, share of p at most .05
+  memory 1 h, share 0.0: April, near 6%, April, apart 6%, March, near 6%, March, apart 6%
+  memory 1 h, share 0.3: April, near 36%, April, apart 82%, March, near 83%, March, apart 21%
+  memory 1 h, share 0.5: April, near 71%, April, apart 100%, March, near 100%, March, apart 32%
+  memory 1 h, share 0.7: April, near 96%, April, apart 100%, March, near 100%, March, apart 57%
+  memory 3 h, share 0.0: April, near 5%, April, apart 7%, March, near 7%, March, apart 9%
+  memory 3 h, share 0.3: April, near 28%, April, apart 67%, March, near 71%, March, apart 19%
+  memory 3 h, share 0.5: April, near 59%, April, apart 98%, March, near 95%, March, apart 36%
+  memory 3 h, share 0.7: April, near 92%, April, apart 100%, March, near 100%, March, apart 59%
+distance of the matches, median and range: March, near 0.7 km (0.0 to 3.0); March, apart 4.2 km (3.2 to 8.2); April, near 1.5 km (0.1 to 3.0); April, apart 6.2 km (3.2 to 19.3)

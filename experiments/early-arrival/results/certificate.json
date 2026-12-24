@@ -1,0 +1,33 @@
+{
+  "construction": {
+    "excess_floors": [
+      21764253835167,
+      21764253853599
+    ],
+    "files": 4,
+    "inside_file": true,
+    "margin_ceilings": [
+      -12776365702,
+      -12776359950
+    ],
+    "min_distance_ms": 32.56666666666774,
+    "scale": 1000000000000,
+    "trains": 5
+  },
+  "original": {
+    "excess_floor": 18258330952548,
+    "loss_ceiling": 5153094890662,
+    "margin_floor": 5185511495282,
+    "margin_remaining_floor": 32416604620,
+    "scale": 1000000000000,
+    "window_budget": 4
+  },
+  "refit": {
+    "excess_floor": 18258330976012,
+    "loss_ceiling": 5153094889509,
+    "margin_floor": 5185511500925,
+    "margin_remaining_floor": 32416611416,
+    "scale": 1000000000000,
+    "window_budget": 4
+  }
+}

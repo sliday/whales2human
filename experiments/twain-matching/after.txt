@@ -1,0 +1,35 @@
+1. Second reckoning of the planned number, by regression coefficients
+   slope -0.31, partial r -0.17
+2. Fewer corrections
+   only phase averages, logarithms                         r -0.23  upper p 0.8474  lower p 0.1527
+   only phase averages, ranks                              r -0.39  upper p 0.9719  lower p 0.0282
+   the same without pairs 1, 15, 21, logarithms            r -0.76  upper p 0.9998  lower p 0.0003
+   the same without pairs 1, 15, 21, ranks                 r -0.66  upper p 0.9998  lower p 0.0003
+   phase 1 without pair 1, logarithms                      r -0.46  upper p 0.9532  lower p 0.0469
+   phase 2 without pairs 15 and 21, logarithms             r -0.87  upper p 0.9997  lower p 0.0004
+3. Planned number with one pair left out
+   lowest ['pair 1: -0.41 not shown', 'pair 15: -0.27 not shown', 'pair 16: -0.24 not shown']
+   highest ['pair 26: -0.12 not shown', 'pair 24: +0.09 not shown', 'pair 25: +0.11 not shown']
+4. Planned number without each of the three pairs, alone and in twos
+   without [1]: r -0.41, upper p 0.948, lower p 0.052, not shown
+   without [15]: r -0.27, upper p 0.883, lower p 0.117, not shown
+   without [21]: r -0.20, upper p 0.814, lower p 0.186, not shown
+   without [1, 15]: r -0.58, upper p 0.987, lower p 0.013, opposite
+   without [1, 21]: r -0.48, upper p 0.967, lower p 0.034, not shown
+   without [15, 21]: r -0.35, upper p 0.944, lower p 0.057, not shown
+5. Silence counted from HER last call, also when a played call lay in between
+   pair 15: 48 s, pair 21: 35 s; pair 1 out, she had not called yet
+   r -0.32, upper p 0.8892, lower p 0.1108, not shown
+6. Do the people follow HER? Her delay against their next silence (only when it starts at her call)
+   phase averages out, logarithms                          r +0.36  upper p 0.0660  lower p 0.9340
+   pairs used: 24
+7. Made-up sessions: how often leaving out pairs that begin with a broadcast gives r of -0.77 or less
+   own delay, drifting  'opposite' 0.023, r at or below -0.77: 0.0000
+   clock                'opposite' 0.534, r at or below -0.77: 0.0000
+8. A steadier beat: 24 answers to the real silences (pairs 1, 15, 21 out), 2,000 made-up whales each
+   beat with scatter 0.15: middle r -0.67, at or below -0.77 in 0.142
+   beat with scatter 0.20: middle r -0.54, at or below -0.77 in 0.032
+   beat with scatter 0.25: middle r -0.43, at or below -0.77 in 0.009
+   beat with scatter 0.30: middle r -0.33, at or below -0.77 in 0.003
+   beat with scatter 0.35: middle r -0.26, at or below -0.77 in 0.001
+   scatter of the logarithm of her own call-to-call time in the 24 exchanges: phase 1 0.20, phase 2 0.27; middle 23 s

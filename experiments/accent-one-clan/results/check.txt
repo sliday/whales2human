@@ -1,0 +1,12 @@
+SHA-256 0fbb7f496d866284b99a27c052cfd535a8c3b37e035f9a6851c63679c4ff63c8
+calls 2536 dates 21
+speed r +0.51, one-sided p 0.0286
+orders that keep 5, 15 and 16 together: 144, links +0.51 to +0.60
+highest link of the other 4896 orders: +0.43
+share of the 144 orders with a link at least as high as the true one: 1.00
+place of 21: -0.08
+place of 22: -0.15
+place of 6: +0.28
+place of H: +0.60
+place of 3: +1.00
+place of EE: +1.75

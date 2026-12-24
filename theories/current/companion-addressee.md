@@ -53,3 +53,11 @@ where $g_i = \mathrm{arrival}(N) - \mathrm{arrival}(E)$ on receiver $i$'s own cl
 To clear the intake gate and unblind the frozen `P` vs `Q` two-recipient crossover once, an expanded archive (e.g., recording-level companion rosters from Project CETI / Dominica Sperm Whale Project or simultaneous multi-tag deployments) must provide:
 1. **Stage A (retrospective screen):** Recording-level verified companion rosters across enough independent dates/units to yield **≥ 20 distinct informative whole-date permutations** and **≥ 50% simulated power** at 70% listing.
 2. **Stage B (decisive two-recipient crossover):** Synchronized multi-whale encounters with independently identified caller `A` and exposed recipients `P` and `Q`, documented continuous recording coverage, pre-cue behavioral baselines (pace, recency, motion, range, received level, noise), and calibrated multi-receiver arrival times clearing the `arrival_gap_floor.py` direct-path and cycle-ambiguity checks.
+
+## A control on bats, added 24 December 2026
+
+[T-2675](bat-listener-names.md) tried this kind of test on fruit bats, where the one addressed is noted for each call. Three points for Stage B:
+
+- **Keep the hour.** In made-up worlds where partners only change by night, bout, hour or place, a published kind of test finds a "name" in 19 to 39 of 40.
+- **Check the companion's own voice in the call.** A likeness to it stopped the bat result from counting as a name. Compare calls close in time with calls far apart, and measure the whole call: the first 200 ms showed nothing in close pairs, length and number of pieces did.
+- **Many cases are needed.** A sign of the published size was found in 40 of 40 tries with 979 blocks of calls to two partners, in 22 of 40 with 501 and in 4 of 40 with 246. These numbers are for bats and may differ for codas.

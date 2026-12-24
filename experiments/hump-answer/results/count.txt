@@ -1,0 +1,5 @@
+mn23_201: 947 calls, mn23_201b 414, ? 205, mn23_201c 159, mn23_201a 125, - 44 | runs of calls: mn23_201a 35, mn23_201b 91, mn23_201c 51
+mn23_204: 1234 calls, mn23_204b 616, ? 440, mn23_204c 167, - 11 | runs of calls: mn23_204b 66, mn23_204c 42
+mn24_202: 586 calls, ? 252, mn24_202a 190, mn24_202b 128, - 16 | runs of calls: mn24_202a 37, mn24_202b 19
+mn25_174: 1373 calls, ? 608, mn25_174b 338, mn25_174a 301, mn25_174c 101, - 25 | runs of calls: mn25_174a 109, mn25_174b 85, mn25_174c 49
+mn25_176: 730 calls, mn25_176a 654, ? 39, mn25_176b 25, - 12 | runs of calls: mn25_176a 145, mn25_176b 13

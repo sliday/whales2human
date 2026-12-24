@@ -1,0 +1,32 @@
+LEFT OUT
+   CARIBBEAN all rows 18063
+   CARIBBEAN gaps do not fit the count 8
+   CARIBBEAN group unknown 2357
+   CARIBBEAN other length 118
+   CARIBBEAN second copy 467
+   GREECE all rows 5291
+   GREECE gaps do not fit the count 1
+   GREECE not a named Greek family with a named dialect 2887
+   GREECE second copy 61
+   PACIFIC all rows 24237
+   PACIFIC no clan 682
+   PACIFIC no full date 36
+   PACIFIC other length 726
+   PACIFIC second copy 1060
+USED BY THE MAIN TEST (days with two lengths at least two clicks apart, in a block of two such days or more)
+   PACIFIC: blocks 37, days 106, pairs 820, calls 12574
+   PACIFIC: days that can be cut in halves 138
+   CARIBBEAN: blocks 18, days 42, pairs 151, calls 4517
+   CARIBBEAN: days that can be cut in halves 41
+   GREECE: blocks 9, days 19, pairs 58, calls 954
+   GREECE: days that can be cut in halves 14
+   pairs of days in blocks with near and far days: at most 2 days apart 69, farther 107
+SPREAD BETWEEN DAYS OF A BLOCK, each length alone: real part of the standard deviation, share of the variance
+   PACIFIC 3: 0.26 (88%) 4: 0.13 (53%) 5: 0.16 (91%) 6: 0.11 (59%) 7: 0.18 (82%) 8: 0.14 (73%) 9: 0.06 (34%) 10: 0.19 (74%)
+   CARIBBEAN 3: 0.18 (52%) 4: 0.15 (75%) 5: 0.16 (92%) 6: 0.13 (56%) 7: 0.12 (70%) 8: 0.12 (64%) 9: 0.17 (89%) 10: 0.08 (64%)
+   GREECE 3: 0.69 (84%) 4: 0.38 (89%) 5: 0.19 (74%) 6: 0.21 (72%) 7: 0.00 (0%) 8: 0.10 (52%)
+INNER CLICKS ONLY: blocks 51, days 134, pairs 594, by sea {'CARIBBEAN': 115, 'GREECE': 20, 'PACIFIC': 459}
+   PACIFIC 5: 0.13 (91%) 6: 0.13 (68%) 7: 0.13 (72%) 8: 0.13 (77%) 9: 0.04 (20%) 10: 0.11 (48%)
+   CARIBBEAN 5: 0.15 (91%) 6: 0.09 (39%) 7: 0.06 (67%) 8: 0.12 (86%) 9: 0.04 (56%) 10: 0.04 (53%)
+   GREECE 5: 0.16 (65%) 6: 0.19 (75%) 7: 0.00 (0%) 8: 0.11 (59%)
+MEDIAN LAST GAP, ms: 3: 197 4: 215 5: 179 6: 249 7: 207 8: 193 9: 189 10: 190

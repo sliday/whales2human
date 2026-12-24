@@ -1,0 +1,33 @@
+{
+  "task_id": "T17",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 121,
+  "n_cue0": 306,
+  "mixed_dates": 5,
+  "dev_base": 0.40419,
+  "dev_cue": 0.41471,
+  "dev_gain": -0.01052,
+  "dev_rel_pct": -2.603,
+  "full_beta": 0.114039,
+  "sign_folds": "6/7",
+  "jk_min": -0.020732,
+  "jk_max": -0.000119,
+  "p_rot": 0.6763,
+  "placebo_gain": -0.00184,
+  "placebo_beta": -0.091111,
+  "later_n": 93,
+  "later_c1": 28,
+  "later_mixed": 6,
+  "later_gain": -0.01259,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": false
+  },
+  "task_name": "roll_rate_5s"
+}

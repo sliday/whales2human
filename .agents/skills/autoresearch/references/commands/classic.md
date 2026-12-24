@@ -15,9 +15,23 @@ Infer the following from the question and data. Fill gaps by inspecting source d
 | Verify | Specify a repeatable command and input versions. Define the numerator, denominator and the table of misses it must produce. |
 | Guard | Require independent source assignment, sufficient coverage, a fair baseline and separation of training and evaluation encounters. |
 
+In one sentence, name the [missing check](../../../../../AGENTS.md#the-translation-progress-bar) this study could pass, the unused encounters it needs and the chance of detecting the proposed effect with that sample. For an audit or exploratory study, say what uncertainty it can resolve instead. Check [the data exchange](https://github.com/DenisSergeevitch/whales2human/issues/1062) for existing requests before proposing another.
+
 Commit this plan on the research branch before examining outcomes. Record previously viewed data as exploratory. Inspect code and data terms before running anything. Keep raw inputs and working files outside the public tree.
 
 Use [existing experiments](../../../../../experiments/README.md) to understand the closest baseline. For example, `python3 -I experiments/dive.py` scores the caller's sound and preceding motion on the same 45 events. Its 42 sound hits versus 43 movement hits explain why a new listener test needs movement history. Replaying a table checks arithmetic. Only new observations can independently replicate the pattern.
+
+### What could this study detect?
+
+If you plan to interpret an absent listener response, include one paragraph **before scoring**. Keep held-out outcomes sealed. For a reserved batch use only approved, blinded coverage summaries.
+
+- Name the smallest useful change in observable units, the independent groups available and the decision rule. Can those groups meet it even in the best case?
+- Use an exact calculation where possible. If needed, [simulate whole encounters](../../../statistical-power/SKILL.md) from development data or synthetic scenarios. Repeat detection, selection, exclusions, splitting, fitting, scoring and the [full decision rule](../../../../../tools/listener-family.md#what-can-the-design-detect). Give the seed, false alarms under no response, recovery at the minimum effect and how often scoring failed in each case. Report counts and uncertainty over **all** draws, including ties, unsupported samples and errors.
+- Repeat without the dominant encounter or with a plausible [gap in coverage](../../../../../theories/failed/content-loss.md). If you picked the effect on development data, also try a smaller one. Justify your threshold and decide whether to proceed, narrow the claim, audit the method or stop locally. If sensitivity is unknown, name the missing information and leave the batch unused.
+
+For example, [T-1667](../../../../../theories/current/listener-map.md#what-new-recordings-must-bring) simulated a doubling in the chance of leaving the surface in the next ten seconds when another whale gave a coda in the previous minute. Tested alone on six reused dates, that cue [revealed the doubling in only 22% of simulations](../../../../../experiments/listener-map/plan-output.txt). The first sample size tested to reach 80% was 48 comparable dates. A miss on six leaves a doubling unresolved.
+
+Limit any exclusion to the measured response, window, population and effects ruled out by the uncertainty bounds. A missed movement forecast leaves open whether the listener used the call to choose its next coda.
 
 ## Iterate
 

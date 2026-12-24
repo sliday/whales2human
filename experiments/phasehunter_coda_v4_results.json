@@ -1,0 +1,570 @@
+{
+  "generated_at_utc": "2026-12-21T14:50:03Z",
+  "version": "v4",
+  "best_seed": 137,
+  "matching_spec": {
+    "env_rate_hz": 1000.0,
+    "window_s": 3.0,
+    "window_frames": 3000,
+    "click_tol_ms": 15.0,
+    "coda_tol_ms": 45.0,
+    "click_min_sep_ms": 15,
+    "coda_min_sep_ms": 120,
+    "phasehunter_click_thr": 0.45,
+    "phasehunter_coda_thr": 0.2,
+    "phasehunter_coda_presence_thr": 0.5,
+    "s09_tetra_tol_ms": 2.5,
+    "tkeo_refine_half_ms": 2.5
+  },
+  "onnx_weights": {
+    "filename": "phasehunter_coda_v4.onnx",
+    "sha256": "d78cc3271b8af6945b45140ce7ba116059e26d39510039f0f9f69c0a7de2ab77",
+    "size_bytes": 10861400,
+    "hf_url": "https://huggingface.co/crimeacs/PhaseHunter-Coda/resolve/main/phasehunter_coda_v4.onnx"
+  },
+  "phasehunter_seeds": [
+    {
+      "seed": 42,
+      "weights_file": "phasehunter_coda_v4_seed42.safetensors",
+      "weights_sha256": "f93aa5d17eec7f8874b8949f9f01db8143562b9bb4b6ac35603b3252ed794425",
+      "weights_bytes": 10685308,
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 1213,
+        "click_fp": 52,
+        "click_fn": 90,
+        "click_f1": 0.9447,
+        "start_tp": 213,
+        "start_fp": 146,
+        "start_fn": 26,
+        "coda_start_f1": 0.7124,
+        "coda_start_mae_ms": 1.06,
+        "coda_all_clicks_capture": 0.9401,
+        "coda_ge80_capture": 0.9493,
+        "pos_bias_spread_ms": 1.38,
+        "focal_window_occurrence": {
+          "focal0_hit": 66,
+          "focal0_total": 80,
+          "focal0_recall": 0.825,
+          "focal1_hit": 147,
+          "focal1_total": 159,
+          "focal1_recall": 0.9245,
+          "abs_gap": 0.0995
+        },
+        "focal_distinct_start_primary": {
+          "focal0_hit": 49,
+          "focal0_total": 55,
+          "focal0_recall": 0.8909,
+          "focal1_hit": 111,
+          "focal1_total": 117,
+          "focal1_recall": 0.9487,
+          "abs_gap": 0.0578
+        },
+        "focal_distinct_start_any_window": {
+          "focal0_hit": 51,
+          "focal0_total": 55,
+          "focal0_recall": 0.9273,
+          "focal1_hit": 115,
+          "focal1_total": 117,
+          "focal1_recall": 0.9829,
+          "abs_gap": 0.0556
+        },
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 0.9877,
+            "coda_start_f1": 0.9412
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.9671,
+            "coda_start_f1": 0.5902
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.9476,
+            "coda_start_f1": 0.8611
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.9863,
+            "coda_start_f1": 0.9
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 0.9646,
+            "coda_start_f1": 0.8511
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 0.9792,
+            "coda_start_f1": 1.0
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.897,
+            "coda_start_f1": 0.6455
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.9728,
+            "coda_start_f1": 0.6667
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.5882
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 695,
+        "click_fp": 35,
+        "click_fn": 37,
+        "click_f1": 0.9508,
+        "start_tp": 117,
+        "start_fp": 107,
+        "start_fn": 17,
+        "coda_start_f1": 0.6536,
+        "coda_start_mae_ms": 0.99,
+        "coda_all_clicks_capture": 0.9154,
+        "coda_ge80_capture": 0.9615,
+        "pos_bias_spread_ms": 0.85,
+        "focal_window_occurrence": {
+          "focal0_hit": 58,
+          "focal0_total": 73,
+          "focal0_recall": 0.7945,
+          "focal1_hit": 59,
+          "focal1_total": 61,
+          "focal1_recall": 0.9672,
+          "abs_gap": 0.1727
+        },
+        "focal_distinct_start_primary": {
+          "focal0_hit": 43,
+          "focal0_total": 49,
+          "focal0_recall": 0.8776,
+          "focal1_hit": 38,
+          "focal1_total": 39,
+          "focal1_recall": 0.9744,
+          "abs_gap": 0.0968
+        },
+        "focal_distinct_start_any_window": {
+          "focal0_hit": 43,
+          "focal0_total": 49,
+          "focal0_recall": 0.8776,
+          "focal1_hit": 38,
+          "focal1_total": 39,
+          "focal1_recall": 0.9744,
+          "abs_gap": 0.0968
+        },
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.9244,
+            "coda_start_f1": 0.4524
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.9192,
+            "coda_start_f1": 0.7714
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.9843,
+            "coda_start_f1": 0.6259
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.9641,
+            "coda_start_f1": 0.8772
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.8571,
+        "coda_start_f1": 0.6667,
+        "coda_start_mae_ms": 0.77
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 1.0,
+        "overall_rejection": 1.0
+      },
+      "s09_physical": {
+        "picker": "hybrid_phasehunter_v4_plus_tkeo_dsp_m1",
+        "total_a_clicks": 104,
+        "matched_top_a": 71,
+        "tetra_coherence_frac": 0.6827,
+        "median_abs_dt_ms": 0.0517
+      }
+    },
+    {
+      "seed": 137,
+      "weights_file": "phasehunter_coda_v4_seed137.safetensors",
+      "weights_sha256": "3018a24b2bb7917f10ba3ca08b4a3f85520fa07d75b3851aa87685321c3a9229",
+      "weights_bytes": 10685308,
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 1210,
+        "click_fp": 62,
+        "click_fn": 93,
+        "click_f1": 0.9398,
+        "start_tp": 215,
+        "start_fp": 127,
+        "start_fn": 24,
+        "coda_start_f1": 0.7401,
+        "coda_start_mae_ms": 1.1,
+        "coda_all_clicks_capture": 0.9447,
+        "coda_ge80_capture": 0.9447,
+        "pos_bias_spread_ms": 1.62,
+        "focal_window_occurrence": {
+          "focal0_hit": 66,
+          "focal0_total": 80,
+          "focal0_recall": 0.825,
+          "focal1_hit": 149,
+          "focal1_total": 159,
+          "focal1_recall": 0.9371,
+          "abs_gap": 0.1121
+        },
+        "focal_distinct_start_primary": {
+          "focal0_hit": 50,
+          "focal0_total": 55,
+          "focal0_recall": 0.9091,
+          "focal1_hit": 116,
+          "focal1_total": 117,
+          "focal1_recall": 0.9915,
+          "abs_gap": 0.0824
+        },
+        "focal_distinct_start_any_window": {
+          "focal0_hit": 50,
+          "focal0_total": 55,
+          "focal0_recall": 0.9091,
+          "focal1_hit": 116,
+          "focal1_total": 117,
+          "focal1_recall": 0.9915,
+          "abs_gap": 0.0824
+        },
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.9412
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.9763,
+            "coda_start_f1": 0.678
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.9179,
+            "coda_start_f1": 0.8696
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.9863,
+            "coda_start_f1": 0.8571
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 0.9646,
+            "coda_start_f1": 0.766
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 0.9495,
+            "coda_start_f1": 1.0
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.8951,
+            "coda_start_f1": 0.7228
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.9745,
+            "coda_start_f1": 0.6565
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.5882
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 689,
+        "click_fp": 36,
+        "click_fn": 43,
+        "click_f1": 0.9458,
+        "start_tp": 111,
+        "start_fp": 114,
+        "start_fn": 23,
+        "coda_start_f1": 0.6184,
+        "coda_start_mae_ms": 1.29,
+        "coda_all_clicks_capture": 0.9077,
+        "coda_ge80_capture": 0.9462,
+        "pos_bias_spread_ms": 2.19,
+        "focal_window_occurrence": {
+          "focal0_hit": 51,
+          "focal0_total": 73,
+          "focal0_recall": 0.6986,
+          "focal1_hit": 60,
+          "focal1_total": 61,
+          "focal1_recall": 0.9836,
+          "abs_gap": 0.285
+        },
+        "focal_distinct_start_primary": {
+          "focal0_hit": 37,
+          "focal0_total": 49,
+          "focal0_recall": 0.7551,
+          "focal1_hit": 39,
+          "focal1_total": 39,
+          "focal1_recall": 1.0,
+          "abs_gap": 0.2449
+        },
+        "focal_distinct_start_any_window": {
+          "focal0_hit": 39,
+          "focal0_total": 49,
+          "focal0_recall": 0.7959,
+          "focal1_hit": 39,
+          "focal1_total": 39,
+          "focal1_recall": 1.0,
+          "abs_gap": 0.2041
+        },
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.9446,
+            "coda_start_f1": 0.4706
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.9091,
+            "coda_start_f1": 0.7013
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.9823,
+            "coda_start_f1": 0.5906
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.9256,
+            "coda_start_f1": 0.8333
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.8019,
+        "coda_start_f1": 0.7049,
+        "coda_start_mae_ms": 1.16
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 1.0,
+        "overall_rejection": 1.0
+      },
+      "s09_physical": {
+        "picker": "hybrid_phasehunter_v4_plus_tkeo_dsp_m1",
+        "total_a_clicks": 81,
+        "matched_top_a": 55,
+        "tetra_coherence_frac": 0.679,
+        "median_abs_dt_ms": 0.0426
+      }
+    },
+    {
+      "seed": 2026,
+      "weights_file": "phasehunter_coda_v4_seed2026.safetensors",
+      "weights_sha256": "13e61a654f00ac11707fe407b3a0787e66bc15c911d01dd57b0f2a4b84410b17",
+      "weights_bytes": 10685308,
+      "s04_human": {
+        "n_windows": 172,
+        "click_tp": 1150,
+        "click_fp": 26,
+        "click_fn": 153,
+        "click_f1": 0.9278,
+        "start_tp": 214,
+        "start_fp": 106,
+        "start_fn": 25,
+        "coda_start_f1": 0.7657,
+        "coda_start_mae_ms": 1.24,
+        "coda_all_clicks_capture": 0.8986,
+        "coda_ge80_capture": 0.9032,
+        "pos_bias_spread_ms": 3.04,
+        "focal_window_occurrence": {
+          "focal0_hit": 67,
+          "focal0_total": 80,
+          "focal0_recall": 0.8375,
+          "focal1_hit": 147,
+          "focal1_total": 159,
+          "focal1_recall": 0.9245,
+          "abs_gap": 0.087
+        },
+        "focal_distinct_start_primary": {
+          "focal0_hit": 50,
+          "focal0_total": 55,
+          "focal0_recall": 0.9091,
+          "focal1_hit": 113,
+          "focal1_total": 117,
+          "focal1_recall": 0.9658,
+          "abs_gap": 0.0567
+        },
+        "focal_distinct_start_any_window": {
+          "focal0_hit": 51,
+          "focal0_total": 55,
+          "focal0_recall": 0.9273,
+          "focal1_hit": 113,
+          "focal1_total": 117,
+          "focal1_recall": 0.9658,
+          "abs_gap": 0.0385
+        },
+        "per_stem": {
+          "sw143a_Coda_1": {
+            "n_windows": 8,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.9412
+          },
+          "sw143a_Coda_2": {
+            "n_windows": 18,
+            "click_f1": 0.9856,
+            "coda_start_f1": 0.717
+          },
+          "sw143a_Coda_3": {
+            "n_windows": 25,
+            "click_f1": 0.9479,
+            "coda_start_f1": 0.8378
+          },
+          "sw143a_Coda_4": {
+            "n_windows": 6,
+            "click_f1": 0.9793,
+            "coda_start_f1": 0.9474
+          },
+          "sw143a_Coda_5": {
+            "n_windows": 15,
+            "click_f1": 0.9818,
+            "coda_start_f1": 0.8696
+          },
+          "sw143a_Coda_6": {
+            "n_windows": 9,
+            "click_f1": 0.9792,
+            "coda_start_f1": 1.0
+          },
+          "sw143a_Coda_7": {
+            "n_windows": 54,
+            "click_f1": 0.8589,
+            "coda_start_f1": 0.7059
+          },
+          "sw143a_Coda_8": {
+            "n_windows": 32,
+            "click_f1": 0.9342,
+            "coda_start_f1": 0.7455
+          },
+          "sw143a_Coda_9": {
+            "n_windows": 5,
+            "click_f1": 1.0,
+            "coda_start_f1": 0.5556
+          }
+        }
+      },
+      "s04_same_encounter_sw140a": {
+        "n_windows": 88,
+        "click_tp": 671,
+        "click_fp": 11,
+        "click_fn": 61,
+        "click_f1": 0.9491,
+        "start_tp": 113,
+        "start_fp": 70,
+        "start_fn": 21,
+        "coda_start_f1": 0.7129,
+        "coda_start_mae_ms": 0.56,
+        "coda_all_clicks_capture": 0.8615,
+        "coda_ge80_capture": 0.9308,
+        "pos_bias_spread_ms": 0.45,
+        "focal_window_occurrence": {
+          "focal0_hit": 52,
+          "focal0_total": 73,
+          "focal0_recall": 0.7123,
+          "focal1_hit": 61,
+          "focal1_total": 61,
+          "focal1_recall": 1.0,
+          "abs_gap": 0.2877
+        },
+        "focal_distinct_start_primary": {
+          "focal0_hit": 39,
+          "focal0_total": 49,
+          "focal0_recall": 0.7959,
+          "focal1_hit": 39,
+          "focal1_total": 39,
+          "focal1_recall": 1.0,
+          "abs_gap": 0.2041
+        },
+        "focal_distinct_start_any_window": {
+          "focal0_hit": 39,
+          "focal0_total": 49,
+          "focal0_recall": 0.7959,
+          "focal1_hit": 39,
+          "focal1_total": 39,
+          "focal1_recall": 1.0,
+          "abs_gap": 0.2041
+        },
+        "per_stem": {
+          "sw140a_Coda_15": {
+            "n_windows": 17,
+            "click_f1": 0.9281,
+            "coda_start_f1": 0.5714
+          },
+          "sw140a_Coda_16": {
+            "n_windows": 23,
+            "click_f1": 0.9677,
+            "coda_start_f1": 0.7714
+          },
+          "sw140a_Coda_2": {
+            "n_windows": 32,
+            "click_f1": 0.9721,
+            "coda_start_f1": 0.7218
+          },
+          "sw140a_Coda_3": {
+            "n_windows": 16,
+            "click_f1": 0.903,
+            "coda_start_f1": 0.7843
+          }
+        }
+      },
+      "s07_dedup": {
+        "n_windows": 46,
+        "click_f1": 0.855,
+        "coda_start_f1": 0.7156,
+        "coda_start_mae_ms": 0.57
+      },
+      "real_noise_and_ping": {
+        "n_ooi_windows": 60,
+        "n_mbari_windows": 80,
+        "n_echo_windows": 60,
+        "ooi_ping_rejection": 1.0,
+        "mbari_noise_rejection": 1.0,
+        "echo_rejection": 1.0,
+        "overall_rejection": 1.0
+      },
+      "s09_physical": {
+        "picker": "hybrid_phasehunter_v4_plus_tkeo_dsp_m1",
+        "total_a_clicks": 35,
+        "matched_top_a": 20,
+        "tetra_coherence_frac": 0.5714,
+        "median_abs_dt_ms": 0.0599
+      }
+    }
+  ]
+}

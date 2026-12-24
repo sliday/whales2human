@@ -1,0 +1,10 @@
+2023 and 2024
+  closer than 0.5 ms: 1 to 10 days apart 26.8% of 62897 pairs
+    one recording, PLANNED                     30.5% of 128 pairs in 33 weeks, more by +3.7% (-4.4% to +11.5%)
+    12 to 90 minutes apart                     32.7% of 1185 pairs in 45 weeks, more by +5.9% (+0.9% to +12.2%)
+    1.5 to 6 hours apart                       28.8% of 2353 pairs in 41 weeks, more by +2.0% (-1.1% to +5.7%)
+    6 to 24 hours apart                        26.1% of 6274 pairs in 42 weeks, more by -0.7% (-2.4% to +1.6%)
+    one recording, more than 25 degrees apart  24.7% of 89 pairs in 26 weeks, more by -2.1% (-13.0% to +9.2%)
+    one recording, closer than 0.3 ms             17.2% against 13.9%, more by +3.3% (-5.0% to +11.2%)
+    one recording, closer than 1.0 ms             57.8% against 54.1%, more by +3.7% (-4.6% to +11.6%)
+    one recording, closer than 1.5 ms             76.6% against 76.4%, more by +0.1% (-8.6% to +8.4%)

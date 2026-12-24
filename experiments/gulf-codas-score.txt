@@ -1,0 +1,57 @@
+36 encounters, 40 hours, 2699 calls, 242 of them runs
+QUESTION 1, join over wait: 1.16 (0.93 to 1.45), pairs 127 and 258
+  callers moved apart: median 1.01, 98.75% at 1.32; without one encounter 1.10 to 1.20 -> DOES NOT TRANSFER
+QUESTION 2, the run first: 0.536 (0.455 to 0.618) of 164 pairs, 10 to 60 s apart 0.562; without one encounter 0.524 to 0.559 -> UNDETERMINED
+REPORTED
+  pairs per second of lag at 0-0.05 0.05-0.15 0.15-1 1-3 3-10 10-20 20-60 s
+  two callers: 260.0 140.0 149.4 129.0 122.4 124.1 108.3; join/wait 127/258 1.16 (0.93 to 1.45), join/later 1.22
+  0.3 ms or more: 180.0 140.0 129.4 113.5 110.3 113.8 99.8; join/wait 110/227 1.14 (0.89 to 1.46), join/later 1.18
+  one caller, under 0.1 ms: 120.0 40.0 65.9 43.5 34.1 27.4 22.9; join/wait 56/87 1.52 (1.00 to 2.32), join/later 1.94
+  four clicks or more: 140.0 20.0 68.2 67.5 58.6 58.9 53.3; join/wait 58/135 1.02 (0.72 to 1.44), join/later 1.17
+  lead of 3: 40.0 50.0 45.9 33.5 34.0 33.9 30.2; join/wait 39/67 1.38 (0.91 to 2.07), join/later 1.36
+  after the first 50 s: 220.0 120.0 138.8 114.0 113.0 110.9 100.3; join/wait 118/228 1.22 (0.96 to 1.55), join/later 1.23
+  encounter 23: 0.0 20.0 18.8 17.0 18.9 20.4 20.7; join/wait 16/34 1.13 (0.53 to 2.37), join/later 1.03
+  encounter 1: 20.0 0.0 1.2 2.0 0.7 1.5 0.6; join/wait 1/4 0.78 (0.03 to 19.50), join/later 2.25
+  encounter 14: 0.0 30.0 18.8 11.0 9.0 10.6 8.2; join/wait 16/22 1.73 (0.94 to 3.17), join/later 2.14
+  encounter 3: 0.0 0.0 1.2 2.0 1.3 1.4 0.1; join/wait 1/4 0.78 (0.78 to 0.78), join/later 1.30
+  encounter 8: 0.0 10.0 2.4 3.5 3.0 2.7 2.2; join/wait 2/7 0.78 (0.02 to 29.15), join/later 0.96
+  encounter 26: 0.0 0.0 2.4 3.0 4.3 3.9 3.1; join/wait 2/6 0.90 (0.10 to 8.36), join/later 0.68
+  encounter 35: 60.0 0.0 11.8 7.0 7.9 6.5 7.0; join/wait 10/14 1.70 (0.73 to 3.96), join/later 1.56
+  encounter 5: 0.0 0.0 11.8 6.0 3.9 7.1 6.5; join/wait 10/12 1.98 (0.84 to 4.66), join/later 3.14
+  encounter 9: 0.0 10.0 7.1 9.0 8.6 8.1 5.7; join/wait 6/18 0.83 (0.57 to 1.19), join/later 0.88
+  encounter 11: 0.0 0.0 8.2 2.0 5.0 2.7 2.8; join/wait 7/4 3.92 (0.42 to 36.43), join/later 1.74
+  encounter 13: 0.0 0.0 5.9 5.5 4.3 2.7 2.2; join/wait 5/11 1.13 (0.38 to 3.37), join/later 1.49
+  encounter 4: 0.0 0.0 1.2 2.0 1.4 2.1 1.6; join/wait 1/4 0.78 (0.05 to 12.50), join/later 1.18
+  encounter 22: 20.0 10.0 2.4 3.5 4.1 3.6 3.1; join/wait 2/7 0.78 (0.15 to 4.24), join/later 0.70
+  encounter 16: 20.0 0.0 2.4 3.5 1.6 1.4 1.2; join/wait 2/7 0.78 (0.27 to 2.29), join/later 1.79
+  encounter 19: 0.0 20.0 4.7 2.0 2.0 1.5 0.9; join/wait 4/4 2.35 (0.78 to 7.05), join/later 2.56
+  encounter 17: 20.0 0.0 0.0 1.0 0.1 0.5 0.6; join/wait 0/2 0.47 (0.14 to 1.57), join/later 2.75
+  encounter 28: 0.0 0.0 1.2 1.5 2.9 1.4 0.8; join/wait 1/3 1.01 (0.16 to 6.33), join/later 0.60
+  encounter 36: 60.0 0.0 14.1 5.5 9.6 12.8 10.3; join/wait 12/11 2.56 (1.14 to 5.73), join/later 1.53
+  encounter 20: 0.0 0.0 0.0 1.0 0.3 0.2 0.5; join/wait 0/2 0.47 (0.12 to 1.81), join/later 1.65
+  encounter 24: 0.0 0.0 0.0 0.5 0.0 0.3 0.1; join/wait 0/1 0.78 (0.23 to 2.69), join/later 8.24
+  encounter 25: 0.0 20.0 4.7 2.0 2.9 2.5 1.9; join/wait 4/4 2.35 (0.10 to 55.01), join/later 1.81
+  encounter 31: 0.0 0.0 7.1 5.0 1.9 1.3 1.6; join/wait 6/10 1.46 (0.77 to 2.77), join/later 3.97
+  encounter 2: 20.0 0.0 9.4 11.5 10.0 12.4 11.6; join/wait 8/23 0.85 (0.59 to 1.24), join/later 0.99
+  encounter 18: 0.0 0.0 0.0 3.5 1.0 1.5 1.6; join/wait 0/7 0.16 (0.03 to 0.71), join/later 0.55
+  encounter 29: 0.0 0.0 0.0 0.5 1.1 0.9 1.1; join/wait 0/1 0.78 (0.10 to 6.47), join/later 0.48
+  encounter 30: 0.0 10.0 4.7 5.5 2.1 1.9 1.3; join/wait 4/11 0.92 (0.13 to 6.72), join/later 2.39
+  encounter 6: 20.0 0.0 0.0 0.0 0.1 0.0 0.0; join/wait 0/0 2.35 (2.35 to 2.35), join/later 2.75
+  encounter 7: 0.0 0.0 0.0 0.5 0.7 0.6 0.5; join/wait 0/1 0.78 (0.09 to 6.76), join/later 0.75
+  encounter 10: 20.0 0.0 3.5 1.5 2.1 1.5 1.0; join/wait 3/3 2.35 (0.34 to 16.41), join/later 1.86
+  encounter 27: 0.0 0.0 1.2 2.0 1.4 0.5 0.9; join/wait 1/4 0.78 (0.08 to 7.39), join/later 1.18
+  encounter 33: 0.0 10.0 3.5 7.0 8.4 8.4 7.4; join/wait 3/14 0.57 (0.13 to 2.50), join/later 0.48
+  encounter 34: 0.0 0.0 0.0 1.5 0.4 0.2 0.3; join/wait 0/3 0.34 (0.09 to 1.29), join/later 1.18
+  run first, one caller, under 0.1 ms: 0.644 ± 0.171 of 51
+  run first, calls that do not overlap: 0.510 ± 0.080 of 155
+  run first, 0.3 ms or more: 0.545 ± 0.084 of 156
+
+$ gulf_codas_closing.py
+187 runs qualify on 26 dates, 82 forecasts on 21, right 45
+QUESTION 3: 31 matched on 13 dates, right 15, peers 7.00, gain 0.258 (0.017 to 0.499), without one date 0.179 to 0.322 -> HOLDS
+  without gaps 1.8 to 2.2 times the one before: 18 matched on 12 dates, right 9, peers 3.50, gain 0.306 (0.019 to 0.592), without one date 0.250 to 0.367 -> HOLDS
+The same through closing.py:
+gulf: 187 eligible, 105 no forecast, 45/82 within two on 21 recording date(s)
+  clicks remaining [0, 1, 2, 3+]: [24, 14, 7, 37]
+  matched 15/31 vs 7.00 expected. Equal weight per date (13 dates): 56.4% vs 23.4%
+  exactly one in matched calls: 7/31 vs 1.50 expected

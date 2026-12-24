@@ -1,0 +1,48 @@
+kinds     [340, 412, 316, 440]  ok
+ci        2801  ok
+both      1145  ok
+r_both    0.2277  ok
+S         623  ok
+r_S       0.25252  ok
+clusters  [400, 223]  ok
+r1        0.93764  ok
+rho1      0.91732  ok
+late      354  ok
+lengths   [381, 283, 218, 170]  ok
+var       0.825  ok
+future    1145  ok
+largest gap in cluster 1 1.2733  smallest in cluster 0 1.0748  S' rows 632
+
+length 2, 1,001 epochs, printed 0.128
+   old                   median 0.090   0.090 0.117 0.089
+   old, training         median 0.092   0.092 0.086 0.097
+   old, validation       median 0.103   0.104 0.103 0.082
+   epoch 51              median 0.479   0.249 0.617 0.479
+   epoch 101             median 0.130   0.126 0.218 0.130
+   training mean         median 0.803   0.803 1.000 0.725
+   CI                    median 0.270   0.270 0.285 0.244
+   CI - constant         median 0.082   0.082 0.108 0.078
+   line on CI            median 0.082   0.082 0.113 0.078
+   line on all gaps      median 0.082   0.082 0.113 0.078
+   shown                 median 0.011   0.013 0.011 0.011
+   shown, training       median 0.005   0.007 0.003 0.005
+   shown, validation     median 0.010   0.014 0.010 0.005
+   wrong                 median 1.661   1.661 1.791 1.273
+   mean                  median 0.750   0.750 0.926 0.693
+
+length 5, 1,001 epochs, printed 0.058
+   old                   median 0.095   0.115 0.094 0.095
+   old, training         median 0.076   0.073 0.076 0.087
+   old, validation       median 0.103   0.091 0.103 0.154
+   epoch 51              median 0.747   0.410 0.829 0.747
+   epoch 101             median 0.588   0.178 0.588 0.744
+   training mean         median 0.702   0.441 0.702 0.780
+   CI                    median 0.326   0.328 0.196 0.326
+   CI - constant         median 0.096   0.126 0.096 0.088
+   line on CI            median 0.096   0.131 0.096 0.088
+   line on all gaps      median 0.098   0.128 0.098 0.095
+   shown                 median 0.015   0.020 0.012 0.015
+   shown, training       median 0.018   0.016 0.018 0.026
+   shown, validation     median 0.027   0.027 0.015 0.031
+   wrong                 median 1.455   1.214 1.455 1.485
+   mean                  median 0.615   0.420 0.615 0.884

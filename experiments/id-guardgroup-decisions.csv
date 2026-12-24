@@ -1,0 +1,1189 @@
+component,second,day,task,method,guard,positions,gallery,options,minima,cost,reason,guess,truth,eligible,history,outcome
+197,1,2005-02-02,given,joint,wide,47436 54695 54815 63601,2,6,1,0.0,issued,5561 5561 5130 5130,5561 5561 5130 5130,1,1,exact
+197,1,2005-02-02,given,level,wide,47436 54695 54815 63601,2,2,1,0.0,issued,5561 5561 5130 5130,5561 5561 5130 5130,1,1,exact
+197,1,2005-02-02,given,joint,narrow,47436 54695 54815 63601,2,6,1,0.0,issued,5561 5561 5130 5130,5561 5561 5130 5130,1,1,exact
+197,1,2005-02-02,given,level,narrow,47436 54695 54815 63601,2,2,1,0.0,issued,5561 5561 5130 5130,5561 5561 5130 5130,1,1,exact
+200,1,2005-02-02,given,joint,wide,,2,0,0,,missing,,5130 5130 5561 5561,0,0,unavailable
+200,1,2005-02-02,given,level,wide,,2,0,0,,missing,,5130 5130 5561 5561,0,0,unavailable
+200,1,2005-02-02,given,joint,narrow,55859 65114 22117 52136,2,6,1,1.0,issued,5130 5130 5561 5561,5130 5130 5561 5561,1,1,exact
+200,1,2005-02-02,given,level,narrow,55859 65114 22117 52136,2,2,1,1.0,issued,5130 5130 5561 5561,5130 5130 5561 5561,1,1,exact
+209,1,2005-02-03,given,joint,wide,55949 69020 22138 32900,2,6,1,17.0,issued,5727 5727 5560 5560,5727 5727 5560 5560,1,1,exact
+209,1,2005-02-03,given,level,wide,55949 69020 22138 32900,2,2,1,17.0,issued,5727 5727 5560 5560,5727 5727 5560 5560,1,1,exact
+209,1,2005-02-03,given,joint,narrow,55949 69020 22138 32900,2,6,1,17.0,issued,5727 5727 5560 5560,5727 5727 5560 5560,1,1,exact
+209,1,2005-02-03,given,level,narrow,55949 69020 22138 32900,2,2,1,17.0,issued,5727 5727 5560 5560,5727 5727 5560 5560,1,1,exact
+211,1,2005-02-03,given,joint,wide,48317 55106 22106 27250,2,6,2,3.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+211,1,2005-02-03,given,level,wide,48317 55106 22106 27250,2,2,1,3.0,issued,5560 5560 5561 5561,5561 5561 5560 5560,1,1,wrong_names
+211,1,2005-02-03,given,joint,narrow,48317 55106 22106 27250,2,6,2,3.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+211,1,2005-02-03,given,level,narrow,48317 55106 22106 27250,2,2,1,3.0,issued,5560 5560 5561 5561,5561 5561 5560 5560,1,1,wrong_names
+214,0,2005-02-03,given,joint,wide,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+214,0,2005-02-03,given,level,wide,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+214,0,2005-02-03,given,joint,narrow,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+214,0,2005-02-03,given,level,narrow,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+217,1,2005-02-03,given,joint,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+217,1,2005-02-03,given,level,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+217,1,2005-02-03,given,joint,narrow,40739 58640 59348 68550,2,6,2,2.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+217,1,2005-02-03,given,level,narrow,40739 58640 59348 68550,2,2,1,2.0,issued,5561 5560 5561 5560,5560 5560 5561 5561,1,1,wrong_split
+218,1,2005-02-03,given,joint,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+218,1,2005-02-03,given,level,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+218,1,2005-02-03,given,joint,narrow,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+218,1,2005-02-03,given,level,narrow,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+219,1,2005-02-03,given,joint,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+219,1,2005-02-03,given,level,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+219,1,2005-02-03,given,joint,narrow,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+219,1,2005-02-03,given,level,narrow,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+226,0,2005-02-03,given,joint,wide,22103 31225 22119 27236,2,6,4,8.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+226,0,2005-02-03,given,level,wide,22103 31225 22119 27236,2,2,1,16.0,issued,5561 5561 5560 5560,5561 5561 5560 5560,1,1,exact
+226,0,2005-02-03,given,joint,narrow,22103 31225 22119 27236,2,6,4,8.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+226,0,2005-02-03,given,level,narrow,22103 31225 22119 27236,2,2,1,16.0,issued,5561 5561 5560 5560,5561 5561 5560 5560,1,1,exact
+226,2,2005-02-03,given,joint,wide,37261 42851 35531 41398,2,6,6,11.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+226,2,2005-02-03,given,level,wide,37261 42851 35531 41398,2,2,2,11.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+226,2,2005-02-03,given,joint,narrow,37261 42851 35531 41398,2,6,6,11.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+226,2,2005-02-03,given,level,narrow,37261 42851 35531 41398,2,2,2,11.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+230,0,2005-02-03,given,joint,wide,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+230,0,2005-02-03,given,level,wide,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+230,0,2005-02-03,given,joint,narrow,22158 30833 22306 27255,2,6,6,3.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+230,0,2005-02-03,given,level,narrow,22158 30833 22306 27255,2,2,2,3.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+232,0,2005-02-03,given,joint,wide,22162 30066 22106 27110,2,6,2,10.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+232,0,2005-02-03,given,level,wide,22162 30066 22106 27110,2,2,2,10.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+232,0,2005-02-03,given,joint,narrow,22162 30066 22106 27110,2,6,2,10.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+232,0,2005-02-03,given,level,narrow,22162 30066 22106 27110,2,2,2,10.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+237,0,2005-02-03,given,joint,wide,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+237,0,2005-02-03,given,level,wide,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+237,0,2005-02-03,given,joint,narrow,22104 41426 22184 40340,2,6,2,2.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+237,0,2005-02-03,given,level,narrow,22104 41426 22184 40340,2,2,1,2.0,issued,5561 5560 5561 5560,5561 5561 5560 5560,1,1,wrong_split
+238,1,2005-02-03,given,joint,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+238,1,2005-02-03,given,level,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+238,1,2005-02-03,given,joint,narrow,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+238,1,2005-02-03,given,level,narrow,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+239,1,2005-02-03,given,joint,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+239,1,2005-02-03,given,level,wide,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+239,1,2005-02-03,given,joint,narrow,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+239,1,2005-02-03,given,level,narrow,,2,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+240,1,2005-02-03,given,joint,wide,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+240,1,2005-02-03,given,level,wide,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+240,1,2005-02-03,given,joint,narrow,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+240,1,2005-02-03,given,level,narrow,,2,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+276,1,2005-02-07,given,joint,wide,35922 50625 56508 65794,2,6,2,1.0,cost_tie,,5727 5727 5560 5560,1,1,refused
+276,1,2005-02-07,given,level,wide,35922 50625 56508 65794,2,2,1,1.0,issued,5560 5727 5560 5727,5727 5727 5560 5560,1,1,wrong_split
+276,1,2005-02-07,given,joint,narrow,35922 50625 56508 65794,2,6,2,1.0,cost_tie,,5727 5727 5560 5560,1,1,refused
+276,1,2005-02-07,given,level,narrow,35922 50625 56508 65794,2,2,1,1.0,issued,5560 5727 5560 5727,5727 5727 5560 5560,1,1,wrong_split
+277,0,2005-02-07,given,joint,wide,22108 38229 22120 36963,2,6,1,21.0,issued,5560 5727 5560 5727,5560 5560 5727 5727,1,1,wrong_split
+277,0,2005-02-07,given,level,wide,22108 38229 22120 36963,2,2,1,21.0,issued,5560 5727 5560 5727,5560 5560 5727 5727,1,1,wrong_split
+277,0,2005-02-07,given,joint,narrow,22108 38229 22120 36963,2,6,1,21.0,issued,5560 5727 5560 5727,5560 5560 5727 5727,1,1,wrong_split
+277,0,2005-02-07,given,level,narrow,22108 38229 22120 36963,2,2,1,21.0,issued,5560 5727 5560 5727,5560 5560 5727 5727,1,1,wrong_split
+277,1,2005-02-07,given,joint,wide,54724 63858 52578 61076,2,6,1,3.0,issued,5560 5560 5727 5727,5560 5560 5727 5727,1,1,exact
+277,1,2005-02-07,given,level,wide,54724 63858 52578 61076,2,2,2,27.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,1,2005-02-07,given,joint,narrow,54724 63858 52578 61076,2,6,1,3.0,issued,5560 5560 5727 5727,5560 5560 5727 5727,1,1,exact
+277,1,2005-02-07,given,level,narrow,54724 63858 52578 61076,2,2,2,27.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+304,1,2005-02-17,given,joint,wide,48439 54462 22113 30186,2,6,2,58.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+304,1,2005-02-17,given,level,wide,48439 54462 22113 30186,2,2,2,58.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+304,1,2005-02-17,given,joint,narrow,48439 54462 22113 30186,2,6,2,58.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+304,1,2005-02-17,given,level,narrow,48439 54462 22113 30186,2,2,2,58.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+197,1,2005-02-02,all,joint,wide,47436 54695 54815 63601,5,60,1,0.0,issued,5561 5561 5130 5130,5561 5561 5130 5130,1,1,exact
+197,1,2005-02-02,all,level,wide,47436 54695 54815 63601,5,20,1,0.0,issued,5561 5561 5130 5130,5561 5561 5130 5130,1,1,exact
+197,1,2005-02-02,all,joint,narrow,47436 54695 54815 63601,5,60,1,0.0,issued,5561 5561 5130 5130,5561 5561 5130 5130,1,1,exact
+197,1,2005-02-02,all,level,narrow,47436 54695 54815 63601,5,20,1,0.0,issued,5561 5561 5130 5130,5561 5561 5130 5130,1,1,exact
+200,1,2005-02-02,all,joint,wide,,5,0,0,,missing,,5130 5130 5561 5561,0,0,unavailable
+200,1,2005-02-02,all,level,wide,,5,0,0,,missing,,5130 5130 5561 5561,0,0,unavailable
+200,1,2005-02-02,all,joint,narrow,55859 65114 22117 52136,5,60,1,1.0,issued,5130 5130 5561 5561,5130 5130 5561 5561,1,1,exact
+200,1,2005-02-02,all,level,narrow,55859 65114 22117 52136,5,20,1,1.0,issued,5130 5130 5561 5561,5130 5130 5561 5561,1,1,exact
+209,1,2005-02-03,all,joint,wide,55949 69020 22138 32900,5,60,2,3.0,cost_tie,,5727 5727 5560 5560,1,1,refused
+209,1,2005-02-03,all,level,wide,55949 69020 22138 32900,5,20,1,14.0,issued,5727 5727 5561 5561,5727 5727 5560 5560,1,1,wrong_names
+209,1,2005-02-03,all,joint,narrow,55949 69020 22138 32900,5,60,2,3.0,cost_tie,,5727 5727 5560 5560,1,1,refused
+209,1,2005-02-03,all,level,narrow,55949 69020 22138 32900,5,20,1,14.0,issued,5727 5727 5561 5561,5727 5727 5560 5560,1,1,wrong_names
+211,1,2005-02-03,all,joint,wide,48317 55106 22106 27250,5,60,2,3.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+211,1,2005-02-03,all,level,wide,48317 55106 22106 27250,5,20,1,3.0,issued,5560 5560 5561 5561,5561 5561 5560 5560,1,1,wrong_names
+211,1,2005-02-03,all,joint,narrow,48317 55106 22106 27250,5,60,2,3.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+211,1,2005-02-03,all,level,narrow,48317 55106 22106 27250,5,20,1,3.0,issued,5560 5560 5561 5561,5561 5561 5560 5560,1,1,wrong_names
+214,0,2005-02-03,all,joint,wide,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+214,0,2005-02-03,all,level,wide,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+214,0,2005-02-03,all,joint,narrow,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+214,0,2005-02-03,all,level,narrow,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+217,1,2005-02-03,all,joint,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+217,1,2005-02-03,all,level,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+217,1,2005-02-03,all,joint,narrow,40739 58640 59348 68550,5,60,2,2.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+217,1,2005-02-03,all,level,narrow,40739 58640 59348 68550,5,20,1,2.0,issued,5561 5560 5561 5560,5560 5560 5561 5561,1,1,wrong_split
+218,1,2005-02-03,all,joint,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+218,1,2005-02-03,all,level,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+218,1,2005-02-03,all,joint,narrow,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+218,1,2005-02-03,all,level,narrow,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+219,1,2005-02-03,all,joint,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+219,1,2005-02-03,all,level,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+219,1,2005-02-03,all,joint,narrow,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+219,1,2005-02-03,all,level,narrow,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+226,0,2005-02-03,all,joint,wide,22103 31225 22119 27236,5,60,5,8.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+226,0,2005-02-03,all,level,wide,22103 31225 22119 27236,5,20,1,8.0,issued,5130 5130 5560 5560,5561 5561 5560 5560,1,1,wrong_names
+226,0,2005-02-03,all,joint,narrow,22103 31225 22119 27236,5,60,5,8.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+226,0,2005-02-03,all,level,narrow,22103 31225 22119 27236,5,20,1,8.0,issued,5130 5130 5560 5560,5561 5561 5560 5560,1,1,wrong_names
+226,2,2005-02-03,all,joint,wide,37261 42851 35531 41398,5,60,6,11.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+226,2,2005-02-03,all,level,wide,37261 42851 35531 41398,5,20,2,11.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+226,2,2005-02-03,all,joint,narrow,37261 42851 35531 41398,5,60,6,11.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+226,2,2005-02-03,all,level,narrow,37261 42851 35531 41398,5,20,2,11.0,cost_tie,,5560 5560 5561 5561,1,1,refused
+230,0,2005-02-03,all,joint,wide,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+230,0,2005-02-03,all,level,wide,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+230,0,2005-02-03,all,joint,narrow,22158 30833 22306 27255,5,60,6,3.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+230,0,2005-02-03,all,level,narrow,22158 30833 22306 27255,5,20,2,3.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+232,0,2005-02-03,all,joint,wide,22162 30066 22106 27110,5,60,2,10.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+232,0,2005-02-03,all,level,wide,22162 30066 22106 27110,5,20,2,10.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+232,0,2005-02-03,all,joint,narrow,22162 30066 22106 27110,5,60,2,10.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+232,0,2005-02-03,all,level,narrow,22162 30066 22106 27110,5,20,2,10.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+237,0,2005-02-03,all,joint,wide,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+237,0,2005-02-03,all,level,wide,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+237,0,2005-02-03,all,joint,narrow,22104 41426 22184 40340,5,60,2,2.0,cost_tie,,5561 5561 5560 5560,1,1,refused
+237,0,2005-02-03,all,level,narrow,22104 41426 22184 40340,5,20,1,2.0,issued,5561 5560 5561 5560,5561 5561 5560 5560,1,1,wrong_split
+238,1,2005-02-03,all,joint,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+238,1,2005-02-03,all,level,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+238,1,2005-02-03,all,joint,narrow,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+238,1,2005-02-03,all,level,narrow,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+239,1,2005-02-03,all,joint,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+239,1,2005-02-03,all,level,wide,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+239,1,2005-02-03,all,joint,narrow,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+239,1,2005-02-03,all,level,narrow,,5,0,0,,missing,,5560 5560 5561 5561,0,0,unavailable
+240,1,2005-02-03,all,joint,wide,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+240,1,2005-02-03,all,level,wide,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+240,1,2005-02-03,all,joint,narrow,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+240,1,2005-02-03,all,level,narrow,,5,0,0,,missing,,5561 5561 5560 5560,0,0,unavailable
+276,1,2005-02-07,all,joint,wide,35922 50625 56508 65794,5,60,2,1.0,cost_tie,,5727 5727 5560 5560,1,1,refused
+276,1,2005-02-07,all,level,wide,35922 50625 56508 65794,5,20,1,1.0,issued,5560 5727 5560 5727,5727 5727 5560 5560,1,1,wrong_split
+276,1,2005-02-07,all,joint,narrow,35922 50625 56508 65794,5,60,2,1.0,cost_tie,,5727 5727 5560 5560,1,1,refused
+276,1,2005-02-07,all,level,narrow,35922 50625 56508 65794,5,20,1,1.0,issued,5560 5727 5560 5727,5727 5727 5560 5560,1,1,wrong_split
+277,0,2005-02-07,all,joint,wide,22108 38229 22120 36963,5,60,2,2.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,0,2005-02-07,all,level,wide,22108 38229 22120 36963,5,20,2,13.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,0,2005-02-07,all,joint,narrow,22108 38229 22120 36963,5,60,2,2.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,0,2005-02-07,all,level,narrow,22108 38229 22120 36963,5,20,2,13.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,1,2005-02-07,all,joint,wide,54724 63858 52578 61076,5,60,4,2.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,1,2005-02-07,all,level,wide,54724 63858 52578 61076,5,20,2,2.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,1,2005-02-07,all,joint,narrow,54724 63858 52578 61076,5,60,4,2.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,1,2005-02-07,all,level,narrow,54724 63858 52578 61076,5,20,2,2.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+304,1,2005-02-17,all,joint,wide,48439 54462 22113 30186,5,60,1,3.0,issued,5703 5703 5561 5561,5560 5560 5561 5561,1,1,wrong_names
+304,1,2005-02-17,all,level,wide,48439 54462 22113 30186,5,20,1,3.0,issued,5703 5703 5561 5561,5560 5560 5561 5561,1,1,wrong_names
+304,1,2005-02-17,all,joint,narrow,48439 54462 22113 30186,5,60,1,3.0,issued,5703 5703 5561 5561,5560 5560 5561 5561,1,1,wrong_names
+304,1,2005-02-17,all,level,narrow,48439 54462 22113 30186,5,20,1,3.0,issued,5703 5703 5561 5561,5560 5560 5561 5561,1,1,wrong_names
+18,0,2005-01-23,grid,joint,wide,25978 42776 43278 22108,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+18,0,2005-01-23,grid,level,wide,25978 42776 43278 22108,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+18,0,2005-01-23,grid,joint,narrow,25978 42776 43129 26362,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+18,0,2005-01-23,grid,level,narrow,25978 42776 43129 26362,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+18,1,2005-01-23,grid,joint,wide,71837 64433 63936 71339,0,0,0,,gallery,,- - - -,0,0,unavailable
+18,1,2005-01-23,grid,level,wide,71837 64433 63936 71339,0,0,0,,gallery,,- - - -,0,0,unavailable
+18,1,2005-01-23,grid,joint,narrow,71837 64433 63936 71339,0,0,0,,gallery,,- - - -,0,0,unavailable
+18,1,2005-01-23,grid,level,narrow,71837 64433 63936 71339,0,0,0,,gallery,,- - - -,0,0,unavailable
+19,0,2005-01-23,grid,joint,wide,42333 41820 39399 22109,0,0,0,,gallery,,- 5560 - 5561,0,0,unavailable
+19,0,2005-01-23,grid,level,wide,42333 41820 39399 22109,0,0,0,,gallery,,- 5560 - 5561,0,0,unavailable
+19,0,2005-01-23,grid,joint,narrow,42333 41820 39399 42117,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+19,0,2005-01-23,grid,level,narrow,42333 41820 39399 42117,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+19,1,2005-01-23,grid,joint,wide,58135 80103 86575 72686,0,0,0,,gallery,,5560 5560 5560 -,0,0,unavailable
+19,1,2005-01-23,grid,level,wide,58135 80103 86575 72686,0,0,0,,gallery,,5560 5560 5560 -,0,0,unavailable
+19,1,2005-01-23,grid,joint,narrow,58135 80103 86575 72686,0,0,0,,gallery,,5560 5560 5560 -,0,0,unavailable
+19,1,2005-01-23,grid,level,narrow,58135 80103 86575 72686,0,0,0,,gallery,,5560 5560 5560 -,0,0,unavailable
+20,0,2005-01-23,grid,joint,wide,22107 38835 22632 39361,0,0,0,,gallery,,5560 - - -,0,0,unavailable
+20,0,2005-01-23,grid,level,wide,22107 38835 22632 39361,0,0,0,,gallery,,5560 - - -,0,0,unavailable
+20,0,2005-01-23,grid,joint,narrow,22107 38835 22632 39361,0,0,0,,gallery,,5560 - - -,0,0,unavailable
+20,0,2005-01-23,grid,level,narrow,22107 38835 22632 39361,0,0,0,,gallery,,5560 - - -,0,0,unavailable
+20,1,2005-01-23,grid,joint,wide,69106 61311 61834 68584,0,0,0,,gallery,,5560 - 5560 -,0,0,unavailable
+20,1,2005-01-23,grid,level,wide,69106 61311 61834 68584,0,0,0,,gallery,,5560 - 5560 -,0,0,unavailable
+20,1,2005-01-23,grid,joint,narrow,69106 61311 61834 68584,0,0,0,,gallery,,5560 - 5560 -,0,0,unavailable
+20,1,2005-01-23,grid,level,narrow,69106 61311 61834 68584,0,0,0,,gallery,,5560 - 5560 -,0,0,unavailable
+21,0,2005-01-23,grid,joint,wide,39179 22106 39707 22641,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+21,0,2005-01-23,grid,level,wide,39179 22106 39707 22641,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+21,0,2005-01-23,grid,joint,narrow,39179 22106 22290 39707,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+21,0,2005-01-23,grid,level,narrow,39179 22106 22290 39707,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+21,1,2005-01-23,grid,joint,wide,61975 69015 45406 54427,0,0,0,,gallery,,- - - -,0,0,unavailable
+21,1,2005-01-23,grid,level,wide,61975 69015 45406 54427,0,0,0,,gallery,,- - - -,0,0,unavailable
+21,1,2005-01-23,grid,joint,narrow,61975 69015 45406 54427,0,0,0,,gallery,,- - - -,0,0,unavailable
+21,1,2005-01-23,grid,level,narrow,61975 69015 45406 54427,0,0,0,,gallery,,- - - -,0,0,unavailable
+22,0,2005-01-23,grid,joint,wide,34249 34790 22115 40600,0,0,0,,gallery,,5560 - 5561 -,0,0,unavailable
+22,0,2005-01-23,grid,level,wide,34249 34790 22115 40600,0,0,0,,gallery,,5560 - 5561 -,0,0,unavailable
+22,0,2005-01-23,grid,joint,narrow,34249 34790 22115 40600,0,0,0,,gallery,,5560 - 5561 -,0,0,unavailable
+22,0,2005-01-23,grid,level,narrow,34249 34790 22115 40600,0,0,0,,gallery,,5560 - 5561 -,0,0,unavailable
+22,1,2005-01-23,grid,joint,wide,74712 81605 67147 51780,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+22,1,2005-01-23,grid,level,wide,74712 81605 67147 51780,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+22,1,2005-01-23,grid,joint,narrow,74712 81605 67147 51780,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+22,1,2005-01-23,grid,level,narrow,74712 81605 67147 51780,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+23,0,2005-01-23,grid,joint,wide,22651 39409 39947 22105,0,0,0,,gallery,,- - - 5560,0,0,unavailable
+23,0,2005-01-23,grid,level,wide,22651 39409 39947 22105,0,0,0,,gallery,,- - - 5560,0,0,unavailable
+23,0,2005-01-23,grid,joint,narrow,22651 39409 39947 22105,0,0,0,,gallery,,- - - 5560,0,0,unavailable
+23,0,2005-01-23,grid,level,narrow,22651 39409 39947 22105,0,0,0,,gallery,,- - - 5560,0,0,unavailable
+23,1,2005-01-23,grid,joint,wide,55417 72044 71507 63342,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+23,1,2005-01-23,grid,level,wide,55417 72044 71507 63342,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+23,1,2005-01-23,grid,joint,narrow,55417 72044 71507 63342,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+23,1,2005-01-23,grid,level,narrow,55417 72044 71507 63342,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+24,0,2005-01-23,grid,joint,wide,38117 39564 37558 22112,0,0,0,,gallery,,- - 5560 5561,0,0,unavailable
+24,0,2005-01-23,grid,level,wide,38117 39564 37558 22112,0,0,0,,gallery,,- - 5560 5561,0,0,unavailable
+24,0,2005-01-23,grid,joint,narrow,38117 39564 37558 22112,0,0,0,,gallery,,- - 5560 5561,0,0,unavailable
+24,0,2005-01-23,grid,level,narrow,38117 39564 37558 22112,0,0,0,,gallery,,- - 5560 5561,0,0,unavailable
+24,1,2005-01-23,grid,joint,wide,85516 78531 77990 70571,0,0,0,,gallery,,- - - -,0,0,unavailable
+24,1,2005-01-23,grid,level,wide,85516 78531 77990 70571,0,0,0,,gallery,,- - - -,0,0,unavailable
+24,1,2005-01-23,grid,joint,narrow,85516 78531 77990 70571,0,0,0,,gallery,,- - - -,0,0,unavailable
+24,1,2005-01-23,grid,level,narrow,85516 78531 77990 70571,0,0,0,,gallery,,- - - -,0,0,unavailable
+25,0,2005-01-23,grid,joint,wide,38489 22108 39045 35905,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+25,0,2005-01-23,grid,level,wide,38489 22108 39045 35905,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+25,0,2005-01-23,grid,joint,narrow,38489 22108 39045 35905,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+25,0,2005-01-23,grid,level,narrow,38489 22108 39045 35905,0,0,0,,gallery,,- 5560 - -,0,0,unavailable
+25,1,2005-01-23,grid,joint,wide,62368 69614 69075 61829,0,0,0,,gallery,,5560 5560 - -,0,0,unavailable
+25,1,2005-01-23,grid,level,wide,62368 69614 69075 61829,0,0,0,,gallery,,5560 5560 - -,0,0,unavailable
+25,1,2005-01-23,grid,joint,narrow,62368 69614 69075 61829,0,0,0,,gallery,,5560 5560 - -,0,0,unavailable
+25,1,2005-01-23,grid,level,narrow,62368 69614 69075 61829,0,0,0,,gallery,,5560 5560 - -,0,0,unavailable
+36,0,2005-01-23,grid,joint,wide,17852 22082 35202 26033,0,0,0,,gallery,,- 5727 5727 -,0,0,unavailable
+36,0,2005-01-23,grid,level,wide,17852 22082 35202 26033,0,0,0,,gallery,,- 5727 5727 -,0,0,unavailable
+36,0,2005-01-23,grid,joint,narrow,17852 22082 35202 26033,0,0,0,,gallery,,- 5727 5727 -,0,0,unavailable
+36,0,2005-01-23,grid,level,narrow,17852 22082 35202 26033,0,0,0,,gallery,,- 5727 5727 -,0,0,unavailable
+48,0,2005-01-23,grid,joint,wide,22166 23783 25092 40652,0,0,0,,gallery,,5727 - - 5727,0,0,unavailable
+48,0,2005-01-23,grid,level,wide,22166 23783 25092 40652,0,0,0,,gallery,,5727 - - 5727,0,0,unavailable
+48,0,2005-01-23,grid,joint,narrow,22166 22431 23783 25092,0,0,0,,gallery,,5727 - - -,0,0,unavailable
+48,0,2005-01-23,grid,level,narrow,22166 22431 23783 25092,0,0,0,,gallery,,5727 - - -,0,0,unavailable
+48,1,2005-01-23,grid,joint,wide,74390 75675 49913 73731,0,0,0,,gallery,,- - - 5727,0,0,unavailable
+48,1,2005-01-23,grid,level,wide,74390 75675 49913 73731,0,0,0,,gallery,,- - - 5727,0,0,unavailable
+48,1,2005-01-23,grid,joint,narrow,74390 75675 49913 73731,0,0,0,,gallery,,- - - 5727,0,0,unavailable
+48,1,2005-01-23,grid,level,narrow,74390 75675 49913 73731,0,0,0,,gallery,,- - - 5727,0,0,unavailable
+49,0,2005-01-23,grid,joint,wide,18114 22368 40006 23329,0,0,0,,gallery,,- - 5727 -,0,0,unavailable
+49,0,2005-01-23,grid,level,wide,18114 22368 40006 23329,0,0,0,,gallery,,- - 5727 -,0,0,unavailable
+49,0,2005-01-23,grid,joint,narrow,18114 22368 40006 23329,0,0,0,,gallery,,- - 5727 -,0,0,unavailable
+49,0,2005-01-23,grid,level,narrow,18114 22368 40006 23329,0,0,0,,gallery,,- - 5727 -,0,0,unavailable
+49,1,2005-01-23,grid,joint,wide,56520 71426 46786 72730,0,0,0,,gallery,,5727 - - 5727,0,0,unavailable
+49,1,2005-01-23,grid,level,wide,56520 71426 46786 72730,0,0,0,,gallery,,5727 - - 5727,0,0,unavailable
+49,1,2005-01-23,grid,joint,narrow,56520 71426 46786 72730,0,0,0,,gallery,,5727 - - 5727,0,0,unavailable
+49,1,2005-01-23,grid,level,narrow,56520 71426 46786 72730,0,0,0,,gallery,,5727 - - 5727,0,0,unavailable
+50,0,2005-01-23,grid,joint,wide,14466 36972 38301 15785,0,0,0,,gallery,,- - - -,0,0,unavailable
+50,0,2005-01-23,grid,level,wide,14466 36972 38301 15785,0,0,0,,gallery,,- - - -,0,0,unavailable
+50,0,2005-01-23,grid,joint,narrow,14466 36972 38301 15785,0,0,0,,gallery,,- - - -,0,0,unavailable
+50,0,2005-01-23,grid,level,narrow,14466 36972 38301 15785,0,0,0,,gallery,,- - - -,0,0,unavailable
+50,1,2005-01-23,grid,joint,wide,81898 59561 83226 60890,0,0,0,,gallery,,- - - -,0,0,unavailable
+50,1,2005-01-23,grid,level,wide,81898 59561 83226 60890,0,0,0,,gallery,,- - - -,0,0,unavailable
+50,1,2005-01-23,grid,joint,narrow,81898 59561 83226 60890,0,0,0,,gallery,,- - - -,0,0,unavailable
+50,1,2005-01-23,grid,level,narrow,81898 59561 83226 60890,0,0,0,,gallery,,- - - -,0,0,unavailable
+54,0,2005-01-23,grid,joint,wide,28797 22092 5531 38122,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+54,0,2005-01-23,grid,level,wide,28797 22092 5531 38122,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+54,0,2005-01-23,grid,joint,narrow,28797 22092 5531 38122,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+54,0,2005-01-23,grid,level,narrow,28797 22092 5531 38122,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+54,1,2005-01-23,grid,joint,wide,52205 76226 53472 53922,0,0,0,,gallery,,- - 5727 -,0,0,unavailable
+54,1,2005-01-23,grid,level,wide,52205 76226 53472 53922,0,0,0,,gallery,,- - 5727 -,0,0,unavailable
+54,1,2005-01-23,grid,joint,narrow,52205 76226 53472 53922,0,0,0,,gallery,,- - 5727 -,0,0,unavailable
+54,1,2005-01-23,grid,level,narrow,52205 76226 53472 53922,0,0,0,,gallery,,- - 5727 -,0,0,unavailable
+55,0,2005-01-23,grid,joint,wide,22051 40727 37337 32401,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+55,0,2005-01-23,grid,level,wide,22051 40727 37337 32401,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+55,0,2005-01-23,grid,joint,narrow,22051 40727 37337 22300,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+55,0,2005-01-23,grid,level,narrow,22051 40727 37337 22300,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+55,1,2005-01-23,grid,joint,wide,57814 72406 65099 76542,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+55,1,2005-01-23,grid,level,wide,57814 72406 65099 76542,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+55,1,2005-01-23,grid,joint,narrow,57814 72406 65099 76542,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+55,1,2005-01-23,grid,level,narrow,57814 72406 65099 76542,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+56,0,2005-01-23,grid,joint,wide,22050 39848 29602 23624,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+56,0,2005-01-23,grid,level,wide,22050 39848 29602 23624,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+56,0,2005-01-23,grid,joint,narrow,22050 39848 29602 23624,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+56,0,2005-01-23,grid,level,narrow,22050 39848 29602 23624,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+56,1,2005-01-23,grid,joint,wide,64580 57204 72498 74526,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+56,1,2005-01-23,grid,level,wide,64580 57204 72498 74526,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+56,1,2005-01-23,grid,joint,narrow,64580 57204 72498 72744,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+56,1,2005-01-23,grid,level,narrow,64580 57204 72498 72744,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+57,0,2005-01-23,grid,joint,wide,35321 41567 11581 22170,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+57,0,2005-01-23,grid,level,wide,35321 41567 11581 22170,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+57,0,2005-01-23,grid,joint,narrow,35321 41567 11581 22170,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+57,0,2005-01-23,grid,level,narrow,35321 41567 11581 22170,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+57,1,2005-01-23,grid,joint,wide,59260 48397 50847 47566,0,0,0,,gallery,,5727 - - -,0,0,unavailable
+57,1,2005-01-23,grid,level,wide,59260 48397 50847 47566,0,0,0,,gallery,,5727 - - -,0,0,unavailable
+57,1,2005-01-23,grid,joint,narrow,59260 48397 50847 47566,0,0,0,,gallery,,5727 - - -,0,0,unavailable
+57,1,2005-01-23,grid,level,narrow,59260 48397 50847 47566,0,0,0,,gallery,,5727 - - -,0,0,unavailable
+59,0,2005-01-23,grid,joint,wide,22050 39763 1151 41853,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+59,0,2005-01-23,grid,level,wide,22050 39763 1151 41853,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+59,0,2005-01-23,grid,joint,narrow,22050 39763 1151 41853,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+59,0,2005-01-23,grid,level,narrow,22050 39763 1151 41853,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+59,1,2005-01-23,grid,joint,wide,67085 70158 66212 55082,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+59,1,2005-01-23,grid,level,wide,67085 70158 66212 55082,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+59,1,2005-01-23,grid,joint,narrow,67085 70158 66212 55082,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+59,1,2005-01-23,grid,level,narrow,67085 70158 66212 55082,0,0,0,,gallery,,- 5727 - 5727,0,0,unavailable
+59,2,2005-01-23,grid,joint,wide,104258 128076 116281 125886,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+59,2,2005-01-23,grid,level,wide,104258 128076 116281 125886,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+59,2,2005-01-23,grid,joint,narrow,104258 128076 116281 125886,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+59,2,2005-01-23,grid,level,narrow,104258 128076 116281 125886,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+59,3,2005-01-23,grid,joint,wide,135269 142563 169823 175229,0,0,0,,gallery,,5727 5727 5703 5703,1,0,unavailable
+59,3,2005-01-23,grid,level,wide,135269 142563 169823 175229,0,0,0,,gallery,,5727 5727 5703 5703,1,0,unavailable
+59,3,2005-01-23,grid,joint,narrow,135269 142563 169823 175229,0,0,0,,gallery,,5727 5727 5703 5703,1,0,unavailable
+59,3,2005-01-23,grid,level,narrow,135269 142563 169823 175229,0,0,0,,gallery,,5727 5727 5703 5703,1,0,unavailable
+61,0,2005-01-23,grid,joint,wide,16153 40095 17418 22052,0,0,0,,gallery,,- - - 5727,0,0,unavailable
+61,0,2005-01-23,grid,level,wide,16153 40095 17418 22052,0,0,0,,gallery,,- - - 5727,0,0,unavailable
+61,0,2005-01-23,grid,joint,narrow,16153 40095 17418 22052,0,0,0,,gallery,,- - - 5727,0,0,unavailable
+61,0,2005-01-23,grid,level,narrow,16153 40095 17418 22052,0,0,0,,gallery,,- - - 5727,0,0,unavailable
+61,1,2005-01-23,grid,joint,wide,53552 62346 66780 68062,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+61,1,2005-01-23,grid,level,wide,53552 62346 66780 68062,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+61,1,2005-01-23,grid,joint,narrow,53552 62346 66780 68062,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+61,1,2005-01-23,grid,level,narrow,53552 62346 66780 68062,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+63,0,2005-01-23,grid,joint,wide,22050 34876 13995 12640,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+63,0,2005-01-23,grid,level,wide,22050 34876 13995 12640,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+63,0,2005-01-23,grid,joint,narrow,22050 34876 13995 12640,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+63,0,2005-01-23,grid,level,narrow,22050 34876 13995 12640,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+64,0,2005-01-23,grid,joint,wide,43210 24038 25544 22857,0,0,0,,gallery,,5727 5703 5703 5703,0,0,unavailable
+64,0,2005-01-23,grid,level,wide,43210 24038 25544 22857,0,0,0,,gallery,,5727 5703 5703 5703,0,0,unavailable
+64,0,2005-01-23,grid,joint,narrow,43210 24038 25544 22857,0,0,0,,gallery,,5727 5703 5703 5703,0,0,unavailable
+64,0,2005-01-23,grid,level,narrow,43210 24038 25544 22857,0,0,0,,gallery,,5727 5703 5703 5703,0,0,unavailable
+64,1,2005-01-23,grid,joint,wide,57178 71478 78816 85527,0,0,0,,gallery,,5727 - 5727 5727,0,0,unavailable
+64,1,2005-01-23,grid,level,wide,57178 71478 78816 85527,0,0,0,,gallery,,5727 - 5727 5727,0,0,unavailable
+64,1,2005-01-23,grid,joint,narrow,57178 71478 78816 71039,0,0,0,,gallery,,5727 - 5727 5727,0,0,unavailable
+64,1,2005-01-23,grid,level,narrow,57178 71478 78816 71039,0,0,0,,gallery,,5727 - 5727 5727,0,0,unavailable
+66,0,2005-01-23,grid,joint,wide,36203 22079 13293 12066,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+66,0,2005-01-23,grid,level,wide,36203 22079 13293 12066,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+66,0,2005-01-23,grid,joint,narrow,36203 22079 13293 12066,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+66,0,2005-01-23,grid,level,narrow,36203 22079 13293 12066,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+70,0,2005-01-23,grid,joint,wide,22106 41609 27271 33152,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+70,0,2005-01-23,grid,level,wide,22106 41609 27271 33152,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+70,0,2005-01-23,grid,joint,narrow,22106 41609 27271 33152,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+70,0,2005-01-23,grid,level,narrow,22106 41609 27271 33152,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+70,1,2005-01-23,grid,joint,wide,52695 61018 75827 68081,0,0,0,,gallery,,- 5727 5727 5727,0,0,unavailable
+70,1,2005-01-23,grid,level,wide,52695 61018 75827 68081,0,0,0,,gallery,,- 5727 5727 5727,0,0,unavailable
+70,1,2005-01-23,grid,joint,narrow,52695 61018 75827 68081,0,0,0,,gallery,,- 5727 5727 5727,0,0,unavailable
+70,1,2005-01-23,grid,level,narrow,52695 61018 75827 68081,0,0,0,,gallery,,- 5727 5727 5727,0,0,unavailable
+71,0,2005-01-23,grid,joint,wide,22050 39589 40804 101,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+71,0,2005-01-23,grid,level,wide,22050 39589 40804 101,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+71,0,2005-01-23,grid,joint,narrow,22050 39589 40804 101,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+71,0,2005-01-23,grid,level,narrow,22050 39589 40804 101,0,0,0,,gallery,,5727 5727 - -,0,0,unavailable
+71,1,2005-01-23,grid,joint,wide,66504 59372 52189 53369,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+71,1,2005-01-23,grid,level,wide,66504 59372 52189 53369,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+71,1,2005-01-23,grid,joint,narrow,66504 59372 52189 53369,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+71,1,2005-01-23,grid,level,narrow,66504 59372 52189 53369,0,0,0,,gallery,,5727 5727 5727 -,0,0,unavailable
+72,0,2005-01-23,grid,joint,wide,33809 11427 12745 35135,0,0,0,,gallery,,- - - -,0,0,unavailable
+72,0,2005-01-23,grid,level,wide,33809 11427 12745 35135,0,0,0,,gallery,,- - - -,0,0,unavailable
+72,0,2005-01-23,grid,joint,narrow,33809 11427 12745 35135,0,0,0,,gallery,,- - - -,0,0,unavailable
+72,0,2005-01-23,grid,level,narrow,33809 11427 12745 35135,0,0,0,,gallery,,- - - -,0,0,unavailable
+72,1,2005-01-23,grid,joint,wide,79427 56473 80752 57810,0,0,0,,gallery,,- - - -,0,0,unavailable
+72,1,2005-01-23,grid,level,wide,79427 56473 80752 57810,0,0,0,,gallery,,- - - -,0,0,unavailable
+72,1,2005-01-23,grid,joint,narrow,79427 56473 80752 57810,0,0,0,,gallery,,- - - -,0,0,unavailable
+72,1,2005-01-23,grid,level,narrow,79427 56473 80752 57810,0,0,0,,gallery,,- - - -,0,0,unavailable
+73,0,2005-01-23,grid,joint,wide,10588 11921 33240 34554,0,0,0,,gallery,,- - - -,0,0,unavailable
+73,0,2005-01-23,grid,level,wide,10588 11921 33240 34554,0,0,0,,gallery,,- - - -,0,0,unavailable
+73,0,2005-01-23,grid,joint,narrow,10588 11921 33240 34554,0,0,0,,gallery,,- - - -,0,0,unavailable
+73,0,2005-01-23,grid,level,narrow,10588 11921 33240 34554,0,0,0,,gallery,,- - - -,0,0,unavailable
+73,1,2005-01-23,grid,joint,wide,56870 55559 78257 79712,0,0,0,,gallery,,- - - -,0,0,unavailable
+73,1,2005-01-23,grid,level,wide,56870 55559 78257 79712,0,0,0,,gallery,,- - - -,0,0,unavailable
+73,1,2005-01-23,grid,joint,narrow,56870 55559 78257 79712,0,0,0,,gallery,,- - - -,0,0,unavailable
+73,1,2005-01-23,grid,level,narrow,56870 55559 78257 79712,0,0,0,,gallery,,- - - -,0,0,unavailable
+77,0,2005-01-23,grid,joint,wide,26078 27906 24773 23759,0,0,0,,gallery,,- 5703 5703 5703,0,0,unavailable
+77,0,2005-01-23,grid,level,wide,26078 27906 24773 23759,0,0,0,,gallery,,- 5703 5703 5703,0,0,unavailable
+77,0,2005-01-23,grid,joint,narrow,26078 27906 24773 23759,0,0,0,,gallery,,- 5703 5703 5703,0,0,unavailable
+77,0,2005-01-23,grid,level,narrow,26078 27906 24773 23759,0,0,0,,gallery,,- 5703 5703 5703,0,0,unavailable
+83,0,2005-01-23,grid,joint,wide,5284 6473 39564 25169,0,0,0,,gallery,,- - - 5703,0,0,unavailable
+83,0,2005-01-23,grid,level,wide,5284 6473 39564 25169,0,0,0,,gallery,,- - - 5703,0,0,unavailable
+83,0,2005-01-23,grid,joint,narrow,5284 6473 39564 25169,0,0,0,,gallery,,- - - 5703,0,0,unavailable
+83,0,2005-01-23,grid,level,narrow,5284 6473 39564 25169,0,0,0,,gallery,,- - - 5703,0,0,unavailable
+85,0,2005-01-23,grid,joint,wide,27686 29253 31391 22801,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+85,0,2005-01-23,grid,level,wide,27686 29253 31391 22801,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+85,0,2005-01-23,grid,joint,narrow,27686 29253 31391 22801,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+85,0,2005-01-23,grid,level,narrow,27686 29253 31391 22801,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+92,0,2005-01-23,grid,joint,wide,29968 27257 25587 24249,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+92,0,2005-01-23,grid,level,wide,29968 27257 25587 24249,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+92,0,2005-01-23,grid,joint,narrow,29968 27257 25587 24249,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+92,0,2005-01-23,grid,level,narrow,29968 27257 25587 24249,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+93,0,2005-01-23,grid,joint,wide,13951 18347 24378 17682,0,0,0,,gallery,,- - - -,0,0,unavailable
+93,0,2005-01-23,grid,level,wide,13951 18347 24378 17682,0,0,0,,gallery,,- - - -,0,0,unavailable
+93,0,2005-01-23,grid,joint,narrow,13951 18347 24378 17682,0,0,0,,gallery,,- - - -,0,0,unavailable
+93,0,2005-01-23,grid,level,narrow,13951 18347 24378 17682,0,0,0,,gallery,,- - - -,0,0,unavailable
+94,0,2005-01-23,grid,joint,wide,22054 35179 31574 39373,0,0,0,,gallery,,5561 - - -,0,0,unavailable
+94,0,2005-01-23,grid,level,wide,22054 35179 31574 39373,0,0,0,,gallery,,5561 - - -,0,0,unavailable
+94,0,2005-01-23,grid,joint,narrow,22054 35179 31574 39373,0,0,0,,gallery,,5561 - - -,0,0,unavailable
+94,0,2005-01-23,grid,level,narrow,22054 35179 31574 39373,0,0,0,,gallery,,5561 - - -,0,0,unavailable
+95,0,2005-01-23,grid,joint,wide,27934 26274 32201 29852,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+95,0,2005-01-23,grid,level,wide,27934 26274 32201 29852,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+95,0,2005-01-23,grid,joint,narrow,27934 26274 32201 29852,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+95,0,2005-01-23,grid,level,narrow,27934 26274 32201 29852,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+97,0,2005-01-23,grid,joint,wide,6708 20176 31411 27615,0,0,0,,gallery,,- - - -,0,0,unavailable
+97,0,2005-01-23,grid,level,wide,6708 20176 31411 27615,0,0,0,,gallery,,- - - -,0,0,unavailable
+97,0,2005-01-23,grid,joint,narrow,6708 20176 31411 27615,0,0,0,,gallery,,- - - -,0,0,unavailable
+97,0,2005-01-23,grid,level,narrow,6708 20176 31411 27615,0,0,0,,gallery,,- - - -,0,0,unavailable
+97,1,2005-01-23,grid,joint,wide,56703 82346 81373 57676,0,0,0,,gallery,,- - - -,0,0,unavailable
+97,1,2005-01-23,grid,level,wide,56703 82346 81373 57676,0,0,0,,gallery,,- - - -,0,0,unavailable
+97,1,2005-01-23,grid,joint,narrow,56703 82346 81373 57676,0,0,0,,gallery,,- - - -,0,0,unavailable
+97,1,2005-01-23,grid,level,narrow,56703 82346 81373 57676,0,0,0,,gallery,,- - - -,0,0,unavailable
+97,2,2005-01-23,grid,joint,wide,106775 107744 96153 94550,0,0,0,,gallery,,- - 5703 5703,0,0,unavailable
+97,2,2005-01-23,grid,level,wide,106775 107744 96153 94550,0,0,0,,gallery,,- - 5703 5703,0,0,unavailable
+97,2,2005-01-23,grid,joint,narrow,106775 107744 96153 94550,0,0,0,,gallery,,- - 5703 5703,0,0,unavailable
+97,2,2005-01-23,grid,level,narrow,106775 107744 96153 94550,0,0,0,,gallery,,- - 5703 5703,0,0,unavailable
+98,0,2005-01-23,grid,joint,wide,27474 26004 23810 24796,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+98,0,2005-01-23,grid,level,wide,27474 26004 23810 24796,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+98,0,2005-01-23,grid,joint,narrow,27474 26004 23810 27837,0,0,0,,gallery,,5703 5703 5703 -,0,0,unavailable
+98,0,2005-01-23,grid,level,narrow,27474 26004 23810 27837,0,0,0,,gallery,,5703 5703 5703 -,0,0,unavailable
+98,1,2005-01-23,grid,joint,wide,57691 61241 53456 51978,0,0,0,,gallery,,- - - -,0,0,unavailable
+98,1,2005-01-23,grid,level,wide,57691 61241 53456 51978,0,0,0,,gallery,,- - - -,0,0,unavailable
+98,1,2005-01-23,grid,joint,narrow,57691 61241 53456 51978,0,0,0,,gallery,,- - - -,0,0,unavailable
+98,1,2005-01-23,grid,level,narrow,57691 61241 53456 51978,0,0,0,,gallery,,- - - -,0,0,unavailable
+98,2,2005-01-23,grid,joint,wide,121685 119939 118535 117294,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+98,2,2005-01-23,grid,level,wide,121685 119939 118535 117294,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+98,2,2005-01-23,grid,joint,narrow,121685 119939 118535 117294,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+98,2,2005-01-23,grid,level,narrow,121685 119939 118535 117294,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+99,0,2005-01-23,grid,joint,wide,27136 37930 27835 23028,0,0,0,,gallery,,- - - -,0,0,unavailable
+99,0,2005-01-23,grid,level,wide,27136 37930 27835 23028,0,0,0,,gallery,,- - - -,0,0,unavailable
+99,0,2005-01-23,grid,joint,narrow,27136 37930 27835 23028,0,0,0,,gallery,,- - - -,0,0,unavailable
+99,0,2005-01-23,grid,level,narrow,27136 37930 27835 23028,0,0,0,,gallery,,- - - -,0,0,unavailable
+100,0,2005-01-23,grid,joint,wide,25403 29456 36470 33155,0,0,0,,gallery,,- - - -,0,0,unavailable
+100,0,2005-01-23,grid,level,wide,25403 29456 36470 33155,0,0,0,,gallery,,- - - -,0,0,unavailable
+100,0,2005-01-23,grid,joint,narrow,25403 29456 24991 36470,0,0,0,,gallery,,- - - -,0,0,unavailable
+100,0,2005-01-23,grid,level,narrow,25403 29456 24991 36470,0,0,0,,gallery,,- - - -,0,0,unavailable
+101,0,2005-01-23,grid,joint,wide,25488 27271 43680 30818,0,0,0,,gallery,,5703 5703 5560 5703,0,0,unavailable
+101,0,2005-01-23,grid,level,wide,25488 27271 43680 30818,0,0,0,,gallery,,5703 5703 5560 5703,0,0,unavailable
+101,0,2005-01-23,grid,joint,narrow,25488 27271 43680 30818,0,0,0,,gallery,,5703 5703 5560 5703,0,0,unavailable
+101,0,2005-01-23,grid,level,narrow,25488 27271 43680 30818,0,0,0,,gallery,,5703 5703 5560 5703,0,0,unavailable
+101,1,2005-01-23,grid,joint,wide,82721 78473 79590 80900,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+101,1,2005-01-23,grid,level,wide,82721 78473 79590 80900,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+101,1,2005-01-23,grid,joint,narrow,82721 78473 79590 80900,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+101,1,2005-01-23,grid,level,narrow,82721 78473 79590 80900,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+103,0,2005-01-23,grid,joint,wide,37091 26229 21977 30618,0,0,0,,gallery,,- - - -,0,0,unavailable
+103,0,2005-01-23,grid,level,wide,37091 26229 21977 30618,0,0,0,,gallery,,- - - -,0,0,unavailable
+103,0,2005-01-23,grid,joint,narrow,37091 26229 21977 30618,0,0,0,,gallery,,- - - -,0,0,unavailable
+103,0,2005-01-23,grid,level,narrow,37091 26229 21977 30618,0,0,0,,gallery,,- - - -,0,0,unavailable
+103,1,2005-01-23,grid,joint,wide,72874 72159 66361 67227,0,0,0,,gallery,,- - - -,0,0,unavailable
+103,1,2005-01-23,grid,level,wide,72874 72159 66361 67227,0,0,0,,gallery,,- - - -,0,0,unavailable
+103,1,2005-01-23,grid,joint,narrow,72874 72159 66361 67227,0,0,0,,gallery,,- - - -,0,0,unavailable
+103,1,2005-01-23,grid,level,narrow,72874 72159 66361 67227,0,0,0,,gallery,,- - - -,0,0,unavailable
+104,0,2005-01-23,grid,joint,wide,42449 32017 22054 22835,0,0,0,,gallery,,- - - -,0,0,unavailable
+104,0,2005-01-23,grid,level,wide,42449 32017 22054 22835,0,0,0,,gallery,,- - - -,0,0,unavailable
+104,0,2005-01-23,grid,joint,narrow,42449 32017 22054 22835,0,0,0,,gallery,,- - - -,0,0,unavailable
+104,0,2005-01-23,grid,level,narrow,42449 32017 22054 22835,0,0,0,,gallery,,- - - -,0,0,unavailable
+105,0,2005-01-23,grid,joint,wide,41841 22855 39123 22049,0,0,0,,gallery,,- - - 5561,0,0,unavailable
+105,0,2005-01-23,grid,level,wide,41841 22855 39123 22049,0,0,0,,gallery,,- - - 5561,0,0,unavailable
+105,0,2005-01-23,grid,joint,narrow,41841 22855 39123 22049,0,0,0,,gallery,,- - - 5561,0,0,unavailable
+105,0,2005-01-23,grid,level,narrow,41841 22855 39123 22049,0,0,0,,gallery,,- - - 5561,0,0,unavailable
+106,0,2005-01-23,grid,joint,wide,11430 21443 30332 36520,0,0,0,,gallery,,- - - -,0,0,unavailable
+106,0,2005-01-23,grid,level,wide,11430 21443 30332 36520,0,0,0,,gallery,,- - - -,0,0,unavailable
+106,0,2005-01-23,grid,joint,narrow,11430 21443 30332 36520,0,0,0,,gallery,,- - - -,0,0,unavailable
+106,0,2005-01-23,grid,level,narrow,11430 21443 30332 36520,0,0,0,,gallery,,- - - -,0,0,unavailable
+107,0,2005-01-23,grid,joint,wide,22557 26541 21997 35837,0,0,0,,gallery,,- - - -,0,0,unavailable
+107,0,2005-01-23,grid,level,wide,22557 26541 21997 35837,0,0,0,,gallery,,- - - -,0,0,unavailable
+107,0,2005-01-23,grid,joint,narrow,22557 26541 21997 35837,0,0,0,,gallery,,- - - -,0,0,unavailable
+107,0,2005-01-23,grid,level,narrow,22557 26541 21997 35837,0,0,0,,gallery,,- - - -,0,0,unavailable
+109,0,2005-01-23,grid,joint,wide,26464 30762 28461 24695,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+109,0,2005-01-23,grid,level,wide,26464 30762 28461 24695,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+109,0,2005-01-23,grid,joint,narrow,26464 30762 28461 24695,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+109,0,2005-01-23,grid,level,narrow,26464 30762 28461 24695,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+110,0,2005-01-23,grid,joint,wide,36837 34049 30854 26519,0,0,0,,gallery,,5560 - - -,0,0,unavailable
+110,0,2005-01-23,grid,level,wide,36837 34049 30854 26519,0,0,0,,gallery,,5560 - - -,0,0,unavailable
+110,0,2005-01-23,grid,joint,narrow,36837 34049 30854 26519,0,0,0,,gallery,,5560 - - -,0,0,unavailable
+110,0,2005-01-23,grid,level,narrow,36837 34049 30854 26519,0,0,0,,gallery,,5560 - - -,0,0,unavailable
+115,0,2005-01-23,grid,joint,wide,38876 38318 22200 31008,0,0,0,,gallery,,- 5561 - -,0,0,unavailable
+115,0,2005-01-23,grid,level,wide,38876 38318 22200 31008,0,0,0,,gallery,,- 5561 - -,0,0,unavailable
+115,0,2005-01-23,grid,joint,narrow,38876 38318 22200 31008,0,0,0,,gallery,,- 5561 - -,0,0,unavailable
+115,0,2005-01-23,grid,level,narrow,38876 38318 22200 31008,0,0,0,,gallery,,- 5561 - -,0,0,unavailable
+116,0,2005-01-23,grid,joint,wide,36691 34025 31939 30273,0,0,0,,gallery,,- - - 5560,0,0,unavailable
+116,0,2005-01-23,grid,level,wide,36691 34025 31939 30273,0,0,0,,gallery,,- - - 5560,0,0,unavailable
+116,0,2005-01-23,grid,joint,narrow,36691 34025 31939 30273,0,0,0,,gallery,,- - - 5560,0,0,unavailable
+116,0,2005-01-23,grid,level,narrow,36691 34025 31939 30273,0,0,0,,gallery,,- - - 5560,0,0,unavailable
+123,0,2005-01-23,grid,joint,wide,29307 26918 25201 23946,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+123,0,2005-01-23,grid,level,wide,29307 26918 25201 23946,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+123,0,2005-01-23,grid,joint,narrow,29307 26918 25201 23946,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+123,0,2005-01-23,grid,level,narrow,29307 26918 25201 23946,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+125,0,2005-01-23,grid,joint,wide,31103 28316 26399 24947,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+125,0,2005-01-23,grid,level,wide,31103 28316 26399 24947,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+125,0,2005-01-23,grid,joint,narrow,31103 28316 26399 24947,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+125,0,2005-01-23,grid,level,narrow,31103 28316 26399 24947,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+132,0,2005-01-23,grid,joint,wide,29545 32367 25916 27592,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+132,0,2005-01-23,grid,level,wide,29545 32367 25916 27592,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+132,0,2005-01-23,grid,joint,narrow,29545 32367 25916 27592,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+132,0,2005-01-23,grid,level,narrow,29545 32367 25916 27592,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+134,0,2005-01-23,grid,joint,wide,25515 27561 23687 29808,0,0,0,,gallery,,- - - -,0,0,unavailable
+134,0,2005-01-23,grid,level,wide,25515 27561 23687 29808,0,0,0,,gallery,,- - - -,0,0,unavailable
+134,0,2005-01-23,grid,joint,narrow,25515 27561 23687 29808,0,0,0,,gallery,,- - - -,0,0,unavailable
+134,0,2005-01-23,grid,level,narrow,25515 27561 23687 29808,0,0,0,,gallery,,- - - -,0,0,unavailable
+135,0,2005-01-23,grid,joint,wide,35174 32237 29872 27637,0,0,0,,gallery,,5560 5560 5560 5560,0,0,unavailable
+135,0,2005-01-23,grid,level,wide,35174 32237 29872 27637,0,0,0,,gallery,,5560 5560 5560 5560,0,0,unavailable
+135,0,2005-01-23,grid,joint,narrow,35174 32237 29872 27637,0,0,0,,gallery,,5560 5560 5560 5560,0,0,unavailable
+135,0,2005-01-23,grid,level,narrow,35174 32237 29872 27637,0,0,0,,gallery,,5560 5560 5560 5560,0,0,unavailable
+138,0,2005-01-23,grid,joint,wide,23779 26909 25687 24694,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+138,0,2005-01-23,grid,level,wide,23779 26909 25687 24694,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+138,0,2005-01-23,grid,joint,narrow,23779 26909 25687 24694,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+138,0,2005-01-23,grid,level,narrow,23779 26909 25687 24694,0,0,0,,gallery,,5703 5703 5703 5703,0,0,unavailable
+139,0,2005-01-23,grid,joint,wide,26542 24720 23333 22230,0,0,0,,gallery,,- - - 5561,0,0,unavailable
+139,0,2005-01-23,grid,level,wide,26542 24720 23333 22230,0,0,0,,gallery,,- - - 5561,0,0,unavailable
+139,0,2005-01-23,grid,joint,narrow,26542 24720 23333 22230,0,0,0,,gallery,,- - - 5561,0,0,unavailable
+139,0,2005-01-23,grid,level,narrow,26542 24720 23333 22230,0,0,0,,gallery,,- - - 5561,0,0,unavailable
+140,0,2005-01-23,grid,joint,wide,29569 23528 27370 25272,0,0,0,,gallery,,- - - -,0,0,unavailable
+140,0,2005-01-23,grid,level,wide,29569 23528 27370 25272,0,0,0,,gallery,,- - - -,0,0,unavailable
+140,0,2005-01-23,grid,joint,narrow,29569 23528 27370 25272,0,0,0,,gallery,,- - - -,0,0,unavailable
+140,0,2005-01-23,grid,level,narrow,29569 23528 27370 25272,0,0,0,,gallery,,- - - -,0,0,unavailable
+142,0,2005-01-23,grid,joint,wide,30998 29039 23548 34962,0,0,0,,gallery,,5560 5560 5560 -,0,0,unavailable
+142,0,2005-01-23,grid,level,wide,30998 29039 23548 34962,0,0,0,,gallery,,5560 5560 5560 -,0,0,unavailable
+142,0,2005-01-23,grid,joint,narrow,30998 29039 23548 34962,0,0,0,,gallery,,5560 5560 5560 -,0,0,unavailable
+142,0,2005-01-23,grid,level,narrow,30998 29039 23548 34962,0,0,0,,gallery,,5560 5560 5560 -,0,0,unavailable
+143,0,2005-01-23,grid,joint,wide,30329 28491 26968 23590,0,0,0,,gallery,,5560 - 5560 5560,0,0,unavailable
+143,0,2005-01-23,grid,level,wide,30329 28491 26968 23590,0,0,0,,gallery,,5560 - 5560 5560,0,0,unavailable
+143,0,2005-01-23,grid,joint,narrow,30329 28491 26968 23590,0,0,0,,gallery,,5560 - 5560 5560,0,0,unavailable
+143,0,2005-01-23,grid,level,narrow,30329 28491 26968 23590,0,0,0,,gallery,,5560 - 5560 5560,0,0,unavailable
+153,0,2005-01-26,grid,joint,wide,22110 33602 43367 4005,4,36,1,23.0,issued,5727 5561 5727 5561,5727 5727 5727 -,0,0,unsupported
+153,0,2005-01-26,grid,level,wide,22110 33602 43367 4005,4,12,2,26.0,cost_tie,,5727 5727 5727 -,0,0,refused
+153,0,2005-01-26,grid,joint,narrow,22110 33602 43367 4005,4,36,1,23.0,issued,5727 5561 5727 5561,5727 5727 5727 -,0,0,unsupported
+153,0,2005-01-26,grid,level,narrow,22110 33602 43367 4005,4,12,2,26.0,cost_tie,,5727 5727 5727 -,0,0,refused
+154,0,2005-01-26,grid,joint,wide,22112 32407 41961 43525,4,36,1,5.5,issued,5727 5727 5703 5703,5727 5727 5727 -,0,0,unsupported
+154,0,2005-01-26,grid,level,wide,22112 32407 41961 43525,4,12,1,5.5,issued,5727 5727 5703 5703,5727 5727 5727 -,0,0,unsupported
+154,0,2005-01-26,grid,joint,narrow,22112 32407 41961 43525,4,36,1,5.5,issued,5727 5727 5703 5703,5727 5727 5727 -,0,0,unsupported
+154,0,2005-01-26,grid,level,narrow,22112 32407 41961 43525,4,12,1,5.5,issued,5727 5727 5703 5703,5727 5727 5727 -,0,0,unsupported
+155,0,2005-01-26,grid,joint,wide,22109 8850 42234 27652,4,36,1,10.5,issued,5727 5727 5703 5703,5727 - 5727 -,0,0,unsupported
+155,0,2005-01-26,grid,level,wide,22109 8850 42234 27652,4,12,1,11.5,issued,5727 5703 5727 5703,5727 - 5727 -,0,0,unsupported
+155,0,2005-01-26,grid,joint,narrow,22109 8850 42234 27652,4,36,1,10.5,issued,5727 5727 5703 5703,5727 - 5727 -,0,0,unsupported
+155,0,2005-01-26,grid,level,narrow,22109 8850 42234 27652,4,12,1,11.5,issued,5727 5703 5727 5703,5727 - 5727 -,0,0,unsupported
+156,0,2005-01-26,grid,joint,wide,42036 22051 32033 17316,4,36,2,22.0,cost_tie,,5727 5727 5727 -,0,0,refused
+156,0,2005-01-26,grid,level,wide,42036 22051 32033 17316,4,12,1,23.0,issued,5727 5561 5727 5561,5727 5727 5727 -,0,0,unsupported
+156,0,2005-01-26,grid,joint,narrow,42036 22051 32033 42282,4,36,2,23.0,cost_tie,,5727 5727 5727 -,0,0,refused
+156,0,2005-01-26,grid,level,narrow,42036 22051 32033 42282,4,12,1,23.0,issued,5727 5561 5727 5561,5727 5727 5727 -,0,0,unsupported
+157,0,2005-01-26,grid,joint,wide,22053 34597 43674 30052,4,36,1,12.5,issued,5727 5703 5703 5727,5727 5727 - -,0,0,unsupported
+157,0,2005-01-26,grid,level,wide,22053 34597 43674 30052,4,12,1,12.5,issued,5727 5703 5703 5727,5727 5727 - -,0,0,unsupported
+157,0,2005-01-26,grid,joint,narrow,22053 34597 43674 30052,4,36,1,12.5,issued,5727 5703 5703 5727,5727 5727 - -,0,0,unsupported
+157,0,2005-01-26,grid,level,narrow,22053 34597 43674 30052,4,12,1,12.5,issued,5727 5703 5703 5727,5727 5727 - -,0,0,unsupported
+158,0,2005-01-26,grid,joint,wide,22056 42982 32049 36538,4,36,1,23.0,issued,5727 5727 5561 5561,5727 5727 5727 -,0,0,unsupported
+158,0,2005-01-26,grid,level,wide,22056 42982 32049 36538,4,12,1,23.0,issued,5727 5727 5561 5561,5727 5727 5727 -,0,0,unsupported
+158,0,2005-01-26,grid,joint,narrow,22056 42982 32049 36538,4,36,1,23.0,issued,5727 5727 5561 5561,5727 5727 5727 -,0,0,unsupported
+158,0,2005-01-26,grid,level,narrow,22056 42982 32049 36538,4,12,1,23.0,issued,5727 5727 5561 5561,5727 5727 5727 -,0,0,unsupported
+160,0,2005-01-26,grid,joint,wide,42204 22050 32301 18609,4,36,1,22.0,issued,5727 5561 5727 5561,5727 5727 5727 -,0,0,unsupported
+160,0,2005-01-26,grid,level,wide,42204 22050 32301 18609,4,12,1,23.0,issued,5727 5727 5561 5561,5727 5727 5727 -,0,0,unsupported
+160,0,2005-01-26,grid,joint,narrow,42204 22050 32301 22235,4,36,1,25.0,issued,5727 5561 5727 5561,5727 5727 5727 -,0,0,unsupported
+160,0,2005-01-26,grid,level,narrow,42204 22050 32301 22235,4,12,2,26.0,cost_tie,,5727 5727 5727 -,0,0,refused
+161,0,2005-01-26,grid,joint,wide,26161 23223 28348 24581,4,36,1,9.5,issued,5727 5727 5703 5703,5703 5703 5703 5703,0,0,unsupported
+161,0,2005-01-26,grid,level,wide,26161 23223 28348 24581,4,12,1,10.5,issued,5727 5703 5727 5703,5703 5703 5703 5703,0,0,unsupported
+161,0,2005-01-26,grid,joint,narrow,26161 23223 28348 24581,4,36,1,9.5,issued,5727 5727 5703 5703,5703 5703 5703 5703,0,0,unsupported
+161,0,2005-01-26,grid,level,narrow,26161 23223 28348 24581,4,12,1,10.5,issued,5727 5703 5727 5703,5703 5703 5703 5703,0,0,unsupported
+162,0,2005-01-26,grid,joint,wide,43415 22056 32180 28184,4,36,6,26.0,cost_tie,,5727 5727 5727 -,0,0,refused
+162,0,2005-01-26,grid,level,wide,43415 22056 32180 28184,4,12,2,26.0,cost_tie,,5727 5727 5727 -,0,0,refused
+162,0,2005-01-26,grid,joint,narrow,43415 22056 32180 43662,4,36,6,26.0,cost_tie,,5727 5727 5727 -,0,0,refused
+162,0,2005-01-26,grid,level,narrow,43415 22056 32180 43662,4,12,2,26.0,cost_tie,,5727 5727 5727 -,0,0,refused
+165,0,2005-02-01,grid,joint,wide,26390 37180 33624 22110,4,36,2,14.0,cost_tie,,- - 5560 5560,0,0,refused
+165,0,2005-02-01,grid,level,wide,26390 37180 33624 22110,4,12,2,14.0,cost_tie,,- - 5560 5560,0,0,refused
+165,0,2005-02-01,grid,joint,narrow,26390 37180 33624 22110,4,36,2,14.0,cost_tie,,- - 5560 5560,0,0,refused
+165,0,2005-02-01,grid,level,narrow,26390 37180 33624 22110,4,12,2,14.0,cost_tie,,- - 5560 5560,0,0,refused
+166,0,2005-02-01,grid,joint,wide,22171 38822 27005 33019,4,36,6,4.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+166,0,2005-02-01,grid,level,wide,22171 38822 27005 33019,4,12,2,4.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+166,0,2005-02-01,grid,joint,narrow,22171 38822 27005 33019,4,36,6,4.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+166,0,2005-02-01,grid,level,narrow,22171 38822 27005 33019,4,12,2,4.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+169,0,2005-02-01,grid,joint,wide,22256 27242 33424 39888,4,36,5,1.0,cost_tie,,5560 - - -,0,0,refused
+169,0,2005-02-01,grid,level,wide,22256 27242 33424 39888,4,12,2,1.0,cost_tie,,5560 - - -,0,0,refused
+169,0,2005-02-01,grid,joint,narrow,22256 27242 33424 39888,4,36,5,1.0,cost_tie,,5560 - - -,0,0,refused
+169,0,2005-02-01,grid,level,narrow,22256 27242 33424 39888,4,12,2,1.0,cost_tie,,5560 - - -,0,0,refused
+169,1,2005-02-01,grid,joint,wide,67965 79872 45898 74461,4,36,2,8.0,cost_tie,,5130 5130 - -,0,0,refused
+169,1,2005-02-01,grid,level,wide,67965 79872 45898 74461,4,12,2,12.0,cost_tie,,5130 5130 - -,0,0,refused
+169,1,2005-02-01,grid,joint,narrow,67965 79872 45898 46122,4,36,2,4.0,cost_tie,,5130 5130 - -,0,0,refused
+169,1,2005-02-01,grid,level,narrow,67965 79872 45898 46122,4,12,2,11.0,cost_tie,,5130 5130 - -,0,0,refused
+170,0,2005-02-01,grid,joint,wide,22106 37251 22651 26047,4,36,2,3.0,cost_tie,,- - - -,0,0,refused
+170,0,2005-02-01,grid,level,wide,22106 37251 22651 26047,4,12,2,3.0,cost_tie,,- - - -,0,0,refused
+170,0,2005-02-01,grid,joint,narrow,22106 37251 22338 37473,4,36,6,3.0,cost_tie,,- - 5560 5560,0,0,refused
+170,0,2005-02-01,grid,level,narrow,22106 37251 22338 37473,4,12,2,3.0,cost_tie,,- - 5560 5560,0,0,refused
+170,1,2005-02-01,grid,joint,wide,51995 66876 59195 68696,4,36,1,5.0,issued,5560 5560 5703 5703,- - - -,0,0,unsupported
+170,1,2005-02-01,grid,level,wide,51995 66876 59195 68696,4,12,1,30.0,issued,5703 5727 5703 5727,- - - -,0,0,unsupported
+170,1,2005-02-01,grid,joint,narrow,51995 66876 59195 67086,4,36,1,2.0,issued,5703 5560 5703 5560,- - - 5560,0,0,unsupported
+170,1,2005-02-01,grid,level,narrow,51995 66876 59195 67086,4,12,1,2.0,issued,5703 5560 5703 5560,- - - 5560,0,0,unsupported
+171,0,2005-02-01,grid,joint,wide,22123 40075 22566 38458,4,36,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+171,0,2005-02-01,grid,level,wide,22123 40075 22566 38458,4,12,1,3.0,issued,5561 5561 5560 5560,5560 5560 - -,0,0,unsupported
+171,0,2005-02-01,grid,joint,narrow,22123 40075 22334 40286,4,36,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+171,0,2005-02-01,grid,level,narrow,22123 40075 22334 40286,4,12,1,3.0,issued,5561 5561 5560 5560,5560 5560 - -,0,0,unsupported
+171,1,2005-02-01,grid,joint,wide,56657 64034 71305 77351,4,36,6,4.0,cost_tie,,5560 5560 5560 -,0,0,refused
+171,1,2005-02-01,grid,level,wide,56657 64034 71305 77351,4,12,2,4.0,cost_tie,,5560 5560 5560 -,0,0,refused
+171,1,2005-02-01,grid,joint,narrow,56657 64034 71305 64258,4,36,6,3.0,cost_tie,,5560 5560 5560 -,0,0,refused
+171,1,2005-02-01,grid,level,narrow,56657 64034 71305 64258,4,12,2,3.0,cost_tie,,5560 5560 5560 -,0,0,refused
+172,0,2005-02-01,grid,joint,wide,22179 38448 13751 23478,4,36,4,17.0,cost_tie,,5130 5130 - -,0,0,refused
+172,0,2005-02-01,grid,level,wide,22179 38448 13751 23478,4,12,1,65.0,issued,5561 5561 5560 5560,5130 5130 - -,0,0,unsupported
+172,0,2005-02-01,grid,joint,narrow,22179 38448 22462 38727,4,36,2,14.0,cost_tie,,5130 5130 - -,0,0,refused
+172,0,2005-02-01,grid,level,narrow,22179 38448 22462 38727,4,12,2,14.0,cost_tie,,5130 5130 - -,0,0,refused
+172,1,2005-02-01,grid,joint,wide,44749 61331 68663 77840,4,36,2,5.0,cost_tie,,5560 - 5130 -,0,0,refused
+172,1,2005-02-01,grid,level,wide,44749 61331 68663 77840,4,12,2,5.0,cost_tie,,5560 - 5130 -,0,0,refused
+172,1,2005-02-01,grid,joint,narrow,44749 61331 68663 77840,4,36,2,5.0,cost_tie,,5560 - 5130 -,0,0,refused
+172,1,2005-02-01,grid,level,narrow,44749 61331 68663 77840,4,12,2,5.0,cost_tie,,5560 - 5130 -,0,0,refused
+173,0,2005-02-01,grid,joint,wide,22191 40533 22641 40980,4,36,6,3.0,cost_tie,,5560 5560 - -,0,0,refused
+173,0,2005-02-01,grid,level,wide,22191 40533 22641 40980,4,12,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+173,0,2005-02-01,grid,joint,narrow,22191 40533 22491 40834,4,36,6,3.0,cost_tie,,5560 5560 - -,0,0,refused
+173,0,2005-02-01,grid,level,narrow,22191 40533 22491 40834,4,12,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+173,1,2005-02-01,grid,joint,wide,46162 57221 64727 73443,4,36,1,1.0,issued,5560 5560 5703 5703,5130 - - -,0,0,unsupported
+173,1,2005-02-01,grid,level,wide,46162 57221 64727 73443,4,12,1,10.0,issued,5561 5703 5703 5561,5130 - - -,0,0,unsupported
+173,1,2005-02-01,grid,joint,narrow,46162 57221 64727 73443,4,36,1,1.0,issued,5560 5560 5703 5703,5130 - - -,0,0,unsupported
+173,1,2005-02-01,grid,level,narrow,46162 57221 64727 73443,4,12,1,10.0,issued,5561 5703 5703 5561,5130 - - -,0,0,unsupported
+174,0,2005-02-01,grid,joint,wide,22182 40281 38004 22636,4,36,1,2.0,issued,5560 5560 5561 5561,5560 5560 5130 -,0,0,unsupported
+174,0,2005-02-01,grid,level,wide,22182 40281 38004 22636,4,12,1,2.0,issued,5560 5560 5561 5561,5560 5560 5130 -,0,0,unsupported
+174,0,2005-02-01,grid,joint,narrow,22182 40281 38004 22482,4,36,1,2.0,issued,5560 5560 5561 5561,5560 5560 5130 -,0,0,unsupported
+174,0,2005-02-01,grid,level,narrow,22182 40281 38004 22482,4,12,1,2.0,issued,5560 5560 5561 5561,5560 5560 5130 -,0,0,unsupported
+174,1,2005-02-01,grid,joint,wide,86196 57640 78603 65246,4,36,4,3.0,cost_tie,,5130 5560 5130 5560,1,0,refused
+174,1,2005-02-01,grid,level,wide,86196 57640 78603 65246,4,12,2,3.0,cost_tie,,5130 5560 5130 5560,1,0,refused
+174,1,2005-02-01,grid,joint,narrow,86196 57640 78603 65246,4,36,4,3.0,cost_tie,,5130 5560 5130 5560,1,0,refused
+174,1,2005-02-01,grid,level,narrow,86196 57640 78603 65246,4,12,2,3.0,cost_tie,,5130 5560 5130 5560,1,0,refused
+175,0,2005-02-01,grid,joint,wide,22191 40681 22646 1629,4,36,6,7.0,cost_tie,,5560 5560 - -,0,0,refused
+175,0,2005-02-01,grid,level,wide,22191 40681 22646 1629,4,12,2,7.0,cost_tie,,5560 5560 - -,0,0,refused
+175,0,2005-02-01,grid,joint,narrow,22191 40681 22496 40990,4,36,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+175,0,2005-02-01,grid,level,narrow,22191 40681 22496 40990,4,12,2,7.0,cost_tie,,5560 5560 - -,0,0,refused
+175,1,2005-02-01,grid,joint,wide,78790 67768 59336 77162,4,36,3,6.0,cost_tie,,5130 5560 5560 5560,0,0,refused
+175,1,2005-02-01,grid,level,wide,78790 67768 59336 77162,4,12,1,6.0,issued,5561 5561 5560 5560,5130 5560 5560 5560,0,0,unsupported
+175,1,2005-02-01,grid,joint,narrow,78790 67768 59336 77162,4,36,3,6.0,cost_tie,,5130 5560 5560 5560,0,0,refused
+175,1,2005-02-01,grid,level,narrow,78790 67768 59336 77162,4,12,1,6.0,issued,5561 5561 5560 5560,5130 5560 5560 5560,0,0,unsupported
+175,2,2005-02-01,grid,joint,wide,95829 120155 128179 112321,4,36,6,17.0,cost_tie,,5130 5130 5130 5130,0,0,refused
+175,2,2005-02-01,grid,level,wide,95829 120155 128179 112321,4,12,2,17.0,cost_tie,,5130 5130 5130 5130,0,0,refused
+175,2,2005-02-01,grid,joint,narrow,95829 120155 128179 112321,4,36,6,17.0,cost_tie,,5130 5130 5130 5130,0,0,refused
+175,2,2005-02-01,grid,level,narrow,95829 120155 128179 112321,4,12,2,17.0,cost_tie,,5130 5130 5130 5130,0,0,refused
+176,0,2005-02-01,grid,joint,wide,37468 41659 22104 31476,4,36,1,15.0,issued,5561 5703 5703 5561,5130 - - -,0,0,unsupported
+176,0,2005-02-01,grid,level,wide,37468 41659 22104 31476,4,12,1,27.0,issued,5561 5560 5561 5560,5130 - - -,0,0,unsupported
+176,0,2005-02-01,grid,joint,narrow,37468 41659 22104 37669,4,36,1,11.0,issued,5561 5703 5703 5561,5130 - - -,0,0,unsupported
+176,0,2005-02-01,grid,level,narrow,37468 41659 22104 37669,4,12,2,17.0,cost_tie,,5130 - - -,0,0,refused
+176,1,2005-02-01,grid,joint,wide,54941 72119 81027 79796,4,36,1,13.0,issued,5561 5561 5703 5703,5130 5130 - 5130,0,0,unsupported
+176,1,2005-02-01,grid,level,wide,54941 72119 81027 79796,4,12,4,25.0,cost_tie,,5130 5130 - 5130,0,0,refused
+176,1,2005-02-01,grid,joint,narrow,54941 72119 81027 79796,4,36,1,13.0,issued,5561 5561 5703 5703,5130 5130 - 5130,0,0,unsupported
+176,1,2005-02-01,grid,level,narrow,54941 72119 81027 79796,4,12,4,25.0,cost_tie,,5130 5130 - 5130,0,0,refused
+177,0,2005-02-01,grid,joint,wide,22112 41503 33519 22574,4,36,1,2.0,issued,5560 5560 5561 5561,5560 5560 - -,0,0,unsupported
+177,0,2005-02-01,grid,level,wide,22112 41503 33519 22574,4,12,1,2.0,issued,5560 5560 5561 5561,5560 5560 - -,0,0,unsupported
+177,0,2005-02-01,grid,joint,narrow,22112 41503 41725 22324,4,36,6,3.0,cost_tie,,5560 5560 - -,0,0,refused
+177,0,2005-02-01,grid,level,narrow,22112 41503 41725 22324,4,12,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+177,1,2005-02-01,grid,joint,wide,76514 59698 67871 76964,4,36,1,2.0,issued,5561 5560 5560 5561,5560 5560 5560 -,0,0,unsupported
+177,1,2005-02-01,grid,level,wide,76514 59698 67871 76964,4,12,2,3.0,cost_tie,,5560 5560 5560 -,0,0,refused
+177,1,2005-02-01,grid,joint,narrow,76514 59698 67871 59914,4,36,5,3.0,cost_tie,,5560 5560 5560 -,0,0,refused
+177,1,2005-02-01,grid,level,narrow,76514 59698 67871 59914,4,12,2,3.0,cost_tie,,5560 5560 5560 -,0,0,refused
+178,0,2005-02-01,grid,joint,wide,41460 22417 31103 41907,4,36,1,3.0,issued,5560 5561 5561 5560,5560 - - -,0,0,unsupported
+178,0,2005-02-01,grid,level,wide,41460 22417 31103 41907,4,12,1,9.0,issued,5560 5560 5561 5561,5560 - - -,0,0,unsupported
+178,0,2005-02-01,grid,joint,narrow,41460 22417 31103 31291,4,36,2,5.0,cost_tie,,5560 - - -,0,0,refused
+178,0,2005-02-01,grid,level,narrow,41460 22417 31103 31291,4,12,1,9.0,issued,5560 5560 5561 5561,5560 - - -,0,0,unsupported
+178,1,2005-02-01,grid,joint,wide,67686 82571 74985 59897,4,36,3,17.0,cost_tie,,5560 - - -,0,0,refused
+178,1,2005-02-01,grid,level,wide,67686 82571 74985 59897,4,12,1,17.0,issued,5561 5727 5561 5727,5560 - - -,0,0,unsupported
+178,1,2005-02-01,grid,joint,narrow,67686 82571 74985 59897,4,36,3,17.0,cost_tie,,5560 - - -,0,0,refused
+178,1,2005-02-01,grid,level,narrow,67686 82571 74985 59897,4,12,1,17.0,issued,5561 5727 5561 5727,5560 - - -,0,0,unsupported
+179,0,2005-02-01,grid,joint,wide,22166 41512 3018 32739,4,36,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+179,0,2005-02-01,grid,level,wide,22166 41512 3018 32739,4,12,2,28.0,cost_tie,,5560 5560 - -,0,0,refused
+179,0,2005-02-01,grid,joint,narrow,22166 41512 41718 22470,4,36,4,3.0,cost_tie,,5560 5560 - -,0,0,refused
+179,0,2005-02-01,grid,level,narrow,22166 41512 41718 22470,4,12,2,7.0,cost_tie,,5560 5560 - -,0,0,refused
+179,1,2005-02-01,grid,joint,wide,51006 67580 69128 76015,4,36,1,10.0,issued,5561 5560 5561 5560,5130 5560 5130 5560,1,0,unsupported
+179,1,2005-02-01,grid,level,wide,51006 67580 69128 76015,4,12,1,10.0,issued,5561 5560 5561 5560,5130 5560 5130 5560,1,0,unsupported
+179,1,2005-02-01,grid,joint,narrow,51006 67580 69128 76015,4,36,1,10.0,issued,5561 5560 5561 5560,5130 5560 5130 5560,1,0,unsupported
+179,1,2005-02-01,grid,level,narrow,51006 67580 69128 76015,4,12,1,10.0,issued,5561 5560 5561 5560,5130 5560 5130 5560,1,0,unsupported
+180,0,2005-02-01,grid,joint,wide,41404 22178 9069 43100,4,36,4,3.0,cost_tie,,5560 5560 - -,0,0,refused
+180,0,2005-02-01,grid,level,wide,41404 22178 9069 43100,4,12,2,32.0,cost_tie,,5560 5560 - -,0,0,refused
+180,0,2005-02-01,grid,joint,narrow,41404 22178 41614 9069,4,36,6,3.0,cost_tie,,5560 5560 - -,0,0,refused
+180,0,2005-02-01,grid,level,narrow,41404 22178 41614 9069,4,12,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+180,1,2005-02-01,grid,joint,wide,67771 59532 76206 55624,4,36,3,10.0,cost_tie,,5560 5560 5560 5130,0,0,refused
+180,1,2005-02-01,grid,level,wide,67771 59532 76206 55624,4,12,1,10.0,issued,5560 5560 5561 5561,5560 5560 5560 5130,0,0,unsupported
+180,1,2005-02-01,grid,joint,narrow,67771 59532 76206 55624,4,36,3,10.0,cost_tie,,5560 5560 5560 5130,0,0,refused
+180,1,2005-02-01,grid,level,narrow,67771 59532 76206 55624,4,12,1,10.0,issued,5560 5560 5561 5561,5560 5560 5560 5130,0,0,unsupported
+181,0,2005-02-01,grid,joint,wide,22118 41837 1863 23714,4,36,6,38.0,cost_tie,,5560 5560 - -,0,0,refused
+181,0,2005-02-01,grid,level,wide,22118 41837 1863 23714,4,12,2,38.0,cost_tie,,5560 5560 - -,0,0,refused
+181,0,2005-02-01,grid,joint,narrow,22118 41837 42041 22322,4,36,4,3.0,cost_tie,,5560 5560 - -,0,0,refused
+181,0,2005-02-01,grid,level,narrow,22118 41837 42041 22322,4,12,2,7.0,cost_tie,,5560 5560 - -,0,0,refused
+181,1,2005-02-01,grid,joint,wide,67857 76257 60116 58399,4,36,3,13.0,cost_tie,,5560 - 5560 5130,0,0,refused
+181,1,2005-02-01,grid,level,wide,67857 76257 60116 58399,4,12,1,13.0,issued,5727 5560 5560 5727,5560 - 5560 5130,0,0,unsupported
+181,1,2005-02-01,grid,joint,narrow,67857 76257 60116 60319,4,36,6,3.0,cost_tie,,5560 - 5560 -,0,0,refused
+181,1,2005-02-01,grid,level,narrow,67857 76257 60116 60319,4,12,2,3.0,cost_tie,,5560 - 5560 -,0,0,refused
+182,0,2005-02-01,grid,joint,wide,22171 42003 841 31353,4,36,2,3.0,cost_tie,,5560 5560 - -,0,0,refused
+182,0,2005-02-01,grid,level,wide,22171 42003 841 31353,4,12,2,40.0,cost_tie,,5560 5560 - -,0,0,refused
+182,0,2005-02-01,grid,joint,narrow,22171 42003 42304 22471,4,36,4,3.0,cost_tie,,5560 5560 - -,0,0,refused
+182,0,2005-02-01,grid,level,narrow,22171 42003 42304 22471,4,12,2,7.0,cost_tie,,5560 5560 - -,0,0,refused
+182,1,2005-02-01,grid,joint,wide,68209 77332 60112 75407,4,36,2,3.0,cost_tie,,5560 5560 5560 5130,0,0,refused
+182,1,2005-02-01,grid,level,wide,68209 77332 60112 75407,4,12,1,3.0,issued,5560 5561 5560 5561,5560 5560 5560 5130,0,0,unsupported
+182,1,2005-02-01,grid,joint,narrow,68209 77332 60112 75407,4,36,2,3.0,cost_tie,,5560 5560 5560 5130,0,0,refused
+182,1,2005-02-01,grid,level,narrow,68209 77332 60112 75407,4,12,1,3.0,issued,5560 5561 5560 5561,5560 5560 5560 5130,0,0,unsupported
+182,2,2005-02-01,grid,joint,wide,92991 117457 110117 125017,4,36,6,19.0,cost_tie,,5130 5130 5130 5130,0,0,refused
+182,2,2005-02-01,grid,level,wide,92991 117457 110117 125017,4,12,2,19.0,cost_tie,,5130 5130 5130 5130,0,0,refused
+182,2,2005-02-01,grid,joint,narrow,92991 117457 110117 125017,4,36,6,19.0,cost_tie,,5130 5130 5130 5130,0,0,refused
+182,2,2005-02-01,grid,level,narrow,92991 117457 110117 125017,4,12,2,19.0,cost_tie,,5130 5130 5130 5130,0,0,refused
+183,0,2005-02-01,grid,joint,wide,42779 44055 22112 24802,4,36,2,10.0,cost_tie,,5560 - 5560 -,0,0,refused
+183,0,2005-02-01,grid,level,wide,42779 44055 22112 24802,4,12,1,10.0,issued,5561 5561 5560 5560,5560 - 5560 -,0,0,unsupported
+183,0,2005-02-01,grid,joint,narrow,42779 44055 22112 43665,4,36,1,10.0,issued,5560 5561 5561 5560,5560 - 5560 5130,0,0,unsupported
+183,0,2005-02-01,grid,level,narrow,42779 44055 22112 43665,4,12,2,12.0,cost_tie,,5560 - 5560 5130,0,0,refused
+183,1,2005-02-01,grid,joint,wide,81013 74472 58713 62696,4,36,2,13.0,cost_tie,,- 5560 5560 -,0,0,refused
+183,1,2005-02-01,grid,level,wide,81013 74472 58713 62696,4,12,1,13.0,issued,5727 5560 5560 5727,- 5560 5560 -,0,0,unsupported
+183,1,2005-02-01,grid,joint,narrow,81013 74472 58713 62696,4,36,2,13.0,cost_tie,,- 5560 5560 -,0,0,refused
+183,1,2005-02-01,grid,level,narrow,81013 74472 58713 62696,4,12,1,13.0,issued,5727 5560 5560 5727,- 5560 5560 -,0,0,unsupported
+192,0,2005-02-01,grid,joint,wide,22113 40874 30785 31293,4,36,1,21.0,issued,5727 5561 5561 5727,5130 5130 - -,0,0,unsupported
+192,0,2005-02-01,grid,level,wide,22113 40874 30785 31293,4,12,1,39.0,issued,5727 5727 5560 5560,5130 5130 - -,0,0,unsupported
+192,0,2005-02-01,grid,joint,narrow,22113 40874 41051 22293,4,36,4,19.0,cost_tie,,5130 5130 - -,0,0,refused
+192,0,2005-02-01,grid,level,narrow,22113 40874 41051 22293,4,12,1,21.0,issued,5727 5727 5561 5561,5130 5130 - -,0,0,unsupported
+192,1,2005-02-01,grid,joint,wide,57607 65776 73438 66240,4,36,6,19.0,cost_tie,,5130 - 5130 -,0,0,refused
+192,1,2005-02-01,grid,level,wide,57607 65776 73438 66240,4,12,2,19.0,cost_tie,,5130 - 5130 -,0,0,refused
+192,1,2005-02-01,grid,joint,narrow,57607 65776 73438 65961,4,36,6,19.0,cost_tie,,5130 - 5130 -,0,0,refused
+192,1,2005-02-01,grid,level,narrow,57607 65776 73438 65961,4,12,2,19.0,cost_tie,,5130 - 5130 -,0,0,refused
+197,0,2005-02-02,grid,joint,wide,24768 41531 31025 32117,5,60,1,8.0,issued,5561 5130 5130 5561,- - - 5561,0,0,unsupported
+197,0,2005-02-02,grid,level,wide,24768 41531 31025 32117,5,20,1,13.0,issued,5130 5130 5560 5560,- - - 5561,0,0,unsupported
+197,0,2005-02-02,grid,joint,narrow,24768 41531 31025 24479,5,60,2,9.0,cost_tie,,- - - -,0,0,refused
+197,0,2005-02-02,grid,level,narrow,24768 41531 31025 24479,5,20,2,9.0,cost_tie,,- - - -,0,0,refused
+197,1,2005-02-02,grid,joint,wide,57538 66324 73934 51956,5,60,2,5.0,cost_tie,,5130 5130 - -,0,0,refused
+197,1,2005-02-02,grid,level,wide,57538 66324 73934 51956,5,20,2,9.0,cost_tie,,5130 5130 - -,0,0,refused
+197,1,2005-02-02,grid,joint,narrow,57538 66324 73934 51956,5,60,2,5.0,cost_tie,,5130 5130 - -,0,0,refused
+197,1,2005-02-02,grid,level,narrow,57538 66324 73934 51956,5,20,2,9.0,cost_tie,,5130 5130 - -,0,0,refused
+198,0,2005-02-02,grid,joint,wide,30033 11270 22111 11797,5,60,1,7.0,issued,5727 5727 5561 5561,- - 5561 -,0,0,unsupported
+198,0,2005-02-02,grid,level,wide,30033 11270 22111 11797,5,20,1,7.0,issued,5727 5727 5561 5561,- - 5561 -,0,0,unsupported
+198,0,2005-02-02,grid,joint,narrow,30033 29627 11270 11681,5,60,2,23.0,cost_tie,,- - - -,0,0,refused
+198,0,2005-02-02,grid,level,narrow,30033 29627 11270 11681,5,20,2,23.0,cost_tie,,- - - -,0,0,refused
+199,0,2005-02-02,grid,joint,wide,30817 38102 22124 5519,5,60,2,10.0,cost_tie,,- 5561 5561 -,0,0,refused
+199,0,2005-02-02,grid,level,wide,30817 38102 22124 5519,5,20,2,12.0,cost_tie,,- 5561 5561 -,0,0,refused
+199,0,2005-02-02,grid,joint,narrow,30817 38102 22124 5519,5,60,2,10.0,cost_tie,,- 5561 5561 -,0,0,refused
+199,0,2005-02-02,grid,level,narrow,30817 38102 22124 5519,5,20,2,12.0,cost_tie,,- 5561 5561 -,0,0,refused
+199,1,2005-02-02,grid,joint,wide,48049 62005 63940 80562,5,60,6,9.0,cost_tie,,- - - -,0,0,refused
+199,1,2005-02-02,grid,level,wide,48049 62005 63940 80562,5,20,2,9.0,cost_tie,,- - - -,0,0,refused
+199,1,2005-02-02,grid,joint,narrow,48049 62005 63940 80562,5,60,6,9.0,cost_tie,,- - - -,0,0,refused
+199,1,2005-02-02,grid,level,narrow,48049 62005 63940 80562,5,20,2,9.0,cost_tie,,- - - -,0,0,refused
+200,0,2005-02-02,grid,joint,wide,22246 39488 7126 35234,5,60,2,9.0,cost_tie,,5130 5130 - -,0,0,refused
+200,0,2005-02-02,grid,level,wide,22246 39488 7126 35234,5,20,1,15.0,issued,5130 5130 5560 5560,5130 5130 - -,0,0,unsupported
+200,0,2005-02-02,grid,joint,narrow,22246 39488 7126 35234,5,60,2,9.0,cost_tie,,5130 5130 - -,0,0,refused
+200,0,2005-02-02,grid,level,narrow,22246 39488 7126 35234,5,20,1,15.0,issued,5130 5130 5560 5560,5130 5130 - -,0,0,unsupported
+200,1,2005-02-02,grid,joint,wide,73260 55859 65114 56899,5,60,6,9.0,cost_tie,,- 5130 5130 5561,0,0,refused
+200,1,2005-02-02,grid,level,wide,73260 55859 65114 56899,5,20,2,9.0,cost_tie,,- 5130 5130 5561,0,0,refused
+200,1,2005-02-02,grid,joint,narrow,73260 55859 65114 56899,5,60,6,9.0,cost_tie,,- 5130 5130 5561,0,0,refused
+200,1,2005-02-02,grid,level,narrow,73260 55859 65114 56899,5,20,2,9.0,cost_tie,,- 5130 5130 5561,0,0,refused
+201,0,2005-02-02,grid,joint,wide,24988 22251 39324 21054,5,60,1,6.0,issued,5130 5561 5130 5561,- 5561 5561 -,0,0,unsupported
+201,0,2005-02-02,grid,level,wide,24988 22251 39324 21054,5,20,1,10.0,issued,5560 5560 5561 5561,- 5561 5561 -,0,0,unsupported
+201,0,2005-02-02,grid,joint,narrow,24988 24585 22251 39324,5,60,2,5.0,cost_tie,,- - 5561 5561,0,0,refused
+201,0,2005-02-02,grid,level,narrow,24988 24585 22251 39324,5,20,2,5.0,cost_tie,,- - 5561 5561,0,0,refused
+201,1,2005-02-02,grid,joint,wide,80262 52750 73245 65042,5,60,3,4.0,cost_tie,,- - 5561 5561,0,0,refused
+201,1,2005-02-02,grid,level,wide,80262 52750 73245 65042,5,20,1,4.0,issued,5130 5130 5561 5561,- - 5561 5561,0,0,unsupported
+201,1,2005-02-02,grid,joint,narrow,80262 80665 52750 73245,5,60,3,3.0,cost_tie,,- - - 5561,0,0,refused
+201,1,2005-02-02,grid,level,narrow,80262 80665 52750 73245,5,20,1,6.0,issued,5130 5561 5130 5561,- - - 5561,0,0,unsupported
+202,0,2005-02-02,grid,joint,wide,13792 22250 38743 33283,5,60,5,6.0,cost_tie,,- 5561 5561 -,0,0,refused
+202,0,2005-02-02,grid,level,wide,13792 22250 38743 33283,5,20,2,6.0,cost_tie,,- 5561 5561 -,0,0,refused
+202,0,2005-02-02,grid,joint,narrow,13792 13388 22250 38743,5,60,6,6.0,cost_tie,,- - 5561 5561,0,0,refused
+202,0,2005-02-02,grid,level,narrow,13792 13388 22250 38743,5,20,2,6.0,cost_tie,,- - 5561 5561,0,0,refused
+202,1,2005-02-02,grid,joint,wide,75606 44623 54773 63842,5,60,1,4.0,issued,5561 5560 5561 5560,- - 5561 5561,0,0,unsupported
+202,1,2005-02-02,grid,level,wide,75606 44623 54773 63842,5,20,2,8.0,cost_tie,,- - 5561 5561,0,0,refused
+202,1,2005-02-02,grid,joint,narrow,75606 76012 44623 44215,5,60,3,8.0,cost_tie,,- - - -,0,0,refused
+202,1,2005-02-02,grid,level,narrow,75606 76012 44623 44215,5,20,1,8.0,issued,5130 5560 5560 5130,- - - -,0,0,unsupported
+203,0,2005-02-02,grid,joint,wide,18801 737 37694 19768,5,60,2,4.0,cost_tie,,- - - -,0,0,refused
+203,0,2005-02-02,grid,level,wide,18801 737 37694 19768,5,20,1,4.0,issued,5561 5561 5727 5727,- - - -,0,0,unsupported
+203,0,2005-02-02,grid,joint,narrow,18801 737 18380 1151,5,60,6,4.0,cost_tie,,- - - -,0,0,refused
+203,0,2005-02-02,grid,level,narrow,18801 737 18380 1151,5,20,2,4.0,cost_tie,,- - - -,0,0,refused
+203,1,2005-02-02,grid,joint,wide,75650 58366 57194 81329,5,60,1,1.0,issued,5727 5561 5727 5561,- - - -,0,0,unsupported
+203,1,2005-02-02,grid,level,wide,75650 58366 57194 81329,5,20,1,1.0,issued,5727 5561 5727 5561,- - - -,0,0,unsupported
+203,1,2005-02-02,grid,joint,narrow,75650 58366 58792 76068,5,60,1,7.0,issued,5727 5560 5560 5727,- - - -,0,0,unsupported
+203,1,2005-02-02,grid,level,narrow,75650 58366 58792 76068,5,20,1,7.0,issued,5727 5560 5560 5727,- - - -,0,0,unsupported
+204,0,2005-02-02,grid,joint,wide,39759 29284 29809 22243,5,60,1,6.0,issued,5130 5561 5561 5130,5130 - - 5130,0,0,unsupported
+204,0,2005-02-02,grid,level,wide,39759 29284 29809 22243,5,20,1,6.0,issued,5130 5561 5561 5130,5130 - - 5130,0,0,unsupported
+204,0,2005-02-02,grid,joint,narrow,39759 29284 29809 22243,5,60,1,6.0,issued,5130 5561 5561 5130,5130 - - 5130,0,0,unsupported
+204,0,2005-02-02,grid,level,narrow,39759 29284 29809 22243,5,20,1,6.0,issued,5130 5561 5561 5130,5130 - - 5130,0,0,unsupported
+204,1,2005-02-02,grid,joint,wide,65926 74033 56227 57114,5,60,6,9.0,cost_tie,,5130 5130 5130 -,0,0,refused
+204,1,2005-02-02,grid,level,wide,65926 74033 56227 57114,5,20,2,9.0,cost_tie,,5130 5130 5130 -,0,0,refused
+204,1,2005-02-02,grid,joint,narrow,65926 74033 56227 56594,5,60,6,9.0,cost_tie,,5130 5130 5130 -,0,0,refused
+204,1,2005-02-02,grid,level,narrow,65926 74033 56227 56594,5,20,2,9.0,cost_tie,,5130 5130 5130 -,0,0,refused
+206,0,2005-02-02,grid,joint,wide,22250 39596 1808 28960,5,60,1,7.0,issued,5130 5130 5561 5561,5130 5130 - -,0,0,unsupported
+206,0,2005-02-02,grid,level,wide,22250 39596 1808 28960,5,20,1,7.0,issued,5130 5130 5561 5561,5130 5130 - -,0,0,unsupported
+206,0,2005-02-02,grid,joint,narrow,22250 39596 1808 28960,5,60,1,7.0,issued,5130 5130 5561 5561,5130 5130 - -,0,0,unsupported
+206,0,2005-02-02,grid,level,narrow,22250 39596 1808 28960,5,20,1,7.0,issued,5130 5130 5561 5561,5130 5130 - -,0,0,unsupported
+206,1,2005-02-02,grid,joint,wide,56493 66193 73915 84280,5,60,3,8.0,cost_tie,,5130 5130 5130 -,0,0,refused
+206,1,2005-02-02,grid,level,wide,56493 66193 73915 84280,5,20,1,8.0,issued,5561 5561 5130 5130,5130 5130 5130 -,0,0,unsupported
+206,1,2005-02-02,grid,joint,narrow,56493 66193 73915 84280,5,60,3,8.0,cost_tie,,5130 5130 5130 -,0,0,refused
+206,1,2005-02-02,grid,level,narrow,56493 66193 73915 84280,5,20,1,8.0,issued,5561 5561 5130 5130,5130 5130 5130 -,0,0,unsupported
+209,0,2005-02-03,grid,joint,wide,22105 38999 24080 1433,5,60,1,5.0,issued,5130 5727 5727 5130,5727 5727 - -,0,0,unsupported
+209,0,2005-02-03,grid,level,wide,22105 38999 24080 1433,5,20,1,10.0,issued,5727 5727 5703 5703,5727 5727 - -,0,0,unsupported
+209,0,2005-02-03,grid,joint,narrow,22105 38999 22351 39245,5,60,2,17.0,cost_tie,,5727 5727 - -,0,0,refused
+209,0,2005-02-03,grid,level,narrow,22105 38999 22351 39245,5,20,2,17.0,cost_tie,,5727 5727 - -,0,0,refused
+209,1,2005-02-03,grid,joint,wide,69020 55949 62057 80187,5,60,1,11.0,issued,5727 5727 5130 5130,5727 5727 - 5560,0,0,unsupported
+209,1,2005-02-03,grid,level,wide,69020 55949 62057 80187,5,20,1,14.0,issued,5727 5561 5727 5561,5727 5727 - 5560,0,0,unsupported
+209,1,2005-02-03,grid,joint,narrow,69020 55949 62057 62479,5,60,1,13.0,issued,5727 5727 5703 5703,5727 5727 - -,0,0,unsupported
+209,1,2005-02-03,grid,level,narrow,69020 55949 62057 62479,5,20,1,21.0,issued,5727 5130 5727 5130,5727 5727 - -,0,0,unsupported
+210,0,2005-02-03,grid,joint,wide,40496 22103 18233 40967,5,60,1,2.0,issued,5727 5727 5703 5703,5727 5727 - -,0,0,unsupported
+210,0,2005-02-03,grid,level,wide,40496 22103 18233 40967,5,20,1,2.0,issued,5727 5727 5703 5703,5727 5727 - -,0,0,unsupported
+210,0,2005-02-03,grid,joint,narrow,40496 22103 40132 18233,5,60,1,10.0,issued,5727 5727 5703 5703,5727 5727 - -,0,0,unsupported
+210,0,2005-02-03,grid,level,narrow,40496 22103 40132 18233,5,20,1,10.0,issued,5727 5727 5703 5703,5727 5727 - -,0,0,unsupported
+210,1,2005-02-03,grid,joint,wide,71186 63388 57356 61852,5,60,2,4.0,cost_tie,,5727 5727 5727 5561,0,0,refused
+210,1,2005-02-03,grid,level,wide,71186 63388 57356 61852,5,20,1,4.0,issued,5561 5727 5727 5561,5727 5727 5727 5561,0,0,unsupported
+210,1,2005-02-03,grid,joint,narrow,71186 63388 57356 61852,5,60,2,4.0,cost_tie,,5727 5727 5727 5561,0,0,refused
+210,1,2005-02-03,grid,level,narrow,71186 63388 57356 61852,5,20,1,4.0,issued,5561 5727 5727 5561,5727 5727 5727 5561,0,0,unsupported
+210,2,2005-02-03,grid,joint,wide,88242 110564 93341 99049,5,60,2,2.0,cost_tie,,- 5560 5560 5560,0,0,refused
+210,2,2005-02-03,grid,level,wide,88242 110564 93341 99049,5,20,1,3.0,issued,5560 5560 5561 5561,- 5560 5560 5560,0,0,unsupported
+210,2,2005-02-03,grid,joint,narrow,88242 110564 93341 99049,5,60,2,2.0,cost_tie,,- 5560 5560 5560,0,0,refused
+210,2,2005-02-03,grid,level,narrow,88242 110564 93341 99049,5,20,1,3.0,issued,5560 5560 5561 5561,- 5560 5560 5560,0,0,unsupported
+211,0,2005-02-03,grid,joint,wide,22102 33557 42046 6157,5,60,1,6.0,issued,5727 5561 5727 5561,5561 5561 5561 -,0,0,unsupported
+211,0,2005-02-03,grid,level,wide,22102 33557 42046 6157,5,20,1,6.0,issued,5727 5561 5727 5561,5561 5561 5561 -,0,0,unsupported
+211,0,2005-02-03,grid,joint,narrow,22102 33557 42046 42227,5,60,1,4.0,issued,5561 5560 5560 5561,5561 5561 5561 -,0,0,unsupported
+211,0,2005-02-03,grid,level,narrow,22102 33557 42046 42227,5,20,1,6.0,issued,5727 5561 5727 5561,5561 5561 5561 -,0,0,unsupported
+211,1,2005-02-03,grid,joint,wide,83042 71594 77019 65839,5,60,5,7.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+211,1,2005-02-03,grid,level,wide,83042 71594 77019 65839,5,20,1,7.0,issued,5561 5130 5561 5130,5560 5560 5560 5560,0,0,unsupported
+211,1,2005-02-03,grid,joint,narrow,83042 71594 77019 65839,5,60,5,7.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+211,1,2005-02-03,grid,level,narrow,83042 71594 77019 65839,5,20,1,7.0,issued,5561 5130 5561 5130,5560 5560 5560 5560,0,0,unsupported
+212,0,2005-02-03,grid,joint,wide,22151 28338 27391 42199,5,60,1,2.0,issued,5560 5561 5560 5561,5560 - 5560 -,0,0,unsupported
+212,0,2005-02-03,grid,level,wide,22151 28338 27391 42199,5,20,1,2.0,issued,5560 5561 5560 5561,5560 - 5560 -,0,0,unsupported
+212,0,2005-02-03,grid,joint,narrow,22151 28338 27391 42199,5,60,1,2.0,issued,5560 5561 5560 5561,5560 - 5560 -,0,0,unsupported
+212,0,2005-02-03,grid,level,narrow,22151 28338 27391 42199,5,20,1,2.0,issued,5560 5561 5560 5561,5560 - 5560 -,0,0,unsupported
+213,0,2005-02-03,grid,joint,wide,37679 22158 30900 43300,5,60,2,9.0,cost_tie,,5561 5561 5561 5561,0,0,refused
+213,0,2005-02-03,grid,level,wide,37679 22158 30900 43300,5,20,2,9.0,cost_tie,,5561 5561 5561 5561,0,0,refused
+213,0,2005-02-03,grid,joint,narrow,37679 22158 30900 43300,5,60,2,9.0,cost_tie,,5561 5561 5561 5561,0,0,refused
+213,0,2005-02-03,grid,level,narrow,37679 22158 30900 43300,5,20,2,9.0,cost_tie,,5561 5561 5561 5561,0,0,refused
+214,0,2005-02-03,grid,joint,wide,31823 39962 22104 43669,5,60,2,16.0,cost_tie,,5561 5561 5561 5560,0,0,refused
+214,0,2005-02-03,grid,level,wide,31823 39962 22104 43669,5,20,2,18.0,cost_tie,,5561 5561 5561 5560,0,0,refused
+214,0,2005-02-03,grid,joint,narrow,31823 39962 22104 43669,5,60,2,16.0,cost_tie,,5561 5561 5561 5560,0,0,refused
+214,0,2005-02-03,grid,level,narrow,31823 39962 22104 43669,5,20,2,18.0,cost_tie,,5561 5561 5561 5560,0,0,refused
+215,0,2005-02-03,grid,joint,wide,39678 32742 22108 31565,5,60,2,3.0,cost_tie,,- - 5561 -,0,0,refused
+215,0,2005-02-03,grid,level,wide,39678 32742 22108 31565,5,20,2,6.0,cost_tie,,- - 5561 -,0,0,refused
+215,0,2005-02-03,grid,joint,narrow,39678 32742 22108 31565,5,60,2,3.0,cost_tie,,- - 5561 -,0,0,refused
+215,0,2005-02-03,grid,level,narrow,39678 32742 22108 31565,5,20,2,6.0,cost_tie,,- - 5561 -,0,0,refused
+216,0,2005-02-03,grid,joint,wide,40878 22174 16001 38845,5,60,1,3.0,issued,5561 5560 5560 5561,- 5561 - -,0,0,unsupported
+216,0,2005-02-03,grid,level,wide,40878 22174 16001 38845,5,20,1,14.0,issued,5561 5561 5703 5703,- 5561 - -,0,0,unsupported
+216,0,2005-02-03,grid,joint,narrow,40878 22174 40664 22468,5,60,1,2.0,issued,5561 5561 5560 5560,- 5561 5561 -,0,0,unsupported
+216,0,2005-02-03,grid,level,narrow,40878 22174 40664 22468,5,20,1,4.0,issued,5560 5561 5561 5560,- 5561 5561 -,0,0,unsupported
+216,1,2005-02-03,grid,joint,wide,58413 66333 75245 47135,5,60,4,3.0,cost_tie,,- 5561 5561 -,0,0,refused
+216,1,2005-02-03,grid,level,wide,58413 66333 75245 47135,5,20,2,3.0,cost_tie,,- 5561 5561 -,0,0,refused
+216,1,2005-02-03,grid,joint,narrow,58413 66333 75245 58199,5,60,2,3.0,cost_tie,,- 5561 5561 5561,0,0,refused
+216,1,2005-02-03,grid,level,narrow,58413 66333 75245 58199,5,20,1,4.0,issued,5560 5561 5560 5561,- 5561 5561 5561,0,0,unsupported
+217,0,2005-02-03,grid,joint,wide,30381 22252 40934 41448,5,60,5,3.0,cost_tie,,5560 5561 - -,0,0,refused
+217,0,2005-02-03,grid,level,wide,30381 22252 40934 41448,5,20,2,3.0,cost_tie,,5560 5561 - -,0,0,refused
+217,0,2005-02-03,grid,joint,narrow,30381 22252 40934 41151,5,60,6,3.0,cost_tie,,5560 5561 - 5561,0,0,refused
+217,0,2005-02-03,grid,level,narrow,30381 22252 40934 41151,5,20,2,3.0,cost_tie,,5560 5561 - 5561,0,0,refused
+217,1,2005-02-03,grid,joint,wide,66613 73145 81197 49016,5,60,6,7.0,cost_tie,,- - - 5560,0,0,refused
+217,1,2005-02-03,grid,level,wide,66613 73145 81197 49016,5,20,2,7.0,cost_tie,,- - - 5560,0,0,refused
+217,1,2005-02-03,grid,joint,narrow,66613 73145 81197 49016,5,60,6,7.0,cost_tie,,- - - 5560,0,0,refused
+217,1,2005-02-03,grid,level,narrow,66613 73145 81197 49016,5,20,2,7.0,cost_tie,,- - - 5560,0,0,refused
+218,0,2005-02-03,grid,joint,wide,41631 31142 22326 19643,5,60,1,2.0,issued,5561 5561 5560 5560,- 5560 - -,0,0,unsupported
+218,0,2005-02-03,grid,level,wide,41631 31142 22326 19643,5,20,1,2.0,issued,5561 5561 5560 5560,- 5560 - -,0,0,unsupported
+218,0,2005-02-03,grid,joint,narrow,41631 31142 22326 22108,5,60,1,2.0,issued,5561 5561 5560 5560,- 5560 - 5561,0,0,unsupported
+218,0,2005-02-03,grid,level,narrow,41631 31142 22326 22108,5,20,2,3.0,cost_tie,,- 5560 - 5561,0,0,refused
+218,1,2005-02-03,grid,joint,wide,81056 65902 73519 48655,5,60,6,11.0,cost_tie,,- - - -,0,0,refused
+218,1,2005-02-03,grid,level,wide,81056 65902 73519 48655,5,20,2,11.0,cost_tie,,- - - -,0,0,refused
+218,1,2005-02-03,grid,joint,narrow,81056 65902 73519 48655,5,60,6,11.0,cost_tie,,- - - -,0,0,refused
+218,1,2005-02-03,grid,level,narrow,81056 65902 73519 48655,5,20,2,11.0,cost_tie,,- - - -,0,0,refused
+219,0,2005-02-03,grid,joint,wide,36200 22209 42577 20151,5,60,1,2.0,issued,5560 5560 5561 5561,5560 5561 5561 -,0,0,unsupported
+219,0,2005-02-03,grid,level,wide,36200 22209 42577 20151,5,20,1,2.0,issued,5560 5560 5561 5561,5560 5561 5561 -,0,0,unsupported
+219,0,2005-02-03,grid,joint,narrow,36200 22209 42577 36442,5,60,2,3.0,cost_tie,,5560 5561 5561 -,0,0,refused
+219,0,2005-02-03,grid,level,narrow,36200 22209 42577 36442,5,20,1,10.0,issued,5560 5560 5703 5703,5560 5561 5561 -,0,0,unsupported
+219,1,2005-02-03,grid,joint,wide,55573 74004 82863 80370,5,60,4,3.0,cost_tie,,5560 - 5560 5561,0,0,refused
+219,1,2005-02-03,grid,level,wide,55573 74004 82863 80370,5,20,2,3.0,cost_tie,,5560 - 5560 5561,0,0,refused
+219,1,2005-02-03,grid,joint,narrow,55573 74004 82863 80370,5,60,4,3.0,cost_tie,,5560 - 5560 5561,0,0,refused
+219,1,2005-02-03,grid,level,narrow,55573 74004 82863 80370,5,20,2,3.0,cost_tie,,5560 - 5560 5561,0,0,refused
+220,0,2005-02-03,grid,joint,wide,22106 42172 38772 3602,5,60,1,4.0,issued,5561 5561 5727 5727,- - - -,0,0,unsupported
+220,0,2005-02-03,grid,level,wide,22106 42172 38772 3602,5,20,1,4.0,issued,5561 5561 5727 5727,- - - -,0,0,unsupported
+220,0,2005-02-03,grid,joint,narrow,22106 42172 22355 38772,5,60,1,3.0,issued,5561 5561 5130 5130,- - - -,0,0,unsupported
+220,0,2005-02-03,grid,level,narrow,22106 42172 22355 38772,5,20,1,3.0,issued,5561 5561 5130 5130,- - - -,0,0,unsupported
+220,1,2005-02-03,grid,joint,wide,79289 60832 69828 56128,5,60,6,3.0,cost_tie,,- - 5561 -,0,0,refused
+220,1,2005-02-03,grid,level,wide,79289 60832 69828 56128,5,20,2,3.0,cost_tie,,- - 5561 -,0,0,refused
+220,1,2005-02-03,grid,joint,narrow,79289 60832 69828 70078,5,60,6,3.0,cost_tie,,- - 5561 -,0,0,refused
+220,1,2005-02-03,grid,level,narrow,79289 60832 69828 70078,5,20,2,3.0,cost_tie,,- - 5561 -,0,0,refused
+221,0,2005-02-03,grid,joint,wide,22103 43192 7404 25698,5,60,1,4.0,issued,5560 5561 5561 5560,- 5561 - -,0,0,unsupported
+221,0,2005-02-03,grid,level,wide,22103 43192 7404 25698,5,20,1,6.0,issued,5561 5561 5727 5727,- 5561 - -,0,0,unsupported
+221,0,2005-02-03,grid,joint,narrow,22103 43192 22357 43446,5,60,6,3.0,cost_tie,,- 5561 - -,0,0,refused
+221,0,2005-02-03,grid,level,narrow,22103 43192 22357 43446,5,20,2,3.0,cost_tie,,- 5561 - -,0,0,refused
+221,1,2005-02-03,grid,joint,wide,63843 73168 83418 65531,5,60,1,14.0,issued,5703 5703 5561 5561,5561 - 5561 -,0,0,unsupported
+221,1,2005-02-03,grid,level,wide,63843 73168 83418 65531,5,20,2,32.0,cost_tie,,5561 - 5561 -,0,0,refused
+221,1,2005-02-03,grid,joint,narrow,63843 73168 83418 73420,5,60,3,14.0,cost_tie,,5561 - 5561 -,0,0,refused
+221,1,2005-02-03,grid,level,narrow,63843 73168 83418 73420,5,20,1,14.0,issued,5561 5703 5703 5561,5561 - 5561 -,0,0,unsupported
+225,0,2005-02-03,grid,joint,wide,41629 32733 22103 26501,5,60,2,3.0,cost_tie,,- 5561 5561 -,0,0,refused
+225,0,2005-02-03,grid,level,wide,41629 32733 22103 26501,5,20,1,15.0,issued,5560 5560 5727 5727,- 5561 5561 -,0,0,unsupported
+225,0,2005-02-03,grid,joint,narrow,41629 41331 32733 22103,5,60,2,3.0,cost_tie,,- - 5561 5561,0,0,refused
+225,0,2005-02-03,grid,level,narrow,41629 41331 32733 22103,5,20,2,8.0,cost_tie,,- - 5561 5561,0,0,refused
+226,0,2005-02-03,grid,joint,wide,23147 39054 28264 33844,5,60,2,12.0,cost_tie,,5560 - 5560 5560,0,0,refused
+226,0,2005-02-03,grid,level,wide,23147 39054 28264 33844,5,20,2,13.0,cost_tie,,5560 - 5560 5560,0,0,refused
+226,0,2005-02-03,grid,joint,narrow,23147 39054 28264 33844,5,60,2,12.0,cost_tie,,5560 - 5560 5560,0,0,refused
+226,0,2005-02-03,grid,level,narrow,23147 39054 28264 33844,5,20,2,13.0,cost_tie,,5560 - 5560 5560,0,0,refused
+226,1,2005-02-03,grid,joint,wide,85162 80401 44590 83372,5,60,1,5.0,issued,5560 5560 5561 5561,5560 5560 - 5561,0,0,unsupported
+226,1,2005-02-03,grid,level,wide,85162 80401 44590 83372,5,20,1,5.0,issued,5560 5560 5561 5561,5560 5560 - 5561,0,0,unsupported
+226,1,2005-02-03,grid,joint,narrow,85162 80401 44590 83372,5,60,1,5.0,issued,5560 5560 5561 5561,5560 5560 - 5561,0,0,unsupported
+226,1,2005-02-03,grid,level,narrow,85162 80401 44590 83372,5,20,1,5.0,issued,5560 5560 5561 5561,5560 5560 - 5561,0,0,unsupported
+226,2,2005-02-03,grid,joint,wide,95505 101095 122867 90352,5,60,4,8.0,cost_tie,,5560 5560 5560 -,0,0,refused
+226,2,2005-02-03,grid,level,wide,95505 101095 122867 90352,5,20,2,8.0,cost_tie,,5560 5560 5560 -,0,0,refused
+226,2,2005-02-03,grid,joint,narrow,95505 101095 122867 90352,5,60,4,8.0,cost_tie,,5560 5560 5560 -,0,0,refused
+226,2,2005-02-03,grid,level,narrow,95505 101095 122867 90352,5,20,2,8.0,cost_tie,,5560 5560 5560 -,0,0,refused
+230,0,2005-02-03,grid,joint,wide,33880 38828 30833 43757,5,60,2,5.0,cost_tie,,- - 5561 5561,0,0,refused
+230,0,2005-02-03,grid,level,wide,33880 38828 30833 43757,5,20,2,5.0,cost_tie,,- - 5561 5561,0,0,refused
+230,0,2005-02-03,grid,joint,narrow,33880 38828 30833 34080,5,60,2,5.0,cost_tie,,- - 5561 5560,0,0,refused
+230,0,2005-02-03,grid,level,narrow,33880 38828 30833 34080,5,20,2,5.0,cost_tie,,- - 5561 5560,0,0,refused
+232,0,2005-02-03,grid,joint,wide,22162 33975 28971 38193,5,60,4,9.0,cost_tie,,5561 5560 5560 5561,1,1,refused
+232,0,2005-02-03,grid,level,wide,22162 33975 28971 38193,5,20,2,10.0,cost_tie,,5561 5560 5560 5561,1,1,refused
+232,0,2005-02-03,grid,joint,narrow,22162 33975 28971 38193,5,60,4,9.0,cost_tie,,5561 5560 5560 5561,1,1,refused
+232,0,2005-02-03,grid,level,narrow,22162 33975 28971 38193,5,20,2,10.0,cost_tie,,5561 5560 5560 5561,1,1,refused
+235,0,2005-02-03,grid,joint,wide,40180 3152 22342 18452,5,60,1,5.0,issued,5560 5561 5560 5561,- - - -,0,0,unsupported
+235,0,2005-02-03,grid,level,wide,40180 3152 22342 18452,5,20,1,5.0,issued,5560 5561 5560 5561,- - - -,0,0,unsupported
+235,0,2005-02-03,grid,joint,narrow,40180 40374 3152 22342,5,60,2,2.0,cost_tie,,- 5560 - -,0,0,refused
+235,0,2005-02-03,grid,level,narrow,40180 40374 3152 22342,5,20,1,5.0,issued,5560 5561 5561 5560,- 5560 - -,0,0,unsupported
+235,1,2005-02-03,grid,joint,wide,57153 64505 72052 48374,5,60,3,3.0,cost_tie,,- - - -,0,0,refused
+235,1,2005-02-03,grid,level,wide,57153 64505 72052 48374,5,20,1,3.0,issued,5560 5561 5560 5561,- - - -,0,0,unsupported
+235,1,2005-02-03,grid,joint,narrow,57153 64505 72052 48374,5,60,3,3.0,cost_tie,,- - - -,0,0,refused
+235,1,2005-02-03,grid,level,narrow,57153 64505 72052 48374,5,20,1,3.0,issued,5560 5561 5560 5561,- - - -,0,0,unsupported
+237,0,2005-02-03,grid,joint,wide,25681 43602 22330 36012,5,60,1,0.0,issued,5561 5560 5561 5560,5560 - - -,0,0,unsupported
+237,0,2005-02-03,grid,level,wide,25681 43602 22330 36012,5,20,1,1.0,issued,5560 5560 5561 5561,5560 - - -,0,0,unsupported
+237,0,2005-02-03,grid,joint,narrow,25681 43602 22330 36012,5,60,1,0.0,issued,5561 5560 5561 5560,5560 - - -,0,0,unsupported
+237,0,2005-02-03,grid,level,narrow,25681 43602 22330 36012,5,20,1,1.0,issued,5560 5560 5561 5561,5560 - - -,0,0,unsupported
+237,1,2005-02-03,grid,joint,wide,68177 76013 60750 54427,5,60,6,3.0,cost_tie,,- - - -,0,0,refused
+237,1,2005-02-03,grid,level,wide,68177 76013 60750 54427,5,20,2,3.0,cost_tie,,- - - -,0,0,refused
+237,1,2005-02-03,grid,joint,narrow,68177 76013 60750 54427,5,60,6,3.0,cost_tie,,- - - -,0,0,refused
+237,1,2005-02-03,grid,level,narrow,68177 76013 60750 54427,5,20,2,3.0,cost_tie,,- - - -,0,0,refused
+238,0,2005-02-03,grid,joint,wide,22830 41247 22187 41713,5,60,1,1.0,issued,5560 5560 5561 5561,- - - -,0,0,unsupported
+238,0,2005-02-03,grid,level,wide,22830 41247 22187 41713,5,20,1,1.0,issued,5560 5560 5561 5561,- - - -,0,0,unsupported
+238,0,2005-02-03,grid,joint,narrow,22830 41247 22187 41713,5,60,1,1.0,issued,5560 5560 5561 5561,- - - -,0,0,unsupported
+238,0,2005-02-03,grid,level,narrow,22830 41247 22187 41713,5,20,1,1.0,issued,5560 5560 5561 5561,- - - -,0,0,unsupported
+238,1,2005-02-03,grid,joint,wide,59828 75047 67238 58934,5,60,3,1.0,cost_tie,,- - - -,0,0,refused
+238,1,2005-02-03,grid,level,wide,59828 75047 67238 58934,5,20,1,1.0,issued,5561 5560 5560 5561,- - - -,0,0,unsupported
+238,1,2005-02-03,grid,joint,narrow,59828 75047 67238 58934,5,60,3,1.0,cost_tie,,- - - -,0,0,refused
+238,1,2005-02-03,grid,level,narrow,59828 75047 67238 58934,5,20,1,1.0,issued,5561 5560 5560 5561,- - - -,0,0,unsupported
+239,0,2005-02-03,grid,joint,wide,26974 22190 41709 20710,5,60,1,1.0,issued,5560 5561 5561 5560,5560 5561 5561 -,0,0,unsupported
+239,0,2005-02-03,grid,level,wide,26974 22190 41709 20710,5,20,2,3.0,cost_tie,,5560 5561 5561 -,0,0,refused
+239,0,2005-02-03,grid,joint,narrow,26974 22190 41709 27276,5,60,1,1.0,issued,5560 5561 5561 5560,5560 5561 5561 -,0,0,unsupported
+239,0,2005-02-03,grid,level,narrow,26974 22190 41709 27276,5,20,2,3.0,cost_tie,,5560 5561 5561 -,0,0,refused
+239,1,2005-02-03,grid,joint,wide,78889 62655 70785 60425,5,60,3,1.0,cost_tie,,- - - -,0,0,refused
+239,1,2005-02-03,grid,level,wide,78889 62655 70785 60425,5,20,1,1.0,issued,5560 5561 5560 5561,- - - -,0,0,unsupported
+239,1,2005-02-03,grid,joint,narrow,78889 62655 70785 60425,5,60,3,1.0,cost_tie,,- - - -,0,0,refused
+239,1,2005-02-03,grid,level,narrow,78889 62655 70785 60425,5,20,1,1.0,issued,5560 5561 5560 5561,- - - -,0,0,unsupported
+240,0,2005-02-03,grid,joint,wide,41194 22106 28995 7246,5,60,3,1.0,cost_tie,,- - - -,0,0,refused
+240,0,2005-02-03,grid,level,wide,41194 22106 28995 7246,5,20,1,1.0,issued,5560 5560 5561 5561,- - - -,0,0,unsupported
+240,0,2005-02-03,grid,joint,narrow,41194 22106 22341 41429,5,60,4,3.0,cost_tie,,- - - 5560,0,0,refused
+240,0,2005-02-03,grid,level,narrow,41194 22106 22341 41429,5,20,2,8.0,cost_tie,,- - - 5560,0,0,refused
+240,1,2005-02-03,grid,joint,wide,75229 58693 66675 85723,5,60,1,0.0,issued,5560 5703 5560 5703,- - - -,0,0,unsupported
+240,1,2005-02-03,grid,level,wide,75229 58693 66675 85723,5,20,1,0.0,issued,5560 5703 5560 5703,- - - -,0,0,unsupported
+240,1,2005-02-03,grid,joint,narrow,75229 58693 66675 85723,5,60,1,0.0,issued,5560 5703 5560 5703,- - - -,0,0,unsupported
+240,1,2005-02-03,grid,level,narrow,75229 58693 66675 85723,5,20,1,0.0,issued,5560 5703 5560 5703,- - - -,0,0,unsupported
+241,0,2005-02-03,grid,joint,wide,22188 41258 27937 6656,5,60,2,16.0,cost_tie,,5560 5560 - -,0,0,refused
+241,0,2005-02-03,grid,level,wide,22188 41258 27937 6656,5,20,2,17.0,cost_tie,,5560 5560 - -,0,0,refused
+241,0,2005-02-03,grid,joint,narrow,22188 41258 41485 22490,5,60,1,1.0,issued,5560 5703 5560 5703,5560 5560 - -,0,0,unsupported
+241,0,2005-02-03,grid,level,narrow,22188 41258 41485 22490,5,20,1,2.0,issued,5561 5561 5560 5560,5560 5560 - -,0,0,unsupported
+241,1,2005-02-03,grid,joint,wide,67919 59981 76656 60805,5,60,6,3.0,cost_tie,,- - 5560 -,0,0,refused
+241,1,2005-02-03,grid,level,wide,67919 59981 76656 60805,5,20,2,3.0,cost_tie,,- - 5560 -,0,0,refused
+241,1,2005-02-03,grid,joint,narrow,67919 59981 76656 60805,5,60,6,3.0,cost_tie,,- - 5560 -,0,0,refused
+241,1,2005-02-03,grid,level,narrow,67919 59981 76656 60805,5,20,2,3.0,cost_tie,,- - 5560 -,0,0,refused
+242,0,2005-02-03,grid,joint,wide,22103 41491 16164 41974,5,60,1,1.0,issued,5703 5561 5703 5561,- 5560 - -,0,0,unsupported
+242,0,2005-02-03,grid,level,wide,22103 41491 16164 41974,5,20,1,2.0,issued,5560 5560 5130 5130,- 5560 - -,0,0,unsupported
+242,0,2005-02-03,grid,joint,narrow,22103 41491 22342 41674,5,60,1,1.0,issued,5703 5561 5703 5561,- 5560 5560 -,0,0,unsupported
+242,0,2005-02-03,grid,level,narrow,22103 41491 22342 41674,5,20,1,2.0,issued,5561 5561 5560 5560,- 5560 5560 -,0,0,unsupported
+242,1,2005-02-03,grid,joint,wide,77053 60098 68463 81732,5,60,1,2.0,issued,5703 5560 5560 5703,- - - -,0,0,unsupported
+242,1,2005-02-03,grid,level,wide,77053 60098 68463 81732,5,20,2,3.0,cost_tie,,- - - -,0,0,refused
+242,1,2005-02-03,grid,joint,narrow,77053 60098 68463 77295,5,60,1,2.0,issued,5703 5560 5560 5703,- - - 5560,0,0,unsupported
+242,1,2005-02-03,grid,level,narrow,77053 60098 68463 77295,5,20,2,3.0,cost_tie,,- - - 5560,0,0,refused
+243,0,2005-02-03,grid,joint,wide,22105 41414 14041 37890,5,60,2,14.0,cost_tie,,- - - -,0,0,refused
+243,0,2005-02-03,grid,level,wide,22105 41414 14041 37890,5,20,1,15.0,issued,5560 5560 5727 5727,- - - -,0,0,unsupported
+243,0,2005-02-03,grid,joint,narrow,22105 41414 22342 41650,5,60,1,1.0,issued,5560 5703 5560 5703,- - 5560 5560,0,0,unsupported
+243,0,2005-02-03,grid,level,narrow,22105 41414 22342 41650,5,20,1,2.0,issued,5561 5561 5560 5560,- - 5560 5560,0,0,unsupported
+243,1,2005-02-03,grid,joint,wide,68602 59956 76987 74562,5,60,6,3.0,cost_tie,,- - - -,0,0,refused
+243,1,2005-02-03,grid,level,wide,68602 59956 76987 74562,5,20,2,3.0,cost_tie,,- - - -,0,0,refused
+243,1,2005-02-03,grid,joint,narrow,68602 59956 76987 77223,5,60,6,3.0,cost_tie,,- - - 5560,0,0,refused
+243,1,2005-02-03,grid,level,narrow,68602 59956 76987 77223,5,20,2,3.0,cost_tie,,- - - 5560,0,0,refused
+244,0,2005-02-03,grid,joint,wide,22103 41123 28402 16018,5,60,1,1.0,issued,5703 5560 5703 5560,- - - -,0,0,unsupported
+244,0,2005-02-03,grid,level,wide,22103 41123 28402 16018,5,20,1,30.0,issued,5703 5703 5727 5727,- - - -,0,0,unsupported
+244,0,2005-02-03,grid,joint,narrow,22103 41123 41367 22343,5,60,1,0.0,issued,5703 5703 5560 5560,- - - -,0,0,unsupported
+244,0,2005-02-03,grid,level,narrow,22103 41123 41367 22343,5,20,1,0.0,issued,5703 5703 5560 5560,- - - -,0,0,unsupported
+244,1,2005-02-03,grid,joint,wide,77662 59830 68912 72836,5,60,2,2.0,cost_tie,,- - 5560 -,0,0,refused
+244,1,2005-02-03,grid,level,wide,77662 59830 68912 72836,5,20,1,2.0,issued,5703 5703 5560 5560,- - 5560 -,0,0,unsupported
+244,1,2005-02-03,grid,joint,narrow,77662 59830 68912 60075,5,60,3,2.0,cost_tie,,- - 5560 -,0,0,refused
+244,1,2005-02-03,grid,level,narrow,77662 59830 68912 60075,5,20,1,2.0,issued,5703 5703 5560 5560,- - 5560 -,0,0,unsupported
+246,0,2005-02-03,grid,joint,wide,22763 41742 22205 42299,5,60,1,2.0,issued,5703 5703 5561 5561,- - 5561 -,0,0,unsupported
+246,0,2005-02-03,grid,level,wide,22763 41742 22205 42299,5,20,1,2.0,issued,5703 5703 5561 5561,- - 5561 -,0,0,unsupported
+246,0,2005-02-03,grid,joint,narrow,22763 41742 22205 42299,5,60,1,2.0,issued,5703 5703 5561 5561,- - 5561 -,0,0,unsupported
+246,0,2005-02-03,grid,level,narrow,22763 41742 22205 42299,5,20,1,2.0,issued,5703 5703 5561 5561,- - 5561 -,0,0,unsupported
+246,1,2005-02-03,grid,joint,wide,60352 68991 61707 77830,5,60,1,2.0,issued,5560 5703 5560 5703,- - 5561 -,0,0,unsupported
+246,1,2005-02-03,grid,level,wide,60352 68991 61707 77830,5,20,1,31.0,issued,5703 5703 5727 5727,- - 5561 -,0,0,unsupported
+246,1,2005-02-03,grid,joint,narrow,60352 68991 61707 77830,5,60,1,2.0,issued,5560 5703 5560 5703,- - 5561 -,0,0,unsupported
+246,1,2005-02-03,grid,level,narrow,60352 68991 61707 77830,5,20,1,31.0,issued,5703 5703 5727 5727,- - 5561 -,0,0,unsupported
+252,0,2005-02-03,grid,joint,wide,13463 15772 16990 19403,5,60,6,3.0,cost_tie,,- - - -,0,0,refused
+252,0,2005-02-03,grid,level,wide,13463 15772 16990 19403,5,20,2,3.0,cost_tie,,- - - -,0,0,refused
+252,0,2005-02-03,grid,joint,narrow,13463 15772 16990 19403,5,60,6,3.0,cost_tie,,- - - -,0,0,refused
+252,0,2005-02-03,grid,level,narrow,13463 15772 16990 19403,5,20,2,3.0,cost_tie,,- - - -,0,0,refused
+276,0,2005-02-07,grid,joint,wide,22105 26926 39199 34395,5,60,2,2.0,cost_tie,,5560 - 5560 5727,0,0,refused
+276,0,2005-02-07,grid,level,wide,22105 26926 39199 34395,5,20,2,2.0,cost_tie,,5560 - 5560 5727,0,0,refused
+276,0,2005-02-07,grid,joint,narrow,22105 26926 39199 34395,5,60,2,2.0,cost_tie,,5560 - 5560 5727,0,0,refused
+276,0,2005-02-07,grid,level,narrow,22105 26926 39199 34395,5,20,2,2.0,cost_tie,,5560 - 5560 5727,0,0,refused
+276,1,2005-02-07,grid,joint,wide,48209 62912 56508 73171,5,60,1,1.0,issued,5560 5727 5560 5727,5727 5727 5560 5560,1,1,wrong_split
+276,1,2005-02-07,grid,level,wide,48209 62912 56508 73171,5,20,1,1.0,issued,5560 5727 5560 5727,5727 5727 5560 5560,1,1,wrong_split
+276,1,2005-02-07,grid,joint,narrow,48209 62912 56508 73171,5,60,1,1.0,issued,5560 5727 5560 5727,5727 5727 5560 5560,1,1,wrong_split
+276,1,2005-02-07,grid,level,narrow,48209 62912 56508 73171,5,20,1,1.0,issued,5560 5727 5560 5727,5727 5727 5560 5560,1,1,wrong_split
+277,0,2005-02-07,grid,joint,wide,38229 22108 28195 43038,5,60,2,2.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,0,2005-02-07,grid,level,wide,38229 22108 28195 43038,5,20,2,13.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,0,2005-02-07,grid,joint,narrow,38229 22108 28195 43038,5,60,2,2.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,0,2005-02-07,grid,level,narrow,38229 22108 28195 43038,5,20,2,13.0,cost_tie,,5560 5560 5727 5727,1,1,refused
+277,1,2005-02-07,grid,joint,wide,54724 71657 63858 74417,5,60,6,2.0,cost_tie,,5560 5560 5560 5727,0,0,refused
+277,1,2005-02-07,grid,level,wide,54724 71657 63858 74417,5,20,2,2.0,cost_tie,,5560 5560 5560 5727,0,0,refused
+277,1,2005-02-07,grid,joint,narrow,54724 71657 63858 74417,5,60,6,2.0,cost_tie,,5560 5560 5560 5727,0,0,refused
+277,1,2005-02-07,grid,level,narrow,54724 71657 63858 74417,5,20,2,2.0,cost_tie,,5560 5560 5560 5727,0,0,refused
+278,0,2005-02-07,grid,joint,wide,35481 22107 43106 27041,5,60,2,15.0,cost_tie,,5727 5727 - -,0,0,refused
+278,0,2005-02-07,grid,level,wide,35481 22107 43106 27041,5,20,1,23.0,issued,5727 5727 5703 5703,5727 5727 - -,0,0,unsupported
+278,0,2005-02-07,grid,joint,narrow,35481 22107 35729 43106,5,60,4,18.0,cost_tie,,5727 5727 - -,0,0,refused
+278,0,2005-02-07,grid,level,narrow,35481 22107 35729 43106,5,20,1,21.0,issued,5727 5727 5560 5560,5727 5727 - -,0,0,unsupported
+278,1,2005-02-07,grid,joint,wide,67365 59593 51630 45373,5,60,2,9.0,cost_tie,,5727 5727 5727 -,0,0,refused
+278,1,2005-02-07,grid,level,wide,67365 59593 51630 45373,5,20,2,18.0,cost_tie,,5727 5727 5727 -,0,0,refused
+278,1,2005-02-07,grid,joint,narrow,67365 59593 51630 67611,5,60,6,18.0,cost_tie,,5727 5727 5727 -,0,0,refused
+278,1,2005-02-07,grid,level,narrow,67365 59593 51630 67611,5,20,2,18.0,cost_tie,,5727 5727 5727 -,0,0,refused
+281,0,2005-02-07,grid,joint,wide,30714 26531 36953 33979,5,60,3,1.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+281,0,2005-02-07,grid,level,wide,30714 26531 36953 33979,5,20,1,1.0,issued,5561 5561 5560 5560,5560 5560 5560 5560,0,0,unsupported
+281,0,2005-02-07,grid,joint,narrow,30714 26531 36953 33979,5,60,3,1.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+281,0,2005-02-07,grid,level,narrow,30714 26531 36953 33979,5,20,1,1.0,issued,5561 5561 5560 5560,5560 5560 5560 5560,0,0,unsupported
+287,0,2005-02-07,grid,joint,wide,30811 34107 37040 26629,5,60,6,2.0,cost_tie,,5560 - - -,0,0,refused
+287,0,2005-02-07,grid,level,wide,30811 34107 37040 26629,5,20,2,2.0,cost_tie,,5560 - - -,0,0,refused
+287,0,2005-02-07,grid,joint,narrow,30811 34107 37040 26629,5,60,6,2.0,cost_tie,,5560 - - -,0,0,refused
+287,0,2005-02-07,grid,level,narrow,30811 34107 37040 26629,5,20,2,2.0,cost_tie,,5560 - - -,0,0,refused
+288,0,2005-02-07,grid,joint,wide,22250 39460 29599 27001,5,60,6,2.0,cost_tie,,- - - -,0,0,refused
+288,0,2005-02-07,grid,level,wide,22250 39460 29599 27001,5,20,2,2.0,cost_tie,,- - - -,0,0,refused
+288,0,2005-02-07,grid,joint,narrow,22250 39460 29599 27001,5,60,6,2.0,cost_tie,,- - - -,0,0,refused
+288,0,2005-02-07,grid,level,narrow,22250 39460 29599 27001,5,20,2,2.0,cost_tie,,- - - -,0,0,refused
+289,0,2005-02-07,grid,joint,wide,24424 29514 38699 31758,5,60,1,1.0,issued,5561 5561 5560 5560,5560 5560 5560 5560,0,0,unsupported
+289,0,2005-02-07,grid,level,wide,24424 29514 38699 31758,5,20,1,1.0,issued,5561 5561 5560 5560,5560 5560 5560 5560,0,0,unsupported
+289,0,2005-02-07,grid,joint,narrow,24424 24806 29514 38699,5,60,1,1.0,issued,5560 5561 5561 5560,5560 - 5560 5560,0,0,unsupported
+289,0,2005-02-07,grid,level,narrow,24424 24806 29514 38699,5,20,1,3.0,issued,5560 5561 5560 5561,5560 - 5560 5560,0,0,unsupported
+290,0,2005-02-07,grid,joint,wide,24438 22252 31863 29545,5,60,3,3.0,cost_tie,,- 5560 5560 5560,0,0,refused
+290,0,2005-02-07,grid,level,wide,24438 22252 31863 29545,5,20,1,3.0,issued,5560 5561 5561 5560,- 5560 5560 5560,0,0,unsupported
+290,0,2005-02-07,grid,joint,narrow,24438 22252 31863 24190,5,60,1,3.0,issued,5561 5561 5560 5560,- 5560 5560 -,0,0,unsupported
+290,0,2005-02-07,grid,level,narrow,24438 22252 31863 24190,5,20,2,6.0,cost_tie,,- 5560 5560 -,0,0,refused
+291,0,2005-02-07,grid,joint,wide,25000 24558 22106 29899,5,60,6,2.0,cost_tie,,- - - -,0,0,refused
+291,0,2005-02-07,grid,level,wide,25000 24558 22106 29899,5,20,2,2.0,cost_tie,,- - - -,0,0,refused
+291,0,2005-02-07,grid,joint,narrow,25000 24558 22106 29899,5,60,6,2.0,cost_tie,,- - - -,0,0,refused
+291,0,2005-02-07,grid,level,narrow,25000 24558 22106 29899,5,20,2,2.0,cost_tie,,- - - -,0,0,refused
+292,0,2005-02-07,grid,joint,wide,22105 26689 24280 31853,5,60,6,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+292,0,2005-02-07,grid,level,wide,22105 26689 24280 31853,5,20,2,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+292,0,2005-02-07,grid,joint,narrow,22105 26689 24280 31853,5,60,6,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+292,0,2005-02-07,grid,level,narrow,22105 26689 24280 31853,5,20,2,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+303,0,2005-02-17,grid,joint,wide,22111 31469 40478 19833,5,60,1,24.0,issued,5703 5727 5703 5727,5560 5560 - -,0,0,unsupported
+303,0,2005-02-17,grid,level,wide,22111 31469 40478 19833,5,20,1,33.0,issued,5727 5727 5703 5703,5560 5560 - -,0,0,unsupported
+303,0,2005-02-17,grid,joint,narrow,22111 31469 40478 19833,5,60,1,24.0,issued,5703 5727 5703 5727,5560 5560 - -,0,0,unsupported
+303,0,2005-02-17,grid,level,narrow,22111 31469 40478 19833,5,20,1,33.0,issued,5727 5727 5703 5703,5560 5560 - -,0,0,unsupported
+304,0,2005-02-17,grid,joint,wide,22109 41348 31767 27039,5,60,1,30.0,issued,5727 5703 5703 5727,5560 5560 5560 -,0,0,unsupported
+304,0,2005-02-17,grid,level,wide,22109 41348 31767 27039,5,20,1,31.0,issued,5727 5703 5727 5703,5560 5560 5560 -,0,0,unsupported
+304,0,2005-02-17,grid,joint,narrow,22109 41348 31767 22335,5,60,1,29.0,issued,5727 5703 5703 5727,5560 5560 5560 -,0,0,unsupported
+304,0,2005-02-17,grid,level,narrow,22109 41348 31767 22335,5,20,1,31.0,issued,5727 5703 5727 5703,5560 5560 5560 -,0,0,unsupported
+304,1,2005-02-17,grid,joint,wide,48439 54462 51174 79882,5,60,1,2.0,issued,5703 5561 5703 5561,5560 5560 5561 -,0,0,unsupported
+304,1,2005-02-17,grid,level,wide,48439 54462 51174 79882,5,20,1,3.0,issued,5703 5703 5561 5561,5560 5560 5561 -,0,0,unsupported
+304,1,2005-02-17,grid,joint,narrow,48439 54462 51174 79882,5,60,1,2.0,issued,5703 5561 5703 5561,5560 5560 5561 -,0,0,unsupported
+304,1,2005-02-17,grid,level,narrow,48439 54462 51174 79882,5,20,1,3.0,issued,5703 5703 5561 5561,5560 5560 5561 -,0,0,unsupported
+305,0,2005-02-17,grid,joint,wide,1259 22115 31248 43996,5,60,1,3.0,issued,5703 5561 5561 5703,- 5561 5561 -,0,0,unsupported
+305,0,2005-02-17,grid,level,wide,1259 22115 31248 43996,5,20,1,6.0,issued,5703 5703 5561 5561,- 5561 5561 -,0,0,unsupported
+305,0,2005-02-17,grid,joint,narrow,1259 22115 31248 43996,5,60,1,3.0,issued,5703 5561 5561 5703,- 5561 5561 -,0,0,unsupported
+305,0,2005-02-17,grid,level,narrow,1259 22115 31248 43996,5,20,1,6.0,issued,5703 5703 5561 5561,- 5561 5561 -,0,0,unsupported
+306,0,2005-02-17,grid,joint,wide,37925 22105 30086 17056,5,60,1,3.0,issued,5703 5561 5561 5703,5561 5561 5561 -,0,0,unsupported
+306,0,2005-02-17,grid,level,wide,37925 22105 30086 17056,5,20,1,31.0,issued,5727 5727 5703 5703,5561 5561 5561 -,0,0,unsupported
+306,0,2005-02-17,grid,joint,narrow,37925 22105 30086 17056,5,60,1,3.0,issued,5703 5561 5561 5703,5561 5561 5561 -,0,0,unsupported
+306,0,2005-02-17,grid,level,narrow,37925 22105 30086 17056,5,20,1,31.0,issued,5727 5727 5703 5703,5561 5561 5561 -,0,0,unsupported
+307,0,2005-02-17,grid,joint,wide,39148 30648 22100 31402,5,60,1,27.0,issued,5703 5703 5727 5727,- 5561 5561 -,0,0,unsupported
+307,0,2005-02-17,grid,level,wide,39148 30648 22100 31402,5,20,2,35.0,cost_tie,,- 5561 5561 -,0,0,refused
+307,0,2005-02-17,grid,joint,narrow,39148 30648 22100 31402,5,60,1,27.0,issued,5703 5703 5727 5727,- 5561 5561 -,0,0,unsupported
+307,0,2005-02-17,grid,level,narrow,39148 30648 22100 31402,5,20,2,35.0,cost_tie,,- 5561 5561 -,0,0,refused
+308,0,2005-02-17,grid,joint,wide,40867 31577 22108 13369,5,60,2,2.0,cost_tie,,- 5560 5560 -,0,0,refused
+308,0,2005-02-17,grid,level,wide,40867 31577 22108 13369,5,20,1,3.0,issued,5703 5703 5561 5561,- 5560 5560 -,0,0,unsupported
+308,0,2005-02-17,grid,joint,narrow,40867 31577 22108 13369,5,60,2,2.0,cost_tie,,- 5560 5560 -,0,0,refused
+308,0,2005-02-17,grid,level,narrow,40867 31577 22108 13369,5,20,1,3.0,issued,5703 5703 5561 5561,- 5560 5560 -,0,0,unsupported
+310,0,2005-02-17,grid,joint,wide,41091 22109 31937 43208,5,60,2,31.0,cost_tie,,- 5560 5560 -,0,0,refused
+310,0,2005-02-17,grid,level,wide,41091 22109 31937 43208,5,20,1,31.0,issued,5727 5727 5703 5703,- 5560 5560 -,0,0,unsupported
+310,0,2005-02-17,grid,joint,narrow,41091 22109 31937 21737,5,60,1,31.0,issued,5727 5703 5703 5727,- 5560 5560 -,0,0,unsupported
+310,0,2005-02-17,grid,level,narrow,41091 22109 31937 21737,5,20,2,32.0,cost_tie,,- 5560 5560 -,0,0,refused
+311,0,2005-02-17,grid,joint,wide,41755 22112 31705 25877,5,60,1,8.0,issued,5560 5703 5703 5560,- 5560 5560 -,0,0,unsupported
+311,0,2005-02-17,grid,level,wide,41755 22112 31705 25877,5,20,1,24.0,issued,5727 5727 5703 5703,- 5560 5560 -,0,0,unsupported
+311,0,2005-02-17,grid,joint,narrow,41755 22112 31705 25877,5,60,1,8.0,issued,5560 5703 5703 5560,- 5560 5560 -,0,0,unsupported
+311,0,2005-02-17,grid,level,narrow,41755 22112 31705 25877,5,20,1,24.0,issued,5727 5727 5703 5703,- 5560 5560 -,0,0,unsupported
+313,0,2005-02-17,grid,joint,wide,41373 31437 22112 29166,5,60,1,9.0,issued,5727 5703 5727 5703,- 5560 5560 -,0,0,unsupported
+313,0,2005-02-17,grid,level,wide,41373 31437 22112 29166,5,20,1,9.0,issued,5727 5703 5727 5703,- 5560 5560 -,0,0,unsupported
+313,0,2005-02-17,grid,joint,narrow,41373 31437 22112 29166,5,60,1,9.0,issued,5727 5703 5727 5703,- 5560 5560 -,0,0,unsupported
+313,0,2005-02-17,grid,level,narrow,41373 31437 22112 29166,5,20,1,9.0,issued,5727 5703 5727 5703,- 5560 5560 -,0,0,unsupported
+314,0,2005-02-17,grid,joint,wide,36581 26484 30616 33771,5,60,4,2.0,cost_tie,,- - - -,0,0,refused
+314,0,2005-02-17,grid,level,wide,36581 26484 30616 33771,5,20,1,4.0,issued,5560 5561 5561 5560,- - - -,0,0,unsupported
+314,0,2005-02-17,grid,joint,narrow,36581 26484 30616 33771,5,60,4,2.0,cost_tie,,- - - -,0,0,refused
+314,0,2005-02-17,grid,level,narrow,36581 26484 30616 33771,5,20,1,4.0,issued,5560 5561 5561 5560,- - - -,0,0,unsupported
+315,0,2005-02-17,grid,joint,wide,26099 30474 36803 33855,5,60,6,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+315,0,2005-02-17,grid,level,wide,26099 30474 36803 33855,5,20,2,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+315,0,2005-02-17,grid,joint,narrow,26099 30474 36803 33855,5,60,6,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+315,0,2005-02-17,grid,level,narrow,26099 30474 36803 33855,5,20,2,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+316,0,2005-02-17,grid,joint,wide,33871 36527 30530 26351,5,60,6,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+316,0,2005-02-17,grid,level,wide,33871 36527 30530 26351,5,20,2,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+316,0,2005-02-17,grid,joint,narrow,33871 36527 30530 26351,5,60,6,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+316,0,2005-02-17,grid,level,narrow,33871 36527 30530 26351,5,20,2,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+318,0,2005-02-17,grid,joint,wide,34859 32141 29846 23801,5,60,1,4.0,issued,5561 5703 5703 5561,- 5560 5560 5560,0,0,unsupported
+318,0,2005-02-17,grid,level,wide,34859 32141 29846 23801,5,20,2,36.0,cost_tie,,- 5560 5560 5560,0,0,refused
+318,0,2005-02-17,grid,joint,narrow,34859 32141 29846 23801,5,60,1,4.0,issued,5561 5703 5703 5561,- 5560 5560 5560,0,0,unsupported
+318,0,2005-02-17,grid,level,narrow,34859 32141 29846 23801,5,20,2,36.0,cost_tie,,- 5560 5560 5560,0,0,refused
+319,0,2005-02-17,grid,joint,wide,35003 29920 25433 27563,5,60,4,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+319,0,2005-02-17,grid,level,wide,35003 29920 25433 27563,5,20,2,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+319,0,2005-02-17,grid,joint,narrow,35003 29920 25433 27563,5,60,4,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+319,0,2005-02-17,grid,level,narrow,35003 29920 25433 27563,5,20,2,2.0,cost_tie,,5560 5560 5560 5560,0,0,refused
+320,0,2005-02-17,grid,joint,wide,27958 30424 25820 32817,5,60,6,8.0,cost_tie,,- - - -,0,0,refused
+320,0,2005-02-17,grid,level,wide,27958 30424 25820 32817,5,20,2,8.0,cost_tie,,- - - -,0,0,refused
+320,0,2005-02-17,grid,joint,narrow,27958 30424 25820 32817,5,60,6,8.0,cost_tie,,- - - -,0,0,refused
+320,0,2005-02-17,grid,level,narrow,27958 30424 25820 32817,5,20,2,8.0,cost_tie,,- - - -,0,0,refused
+323,0,2005-02-18,grid,joint,wide,27024 24711 30143 23187,5,60,1,26.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+323,0,2005-02-18,grid,level,wide,27024 24711 30143 23187,5,20,1,30.0,issued,5727 5703 5703 5727,5703 5703 5703 5703,0,0,unsupported
+323,0,2005-02-18,grid,joint,narrow,27024 24711 30143 23187,5,60,1,26.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+323,0,2005-02-18,grid,level,narrow,27024 24711 30143 23187,5,20,1,30.0,issued,5727 5703 5703 5727,5703 5703 5703 5703,0,0,unsupported
+324,0,2005-02-18,grid,joint,wide,22103 23158 24254 25682,5,60,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+324,0,2005-02-18,grid,level,wide,22103 23158 24254 25682,5,20,2,36.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+324,0,2005-02-18,grid,joint,narrow,22103 23158 24254 25682,5,60,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+324,0,2005-02-18,grid,level,narrow,22103 23158 24254 25682,5,20,2,36.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+325,0,2005-02-18,grid,joint,wide,29084 25881 23936 22954,5,60,1,29.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+325,0,2005-02-18,grid,level,wide,29084 25881 23936 22954,5,20,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+325,0,2005-02-18,grid,joint,narrow,29084 25881 23936 22954,5,60,1,29.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+325,0,2005-02-18,grid,level,narrow,29084 25881 23936 22954,5,20,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+326,0,2005-02-18,grid,joint,wide,28003 25638 24000 22988,5,60,6,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+326,0,2005-02-18,grid,level,wide,28003 25638 24000 22988,5,20,2,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+326,0,2005-02-18,grid,joint,narrow,28003 25638 24000 22988,5,60,6,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+326,0,2005-02-18,grid,level,narrow,28003 25638 24000 22988,5,20,2,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+327,0,2005-02-18,grid,joint,wide,28357 25762 24043 23029,5,60,1,18.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+327,0,2005-02-18,grid,level,wide,28357 25762 24043 23029,5,20,1,39.0,issued,5560 5560 5703 5703,5703 5703 5703 5703,0,0,unsupported
+327,0,2005-02-18,grid,joint,narrow,28357 25762 24043 23029,5,60,1,18.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+327,0,2005-02-18,grid,level,narrow,28357 25762 24043 23029,5,20,1,39.0,issued,5560 5560 5703 5703,5703 5703 5703 5703,0,0,unsupported
+328,0,2005-02-18,grid,joint,wide,28995 26585 24591 23147,5,60,1,31.0,issued,5727 5703 5727 5703,5703 5703 5703 5703,0,0,unsupported
+328,0,2005-02-18,grid,level,wide,28995 26585 24591 23147,5,20,2,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+328,0,2005-02-18,grid,joint,narrow,28995 26585 24591 23147,5,60,1,31.0,issued,5727 5703 5727 5703,5703 5703 5703 5703,0,0,unsupported
+328,0,2005-02-18,grid,level,narrow,28995 26585 24591 23147,5,20,2,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+329,0,2005-02-18,grid,joint,wide,22126 36445 3054 43650,5,60,2,16.0,cost_tie,,5727 5727 - -,0,0,refused
+329,0,2005-02-18,grid,level,wide,22126 36445 3054 43650,5,20,1,16.0,issued,5130 5130 5727 5727,5727 5727 - -,0,0,unsupported
+329,0,2005-02-18,grid,joint,narrow,22126 36445 3054 43650,5,60,2,16.0,cost_tie,,5727 5727 - -,0,0,refused
+329,0,2005-02-18,grid,level,narrow,22126 36445 3054 43650,5,20,1,16.0,issued,5130 5130 5727 5727,5727 5727 - -,0,0,unsupported
+329,1,2005-02-18,grid,joint,wide,69366 60471 52123 83453,5,60,1,3.0,issued,5703 5727 5727 5703,5727 5727 5727 -,0,0,unsupported
+329,1,2005-02-18,grid,level,wide,69366 60471 52123 83453,5,20,1,18.0,issued,5727 5727 5703 5703,5727 5727 5727 -,0,0,unsupported
+329,1,2005-02-18,grid,joint,narrow,69366 60471 52123 83453,5,60,1,3.0,issued,5703 5727 5727 5703,5727 5727 5727 -,0,0,unsupported
+329,1,2005-02-18,grid,level,narrow,69366 60471 52123 83453,5,20,1,18.0,issued,5727 5727 5703 5703,5727 5727 5727 -,0,0,unsupported
+330,0,2005-02-18,grid,joint,wide,24513 26927 29754 23310,5,60,1,70.0,issued,5560 5703 5703 5560,5703 5703 5703 5703,0,0,unsupported
+330,0,2005-02-18,grid,level,wide,24513 26927 29754 23310,5,20,1,70.0,issued,5560 5703 5703 5560,5703 5703 5703 5703,0,0,unsupported
+330,0,2005-02-18,grid,joint,narrow,24513 26927 29754 23310,5,60,1,70.0,issued,5560 5703 5703 5560,5703 5703 5703 5703,0,0,unsupported
+330,0,2005-02-18,grid,level,narrow,24513 26927 29754 23310,5,20,1,70.0,issued,5560 5703 5703 5560,5703 5703 5703 5703,0,0,unsupported
+331,0,2005-02-18,grid,joint,wide,29335 26346 24492 23321,5,60,1,30.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+331,0,2005-02-18,grid,level,wide,29335 26346 24492 23321,5,20,2,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+331,0,2005-02-18,grid,joint,narrow,29335 26346 24492 23321,5,60,1,30.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+331,0,2005-02-18,grid,level,narrow,29335 26346 24492 23321,5,20,2,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+332,0,2005-02-18,grid,joint,wide,28093 25757 22949 23985,5,60,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+332,0,2005-02-18,grid,level,wide,28093 25757 22949 23985,5,20,2,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+332,0,2005-02-18,grid,joint,narrow,28093 25757 22949 23985,5,60,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+332,0,2005-02-18,grid,level,narrow,28093 25757 22949 23985,5,20,2,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+333,0,2005-02-18,grid,joint,wide,27217 24325 25395 22795,5,60,2,29.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+333,0,2005-02-18,grid,level,wide,27217 24325 25395 22795,5,20,1,29.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+333,0,2005-02-18,grid,joint,narrow,27217 24325 25395 22795,5,60,2,29.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+333,0,2005-02-18,grid,level,narrow,27217 24325 25395 22795,5,20,1,29.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+334,0,2005-02-18,grid,joint,wide,27250 25303 29766 23984,5,60,6,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+334,0,2005-02-18,grid,level,wide,27250 25303 29766 23984,5,20,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+334,0,2005-02-18,grid,joint,narrow,27250 25303 29766 23984,5,60,6,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+334,0,2005-02-18,grid,level,narrow,27250 25303 29766 23984,5,20,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+335,0,2005-02-18,grid,joint,wide,28873 26576 24976 23958,5,60,2,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+335,0,2005-02-18,grid,level,wide,28873 26576 24976 23958,5,20,2,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+335,0,2005-02-18,grid,joint,narrow,28873 26576 24976 23958,5,60,2,33.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+335,0,2005-02-18,grid,level,narrow,28873 26576 24976 23958,5,20,2,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+336,0,2005-02-18,grid,joint,wide,31652 28987 26937 25061,5,60,3,31.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+336,0,2005-02-18,grid,level,wide,31652 28987 26937 25061,5,20,1,31.0,issued,5703 5703 5727 5727,5703 5703 5703 5703,0,0,unsupported
+336,0,2005-02-18,grid,joint,narrow,31652 28987 26937 25061,5,60,3,31.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+336,0,2005-02-18,grid,level,narrow,31652 28987 26937 25061,5,20,1,31.0,issued,5703 5703 5727 5727,5703 5703 5703 5703,0,0,unsupported
+337,0,2005-02-18,grid,joint,wide,27066 23726 25589 24628,5,60,2,33.0,cost_tie,,5703 5703 5703 -,0,0,refused
+337,0,2005-02-18,grid,level,wide,27066 23726 25589 24628,5,20,2,33.0,cost_tie,,5703 5703 5703 -,0,0,refused
+337,0,2005-02-18,grid,joint,narrow,27066 23726 25589 24628,5,60,2,33.0,cost_tie,,5703 5703 5703 -,0,0,refused
+337,0,2005-02-18,grid,level,narrow,27066 23726 25589 24628,5,20,2,33.0,cost_tie,,5703 5703 5703 -,0,0,refused
+338,0,2005-02-18,grid,joint,wide,28012 26053 24817 22959,5,60,6,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+338,0,2005-02-18,grid,level,wide,28012 26053 24817 22959,5,20,2,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+338,0,2005-02-18,grid,joint,narrow,28012 26053 24817 22959,5,60,6,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+338,0,2005-02-18,grid,level,narrow,28012 26053 24817 22959,5,20,2,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+340,0,2005-02-18,grid,joint,wide,30082 27184 22787 25650,5,60,1,31.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+340,0,2005-02-18,grid,level,wide,30082 27184 22787 25650,5,20,2,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+340,0,2005-02-18,grid,joint,narrow,30082 27184 22787 25650,5,60,1,31.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+340,0,2005-02-18,grid,level,narrow,30082 27184 22787 25650,5,20,2,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+341,0,2005-02-18,grid,joint,wide,29070 26721 25065 23892,5,60,1,30.0,issued,5703 5727 5727 5703,5703 5703 5703 5703,0,0,unsupported
+341,0,2005-02-18,grid,level,wide,29070 26721 25065 23892,5,20,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+341,0,2005-02-18,grid,joint,narrow,29070 26721 25065 23892,5,60,1,30.0,issued,5703 5727 5727 5703,5703 5703 5703 5703,0,0,unsupported
+341,0,2005-02-18,grid,level,narrow,29070 26721 25065 23892,5,20,2,32.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+342,0,2005-02-18,grid,joint,wide,29164 23905 26898 25114,5,60,1,29.0,issued,5727 5727 5703 5703,5703 - 5703 5703,0,0,unsupported
+342,0,2005-02-18,grid,level,wide,29164 23905 26898 25114,5,20,2,33.0,cost_tie,,5703 - 5703 5703,0,0,refused
+342,0,2005-02-18,grid,joint,narrow,29164 23905 26898 25114,5,60,1,29.0,issued,5727 5727 5703 5703,5703 - 5703 5703,0,0,unsupported
+342,0,2005-02-18,grid,level,narrow,29164 23905 26898 25114,5,20,2,33.0,cost_tie,,5703 - 5703 5703,0,0,refused
+343,0,2005-02-18,grid,joint,wide,30378 24538 27785 26003,5,60,3,28.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+343,0,2005-02-18,grid,level,wide,30378 24538 27785 26003,5,20,1,28.0,issued,5703 5703 5727 5727,5703 5703 5703 5703,0,0,unsupported
+343,0,2005-02-18,grid,joint,narrow,30378 24538 27785 26003,5,60,3,28.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+343,0,2005-02-18,grid,level,narrow,30378 24538 27785 26003,5,20,1,28.0,issued,5703 5703 5727 5727,5703 5703 5703 5703,0,0,unsupported
+344,0,2005-02-18,grid,joint,wide,31551 28839 26898 25422,5,60,6,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+344,0,2005-02-18,grid,level,wide,31551 28839 26898 25422,5,20,2,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+344,0,2005-02-18,grid,joint,narrow,31551 28839 26898 25422,5,60,6,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+344,0,2005-02-18,grid,level,narrow,31551 28839 26898 25422,5,20,2,34.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+345,0,2005-02-18,grid,joint,wide,26361 28219 24922 30692,5,60,6,36.0,cost_tie,,- 5703 5703 5703,0,0,refused
+345,0,2005-02-18,grid,level,wide,26361 28219 24922 30692,5,20,2,36.0,cost_tie,,- 5703 5703 5703,0,0,refused
+345,0,2005-02-18,grid,joint,narrow,26361 28219 24922 30692,5,60,6,36.0,cost_tie,,- 5703 5703 5703,0,0,refused
+345,0,2005-02-18,grid,level,narrow,26361 28219 24922 30692,5,20,2,36.0,cost_tie,,- 5703 5703 5703,0,0,refused
+346,0,2005-02-18,grid,joint,wide,29147 27147 25676 24691,5,60,4,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+346,0,2005-02-18,grid,level,wide,29147 27147 25676 24691,5,20,2,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+346,0,2005-02-18,grid,joint,narrow,29147 27147 25676 24691,5,60,4,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+346,0,2005-02-18,grid,level,narrow,29147 27147 25676 24691,5,20,2,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+347,0,2005-02-18,grid,joint,wide,30941 27892 25784 24614,5,60,6,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+347,0,2005-02-18,grid,level,wide,30941 27892 25784 24614,5,20,2,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+347,0,2005-02-18,grid,joint,narrow,30941 27892 25784 24614,5,60,6,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+347,0,2005-02-18,grid,level,narrow,30941 27892 25784 24614,5,20,2,35.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+347,1,2005-02-18,grid,joint,wide,77820 75292 70730 73774,5,60,1,22.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+347,1,2005-02-18,grid,level,wide,77820 75292 70730 73774,5,20,1,24.0,issued,5703 5703 5727 5727,5703 5703 5703 5703,0,0,unsupported
+347,1,2005-02-18,grid,joint,narrow,77820 75292 70730 73774,5,60,1,22.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+347,1,2005-02-18,grid,level,narrow,77820 75292 70730 73774,5,20,1,24.0,issued,5703 5703 5727 5727,5703 5703 5703 5703,0,0,unsupported
+349,0,2005-02-18,grid,joint,wide,29381 27404 26137 25222,5,60,1,2.0,issued,5703 5561 5561 5703,5703 5703 5703 5703,0,0,unsupported
+349,0,2005-02-18,grid,level,wide,29381 27404 26137 25222,5,20,1,21.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+349,0,2005-02-18,grid,joint,narrow,29381 27404 26137 25222,5,60,1,2.0,issued,5703 5561 5561 5703,5703 5703 5703 5703,0,0,unsupported
+349,0,2005-02-18,grid,level,narrow,29381 27404 26137 25222,5,20,1,21.0,issued,5703 5727 5703 5727,5703 5703 5703 5703,0,0,unsupported
+350,0,2005-02-18,grid,joint,wide,32665 30414 28819 24627,5,60,2,29.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+350,0,2005-02-18,grid,level,wide,32665 30414 28819 24627,5,20,1,29.0,issued,5703 5703 5727 5727,5703 5703 5703 5703,0,0,unsupported
+350,0,2005-02-18,grid,joint,narrow,32665 30414 28819 24627,5,60,2,29.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+350,0,2005-02-18,grid,level,narrow,32665 30414 28819 24627,5,20,1,29.0,issued,5703 5703 5727 5727,5703 5703 5703 5703,0,0,unsupported
+351,0,2005-02-18,grid,joint,wide,30543 28467 26918 25865,5,60,6,36.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+351,0,2005-02-18,grid,level,wide,30543 28467 26918 25865,5,20,2,36.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+351,0,2005-02-18,grid,joint,narrow,30543 28467 26918 25865,5,60,6,36.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+351,0,2005-02-18,grid,level,narrow,30543 28467 26918 25865,5,20,2,36.0,cost_tie,,5703 5703 5703 5703,0,0,refused
+362,0,2005-03-02,grid,joint,wide,1072 27748 1542 37558,5,60,2,1.0,cost_tie,,- - - 5560,0,0,refused
+362,0,2005-03-02,grid,level,wide,1072 27748 1542 37558,5,20,1,3.0,issued,5561 5560 5560 5561,- - - 5560,0,0,unsupported
+362,0,2005-03-02,grid,joint,narrow,1072 27748 1542 37558,5,60,2,1.0,cost_tie,,- - - 5560,0,0,refused
+362,0,2005-03-02,grid,level,narrow,1072 27748 1542 37558,5,20,1,3.0,issued,5561 5560 5560 5561,- - - 5560,0,0,unsupported

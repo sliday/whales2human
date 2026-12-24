@@ -1,0 +1,3 @@
+codas 1398 noise 476 bouts 111 stretches 87
+random test codas: true 69.8, moved marks [55.9 60.2 67.3], p 0.020
+stretches kept out (twins not dropped): true 61.1, moved marks [46.1 51.7 59. ], p 0.030

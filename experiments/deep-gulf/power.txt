@@ -1,0 +1,8 @@
+share of the hours 0.00 (fades in 4 h), of the week 0.00: A -0.00, held in 4%; B +0.00, held in 4%
+share of the hours 0.00 (fades in 4 h), of the week 0.05: A +0.04, held in 55%; B +0.02, held in 11%
+share of the hours 0.05 (fades in 4 h), of the week 0.00: A +0.03, held in 26%; B +0.03, held in 28%
+share of the hours 0.07 (fades in 4 h), of the week 0.00: A +0.04, held in 57%; B +0.05, held in 56%
+share of the hours 0.10 (fades in 4 h), of the week 0.00: A +0.06, held in 82%; B +0.06, held in 78%
+share of the hours 0.15 (fades in 4 h), of the week 0.00: A +0.09, held in 98%; B +0.10, held in 96%
+share of the hours 0.20 (fades in 4 h), of the week 0.00: A +0.13, held in 100%; B +0.13, held in 100%
+share of the hours 0.20 (fades in 4 h), of the week 0.05: A +0.17, held in 100%; B +0.14, held in 100%

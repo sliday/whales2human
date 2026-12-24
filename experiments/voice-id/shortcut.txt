@@ -1,0 +1,21 @@
+full
+sw140b Focal=0 low high; 1 low high: 42 2 21 17
+n bit wins losses ties accuracy level 82 34 7 41 0.664634 0.884146
+covered original same opposite balanced 82 0.884146 0.821557 0.149354 0.485456
+sw143a Focal=0 low high; 1 low high: 30 1 1 23
+n bit wins losses ties accuracy level 55 46 3 6 0.890909 0.909091
+covered original same opposite balanced 55 0.909091 0.851099 0.115715 0.483407
+sw140a Focal=0 low high; 1 low high: 25 0 1 11
+n bit wins losses ties accuracy level 37 29 1 7 0.878378 0.864865
+covered original same opposite balanced 37 0.864865 0.875131 0.030844 0.452988
+disjoint recipients
+sw140b Focal=0 low high; 1 low high: 22 2 8 7
+n bit wins losses ties accuracy level 39 16 2 21 0.679487 0.884615
+covered original same opposite balanced 39 0.884615 0.782995 0.144026 0.463510
+sw143a Focal=0 low high; 1 low high: 11 1 0 11
+n bit wins losses ties accuracy level 23 19 2 2 0.869565 0.913043
+covered original same opposite balanced 23 0.913043 0.846348 0.115942 0.481145
+sw140a Focal=0 low high; 1 low high: 11 0 1 5
+n bit wins losses ties accuracy level 17 13 1 3 0.852941 0.823529
+covered original same opposite balanced 17 0.823529 0.865114 0.043786 0.454450
+compatible with class shortcut by diagnostic: False

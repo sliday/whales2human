@@ -1,0 +1,258 @@
+Remote support {'clipped': 0, 'distinct 7 1': 97, 'distinct 7 2': 281, 'distinct 7 3': 12, 'distinct 7 4': 1, 'distinct 8 1': 3, 'distinct 8 2': 274, 'distinct 8 3': 18, 'distinct 8 4': 1, 'row_copies': 78, 'slide 7 1': 123, 'slide 7 2': 1413, 'slide 7 3': 220, 'slide 7 4': 4, 'slide 8 1': 8, 'slide 8 2': 1046, 'slide 8 3': 244, 'slide 8 4': 4}
+S04 support {'clipped': 152, 'distinct 7 1': 92, 'distinct 7 2': 198, 'distinct 7 3': 8, 'distinct 8 1': 26, 'distinct 8 2': 194, 'distinct 8 3': 10, 'row_copies': 0, 'slide 7 1': 463, 'slide 7 2': 1034, 'slide 7 3': 136, 'slide 7 4': 4, 'slide 8 1': 354, 'slide 8 2': 806, 'slide 8 3': 152, 'slide 8 4': 4}
+counts single false double issued exact other issued_other proposals
+Remote spectrum calibration 60 0.7356261565011499
+inclusive 97 1 281 55 54.0 13 0 56
+primary 97 1 281 55 54.0 13 0 56
+minor 1 0 0 29 3 2.0 0 0 3
+minor 2 0 0 144 29 29.0 0 0 29
+minor 3 0 0 108 23 23.0 0 0 23
+matched wins files 37.0 15 50 1 50 4 4.0 0 0 5
+drop stem CETI22-027 96 1 253 41 40.0 13 0 42
+drop stem CETI23-037 95 1 269 55 54.0 13 0 56
+drop stem CETI23-038 95 1 275 55 54.0 13 0 56
+drop stem CETI23-070 96 1 281 55 54.0 13 0 56
+drop stem CETI23-086 95 1 279 55 54.0 13 0 56
+drop stem CETI23-093 97 1 280 55 54.0 13 0 56
+drop stem CETI23-093b 96 1 281 55 54.0 13 0 56
+drop stem CETI23-104 93 1 281 55 54.0 13 0 56
+drop stem CETI23-109 95 1 275 54 53.0 13 0 55
+drop stem CETI23-116 96 1 280 55 54.0 13 0 56
+drop stem CETI23-131 97 1 280 55 54.0 13 0 56
+drop stem CETI23-157 97 1 277 54 53.0 13 0 55
+drop stem CETI23-163 95 1 277 55 54.0 13 0 56
+drop stem CETI23-163b 95 1 280 55 54.0 13 0 56
+drop stem CETI23-163c 96 1 281 55 54.0 13 0 56
+drop stem CETI23-164 93 1 279 55 54.0 13 0 56
+drop stem CETI23-181 96 0 279 55 54.0 13 0 55
+drop stem CETI23-184 97 1 278 55 54.0 13 0 56
+drop stem CETI23-190 96 1 275 54 54.0 13 0 55
+drop stem CETI23-203 93 1 255 53 52.0 9 0 54
+drop stem CETI23-203b 96 1 270 52 51.0 11 0 53
+drop stem CETI23-203c 97 1 279 55 54.0 13 0 56
+drop stem CETI23-205 97 1 280 55 54.0 13 0 56
+drop stem CETI23-213 93 1 272 52 51.0 13 0 53
+drop stem CETI23-213b 97 1 278 53 52.0 13 0 54
+drop stem CETI23-222 74 1 235 51 50.0 9 0 52
+drop stem CETI23-223 68 1 217 44 43.0 12 0 45
+drop stem CETI23-224 93 1 268 53 52.0 12 0 54
+drop stem CETI23-225 95 1 263 48 47.0 12 0 49
+drop stem CETI23-232 95 1 280 55 54.0 13 0 56
+drop stem CETI23-239 96 1 273 51 50.0 13 0 52
+drop block 2022-07-09 96 1 253 41 40.0 13 0 42
+drop block 2023-03-01 96 1 281 55 54.0 13 0 56
+drop block 2023-03-02 95 1 279 55 54.0 13 0 56
+drop block 2023-03-03 93 1 281 55 54.0 13 0 56
+drop block 2023-03-04 94 1 274 54 53.0 13 0 55
+drop block 2023-03-07 97 1 277 54 53.0 13 0 55
+drop block 2023-03-10 97 1 278 55 54.0 13 0 56
+drop block 2023-03-13 95 1 262 48 47.0 12 0 49
+drop block 2023-03-15 95 1 280 55 54.0 13 0 56
+drop block CETI23-037 95 1 269 55 54.0 13 0 56
+drop block CETI23-038 95 1 275 55 54.0 13 0 56
+drop block CETI23-093 96 1 280 55 54.0 13 0 56
+drop block CETI23-131 97 1 280 55 54.0 13 0 56
+drop block CETI23-163 92 1 276 55 54.0 13 0 56
+drop block CETI23-164 93 1 279 55 54.0 13 0 56
+drop block CETI23-181 96 0 279 55 54.0 13 0 55
+drop block CETI23-190 96 1 275 54 54.0 13 0 55
+drop block CETI23-203 92 1 242 50 49.0 7 0 51
+drop block CETI23-213 93 1 269 50 49.0 13 0 51
+drop block CETI23-222 74 1 235 51 50.0 9 0 52
+drop block CETI23-223 68 1 217 44 43.0 12 0 45
+drop block CETI23-224 93 1 268 53 52.0 12 0 54
+drop block CETI23-239 96 1 273 51 50.0 13 0 52
+Remote level calibration 60 0.9592608368100006
+inclusive 97 3 281 82 76.0 13 1 86
+primary 97 3 281 82 76.0 13 1 86
+minor 1 0 0 29 2 2.0 0 0 2
+minor 2 0 0 144 40 38.0 0 0 40
+minor 3 0 0 108 40 36.0 0 0 40
+matched wins files 33.0 15 50 3 50 10 10.0 0 0 13
+drop stem CETI22-027 96 3 253 72 67.0 13 1 76
+drop stem CETI23-037 95 3 269 78 72.0 13 1 82
+drop stem CETI23-038 95 3 275 81 75.0 13 1 85
+drop stem CETI23-070 96 3 281 82 76.0 13 1 86
+drop stem CETI23-086 95 3 279 80 74.0 13 1 84
+drop stem CETI23-093 97 3 280 81 75.0 13 1 85
+drop stem CETI23-093b 96 3 281 82 76.0 13 1 86
+drop stem CETI23-104 93 3 281 82 76.0 13 1 86
+drop stem CETI23-109 95 1 275 79 73.0 13 1 81
+drop stem CETI23-116 96 3 280 82 76.0 13 1 86
+drop stem CETI23-131 97 3 280 82 76.0 13 1 86
+drop stem CETI23-157 97 3 277 82 76.0 13 1 86
+drop stem CETI23-163 95 3 277 82 76.0 13 1 86
+drop stem CETI23-163b 95 3 280 82 76.0 13 1 86
+drop stem CETI23-163c 96 3 281 82 76.0 13 1 86
+drop stem CETI23-164 93 3 279 82 76.0 13 1 86
+drop stem CETI23-181 96 3 279 82 76.0 13 1 86
+drop stem CETI23-184 97 3 278 81 75.0 13 1 85
+drop stem CETI23-190 96 3 275 81 75.0 13 1 85
+drop stem CETI23-203 93 3 255 71 67.0 9 1 75
+drop stem CETI23-203b 96 3 270 79 73.0 11 1 83
+drop stem CETI23-203c 97 3 279 80 74.0 13 1 84
+drop stem CETI23-205 97 3 280 82 76.0 13 1 86
+drop stem CETI23-213 93 2 272 79 73.0 13 1 82
+drop stem CETI23-213b 97 3 278 81 75.0 13 1 85
+drop stem CETI23-222 74 3 235 69 65.0 9 0 72
+drop stem CETI23-223 68 3 217 66 61.0 12 1 70
+drop stem CETI23-224 93 3 268 75 69.0 12 1 79
+drop stem CETI23-225 95 3 263 81 75.0 12 1 85
+drop stem CETI23-232 95 3 280 82 76.0 13 1 86
+drop stem CETI23-239 96 3 273 80 74.0 13 1 84
+drop block 2022-07-09 96 3 253 72 67.0 13 1 76
+drop block 2023-03-01 96 3 281 82 76.0 13 1 86
+drop block 2023-03-02 95 3 279 80 74.0 13 1 84
+drop block 2023-03-03 93 3 281 82 76.0 13 1 86
+drop block 2023-03-04 94 1 274 79 73.0 13 1 81
+drop block 2023-03-07 97 3 277 82 76.0 13 1 86
+drop block 2023-03-10 97 3 278 81 75.0 13 1 85
+drop block 2023-03-13 95 3 262 81 75.0 12 1 85
+drop block 2023-03-15 95 3 280 82 76.0 13 1 86
+drop block CETI23-037 95 3 269 78 72.0 13 1 82
+drop block CETI23-038 95 3 275 81 75.0 13 1 85
+drop block CETI23-093 96 3 280 81 75.0 13 1 85
+drop block CETI23-131 97 3 280 82 76.0 13 1 86
+drop block CETI23-163 92 3 276 82 76.0 13 1 86
+drop block CETI23-164 93 3 279 82 76.0 13 1 86
+drop block CETI23-181 96 3 279 82 76.0 13 1 86
+drop block CETI23-190 96 3 275 81 75.0 13 1 85
+drop block CETI23-203 92 3 242 66 62.0 7 1 70
+drop block CETI23-213 93 2 269 78 72.0 13 1 81
+drop block CETI23-222 74 3 235 69 65.0 9 0 72
+drop block CETI23-223 68 3 217 66 61.0 12 1 70
+drop block CETI23-224 93 3 268 75 69.0 12 1 79
+drop block CETI23-239 96 3 273 80 74.0 13 1 84
+Remote earlier calibration 60 0.563630394974851
+inclusive 97 2 281 3 2.0 13 0 5
+primary 97 2 281 3 2.0 13 0 5
+minor 1 0 0 29 1 1.0 0 0 1
+minor 2 0 0 144 0 0.0 0 0 0
+minor 3 0 0 108 2 1.0 0 0 2
+matched wins files 22.0 15 50 1 50 1 1.0 0 0 2
+drop stem CETI22-027 96 2 253 3 2.0 13 0 5
+drop stem CETI23-037 95 2 269 3 2.0 13 0 5
+drop stem CETI23-038 95 2 275 3 2.0 13 0 5
+drop stem CETI23-070 96 2 281 3 2.0 13 0 5
+drop stem CETI23-086 95 2 279 3 2.0 13 0 5
+drop stem CETI23-093 97 2 280 3 2.0 13 0 5
+drop stem CETI23-093b 96 2 281 3 2.0 13 0 5
+drop stem CETI23-104 93 2 281 3 2.0 13 0 5
+drop stem CETI23-109 95 2 275 3 2.0 13 0 5
+drop stem CETI23-116 96 2 280 3 2.0 13 0 5
+drop stem CETI23-131 97 2 280 3 2.0 13 0 5
+drop stem CETI23-157 97 2 277 3 2.0 13 0 5
+drop stem CETI23-163 95 2 277 3 2.0 13 0 5
+drop stem CETI23-163b 95 2 280 3 2.0 13 0 5
+drop stem CETI23-163c 96 2 281 3 2.0 13 0 5
+drop stem CETI23-164 93 2 279 3 2.0 13 0 5
+drop stem CETI23-181 96 2 279 3 2.0 13 0 5
+drop stem CETI23-184 97 2 278 3 2.0 13 0 5
+drop stem CETI23-190 96 2 275 3 2.0 13 0 5
+drop stem CETI23-203 93 2 255 3 2.0 9 0 5
+drop stem CETI23-203b 96 2 270 3 2.0 11 0 5
+drop stem CETI23-203c 97 2 279 3 2.0 13 0 5
+drop stem CETI23-205 97 2 280 3 2.0 13 0 5
+drop stem CETI23-213 93 1 272 2 1.0 13 0 3
+drop stem CETI23-213b 97 2 278 3 2.0 13 0 5
+drop stem CETI23-222 74 2 235 2 1.0 9 0 4
+drop stem CETI23-223 68 1 217 2 2.0 12 0 3
+drop stem CETI23-224 93 2 268 3 2.0 12 0 5
+drop stem CETI23-225 95 2 263 3 2.0 12 0 5
+drop stem CETI23-232 95 2 280 3 2.0 13 0 5
+drop stem CETI23-239 96 2 273 3 2.0 13 0 5
+drop block 2022-07-09 96 2 253 3 2.0 13 0 5
+drop block 2023-03-01 96 2 281 3 2.0 13 0 5
+drop block 2023-03-02 95 2 279 3 2.0 13 0 5
+drop block 2023-03-03 93 2 281 3 2.0 13 0 5
+drop block 2023-03-04 94 2 274 3 2.0 13 0 5
+drop block 2023-03-07 97 2 277 3 2.0 13 0 5
+drop block 2023-03-10 97 2 278 3 2.0 13 0 5
+drop block 2023-03-13 95 2 262 3 2.0 12 0 5
+drop block 2023-03-15 95 2 280 3 2.0 13 0 5
+drop block CETI23-037 95 2 269 3 2.0 13 0 5
+drop block CETI23-038 95 2 275 3 2.0 13 0 5
+drop block CETI23-093 96 2 280 3 2.0 13 0 5
+drop block CETI23-131 97 2 280 3 2.0 13 0 5
+drop block CETI23-163 92 2 276 3 2.0 13 0 5
+drop block CETI23-164 93 2 279 3 2.0 13 0 5
+drop block CETI23-181 96 2 279 3 2.0 13 0 5
+drop block CETI23-190 96 2 275 3 2.0 13 0 5
+drop block CETI23-203 92 2 242 3 2.0 7 0 5
+drop block CETI23-213 93 1 269 2 1.0 13 0 3
+drop block CETI23-222 74 2 235 2 1.0 9 0 4
+drop block CETI23-223 68 1 217 2 2.0 12 0 3
+drop block CETI23-224 93 2 268 3 2.0 12 0 5
+drop block CETI23-239 96 2 273 3 2.0 13 0 5
+S04 spectrum calibration 97 0.7084589880094553
+inclusive 92 9 198 87 86.0 8 1 97
+primary 60 5 83 34 34.0 3 0 39
+minor 1 0 0 14 8 8.0 0 0 8
+minor 2 0 0 47 17 17.0 0 0 17
+minor 3 0 0 22 9 9.0 0 0 9
+matched wins files 20.0 7 28 3 28 12 12.0 0 0 15
+drop stem sw140a_Coda_15 58 5 81 33 33.0 3 0 38
+drop stem sw140a_Coda_16 59 5 82 33 33.0 3 0 38
+drop stem sw140b_Coda_11 54 5 76 31 31.0 3 0 36
+drop stem sw140b_Coda_12 60 5 79 31 31.0 3 0 36
+drop stem sw140b_Coda_13 55 4 79 32 32.0 3 0 36
+drop stem sw140b_Coda_25 56 5 71 29 29.0 2 0 34
+drop stem sw140b_Coda_27 46 4 65 25 25.0 3 0 29
+drop stem sw140b_Coda_28 53 5 72 32 32.0 3 0 37
+drop stem sw140b_Coda_30 56 5 82 34 34.0 3 0 39
+drop stem sw140b_Coda_31 56 5 77 30 30.0 3 0 35
+drop stem sw140b_Coda_33 60 5 75 32 32.0 3 0 37
+drop stem sw140b_Coda_36 52 3 76 33 33.0 1 0 36
+drop stem sw140b_Coda_38 58 5 83 34 34.0 3 0 39
+drop stem sw143a_Coda_4 59 5 83 34 34.0 3 0 39
+drop stem sw143a_Coda_7 58 4 81 33 33.0 3 0 37
+drop block 2018-05-20 3 1 2 1 1.0 0 0 2
+drop block 2018-05-23 57 4 81 33 33.0 3 0 37
+S04 level calibration 97 0.9519019656037051
+inclusive 92 3 198 120 120.0 8 3 126
+primary 60 3 83 38 38.0 3 0 41
+minor 1 0 0 14 12 12.0 0 0 12
+minor 2 0 0 47 18 18.0 0 0 18
+minor 3 0 0 22 8 8.0 0 0 8
+matched wins files 26.0 7 28 0 28 12 12.0 0 0 12
+drop stem sw140a_Coda_15 58 3 81 38 38.0 3 0 41
+drop stem sw140a_Coda_16 59 3 82 37 37.0 3 0 40
+drop stem sw140b_Coda_11 54 3 76 36 36.0 3 0 39
+drop stem sw140b_Coda_12 60 3 79 34 34.0 3 0 37
+drop stem sw140b_Coda_13 55 3 79 37 37.0 3 0 40
+drop stem sw140b_Coda_25 56 3 71 30 30.0 2 0 33
+drop stem sw140b_Coda_27 46 2 65 32 32.0 3 0 34
+drop stem sw140b_Coda_28 53 2 72 32 32.0 3 0 34
+drop stem sw140b_Coda_30 56 3 82 37 37.0 3 0 40
+drop stem sw140b_Coda_31 56 3 77 35 35.0 3 0 38
+drop stem sw140b_Coda_33 60 3 75 36 36.0 3 0 39
+drop stem sw140b_Coda_36 52 2 76 36 36.0 1 0 38
+drop stem sw140b_Coda_38 58 3 83 38 38.0 3 0 41
+drop stem sw143a_Coda_4 59 3 83 38 38.0 3 0 41
+drop stem sw143a_Coda_7 58 3 81 36 36.0 3 0 39
+drop block 2018-05-20 3 0 2 2 2.0 0 0 2
+drop block 2018-05-23 57 3 81 36 36.0 3 0 39
+S04 earlier calibration 97 0.4993554763661041
+inclusive 92 9 198 2 0.0 8 0 11
+primary 60 6 83 1 0.0 3 0 7
+minor 1 0 0 14 1 0.0 0 0 1
+minor 2 0 0 47 0 0.0 0 0 0
+minor 3 0 0 22 0 0.0 0 0 0
+matched wins files 12.0 7 28 0 28 0 0.0 0 0 0
+drop stem sw140a_Coda_15 58 6 81 1 0.0 3 0 7
+drop stem sw140a_Coda_16 59 5 82 1 0.0 3 0 6
+drop stem sw140b_Coda_11 54 6 76 1 0.0 3 0 7
+drop stem sw140b_Coda_12 60 6 79 1 0.0 3 0 7
+drop stem sw140b_Coda_13 55 6 79 1 0.0 3 0 7
+drop stem sw140b_Coda_25 56 6 71 1 0.0 2 0 7
+drop stem sw140b_Coda_27 46 6 65 1 0.0 3 0 7
+drop stem sw140b_Coda_28 53 5 72 1 0.0 3 0 6
+drop stem sw140b_Coda_30 56 6 82 1 0.0 3 0 7
+drop stem sw140b_Coda_31 56 6 77 1 0.0 3 0 7
+drop stem sw140b_Coda_33 60 6 75 1 0.0 3 0 7
+drop stem sw140b_Coda_36 52 6 76 1 0.0 1 0 7
+drop stem sw140b_Coda_38 58 4 83 1 0.0 3 0 5
+drop stem sw143a_Coda_4 59 5 83 1 0.0 3 0 6
+drop stem sw143a_Coda_7 58 5 81 0 0.0 3 0 5
+drop block 2018-05-20 3 2 2 1 0.0 0 0 3
+drop block 2018-05-23 57 4 81 0 0.0 3 0 4

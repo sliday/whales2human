@@ -1,0 +1,80 @@
+SHA-256 f5f1451094315f0519454965832c8535d3676bf40f776fcb998fbc7641a0fb85
+
+A. FROM THE PLAN
+  team mate: 20 trials, any 20, turned 18, seconds 48.67 (n 18), first of day 17, female 3
+  other ally: 20 trials, any 15, turned 12, seconds 15.53 (n 19), first of day 10, female 6
+as planned
+  G1 same caller: n 9, +32.72 s, 95% +9.6 to +55.8, positive 8, p one-sided 0.0059, two-sided 0.0117
+  G2 same listener group: n 6, +28.69 s, 95% +11.9 to +45.5, positive 6, p one-sided 0.0156, two-sided 0.0312
+  G3 first of the day: n 7, +36.50 s, 95% +7.5 to +65.5, positive 6, p one-sided 0.0156, two-sided 0.0312
+  rule: YES
+missing filled against the claim
+  G1 same caller: n 10, +19.20 s, 95% -11.4 to +49.8, positive 8, p one-sided 0.0947, two-sided 0.1895
+  G2 same listener group: n 6, +18.57 s, 95% -3.7 to +40.9, positive 5, p one-sided 0.0469, two-sided 0.0938
+  G3 first of the day: n 7, +32.93 s, 95% +1.3 to +64.6, positive 5, p one-sided 0.0312, two-sided 0.0625
+  rule: not YES
+no female in column E
+  G1 same caller: n 7, +19.43 s, 95% -3.5 to +42.4, positive 5, p one-sided 0.0469, two-sided 0.0938
+  G2 same listener group: n 6, +21.72 s, 95% +9.6 to +33.9, positive 6, p one-sided 0.0156, two-sided 0.0312
+  G3 first of the day: n 4, +15.12 s, 95% -9.1 to +39.3, positive 3, p one-sided 0.1250, two-sided 0.2500
+  rule: not YES
+one male
+  G1 same caller: n 5, +22.20 s, 95% -13.1 to +57.5, positive 4, p one-sided 0.0938, two-sided 0.1875
+  G2 same listener group: n 6, +23.50 s, 95% +8.3 to +38.7, positive 6, p one-sided 0.0156, two-sided 0.0312
+  G3 first of the day: n 3, +11.83 s, 95% -29.9 to +53.6, positive 2, p one-sided 0.2500, two-sided 0.5000
+  rule: not YES
+pairs with an other ally at least as close: 4
+
+B. CHOSEN BY THE REVIEWER, AFTER THE RESULTS
+whistle lengths by caller; the article says 27 different recordings in 40 playbacks, 1 to 3 per caller
+   BIG 1.6 s: mate PB23, other PB29
+   CEB 1.5 s: other PB7, mate PB18; 2.5 s: other PB34
+   COO 0.8 s: other PB11, other PB21, mate PB24; 1.1 s: mate PB36
+   DEE 1.0 s: mate PB1, mate PB10; 1.6 s: mate PB35
+   DNG 0.9 s: mate PB3; 1.2 s: other PB15; 1.5 s: mate PB40
+   MOG 1.0 s: mate PB28; 1.1 s: other PB16, other PB39
+   NAT 0.6 s: mate PB20; 1.4 s: other PB2, mate PB5, other PB19
+   PAS 0.6 s: other PB12, other PB37
+   PON 1.1 s: other PB8; 1.6 s: other PB6, mate PB26, mate PB31
+   RID 1.1 s: other PB25; 1.2 s: other PB22, other PB30, mate PB38
+   SMO 1.7 s: other PB4, mate PB17; 2.2 s: mate PB33
+   URC 1.6 s: mate PB13, other PB27; 1.7 s: mate PB14, other PB32
+   WAB 1.2 s: mate PB9
+   caller and length combinations: 24
+   callers in G1 with at least one length used for both kinds: ['CEB', 'NAT', 'PON', 'RID', 'SMO', 'URC']
+  same caller AND same length, one value per caller: n 6, +36.75 s, 95% -2.1 to +75.6, positive 5, p one-sided 0.0469, two-sided 0.0938
+  the same, first of the day: n 3, +45.83 s, 95% -81.8 to +173.5, positive 2, p one-sided 0.2500, two-sided 0.5000
+notes that name a female, column E does not: [('PB20', 'mate', 50.0), ('PB26', 'mate', 120.0), ('PB33', 'mate', 55.0)]
+no female in column E or in the notes
+  G1 same caller: n 6, +15.50 s, 95% -10.4 to +41.4, positive 4, p one-sided 0.0938, two-sided 0.1875
+  G2 same listener group: n 6, +10.54 s, 95% -10.4 to +31.5, positive 4, p one-sided 0.1719, two-sided 0.3438
+  G3 first of the day: n 4, +15.12 s, 95% -9.1 to +39.3, positive 3, p one-sided 0.1250, two-sided 0.2500
+  rule: not YES
+  (PB33: female near before the sound; PB20 and PB26: the note places her after the sound, so dropping them may itself lower the difference)
+no female in column E, and without PB33
+  G1 same caller: n 7, +19.43 s, 95% -3.5 to +42.4, positive 5, p one-sided 0.0469, two-sided 0.0938
+  G2 same listener group: n 6, +17.14 s, 95% -1.2 to +35.5, positive 5, p one-sided 0.0469, two-sided 0.0938
+  G3 first of the day: n 4, +15.12 s, 95% -9.1 to +39.3, positive 3, p one-sided 0.1250, two-sided 0.2500
+  rule: not YES
+no female in column E, and without PB26
+  G1 same caller: n 7, +19.43 s, 95% -3.5 to +42.4, positive 5, p one-sided 0.0469, two-sided 0.0938
+  G2 same listener group: n 6, +18.88 s, 95% +5.7 to +32.1, positive 6, p one-sided 0.0156, two-sided 0.0312
+  G3 first of the day: n 4, +15.12 s, 95% -9.1 to +39.3, positive 3, p one-sided 0.1250, two-sided 0.2500
+  rule: not YES
+one male tested, column E names other males present: [('PB37', 'other', 65.0)]
+one male tested and no other males present
+  G1 same caller: n 5, +22.20 s, 95% -13.1 to +57.5, positive 4, p one-sided 0.0938, two-sided 0.1875
+  G2 same listener group: n 6, +26.42 s, 95% +13.9 to +39.0, positive 6, p one-sided 0.0156, two-sided 0.0312
+  G3 first of the day: n 3, +11.83 s, 95% -29.9 to +53.6, positive 2, p one-sided 0.2500, two-sided 0.5000
+  rule: not YES
+  female in column E: {'mate': [50.0, 60.0, 140.0], 'other': [0.0, 0.0, 0.0, 10.0, 10.0, 15.0]}
+  no female in column E: {'mate': [0.0, 5.0, 15.0, 20.0, 23.0, 23.0, 35.0, 40.0, 50.0, 50.0, 55.0, 60.0, 60.0, 70.0, 120.0], 'other': [0.0, 0.0, 3.0, 5.0, 7.0, 15.0, 20.0, 20.0, 20.0, 20.0, 25.0, 60.0, 65.0]}
+notes with 'forag': PB2 PB3 PB12 PB13 PB14 PB15 PB16 PB17 PB18 PB19 PB20 PB22 PB23 PB24 PB25 PB26 PB27 PB28 PB29 PB30 PB33 PB34 PB35 PB36 PB39
+delay: means 2.60 and 2.60, medians 1.5 and 2.0; difference +0.00 s, 95% about -1.8 to +1.8
+trials of each kind for 80% power, seconds as scored: 11.8 at the seen size 33.1 s; 34.3 at 19.4 s (no female, G1)
+made-up trials without any effect of the caller, 2,000 each: share of YES
+  females halve the reaction: 1.3%
+  females stop it: 2.8%
+  females halve it and second playback -20 s: 3.4%
+  females stop it and second playback -20 s: 4.5%
+  recordings differ, spread 25 s: 0.4%

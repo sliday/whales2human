@@ -1,0 +1,2 @@
+Mediterranean: 230 units, first call longer less shorter than another call of the unit -3.9 points, z -1.34; dates above zero 33, below 39, one-sided sign test p 0.7952
+Pacific: 189 units, first call longer less shorter than another call of the unit -5.4 points, z -1.35; dates above zero 79, below 107, one-sided sign test p 0.9834

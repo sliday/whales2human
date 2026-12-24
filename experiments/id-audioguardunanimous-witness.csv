@@ -1,0 +1,89 @@
+panel,mode,scope,target,clip,pair,components
+duration,baseline,test,issues,216,202 208,197 202 216
+duration,baseline,test,issues,217,22 57,217 22 57
+duration,baseline,test,issues,218,24 55,218 24 55
+duration,baseline,test,issues,235,19 29,19 21 235
+duration,baseline,test,issues,237,180 189,179 180 237
+duration,baseline,test,issues,238,31 70,23 238 70
+duration,baseline,test,issues,239,173 192,173 192 239
+duration,baseline,test,issues,240,178 191,178 182 240
+duration,baseline,test,issues,241,175 196,175 181 241
+duration,baseline,test,issues,243,174 187,174 176 243
+duration,baseline,test,issues,278,18 61,18 278 61
+duration,baseline,test,hits,216,202 208,197 202 216
+duration,baseline,test,hits,217,22 57,217 22 57
+duration,baseline,test,hits,218,24 55,218 24 55
+duration,baseline,test,hits,235,19 29,19 21 235
+duration,baseline,test,hits,237,180 189,179 180 237
+duration,baseline,test,hits,238,31 70,23 238 70
+duration,baseline,test,hits,239,173 192,173 192 239
+duration,baseline,test,hits,240,178 191,178 182 240
+duration,baseline,test,hits,241,175 196,175 181 241
+duration,baseline,test,hits,243,174 187,174 176 243
+duration,baseline,test,hits,278,18 61,18 278 61
+duration,baseline,history,issues,216,202 204,170 172 173 174 175 176 177 178 179 18 180 181 182 183 19 192 197 199 20 200 201 202 203 204 206 21 216 22 23 24 25 48 49 50 54 55 56 57 59 61 64 66 70 71
+duration,baseline,history,hits,216,202 204,170 172 173 174 175 176 177 178 179 18 180 181 182 183 19 192 197 199 20 200 201 202 203 204 206 21 216 22 23 24 25 48 49 50 54 55 56 57 59 61 64 66 70 71
+duration,fixed,test,issues,216,202 208,197 202 216
+duration,fixed,test,issues,218,19 57,19 218 57
+duration,fixed,test,issues,237,18 29,18 21 237
+duration,fixed,test,issues,238,175 192,175 192 238
+duration,fixed,test,issues,239,177 191,177 182 239
+duration,fixed,test,issues,240,31 60,23 240 49
+duration,fixed,test,issues,241,174 196,174 181 241
+duration,fixed,test,issues,278,24 61,24 278 61
+duration,fixed,test,hits,216,202 208,197 202 216
+duration,fixed,test,hits,218,19 57,19 218 57
+duration,fixed,test,hits,237,18 29,18 21 237
+duration,fixed,test,hits,238,175 192,175 192 238
+duration,fixed,test,hits,239,177 191,177 182 239
+duration,fixed,test,hits,240,31 60,23 240 49
+duration,fixed,test,hits,241,174 196,174 181 241
+duration,fixed,test,hits,278,24 61,24 278 61
+duration,fixed,history,issues,216,202 204,170 172 173 174 175 176 177 178 179 18 180 181 182 183 19 192 197 199 20 200 201 202 203 204 206 21 216 22 23 24 25 48 49 50 54 55 56 57 59 61 64 66 70 71
+duration,fixed,history,hits,216,202 204,170 172 173 174 175 176 177 178 179 18 180 181 182 183 19 192 197 199 20 200 201 202 203 204 206 21 216 22 23 24 25 48 49 50 54 55 56 57 59 61 64 66 70 71
+duration,recal,test,issues,216,202 208,197 202 216
+duration,recal,test,issues,218,19 57,19 218 57
+duration,recal,test,issues,237,18 29,18 21 237
+duration,recal,test,issues,238,175 192,175 192 238
+duration,recal,test,issues,239,177 191,177 182 239
+duration,recal,test,issues,240,31 60,23 240 49
+duration,recal,test,issues,241,174 196,174 181 241
+duration,recal,test,issues,278,24 61,24 278 61
+duration,recal,test,hits,216,202 208,197 202 216
+duration,recal,test,hits,218,19 57,19 218 57
+duration,recal,test,hits,237,18 29,18 21 237
+duration,recal,test,hits,238,175 192,175 192 238
+duration,recal,test,hits,239,177 191,177 182 239
+duration,recal,test,hits,240,31 60,23 240 49
+duration,recal,test,hits,241,174 196,174 181 241
+duration,recal,test,hits,278,24 61,24 278 61
+duration,recal,history,issues,216,202 204,170 172 173 174 175 176 177 178 179 18 180 181 182 183 19 192 197 199 20 200 201 202 203 204 206 21 216 22 23 24 25 48 49 50 54 55 56 57 59 61 64 66 70 71
+duration,recal,history,hits,216,202 204,170 172 173 174 175 176 177 178 179 18 180 181 182 183 19 192 197 199 20 200 201 202 203 204 206 21 216 22 23 24 25 48 49 50 54 55 56 57 59 61 64 66 70 71
+unmixed,baseline,test,issues,244,201 206,201 206 244
+unmixed,baseline,test,issues,216,203 204,203 204 216
+unmixed,baseline,test,issues,235,31 70,23 235 70
+unmixed,baseline,test,hits,216,202 206,202 206 216
+unmixed,baseline,test,hits,235,31 70,23 235 70
+unmixed,baseline,test,errors,244,201 206,201 206 244
+unmixed,baseline,test,errors,235,203 204,203 204 235
+unmixed,baseline,history,issues,216,201 204,170 177 178 192 20 201 204 206 21 216 23 25 48 49 50 54 55 56 57 61 70 71
+unmixed,baseline,history,hits,216,201 204,170 177 178 192 20 201 204 206 21 216 23 25 48 49 50 54 55 56 57 61 70 71
+unmixed,baseline,history,errors,235,201 204,170 177 178 192 20 201 204 206 21 23 235 25 48 49 50 54 55 56 57 61 70 71
+unmixed,fixed,test,issues,244,201 206,201 206 244
+unmixed,fixed,test,issues,216,203 204,203 204 216
+unmixed,fixed,test,issues,235,31 70,23 235 70
+unmixed,fixed,test,hits,216,202 206,202 206 216
+unmixed,fixed,test,hits,235,31 70,23 235 70
+unmixed,fixed,test,errors,241,201 204,201 204 241
+unmixed,fixed,history,issues,216,201 204,170 177 178 192 20 201 204 206 21 216 23 25 48 49 50 54 55 56 57 61 70 71
+unmixed,fixed,history,hits,216,201 204,170 177 178 192 20 201 204 206 21 216 23 25 48 49 50 54 55 56 57 61 70 71
+unmixed,fixed,history,errors,241,201 204,170 177 178 192 20 201 204 206 21 23 241 25 48 49 50 54 55 56 57 61 70 71
+unmixed,recal,test,issues,244,201 206,201 206 244
+unmixed,recal,test,issues,216,203 204,203 204 216
+unmixed,recal,test,issues,235,31 70,23 235 70
+unmixed,recal,test,hits,216,202 206,202 206 216
+unmixed,recal,test,hits,235,31 70,23 235 70
+unmixed,recal,test,errors,241,201 204,201 204 241
+unmixed,recal,history,issues,216,201 204,170 177 178 192 20 201 204 206 21 216 23 25 48 49 50 54 55 56 57 61 70 71
+unmixed,recal,history,hits,216,201 204,170 177 178 192 20 201 204 206 21 216 23 25 48 49 50 54 55 56 57 61 70 71
+unmixed,recal,history,errors,241,201 204,170 177 178 192 20 201 204 206 21 23 241 25 48 49 50 54 55 56 57 61 70 71

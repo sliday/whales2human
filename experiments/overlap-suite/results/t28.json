@@ -1,0 +1,33 @@
+{
+  "task_id": "T28",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 254,
+  "n_cue1": 60,
+  "n_cue0": 194,
+  "mixed_dates": 3,
+  "dev_base": 0.399658,
+  "dev_cue": 0.412107,
+  "dev_gain": -0.012448,
+  "dev_rel_pct": -3.115,
+  "full_beta": -0.098409,
+  "sign_folds": "6/7",
+  "jk_min": -0.021748,
+  "jk_max": 0.009091,
+  "p_rot": 0.6843,
+  "placebo_gain": 0.002658,
+  "placebo_beta": -0.27267,
+  "later_n": 58,
+  "later_c1": 17,
+  "later_mixed": 4,
+  "later_gain": 0.013208,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": true
+  },
+  "name": "stroking_turn_5s"
+}

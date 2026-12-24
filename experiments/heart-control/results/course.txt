@@ -1,0 +1,13 @@
+blue whale, dive 1: 4.8 5.0
+blue whale, dive 2: 4.7 5.8 7.6 8.8
+blue whale, dive 3: 4.7 5.1 7.4 6.9
+blue whale, dive 4: 4.2 4.7 6.4 6.5
+blue whale, dive 5: 4.1 4.7 5.3 6.0 6.3 8.2
+blue whale, dive 6: 4.3 6.2 6.5 7.0
+blue whale, dive 7: 4.6 4.0 6.2 7.3
+blue whale, dive 8: 3.7 7.8 5.8 6.7 9.3
+blue whale, dive 9: 5.0 6.2 6.8 7.6
+blue whale, dive 10: 4.7 5.5 5.9 7.3
+blue whale: last stretch against the first x1.64 (95% over dives x1.43 to x1.87), faster in 10 of 10 dives
+sperm whales: last quarter of a rest against the first x0.97 (95% over tags x0.93 to x1.02), faster in 14 of 31 rests
+sperm whales, without 10 April 2015, a date already scored in this project: last quarter of a rest against the first x0.98 (95% over tags x0.92 to x1.04), faster in 13 of 21 rests

@@ -1,0 +1,45 @@
+
+2016-17: 16 tags, 310 dives, 708 slow clicks
+                                                 all  sc.  wh.  seen others   diff  chance
+The rule                                          31  30   7   1.23   0.99  +0.24  0.00008
+Never more than 5 m deeper than at the moment     31  30   7   1.00   0.86  +0.14  0.00943
+Never sinks more than 5 m at any later time       31  30   7   1.00   0.79  +0.21  0.00066
+No regular clicking from 30 s on                  31  30   7   0.57   0.29  +0.27  0.00131
+Also time into the dive and last buzz             31  30   7   1.23   0.97  +0.25  0.00003
+Also clicking or not                              31  26   5   1.24   1.00  +0.25  0.00012
+Depth within 10%, speed within 0.2 m/s            31  25   6   1.25   1.06  +0.19  0.00073
+Dives outside sound sessions                      20  20   6   1.21   1.00  +0.21  0.00597
+Without 16 slow clicks on two tags                31  30   7   1.23   0.99  +0.24  0.00008
+  16_134a     2 moments  seen 1.08  others 0.61
+  16_136a     3 moments  seen 0.96  others 0.61
+  17_179a     3 moments  seen 1.25  others 1.05
+  17_182a     1 moments  seen 0.99  others 0.71
+  17_186b     1 moments  seen 0.97  others 1.32
+  17_188a     8 moments  seen 1.41  others 1.20
+  17_191a    12 moments  seen 1.23  others 0.99
+  Smallest difference without one whale: +0.22 (without 16_134a)
+Rule 8: held
+The rule on whole seconds of the clock            31  30   7   1.23   1.00  +0.23  0.00009
+
+2019: 13 tags, 181 dives, 680 slow clicks
+                                                 all  sc.  wh.  seen others   diff  chance
+The rule                                          29  28   8   1.23   1.21  +0.02  0.41008
+Never more than 5 m deeper than at the moment     29  28   8   0.96   0.91  +0.05  0.20381
+Never sinks more than 5 m at any later time       29  28   8   0.96   0.82  +0.15  0.01378
+No regular clicking from 30 s on                  29  28   8   0.39   0.40  -0.01  0.53116
+Also time into the dive and last buzz             29  28   8   1.23   1.22  +0.01  0.42960
+Also clicking or not                              29  26   8   1.22   1.18  +0.03  0.30905
+Depth within 10%, speed within 0.2 m/s            29  26   8   1.24   1.21  +0.03  0.33141
+Dives outside sound sessions                      23  22   8   1.16   1.18  -0.02  0.61882
+Without 105 slow clicks on two tags               28  27   8   1.24   1.20  +0.04  0.28211
+  19_241a     8 moments  seen 1.43  others 1.41
+  19_241b     4 moments  seen 1.10  others 1.44
+  19_243a     2 moments  seen 1.40  others 1.14
+  19_244a     1 moments  seen 1.26  others 1.41
+  19_245a     1 moments  seen 1.25  others 0.52
+  19_250ab    7 moments  seen 0.96  others 0.82
+  19_254a     3 moments  seen 1.57  others 1.51
+  19_255ab    2 moments  seen 0.95  others 1.26
+  Smallest difference without one whale: -0.02 (without 19_250ab)
+Rule 8: not held
+The rule on whole seconds of the clock            29  28   8   1.23   1.22  +0.02  0.41743

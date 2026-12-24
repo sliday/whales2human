@@ -1,0 +1,535 @@
+day,name,unit,status,candidates,mixed,calls,size,method,draws,simulated,predicted,hits,wrong,withheld
+2005-01-23,5560,F,absent,,0,29,full,count,1,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,full,duration,1,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,full,joint,1,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,full,shape_vote,1,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,full,duration_vote,1,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,full,frequency,1,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,one,count,29,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,one,duration,29,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,one,joint,29,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,one,shape_vote,29,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,one,duration_vote,29,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,one,frequency,29,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,three,count,3654,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,three,duration,3654,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,three,joint,3654,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,three,shape_vote,3654,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,three,duration_vote,3654,0,,0.0,0.0,1.0
+2005-01-23,5560,F,absent,,0,29,three,frequency,3654,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,full,count,1,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,full,duration,1,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,full,joint,1,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,full,shape_vote,1,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,full,duration_vote,1,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,full,frequency,1,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,one,count,29,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,one,duration,29,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,one,joint,29,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,one,shape_vote,29,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,one,duration_vote,29,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,one,frequency,29,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,three,count,3654,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,three,duration,3654,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,three,joint,3654,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,three,shape_vote,3654,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,three,duration_vote,3654,0,,0.0,0.0,1.0
+2005-01-23,5561,F,absent,,0,29,three,frequency,3654,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,full,count,1,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,full,duration,1,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,full,joint,1,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,full,shape_vote,1,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,full,duration_vote,1,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,full,frequency,1,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,one,count,29,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,one,duration,29,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,one,joint,29,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,one,shape_vote,29,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,one,duration_vote,29,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,one,frequency,29,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,three,count,3654,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,three,duration,3654,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,three,joint,3654,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,three,shape_vote,3654,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,three,duration_vote,3654,0,,0.0,0.0,1.0
+2005-01-23,5703,F,absent,,0,29,three,frequency,3654,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,full,count,1,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,full,duration,1,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,full,joint,1,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,full,shape_vote,1,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,full,duration_vote,1,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,full,frequency,1,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,one,count,20,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,one,duration,20,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,one,joint,20,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,one,shape_vote,20,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,one,duration_vote,20,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,one,frequency,20,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,three,count,1140,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,three,duration,1140,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,three,joint,1140,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,three,shape_vote,1140,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,three,duration_vote,1140,0,,0.0,0.0,1.0
+2005-01-23,5727,F,absent,,0,20,three,frequency,1140,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,full,count,1,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,full,duration,1,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,full,joint,1,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,full,shape_vote,1,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,full,duration_vote,1,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,full,frequency,1,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,one,count,15,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,one,duration,15,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,one,joint,15,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,one,shape_vote,15,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,one,duration_vote,15,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,one,frequency,15,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,three,count,455,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,three,duration,455,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,three,joint,455,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,three,shape_vote,455,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,three,duration_vote,455,0,,0.0,0.0,1.0
+2005-02-01,5130,F,alone,F,0,15,three,frequency,455,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,full,count,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,full,duration,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,full,joint,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,full,shape_vote,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,full,duration_vote,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,full,frequency,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,one,count,3,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,one,duration,3,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,one,joint,3,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,one,shape_vote,3,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,one,duration_vote,3,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,one,frequency,3,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,three,count,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,three,duration,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,three,joint,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,three,shape_vote,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,three,duration_vote,1,0,,0.0,0.0,1.0
+2005-02-11,5722,F,alone,F,0,3,three,frequency,1,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,full,count,1,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,full,duration,1,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,full,joint,1,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,full,shape_vote,1,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,full,duration_vote,1,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,full,frequency,1,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,one,count,17,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,one,duration,17,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,one,joint,17,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,one,shape_vote,17,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,one,duration_vote,17,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,one,frequency,17,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,three,count,680,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,three,duration,680,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,three,joint,680,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,three,shape_vote,680,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,three,duration_vote,680,0,,0.0,0.0,1.0
+2007-02-15,5978,J,absent,F,0,17,three,frequency,680,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,full,count,1,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,full,duration,1,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,full,joint,1,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,full,shape_vote,1,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,full,duration_vote,1,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,full,frequency,1,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,one,count,17,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,one,duration,17,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,one,joint,17,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,one,shape_vote,17,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,one,duration_vote,17,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,one,frequency,17,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,three,count,680,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,three,duration,680,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,three,joint,680,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,three,shape_vote,680,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,three,duration_vote,680,0,,0.0,0.0,1.0
+2007-02-15,5981,J,absent,F,0,17,three,frequency,680,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,full,count,1,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,full,duration,1,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,full,joint,1,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,full,shape_vote,1,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,full,duration_vote,1,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,full,frequency,1,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,one,count,6,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,one,duration,6,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,one,joint,6,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,one,shape_vote,6,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,one,duration_vote,6,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,one,frequency,6,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,three,count,20,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,three,duration,20,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,three,joint,20,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,three,shape_vote,20,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,three,duration_vote,20,0,,0.0,0.0,1.0
+2007-02-15,5987,J,absent,F,0,6,three,frequency,20,0,,0.0,0.0,1.0
+2008-02-13,5562,U,absent,F J,0,8,full,count,1,0,J,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,full,duration,1,0,F,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,full,joint,1,0,F,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,full,shape_vote,1,0,F,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,full,duration_vote,1,0,F,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,full,frequency,1,0,F,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,one,count,8,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,one,duration,8,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,one,joint,8,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,one,shape_vote,8,0,,0.0,0.875,0.125
+2008-02-13,5562,U,absent,F J,0,8,one,duration_vote,8,0,,0.0,0.875,0.125
+2008-02-13,5562,U,absent,F J,0,8,one,frequency,8,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,three,count,56,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,three,duration,56,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,three,joint,56,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,three,shape_vote,56,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,three,duration_vote,56,0,,0.0,1.0,0.0
+2008-02-13,5562,U,absent,F J,0,8,three,frequency,56,0,,0.0,1.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,full,count,1,0,U,1.0,0.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,full,duration,1,0,U,1.0,0.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,full,joint,1,0,U,1.0,0.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,full,shape_vote,1,0,U,1.0,0.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,full,duration_vote,1,0,U,1.0,0.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,full,frequency,1,0,F,0.0,1.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,one,count,4,0,,0.0,1.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,one,duration,4,0,,0.75,0.25,0.0
+2008-02-24,6058,U,supported,F J U,0,4,one,joint,4,0,,0.5,0.5,0.0
+2008-02-24,6058,U,supported,F J U,0,4,one,shape_vote,4,0,,0.5,0.25,0.25
+2008-02-24,6058,U,supported,F J U,0,4,one,duration_vote,4,0,,0.75,0.0,0.25
+2008-02-24,6058,U,supported,F J U,0,4,one,frequency,4,0,,0.0,1.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,three,count,4,0,,0.75,0.25,0.0
+2008-02-24,6058,U,supported,F J U,0,4,three,duration,4,0,,1.0,0.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,three,joint,4,0,,1.0,0.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,three,shape_vote,4,0,,0.5,0.0,0.5
+2008-02-24,6058,U,supported,F J U,0,4,three,duration_vote,4,0,,1.0,0.0,0.0
+2008-02-24,6058,U,supported,F J U,0,4,three,frequency,4,0,,0.0,1.0,0.0
+2008-05-03,5979,J,supported,F J U,0,32,full,count,1,0,U,0.0,1.0,0.0
+2008-05-03,5979,J,supported,F J U,0,32,full,duration,1,0,F,0.0,1.0,0.0
+2008-05-03,5979,J,supported,F J U,0,32,full,joint,1,0,U,0.0,1.0,0.0
+2008-05-03,5979,J,supported,F J U,0,32,full,shape_vote,1,0,U,0.0,1.0,0.0
+2008-05-03,5979,J,supported,F J U,0,32,full,duration_vote,1,0,U,0.0,1.0,0.0
+2008-05-03,5979,J,supported,F J U,0,32,full,frequency,1,0,F,0.0,1.0,0.0
+2008-05-03,5979,J,supported,F J U,0,32,one,count,32,0,,0.78125,0.21875,0.0
+2008-05-03,5979,J,supported,F J U,0,32,one,duration,32,0,,0.09375,0.90625,0.0
+2008-05-03,5979,J,supported,F J U,0,32,one,joint,32,0,,0.09375,0.90625,0.0
+2008-05-03,5979,J,supported,F J U,0,32,one,shape_vote,32,0,,0.28125,0.53125,0.1875
+2008-05-03,5979,J,supported,F J U,0,32,one,duration_vote,32,0,,0.28125,0.53125,0.1875
+2008-05-03,5979,J,supported,F J U,0,32,one,frequency,32,0,,0.0,1.0,0.0
+2008-05-03,5979,J,supported,F J U,0,32,three,count,4096,1,,0.460205078125,0.539794921875,0.0
+2008-05-03,5979,J,supported,F J U,0,32,three,duration,4096,1,,0.0537109375,0.9462890625,0.0
+2008-05-03,5979,J,supported,F J U,0,32,three,joint,4096,1,,0.016845703125,0.983154296875,0.0
+2008-05-03,5979,J,supported,F J U,0,32,three,shape_vote,4096,1,,0.216064453125,0.591796875,0.192138671875
+2008-05-03,5979,J,supported,F J U,0,32,three,duration_vote,4096,1,,0.216064453125,0.47021484375,0.313720703125
+2008-05-03,5979,J,supported,F J U,0,32,three,frequency,4096,1,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,full,count,1,0,J,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,full,duration,1,0,J,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,full,joint,1,0,J,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,full,shape_vote,1,0,J,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,full,duration_vote,1,0,J,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,full,frequency,1,0,F,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,one,count,15,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,one,duration,15,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,one,joint,15,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,one,shape_vote,15,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,one,duration_vote,15,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,one,frequency,15,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,three,count,455,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,three,duration,455,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,three,joint,455,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,three,shape_vote,455,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,three,duration_vote,455,0,,0.0,1.0,0.0
+2009-02-05,5719,A,absent,F J U,0,15,three,frequency,455,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,full,count,1,0,F,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,full,duration,1,0,J,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,full,joint,1,0,F,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,full,shape_vote,1,0,J,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,full,duration_vote,1,0,J,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,full,frequency,1,0,F,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,one,count,12,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,one,duration,12,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,one,joint,12,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,one,shape_vote,12,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,one,duration_vote,12,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,one,frequency,12,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,three,count,220,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,three,duration,220,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,three,joint,220,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,three,shape_vote,220,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,three,duration_vote,220,0,,0.0,1.0,0.0
+2009-02-05,5720,A,absent,F J U,0,12,three,frequency,220,0,,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,full,count,1,0,F,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,full,duration,1,0,F,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,full,joint,1,0,F,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,full,shape_vote,1,0,U,1.0,0.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,full,duration_vote,1,0,U,1.0,0.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,full,frequency,1,0,F,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,one,count,10,0,,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,one,duration,10,0,,0.3,0.7,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,one,joint,10,0,,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,one,shape_vote,10,0,,0.5,0.5,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,one,duration_vote,10,0,,0.6,0.4,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,one,frequency,10,0,,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,three,count,120,0,,0.4166666666666667,0.5833333333333334,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,three,duration,120,0,,0.008333333333333333,0.9916666666666667,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,three,joint,120,0,,0.0,1.0,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,three,shape_vote,120,0,,0.5,0.25,0.25
+2009-02-16,5151,U,supported,A F J U,0,10,three,duration_vote,120,0,,0.6666666666666666,0.3333333333333333,0.0
+2009-02-16,5151,U,supported,A F J U,0,10,three,frequency,120,0,,0.0,1.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,full,count,1,0,U,1.0,0.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,full,duration,1,0,U,1.0,0.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,full,joint,1,0,F,0.0,1.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,full,shape_vote,1,0,A,0.0,1.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,full,duration_vote,1,0,U,1.0,0.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,full,frequency,1,0,F,0.0,1.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,one,count,10,0,,0.0,1.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,one,duration,10,0,,0.5,0.5,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,one,joint,10,0,,0.3,0.7,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,one,shape_vote,10,0,,0.3,0.6,0.1
+2009-02-18,6035,U,supported,A F J U,0,10,one,duration_vote,10,0,,0.5,0.4,0.1
+2009-02-18,6035,U,supported,A F J U,0,10,one,frequency,10,0,,0.0,1.0,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,three,count,120,0,,0.525,0.475,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,three,duration,120,0,,0.5,0.5,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,three,joint,120,0,,0.25833333333333336,0.7416666666666667,0.0
+2009-02-18,6035,U,supported,A F J U,0,10,three,shape_vote,120,0,,0.18333333333333332,0.3333333333333333,0.48333333333333334
+2009-02-18,6035,U,supported,A F J U,0,10,three,duration_vote,120,0,,0.5,0.3333333333333333,0.16666666666666666
+2009-02-18,6035,U,supported,A F J U,0,10,three,frequency,120,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,full,count,1,0,U,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,full,duration,1,0,U,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,full,joint,1,0,U,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,full,shape_vote,1,0,F,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,full,duration_vote,1,0,U,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,full,frequency,1,0,F,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,one,count,23,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,one,duration,23,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,one,joint,23,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,one,shape_vote,23,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,one,duration_vote,23,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,one,frequency,23,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,three,count,1771,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,three,duration,1771,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,three,joint,1771,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,three,shape_vote,1771,0,,0.0,0.7967250141163185,0.20327498588368154
+2010-01-26,5126,V,absent,A F J U,0,23,three,duration_vote,1771,0,,0.0,1.0,0.0
+2010-01-26,5126,V,absent,A F J U,0,23,three,frequency,1771,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,full,count,1,0,J,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,full,duration,1,0,U,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,full,joint,1,0,U,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,full,shape_vote,1,0,U,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,full,duration_vote,1,0,U,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,full,frequency,1,0,F,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,one,count,8,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,one,duration,8,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,one,joint,8,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,one,shape_vote,8,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,one,duration_vote,8,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,one,frequency,8,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,three,count,56,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,three,duration,56,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,three,joint,56,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,three,shape_vote,56,0,,0.0,0.8214285714285714,0.17857142857142858
+2010-01-26,5589,V,absent,A F J U,0,8,three,duration_vote,56,0,,0.0,1.0,0.0
+2010-01-26,5589,V,absent,A F J U,0,8,three,frequency,56,0,,0.0,1.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,full,count,1,0,V,0.0,1.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,full,duration,1,0,F,1.0,0.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,full,joint,1,0,F,1.0,0.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,full,shape_vote,1,0,V,0.0,1.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,full,duration_vote,1,0,J,0.0,1.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,full,frequency,1,0,F,1.0,0.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,one,count,13,0,,0.38461538461538464,0.6153846153846154,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,one,duration,13,0,,0.3076923076923077,0.6923076923076923,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,one,joint,13,0,,0.46153846153846156,0.5384615384615384,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,one,shape_vote,13,0,,0.0,1.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,one,duration_vote,13,0,,0.07692307692307693,0.9230769230769231,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,one,frequency,13,0,,1.0,0.0,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,three,count,286,0,,0.24125874125874125,0.7587412587412588,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,three,duration,286,0,,0.7062937062937062,0.2937062937062937,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,three,joint,286,0,,0.34265734265734266,0.6573426573426573,0.0
+2010-02-02,5563,F,supported,A F J U V,0,13,three,shape_vote,286,0,,0.0,0.7482517482517482,0.2517482517482518
+2010-02-02,5563,F,supported,A F J U V,0,13,three,duration_vote,286,0,,0.0,0.7937062937062938,0.2062937062937063
+2010-02-02,5563,F,supported,A F J U V,0,13,three,frequency,286,0,,1.0,0.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,full,count,1,0,J,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,full,duration,1,0,F,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,full,joint,1,0,U,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,full,shape_vote,1,0,F,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,full,duration_vote,1,0,V,1.0,0.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,full,frequency,1,0,F,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,one,count,11,0,,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,one,duration,11,0,,0.18181818181818182,0.8181818181818182,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,one,joint,11,0,,0.18181818181818182,0.8181818181818182,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,one,shape_vote,11,0,,0.18181818181818182,0.8181818181818182,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,one,duration_vote,11,0,,1.0,0.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,one,frequency,11,0,,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,three,count,165,0,,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,three,duration,165,0,,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,three,joint,165,0,,0.0,1.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,three,shape_vote,165,0,,0.05454545454545454,0.703030303030303,0.24242424242424243
+2010-02-03,5125,V,supported,A F J U V,0,11,three,duration_vote,165,0,,1.0,0.0,0.0
+2010-02-03,5125,V,supported,A F J U V,0,11,three,frequency,165,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,full,count,1,0,J,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,full,duration,1,0,V,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,full,joint,1,0,V,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,full,shape_vote,1,0,,0.0,0.0,1.0
+2010-02-26,5973,D,absent,A F J U V,0,5,full,duration_vote,1,0,V,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,full,frequency,1,0,F,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,one,count,5,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,one,duration,5,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,one,joint,5,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,one,shape_vote,5,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,one,duration_vote,5,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,one,frequency,5,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,three,count,10,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,three,duration,10,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,three,joint,10,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,three,shape_vote,10,0,,0.0,0.6,0.4
+2010-02-26,5973,D,absent,A F J U V,0,5,three,duration_vote,10,0,,0.0,1.0,0.0
+2010-02-26,5973,D,absent,A F J U V,0,5,three,frequency,10,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,full,count,1,0,F,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,full,duration,1,0,U,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,full,joint,1,0,U,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,full,shape_vote,1,0,,0.0,0.0,1.0
+2010-02-26,6069,D,absent,A F J U V,0,6,full,duration_vote,1,0,U,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,full,frequency,1,0,F,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,one,count,6,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,one,duration,6,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,one,joint,6,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,one,shape_vote,6,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,one,duration_vote,6,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,one,frequency,6,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,three,count,20,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,three,duration,20,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,three,joint,20,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,three,shape_vote,20,0,,0.0,0.4,0.6
+2010-02-26,6069,D,absent,A F J U V,0,6,three,duration_vote,20,0,,0.0,1.0,0.0
+2010-02-26,6069,D,absent,A F J U V,0,6,three,frequency,20,0,,0.0,1.0,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,full,count,1,0,D,1.0,0.0,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,full,duration,1,0,A,0.0,1.0,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,full,joint,1,0,F,0.0,1.0,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,full,shape_vote,1,0,,0.0,0.0,1.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,full,duration_vote,1,0,,0.0,0.0,1.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,full,frequency,1,0,F,0.0,1.0,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,one,count,2,0,,0.5,0.5,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,one,duration,2,0,,0.0,1.0,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,one,joint,2,0,,0.0,1.0,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,one,shape_vote,2,0,,0.5,0.5,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,one,duration_vote,2,0,,0.0,1.0,0.0
+2010-03-09,6059,D,supported,A D F J U V,0,2,one,frequency,2,0,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,full,count,1,0,J,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,full,duration,1,0,J,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,full,joint,1,0,J,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,full,shape_vote,1,0,J,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,full,duration_vote,1,0,J,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,full,frequency,1,0,F,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,one,count,41,0,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,one,duration,41,0,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,one,joint,41,0,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,one,shape_vote,41,0,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,one,duration_vote,41,0,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,one,frequency,41,0,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,three,count,4096,1,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,three,duration,4096,1,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,three,joint,4096,1,,0.0,1.0,0.0
+2014-04-29,5759,S,absent,A D F J U V,0,41,three,shape_vote,4096,1,,0.0,0.9306640625,0.0693359375
+2014-04-29,5759,S,absent,A D F J U V,0,41,three,duration_vote,4096,1,,0.0,0.929443359375,0.070556640625
+2014-04-29,5759,S,absent,A D F J U V,0,41,three,frequency,4096,1,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,full,count,1,0,J,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,full,duration,1,0,F,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,full,joint,1,0,J,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,full,shape_vote,1,0,J,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,full,duration_vote,1,0,J,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,full,frequency,1,0,F,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,one,count,44,0,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,one,duration,44,0,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,one,joint,44,0,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,one,shape_vote,44,0,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,one,duration_vote,44,0,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,one,frequency,44,0,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,three,count,4096,1,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,three,duration,4096,1,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,three,joint,4096,1,,0.0,1.0,0.0
+2014-04-29,6052,S,absent,A D F J U V,0,44,three,shape_vote,4096,1,,0.0,0.854248046875,0.145751953125
+2014-04-29,6052,S,absent,A D F J U V,0,44,three,duration_vote,4096,1,,0.0,0.8994140625,0.1005859375
+2014-04-29,6052,S,absent,A D F J U V,0,44,three,frequency,4096,1,,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,full,count,1,0,S,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,full,duration,1,0,J,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,full,joint,1,0,J,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,full,shape_vote,1,0,S,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,full,duration_vote,1,0,S,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,full,frequency,1,0,F,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,one,count,370,0,,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,one,duration,370,0,,0.5864864864864865,0.4135135135135135,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,one,joint,370,0,,0.002702702702702703,0.9972972972972973,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,one,shape_vote,370,0,,0.0945945945945946,0.9054054054054054,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,one,duration_vote,370,0,,0.11621621621621622,0.8837837837837837,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,one,frequency,370,0,,0.0,1.0,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,three,count,4096,1,,0.017578125,0.982421875,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,three,duration,4096,1,,0.25634765625,0.74365234375,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,three,joint,4096,1,,0.007080078125,0.992919921875,0.0
+2015-03-02,5586,A,supported,A D F J S U V,0,370,three,shape_vote,4096,1,,0.026123046875,0.68994140625,0.283935546875
+2015-03-02,5586,A,supported,A D F J S U V,0,370,three,duration_vote,4096,1,,0.036865234375,0.560791015625,0.40234375
+2015-03-02,5586,A,supported,A D F J S U V,0,370,three,frequency,4096,1,,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,full,count,1,0,F,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,full,duration,1,0,U,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,full,joint,1,0,A,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,full,shape_vote,1,0,,0.0,0.0,1.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,full,duration_vote,1,0,F,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,full,frequency,1,0,F,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,one,count,8,0,,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,one,duration,8,0,,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,one,joint,8,0,,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,one,shape_vote,8,0,,0.0,0.5,0.5
+2015-03-19,5133,N,absent,A D F J S U V,1,8,one,duration_vote,8,0,,0.0,0.5,0.5
+2015-03-19,5133,N,absent,A D F J S U V,1,8,one,frequency,8,0,,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,three,count,56,0,,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,three,duration,56,0,,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,three,joint,56,0,,0.0,1.0,0.0
+2015-03-19,5133,N,absent,A D F J S U V,1,8,three,shape_vote,56,0,,0.0,0.42857142857142855,0.5714285714285714
+2015-03-19,5133,N,absent,A D F J S U V,1,8,three,duration_vote,56,0,,0.0,0.5357142857142857,0.4642857142857143
+2015-03-19,5133,N,absent,A D F J S U V,1,8,three,frequency,56,0,,0.0,1.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,full,count,1,0,U,0.0,1.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,full,duration,1,0,U,0.0,1.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,full,joint,1,0,U,0.0,1.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,full,shape_vote,1,0,U,0.0,1.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,full,duration_vote,1,0,F,1.0,0.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,full,frequency,1,0,F,1.0,0.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,one,count,21,0,,0.047619047619047616,0.9523809523809523,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,one,duration,21,0,,0.42857142857142855,0.5714285714285714,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,one,joint,21,0,,0.6190476190476191,0.38095238095238093,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,one,shape_vote,21,0,,0.23809523809523808,0.7619047619047619,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,one,duration_vote,21,0,,0.5238095238095238,0.47619047619047616,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,one,frequency,21,0,,1.0,0.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,three,count,1330,0,,0.0,1.0,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,three,duration,1330,0,,0.3879699248120301,0.6120300751879699,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,three,joint,1330,0,,0.21503759398496242,0.7849624060150376,0.0
+2015-03-19,6070,F,supported,A D F J S U V,1,21,three,shape_vote,1330,0,,0.12781954887218044,0.31954887218045114,0.5526315789473685
+2015-03-19,6070,F,supported,A D F J S U V,1,21,three,duration_vote,1330,0,,0.5375939849624061,0.19849624060150375,0.2639097744360902
+2015-03-19,6070,F,supported,A D F J S U V,1,21,three,frequency,1330,0,,1.0,0.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,full,count,1,0,S,1.0,0.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,full,duration,1,0,V,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,full,joint,1,0,V,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,full,shape_vote,1,0,D,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,full,duration_vote,1,0,D,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,full,frequency,1,0,F,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,one,count,44,0,,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,one,duration,44,0,,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,one,joint,44,0,,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,one,shape_vote,44,0,,0.11363636363636363,0.8863636363636364,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,one,duration_vote,44,0,,0.06818181818181818,0.9318181818181818,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,one,frequency,44,0,,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,three,count,4096,1,,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,three,duration,4096,1,,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,three,joint,4096,1,,0.0,1.0,0.0
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,three,shape_vote,4096,1,,0.031982421875,0.9189453125,0.049072265625
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,three,duration_vote,4096,1,,0.00634765625,0.947998046875,0.045654296875
+2015-04-01,5726,S,supported,A D F J N S U V,0,44,three,frequency,4096,1,,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,full,count,1,0,D,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,full,duration,1,0,V,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,full,joint,1,0,F,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,full,shape_vote,1,0,,0.0,0.0,1.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,full,duration_vote,1,0,,0.0,0.0,1.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,full,frequency,1,0,F,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,one,count,7,0,,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,one,duration,7,0,,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,one,joint,7,0,,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,one,shape_vote,7,0,,0.0,0.0,1.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,one,duration_vote,7,0,,0.0,0.0,1.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,one,frequency,7,0,,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,three,count,35,0,,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,three,duration,35,0,,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,three,joint,35,0,,0.0,1.0,0.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,three,shape_vote,35,0,,0.0,0.0,1.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,three,duration_vote,35,0,,0.0,0.0,1.0
+2016-04-24,5712,A,supported,A D F J N S U V,0,7,three,frequency,35,0,,0.0,1.0,0.0

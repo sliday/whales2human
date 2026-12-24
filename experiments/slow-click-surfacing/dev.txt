@@ -1,0 +1,40 @@
+76 complete days of 76 | 1489 stops of hunting
+model fitted on 2179 rows, mean 0.222
+707 eligible stops
+MAIN: 20 cases on 7 dates, no hunting for 10 min 14/20 = 0.700
+   matched: 0.700 against 0.261 dates 7, difference 0.538, se 0.194, p 0.03101 (signs 0.03101, luck 0.00080)
+   same date: 0.700 against 0.206 dates 7, difference 0.563, se 0.150, p 0.02326 (signs 0.02326, luck 0.00050)
+   model: 0.700 against 0.253 dates 7, difference 0.531, se 0.188, p 0.03101 (signs 0.03101, luck 0.00105)
+   back in 10-35 min, matched: 0.600 against 0.230 dates 7, difference 0.521, se 0.193, p 0.03876 (signs 0.03876, luck 0.00050)
+without the date with most cases: 12 cases on 6 dates, no hunting for 10 min 11/12 = 0.917
+   matched: 0.917 against 0.203 dates 6, difference 0.624, se 0.207, p 0.04615 (signs 0.04615, luck 0.00100)
+   same date: 0.917 against 0.181 dates 6, difference 0.635, se 0.156, p 0.04615 (signs 0.04615, luck 0.00060)
+   model: 0.917 against 0.210 dates 6, difference 0.610, se 0.202, p 0.04615 (signs 0.04615, luck 0.00160)
+   back in 10-35 min, matched: 0.833 against 0.178 dates 6, difference 0.618, se 0.198, p 0.04615 (signs 0.04615, luck 0.00045)
+any overlap: 23 cases on 8 dates, no hunting for 10 min 16/23 = 0.696
+   matched: 0.696 against 0.268 dates 8, difference 0.542, se 0.169, p 0.01556 (signs 0.01556, luck 0.00030)
+   same date: 0.696 against 0.220 dates 8, difference 0.556, se 0.139, p 0.01556 (signs 0.01556, luck 0.00045)
+   model: 0.696 against 0.240 dates 8, difference 0.561, se 0.167, p 0.01556 (signs 0.01556, luck 0.00020)
+   back in 10-35 min, matched: 0.609 against 0.227 dates 8, difference 0.542, se 0.166, p 0.01946 (signs 0.01946, luck 0.00020)
+overlap up to 0.05: 8 cases on 5 dates, no hunting for 10 min 6/8 = 0.750
+   matched: 0.750 against 0.185 dates 5, difference 0.625, se 0.228, p 0.09091 (signs 0.09091, luck 0.00300)
+   same date: 0.714 against 0.069 dates 4, difference 0.665, se 0.223, p 0.17647 (signs 0.17647, luck 0.00090)
+   model: 0.750 against 0.213 dates 5, difference 0.593, se 0.223, p 0.09091 (signs 0.09091, luck 0.00485)
+   back in 10-35 min, matched: 0.750 against 0.159 dates 5, difference 0.650, se 0.225, p 0.09091 (signs 0.09091, luck 0.00185)
+horizon 5 min: 0.700 against 0.317 dates 7, difference 0.479, se 0.194, p 0.03876 (signs 0.03876, luck 0.00330)
+horizon 15 min: 0.700 against 0.208 dates 7, difference 0.587, se 0.182, p 0.03101 (signs 0.03101, luck 0.00010)
+horizon 20 min: 0.300 against 0.138 dates 7, difference 0.260, se 0.176, p 0.12403 (signs 0.12403, luck 0.03110)
+winter from 2015: 19 cases on 6 dates, no hunting for 10 min 13/19 = 0.684
+   matched: 0.684 against 0.266 dates 6, difference 0.488, se 0.222, p 0.06154 (signs 0.06154, luck 0.00300)
+   same date: 0.684 against 0.207 dates 6, difference 0.521, se 0.171, p 0.04615 (signs 0.04615, luck 0.00260)
+   model: 0.684 against 0.257 dates 6, difference 0.483, se 0.215, p 0.06154 (signs 0.06154, luck 0.00350)
+   back in 10-35 min, matched: 0.579 against 0.235 dates 6, difference 0.465, se 0.219, p 0.07692 (signs 0.07692, luck 0.00260)
+winter from 2018: 1 cases on 1 dates, no hunting for 10 min 1/1 = 1.000
+   matched: 1.000 against 0.162 on 1 date, no test
+   same date: 1.000 against 0.190 on 1 date, no test
+   model: 1.000 against 0.178 on 1 date, no test
+   back in 10-35 min, matched: 1.000 against 0.143 on 1 date, no test
+chance runs with moved pulses: [1, 1, 1, 1, 1] against 21
+
+14 cases within 90 s, 9 with echoes in both sounds on 5 dates
+same delay within 20 ms: 6/9, mean of dates 0.800 against 0.126 with other dates, p 0.00005

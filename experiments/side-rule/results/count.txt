@@ -1,0 +1,23 @@
+mn09_121a: 6.7 hours, rolls over 1, spells on a side 5, deeper than 10 m 12%, upside down 0.3%
+mn09_122a: 5.4 hours, rolls over 0, spells on a side 3, deeper than 10 m 25%, upside down 0.1%
+mn09_122b no record in the frame of the whale
+mn09_127a: 25.8 hours, rolls over 10, spells on a side 195, deeper than 10 m 40%, upside down 2.1%
+mn09_127b: 7.4 hours, rolls over 3, spells on a side 76, deeper than 10 m 21%, upside down 2.1%
+mn09_128a: 2.7 hours, rolls over 2, spells on a side 2, deeper than 10 m 48%, upside down 0.3%
+mn09_136a: 23.9 hours, rolls over 5, spells on a side 261, deeper than 10 m 52%, upside down 5.6%
+mn09_140a: 23.0 hours, rolls over 4, spells on a side 40, deeper than 10 m 55%, upside down 0.1%
+mn09_148a: 27.4 hours, rolls over 6, spells on a side 64, deeper than 10 m 32%, upside down 1.0%
+mn09_151a: 4.4 hours, rolls over 1, spells on a side 3, deeper than 10 m 17%, upside down 0.2%
+mn09_152a: 23.8 hours, rolls over 2, spells on a side 30, deeper than 10 m 37%, upside down 1.0%
+mn10_132a left out, upside down too often
+mn10_133a: 23.6 hours, rolls over 7, spells on a side 107, deeper than 10 m 43%, upside down 0.1%
+mn10_139a: 22.2 hours, rolls over 0, spells on a side 24, deeper than 10 m 55%, upside down 0.8%
+mn10_139b: 28.0 hours, rolls over 26, spells on a side 35, deeper than 10 m 40%, upside down 1.0%
+mn10_143a: 21.1 hours, rolls over 8, spells on a side 50, deeper than 10 m 51%, upside down 0.4%
+mn10_144a: 21.8 hours, rolls over 2, spells on a side 35, deeper than 10 m 58%, upside down 1.2%
+mn10_146a: 20.5 hours, rolls over 0, spells on a side 116, deeper than 10 m 53%, upside down 6.4%
+mn10_151a: 29.1 hours, rolls over 0, spells on a side 15, deeper than 10 m 43%, upside down 1.3%
+mn10_155a: 24.7 hours, rolls over 12, spells on a side 134, deeper than 10 m 45%, upside down 4.7%
+mn10_155b: 23.6 hours, rolls over 1, spells on a side 76, deeper than 10 m 47%, upside down 0.3%
+over onto the back by the LEFT: 9 whales, 81 cases
+lying on the RIGHT side: 15 whales, 1258 cases

@@ -1,0 +1,17 @@
+399 pairs of a stop and a start 90 to 180 degrees apart in one recording
+  start 20 to 55 s after the stop      57 pairs: height of the higher one 5 degrees, 20 or more 28%, level within 1 dB 25%, 2 dB 35%, middle angle 143
+  other recordings                   8019 draws: height of the higher one 6 degrees, 20 or more 27%, level within 1 dB 28%, 2 dB 49%, middle angle 137
+  start 20 to 55 s before the stop     29 pairs: height of the higher one 8 degrees, 20 or more 31%, level within 1 dB 28%, 2 dB 48%, middle angle 133
+  other recordings                   8200 draws: height of the higher one 6 degrees, 20 or more 27%, level within 1 dB 27%, 2 dB 48%, middle angle 137
+  60 to 235 s after                   112 pairs: height of the higher one 3 degrees, 20 or more 25%, level within 1 dB 30%, 2 dB 52%, middle angle 132
+  other recordings                   19966 draws: height of the higher one 6 degrees, 20 or more 26%, level within 1 dB 28%, 2 dB 48%, middle angle 138
+  60 to 235 s before                   92 pairs: height of the higher one 4 degrees, 20 or more 24%, level within 1 dB 27%, 2 dB 48%, middle angle 128
+  other recordings                   19402 draws: height of the higher one 6 degrees, 20 or more 26%, level within 1 dB 27%, 2 dB 48%, middle angle 136
+The same on both sides of the two tests, and by week
+  Northeast Channel: 8 after, 4 before, difference 4 (-2 to 10), 35 weeks
+  the 30 other recorders: 49 after, 25 before, difference 24 (7 to 42), 128 weeks
+Pairs within a minute when both whales are low above the horizon
+  under 30 degrees: start after stop 66, before 36
+  under 20 degrees: start after stop 53, before 33
+  under 10 degrees: start after stop 40, before 30
+  under  5 degrees: start after stop 35, before 22

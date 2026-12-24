@@ -1,0 +1,6 @@
+5 tags on 4 dates, 935 trains; gap 0.57 s, time between headings 49 s, turn 19 degrees; a buzz follows 31%
+true slope 0: found below the limit of -0.41 in 3%, spread 0.22
+true slope -0.3: found below the limit of -0.41 in 20%, spread 0.22
+true slope -0.5: found below the limit of -0.41 in 56%, spread 0.22
+true slope -0.7: found below the limit of -0.41 in 87%, spread 0.24
+true slope -1: found below the limit of -0.41 in 99%, spread 0.23

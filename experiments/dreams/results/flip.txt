@@ -1,0 +1,37 @@
+sw15_078a 4039: head down  48%, turns at [499] s, jolts head down 2, head up 2
+sw15_078a 5667: head down  37%, turns at [378] s, jolts head down 1, head up 1
+sw15_078a 7292: head down  30%, turns at [292] s, jolts head down 1, head up 0
+sw14_114a 6263: head down   0%, turns at [] s, jolts head down 0, head up 1
+sw15_078b 4506: head down   0%, turns at [] s, jolts head down 0, head up 4
+sw15_078b 6366: head down   0%, turns at [] s, jolts head down 0, head up 1
+sw15_078b 8561: head down   0%, turns at [] s, jolts head down 0, head up 0
+sw15_085a 5839: head down  34%, turns at [335] s, jolts head down 2, head up 1
+sw15_085a 7282: head down  28%, turns at [219] s, jolts head down 1, head up 0
+sw15_085a 15190: head down  30%, turns at [197] s, jolts head down 0, head up 1
+sw15_085a 16251: head down  32%, turns at [196] s, jolts head down 0, head up 1
+sw15_090a 13494: head down  28%, turns at [339] s, jolts head down 0, head up 0
+sw15_090a 15104: head down  48%, turns at [478] s, jolts head down 1, head up 0
+sw15_090a 16542: head down  32%, turns at [325] s, jolts head down 1, head up 0
+sw15_090a 18086: head down  38%, turns at [442] s, jolts head down 1, head up 0
+sw15_090a 19728: head down  57%, turns at [450] s, jolts head down 0, head up 0
+sw15_090b 12053: head down  48%, turns at [531] s, jolts head down 3, head up 1
+sw15_090b 13652: head down  47%, turns at [416] s, jolts head down 3, head up 2
+sw15_090b 15099: head down  57%, turns at [537] s, jolts head down 5, head up 0
+sw15_090b 16636: head down  52%, turns at [586] s, jolts head down 8, head up 1
+sw15_090b 18272: head down  49%, turns at [388] s, jolts head down 3, head up 1
+sw15_100a 4065: head down   0%, turns at [] s, jolts head down 0, head up 0
+sw15_100a 5741: head down   0%, turns at [] s, jolts head down 0, head up 2
+sw15_100a 13440: head down   0%, turns at [] s, jolts head down 0, head up 2
+sw15_100a 15487: head down   0%, turns at [] s, jolts head down 0, head up 0
+sw15_100a 17188: head down   0%, turns at [] s, jolts head down 0, head up 2
+sw15_100a 19070: head down   0%, turns at [] s, jolts head down 0, head up 0
+sw15_100b 10683: head down   0%, turns at [] s, jolts head down 0, head up 6
+sw15_100b 12748: head down   0%, turns at [] s, jolts head down 0, head up 5
+sw15_100b 14429: head down   0%, turns at [] s, jolts head down 0, head up 4
+sw15_100b 16324: head down   0%, turns at [] s, jolts head down 0, head up 4
+within a minute of a turn: 3 jolts, 5 an hour
+head down, away from a turn: first half 30 jolts, 24 an hour; second half 0 jolts, 0 an hour
+head up, away from a turn: first half 19 jolts, 9 an hour; second half 22 jolts, 6 an hour
+rests without a turn: 14, jolts 31, place 0.415, two-sided p 0.086
+head down to head up, half of the rest held: 2.33 times, chance 0.85 to 2.73, two-sided p 0.180
+early to late, pose held: 1.59 times, chance 0.47 to 1.35, two-sided p 0.009

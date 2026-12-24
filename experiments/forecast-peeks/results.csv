@@ -1,0 +1,49 @@
+order,program,page,pr,owner,status,scored,tested,moved,control_moved,planted_moved,inputs,vanished,verdict,left_out_by_later_events,note
+8,experiments/mismatch-risk/score.py,theories/failed/mismatch-risk.md,1305,mansurkadimov,tested,261,261,0,261,261,9,0,retire,2 of 263,
+11,experiments/delayed_buzz.py,theories/failed/delayed-buzz.md,160,vezmenov,tested,3644,200,0,200,200,22,200,retire,no,
+14,experiments/gate_brier.py,theories/current/paired-gates.md,934,weals-theater,tested,174,174,0,174,174,16,174,inconclusive,"some, not counted",panel #62 taken as primary
+15,experiments/thirdvoice.py,theories/failed/thirdvoice.md,51,weals-theater,tested,188,188,0,188,188,13,188,failed,13 of 201,
+21,experiments/caller_dive.py,theories/failed/w02-every-coda.md,1937,aklto,tested,200,200,0,200,200,8,200,failed,8 of 208,
+23,experiments/chorus_dive.py,theories/current/chorus-dive.md,474,gulldan,tested,85,85,0,85,85,5,85,inconclusive,every row: the bout end is known 60 s later,
+31,experiments/stroke_dip.py,theories/failed/stroke-dip.md,228,ildarshidullin-png,tested,2603,200,0,200,200,30,200,failed,no,
+33,experiments/shared_pause.py,theories/current/shared-pause.md,1268,ashtukaturov,tested,500,200,0,200,170,7,0,"supported, exploratory",10 of 510,
+35,experiments/type_switch.py,theories/failed/type-switch.md,135,Takexito,tested,298,298,0,291,298,7,298,refuted,12 of 310,
+37,experiments/return_clock.py,theories/current/return-clock.md,19,vezmenov,tested,7547,200,0,199,171,34,200,inconclusive,154 of 663,transfer panel not held
+45,experiments/buzz_turnback.py,theories/failed/buzz-turnback.md,347,tsodus,tested,443,200,0,200,200,10,200,retire,no,
+49,experiments/next_role_score.py,theories/failed/next-role.md,33,ilyavyukhin,tested,174,174,0,174,174,7,0,failed,56 of 230,
+51,experiments/caller_acceleration.py,theories/failed/caller-acceleration.md,335,hege17,tested,204,204,0,204,204,8,204,failed,75 of 279,
+59,experiments/heard_coda_surfacing.py,theories/failed/heard-coda-surfacing.md,1174,aklto,tested,997,997,75,997,997,7,997,not supported,"243 of 1,240",
+62,experiments/coda_exit_contour.py,theories/current/coda-exit-contour.md,1039,hey-dmitri,not a forecast,,,,,,,,,,"ranks two past calls for a known exit, scores no forecast"
+66,experiments/buzz_switch.py,theories/failed/buzz-switch.md,578,weals-theater,not runnable,,,,,,,,,,needs S148M and S174G
+67,experiments/paired-turn-cue/turn.py,theories/current/paired-turn-cue.md,341,ildarshidullin-png,tested,7,7,0,7,7,9,7,inconclusive,1 of 8,
+68,experiments/dialogue_unit.py,theories/failed/dialogue-unit.md,1061,eugeneasib,tested,667,667,0,188,539,37,667,retire,250 of 917,
+73,experiments/buzz_recency.py,theories/failed/buzz-recency.md,374,GusevV1987,tested,3838,200,0,200,200,30,200,retire,no,
+77,experiments/bout_opening_repeat.py,theories/current/bout-opening-repeat.md,1498,SeiOkami,tested,349,349,0,349,349,18,0,inconclusive,137 of 486,
+81,experiments/buzz_maneuver.py,theories/failed/buzz-maneuver.md,1154,SeiOkami,not runnable,,,,,,,,,,needs S148M
+88,experiments/later_repertoire.py,theories/failed/later-repertoire.md,82,vezmenov,not runnable,,,,,,,,,,needs S82R
+89,experiments/caller_ascent.py,theories/failed/caller-ascent.md,1420,meowfield,tested,2587,200,0,200,200,14,200,"held inconclusive, transfer failed","120 of 2,707",tag list rebuilt from the program's own stored rows
+90,experiments/dominica_order_gap.py,theories/failed/dominica-order-gap.md,504,noesskeetit,tested,964,200,0,200,200,19,0,failed,15 of 979,
+95,experiments/join_order.py,theories/current/join-order.md,564,khakhulin,tested,10098,200,0,160,200,6,83,inconclusive; scheduled forecast loses,by design: only moments with a return,
+103,experiments/size_reply.py,theories/failed/size-reply.md,403,Takexito,tested,267,267,0,267,267,7,0,failed,some non-replies,
+104,experiments/deep_rise.py,theories/current/deep-rise.md,362,Takexito,tested,384,384,0,384,384,5,384,evidence gap,no,
+111,experiments/shallow-search/score.py,theories/current/shallow-search.md,509,Waland2,tested,68,68,0,68,68,14,68,inconclusive,no,"by the true clock 5 of 68 move (sw15_078c), counted"
+114,experiments/sonar-restart/restart.py,theories/current/sonar-restart.md,342,ildarshidullin-png,not runnable,,,,,,,,,,needs S148M
+115,experiments/voice_stability.py,experiments/voice-stability.md,1041,alitsvin,not runnable,,,,,,,,,,needs S58B
+116,experiments/w02-before-crossing/score.py,theories/current/w02-before-crossing.md,1721,SeiOkami,tested,15,15,0,15,15,6,15,inconclusive,no,
+118,experiments/roll.py,theories/failed/recipient-roll.md,31,levdikpavel,tested,337,337,0,337,337,12,337,retire,no,
+119,experiments/instability.py,theories/failed/opening-instability.md,73,pereponkin,tested,89,89,0,89,85,6,89,failed,43 of 132,
+121,experiments/quorum_descent.py,theories/current/quorum-descent.md,1416,meowfield,tested,92,77,15,59,77,13,92,inconclusive,17 of 92,15 more forecasts are no longer built
+123,experiments/subdivision/meter.py,theories/failed/subdivision.md,1422,ERuban,tested,927,927,0,927,927,7,927,retire,34 of 961,S01 part only
+124,experiments/social_brake_lc02.py,theories/failed/social-brake.md,1804,siriusfreak,tested,255554,200,0,200,200,14,200,failed,no,"by the true clock 10,484 of 255,554 move (sw15_091a), counted"
+129,experiments/wearer_heard_type.py,theories/failed/wearer-heard-type.md,1443,cheack,tested,155,155,0,132,155,2,155,failed,no,
+134,experiments/onset-order/phrase.py,experiments/onset-order/phrase.md,1224,Nafarion,tested,47,47,0,38,47,5,0,no reliable gain,26 of 73,
+135,experiments/after-overlap/score.py,theories/current/after-overlap.md,1806,venglov,tested,1289,200,0,200,200,11,0,turn rule supported (exploratory),"55 of 1,344",
+144,experiments/continuation_time.py,theories/failed/continuation-time.md,1394,ZabelinK,tested,600,200,0,200,200,44,0,retire,no,
+145,experiments/depth-context/compare.py,experiments/depth-context/README.md,1172,alitsvin,not a forecast,,,,,,,,,,classifies a call that is already over
+155,experiments/late-click/score.py,theories/current/late-click.md,1767,boris-timofeenko,tested,400,200,0,200,198,12,200,undecided,"some, not counted",tag folds are a stand-in
+171,experiments/buzz_locality.py,theories/failed/buzz-locality.md,273,Waland2,tested,837,200,0,200,200,27,200,failed,no,"inputs only, losses not reproduced"
+172,experiments/choice-of-ending/score.py,theories/failed/choice-of-ending.md,2028,Nafarion,tested,965,200,0,200,200,24,0,no reliable gain,1 of 966,two of the panels
+173,experiments/complementary/run.py,theories/failed/complementary.md,1253,Nafarion,tested,1174,200,0,200,200,11,200,failed,"286 of 1,460",S01 panel
+177,experiments/w01_listener_start.py,theories/failed/w01-listener-start.md,463,Serouce,tested,267,267,0,267,267,6,0,failed,51 of 318,
+178,experiments/unfamiliar_turns.py,theories/failed/unfamiliar.md,785,Waland2,tested,60,60,0,60,60,17,60,retire,16 of 76,stand-in for one table
+181,experiments/split_switch.py,theories/current/split-switch.md,16,storozhukkk,tested,7,7,0,7,7,9,7,inconclusive,2 of 9 (48 of 153 in the wider panel),

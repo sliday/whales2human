@@ -1,0 +1,8 @@
+sw15_061a: 4.2 h, clicks listed 17618, off the whale not seen
+sw15_061c: 6.7 h, clicks listed 24058, off the whale from 21900 s
+sw16_115a: 10.3 h, clicks listed 0, off the whale not seen
+rest: a beat in 0 of 0
+short rest: a beat in 0 of 0
+glide: a beat in 0 of 0
+off: a beat in 0 of 2, between 8 and 20 a minute 0
+long glides faster near the surface: 0 of 0

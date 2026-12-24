@@ -1,0 +1,10 @@
+calls that could be read: 113, an earlier echo 2, a beat 6, amid a beat 7
+of them votes: 60, an earlier echo 2, a beat 4, amid a beat 5
+votes with an echo later than 300 ms: 23, an earlier echo 2, a beat 3, amid a beat 4
+
+made-up earlier echoes in the sound of the 39 calls with an echo later than 300 ms
+echo against click   line found   and in the call's own clicks
+    -6 dB  of 156       93%         81%
+   -10 dB  of 156       86%         67%
+   -14 dB  of 156       55%         31%
+   -18 dB  of 156       17%         10%

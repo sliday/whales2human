@@ -1,0 +1,4 @@
+hit {'near5': 277, 'n': 277, 'env': 277, 'wave': 277, 'lag': 276, 'consistent': 274, 'closure': 274, 'direction': 274, 'has_reference': 274, 'compatible': 274, 'other': 0, 'both': 0}
+hit-delayed {'n': 277, 'env': 55, 'wave': 52, 'lag': 49, 'consistent': 46, 'closure': 44, 'direction': 44, 'has_reference': 44, 'compatible': 0, 'other': 17, 'both': 0}
+miss {'near5': 9, 'n': 40, 'env': 38, 'wave': 36, 'lag': 36, 'consistent': 30, 'closure': 28, 'direction': 25, 'has_reference': 25, 'compatible': 14, 'other': 0, 'both': 0}
+miss-delayed {'n': 40, 'env': 6, 'wave': 6, 'lag': 6, 'consistent': 6, 'closure': 5, 'direction': 5, 'has_reference': 5, 'compatible': 0, 'other': 1, 'both': 0}

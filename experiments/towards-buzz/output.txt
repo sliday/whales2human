@@ -1,0 +1,77 @@
+$ towards_buzz.py D --plan
+   2003-09-10 Mediterranean         03_253a buzzes, 03_253b moves        2.7 h both hunting deep,   63 buzzes, spread of a score 23.1 m
+   2003-09-10 Mediterranean         03_253a buzzes, 03_253c moves        1.4 h both hunting deep,   32 buzzes, spread of a score 29.7 m
+   2003-09-10 Mediterranean         03_253b buzzes, 03_253a moves        2.6 h both hunting deep,   51 buzzes, spread of a score 22.2 m
+   2003-09-10 Mediterranean         03_253b buzzes, 03_253c moves        1.4 h both hunting deep,   27 buzzes, spread of a score 30.1 m
+   2003-09-10 Mediterranean         03_253c buzzes, 03_253a moves        1.3 h both hunting deep,   40 buzzes, spread of a score 23.5 m
+   2003-09-10 Mediterranean         03_253c buzzes, 03_253b moves        1.4 h both hunting deep,   41 buzzes, spread of a score 23.7 m
+   2018-05-20 Dominica              18_140a buzzes, 18_140b moves        2.7 h both hunting deep,   93 buzzes, spread of a score 32.2 m
+   2018-05-20 Dominica              18_140b buzzes, 18_140a moves        2.8 h both hunting deep,   93 buzzes, spread of a score 30.5 m
+   2019-08-29 Norway                19_241a buzzes, 19_241b moves        5.8 h both hunting deep,  241 buzzes, spread of a score 38.8 m
+   2019-08-29 Norway                19_241b buzzes, 19_241a moves        5.9 h both hunting deep,  125 buzzes, spread of a score 35.8 m
+   2021-08-03 Azores                21_215a buzzes, 21_215b moves        1.6 h both hunting deep,   13 buzzes, spread of a score 28.8 m
+   2021-08-03 Azores                21_215b buzzes, 21_215a moves        1.6 h both hunting deep,    4 buzzes, spread of a score 30.0 m
+   2017-07-05 Norway, 40 to 54 km   17_186a buzzes, 17_186b moves        1.3 h both hunting deep,   11 buzzes, spread of a score 32.1 m
+   2017-07-05 Norway, 40 to 54 km   17_186b buzzes, 17_186a moves        1.1 h both hunting deep,   68 buzzes, spread of a score 14.2 m
+power: metres added toward the depth after falsely turned buzzes, 400 worlds
+   0 m -> 4%
+   2 m -> 33%
+   3 m -> 55%
+   4 m -> 78%
+   6 m -> 98%
+   8 m -> 100%
+
+$ towards_buzz.py D
+   four near groups, the score                    823 buzzes   +1.26 m (95% -0.87 to +3.38) p 0.1176   minute before -0.63 m, p 0.720, after beyond before p 0.099
+
+$ towards_buzz.py D --checks
+   only 2003-09-10 Mediterranean                  254 buzzes   +1.90 m (95% -1.21 to +5.12) p 0.1210   minute before -2.09 m, p 0.905, after beyond before p 0.036
+   only 2018-05-20 Dominica                       186 buzzes   +3.00 m (95% -0.57 to +6.46) p 0.0565   minute before +0.71 m, p 0.348, after beyond before p 0.177
+   only 2019-08-29 Norway                         366 buzzes   +0.20 m (95% -3.54 to +3.80) p 0.4595   minute before -0.72 m, p 0.643, after beyond before p 0.363
+   only 2021-08-03 Azores                          17 buzzes   -2.83 m (95% -17.37 to +10.91) p 0.6465   minute before +8.21 m, p 0.119, after beyond before p 0.877
+   without 2003-09-10 Mediterranean               569 buzzes   +0.97 m (95% -1.68 to +3.53) p 0.2345   minute before -0.02 m, p 0.514, after beyond before p 0.303
+   without 2018-05-20 Dominica                    637 buzzes   +0.75 m (95% -1.75 to +3.22) p 0.2780   minute before -1.07 m, p 0.814, after beyond before p 0.149
+   without 2019-08-29 Norway                      457 buzzes   +2.15 m (95% -0.23 to +4.45) p 0.0400   minute before -0.57 m, p 0.680, after beyond before p 0.044
+   without 2021-08-03 Azores                      806 buzzes   +1.32 m (95% -0.89 to +3.45) p 0.1070   minute before -0.81 m, p 0.768, after beyond before p 0.082
+   next 30 s                                      834 buzzes   +0.62 m (95% -0.40 to +1.61) p 0.1130   minute before -0.31 m, p 0.586, after beyond before p 0.262
+   next 120 s                                     810 buzzes   +3.18 m (95% -0.92 to +7.28) p 0.0685   minute before -1.05 m, p 0.726, after beyond before p 0.061
+   starting 15 s after the buzz                   827 buzzes   +0.79 m (95% -1.41 to +2.90) p 0.2405   minute before -0.64 m, p 0.720, after beyond before p 0.180
+   30 to 150 m apart in depth                     510 buzzes   +0.53 m (95% -1.82 to +3.03) p 0.3290   minute before -0.89 m, p 0.777, after beyond before p 0.208
+   150 m or more apart                            313 buzzes   +2.84 m (95% -0.87 to +6.57) p 0.0715   minute before -0.96 m, p 0.679, after beyond before p 0.088
+   listener not buzzing itself                    740 buzzes   +0.62 m (95% -1.54 to +2.76) p 0.2910   minute before +0.14 m, p 0.449, after beyond before p 0.372
+   far pair, 2017-07-05 Norway, 40 to 54 km        79 buzzes   +1.98 m (95% -2.37 to +6.43) p 0.1900   minute before +2.87 m, p 0.092, after beyond before p 0.627
+   03_253a buzzes, 03_253b moves                   63 buzzes   +0.53 m (95% -5.28 to +6.14) p 0.4320   minute before +0.10 m, p 0.470, after beyond before p 0.445
+   03_253a buzzes, 03_253c moves                   32 buzzes   +3.66 m (95% -5.77 to +14.23) p 0.2590   minute before +4.05 m, p 0.247, after beyond before p 0.541
+   03_253b buzzes, 03_253a moves                   51 buzzes   +5.97 m (95% -0.92 to +12.72) p 0.0470   minute before -3.36 m, p 0.838, after beyond before p 0.025
+   03_253b buzzes, 03_253c moves                   27 buzzes   -2.43 m (95% -14.41 to +10.82) p 0.6650   minute before -15.34 m, p 0.989, after beyond before p 0.076
+   03_253c buzzes, 03_253a moves                   40 buzzes   +7.24 m (95% +0.44 to +15.02) p 0.0160   minute before +3.38 m, p 0.176, after beyond before p 0.225
+   03_253c buzzes, 03_253b moves                   41 buzzes   -4.39 m (95% -12.88 to +2.26) p 0.8770   minute before -5.59 m, p 0.969, after beyond before p 0.431
+   18_140a buzzes, 18_140b moves                   93 buzzes   -1.75 m (95% -6.88 to +3.32) p 0.7260   minute before -0.28 m, p 0.532, after beyond before p 0.664
+   18_140b buzzes, 18_140a moves                   93 buzzes   +7.58 m (95% +1.67 to +12.78) p 0.0100   minute before +1.80 m, p 0.253, after beyond before p 0.068
+   19_241a buzzes, 19_241b moves                  241 buzzes   +0.50 m (95% -3.89 to +4.75) p 0.4140   minute before -0.02 m, p 0.510, after beyond before p 0.432
+   19_241b buzzes, 19_241a moves                  125 buzzes   -0.60 m (95% -7.45 to +6.01) p 0.5690   minute before -2.28 m, p 0.755, after beyond before p 0.393
+   21_215a buzzes, 21_215b moves                   13 buzzes   -3.78 m (95% -20.13 to +12.65) p 0.6490   minute before +4.39 m, p 0.270, after beyond before p 0.799
+   21_215b buzzes, 21_215a moves                    4 buzzes   -2.49 m (95% -33.55 to +27.18) p 0.5210   minute before +17.64 m, p 0.116, after beyond before p 0.827
+
+$ recount.py D
+22467 moments, 823 buzzes
+raw score +2.3519 m, by chance +1.0957, difference +1.26, p 0.1240
+minute before -0.66 m, p 0.7286; after beyond before p 0.0954
+
+$ after.py D  (chosen after the score)
+   forecast from the listener's other hunts       823 buzzes   +1.58 m (95% -0.49 to +3.59) p 0.0695   minute before -0.57 m, p 0.702, after beyond before p 0.060
+     whale 18_140b buzzes, 18_140a moves           93 buzzes   +7.72 m (95% +1.95 to +12.99) p 0.0050   minute before +2.00 m, p 0.220, after beyond before p 0.065
+   gaps of a buzz under 0.05 s                    670 buzzes   +1.85 m (95% -0.57 to +4.21) p 0.0690   minute before -0.47 m, p 0.654, after beyond before p 0.083
+   gaps of a buzz under 0.2 s                     981 buzzes   +1.63 m (95% -0.36 to +3.56) p 0.0520   minute before -0.58 m, p 0.724, after beyond before p 0.050
+   clocks -20 s per later tag                     834 buzzes   +1.24 m (95% -0.82 to +3.33) p 0.1165   minute before -0.73 m, p 0.751, after beyond before p 0.088
+   clocks +20 s per later tag                     841 buzzes   +0.16 m (95% -1.79 to +2.23) p 0.4445   minute before +0.55 m, p 0.300, after beyond before p 0.603
+   without listener 03_253a                       732 buzzes   +0.63 m (95% -1.71 to +2.86) p 0.2870   minute before -0.62 m, p 0.713, after beyond before p 0.207
+   without listener 03_253b                       719 buzzes   +1.60 m (95% -0.70 to +3.95) p 0.0860   minute before -0.43 m, p 0.643, after beyond before p 0.103
+   without listener 03_253c                       764 buzzes   +1.32 m (95% -0.80 to +3.49) p 0.1240   minute before -0.37 m, p 0.626, after beyond before p 0.145
+   without listener 18_140a                       730 buzzes   +0.46 m (95% -1.80 to +2.64) p 0.3450   minute before -0.96 m, p 0.803, after beyond before p 0.185
+   without listener 18_140b                       730 buzzes   +1.63 m (95% -0.63 to +4.00) p 0.0850   minute before -0.67 m, p 0.725, after beyond before p 0.079
+   without listener 19_241a                       698 buzzes   +1.60 m (95% -0.58 to +3.78) p 0.0745   minute before -0.44 m, p 0.654, after beyond before p 0.097
+   without listener 19_241b                       582 buzzes   +1.57 m (95% -0.84 to +3.86) p 0.0995   minute before -0.91 m, p 0.784, after beyond before p 0.076
+   without listener 21_215a                       819 buzzes   +1.30 m (95% -0.79 to +3.41) p 0.1085   minute before -0.74 m, p 0.768, after beyond before p 0.081
+   without listener 21_215b                       810 buzzes   +1.31 m (95% -0.78 to +3.44) p 0.1115   minute before -0.70 m, p 0.747, after beyond before p 0.090
+

@@ -1,0 +1,14 @@
+POST-HOC only; these checks do not replace the frozen primary statistic.
+dominant hour 2018-07-09T10:55:00: 34 events, 103 pairs; start range 168.6189-1463.6622s
+dominant hour 2018-06-28T10:49:44: 15 events, 66 pairs; start range 50.4145-150.3492s
+top two: 169/174 pairs; 49/78 events
+post-hoc start>=200s: 59 events, 108 pairs, analytic null=16.443318, MC mean=16.454590, 95%=[9,25], p=0.000010
+200 s-cut simulation seed=4901766; draw order is sorted hour ID, then event
+post-hoc greedy merge gaps<1s: 72 events, 132 pairs, analytic uniform null=17.438132, ratio=7.569618
+post-hoc disjoint lag bands (observed / conditional-uniform expectation):
+  8-60s: 174 / 20.774880 = 8.375
+  60-120s: 72 / 23.589224 = 3.052
+  120-200s: 46 / 30.815981 = 1.493
+  200-300s: 9 / 37.497322 = 0.240
+  300-600s: 241 / 105.674271 = 2.281
+post-hoc cumulative 8-600s: 542 / 218.351678 = 2.482

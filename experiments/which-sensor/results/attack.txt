@@ -1,0 +1,14 @@
+side of rolls, zero moved by -30 degrees: sound 60.7 (spread 8.6, 19 tags); as published 106b 45 (75), 114b 39 (75), 119b 44 (82); accelerometer 3.41, 15.7, 4.87 to 1, together 260 to 1
+side of rolls, zero moved by -15 degrees: sound 62.3 (spread 7.7, 19 tags); as published 106b 47 (74), 114b 40 (78), 119b 44 (84); accelerometer 2.64, 30.2, 8.1 to 1, together 646 to 1
+side of rolls, zero moved by +15 degrees: sound 64.2 (spread 7.2, 19 tags); as published 106b 49 (71), 114b 39 (83), 119b 43 (82); accelerometer 1.36, 88.1, 20.8 to 1, together 2.49e+03 to 1
+side of rolls, zero moved by +30 degrees: sound 65.1 (spread 7.2, 19 tags); as published 106b 50 (68), 114b 39 (85), 119b 46 (85); accelerometer 1, 97.6, 6.2 to 1, together 605 to 1
+turns of 200 degrees: sound 63.7 (spread 6.6, 19 tags); as published 106b 53 (121), 114b 36 (129), 119b 41 (147); accelerometer 0.245, 289, 65.2 to 1, together 4.62e+03 to 1
+turns of 300 degrees: sound 66.6 (spread 8.0, 19 tags); as published 106b 49 (57), 114b 27 (55), 119b 39 (66); accelerometer 1.42, 896, 53.7 to 1, together 6.84e+04 to 1
+turns of 400 degrees: sound 70.8 (spread 9.8, 19 tags); as published 106b 48 (33), 114b 33 (24), 119b 37 (35); accelerometer 1.66, 148, 56 to 1, together 1.38e+04 to 1
+full turns, sound tags of April 2014 only: sound 68.6 (spread 1.5, 3 tags); as published 106b 49 (57), 114b 27 (55), 119b 39 (66); accelerometer 1.32, 660, 43.3 to 1, together 3.78e+04 to 1
+full turns, first half of the stretches: sound 70.6 (spread 10.8, 18 tags); as published 106b 67 (15), 114b 26 (27), 119b 40 (42); accelerometer 0.0137, 270, 13.7 to 1, together 50.6 to 1
+full turns, second half of the stretches: sound 63.0 (spread 10.8, 19 tags); as published 106b 43 (42), 114b 29 (28), 119b 38 (24); accelerometer 4.24, 36.6, 11 to 1, together 1.71e+03 to 1
+the same whales on sound tags, full turns: 14_106b is SOURSOP, no other tag; 14_114b is JOCASTA, 16_133a 72 (94); 14_119b is TBB, 15_091a 60 (43), 15_097a 50 (44)
+14_106b: full turns the positive way as published, 95% from 30 to 70% (22 stretches drawn anew), below half in 52.3%
+14_114b: full turns the positive way as published, 95% from 18 to 41% (20 stretches drawn anew), below half in 99.9%
+14_119b: full turns the positive way as published, 95% from 27 to 53% (32 stretches drawn anew), below half in 93.1%

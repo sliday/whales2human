@@ -1,0 +1,43 @@
+== trains
+== score
+8798 trains kept; 0 from marks at random times
+5857 neighbours; ratio 1.5, 1.7, 1.9, 2.1, 2.3 (+0.2): [235, 134, 92, 55, 25]
+1939 hours with a train, 147 visits
+main, 2 to 6 h: 111 visits, nearer in 99, gain 0.181, median 0.168, p 0.00005, r 0.58
+1 to 1 h: 118 visits, nearer in 114, gain 0.246, median 0.235, p 0.00005, r 0.75
+7 to 12 h: 91 visits, nearer in 78, gain 0.113, median 0.124, p 0.00005, r 0.34
+18 to 30 h: 72 visits, nearer in 43, gain 0.040, median 0.060, p 0.06270, r 0.11
+42 to 54 h: 53 visits, nearer in 36, gain 0.018, median 0.037, p 0.24259, r 0.11
+decay: 68 visits with both, larger at 2 to 6 h in 47, mean 0.114, p 0.00005
+others with like noise: 108 visits, nearer in 94, gain 0.150, median 0.141, p 0.00005, r 0.58
+without trains steadier than 1%: 111 visits, nearer in 100, gain 0.182, median 0.171, p 0.00005, r 0.58
+factor two ignored: 111 visits, nearer in 93, gain 0.044, median 0.040, p 0.00005, r 0.58
+only 0.45 to 0.75 s: 63 visits, nearer in 50, gain 0.056, median 0.069, p 0.00005, r 0.45
+only 0.75 to 1.15 s: 75 visits, nearer in 57, gain 0.026, median 0.020, p 0.00005, r 0.26
+returns: 3562 triples, 73 visits, share from -0.5 to 1.5 by 0.25: [0.04 0.08 0.12 0.11 0.12 0.16 0.12 0.07]
+== gaps
+206 donor trains, 40 other days
+random 0.0: 1200 planted, found 0.96; of 1149 trains right pace 1.000, doubled 0.000
+random 0.1: 1200 planted, found 0.57; of 878 trains right pace 0.880, doubled 0.002
+random 0.2: 1200 planted, found 0.15; of 192 trains right pace 0.839, doubled 0.000
+random 0.3: 1200 planted, found 0.02; of 25 trains right pace 0.760, doubled 0.040
+random 0.5: 1200 planted, found 0.00; of 1 trains right pace 0.000, doubled 1.000
+runs 0.2: 1200 planted, found 0.71; of 1150 trains right pace 0.884, doubled 0.001
+second 0.5: 1200 planted, found 0.12; of 147 trains right pace 0.054, doubled 0.932
+second 0.8: 1200 planted, found 0.53; of 687 trains right pace 0.000, doubled 0.978
+second 0.95: 1200 planted, found 0.54; of 698 trains right pace 0.000, doubled 0.979
+== power
+60 visits, shared 0: main passes 0.00 (45 visits usable), decay 0.02 (27), both 0.00
+60 visits, shared 0.1: main passes 0.04 (45 visits usable), decay 0.07 (27), both 0.01
+60 visits, shared 0.2: main passes 0.18 (45 visits usable), decay 0.10 (27), both 0.03
+60 visits, shared 0.3: main passes 0.36 (45 visits usable), decay 0.24 (27), both 0.12
+60 visits, shared 0.4: main passes 0.58 (45 visits usable), decay 0.37 (27), both 0.30
+60 visits, shared 0.5: main passes 0.80 (45 visits usable), decay 0.52 (27), both 0.48
+60 visits, shared 0.6: main passes 0.89 (45 visits usable), decay 0.69 (27), both 0.63
+110 visits, shared 0: main passes 0.00 (83 visits usable), decay 0.02 (51), both 0.00
+110 visits, shared 0.1: main passes 0.07 (83 visits usable), decay 0.13 (51), both 0.01
+110 visits, shared 0.2: main passes 0.29 (83 visits usable), decay 0.28 (51), both 0.11
+110 visits, shared 0.3: main passes 0.56 (83 visits usable), decay 0.40 (51), both 0.30
+110 visits, shared 0.4: main passes 0.77 (83 visits usable), decay 0.63 (51), both 0.55
+110 visits, shared 0.5: main passes 0.92 (83 visits usable), decay 0.78 (51), both 0.72
+110 visits, shared 0.6: main passes 0.98 (83 visits usable), decay 0.91 (51), both 0.90

@@ -1,0 +1,12 @@
+385 beats
+gap before, 8.0 s (112 beats) against 12.6 s (112), whole: stretch 0.996, likeness 0.93, exponent -0.009 (95% -0.009 to +0.009)
+gap before, 8.0 s (112 beats) against 12.6 s (112), first half: stretch 0.988, likeness 0.96, exponent -0.026 (95% -0.026 to -0.008)
+gap before, 8.0 s (112 beats) against 12.6 s (112), second half: stretch 0.964, likeness 0.92, exponent -0.080 (95% -0.099 to -0.044)
+gap after, 8.0 s (112 beats) against 12.6 s (112), whole: stretch 0.996, likeness 0.92, exponent -0.009 (95% -0.018 to +0.000)
+gap after, 8.0 s (112 beats) against 12.6 s (112), first half: stretch 0.988, likeness 0.95, exponent -0.026 (95% -0.044 to -0.009)
+gap after, 8.0 s (112 beats) against 12.6 s (112), second half: stretch 0.960, likeness 0.92, exponent -0.089 (95% -0.126 to -0.062)
+mark 1.44 s after the first trough, 328 beats: exponent on the gap before -0.022 (-0.044 to -0.000)
+mark 1.60 s after the first trough, 324 beats: exponent on the gap before -0.017 (-0.042 to +0.008)
+mark 2.25 s after the first trough, 309 beats: exponent on the gap before +0.013 (-0.010 to +0.036)
+mark 3.06 s after the first trough, 310 beats: exponent on the gap before +0.020 (-0.000 to +0.041)
+mark 3.49 s after the first trough, 309 beats: exponent on the gap before -0.015 (-0.029 to -0.003)

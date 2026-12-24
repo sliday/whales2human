@@ -12,6 +12,7 @@ For an idea, link the plan and list missing evidence. For an attribution or docu
 
 - Prediction, time it becomes available and what would count against it
 - Plan commit and any changes after seeing outcomes
+- If interpreting an absent listener response, link the plan's [What could this study detect?](https://github.com/DenisSergeevitch/whales2human/blob/main/.agents/skills/autoresearch/references/commands/classic.md#what-could-this-study-detect) paragraph and the decision made before scoring.
 - Original researchers, source IDs, versions checked, terms and files used (original inputs or derived summaries)
 - Independent encounters, date split, shared recordings across sources and any uncertain dates or assignments
 - Caller and recipient assignment, earlier behavior and strongest competing explanation

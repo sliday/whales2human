@@ -1,0 +1,65 @@
+all thirteen signs                           open  96% (p 0.0005, n 64) | held out  90% (p 0.0025, n 30)
+mean duration alone                          open  90% (p 0.0005, n 64) | held out  93% (p 0.0010, n 30)
+share of 5R alone                            open  83% (p 0.0005, n 64) | held out  74% (p 0.0025, n 30)
+number, timing and overlap alone             open  66% (p 0.0410, n 64) | held out  67% (p 0.0915, n 30)
+own codas only                               open  91% (p 0.0005, n 53) | held out  95% (p 0.0020, n 25)
+codas of other whales only                   open  84% (p 0.0005, n 58) | held out  98% (p 0.0035, n 22)
+5R codas taken out                           open  93% (p 0.0005, n 55) | held out  95% (p 0.0035, n 27)
+first three codas only                       open  88% (p 0.0005, n 64) | held out  84% (p 0.0070, n 30)
+going down against coming up                 open  98% (p 0.0005, n 64) | held out  90% (p 0.0375, n 30)
+going down against staying shallow           open 100% (p 0.0005, n 64) | held out  96% (p 0.0100, n 30)
+coming up against staying shallow            open  86% (p 0.0035, n 64) | held out  71% (p 0.2000, n 30)
+
+open, by encounter: 061 99%, 078 100%, 090+091 91%, 103 92%, 106 100%, 133+134 100%; equal weights 97.0%; 6 of 6 above one half, least possible p 0.0156
+  naming one of the three outright: 79.7% right, always the commonest 46.9%; going down or not: 90.6%
+  going down: said going down 25, coming up 1, staying shallow 4; coming up: said going down 1, coming up 16, staying shallow 1; staying shallow: said going down 0, coming up 6, staying shallow 10
+
+held out, by encounter: 085 91%, 097+100 100%, 114 75%, 119 90%; equal weights 89.1%; 4 of 4 above one half, least possible p 0.0625
+  naming one of the three outright: 63.3% right, always the commonest 46.7%; going down or not: 86.7%
+  going down: said going down 10, coming up 2, staying shallow 2; coming up: said going down 0, coming up 3, staying shallow 1; staying shallow: said going down 0, coming up 6, staying shallow 6
+
+Duration of 1+1+3, s, mean over exchanges with two or more of them (codas / exchanges), one tag a day
+  061       going down 0.87 (414/5)  coming up 1.10 (112/5)  staying shallow 0.96 (203/6)
+  078       going down 0.69 (3/1)  coming up 0.86 (10/2)  staying shallow 0.86 (15/1)
+  085       going down -  coming up 1.25 (24/1)  staying shallow 1.16 (299/9)
+  090+091   going down 1.17 (37/1)  coming up 1.27 (82/6)  staying shallow 1.20 (131/6)
+  097+100   going down 0.73 (24/3)  coming up -  staying shallow 1.08 (85/2)
+  103       going down -  coming up 2.21 (10/2)  staying shallow -
+  106       going down -  coming up -  staying shallow 0.99 (15/1)
+  114       going down 0.97 (5/1)  coming up 1.37 (33/2)  staying shallow -
+  115       going down -  coming up -  staying shallow -
+  119       going down 1.26 (46/3)  coming up 1.47 (5/1)  staying shallow 1.41 (12/1)
+  133+134   going down 0.76 (28/3)  coming up 1.57 (10/2)  staying shallow -
+  coming up longer than going down in 6 of 6 encounters, mean +0.32 s
+  staying shallow longer than going down in 5 of 5 encounters, mean +0.16 s
+  coming up longer than staying shallow in 4 of 5 encounters, mean +0.07 s
+
+Every 1+1+3 of every tag (2050) by vertical speed: sinking over 0.4 m/s, rising over 0.4, level under 0.2
+    0- 10 m   sinking -  rising -  level 0.98 (481)
+   10- 30 m   sinking 0.97 (22)  rising 1.31 (11)  level 1.23 (621)
+   30-100 m   sinking 0.97 (123)  rising 1.22 (145)  level 1.47 (12)
+  100-500 m   sinking 0.77 (81)  rising 1.27 (221)  level 0.95 (71)
+  tag and hours since tagging held: rising +29%, level +12% against sinking
+  while sinking, correlation of speed with ln duration by encounter: -0.24, +0.19, +0.18
+  while rising, correlation of speed with ln duration by encounter: +0.12, -0.07, +0.37, -0.80, -0.38, +0.81
+  exchanges going down with the whale above 50 m: 6 exchanges, mean coda 0.90 s; below: 38 exchanges, mean coda 0.50 s
+
+One hump or two in the duration of 1+1+3 (gain in BIC over 10 is strong)
+  061          n 731  gain  +98.5  centres 0.81 and 1.09 s, slow share 67% | fast when sinking 49% of 142, level 50% of 314, rising 15% of 181
+  078          n 155  gain  +81.1  centres 0.82 and 1.27 s, slow share 59% | fast when sinking 100% of 3, level 42% of 130, rising 100% of 1
+  085          n 323  gain +194.4  centres 0.94 and 1.24 s, slow share 70% | fast when sinking -, level 23% of 305, rising -
+  090+091      n 450  gain +228.0  centres 1.06 and 1.27 s, slow share 78% | fast when sinking 100% of 5, level 25% of 240, rising 5% of 123
+  097+100      n 143  gain +161.7  centres 0.78 and 1.30 s, slow share 55% | fast when sinking 100% of 37, level 30% of 86, rising 0% of 20
+  114          n  41  gain  +24.2  centres 0.97 and 1.35 s, slow share 88% | fast when sinking 100% of 5, level -, rising 0% of 36
+  119          n 130  gain  +76.6  centres 0.86 and 1.34 s, slow share 88% | fast when sinking 0% of 3, level 4% of 89, rising -
+  133+134      n  49  gain  +73.5  centres 0.78 and 1.56 s, slow share 20% | fast when sinking 100% of 28, level 100% of 11, rising 0% of 10
+  sw061b own   n 274  gain   +9.9  centres 0.82 and 1.08 s, slow share 75% | fast when sinking 47% of 68, level 43% of 114, rising 5% of 65
+  sw078a own   n  52  gain  +40.1  centres 0.84 and 1.26 s, slow share 60% | fast when sinking -, level 48% of 44, rising -
+  sw085a own   n 147  gain +148.1  centres 0.93 and 1.27 s, slow share 69% | fast when sinking -, level 24% of 135, rising -
+  sw090a own   n 105  gain  +25.4  centres 0.99 and 1.24 s, slow share 94% | fast when sinking -, level 9% of 75, rising 0% of 9
+  sw090b own   n  18  gain  +16.5  centres 0.97 and 1.18 s, slow share 44% | fast when sinking -, level 77% of 13, rising -
+  sw100a own   n  25  gain  +37.9  centres 0.82 and 1.40 s, slow share 40% | fast when sinking 100% of 13, level 0% of 1, rising 0% of 11
+  sw100b own   n  37  gain   -3.6  centres 0.76 and 0.98 s, slow share 3% | fast when sinking 100% of 14, level 91% of 23, rising -
+  sw114b own   n  19  gain   -4.8  centres 1.35 and 1.45 s, slow share 72% | fast when sinking -, level -, rising 32% of 19
+  sw119a own   n  34  gain   +5.9  centres 1.15 and 1.42 s, slow share 91% | fast when sinking -, level 12% of 25, rising -
+  sw119b own   n  36  gain   +4.9  centres 1.08 and 1.36 s, slow share 79% | fast when sinking -, level 23% of 31, rising -

@@ -1,0 +1,20 @@
+gaps inside one coda under 20 ms: 114 of 18399
+1. Marks too close for one whale
+  all overlapping: 965 pairs | any two marks within 20 ms 475, moved 472.7 | 1 to 20 ms 324, moved 458.0 | under 1 ms 223, moved 36.4
+  tested, sound one: 113 pairs | any two marks within 20 ms 48, moved 49.3 | 1 to 20 ms 29, moved 47.7 | under 1 ms 23, moved 3.6
+  tested, sound as credited: 101 pairs | any two marks within 20 ms 46, moved 47.8 | 1 to 20 ms 33, moved 46.0 | under 1 ms 16, moved 3.5
+  tested, sound neither: 141 pairs | any two marks within 20 ms 63, moved 67.3 | 1 to 20 ms 43, moved 65.0 | under 1 ms 28, moved 4.7
+  all, starts within 0.15 s: 262 pairs | any two marks within 20 ms 160, moved 150.7 | 1 to 20 ms 130, moved 146.3 | under 1 ms 65, moved 12.4
+2. Which voice is misread
+  2 March, other whale: like herself 59, like the partner 108, neither 105
+  2 March, wearer: like herself 233, like the partner 0, neither 1
+  other dates, other whale: like herself 79, like the partner 14, neither 28
+  other dates, wearer: like herself 68, like the partner 3, neither 12
+3. Direction of the sound, 2 March 2015, first two hours
+  clicks {'clicks': 1310, 'accepted': 1272, 'clipped': 13, 'collision': 16, 'low_corr': 8, 'weak': 1}
+  tested, sound neither: {'two': 18, 'unresolved': 1, 'unmeasured': 1}  differences in microseconds [2.3, 7.6, 7.6, 7.7, 7.9, 7.9, 9.1, 10.7, 10.9, 12.2, 12.5, 14.5, 16.7, 17.4, 18.2, 21.7, 22.0, 22.4, 26.7]
+  tested, sound all tested: {'two': 40, 'unresolved': 2, 'same': 2, 'unmeasured': 1}  differences in microseconds []
+  tested, sound one: {'two': 19, 'unresolved': 1, 'same': 2}  differences in microseconds [0.1, 1.8, 2.3, 4.3, 12.0, 13.9, 14.1, 15.4, 15.5, 18.0, 18.4, 19.8, 20.1, 20.1, 20.2, 20.3, 20.8, 21.4, 22.1, 23.2, 26.2, 31.9]
+  tested, sound as credited: {'two': 3}  differences in microseconds [9.5, 11.7, 18.0]
+  every overlapping pair of the block: {'two': 50, 'unresolved': 3, 'same': 3, 'unmeasured': 1}
+  one coda against itself, odd and even clicks: 7 of 195 over the limit

@@ -1,0 +1,60 @@
+1. Whole meetings as blocks, not days
+strangers, a day counts one, drawn by meeting                  +0.59 (+0.17 to +0.79)  p 0.0020  blocks 13
+strangers, a meeting counts one                                +0.40 (+0.01 to +0.72)  p 0.0197  blocks 13
+the same without 2011                                          +0.34 (-0.09 to +0.70)  p 0.0372  blocks 12
+companions, a meeting counts one                               +0.83 (+0.74 to +0.91)  p 0.0002  blocks 39
+
+2. Only the first step of each pair of strangers in a meeting, and the later ones
+first steps (29)                                               +0.45 (+0.09 to +0.75)  p 0.0055  blocks 13
+later steps (37)                                               +0.19 (-0.87 to +0.87)  p 0.3402  blocks 4
+
+3. Had the strangers been near each other at all in the 30 days before?
+never within 20 km (23 steps, 18 pairs)                        +0.38 (+0.01 to +0.70)  p 0.0265  blocks 11
+once or more (43 steps, 12 pairs)                              +0.47 (-0.16 to +0.88)  p 0.0535  blocks 5
+
+4. All pairs that are not companions, by distance at the start. A day of a season counts one, blocks are weeks
+0 to 20 km (111 steps)                                         +0.58 (+0.33 to +0.73)  p 0.0002  blocks 23
+20 to 40 km (122 steps)                                        +0.47 (+0.27 to +0.62)  p 0.0002  blocks 24
+40 to 80 km (318 steps)                                        +0.09 (-0.06 to +0.23)  p 0.1162  blocks 34
+80 to 160 km (653 steps)                                       -0.07 (-0.21 to +0.08)  p 0.8045  blocks 32
+160 to 320 km (286 steps)                                      +0.06 (-0.07 to +0.20)  p 0.1662  blocks 38
+320 to 2000 km (297 steps)                                     +0.01 (-0.15 to +0.16)  p 0.4604  blocks 29
+
+5. The same strangers, the second whale's movement some days later
+3 days later (37 steps)                                        -0.30 (-0.43 to +0.63)  p 0.8278  blocks 3
+5 days later (37 steps)                                        +0.23 (-0.11 to +0.56)  p 0.1845  blocks 3
+7 days later (33 steps)                                        -0.15 (-0.86 to +0.26)  p 0.7483  blocks 4
+10 days later (40 steps)                                       -0.02 (-0.38 to +0.39)  p 0.5276  blocks 4
+
+6. What strangers do after the step: distance at its end against its start
+strangers still within 20 km at the end: 44 of 66; median distance 13 km at the start, 17 at the end
+companions still within 20 km at the end: 372 of 401; median distance 4 km at the start, 4 at the end
+
+7. Pairs of strangers: season, whales, day of the season's first step, km, agreement by meeting
+2002 ['05655'] x ['05678']  km [16] angle between courses [85]
+2002 ['05655', '05701'] x ['05726']  km [15, 12] angle between courses [32, 19]
+2002 ['05650', '05660'] x ['05701', '05709', '05726']  km [16, 15, 8, 15] angle between courses [99, 144, 12, 163]
+2002 ['05655'] x ['05669', '05701', '05709', '05719']  km [3, 11, 14, 11, 14, 12] angle between courses [4, 83, 1, 96, 134, 153]
+2002 ['05654'] x ['05669', '05709']  km [11, 13] angle between courses [5, 3]
+2003 ['00829', '05719'] x ['05719', '05720']  km [4, 3, 7] angle between courses [98, 125, 138]
+2003 ['00833', '00843'] x ['05720']  km [19, 16] angle between courses [26, 32]
+2003 ['05678'] x ['05710']  km [12] angle between courses [13]
+2003 ['00833'] x ['05719']  km [16] angle between courses [122]
+2003 ['05710'] x ['05719']  km [7] angle between courses [106]
+2005 ['05644'] x ['05800']  km [20] angle between courses [141]
+2011 ['00823', '00838', '00845', '05654'] x ['00845', '05654', '05921']  km [9, 16, 14, 13, 10, 7, 7, 13] angle between courses [54, 26, 1, 30, 6, 10, 3, 9]
+2013 ['00840', '00843'] x ['05640']  km [17, 13, 16, 14] angle between courses [5, 160, 1, 170]
+
+8. The same kind of tag: only the Argos seasons 2002 to 2005, companions at the strangers' distances
+2002 to 2005                                 strangers +0.47 (-0.01 to +0.79) 14 days  companions +0.80 (+0.69 to +0.89)  57 days  difference +0.34 (-0.00 to +0.81)  UNDECIDED
+2011 and 2013                                strangers +0.78 (+0.53 to +0.93)  7 days  companions +0.89 (+0.86 to +0.92)  73 days  difference +0.11 (-0.04 to +0.35)  UNDECIDED
+
+9. Check 4 without 2011
+0 to 20 km (38 steps)                                          +0.48 (+0.13 to +0.73)  p 0.0017  blocks 17
+20 to 40 km (36 steps)                                         +0.25 (+0.00 to +0.53)  p 0.0467  blocks 18
+40 to 80 km (89 steps)                                         +0.10 (-0.13 to +0.32)  p 0.1925  blocks 28
+80 to 160 km (156 steps)                                       -0.04 (-0.23 to +0.17)  p 0.6533  blocks 26
+
+10. Companions less strangers when whole meetings are drawn again, a day counts one, distances matched
+companions less strangers +0.27 (+0.03 to +0.70)
+strangers less half of companions +0.16 (-0.28 to +0.38)

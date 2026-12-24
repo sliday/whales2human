@@ -1,0 +1,12 @@
+as scored: 18 tags, 739 windows, trust 0.92; on the speed -0.23 (-0.41 to -0.07), above zero on 4; on the gap -0.43 (-0.87 to -0.10)
+nose more than 30 degrees up or down: 11 tags, 264 windows, trust 0.92; on the speed -0.31 (-1.28 to +0.26), above zero on 6; on the gap -0.84 (-2.54 to +0.31)
+nose more than 40 degrees up or down: 3 tags, 49 windows, trust 0.91; on the speed +1.00 (+0.16 to +1.59), above zero on 3; on the gap +1.40 (-0.79 to +3.70)
+nose down: 16 tags, 402 windows, trust 0.92; on the speed -0.14 (-0.49 to +0.33), above zero on 7; on the gap -0.70 (-1.78 to +0.14)
+nose up: 12 tags, 243 windows, trust 0.82; on the speed +0.09 (-1.07 to +1.44), above zero on 6; on the gap -0.96 (-2.87 to +0.47)
+speed of the first half alone, no allowance for error: -0.17 (-0.31 to -0.03)
+speed of the second half alone, no allowance for error: -0.22 (-0.39 to -0.06)
+speed alone, gap not in the fit: -0.30, above zero on 4 of 18
+gap alone, speed not in the fit: -0.50, above zero on 6 of 18
+gap and speed within dives: r +0.14
+in these windows: turning 0.74 degrees a second, gap 0.51 s, step 0.38 degrees
+a thing at the distance of the echo that fills the gap would have to cross the sight at 5.0 m/s to give this step; the whale swims 1.55 m/s. If the thing is n times nearer, 5.0/n.

@@ -1,0 +1,12 @@
+new pairs, hunting depth itself: r +0.78, one-sided p 0.0002, strangers +0.02 with 95% below +0.36; 6 pairs, 4 days, 42 hunts
+new pairs, pace as it is: r +0.38, one-sided p 0.0258, strangers +0.02 with 95% below +0.33; 6 pairs, 4 days, 42 hunts
+new pairs, pace with the change inside a whale taken out, as in the vote: r +0.37, one-sided p 0.0316, strangers +0.02 with 95% below +0.34; 6 pairs, 4 days, 42 hunts
+new pairs, pace with the depth of each hunt held: r +0.23, one-sided p 0.1618, strangers +0.06 with 95% below +0.33; 6 pairs, 4 days, 42 hunts
+opened pairs, hunting depth itself: r +0.48, one-sided p 0.0010, strangers +0.03 with 95% below +0.29; 10 pairs, 8 days, 61 hunts
+opened pairs, pace as it is: r +0.35, one-sided p 0.0304, strangers +0.06 with 95% below +0.31; 10 pairs, 8 days, 61 hunts
+opened pairs, pace with the change inside a whale taken out, as in the vote: r +0.35, one-sided p 0.0318, strangers +0.06 with 95% below +0.32; 10 pairs, 8 days, 61 hunts
+opened pairs, pace with the depth of each hunt held: r +0.25, one-sided p 0.1374, strangers +0.09 with 95% below +0.32; 10 pairs, 8 days, 61 hunts
+all pairs, hunting depth itself: r +0.61, one-sided p 0.0002, strangers +0.03 with 95% below +0.23; 16 pairs, 12 days, 103 hunts
+all pairs, pace as it is: r +0.36, one-sided p 0.0048, strangers +0.04 with 95% below +0.25; 16 pairs, 12 days, 103 hunts
+all pairs, pace with the change inside a whale taken out, as in the vote: r +0.36, one-sided p 0.0052, strangers +0.05 with 95% below +0.25; 16 pairs, 12 days, 103 hunts
+all pairs, pace with the depth of each hunt held: r +0.24, one-sided p 0.0658, strangers +0.08 with 95% below +0.26; 16 pairs, 12 days, 103 hunts

@@ -1,0 +1,24 @@
+Calls with a caller, and how many of them while EVERY whale of the group had a tag
+  A  calls  733  dropped  0  all tagged 569 (78%)  clear 149  median margin -  under 0 dB -
+  B  calls  356  dropped  4  all tagged  51 (14%)  clear 259  median margin 9.6  under 0 dB 8%
+  C  calls  833  dropped  1  all tagged 264 (32%)  clear 633  median margin 11.2  under 0 dB 4%
+  D  calls  885  dropped  4  all tagged  60 ( 7%)  clear 329  median margin 4.4  under 0 dB 11%
+  E  calls  861  dropped 14  all tagged 169 (20%)  clear  83  median margin 0.3  under 0 dB 48%
+  all  3668, all tagged 1113
+
+Main comparison, all periods as in the study
+  all calls, A-E       starts  999  heard 141  chance  107.8  ratio  1.31  p 0.0025
+  clear calls, B and C starts  275  heard  13  chance   14.9  ratio  0.87  p 0.8508
+  A, all calls         starts  147  heard   7  chance    8.1  ratio  0.87  p 0.8849
+  B, all calls         starts   53  heard  13  chance   12.2  ratio  1.07  p 0.4810
+  C, all calls         starts  343  heard  31  chance   24.1  ratio  1.29  p 0.0398
+  D, all calls         starts  108  heard  28  chance   24.9  ratio  1.13  p 0.2318
+  E, all calls         starts  348  heard  62  chance   38.6  ratio  1.61  p 0.0174
+
+Only while every whale of the group had a tag (not in the plan)
+  all calls, A-E       starts  336  heard  31  chance   22.8  ratio  1.36  p 0.0056
+  clear calls, B and C starts  123  heard   5  chance    3.5  ratio  1.43  p 0.1196
+
+100 s, two readings of the published number
+  only where the caller changes                 0.84
+  every call to the next call of the other      0.49   moved anywhere 0.22

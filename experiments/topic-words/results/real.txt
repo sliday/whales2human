@@ -1,0 +1,8 @@
+Pacific: groups 7, types in two groups or more 33, values 102, days 125
+   agreement of groups r +0.01 (chance +0.00, 95% up to +0.16), one-sided p 0.4317; mean day correlation 0.043
+   least bunched: 82.0 -1.04 (day correlation 0.007, 3 groups); 64.0 -1.02 (day correlation 0.006, 3 groups); 610.0 -1.01 (day correlation -0.000, 4 groups); 66.0 -1.00 (day correlation 0.005, 4 groups); 411.0 -0.56 (day correlation 0.013, 3 groups); 53.0 -0.54 (day correlation 0.008, 4 groups)
+   most bunched: 48.0 +0.21 (day correlation 0.096, 3 groups); 42.0 +0.21 (day correlation 0.037, 3 groups); 43.0 +0.39 (day correlation 0.041, 3 groups); 91.0 +0.55 (day correlation 0.024, 4 groups); 35.0 +0.68 (day correlation 0.168, 3 groups); 85.0 +1.15 (day correlation 0.038, 3 groups)
+Dominica: groups 5, types in two groups or more 7, values 27, days 69
+   agreement of groups r -0.03 (chance -0.05, 95% up to +0.21), one-sided p 0.3887; mean day correlation 0.067
+   least bunched: 8i -0.15 (day correlation 0.022, 5 groups); 5R1 -0.10 (day correlation 0.071, 5 groups); 1+1+3 +0.43 (day correlation 0.163, 5 groups); 6i +0.46 (day correlation 0.036, 4 groups)
+   most bunched: 8i -0.15 (day correlation 0.022, 5 groups); 5R1 -0.10 (day correlation 0.071, 5 groups); 1+1+3 +0.43 (day correlation 0.163, 5 groups); 6i +0.46 (day correlation 0.036, 4 groups)

@@ -1,0 +1,6 @@
+choice                             near 33, far 50  -0.33 usual spreads (-0.82 to +0.16)  p 0.1890
+  choice, inside clan and place    near 14, far 11  +0.14 usual spreads (-0.64 to +0.92)  p 0.7439
+  choice, strangers within 1 day   near 23, far 50  -0.42 usual spreads (-0.95 to +0.11)  p 0.1260
+manner                             near 33, far 49  -0.60 usual spreads (-1.06 to -0.15)  p 0.0067
+  manner, inside clan and place    near 14, far 11  -0.48 usual spreads (-1.41 to +0.44)  p 0.3606
+  manner, strangers within 1 day   near 23, far 49  -0.58 usual spreads (-1.10 to -0.06)  p 0.0295

@@ -1,0 +1,31 @@
+calls of 4 s and more with nobody ELSE speaking in the 4 s before, by whether the listener spoke then
+  any movement
+    listener had just spoken: 739 calls; before 0.235, first 2 s 0.120, last 2 s 0.191, after 0.207
+    listener silent too: 376 calls; before 0.021, first 2 s 0.045, last 2 s 0.093, after 0.077
+  nods of agreement
+    listener had just spoken: 739 calls; before 0.023, first 2 s 0.061, last 2 s 0.147, after 0.123
+    listener silent too: 376 calls; before 0.008, first 2 s 0.024, last 2 s 0.072, after 0.051
+  movements in the 2 s before, listener had just spoken: emphasis_signal 140, other_comm_head 32, concord_signal 17, deixis_signal 6, discord_signal 3, turn_signal 1
+all calls, any movement, before and after only
+    listener silent in both windows: 8441 calls; before 0.061, first 2 s 0.069, last 2 s 0.077, after 0.070
+calls under 1.5 s, nods of agreement
+    all: 8978 calls; before 0.078, first 2 s 0.085, last 2 s 0.087, after 0.077
+2 s windows with a silent listener, share with a nod of agreement: another speaks 0.062 of 83658, nobody speaks 0.008 of 9343
+nods of agreement that begin while another speaks: 7590 of 9231 (82%)
+listeners with fewer than 5 usable calls, whom the program leaves out: 0
+the planned test with a movement added in the 2 s after a share of the calls, whale-like noise, 200 samples
+  listeners, after 0% of calls: yes in 1.0%; before 0.390, after 0.382, D -0.008; interval and chance parts together 1.0%
+  listeners, after 5% of calls: yes in 6.5%; before 0.390, after 0.413, D +0.023; interval and chance parts together 10.5%
+  listeners, after 10% of calls: yes in 22.0%; before 0.390, after 0.444, D +0.054; interval and chance parts together 34.5%
+  listeners, after 15% of calls: yes in 42.5%; before 0.390, after 0.475, D +0.085; interval and chance parts together 66.0%
+  listeners, after 20% of calls: yes in 61.5%; before 0.390, after 0.506, D +0.116; interval and chance parts together 87.0%
+  listeners, after 30% of calls: yes in 87.0%; before 0.390, after 0.566, D +0.176; interval and chance parts together 99.5%
+  strangers, after 0% of calls: yes in 4.0%; before 0.364, after 0.366, D +0.002; interval and chance parts together 4.0%
+  strangers, after 5% of calls: yes in 14.5%; before 0.364, after 0.399, D +0.035; interval and chance parts together 20.5%
+  strangers, after 10% of calls: yes in 31.0%; before 0.364, after 0.430, D +0.067; interval and chance parts together 44.0%
+  strangers, after 15% of calls: yes in 49.5%; before 0.364, after 0.460, D +0.097; interval and chance parts together 75.0%
+  strangers, after 20% of calls: yes in 72.0%; before 0.364, after 0.492, D +0.128; interval and chance parts together 94.5%
+  strangers, after 30% of calls: yes in 90.5%; before 0.364, after 0.556, D +0.192; interval and chance parts together 99.5%
+the planned test with the noise aimed at the share before a call, as the plan says
+  listeners: yes in 2.0%; before 0.363, after 0.353, D -0.010; interval and chance parts together 2.5%
+  strangers: yes in 1.0%; before 0.364, after 0.364, D -0.000; interval and chance parts together 3.0%

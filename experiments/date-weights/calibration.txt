@@ -1,0 +1,102 @@
+## replies.py --calibrate 'just started'
+no effect, everything: equal -0.0091 (SD 0.0067, 5% above +0.0027), weighted -0.0105 (SD 0.0063, 5% above -0.0010)
+no effect, timing: equal -0.0046 (SD 0.0044, 5% above +0.0027), weighted -0.0053 (SD 0.0039, 5% above +0.0009)
+no effect, just started: equal -0.0008 (SD 0.0021, 5% above +0.0026), weighted -0.0010 (SD 0.0022, 5% above +0.0022)
+just started x1.25                  everything    seen: equal   7% weighted  10% | passes the rule: equal   0% weighted   0% | mean gain -0.0070 -0.0083
+just started x1.25                  timing        seen: equal  13% weighted  13% | passes the rule: equal   0% weighted   0% | mean gain -0.0039 -0.0038
+just started x1.25                  just started  seen: equal  27% weighted  30% | passes the rule: equal   0% weighted   2% | mean gain +0.0012 +0.0014 | interval holds x1.25 in 98%
+just started x1.25, differs by date everything    seen: equal   8% weighted  12% | passes the rule: equal   0% weighted   0% | mean gain -0.0086 -0.0095
+just started x1.25, differs by date timing        seen: equal   8% weighted   7% | passes the rule: equal   0% weighted   0% | mean gain -0.0043 -0.0053
+just started x1.25, differs by date just started  seen: equal  20% weighted  23% | passes the rule: equal   0% weighted   0% | mean gain -0.0003 -0.0004 | interval holds x1.25 in 97%
+just started x1.5                  everything    seen: equal  12% weighted  15% | passes the rule: equal   0% weighted   0% | mean gain -0.0064 -0.0072
+just started x1.5                  timing        seen: equal  23% weighted  32% | passes the rule: equal   0% weighted   0% | mean gain -0.0008 -0.0015
+just started x1.5                  just started  seen: equal  72% weighted  88% | passes the rule: equal   2% weighted   2% | mean gain +0.0059 +0.0077 | interval holds x1.5 in 98%
+just started x1.5, differs by date everything    seen: equal  15% weighted  27% | passes the rule: equal   0% weighted   0% | mean gain -0.0058 -0.0062
+just started x1.5, differs by date timing        seen: equal  23% weighted  23% | passes the rule: equal   3% weighted   2% | mean gain -0.0027 -0.0027
+just started x1.5, differs by date just started  seen: equal  43% weighted  50% | passes the rule: equal   5% weighted   8% | mean gain +0.0034 +0.0037 | interval holds x1.5 in 95%
+just started x2.0                  everything    seen: equal  52% weighted  77% | passes the rule: equal   2% weighted   7% | mean gain +0.0034 +0.0054
+just started x2.0                  timing        seen: equal  78% weighted  88% | passes the rule: equal   7% weighted   3% | mean gain +0.0080 +0.0085
+just started x2.0                  just started  seen: equal  97% weighted 100% | passes the rule: equal  50% weighted  65% | mean gain +0.0218 +0.0242 | interval holds x2.0 in 98%
+just started x2.0, differs by date everything    seen: equal  45% weighted  47% | passes the rule: equal  12% weighted  13% | mean gain +0.0011 +0.0011
+just started x2.0, differs by date timing        seen: equal  50% weighted  55% | passes the rule: equal  15% weighted  18% | mean gain +0.0044 +0.0043
+just started x2.0, differs by date just started  seen: equal  62% weighted  65% | passes the rule: equal  25% weighted  22% | mean gain +0.0145 +0.0146 | interval holds x2.0 in 97%
+
+## replies.py --calibrate answer
+no effect, everything: equal -0.0091 (SD 0.0067, 5% above +0.0027), weighted -0.0105 (SD 0.0063, 5% above -0.0010)
+no effect, timing: equal -0.0046 (SD 0.0044, 5% above +0.0027), weighted -0.0053 (SD 0.0039, 5% above +0.0009)
+answer x1.25                  everything    seen: equal  12% weighted  17% | passes the rule: equal   0% weighted   0% | mean gain -0.0051 -0.0063
+answer x1.25                  timing        seen: equal  23% weighted  32% | passes the rule: equal   0% weighted   0% | mean gain -0.0012 -0.0012 | interval holds x1.25 in 100%
+answer x1.25, differs by date everything    seen: equal  18% weighted  20% | passes the rule: equal   0% weighted   0% | mean gain -0.0071 -0.0071
+answer x1.25, differs by date timing        seen: equal  20% weighted  20% | passes the rule: equal   2% weighted   3% | mean gain -0.0021 -0.0025 | interval holds x1.25 in 95%
+answer x1.5                  everything    seen: equal  43% weighted  70% | passes the rule: equal   7% weighted   3% | mean gain +0.0040 +0.0029
+answer x1.5                  timing        seen: equal  65% weighted  85% | passes the rule: equal  10% weighted   2% | mean gain +0.0071 +0.0075 | interval holds x1.5 in 100%
+answer x1.5, differs by date everything    seen: equal  40% weighted  40% | passes the rule: equal  13% weighted  12% | mean gain +0.0013 -0.0010
+answer x1.5, differs by date timing        seen: equal  50% weighted  55% | passes the rule: equal   8% weighted  10% | mean gain +0.0036 +0.0037 | interval holds x1.5 in 90%
+answer x2.0                  everything    seen: equal  98% weighted 100% | passes the rule: equal  72% weighted  77% | mean gain +0.0322 +0.0314
+answer x2.0                  timing        seen: equal  97% weighted 100% | passes the rule: equal  82% weighted  82% | mean gain +0.0329 +0.0327 | interval holds x2.0 in 100%
+answer x2.0, differs by date everything    seen: equal  67% weighted  70% | passes the rule: equal  38% weighted  37% | mean gain +0.0229 +0.0213
+answer x2.0, differs by date timing        seen: equal  62% weighted  60% | passes the rule: equal  33% weighted  35% | mean gain +0.0218 +0.0196 | interval holds x2.0 in 97%
+
+## replies.py --calibrate form
+no effect, everything: equal -0.0091 (SD 0.0067, 5% above +0.0027), weighted -0.0105 (SD 0.0063, 5% above -0.0010)
+no effect, form: equal -0.0027 (SD 0.0035, 5% above +0.0033), weighted -0.0028 (SD 0.0035, 5% above +0.0033)
+form x1.15                  everything    seen: equal  12% weighted  18% | passes the rule: equal   0% weighted   0% | mean gain -0.0056 -0.0067
+form x1.15                  form          seen: equal  13% weighted  13% | passes the rule: equal   2% weighted   2% | mean gain +0.0002 +0.0006 | interval holds x1.15 in 98%
+form x1.15, differs by date everything    seen: equal   8% weighted  12% | passes the rule: equal   0% weighted   0% | mean gain -0.0093 -0.0100
+form x1.15, differs by date form          seen: equal  12% weighted  13% | passes the rule: equal   0% weighted   0% | mean gain -0.0005 -0.0006 | interval holds x1.15 in 95%
+form x1.3                  everything    seen: equal  32% weighted  45% | passes the rule: equal   5% weighted   3% | mean gain -0.0001 -0.0008
+form x1.3                  form          seen: equal  68% weighted  73% | passes the rule: equal   5% weighted   7% | mean gain +0.0071 +0.0077 | interval holds x1.3 in 100%
+form x1.3, differs by date everything    seen: equal  30% weighted  38% | passes the rule: equal   0% weighted   2% | mean gain -0.0049 -0.0056
+form x1.3, differs by date form          seen: equal  38% weighted  37% | passes the rule: equal   3% weighted   3% | mean gain +0.0002 +0.0008 | interval holds x1.3 in 95%
+form x1.6                  everything    seen: equal  92% weighted  97% | passes the rule: equal  30% weighted  27% | mean gain +0.0163 +0.0180
+form x1.6                  form          seen: equal 100% weighted 100% | passes the rule: equal  47% weighted  50% | mean gain +0.0213 +0.0227 | interval holds x1.6 in 100%
+form x1.6, differs by date everything    seen: equal  40% weighted  43% | passes the rule: equal  13% weighted  13% | mean gain -0.0071 -0.0079
+form x1.6, differs by date form          seen: equal  43% weighted  48% | passes the rule: equal  10% weighted  12% | mean gain -0.0039 -0.0037 | interval holds x1.6 in 95%
+
+## replies.py --calibrate kinds
+no effect, form: equal -0.0018 (SD 0.0035, 5% above +0.0035), weighted -0.0021 (SD 0.0035, 5% above +0.0037)
+no effect, by kind: seen (p <= .05) in 5% for equal dates, 6% weighted
+kinds x1.15                  form          seen: equal  13% weighted   7% | passes the rule: equal   0% weighted   0% | mean gain -0.0013 -0.0017
+kinds x1.15                  by kind       seen: equal  17% weighted  20%
+kinds x1.15, differs by date form          seen: equal  13% weighted   8% | passes the rule: equal   0% weighted   0% | mean gain -0.0012 -0.0020
+kinds x1.15, differs by date by kind       seen: equal  17% weighted  17%
+kinds x1.3                  form          seen: equal  30% weighted  30% | passes the rule: equal   2% weighted   0% | mean gain +0.0014 +0.0012
+kinds x1.3                  by kind       seen: equal  32% weighted  38%
+kinds x1.3, differs by date form          seen: equal  28% weighted  28% | passes the rule: equal   3% weighted   3% | mean gain -0.0002 -0.0004
+kinds x1.3, differs by date by kind       seen: equal  33% weighted  35%
+kinds x1.6                  form          seen: equal  60% weighted  57% | passes the rule: equal  10% weighted   7% | mean gain +0.0069 +0.0059
+kinds x1.6                  by kind       seen: equal  67% weighted  73%
+kinds x1.6, differs by date form          seen: equal  42% weighted  40% | passes the rule: equal  10% weighted  12% | mean gain +0.0004 -0.0016
+kinds x1.6, differs by date by kind       seen: equal  60% weighted  65%
+
+## moves.py --calibrate clocks
+110 wrong clocks: pairs p<=.05 in 1% (p<=.01 in 0%), forecast, equal p<=.05 in 6% (p<=.01 in 4%), forecast, weighted p<=.05 in 5% (p<=.01 in 2%), kinds, equal p<=.05 in 10% (p<=.01 in 2%), kinds, weighted p<=.05 in 9% (p<=.01 in 2%); intervals per kind that leave out zero 0.5%
+110 wrong clocks, without sw133b: pairs p<=.05 in 5% (p<=.01 in 0%), forecast, equal p<=.05 in 5% (p<=.01 in 1%), forecast, weighted p<=.05 in 3% (p<=.01 in 1%), kinds, equal p<=.05 in 8% (p<=.01 in 2%), kinds, weighted p<=.05 in 11% (p<=.01 in 0%); intervals per kind that leave out zero 0.4%
+
+## moves.py --calibrate replaced
+replaced push, vertical speed 0.025                          p<=.05: pairs  10%  forecast, equal   0%  forecast, weighted   2%  kinds, equal  28%  kinds, weighted  38%
+replaced push, vertical speed 0.05                           p<=.05: pairs  38%  forecast, equal   5%  forecast, weighted  12%  kinds, equal  85%  kinds, weighted  90%
+replaced push, vertical speed 0.05, half of the dates twice  p<=.05: pairs  35%  forecast, equal   2%  forecast, weighted   8%  kinds, equal  78%  kinds, weighted  80%
+replaced push, nose up 0.025                                 p<=.05: pairs  15%  forecast, equal   2%  forecast, weighted  10%  kinds, equal  55%  kinds, weighted  62%
+replaced push, nose up 0.05                                  p<=.05: pairs  55%  forecast, equal  20%  forecast, weighted  18%  kinds, equal  90%  kinds, weighted  92%
+replaced push, nose up 0.05, half of the dates twice         p<=.05: pairs  45%  forecast, equal   5%  forecast, weighted  10%  kinds, equal  80%  kinds, weighted  88%
+replaced push, belly down 0.05                               p<=.05: pairs  12%  forecast, equal   2%  forecast, weighted  15%  kinds, equal  55%  kinds, weighted  68%
+replaced push, belly down 0.1                                p<=.05: pairs  65%  forecast, equal  25%  forecast, weighted  38%  kinds, equal  95%  kinds, weighted 100%
+replaced push, belly down 0.1, half of the dates twice       p<=.05: pairs  42%  forecast, equal   8%  forecast, weighted   8%  kinds, equal  90%  kinds, weighted  92%
+replaced push, activity 0.05                                 p<=.05: pairs  12%  forecast, equal   0%  forecast, weighted   5%  kinds, equal  38%  kinds, weighted  48%
+replaced push, activity 0.1                                  p<=.05: pairs  40%  forecast, equal  12%  forecast, weighted  18%  kinds, equal  70%  kinds, weighted  90%
+replaced push, activity 0.1, half of the dates twice         p<=.05: pairs  35%  forecast, equal   5%  forecast, weighted   5%  kinds, equal  70%  kinds, weighted  80%
+
+## moves.py --calibrate lasting
+lasting push, vertical speed 0.025                           p<=.05: pairs  35%  forecast, equal   8%  forecast, weighted  25%  kinds, equal  75%  kinds, weighted  88%
+lasting push, vertical speed 0.05                            p<=.05: pairs  78%  forecast, equal  70%  forecast, weighted  80%  kinds, equal  98%  kinds, weighted  98%
+lasting push, vertical speed 0.05, half of the dates twice   p<=.05: pairs  70%  forecast, equal   8%  forecast, weighted   8%  kinds, equal  92%  kinds, weighted  92%
+lasting push, nose up 0.025                                  p<=.05: pairs  45%  forecast, equal  10%  forecast, weighted  22%  kinds, equal  90%  kinds, weighted  90%
+lasting push, nose up 0.05                                   p<=.05: pairs  92%  forecast, equal  75%  forecast, weighted  82%  kinds, equal  98%  kinds, weighted  98%
+lasting push, nose up 0.05, half of the dates twice          p<=.05: pairs  55%  forecast, equal  10%  forecast, weighted  10%  kinds, equal  98%  kinds, weighted  92%
+lasting push, belly down 0.05                                p<=.05: pairs  55%  forecast, equal  20%  forecast, weighted  32%  kinds, equal  98%  kinds, weighted  98%
+lasting push, belly down 0.1                                 p<=.05: pairs  90%  forecast, equal  75%  forecast, weighted  82%  kinds, equal  98%  kinds, weighted  98%
+lasting push, belly down 0.1, half of the dates twice        p<=.05: pairs  72%  forecast, equal   5%  forecast, weighted   8%  kinds, equal  98%  kinds, weighted  98%
+lasting push, activity 0.05                                  p<=.05: pairs  38%  forecast, equal  20%  forecast, weighted  30%  kinds, equal  65%  kinds, weighted  75%
+lasting push, activity 0.1                                   p<=.05: pairs  78%  forecast, equal  57%  forecast, weighted  70%  kinds, equal  98%  kinds, weighted  98%
+lasting push, activity 0.1, half of the dates twice          p<=.05: pairs  68%  forecast, equal  10%  forecast, weighted   8%  kinds, equal  95%  kinds, weighted  92%

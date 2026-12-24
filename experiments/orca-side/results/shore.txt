@@ -1,0 +1,24 @@
+all: 19 tags, 431 rolls; side with heading 16.6, whole dives dealt anew 12.2, p 0.076
+southern: 4 tags, 85 rolls; side with heading 1.3, whole dives dealt anew 2.1, p 0.746
+northern: 15 tags, 346 rolls; side with heading 15.3, whole dives dealt anew 10.2, p 0.038
+by heading, share by the left side (rolls):
+   09_234a northern: N 100 (1), E 0 (4), S 25 (4), W 80 (5)
+   09_235a northern: N 20 (5), S 33 (3), W 83 (6)
+   09_237d northern: N 8 (13), E 0 (7), S 14 (7), W 20 (5)
+   09_239a northern: S 100 (1), W 24 (17)
+   09_240a northern: N 50 (6), E 27 (11), S 0 (6), W 15 (13)
+   09_244a northern: N 40 (10), E 100 (2), S 50 (6), W 56 (32)
+   09_245b northern: E 60 (5), S 50 (2), W 75 (4)
+   10_256a northern: N 19 (21), E 21 (19), S 8 (13), W 18 (33)
+   10_261a northern: N 100 (1), E 0 (2), S 50 (2)
+   10_264m southern: S 100 (6), W 100 (2)
+   10_265a northern: N 0 (6), E 24 (17), S 0 (4), W 0 (2)
+   10_265m southern: N 0 (3), E 41 (22), S 33 (12), W 38 (8)
+   11_224a northern: N 50 (2), E 67 (3), S 67 (6)
+   11_224b northern: N 67 (3), E 0 (2), W 100 (1)
+   11_245a northern: N 0 (2), E 20 (5), S 0 (1), W 100 (1)
+   11_246a northern: N 0 (2), E 60 (5), S 100 (2), W 20 (10)
+   11_248b northern: E 100 (1), S 100 (1), W 50 (4)
+   14_263m southern: N 33 (3), E 91 (11), S 71 (7), W 71 (7)
+   14_264m southern: N 0 (1), E 67 (3)
+second program (own_check.py): southern 70%, northern 41%, exact p 0.0227

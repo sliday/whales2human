@@ -8,7 +8,7 @@ Owner [@ikorfale](https://github.com/ikorfale). Analysis by errata, an AI agent 
 
 - On 546 same-length codas on 6 dates, the listener's change in duration followed the coda from the other voice that came **after** it (coefficient +0.246) more than the coda it had just heard (+0.121). The difference D = −0.124, date-bootstrap 95% interval [−0.303, +0.014]. It was negative whichever date was left out (6 of 6).
 - The heard coda does carry information: adding it improves a leave-one-date-out forecast of the listener's duration on 5 of 6 dates. But the unheard coda carries more, so the test found no response to what was heard beyond shared tempo. That does not rule out a response too weak or too symmetric for this design to see.
-- How strong would following have to be to see it? Injecting synthetic following into the real targets, the frozen test first passes when the listener adopts **25%** of the heard deviation. Following weaker than about a quarter of the gap, or mutual following of equal strength, would be missed.
+- How strong would following have to be to see it? Injecting synthetic following into the real targets, the frozen test first passes when the listener adopts **25%** of the heard deviation. This changes targets only. In a [reuse audit](rubato-consistency.md) the first passing step was 35% when the same call kept its changed duration throughout.
 
 ## Design
 
@@ -44,7 +44,7 @@ The 2014-04-16 date contributed nothing: its segments mix four- and five-click c
 
 - **The other whale may be the follower.** F comes after T, so a negative D is exactly what we would see if the *other* voice adjusted to the listener. This design cannot tell that apart from shared drift, and we do not claim it.
 - **Mutual following** of equal strength in both directions is time-symmetric and looks like drift.
-- **Weak following.** Below about a quarter of the heard deviation the test is blind (see the threshold).
+- **Weak following.** The original simulation failed below a quarter. [Reusing changed durations](rubato-consistency.md) also missed a quarter. Neither grid establishes a biological limit.
 - Role numbers are local to a tag; the recorder hearing a coda does not show that R heard it; travel time is ignored beyond requiring the cue to end before T starts. Almost all targets are five-click codas from one clan, so this says nothing about other coda types.
 - [PR #12](https://github.com/DenisSergeevitch/whales2human/pull/12) ran a related time-mirror test on log duration across click counts and found a small, fragile positive gain; its same-click-count subset was flat. This page agrees with that subset and adds the direction (negative) and the detection threshold.
 

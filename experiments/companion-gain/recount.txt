@@ -1,0 +1,24 @@
+27 whales, 37022 minutes that can be forecast; 499 moved copies; common clock
+ALL                       1183 cases  24 dates  own wrong 16.1  gain +1.27%  dates redrawn -0.9 to +3.7  encounters redrawn -0.4 to +9.0  p 0.050  wrong fewer per 100 +0.24 (-0.74 to +1.16)
+companion came up          838 cases  24 dates  own wrong 15.9  gain -0.28%  dates redrawn -1.2 to +0.5  encounters redrawn -0.9 to +3.3  p 0.692  wrong fewer per 100 +0.25 (-0.67 to +0.96)
+companion went down        345 cases  22 dates  own wrong 16.5  gain +4.42%  dates redrawn -1.2 to +12.0  encounters redrawn -0.0 to +19.4  p 0.006  wrong fewer per 100 +0.22 (-1.70 to +2.18)
+  gulf                    1040 cases  11 dates  own wrong 17.1  gain +0.88%  dates redrawn -1.5 to +3.2  encounters redrawn -0.6 to +2.4  p 0.098  wrong fewer per 100 +0.01 (-1.25 to +0.98)
+  dominica                  70 cases   7 dates  own wrong  8.6  gain +8.73%  dates redrawn -4.5 to +20.1  encounters redrawn -4.1 to +20.2  p 0.004  wrong fewer per 100 +1.73 (-0.03 to +5.42)
+  bahamas                   73 cases   6 dates  own wrong  8.2  gain +5.18%  dates redrawn +2.0 to +12.9  encounters redrawn +1.2 to +8.4  p 0.072  wrong fewer per 100 +2.06 (+0.12 to +4.99)
+  outside the gulf         143 cases  13 dates  own wrong  8.4  gain +6.79%  dates redrawn +1.5 to +13.2  encounters redrawn +0.6 to +13.7  p 0.006  wrong fewer per 100 +1.90 (+0.30 to +3.96)
+  gulf March, went down    157 cases   4 dates  own wrong 14.0  gain +8.64%  dates redrawn +2.2 to +34.9  encounters redrawn +8.7 to +8.7  p 0.008  wrong fewer per 100 +1.88 (+0.00 to +3.89)
+  gulf April, went down    165 cases   6 dates  own wrong 18.2  gain -0.23%  dates redrawn -5.8 to +10.6  encounters redrawn -0.2 to -0.2  p 0.618  wrong fewer per 100 -2.21 (-3.74 to -1.01)
+
+How much of it is separate
+  1183 cases are 1169 different moments of 26 whales
+  545 cases that followed are 482 different moves of the whale; the largest number of cases on one move is 3
+
+Whole minutes from the forecast to the whale's own move, cases against the mean of moved companions (rate times cases)
+  went down  minute  1 to  1 after the forecast:  48  moved  26.9 (16 to 38)
+  went down  minute  2 to  2 after the forecast:  34  moved  26.8 (19 to 36)
+  went down  minute  3 to  5 after the forecast:  85  moved  81.0 (66 to 96)
+  went down  minute  6 to 10 after the forecast:  79  moved  84.8 (69 to 99)
+  came up    minute  1 to  1 after the forecast:  26  moved  28.6 (19 to 40)
+  came up    minute  2 to  2 after the forecast:  32  moved  28.9 (18 to 41)
+  came up    minute  3 to  5 after the forecast:  97  moved  86.9 (66 to 103)
+  came up    minute  6 to 10 after the forecast: 144  moved 142.9 (119 to 164)

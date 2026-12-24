@@ -1,0 +1,4 @@
+  0% of the whales swim towards the caller: score -0.00, interval above 0 in 0%, within 0.25 in 97%
+  10% of the whales swim towards the caller: score +0.10, interval above 0 in 32%, within 0.25 in 69%
+  20% of the whales swim towards the caller: score +0.20, interval above 0 in 87%, within 0.25 in 13%
+  30% of the whales swim towards the caller: score +0.30, interval above 0 in 100%, within 0.25 in 0%

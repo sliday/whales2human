@@ -1,0 +1,35 @@
+Cutoff ties 0
+components 172 singletons 126
+components 173 singletons 127
+anchor windows 1256 shared clips 30 feature duplicates 0
+isolated 126 on 9 dates
+2005-01-23 all {'5561': 19, '5560': 22, '5727': 16, '5703': 21} isolated {'5560': 13, '5727': 12, '5561': 7, '5703': 9}
+2005-01-26 all {'5727': 8, '5703': 1} isolated {'5727': 8, '5703': 1}
+2005-02-01 all {'5560': 17, '5130': 12} isolated {'5560': 6, '5130': 1}
+2005-02-02 all {'5561': 7, '5130': 4} isolated {'5561': 5, '5130': 2}
+2005-02-03 all {'5727': 2, '5561': 22, '5560': 23} isolated {'5561': 7, '5560': 6}
+2005-02-07 all {'5727': 3, '5560': 9} isolated {'5727': 1, '5560': 7}
+2005-02-17 all {'5561': 4, '5560': 12} isolated {'5561': 3, '5560': 11}
+2005-02-18 all {'5703': 27, '5727': 1} isolated {'5703': 25, '5727': 1}
+2005-03-02 all {'5560': 1} isolated {'5560': 1}
+group subset fit method known issued absent issued hidden issued hits wrong_known refusals
+natural all original first 75 75 1 1 0 0 44 31 0
+natural all original rerank 75 75 1 1 0 0 52 23 0
+natural all original base 75 30 1 1 0 0 28 2 45
+natural all original gate 75 27 1 1 0 0 27 0 48
+natural all refit first 75 75 1 1 0 0 45 30 0
+natural all refit rerank 75 75 1 1 0 0 52 23 0
+natural all refit base 75 27 1 1 0 0 26 1 48
+natural all refit gate 75 26 1 1 0 0 26 0 49
+masked all original first 81 81 1 1 75 75 53 28 0
+masked all original rerank 81 81 1 1 75 75 62 19 0
+masked all original base 81 30 1 1 75 6 29 1 120
+masked all original gate 81 29 1 1 75 6 29 0 121
+masked all refit first 81 81 1 1 75 75 58 23 0
+masked all refit rerank 81 81 1 1 75 75 61 20 0
+masked all refit base 81 29 1 1 75 4 27 2 123
+masked all refit gate 81 27 1 1 75 4 26 1 125
+extra all refit first 213 213 3 3 0 0 136 77 0
+extra all refit rerank 213 213 3 3 0 0 156 57 0
+extra all refit base 213 92 3 3 0 0 82 10 121
+extra all refit gate 213 83 3 2 0 0 81 2 131

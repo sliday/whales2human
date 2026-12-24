@@ -1,0 +1,39 @@
+3840 calls, 41 without a row in S19A; files with more than one conversation: {'sw061b002': 3, 'sw061b003': 31, 'sw061b004': 3, 'sw100b003': 3}
+
+T-1530 by conversation
+3822 calls, 3034 targets on 13 dates with at least 20, 20 kinds
+previous own call: median 4.4 s earlier, another voice between in 61%; rank order of time and own calls r = 0.94
+held-out bits per call, mean of dates; most chosen (setting, beta, floor)
+  last 1.535  (((), 0.8, 0.0), 13)
+  none 1.551  (((), 1.6, 0.0), 13)
+  T    1.433  ((5, 0.2, 0.0), 12)
+  K    1.431  ((1, 0.8, 0.03), 13)
+  TM   1.434  (((10, 8), 0.4, 0.0), 9)
+  TC   1.431  (((5, 0.03), 0.2, 0.0), 11)
+P1 fading memory over never fading: held-out +0.1182 [+0.0755, +0.1645], 12/13 dates, p 0.0005, without best date +0.1023
+P2 whole memory over last call only: held-out +0.1022 [+0.0363, +0.1661], 11/13 dates, p 0.0112, without best date +0.0809
+P3 WEAR other calls weaken memory: held-out -0.0014 [-0.0092, +0.0057], 5/13 dates, p 0.7285, without best date -0.0033
+P4 PULL other calls join memory: held-out +0.0018 [-0.0137, +0.0115], 10/13 dates, p 0.9287, without best date +0.0002
+-- time over own calls, not separable: held-out -0.0017 [-0.0314, +0.0264], 6/13 dates, p 0.9097, without best date -0.0097
+WEAR: fitted gain +0.0015; rotated mean +0.0043, 95th +0.0069, p 0.9776 of 400; NOT SHOWN
+PULL: fitted gain +0.0069; rotated mean +0.0065, 95th +0.0116, p 0.4364 of 400; NOT SHOWN
+by date: targets, bits with T, gains P1 P2 P3 P4
+  sw061 1148 1.660 +0.125 +0.107 +0.014 +0.019
+  sw078  204 1.750 +0.079 -0.027 +0.008 -0.002
+  sw085  385 0.970 +0.185 +0.090 -0.006 +0.017
+  sw090  387 1.003 +0.144 +0.089 -0.005 +0.013
+  sw091  150 1.420 +0.144 +0.162 -0.003 +0.022
+  sw097   38 1.570 +0.047 +0.176 +0.000 +0.007
+  sw100  193 1.137 +0.018 +0.206 +0.000 +0.008
+  sw106  148 2.455 +0.084 +0.050 +0.000 +0.004
+  sw114   42 0.649 -0.009 +0.140 +0.001 +0.005
+  sw115   40 2.089 +0.308 +0.358 -0.032 -0.081
+  sw119   95 0.870 +0.156 +0.097 -0.025 +0.007
+  sw133  170 1.341 +0.055 +0.045 +0.008 +0.005
+  sw134   34 1.709 +0.201 -0.165 +0.021 -0.000
+P1 with as many cuts elsewhere, 40 draws: mean +0.1195, from +0.1126 to +0.1255
+P2 with as many cuts elsewhere, 40 draws: mean +0.0994, from +0.0944 to +0.1024
+
+T-1751, Dominica
+by file: 205 blocks, 654 unlike neighbors, 54.2% right, chance up to 54.5%, p 0.0655
+by conversation: 241 blocks, 621 unlike neighbors, 53.5% right, chance up to 54.8%, p 0.1162

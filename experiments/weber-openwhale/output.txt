@@ -1,0 +1,16 @@
+All public candidates (max/min<=1.45): n=426, files=218, beta=+0.992 (95% file-cluster CI [+0.883, +1.095]), med_sd=29.08 ms
+  DCLDE2022_6ch_Hawaii    : n=123, files= 65, beta=+0.707 [+0.421, +1.020], med_sd=30.55 ms
+  NOAA_ADEON_4CH          : n=229, files= 82, beta=+1.090 [+0.936, +1.251], med_sd=39.15 ms
+  WhAM_DSWP_S07           : n= 68, files= 67, beta=+0.603 [+0.235, +1.032], med_sd=11.56 ms
+  S07, one of each repeated call: n=59, beta=+0.549 [+0.151, +0.964]
+  WhAM_DSWP_S07: median scatter 7.0% of the gap
+  DCLDE2022_6ch_Hawaii: median scatter 6.7% of the gap
+  NOAA_ADEON_4CH: median scatter 9.0% of the gap
+SIM beta_true=0 (sigma=10.0 ms) + max/min<=1.45: n=4161, apparent beta=+0.061, med_sd=8.81 ms
+SIM beta_true=0 (sigma=30.0 ms) + max/min<=1.45: n=3485, apparent beta=+0.239, med_sd=25.80 ms
+SIM beta_true=0 (sigma=60.0 ms) + max/min<=1.45: n=2460, apparent beta=+0.612, med_sd=47.29 ms
+SIM beta_true=0 (sigma=80.0 ms) + max/min<=1.45: n=1672, apparent beta=+0.756, med_sd=56.06 ms
+groups, T-1427, at least 5 calls: 11 groups, 74 calls, beta=-4.57, median error 73 ms
+groups, T-1427, at least 8 calls: 3 groups, 31 calls, beta=-4.81, median error 114 ms
+groups, no outlier rule, at least 5 calls: 42 groups, 393 calls, beta=-0.07, median error 119 ms
+groups, no outlier rule, at least 8 calls: 24 groups, 289 calls, beta=+0.08, median error 121 ms

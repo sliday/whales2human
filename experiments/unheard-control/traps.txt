@@ -1,0 +1,6 @@
+two shared drifts, 1 h and 24 h                mean estimate -0.03, says yes 4%
+one straight trend for all                     mean estimate -0.01, says yes 10%
+food reaches the whales an hour apart          mean estimate -0.00, says yes 6%
+whales follow the drift by different amounts   mean estimate +0.01, says yes 6%
+two layers, shared switching                   mean estimate +0.00, says yes 8%
+dives begun within 5 min share a depth         mean estimate -0.15, says yes 0%

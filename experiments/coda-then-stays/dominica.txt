@@ -1,0 +1,35 @@
+27 tags with depth, 22 also with codas of the wearer
+grid phase 0/12, 142 rests: 120 departures compared, 1 not; after a coda 2, expected 9.86, chance 0.0021
+grid phase 1/12, 142 rests: 120 departures compared, 1 not; after a coda 2, expected 10.26, chance 0.0015
+grid phase 2/12, 142 rests: 120 departures compared, 1 not; after a coda 2, expected 10.31, chance 0.0014
+grid phase 3/12, 142 rests: 120 departures compared, 1 not; after a coda 2, expected 10.37, chance 0.0013
+grid phase 4/12, 142 rests: 120 departures compared, 1 not; after a coda 2, expected 9.70, chance 0.0025
+grid phase 5/12, 142 rests: 120 departures compared, 1 not; after a coda 2, expected 9.72, chance 0.0024
+grid phase 6/12, 142 rests: 118 departures compared, 1 not; after a coda 2, expected 9.68, chance 0.0025
+grid phase 7/12, 142 rests: 118 departures compared, 1 not; after a coda 2, expected 9.85, chance 0.0022
+grid phase 8/12, 142 rests: 120 departures compared, 1 not; after a coda 1, expected 9.72, chance 0.0004
+grid phase 9/12, 142 rests: 120 departures compared, 1 not; after a coda 1, expected 10.08, chance 0.0003
+grid phase 10/12, 142 rests: 120 departures compared, 1 not; after a coda 1, expected 10.11, chance 0.0003
+grid phase 11/12, 142 rests: 120 departures compared, 1 not; after a coda 1, expected 9.75, chance 0.0004
+  without sw14_106b: 113 departures compared, 1 not; after a coda 2, expected 9.71, chance 0.0024
+  without sw15_061b: 114 departures compared, 1 not; after a coda 1, expected 7.43, chance 0.0039
+  without sw15_085a: 114 departures compared, 1 not; after a coda 1, expected 9.21, chance 0.0007
+  without sw15_090a: 114 departures compared, 1 not; after a coda 2, expected 6.88, chance 0.0280
+  without sw15_090b: 114 departures compared, 1 not; after a coda 2, expected 9.61, chance 0.0026
+  without sw15_091a: 112 departures compared, 1 not; after a coda 2, expected 7.88, chance 0.0119
+  without sw15_100b: 113 departures compared, 1 not; after a coda 2, expected 9.51, chance 0.0029
+  one case per rest, its first coda: 13 departures compared, 0 not; after a coda 1, expected 6.05, chance 0.0016
+coda in the last 2 columns: seen 1 to 1, expected 7.2 to 8.0, chance 0.0022 to 0.0049
+coda in the last 3 columns: seen 1 to 1, expected 8.4 to 9.2, chance 0.0007 to 0.0016
+coda in the last 5 columns: seen 3 to 4, expected 10.6 to 11.3, chance 0.0026 to 0.0152
+coda in the last 6 columns: seen 4 to 6, expected 11.0 to 11.9, chance 0.0078 to 0.0466
+coda in the last 9 columns: seen 10 to 10, expected 11.7 to 12.3, chance 0.3025 to 0.3704
+codas from column 0: seen 1 to 3, expected 9.9 to 10.6, chance 0.0003 to 0.0082
+codas from column 1: seen 1 to 3, expected 9.7 to 10.4, chance 0.0004 to 0.0092
+codas from column 3: seen 1 to 2, expected 9.7 to 10.4, chance 0.0003 to 0.0025
+codas from column 5: seen 1 to 2, expected 9.5 to 10.3, chance 0.0003 to 0.0026
+same whale only: seen 1 to 2, expected 6.2 to 7.1, chance 0.0043 to 0.0152
+alike in dips: seen 1 to 2, expected 8.8 to 9.6, chance 0.0006 to 0.0053
+open rests left out: seen 1 to 2, expected 13.6 to 14.6, chance 0.0000 to 0.0001
+codas that mean nothing pass in 0.043 of 2000 pretended seas
+at one second: codas from 128 s, in the last 256 s: 118 departures compared, 1 not; after a coda 1, expected 9.62, chance 0.0005

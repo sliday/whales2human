@@ -1,0 +1,81 @@
+set,drawn_as,date,time,from_second,score,judge_a,judge_b
+spring,knocking,2024-04-01,08:40,137.1,,nothing,unsure
+spring,knocking,2024-04-01,18:25,18.5,,other,other
+spring,knocking,2024-04-07,08:45,92.0,,other,other
+spring,knocking,2024-04-07,17:25,174.5,,unsure,unsure
+spring,knocking,2024-04-08,04:15,137.1,,other,other
+spring,knocking,2024-04-10,06:05,255.6,,other,other
+spring,no train,2024-04-11,08:05,202.9,,nothing,nothing
+spring,no train,2024-04-14,23:50,266.1,,nothing,nothing
+spring,no train,2024-04-18,08:00,20.6,,nothing,nothing
+spring,train,2024-04-18,13:25,92.8,72,sperm,sperm
+spring,train,2024-04-19,02:25,36.2,54,sperm,sperm
+spring,train,2024-04-24,05:55,236.7,120,sperm,sperm
+spring,train,2024-04-25,11:10,223.9,1028,sperm,sperm
+spring,train,2024-04-26,09:55,270.0,65,sperm,sperm
+spring,train,2024-04-26,13:10,0.0,110,sperm,sperm
+spring,train,2024-04-27,08:40,84.5,64,sperm,sperm
+spring,no train,2024-04-30,03:50,128.2,,nothing,nothing
+spring,train,2024-04-30,06:00,13.7,223,sperm,sperm
+spring,train,2024-05-13,17:55,81.2,139,sperm,sperm
+spring,no train,2024-05-18,12:45,41.3,,nothing,nothing
+spring,no train,2024-05-20,18:55,137.8,,unsure,nothing
+spring,train,2024-05-22,02:20,211.4,132,sperm,sperm
+spring,train,2024-05-22,11:00,174.7,127,sperm,sperm
+spring,knocking,2024-05-23,17:20,1.7,,other,other
+spring,knocking,2024-05-24,11:45,139.8,,other,other
+spring,knocking,2024-05-24,15:00,254.1,,nothing,other
+spring,train,2024-05-26,15:45,27.0,72,sperm,sperm
+spring,knocking,2024-05-27,14:30,228.6,,other,other
+spring,no train,2024-05-31,16:00,137.0,,nothing,nothing
+spring,no train,2024-06-01,01:45,187.0,,nothing,nothing
+spring,no train,2024-06-06,20:25,194.0,,nothing,nothing
+spring,no train,2024-06-10,06:45,8.1,,nothing,nothing
+spring,train,2024-06-16,10:05,126.5,84,sperm,sperm
+spring,train,2024-06-17,01:15,106.3,96,sperm,sperm
+spring,train,2024-06-20,19:10,239.6,172,sperm,sperm
+spring,train,2024-06-24,15:15,13.1,356,sperm,sperm
+spring,train,2024-06-24,18:30,267.9,328,sperm,sperm
+spring,train,2024-06-24,19:35,240.0,133,sperm,sperm
+spring,train,2024-06-27,11:30,137.3,82,sperm,sperm
+spring,train,2024-06-28,21:05,209.2,251,sperm,sperm
+third,no train,2023-09-05,22:50,28.2,,other,other
+third,no train,2024-07-06,10:00,84.4,,other,other
+third,no train,2024-07-08,09:40,148.3,,nothing,nothing
+third,no train,2024-07-08,18:20,178.0,,nothing,nothing
+third,no train,2024-07-10,22:20,172.6,,sperm,sperm
+third,no train,2024-07-15,12:50,50.4,,nothing,nothing
+third,"train, only the pair finds it",2024-07-15,15:00,226.4,85,sperm,sperm
+third,no train,2024-07-15,19:20,207.6,,nothing,nothing
+third,rejected train,2024-07-16,14:50,4.3,167,sperm,sperm
+third,"train, 105 alone finds it too",2024-07-17,21:10,132.6,746,sperm,sperm
+third,"train, 105 alone finds it too",2024-07-18,16:40,265.3,94,sperm,sperm
+third,rejected train,2024-07-19,12:10,135.3,2538,other,other
+third,"train, 105 alone finds it too",2024-07-21,07:30,125.9,412,sperm,sperm
+third,"train, 105 alone finds it too",2024-07-25,02:30,255.7,415,sperm,sperm
+third,no train,2024-07-27,10:50,220.4,,nothing,nothing
+third,rejected train,2024-07-27,19:30,135.4,2335,other,other
+third,rejected train,2024-07-29,21:20,140.1,565,unsure,unsure
+third,rejected train,2024-07-31,16:40,134.9,1331,nothing,other
+third,"train, 105 alone finds it too",2024-08-02,07:40,135.4,1514,sperm,sperm
+third,"train, 105 alone finds it too",2024-08-03,03:10,135.2,717,sperm,sperm
+third,"train, 105 alone finds it too",2024-08-04,11:40,168.4,329,sperm,sperm
+third,rejected train,2024-08-04,22:30,134.8,1197,nothing,other
+third,rejected train,2024-08-05,05:00,42.4,67,other,other
+third,"train, only the pair finds it",2024-08-05,07:10,24.0,251,sperm,sperm
+third,no train,2024-08-05,09:20,15.5,,nothing,nothing
+third,"train, 105 alone finds it too",2024-08-06,07:00,211.7,68,sperm,sperm
+third,rejected train,2024-08-06,20:00,135.0,1926,sperm,sperm
+third,no train,2024-08-08,04:30,145.7,,nothing,nothing
+third,"train, only the pair finds it",2024-08-08,06:40,160.9,78,sperm,sperm
+third,"train, 105 alone finds it too",2024-08-09,02:10,218.2,1327,sperm,sperm
+third,"train, only the pair finds it",2024-08-09,15:10,0.0,82,other,other
+third,"train, only the pair finds it",2024-08-09,21:40,80.8,264,other,other
+third,"train, only the pair finds it",2024-08-09,23:50,135.0,2149,other,other
+third,"train, only the pair finds it",2024-08-10,08:30,143.0,72,nothing,other
+third,"train, 105 alone finds it too",2024-08-12,06:00,74.8,522,sperm,sperm
+third,"train, only the pair finds it",2024-08-12,08:10,120.5,63,unsure,unsure
+third,"train, only the pair finds it",2024-08-12,21:10,198.0,166,other,unsure
+third,"train, only the pair finds it",2024-08-12,23:20,134.9,347,nothing,nothing
+third,rejected train,2024-08-13,05:50,135.1,2136,sperm,sperm
+third,rejected train,2024-08-13,12:20,135.1,812,nothing,other

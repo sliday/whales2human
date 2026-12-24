@@ -2,16 +2,16 @@ $ measure.py
 ordered pairs with a clock: 078a<078b, 078a<078c, 078b<078a, 078b<078c, 078c<078a, 078c<078b, 090a<090b, 090b<090a, 091a<091b, 091b<091a, 119a<119b, 119b<119a, 133a<133b, 133b<133a
 
 THE TABLE: each coda once per listening tag
-  0-2      m  listed   23 of  305 = 0.08, by date 0.00 to 0.35  exchanges 17, at least half listed  6, listed in part  3, mean share 0.28, limits 0.00 to 0.48  tags  8  dates 5  encounters 4
+  0-2      m  listed   23 of  263 = 0.09, by date 0.00 to 0.35  exchanges 14, at least half listed  6, listed in part  3, mean share 0.35, limits 0.00 to 0.50  tags  7  dates 4  encounters 3
   2-200    m  listed  777 of  840 = 0.93, by date 0.12 to 1.00  exchanges 39, at least half listed 36, listed in part 15, mean share 0.91, limits 0.53 to 1.00  tags  9  dates 5  encounters 4
   200-400  m  listed   38 of   63 = 0.60, by date 0.38 to 1.00  exchanges 11, at least half listed  9, listed in part  0, mean share 0.82, limits 0.75 to 0.86  tags  6  dates 3  encounters 2
   >400     m  listed    0 of  199 = 0.00, by date 0.00 to 0.00  exchanges 13, at least half listed  0, listed in part  0, mean share 0.00, limits 0.00 to 0.71  tags  5  dates 4  encounters 3
   mean share per exchange in each encounter, by date:
-    0-2      m  0.50 of 1  0.00 of 4  0.48 of 9  0.00 of 3
+    0-2      m  0.50 of 1  0.00 of 4  0.48 of 9
     2-200    m  1.00 of 10  0.07 of 2  0.93 of 25  1.00 of 2
     200-400  m  0.86 of 7  0.75 of 4
     >400     m  0.00 of 5  0.00 of 2  0.00 of 6
-  fine bands: 0-0.5 m 13/265  0.5-1 m 4/26  1-2 m 6/14  2-5 m 47/65  5-50 m 358/389  50-200 m 372/386  200-400 m 38/63  >400 m 0/199
+  fine bands: 0-0.5 m 13/223  0.5-1 m 4/26  1-2 m 6/14  2-5 m 47/65  5-50 m 358/389  50-200 m 372/386  200-400 m 38/63  >400 m 0/199
 
 BY LISTENING TAG: codas listed/all (exchanges at least half listed/all)
   078a  0-2 m 0/0 (0/0)  2-200 m 0/0 (0/0)  200-400 m 0/0 (0/0)  >400 m 0/27 (0/3)
@@ -24,51 +24,66 @@ BY LISTENING TAG: codas listed/all (exchanges at least half listed/all)
   119a  0-2 m 0/0 (0/0)  2-200 m 94/94 (5/5)  200-400 m 0/0 (0/0)  >400 m 0/0 (0/0)
   119b  0-2 m 1/2 (1/1)  2-200 m 93/93 (5/5)  200-400 m 0/0 (0/0)  >400 m 0/0 (0/0)
   133a  0-2 m 0/0 (0/0)  2-200 m 1/1 (1/1)  200-400 m 9/29 (2/3)  >400 m 0/127 (0/6)
-  133b  0-2 m 0/42 (0/3)  2-200 m 7/7 (1/1)  200-400 m 3/3 (1/1)  >400 m 0/0 (0/0)
+  133b  0-2 m 0/0 (0/0)  2-200 m 7/7 (1/1)  200-400 m 3/3 (1/1)  >400 m 0/0 (0/0)
 
 HELD-OUT DATES: codas listed, forecast from the other dates against seen
-  078  0-2 m 25 against 0 of 159  2-200 m 41 against 5 of 42  >400 m 0 against 0 of 36
+  078  0-2 m 35 against 0 of 159  2-200 m 41 against 5 of 42  >400 m 0 against 0 of 36
   090  0-2 m 0 against 22 of 63  2-200 m 422 against 453 of 475  200-400 m 7 against 14 of 14  >400 m 0 against 0 of 1
-  091  0-2 m 3 against 0 of 39  2-200 m 117 against 124 of 128  200-400 m 10 against 12 of 17  >400 m 0 against 0 of 35
+  091  0-2 m 4 against 0 of 39  2-200 m 117 against 124 of 128  200-400 m 10 against 12 of 17  >400 m 0 against 0 of 35
   119  0-2 m 0 against 1 of 2  2-200 m 169 against 187 of 187
-  133  0-2 m 4 against 0 of 42  2-200 m 7 against 8 of 8  200-400 m 27 against 12 of 32  >400 m 0 against 0 of 127
+  133  2-200 m 7 against 8 of 8  200-400 m 27 against 12 of 32  >400 m 0 against 0 of 127
 
 CHECKS
-  every ordered pair counted:         0-2 m 23/317  2-200 m 780/848  200-400 m 38/63  >400 m 0/199
+  every ordered pair counted:         0-2 m 23/275  2-200 m 780/848  200-400 m 38/63  >400 m 0/199
   as in #1487 (5 shared, no 133b):    0-2 m 23/159  2-200 m 764/790  200-400 m 26/31  >400 m 0/54
-  the same with 133b:                 0-2 m 23/201  2-200 m 772/798  200-400 m 38/63  >400 m 0/181
-  and any count, depth at first click: 0-2 m 25/201  2-200 m 797/798  200-400 m 38/63  >400 m 0/181
-  without 078b as listening tag:      0-2 m 23/201  2-200 m 772/798  200-400 m 38/63  >400 m 0/199
-  any coda within 1 s, any count:     0-2 m 25/305  2-200 m 802/840  200-400 m 38/63  >400 m 0/199
-  any count, depth at the first click: 0-2 m 25/304  2-200 m 802/841  200-400 m 38/63  >400 m 0/199
-  second wearer within 200 m of depth: 0-2 m 23/300  2-200 m 777/840  200-400 m 38/38  >400 m 0/0
-  second wearer farther in depth:      0-2 m 0/5  2-200 m 0/0  200-400 m 0/25  >400 m 0/199
-  luck, tables slipped by  -60 s:      0-2 m 1/305  2-200 m 91/840  200-400 m 6/63  >400 m 0/199
-  luck, tables slipped by  -20 s:      0-2 m 2/305  2-200 m 196/840  200-400 m 15/63  >400 m 0/199
-  luck, tables slipped by   20 s:      0-2 m 8/305  2-200 m 218/840  200-400 m 5/63  >400 m 0/199
-  luck, tables slipped by   60 s:      0-2 m 5/305  2-200 m 100/840  200-400 m 0/63  >400 m 0/199
+  the same with 133b:                 0-2 m 23/159  2-200 m 772/798  200-400 m 38/63  >400 m 0/181
+  and any count, depth at first click: 0-2 m 25/159  2-200 m 797/798  200-400 m 38/63  >400 m 0/181
+  without 078b as listening tag:      0-2 m 23/159  2-200 m 772/798  200-400 m 38/63  >400 m 0/199
+  any coda within 1 s, any count:     0-2 m 25/263  2-200 m 802/840  200-400 m 38/63  >400 m 0/199
+  any count, depth at the first click: 0-2 m 25/262  2-200 m 802/841  200-400 m 38/63  >400 m 0/199
+  second wearer within 200 m of depth: 0-2 m 23/263  2-200 m 777/840  200-400 m 38/38  >400 m 0/0
+  second wearer farther in depth:      0-2 m 0/0  2-200 m 0/0  200-400 m 0/25  >400 m 0/199
+  luck, tables slipped by  -60 s:      0-2 m 1/263  2-200 m 91/840  200-400 m 6/63  >400 m 0/199
+  luck, tables slipped by  -20 s:      0-2 m 2/263  2-200 m 196/840  200-400 m 15/63  >400 m 0/199
+  luck, tables slipped by   20 s:      0-2 m 8/263  2-200 m 218/840  200-400 m 5/63  >400 m 0/199
+  luck, tables slipped by   60 s:      0-2 m 5/263  2-200 m 100/840  200-400 m 0/63  >400 m 0/199
+
+RECORD: first and last second of the dives. Listed are tags where any sample below 20 m would move one of them by a second or more
+  085a  808.5 to 34649.8 becomes 812.7 to 34649.8
+  090b  0.0 to 34181.3 becomes 181.0 to 34181.3
+  100b  0.0 to 36301.2 becomes 78.3 to 36301.2
+  103a  0.0 to 21957.1 becomes 250.7 to 21957.1
+  114b  0.0 to 25435.9 becomes 118.4 to 25435.9
+  119b  0.0 to 33473.7 becomes 32.0 to 33473.5
+  133a  0.0 to 23709.3 becomes 120.2 to 23709.3
+  133b  2.0 to 20462.1 becomes 2443.8 to 16748.2
+  dives of  0 s or more:                 0-2 m 23/305  2-200 m 777/840  200-400 m 38/63  >400 m 0/199
+  dives of  5 s or more:                 0-2 m 23/263  2-200 m 777/840  200-400 m 38/63  >400 m 0/199
+  dives of 30 s or more:                 0-2 m 23/263  2-200 m 777/840  200-400 m 38/63  >400 m 0/199
+  depth smoothed over 5 s on every tag: 0-2 m 23/263  2-200 m 777/840  200-400 m 38/63  >400 m 0/199
+  only while T-1632 has it on a whale:  0-2 m 23/263  2-200 m 771/834  200-400 m 38/63  >400 m 0/199
 
 BLIND SPOT: hours of the listening tag with both tags on a whale, and how many of them have the second tag above 2 m or below 400 m, where it lists little itself
-  0-2 m 16.5 of 21.2 h (78%)  2-200 m 8.1 of 18.2 h (44%)  200-400 m 5.1 of 8.0 h (63%)  >400 m 42.0 of 50.4 h (83%)
+  0-2 m 15.0 of 19.3 h (78%)  2-200 m 7.8 of 17.9 h (44%)  200-400 m 4.9 of 7.8 h (63%)  >400 m 40.9 of 49.3 h (83%)
 
 $ example.py
-45 dives on 8 tags. Expected share listed, middle (low to high):
-  150 to 30 s before leaving  0.28 (0.00 to 0.48)
-  30 to 150 s after leaving   0.91 (0.54 to 0.99)
-  whole day on the whale      0.32 (0.18 to 0.74)
+44 dives on 8 tags. Expected share listed, middle (low to high):
+  150 to 30 s before leaving  0.35 (0.00 to 0.50)
+  30 to 150 s after leaving   0.90 (0.54 to 0.99)
+  whole day on the whale      0.34 (0.18 to 0.74)
 If whales call equally often everywhere, the table alone gives, against T-1442 (7 only after, 1 only before; 1.8 of 22 at random times):
   middle rates
-    exchanges very rare                    'only after' in 76% of one-sided dives, 7 or more of 8 by luck 0.40
-    0.28 per window, as at random times    'only after' in 78% of one-sided dives, 7 or more of 8 by luck 0.44
-    1 per window                           'only after' in 82% of one-sided dives, 7 or more of 8 by luck 0.56
-    against random times: 4.9 dives with a coda after leaving, 7 or more by luck 0.20
+    exchanges very rare                    'only after' in 72% of one-sided dives, 7 or more of 8 by luck 0.30
+    0.27 per window, as at random times    'only after' in 74% of one-sided dives, 7 or more of 8 by luck 0.33
+    1 per window                           'only after' in 78% of one-sided dives, 7 or more of 8 by luck 0.44
+    against random times: 4.7 dives with a coda after leaving, 7 or more by luck 0.18
   widest contrast
     exchanges very rare                    'only after' in 100% of one-sided dives, 7 or more of 8 by luck 1.00
     0.14 per window, as at random times    'only after' in 100% of one-sided dives, 7 or more of 8 by luck 1.00
     1 per window                           'only after' in 100% of one-sided dives, 7 or more of 8 by luck 1.00
-    against random times: 2.8 dives with a coda after leaving, 7 or more by luck 0.02
+    against random times: 2.8 dives with a coda after leaving, 7 or more by luck 0.01
   narrowest contrast
-    exchanges very rare                    'only after' in 53% of one-sided dives, 7 or more of 8 by luck 0.05
-    0.32 per window, as at random times    'only after' in 53% of one-sided dives, 7 or more of 8 by luck 0.05
-    1 per window                           'only after' in 54% of one-sided dives, 7 or more of 8 by luck 0.06
-    against random times: 3.5 dives with a coda after leaving, 7 or more by luck 0.05
+    exchanges very rare                    'only after' in 52% of one-sided dives, 7 or more of 8 by luck 0.04
+    0.31 per window, as at random times    'only after' in 52% of one-sided dives, 7 or more of 8 by luck 0.05
+    1 per window                           'only after' in 53% of one-sided dives, 7 or more of 8 by luck 0.05
+    against random times: 3.4 dives with a coda after leaving, 7 or more by luck 0.05

@@ -1,0 +1,159 @@
+
+## 1. What the whales do anyway at the moment of a play (no sound, no answer)
+| Plan | Plays a day | Calls within 30 s | Turns, middle angle | Turns over 45 | Leaves within 120 s | Has just called | of these silent for 60 s | Any |
+| clock | 7.5 | 2.0% | 3 | 5% | 12.4% | 3% | 50% | 17% |
+| soon | 8.8 | 2.6% | 3 | 7% | 9.5% | 4% | 42% | 18% |
+| quiet | 8.5 | 0.3% | 3 | 6% | 8.4% | 0% | - | 14% |
+| talk | 1.1 | 67.0% | 25 | 29% | 6.7% | 67% | 17% | 74% |
+
+## 2. False yes, plan soon, up to 8 plays a day, per 100 studies
+| Days | Answer | Tiring | Comparison | nobody answers | the boat is answered, 33% | any sound is answered, 33% |
+| 7 days | call | tiring 1.0 | Lottery, coda against noise | 0.0 | 0.8 | 0.9 |
+| 7 days | call | tiring 1.0 | Lottery, coda against silent play | 0.0 | 0.9 | 22.7 |
+| 7 days | call | tiring 1.0 | Codas in the first half of the day, noises in the second | 0.1 | 0.6 | 0.4 |
+| 7 days | call | tiring 1.0 | After the coda against before it | 0.0 | 67.5 | 65.6 |
+| 7 days | call | tiring 1.0 | Coda against moments picked later, no boat | 0.0 | 28.2 | 27.1 |
+| 7 days | turn | tiring 1.0 | Lottery, coda against noise | 4.3 | 4.5 | 4.4 |
+| 7 days | turn | tiring 1.0 | Lottery, coda against silent play | 3.7 | 3.4 | 33.1 |
+| 7 days | turn | tiring 1.0 | Codas in the first half of the day, noises in the second | 3.9 | 1.6 | 2.0 |
+| 7 days | turn | tiring 1.0 | After the coda against before it | 12.6 | 76.2 | 77.2 |
+| 7 days | turn | tiring 1.0 | Coda against moments picked later, no boat | 4.9 | 34.5 | 30.9 |
+| 7 days | dive | tiring 1.0 | Lottery, coda against noise | 0.0 | 0.9 | 0.9 |
+| 7 days | dive | tiring 1.0 | Lottery, coda against silent play | 0.0 | 0.9 | 9.2 |
+| 7 days | dive | tiring 1.0 | Codas in the first half of the day, noises in the second | 0.0 | 0.6 | 0.3 |
+| 7 days | dive | tiring 1.0 | After the coda against before it | 1.5 | 76.4 | 74.5 |
+| 7 days | dive | tiring 1.0 | Coda against moments picked later, no boat | 0.2 | 12.8 | 11.7 |
+| 14 days | call | tiring 1.0 | Lottery, coda against noise | 0.1 | 3.6 | 2.9 |
+| 14 days | call | tiring 1.0 | Lottery, coda against silent play | 0.1 | 3.2 | 95.1 |
+| 14 days | call | tiring 1.0 | Codas in the first half of the day, noises in the second | 1.7 | 3.4 | 3.1 |
+| 14 days | call | tiring 1.0 | After the coda against before it | 0.0 | 100.0 | 100.0 |
+| 14 days | call | tiring 1.0 | Coda against moments picked later, no boat | 0.1 | 97.7 | 98.2 |
+| 14 days | call | tiring 0.7 | Lottery, coda against noise | 0.1 | 3.6 | 2.1 |
+| 14 days | call | tiring 0.7 | Lottery, coda against silent play | 0.1 | 3.2 | 72.7 |
+| 14 days | call | tiring 0.7 | Codas in the first half of the day, noises in the second | 1.7 | 3.4 | 14.3 |
+| 14 days | call | tiring 0.7 | After the coda against before it | 0.0 | 100.0 | 94.1 |
+| 14 days | call | tiring 0.7 | Coda against moments picked later, no boat | 0.1 | 97.7 | 54.8 |
+| 14 days | turn | tiring 1.0 | Lottery, coda against noise | 5.5 | 5.4 | 4.0 |
+| 14 days | turn | tiring 1.0 | Lottery, coda against silent play | 4.3 | 4.7 | 75.5 |
+| 14 days | turn | tiring 1.0 | Codas in the first half of the day, noises in the second | 10.7 | 5.5 | 6.5 |
+| 14 days | turn | tiring 1.0 | After the coda against before it | 44.8 | 100.0 | 100.0 |
+| 14 days | turn | tiring 1.0 | Coda against moments picked later, no boat | 5.6 | 84.4 | 81.3 |
+| 14 days | dive | tiring 1.0 | Lottery, coda against noise | 0.6 | 3.8 | 4.2 |
+| 14 days | dive | tiring 1.0 | Lottery, coda against silent play | 0.5 | 3.5 | 62.2 |
+| 14 days | dive | tiring 1.0 | Codas in the first half of the day, noises in the second | 2.3 | 5.5 | 4.3 |
+| 14 days | dive | tiring 1.0 | After the coda against before it | 47.3 | 100.0 | 100.0 |
+| 14 days | dive | tiring 1.0 | Coda against moments picked later, no boat | 1.9 | 80.7 | 79.5 |
+| 30 days | call | tiring 1.0 | Lottery, coda against noise | 1.6 | 5.3 | 5.2 |
+| 30 days | call | tiring 1.0 | Lottery, coda against silent play | 1.2 | 3.5 | 100.0 |
+| 30 days | call | tiring 1.0 | Codas in the first half of the day, noises in the second | 21.4 | 4.7 | 5.2 |
+| 30 days | call | tiring 1.0 | After the coda against before it | 0.0 | 100.0 | 100.0 |
+| 30 days | call | tiring 1.0 | Coda against moments picked later, no boat | 1.9 | 100.0 | 100.0 |
+| 30 days | turn | tiring 1.0 | Lottery, coda against noise | 4.6 | 5.2 | 5.3 |
+| 30 days | turn | tiring 1.0 | Lottery, coda against silent play | 4.9 | 4.5 | 98.1 |
+| 30 days | turn | tiring 1.0 | Codas in the first half of the day, noises in the second | 14.6 | 7.0 | 6.9 |
+| 30 days | turn | tiring 1.0 | After the coda against before it | 87.4 | 100.0 | 100.0 |
+| 30 days | turn | tiring 1.0 | Coda against moments picked later, no boat | 5.2 | 99.6 | 99.3 |
+| 30 days | dive | tiring 1.0 | Lottery, coda against noise | 3.4 | 4.9 | 4.7 |
+| 30 days | dive | tiring 1.0 | Lottery, coda against silent play | 3.8 | 4.5 | 95.3 |
+| 30 days | dive | tiring 1.0 | Codas in the first half of the day, noises in the second | 30.6 | 9.2 | 9.4 |
+| 30 days | dive | tiring 1.0 | After the coda against before it | 99.2 | 100.0 | 100.0 |
+| 30 days | dive | tiring 1.0 | Coda against moments picked later, no boat | 5.1 | 99.7 | 99.7 |
+the same by plan quiet, call, 14 days
+| Lottery, coda against noise | 0.0 | 3.7 | 2.5 |
+| Lottery, coda against silent play | 0.0 | 3.8 | 98.1 |
+| Codas in the first half of the day, noises in the second | 0.0 | 2.8 | 2.8 |
+| After the coda against before it | 0.0 | 100.0 | 100.0 |
+| Coda against moments picked later, no boat | 0.0 | 98.0 | 97.9 |
+best of four measures (call, turn, dive, any) called a yes, nobody answers, 14 days:
+  6.8
+half of the families answer only codas (33%), half only noises, so that families in general prefer neither. Yes in either direction:
+  15 days with 5 families, the day as unit 16.2; 15 families, one day each 3.6
+
+## 3. Main table: days with a tag needed for 80% (plan, answer scored by its own measure), nobody answers noise, up to 8 plays
+| Answer | Plan | False yes at 14 days | 10% answered | 20% answered | 33% answered | 50% answered | 67% answered |
+| call | clock | 0.0 | 40 | 18 | 12 | 9 | 8 |
+| call | soon | 0.1 | 50 | 18 | 12 | 9 | 7 |
+| call | quiet | 0.0 | 30 | 18 | 10 | 8 | 7 |
+| call | talk | 0.1 | over 150 | over 150 | over 150 | over 150 | over 150 |
+| turn | clock | 5.1 | 100 | 40 | 18 | 9 | 8 |
+| turn | soon | 4.5 | 100 | 30 | 14 | 9 | 8 |
+| turn | quiet | 5.1 | 80 | 21 | 12 | 9 | 8 |
+| turn | talk | 0.6 | over 150 | over 150 | over 150 | 150 | 80 |
+| dive | clock | 2.6 | over 150 | 60 | 30 | 18 | 14 |
+| dive | soon | 0.9 | 100 | 40 | 18 | 14 | 12 |
+| dive | quiet | 2.0 | 100 | 40 | 18 | 14 | 12 |
+| dive | talk | 0.0 | over 150 | over 150 | 100 | 80 | 60 |
+| pause | talk | 0.1 | over 150 | over 150 | over 150 | over 150 | 150 |
+| any (they call) | clock | 2.6 | over 150 | 80 | 25 | 14 | 9 |
+| any (they call) | soon | 1.6 | 150 | 50 | 21 | 12 | 8 |
+| any (they call) | quiet | 2.8 | 100 | 40 | 18 | 10 | 8 |
+| any (they call) | talk | 0.1 | over 150 | over 150 | over 150 | over 150 | over 150 |
+any, soon, when they turn, 33%: 25  when they dive: 25
+
+## 4. Decision, one coda in three answered
+  call: 10 days by plan quiet: three seasons
+  turn: 12 days by plan quiet: three seasons
+  dive: 18 days by plan soon: out of reach
+VERDICT: depends on the answer
+RECOMMENDED PLAN: quiet {'clock': 60, 'soon': 44, 'quiet': 40, 'talk': 2098}
+| Up to so many plays a day | call | turn | dive | plays a day |
+| 2 | 25 | 40 | 100 | 1.9 |
+| 4 | 14 | 18 | 30 | 3.6 |
+| 6 | 12 | 14 | 21 | 5.2 |
+| 8 | 10 | 12 | 18 | 6.3 |
+| 16 | 10 | 10 | 18 | 8.5 |
+RECOMMENDED LIMIT, the fewest plays with at most a quarter more days than 16 plays (call): 6
+  three measures at once, each at 5%/3, with that plan and limit, 33% and 50%: call 14 12 turn 18 12 dive 30 18
+  SMALLEST HONEST VERSION, days until every second coda answered is found, call / turn / dive: 9 9 14
+  noise answered half as often as codas, same plan and limit, 33%, 50%, 67%: call 50 30 18 turn 80 40 25 dive 150 80 50
+
+## 5. What helps and what hurts (answer: call, plan soon, 33% and 50% answered)
+| Change | 33% | 50% | plays a day | false yes at 14 days |
+| as planned, up to 8 plays | 12 | 9 | 6.3 | 0.1 |
+| each sound heard cuts the next answer by 30% | 18 | 12 | 6.3 | 0.1 |
+| the same, up to 4 plays | 18 | 12 | 3.6 | 0.0 |
+| the same, up to 2 plays | 25 | 18 | 1.9 | 0.0 |
+| three kinds of play (coda, noise, silent) | 18 | 10 | 6.3 | 0.1 |
+| whales call by themselves after 10% more plays than listed | 18 | 10 | 6.3 | 1.5 |
+| the same, 20% more | 21 | 12 | 6.3 | 2.2 |
+| half an hour between plays | 12 | 9 | 5.6 | 0.0 |
+| the boat needs 5 minutes to reach a whale that came up, not 2 | 12 | 8 | 6.1 | 0.1 |
+| answers four times slower | 14 | 9 | 6.3 | 0.2 |
+  half of the families answer 66%, half never: 1, 2, 3 days with each family: families 18 14 14
+  half of the families answer 100%, half never: 1, 2, 3 days with each family: families 18 14 14
+  noise is answered half as often, 33%: 50
+  noise is answered half as often, 50%: 25
+  answer turn of 30 degrees, 33% and 50%: 40 21
+  answer turn of 90 degrees, 33% and 50%: 12 9
+
+## 6. A second and third tagged whale, on the days that have them
+  7 days; plays a day with one tag 7.1, with all 8.0, whales scored 9.9
+| Answer | One tag | All tags, each decides alone | All tags, all or none answer |
+| call 33% | 10 | 8 | 9 |
+| call 50% | 8 | 7 | 7 |
+| turn 33% | 14 | 12 | 14 |
+| turn 50% | 9 | 8 | 8 |
+| dive 33% | 14 | 12 | 12 |
+| dive 50% | 10 | 8 | 8 |
+  false yes when any sound is answered by all or none (33%), 14 days: families as unit, every whale at every play as its own case
+   call: 2.4 and 9.5
+   dive: 4.7 and 8.2
+
+## 7. The lottery as the unit: do THESE whales answer? Share found, call, plan quiet, up to 6 plays, days 3 5 7 10 14
+  0%: by pairs of plays 0% 0% 0% 0% 0%   by families 0% 0% 0% 0% 0%
+  20%: by pairs of plays 0% 4% 15% 41% 74%   by families 0% 0% 3% 24% 65%
+  33%: by pairs of plays 3% 26% 58% 89% 98%   by families 0% 0% 20% 71% 96%
+  50%: by pairs of plays 16% 67% 92% 99% 100%   by families 0% 0% 56% 96% 100%
+  67%: by pairs of plays 43% 91% 100% 100% 100%   by families 0% 0% 79% 99% 100%
+
+## 8. What a no would rule out: share found, plan quiet, up to 6 plays
+| Answer | Days | 10% | 20% | 33% | 50% | 67% | 90% |
+| call | 7 | 0% | 3% | 20% | 56% | 79% | 91% |
+| call | 14 | 10% | 65% | 96% | 100% | 100% | 100% |
+| call | 30 | 76% | 100% | 100% | 100% | 100% | 100% |
+| turn | 7 | 7% | 14% | 31% | 53% | 69% | 86% |
+| turn | 14 | 20% | 50% | 83% | 97% | 100% | 100% |
+| turn | 30 | 42% | 87% | 100% | 100% | 100% | 100% |
+| dive | 7 | 0% | 2% | 6% | 14% | 21% | 23% |
+| dive | 14 | 7% | 29% | 59% | 84% | 95% | 97% |
+| dive | 30 | 26% | 71% | 96% | 100% | 100% | 100% |

@@ -1,0 +1,16 @@
+1. THE PLANNED SCORE
+station-days 888 with whales 396 ; pairs under 220 km 2923 ; station-days with two haul dates 0
+1 day     600 pairs: after whales 161 of 271, after none 94 of 329, likeness 0.132
+2 days    134 pairs: after whales 44 of 70, after none 27 of 64, likeness 0.034
+3 or more 124 pairs: after whales 31 of 52, after none 29 of 72, likeness 0.291
+day link -0.042 -> NO
+without one year -0.068 to -0.005
+
+2. HOW SURE
+1 day     plain: whales 31 points more common after whales; odds ratio 3.66 (2.60 to 5.14)
+2 days    plain: whales 21 points more common after whales; odds ratio 2.32 (1.16 to 4.64)
+3 or more plain: whales 19 points more common after whales; odds ratio 2.19 (1.06 to 4.53)
+whole years drawn again, 400 times, middle 95%:
+  day link -0.18 to 0.14 ; share at or above 0.10: 0.0575
+  likeness 1 day apart 0.06 to 0.21 ; 3 or more 0.08 to 0.51 ; difference -0.39 to 0.06
+  plain table, extra points 1 day apart less extra points 3 or more -0.05 to 0.28

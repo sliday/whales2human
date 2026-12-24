@@ -1,0 +1,65 @@
+1. Which size of cluster carries the afternoon
+exactly 3                                    clock x0.29 (0.13 to 0.65) per 9 h, followed x1.54 (1.14 to 2.09) per 3 h | 189 on, 107 days
+    p 0.0024   5-9 h 19/641 3.0%  9-12 h 73/1729 4.2%  12-15 h 66/1768 3.7%  15-19 h 31/1480 2.1%
+3 or more (the plan)                         clock x1.13 (0.57 to 2.24) per 9 h, followed x1.11 (0.86 to 1.43) per 3 h | 398 on, 135 days
+    p 0.7309   5-9 h 26/641 4.1%  9-12 h 124/1729 7.2%  12-15 h 154/1768 8.7%  15-19 h 94/1480 6.4%
+4 or more                                    clock x2.79 (1.24 to 6.28) per 9 h, followed x0.93 (0.68 to 1.27) per 3 h | 213 on, 63 days
+    p 0.0112   5-9 h 7/641 1.1%  9-12 h 52/1729 3.0%  12-15 h 91/1768 5.1%  15-19 h 63/1480 4.3%
+5 or more                                    clock x3.15 (1.25 to 7.97) per 9 h, followed x0.88 (0.60 to 1.30) per 3 h | 139 on, 41 days
+    p 0.0132   5-9 h 2/641 0.3%  9-12 h 38/1729 2.2%  12-15 h 54/1768 3.1%  15-19 h 45/1480 3.0%
+6 or more                                    clock x5.84 (2.30 to 14.81) per 9 h, followed x0.85 (0.50 to 1.43) per 3 h | 77 on, 23 days
+    p 0.0001   5-9 h 2/641 0.3%  9-12 h 16/1729 0.9%  12-15 h 23/1768 1.3%  15-19 h 36/1480 2.4%
+
+2. The clock in classes, time followed held
+3 or more (the plan)                           against 5 to 9 h: 9 to 12 h x2.13 (1.13 to 4.04), 12 to 15 h x2.59 (1.22 to 5.53), 15 to 19 h x1.75 (0.76 to 4.05)
+3 or more (the plan), same day only            against 5 to 9 h: 9 to 12 h x2.62 (1.18 to 5.81), 12 to 15 h x4.17 (1.60 to 10.84), 15 to 19 h x3.19 (1.27 to 8.06)
+4 or more                                      against 5 to 9 h: 9 to 12 h x3.56 (1.24 to 10.17), 12 to 15 h x6.85 (2.25 to 20.83), 15 to 19 h x5.79 (1.91 to 17.53)
+4 or more, same day only                       against 5 to 9 h: 9 to 12 h x3.84 (0.66 to 22.38), 12 to 15 h x10.78 (1.61 to 72.30), 15 to 19 h x9.14 (1.37 to 61.06)
+exactly 3                                      against 5 to 9 h: 9 to 12 h x1.42 (0.71 to 2.85), 12 to 15 h x1.00 (0.42 to 2.38), 15 to 19 h x0.44 (0.17 to 1.14)
+exactly 3, same day only                       against 5 to 9 h: 9 to 12 h x2.29 (1.04 to 5.06), 12 to 15 h x2.27 (0.80 to 6.45), 15 to 19 h x1.40 (0.56 to 3.53)
+
+3. How firm is 4 or more
+no mature male that day                      clock x2.10 (0.75 to 5.93) per 9 h, followed x1.05 (0.76 to 1.44) per 3 h | 147 on, 46 days
+2005 to 2010                                 clock x3.32 (1.28 to 8.65) per 9 h, followed x0.97 (0.59 to 1.59) per 3 h | 89 on, 33 days
+2011 to 2016                                 clock x2.47 (0.75 to 8.17) per 9 h, followed x0.88 (0.62 to 1.25) per 3 h | 124 on, 30 days
+Dalhousie team                               clock x2.99 (1.35 to 6.61) per 9 h, followed x0.93 (0.64 to 1.36) per 3 h | 147 on, 42 days
+Aarhus team                                  clock x2.29 (0.25 to 20.56) per 9 h, followed x0.94 (0.54 to 1.63) per 3 h | 66 on, 21 days
+before 17:00                                 clock x4.45 (1.69 to 11.77) per 9 h, followed x0.96 (0.71 to 1.30) per 3 h | 202 on, 63 days
+clock alone                                  clock x2.48 (1.31 to 4.71) per 9 h | 213 on, 63 days
+days in a row counted as one                 clock x2.79 (1.21 to 6.44) per 9 h, followed x0.93 (0.71 to 1.22) per 3 h | 213 on, 63 days
+with hours left                              clock x2.39 (0.80 to 7.13) per 9 h, followed x0.93 (0.68 to 1.27) per 3 h, left x0.91 (0.54 to 1.51) per 3 h | 213 on, 63 days
+first hour of a follow only                  clock x4.36 (1.28 to 14.82) per 9 h | 38 on, 22 days
+same day only                                clock x5.14 (1.77 to 14.96) per 9 h | 213 on, 63 days
+first hour after the first meeting of the day, 3+ clock x1.43 (0.56 to 3.68) per 9 h | 62 on, 46 days
+    5-9 h 14/366 3.8%  9-12 h 31/407 7.6%  12-15 h 12/143 8.4%  15-19 h 5/91 5.5%
+first hour after the first meeting of the day, 4+ clock x2.77 (0.77 to 9.95) per 9 h | 22 on, 14 days
+    5-9 h 3/366 0.8%  9-12 h 9/407 2.2%  12-15 h 7/143 4.9%  15-19 h 3/91 3.3%
+lost after 1 h                               clock x2.88 (1.48 to 5.62) per 9 h, followed x0.84 (0.57 to 1.24) per 3 h | 210 on, 63 days
+lost after 4 h                               clock x1.08 (0.37 to 3.15) per 9 h, followed x1.51 (0.94 to 2.41) per 3 h | 222 on, 63 days
+since the first photograph of the day        clock x0.99 (0.29 to 3.40) per 9 h, followed x1.48 (0.89 to 2.48) per 3 h | 213 on, 63 days
+without each of 63 days in turn: factor 2.37 to 3.24, lower limit 1.06 to 1.48
+  without 2005: x2.78 (1.23 to 6.29)
+  without 2006: x2.77 (1.23 to 6.24)
+  without 2007: x2.71 (1.18 to 6.20)
+  without 2008: x3.25 (1.37 to 7.72)
+  without 2009: x2.84 (1.25 to 6.45)
+  without 2010: x2.17 (0.80 to 5.90)
+  without 2011: x2.57 (1.13 to 5.82)
+  without 2012: x3.22 (1.18 to 8.78)
+  without 2015: x3.20 (1.42 to 7.20)
+  without 2016: x2.62 (1.17 to 5.90)
+
+4. Trying four sizes: how often does at least one of 2, 3, 4, 5 say CLOCK on whales without a clock?
+2: 9.5%, 3: 6.2%, 4: 6.2%, 5: 3.8%, 4 or 5: 6.8%, any: 14.5% of 400 rounds
+
+5. Clusters counted once each instead of time
+a cluster has 3 or more adults               clock x1.24 (0.79 to 1.94) per 9 h | 319 on, 135 days
+a cluster has 4 or more adults               clock x2.30 (1.26 to 4.21) per 9 h | 150 on, 63 days
+
+6. Galapagos 2023
+4 or more adults, clock alone                clock x0.38 (0.19 to 0.79) per 9 h | 641 on, 25 days
+    5-9 h 210/358 58.7%  9-12 h 193/291 66.3%  12-15 h 103/157 65.6%  15-19 h 135/377 35.8%
+socialising or resting, clock alone          clock x0.61 (0.30 to 1.24) per 9 h | 557 on, 24 days
+    5-9 h 173/358 48.3%  9-12 h 158/291 54.3%  12-15 h 86/157 54.8%  15-19 h 140/377 37.1%
+the same, steps without a note left out, clock alone clock x0.52 (0.23 to 1.15) per 9 h | 557 on, 24 days
+    5-9 h 173/308 56.2%  9-12 h 158/223 70.9%  12-15 h 86/132 65.2%  15-19 h 140/326 42.9%

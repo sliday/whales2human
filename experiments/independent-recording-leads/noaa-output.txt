@@ -1,0 +1,6 @@
+EF 2016-07-16 2017-05-15 Stationary Marine 1 cruise overlap False
+EI 2016-07-17 2017-05-15 Stationary Marine 1 cruise overlap False
+EP 2016-07-16 2016-09-19 Stationary Marine 1 cruise overlap False
+GI 2016-07-16 2017-08-14 Stationary Marine 1 cruise overlap False
+WF 2016-07-21 2017-05-15 Stationary Marine 1 cruise overlap False
+metadata releases 5 cruise date overlap 0

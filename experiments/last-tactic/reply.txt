@@ -1,0 +1,41 @@
+speed against unsigned vertical speed inside the buzz, 3488 buzzes: r = 0.96
+state before, and vertical speed inside the buzz           last buzzes 172  B  112  expected   98.1  excess  +8.1 points  lowest without one  +7.3  positive 14/20  p 0.007575
+
+only buzzes with the whale rising both before and after
+state before                                               last buzzes 117  B   89  expected   74.3  excess +12.5 points  lowest without one +10.9  positive 14/20  p 0.003410
+state before and after                                     last buzzes 117  B   89  expected   87.7  excess  +1.2 points  lowest without one  -0.3  positive 13/20  p 0.317344
+
+buzzes that are not the last: is the whale rising afterwards?
+  A: 748 of 1286 = 0.582
+  B: 548 of 1030 = 0.532
+  direction kept: B 786 of 1503 = 0.523
+  direction reversed: B 244 of 813 = 0.300
+
+without the dives that end in a buzz with no later click
+state before                                               last buzzes 140  B   83  expected   68.5  excess +10.4 points  lowest without one  +9.3  positive 14/20  p 0.005798
+state before and after                                     last buzzes 140  B   83  expected   76.9  excess  +4.3 points  lowest without one  +3.3  positive 11/20  p 0.080252
+state before, complete dives only                          last buzzes 130  B   75  expected   62.8  excess  +9.4 points  lowest without one  +8.6  positive 15/20  p 0.009063
+
+the last buzz named anew after leaving out the buzzes with no later click
+state before                                               last buzzes 163  B   93  expected   76.1  excess +10.4 points  lowest without one  +9.4  positive 12/20  p 0.007963
+state before and after                                     last buzzes 163  B   93  expected   86.7  excess  +3.9 points  lowest without one  +2.9  positive 12/20  p 0.093594
+
+the last typed buzz of a dive as its ending
+state before                                               last buzzes 226  B  135  expected  108.6  excess +11.7 points  lowest without one +11.0  positive 16/20  p 0.002347
+state before and after                                     last buzzes 226  B  135  expected  124.0  excess  +4.9 points  lowest without one  +4.1  positive 12/20  p 0.048783
+
+without whales W002, W005 and W017
+state before                                               last buzzes 108  B   71  expected   57.8  excess +12.2 points  lowest without one +10.5  positive 11/17  p 0.009468
+state before and after                                     last buzzes 108  B   71  expected   66.5  excess  +4.2 points  lowest without one  +2.6  positive 8/17  p 0.196342
+
+deployments with a typed last buzz: 31
+
+whales with more B than expected among their last buzzes: 17 of 20
+
+invented data, 2000 worlds: B goes with the end, and B speeds up the motion after a buzz
+1.3 times: state before                              excess +16.2 points  p<=.05 0.9995  p<=.01 0.9930  MORE 0.9740  RESTATES 0.0000  INCONCLUSIVE 0.0260
+   state before and after                            excess +11.2 points  p<=.05 0.9425  p<=.01 0.7745  MORE 0.5975  RESTATES 0.0185  INCONCLUSIVE 0.3840
+1.6 times: state before                              excess +16.2 points  p<=.05 0.9995  p<=.01 0.9930  MORE 0.9740  RESTATES 0.0000  INCONCLUSIVE 0.0260
+   state before and after                            excess  +6.0 points  p<=.05 0.5190  p<=.01 0.2535  MORE 0.0785  RESTATES 0.3425  INCONCLUSIVE 0.5790
+2.0 times: state before                              excess +16.2 points  p<=.05 0.9995  p<=.01 0.9930  MORE 0.9740  RESTATES 0.0000  INCONCLUSIVE 0.0260
+   state before and after                            excess  +1.2 points  p<=.05 0.0670  p<=.01 0.0135  MORE 0.0000  RESTATES 0.9130  INCONCLUSIVE 0.0870

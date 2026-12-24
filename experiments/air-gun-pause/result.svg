@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 314" font-family="sans-serif" font-size="13" fill="#222">
+<rect width="760" height="314" fill="#fff"/>
+<path d="M490.4 26V274" stroke="#bbb"/><text x="490.4" y="18" text-anchor="middle" fill="#555">nothing</text>
+<path d="M667.9 26V274" stroke="#bbb"/><text x="667.9" y="18" text-anchor="middle" fill="#555">the planted reaction</text>
+<text x="10" y="53" font-weight="bold">Delay score</text>
+<text x="316" y="83" text-anchor="end">Whales that heard shots, over zero</text>
+<path d="M470.9 79.0H512.8" stroke="#0072b2" stroke-width="2.5"/><circle cx="491.8" cy="79.0" r="5" fill="#0072b2"/>
+<text x="316" y="113" text-anchor="end">Whales that heard shots, over deaf whales</text>
+<path d="M446.8 109.0H543.6" stroke="#0072b2" stroke-width="2.5"/><circle cx="495.2" cy="109.0" r="5" fill="#0072b2"/>
+<text x="316" y="143" text-anchor="end">Planted: 8 ms later after every shot</text>
+<path d="M640.0 139.0H695.7" stroke="#d55e00" stroke-width="2.5"/><circle cx="667.9" cy="139.0" r="5" fill="#d55e00"/>
+<text x="10" y="173" font-weight="bold">Pause score</text>
+<text x="316" y="203" text-anchor="end">Whales that heard shots, over zero</text>
+<path d="M419.1 199.0H542.3" stroke="#0072b2" stroke-width="2.5"/><circle cx="480.7" cy="199.0" r="5" fill="#0072b2"/>
+<text x="316" y="233" text-anchor="end">Whales that heard shots, over deaf whales</text>
+<path d="M338.9 229.0H572.7" stroke="#0072b2" stroke-width="2.5"/><circle cx="455.8" cy="229.0" r="5" fill="#0072b2"/>
+<text x="316" y="263" text-anchor="end">Planted: a pause after one shot in 20</text>
+<path d="M632.9 259.0H702.9" stroke="#d55e00" stroke-width="2.5"/><circle cx="667.9" cy="259.0" r="5" fill="#d55e00"/>
+<text x="530" y="302" text-anchor="middle" fill="#555">bars: 2.24 errors to each side, the limit of the rule</text></svg>

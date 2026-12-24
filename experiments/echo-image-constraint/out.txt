@@ -1,0 +1,28 @@
+samples 3526 depth 20 horizontal 64.0644 replay 3526.0
+samples 3526 depth 100 horizontal 372.0821 replay 3526.0
+samples 4382 depth 20 horizontal 45.2552 replay 4382.0
+samples 4382 depth 100 horizontal 292.6524 replay 4382.0
+total tilted short no_rival scored days higher_within_5 2025 1688 1 72 264 10 144
+20190616 3 2 1
+20200322 2 2 1
+20200428 9 9 0
+20200503 77 74 4
+20200506 1 1 0
+20200518 17 17 0
+20200601 33 31 1
+20200607 46 41 2
+20200817 36 29 3
+20201024 40 38 2
+2 totals 175 7
+equal date 0.579905 0.062753
+omit range 0.488502 0.574613
+omit dense block 10 0.517152
+5 totals 244 14
+equal date 0.921396 0.10924
+omit range 0.791285 0.865359
+omit dense block 10 0.812156
+10 totals 257 57
+equal date 0.982971 0.416478
+omit range 0.531398 0.629437
+omit dense block 10 0.566493
+post hoc any competitor at 5 degrees 43 equal date 0.193428

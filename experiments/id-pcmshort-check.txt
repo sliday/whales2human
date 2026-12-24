@@ -1,0 +1,3 @@
+direct labelled same-day cross-day date-unavailable 69 0 47
+same-date cross-date unlabelled candidate pairs 5145 21420 38776
+verified unchanged folds and query trials 20 449

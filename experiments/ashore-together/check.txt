@@ -1,0 +1,53 @@
+1. second count without numpy, sperm whales
+   strandings 340 near 19 reference 58 | strandings with a neighbour 33
+   near pairs by winter [('1980/81', 1), ('1986/87', 1), ('1987/88', 2), ('1989/90', 3), ('1990/91', 1), ('1993/94', 1), ('1996/97', 2), ('1997/98', 4), ('1998/99', 1), ('2002/03', 1), ('2005/06', 1), ('2006/07', 1)]
+   by lag in days [(0, 1), (1, 5), (2, 1), (3, 1), (4, 2), (5, 2), (6, 4), (7, 1), (8, 1), (10, 1)]
+2. other limits
+as planned                                   sperm n 340 near 19 ref 58 c 0.258 R 1.29 extra 0.012 (-0.009 to 0.033) | baleen n 1118 near 110 ref 440 c 0.212 R 1.19 extra 0.015 (-0.000 to 0.030) | beaked n 566 near 49 ref 95 c 0.191 R 2.71 extra 0.055 (0.032 to 0.077) | pilot n 1222 near 360 ref 1256 c 0.227 R 1.26 extra 0.061 (0.030 to 0.092)
+season factor flat, 0.21                     sperm n 340 near 19 ref 58 c 0.210 R 1.59 extra 0.020 (-0.001 to 0.041) | baleen n 1118 near 110 ref 440 c 0.210 R 1.19 extra 0.016 (0.000 to 0.031) | beaked n 566 near 49 ref 95 c 0.210 R 2.47 extra 0.051 (0.030 to 0.073) | pilot n 1222 near 360 ref 1256 c 0.210 R 1.37 extra 0.079 (0.047 to 0.110)
+near 0-3, reference to 60 days               sperm n 340 near 8 ref 69 c 0.068 R 1.81 extra 0.010 (-0.003 to 0.023) | baleen n 1118 near 39 ref 511 c 0.064 R 1.21 extra 0.006 (-0.003 to 0.015) | beaked n 566 near 21 ref 123 c 0.061 R 2.87 extra 0.024 (0.011 to 0.038) | pilot n 1222 near 142 ref 1474 c 0.064 R 1.51 extra 0.039 (0.026 to 0.052)
+near 0-5, reference to 60 days               sperm n 340 near 12 ref 65 c 0.106 R 1.81 extra 0.015 (-0.001 to 0.032) | baleen n 1118 near 57 ref 493 c 0.098 R 1.19 extra 0.008 (-0.002 to 0.018) | beaked n 566 near 34 ref 110 c 0.116 R 2.70 extra 0.038 (0.021 to 0.055) | pilot n 1222 near 199 ref 1417 c 0.106 R 1.33 extra 0.040 (0.022 to 0.059)
+near 0-14, reference to 60 days              sperm n 340 near 28 ref 49 c 0.382 R 1.51 extra 0.027 (-0.004 to 0.060) | baleen n 1118 near 150 ref 400 c 0.320 R 1.17 extra 0.020 (-0.004 to 0.042) | beaked n 566 near 62 ref 82 c 0.310 R 2.44 extra 0.065 (0.037 to 0.094) | pilot n 1222 near 476 ref 1140 c 0.342 R 1.22 extra 0.070 (0.032 to 0.109)
+near 0-20, reference to 90 days              sperm n 340 near 33 ref 60 c 0.331 R 1.67 extra 0.039 (0.007 to 0.074) | baleen n 1118 near 211 ref 586 c 0.315 R 1.14 extra 0.023 (-0.005 to 0.053) | beaked n 566 near 74 ref 100 c 0.326 R 2.28 extra 0.073 (0.032 to 0.118) | pilot n 1222 near 648 ref 1558 c 0.325 R 1.28 extra 0.117 (0.065 to 0.171)
+near 0-30, reference to 120 days             sperm n 340 near 48 ref 71 c 0.346 R 1.96 extra 0.069 (0.038 to 0.100) | baleen n 1118 near 309 ref 684 c 0.381 R 1.19 extra 0.043 (0.009 to 0.078) | beaked n 566 near 89 ref 113 c 0.414 R 1.90 extra 0.075 (0.023 to 0.130) | pilot n 1222 near 932 ref 1816 c 0.395 R 1.30 extra 0.176 (0.113 to 0.242)
+30-300 km                                    sperm n 340 near 21 ref 62 c 0.241 R 1.42 extra 0.018 (-0.004 to 0.040) | baleen n 1118 near 122 ref 466 c 0.213 R 1.23 extra 0.020 (0.003 to 0.036) | beaked n 566 near 54 ref 105 c 0.188 R 2.74 extra 0.060 (0.035 to 0.085) | pilot n 1222 near 395 ref 1395 c 0.226 R 1.25 extra 0.065 (0.032 to 0.097)
+50-150 km                                    sperm n 340 near 9 ref 22 c 0.258 R 1.64 extra 0.010 (-0.001 to 0.021) | baleen n 1118 near 49 ref 177 c 0.212 R 1.31 extra 0.010 (-0.000 to 0.021) | beaked n 566 near 23 ref 44 c 0.190 R 2.78 extra 0.026 (0.014 to 0.038) | pilot n 1222 near 155 ref 536 c 0.236 R 1.23 extra 0.023 (0.005 to 0.042)
+50-200 km                                    sperm n 340 near 11 ref 35 c 0.250 R 1.30 extra 0.007 (-0.008 to 0.022) | baleen n 1118 near 68 ref 254 c 0.212 R 1.27 extra 0.013 (0.000 to 0.026) | beaked n 566 near 34 ref 61 c 0.176 R 3.19 extra 0.041 (0.024 to 0.059) | pilot n 1222 near 221 ref 770 c 0.235 R 1.22 extra 0.033 (0.010 to 0.055)
+50-500 km                                    sperm n 340 near 36 ref 99 c 0.238 R 1.54 extra 0.037 (-0.006 to 0.083) | baleen n 1118 near 163 ref 657 c 0.207 R 1.20 extra 0.024 (0.003 to 0.045) | beaked n 566 near 56 ref 129 c 0.215 R 2.03 extra 0.050 (0.027 to 0.072) | pilot n 1222 near 507 ref 1860 c 0.221 R 1.23 extra 0.079 (0.038 to 0.118)
+50-1000 km                                   sperm n 340 near 55 ref 160 c 0.223 R 1.55 extra 0.057 (0.002 to 0.113) | baleen n 1118 near 258 ref 1044 c 0.211 R 1.17 extra 0.034 (0.008 to 0.059) | beaked n 566 near 67 ref 189 c 0.204 R 1.74 extra 0.050 (0.025 to 0.074) | pilot n 1222 near 785 ref 3110 c 0.214 R 1.18 extra 0.098 (0.045 to 0.150)
+merged within 10 km and 3 days               sperm n 342 near 19 ref 58 c 0.261 R 1.27 extra 0.011 (-0.010 to 0.033) | baleen n 1145 near 142 ref 483 c 0.212 R 1.39 extra 0.034 (-0.001 to 0.081) | beaked n 583 near 57 ref 103 c 0.183 R 3.04 extra 0.065 (0.040 to 0.091) | pilot n 1294 near 446 ref 1467 c 0.226 R 1.35 extra 0.088 (0.049 to 0.128)
+merged within 50 km and 14 days              sperm n 335 near 19 ref 54 c 0.256 R 1.40 extra 0.015 (-0.006 to 0.038) | baleen n 1085 near 99 ref 416 c 0.211 R 1.13 extra 0.010 (-0.005 to 0.025) | beaked n 554 near 40 ref 82 c 0.185 R 2.65 extra 0.045 (0.025 to 0.065) | pilot n 1116 near 277 ref 999 c 0.228 R 1.22 extra 0.044 (0.018 to 0.071)
+3. places and seasons
+November to March                            sperm n 169 near 9 ref 24 c 0.288 R 1.35 extra 0.012 (-0.016 to 0.043) | baleen n 382 near 26 ref 77 c 0.298 R 1.15 extra 0.008 (-0.016 to 0.032) | beaked n 242 near 34 ref 57 c 0.228 R 2.64 extra 0.087 (0.040 to 0.135) | pilot n 608 near 204 ref 591 c 0.271 R 1.27 extra 0.072 (0.030 to 0.115)
+North Sea and Channel (>50 N, east of 3 W)   sperm n 47 near 5 ref 7 c 0.534 R 1.37 extra 0.027 (-0.080 to 0.155) | baleen n 161 near 13 ref 21 c 0.199 R 3.16 extra 0.055 (0.012 to 0.105) | beaked n 50 near 1 ref 3 c 0.273 R 1.57 extra 0.004 (-0.019 to 0.032) | pilot n 85 near 7 ref 32 c 0.228 R 1.01 extra -0.004 (-0.057 to 0.056)
+the same with the two known winters          sperm n 53 near 5 ref 8 c 0.387 R 1.67 extra 0.036 (-0.053 to 0.146) | baleen n 168 near 13 ref 23 c 0.209 R 2.75 extra 0.049 (0.007 to 0.097) | beaked n 51 near 1 ref 3 c 0.254 R 1.69 extra 0.005 (-0.018 to 0.032) | pilot n 88 near 7 ref 33 c 0.222 R 1.01 extra -0.004 (-0.057 to 0.054)
+Scotland and N England                       sperm n 110 near 11 ref 38 c 0.217 R 1.38 extra 0.025 (-0.016 to 0.065) | baleen n 230 near 54 ref 204 c 0.212 R 1.26 extra 0.047 (0.001 to 0.095) | beaked n 100 near 16 ref 43 c 0.182 R 2.08 extra 0.082 (0.001 to 0.159) | pilot n 177 near 42 ref 101 c 0.220 R 1.90 extra 0.112 (0.027 to 0.191)
+since 1990                                   sperm n 196 near 12 ref 37 c 0.262 R 1.27 extra 0.012 (-0.021 to 0.044) | baleen n 744 near 91 ref 350 c 0.213 R 1.23 extra 0.022 (0.002 to 0.041) | beaked n 336 near 34 ref 70 c 0.185 R 2.65 extra 0.063 (0.031 to 0.094) | pilot n 730 near 229 ref 743 c 0.225 R 1.37 extra 0.084 (0.037 to 0.127)
+   winter 1994 strandings in the tables 13 {'Scotland and N England': 6, 'Low Countries': 2, 'S Britain': 1, 'France': 2, 'US': 2}
+   winter 2015 strandings in the tables 7 {'France': 3, 'Low Countries': 2, 'Mediterranean': 2}
+4. weeks and winters: pairs 0-60 days apart against the same span 1, 2 and 1-3 years apart
+   sperm   0-60 days 77; one year on 52, two 48, three 45; ratio to one year 1.50
+   baleen  0-60 days 550; one year on 442, two 445, three 393; ratio to one year 1.24
+   beaked  0-60 days 144; one year on 57, two 48, three 47; ratio to one year 2.53
+   pilot   0-60 days 1616; one year on 1314, two 1227, three 1122; ratio to one year 1.23
+5. kinds that do bunch: winters with most near pairs, and the count without the first
+    beaked [(2007, 14), (1982, 5), (1978, 4)] {'ziphius': 38, 'mbidens': 2, 'hyper': 1, 'meur': 7, 'mdens': 1}
+   beaked without 2007                       beaked n 532 near 35 ref 53 c 0.190 R 3.49 extra 0.047 (0.028 to 0.068)
+    pilot [(1991, 34), (2007, 27), (1986, 25)] {'pilot': 360}
+   pilot without 1991                        pilot n 1159 near 326 ref 1163 c 0.228 R 1.23 extra 0.053 (0.023 to 0.083)
+    baleen [(2006, 10), (1993, 9), (1987, 8)] {'minke': 77, 'fin': 19, 'humpback': 14}
+   baleen without 2006                       baleen n 1077 near 100 ref 413 c 0.209 R 1.16 extra 0.013 (-0.003 to 0.027)
+    beaked against sperm: ratio of R 1.35 to 3.95, extra difference 0.012 to 0.075
+6. the month window, seen in part 2, against 2,000 tables with years shuffled within coast and decade (all six windows tried are counted)
+    sperm p by window {'0-3': 0.1769, '0-5': 0.1544, '0-10': 0.2109, '0-14': 0.1024, '0-20': 0.032, '0-30': 0.0035} best of six: p 0.0085
+    baleen p by window {'0-3': 0.1927, '0-5': 0.1362, '0-10': 0.0664, '0-14': 0.093, '0-20': 0.1196, '0-30': 0.0332} best of six: p 0.1063
+    0-30 days, sperm against baleen, 90%: ratio of R 1.27 to 2.22, extra difference -0.019 to 0.070
+    0-30 days, north-west Europe n 187 near 39 ref 56 c 0.355 R 1.97
+    0-30 days, Mediterranean and US n 153 near 9 ref 15 c 0.319 R 1.92
+    0-30 days, Scotland and N England n 110 near 27 ref 51 c 0.341 R 1.57
+    0-30 days, without Scotland and N England n 230 near 21 ref 19 c 0.358 R 3.08
+7. the same 0-10 days against a calmer reference, 31-120 days, which following over weeks cannot fill
+   sperm   near 19, days 11-30 29, days 31-120 71, expected near 10.1, extra 0.026 (0.007 to 0.045)
+   baleen  near 110, days 11-30 199, days 31-120 684, expected near 88.5, extra 0.019 (0.002 to 0.037)
+   beaked  near 49, days 11-30 40, days 31-120 113, expected near 14.3, extra 0.061 (0.032 to 0.091)
+   pilot   near 360, days 11-30 572, days 31-120 1816, expected near 254.1, extra 0.087 (0.051 to 0.121)

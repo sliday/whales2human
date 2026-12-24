@@ -1,0 +1,75 @@
+=== model error of the Azores positions: both axes together at most 15 km (as nextsea.py)
+same place another day Azores               +0.007  pairs 10446  days 118
+same place another day Bahamas              +0.014  pairs 779  days 51
+same place another day Gulf of California   +0.053  pairs 4424  days 76
+same place another day Gulf of Mexico       +0.046  pairs 12557  days 359
+Azores 2023: steps 4 pairs 3 meetings 2 days 4 too few
+Azores 2024: steps 31 pairs 5 meetings 7 days 21  raw +0.542  less comparison +0.537  (+0.27 to +0.73)
+Bahamas 2009: steps 12 pairs 1 meetings 1 days 9  raw +0.975  less comparison +0.974  (+0.91 to +0.99)
+Bahamas 2011: steps 2 pairs 1 meetings 1 days 2 too few
+Bahamas 2012: steps 38 pairs 6 meetings 1 days 7  raw +0.973  less comparison +0.972  (+0.92 to +0.99)
+Bahamas 2013: steps 90 pairs 19 meetings 3 days 22  raw +0.930  less comparison +0.929  (+0.87 to +0.96)
+Gulf of California 2007: steps 88 pairs 24 meetings 2 days 17  raw +0.878  less comparison +0.865  (+0.70 to +0.94)
+Gulf of California 2008: steps 69 pairs 23 meetings 2 days 16  raw +0.847  less comparison +0.832  (+0.64 to +0.92)
+Gulf of Mexico 2002: steps 105 pairs 30 meetings 16 days 45  raw +0.833  less comparison +0.818  (+0.67 to +0.90)
+Gulf of Mexico 2003: steps 44 pairs 24 meetings 26 days 28  raw +0.667  less comparison +0.640  (+0.43 to +0.79)
+Gulf of Mexico 2004: steps 1 pairs 1 meetings 1 days 1 too few
+Gulf of Mexico 2005: steps 4 pairs 4 meetings 4 days 4 too few
+Gulf of Mexico 2011: steps 340 pairs 20 meetings 2 days 41  raw +0.870  less comparison +0.858  (+0.79 to +0.91)
+Gulf of Mexico 2013: steps 83 pairs 4 meetings 2 days 32  raw +0.969  less comparison +0.966  (+0.90 to +0.99)
+joint steps 3469 near 911
+outside the Gulf of Mexico (decides)       k=6 average +0.901 (+0.691 to +0.971) spread 0.554 new season -0.199 to +0.996  Q 40.1
+Gulf of Mexico                             k=4 average +0.855 (+0.433 to +0.970) spread 0.477 new season -0.783 to +0.999  Q 18.1
+all                                        k=10 average +0.884 (+0.763 to +0.945) spread 0.501 new season +0.170 to +0.989  Q 60.2
+verdict UNDECIDED 
+
+=== model error of the Azores positions: each axis at most 15 km (the plan does not say which)
+same place another day Azores               -0.012  pairs 10823  days 121
+same place another day Bahamas              +0.014  pairs 779  days 51
+same place another day Gulf of California   +0.053  pairs 4424  days 76
+same place another day Gulf of Mexico       +0.046  pairs 12557  days 359
+Azores 2023: steps 5 pairs 3 meetings 3 days 5  raw -0.340  less comparison -0.329  (-0.87 to +0.57)
+Azores 2024: steps 31 pairs 5 meetings 7 days 21  raw +0.541  less comparison +0.549  (+0.29 to +0.73)
+Bahamas 2009: steps 12 pairs 1 meetings 1 days 9  raw +0.975  less comparison +0.974  (+0.91 to +0.99)
+Bahamas 2011: steps 2 pairs 1 meetings 1 days 2 too few
+Bahamas 2012: steps 38 pairs 6 meetings 1 days 7  raw +0.973  less comparison +0.972  (+0.92 to +0.99)
+Bahamas 2013: steps 90 pairs 19 meetings 3 days 22  raw +0.930  less comparison +0.929  (+0.87 to +0.96)
+Gulf of California 2007: steps 88 pairs 24 meetings 2 days 17  raw +0.878  less comparison +0.865  (+0.70 to +0.94)
+Gulf of California 2008: steps 69 pairs 23 meetings 2 days 16  raw +0.847  less comparison +0.832  (+0.64 to +0.92)
+Gulf of Mexico 2002: steps 105 pairs 30 meetings 16 days 45  raw +0.833  less comparison +0.818  (+0.67 to +0.90)
+Gulf of Mexico 2003: steps 44 pairs 24 meetings 26 days 28  raw +0.667  less comparison +0.640  (+0.43 to +0.79)
+Gulf of Mexico 2004: steps 1 pairs 1 meetings 1 days 1 too few
+Gulf of Mexico 2005: steps 4 pairs 4 meetings 4 days 4 too few
+Gulf of Mexico 2011: steps 340 pairs 20 meetings 2 days 41  raw +0.870  less comparison +0.858  (+0.79 to +0.91)
+Gulf of Mexico 2013: steps 83 pairs 4 meetings 2 days 32  raw +0.969  less comparison +0.966  (+0.90 to +0.99)
+joint steps 3508 near 912
+outside the Gulf of Mexico (decides)       k=7 average +0.858 (+0.470 to +0.968) spread 0.793 new season -0.721 to +0.998  Q 50.8
+Gulf of Mexico                             k=4 average +0.855 (+0.433 to +0.970) spread 0.477 new season -0.783 to +0.999  Q 18.1
+all                                        k=11 average +0.860 (+0.680 to +0.942) spread 0.648 new season -0.241 to +0.993  Q 69.9
+verdict UNDECIDED 
+
+=== the 15 km limit moved, both axes together: days and raw agreement
+  8 km  2023: 4 days -0.44; 2024: 10 days +0.43      new seasons counted 6  average +0.90  new season -0.32 to +1.00  UNDECIDED
+  10 km  2023: 4 days -0.34; 2024: 12 days +0.60      new seasons counted 6  average +0.91  new season -0.02 to +1.00  UNDECIDED
+  12 km  2023: 4 days +0.07; 2024: 17 days +0.54      new seasons counted 6  average +0.90  new season -0.19 to +1.00  UNDECIDED
+  14 km  2023: 4 days +0.05; 2024: 19 days +0.53      new seasons counted 6  average +0.90  new season -0.21 to +1.00  UNDECIDED
+  15 km  2023: 4 days +0.16; 2024: 21 days +0.54      new seasons counted 6  average +0.90  new season -0.20 to +1.00  UNDECIDED
+  16 km  2023: 4 days +0.16; 2024: 21 days +0.56      new seasons counted 6  average +0.90  new season -0.17 to +1.00  UNDECIDED
+  18 km  2023: 4 days -0.11; 2024: 21 days +0.55      new seasons counted 6  average +0.90  new season -0.18 to +1.00  UNDECIDED
+  20 km  2023: 5 days -0.34; 2024: 21 days +0.54      new seasons counted 7  average +0.86  new season -0.72 to +1.00  UNDECIDED
+  25 km  2023: 4 days +0.16; 2024: 21 days +0.43      new seasons counted 6  average +0.90  new season -0.36 to +1.00  UNDECIDED
+  1e+09 km  2023: 8 days +0.30; 2024: 29 days +0.37      new seasons counted 7  average +0.86  new season -0.59 to +1.00  UNDECIDED
+=== Azores 2023, every near step, each axis at most 15 km
+  radial   2023-08-09 10:00 244381 244382  30 and 16 km a day  agreement -0.81
+  radial   2023-09-05 16:00 244381 244383  8 and 65 km a day  agreement +0.10
+  radial   2023-08-10 15:00 244382 244383  54 and 30 km a day  agreement +0.93
+  radial   2023-08-11 03:00 244382 244383  32 and 46 km a day  agreement -0.14
+  per axis 2023-08-09 10:00 244381 244382  30 and 16 km a day  agreement -0.81
+  per axis 2023-09-05 22:00 244381 244383  23 and 70 km a day  agreement -1.00
+  per axis 2023-09-09 10:00 244381 244383  32 and 80 km a day  agreement -0.99
+  per axis 2023-08-10 15:00 244382 244383  54 and 30 km a day  agreement +0.93
+  per axis 2023-08-11 03:00 244382 244383  32 and 46 km a day  agreement -0.14
+=== the other whale of each pair sets the clock (the plan does not say which is first)
+  Azores 2023 -0.18, Azores 2024 +0.55, Bahamas 2009 +0.96, Bahamas 2012 +0.97, Bahamas 2013 +0.93, Gulf of California 2007 +0.86, Gulf of California 2008 +0.85, Gulf of Mexico 2002 +0.83, Gulf of Mexico 2003 +0.66, Gulf of Mexico 2011 +0.86, Gulf of Mexico 2013 +0.97
+  outside                                  k=7 average +0.846 (+0.490 to +0.960) spread 0.717 new season -0.632 to +0.997  Q 47.6
+  verdict UNDECIDED

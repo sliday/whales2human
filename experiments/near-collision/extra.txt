@@ -1,0 +1,7 @@
+NOT FOUND {'step': 0.47, 'step without one': 1.0, 'skip': 0.9447, 'skip without one': 1.0, 'before': 0.7926, 'before without one': 1.0}
+step: score +0.01, far clocks 95th 0.69, 99th 0.92; p against clocks wrong by 10 to 110 s 0.674
+  sw03_253: +0.01, p alone 0.470
+skip: score -0.62, far clocks 95th 0.60, 99th 0.87; p against clocks wrong by 10 to 110 s 0.977
+  sw03_253: -0.62, p alone 0.945
+before: score -0.34, far clocks 95th 0.63, 99th 0.96; p against clocks wrong by 10 to 110 s 0.884
+  sw03_253: -0.34, p alone 0.793

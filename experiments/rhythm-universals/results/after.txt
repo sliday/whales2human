@@ -1,0 +1,45 @@
+trend kept                                                 closeness -4.09, turned -4.29, +6.7 sd, p 0.0025
+trend and bow kept                                         closeness -4.41, turned -4.47, +4.4 sd, p 0.0025
+trend kept, only clearly uneven calls (over 0.5)           closeness -5.95, turned -6.20, +4.3 sd, p 0.0025
+trend kept, one smooth heap in place of each sea           closeness -4.96, turned -5.07, +2.8 sd, p 0.0025
+trend kept, 5 clicks                                       closeness -3.13, turned -3.17, +1.3 sd, p 0.0848
+trend kept, 6 clicks                                       closeness -3.95, turned -4.23, +3.6 sd, p 0.0025
+trend kept, 7 clicks                                       closeness -4.25, turned -4.40, +2.9 sd, p 0.0100
+trend kept, 8 clicks                                       closeness -5.02, turned -5.37, +4.6 sd, p 0.0025
+trend kept, Caribbean and Mediterranean                    closeness -4.57, turned -4.74, +3.2 sd, p 0.0025
+trend kept, Caribbean and Pacific                          closeness -3.59, turned -3.73, +4.1 sd, p 0.0025
+trend kept, Mediterranean and Pacific                      closeness -4.11, turned -4.40, +4.5 sd, p 0.0025
+trend kept, Pacific is FP alone                            closeness -4.89, turned -5.16, +4.4 sd, p 0.0025
+trend kept, Pacific is PALI alone                          closeness -4.80, turned -4.77, -0.4 sd, p 0.6534
+trend kept, Pacific is PO alone                            closeness -3.76, turned -4.14, +6.5 sd, p 0.0025
+trend kept, Pacific is REG alone                           closeness -3.31, turned -3.42, +4.2 sd, p 0.0025
+trend kept, Pacific is RI alone                            closeness -4.53, turned -4.80, +4.1 sd, p 0.0025
+trend kept, Pacific is SH alone                            closeness -4.07, turned -4.34, +7.0 sd, p 0.0025
+trend kept, Pacific is SI alone                            closeness -4.03, turned -4.15, +2.5 sd, p 0.0075
+trend kept, Caribbean is EC1 alone                         closeness -4.59, turned -4.86, +7.0 sd, p 0.0025
+trend kept, Caribbean is EC2 alone                         closeness -3.60, turned -3.80, +5.1 sd, p 0.0025
+share of uneven calls (over 0.5) of one sea within 0.3 of the ten densest uneven rhythms of another
+   5 clicks, rhythms of Caribbean, calls of Mediterranean: 46%, turned 54% (95% up to 65%)
+   5 clicks, rhythms of Caribbean, calls of Pacific: 13%, turned 20% (95% up to 28%)
+   5 clicks, rhythms of Mediterranean, calls of Caribbean: 16%, turned 14% (95% up to 16%)
+   5 clicks, rhythms of Mediterranean, calls of Pacific: 35%, turned 27% (95% up to 33%)
+   5 clicks, rhythms of Pacific, calls of Caribbean: 9%, turned 12% (95% up to 16%)
+   5 clicks, rhythms of Pacific, calls of Mediterranean: 66%, turned 54% (95% up to 63%)
+   6 clicks, rhythms of Caribbean, calls of Mediterranean: 21%, turned 14% (95% up to 23%)
+   6 clicks, rhythms of Caribbean, calls of Pacific: 15%, turned 11% (95% up to 16%)
+   6 clicks, rhythms of Mediterranean, calls of Caribbean: 9%, turned 5% (95% up to 9%)
+   6 clicks, rhythms of Mediterranean, calls of Pacific: 32%, turned 19% (95% up to 32%)
+   6 clicks, rhythms of Pacific, calls of Caribbean: 4%, turned 7% (95% up to 28%)
+   6 clicks, rhythms of Pacific, calls of Mediterranean: 45%, turned 32% (95% up to 48%)
+   7 clicks, rhythms of Caribbean, calls of Mediterranean: 6%, turned 3% (95% up to 12%)
+   7 clicks, rhythms of Caribbean, calls of Pacific: 20%, turned 13% (95% up to 18%)
+   7 clicks, rhythms of Mediterranean, calls of Caribbean: 0%, turned 1% (95% up to 5%)
+   7 clicks, rhythms of Mediterranean, calls of Pacific: 12%, turned 5% (95% up to 10%)
+   7 clicks, rhythms of Pacific, calls of Caribbean: 25%, turned 19% (95% up to 26%)
+   7 clicks, rhythms of Pacific, calls of Mediterranean: 20%, turned 8% (95% up to 19%)
+   8 clicks, rhythms of Caribbean, calls of Mediterranean: 1%, turned 0% (95% up to 1%)
+   8 clicks, rhythms of Caribbean, calls of Pacific: 12%, turned 6% (95% up to 10%)
+   8 clicks, rhythms of Mediterranean, calls of Caribbean: 0%, turned 0% (95% up to 0%)
+   8 clicks, rhythms of Mediterranean, calls of Pacific: 4%, turned 3% (95% up to 4%)
+   8 clicks, rhythms of Pacific, calls of Caribbean: 26%, turned 9% (95% up to 22%)
+   8 clicks, rhythms of Pacific, calls of Mediterranean: 11%, turned 2% (95% up to 8%)

@@ -1,0 +1,18 @@
+6763 trains kept; 0 from marks at random times
+4161 neighbours; ratio 1.5, 1.7, 1.9, 2.1, 2.3 (+0.2): [122, 69, 32, 11, 9]
+5 trains left out as machines, on 1 dates
+1579 hours with a train, 155 visits
+main, 2 to 6 h: 114 visits, nearer in 101, gain 0.197, median 0.204, p 0.00005, r 0.62
+1 to 1 h: 113 visits, nearer in 108, gain 0.273, median 0.281, p 0.00005, r 0.79
+7 to 12 h: 86 visits, nearer in 74, gain 0.177, median 0.167, p 0.00005, r 0.56
+18 to 30 h: 68 visits, nearer in 51, gain 0.103, median 0.120, p 0.00030, r 0.31
+42 to 54 h: 50 visits, nearer in 32, gain 0.083, median 0.106, p 0.00545, r 0.28
+decay: 68 visits with both, larger at 2 to 6 h in 39, mean 0.102, p 0.00030
+others with like noise: 111 visits, nearer in 95, gain 0.158, median 0.162, p 0.00005, r 0.63
+without trains steadier than 1%: 114 visits, nearer in 102, gain 0.194, median 0.207, p 0.00005, r 0.61
+machines left in: 114 visits, nearer in 101, gain 0.197, median 0.204, p 0.00005, r 0.62
+clock steps added: 114 visits, nearer in 101, gain 0.196, median 0.204, p 0.00005, r 0.62
+factor two ignored: 114 visits, nearer in 88, gain 0.039, median 0.036, p 0.00005, r 0.62
+only 0.45 to 0.75 s: 65 visits, nearer in 51, gain 0.060, median 0.058, p 0.00005, r 0.51
+only 0.75 to 1.15 s: 55 visits, nearer in 39, gain 0.022, median 0.030, p 0.00300, r 0.21
+returns: 2326 triples, 73 visits, share from -0.5 to 1.5 by 0.25: [0.04 0.1  0.09 0.14 0.15 0.16 0.12 0.04]

@@ -1,15 +1,73 @@
 # Codas off Hawaii, 2017: data card
 
-@yesetsissenov with Claude Code (Claude Opus 5.6) · 22 December 2026 · for [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) · [Plan](hawaii-codas-plan.md) · [#1539](https://github.com/DenisSergeevitch/whales2human/pull/1539) · **Version 1.1**
+@yesetsissenov with Claude Code (Claude Opus 5.6) · 22 December 2026 · for [#1062](https://github.com/DenisSergeevitch/whales2human/issues/1062) · [Plan](hawaii-codas-plan.md) · [#1539](https://github.com/DenisSergeevitch/whales2human/pull/1539) · **Version 1.3** (text only: "Known bias" and "Where the table may be used" added in [#1764](https://github.com/DenisSergeevitch/whales2human/pull/1764); the tables are those of 1.1)
 
 **What it is.** Sperm whale codas found by a program in NOAA's towed-array recordings of 2017: 2,802 rows, 2,915 minutes, 14 July to 1 December. It is a data contribution and tests no claim about whales.
 
 **Good for:** *when* a coda was made and *from which direction* it came. Also for finding recordings worth listening to.
 
 **Not good for:**
-- **Coda types or rhythm.** Clicks are often missing or added.
+- **Coda types, rhythm or dialect.** Clicks are often missing or added, and whole kinds of coda are left out: see "Known bias".
 - **Silence.** A coda that is not listed may still be there. Many are missed.
+- **Other recordings without sperm whales.** The program calls dolphins codas: see "Where the table may be used".
 - **Many whales at once.** There a third of the best rows are wrong, and most codas are missed.
+
+## Known bias
+
+**The finder favours some dialects.** Do not compare repertoires with this table, and do not read the lack of long gaps or of three-click codas as a fact about whales. We hid 1,733 published Pacific codas ([S02](../SOURCES.md#s02-pacific-codas)) of 12 dB or more in the five development encounters. Found with every click:
+
+| Clan | Hidden | Found whole |
+| --- | ---: | ---: |
+| Regular | 254 | 57% |
+| Palindrome | 279 | 46% |
+| Plus-One | 222 | 39% |
+| Rapid Increasing | 253 | 38% |
+| Four-Plus | 227 | 21% |
+| Short | 252 | 20% |
+| Slow Increasing | 246 | 18% |
+
+In every clan the detector heard all clicks of 50 to 65% of these codas, so most of the difference comes from four fixed limits, not from the sound:
+
+| Limit | Hits most (share of the clan's published codas) |
+| --- | --- |
+| no gap over 0.45 s | Four-Plus 57%, Plus-One 20% |
+| four clicks or more | Short 50%, Slow Increasing 37%, Rapid Increasing 14%, Four-Plus 12% |
+| middle gap of 0.33 s at most | Slow Increasing 22% |
+| middle gap of 0.06 s at least | Rapid Increasing 20%, Palindrome 7% |
+
+A long last gap can also leave a row with its last clicks cut off. Not measured on the 45 other detections. The hidden codas are made of loud clicks from codas that the finder had found, so these shares are flattered. [Method, and the plan for a second finder](hawaii-codas-second-plan.md).
+
+## Where the table may be used
+
+*Added 22 December 2026.* The rule is: take rows with `likely` of 0.5 or more and without `endfire`. **Use it only where NOAA marked a sperm whale.** Elsewhere in the survey, both judges called 3 of 80 judged rows codas. The sample included at most ten rows per place. See the [sampling audit](hawaii-false-alarm-design-audit.md).
+
+**Far from sperm whales it fails.** We ran the unchanged program on 10,570 other minutes of this survey, each 6 hours or more from any sperm whale detection of the same ship. It listed 6,750 rows. The rule takes 616 of them, from 16 places (minutes of one ship less than 6 hours apart). Two agents judged a sample by the same [written rule](hawaii-codas-judge-rule.md):
+
+| Shown | Both say coda |
+| --- | --- |
+| **rows the rule takes, at most ten of one place** | **3 of 80, 4% (1–10)** |
+| likely rows with `endfire` | 0 of 20 (0–16) |
+| hidden codas over 12 dB | 16 of 16 |
+| empty places | 0 of 20 |
+
+- The [plan](hawaii-codas-false-alarms-plan.md) set the question, the sample and the bar (80%, lower limit above 65%). We wrote and hashed it before opening any of this sound, but only on our side: it became public after the results, so nobody else can check that order. The rule fails the bar.
+- Seen only afterwards: 594 of the 616 rows fall inside NOAA's detections of other species, 492 of them with false killer whales, 370 with no other species but those. `likely` was fitted only where sperm whales were present and does not know dolphins.
+- The two judges are agents of one model. Both noticed that the hidden codas repeat a few rhythms and one click, so that control is easy and not fully blind. One of them changed two verdicts after later pictures. In 15 of the 80 at least one judge saw a coda.
+- The order of the hydrophones was taken from other detections and not checked there. So this does not show that no sperm whale was near.
+- **To check it, no audio:** the [140 judged pictures with both verdicts](hawaii-codas-false-alarms-judged.csv), the [10,570 minutes with their row counts](hawaii-codas-false-alarms-minutes.csv), and [the script](hawaii_codas_false_alarms.py), which also prints the counts by place. These rows are evidence of false alarms and not codas. Do not add them to the table. The other 536 candidate rows were unjudged and are unpublished.
+
+**Other species during a sperm whale detection: no loss shown.** In the five development encounters the rule takes 663 rows. 171 of them (26%) start while NOAA had also marked another species: rough-toothed dolphin 107, pygmy killer whale 37, Blainville's beaked whale 17, unidentified dolphin 16 (some rows fall in two). 121 of the 150 that also lie inside a sperm whale detection are from one day, 19 July. Two new judges saw 20 of these 150 and 20 rows with a sperm whale alone, the same number from each encounter:
+
+| Rows | Both say coda | Judged earlier, for #1539 |
+| --- | --- | --- |
+| another species marked too | 16 of 20, 80% (58–92) | 19 of 24, 79% (60–91) |
+| sperm whale only | 16 of 20, 80% (58–92) | 85 of 106, 80% (72–87) |
+
+- The [plan](hawaii-codas-other-species-plan.md) was hashed before the draw on our side only. It was first committed together with its results, so the public history does not show that order. By it the table gets no new flag and loses no row.
+- **This is not proof that dolphins do no harm.** The difference could still be 25 points either way. The last column is a second look and not a blind test, and on 19 July alone it has 17 of 20 against 28 of 29.
+- The judges accepted 5 of 5 hidden codas and none of 5 empty places, and agreed on 47 of 50 pictures (kappa 0.83).
+
+**What to do.** Keep the rows inside sperm whale detections, whatever else was marked. If your question is about dolphins, or a few false rows would decide it, repeat it without the rows during another species: [the script](hawaii_codas_other_species.py) finds them from [NOAA's times](hawaii-codas-noaa-times.csv). If you run the program on other recordings, first make sure that a sperm whale was heard there. In the pauses between the detections of 19 July the rows seem good: 13 of 13 judged for #1539 were real. Not counted for the 45 other detections.
 
 **Which rows to take.** `likely` of 0.5 or more. **In the 45 detections with a number in their name (`2017-09-04-98`) also leave out rows with the flag `endfire`.** That second rule was found after judging and has not been tested on new rows. Together they leave 820 rows: 715 of the five development rows of the encounter table, 34 of eight detections that continue those encounters, and 71 of new encounters.
 

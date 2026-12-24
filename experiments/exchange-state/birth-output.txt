@@ -1,0 +1,23 @@
+2462 codas 1+1+3; two humps against one 169.2 centres [0.33 0.86] weights [0. 1.]
+PART 1: NO
+by recording: codas, median duration, share under 1.05 s
+  277: starts -3070 s  293 0.86  75%
+  278: starts -1758 s  311 1.02  57%
+  279: starts  -320 s  189 0.82  96%
+  280: starts  +485 s   21 0.98  86%
+  281: starts  +818 s   67 0.91  97%
+  282: starts +1185 s  127 0.96  97%
+  283: starts +1618 s   51 0.88  96%
+  285: starts +2332 s  181 0.86  88%
+  286: starts    ?      60 0.92  93%
+  287: starts    ?     207 0.91  90%
+  288: starts    ?      60 0.82  93%
+  289: starts    ?      69 0.73  90%
+  290: starts    ?      62 0.77  82%
+  291: starts    ?      28 0.87  96%
+  292: starts +9800 s  382 0.78  93%
+  293: starts    ?     318 0.78  97%
+  294: starts    ?      36 0.70 100%
+PART 2: fast share after 13:30 minus before {0.05: 0.0, 0.5: 0.02, 0.95: 0.1} p {0.05: 0.002, 0.5: 0.331, 0.95: 0.462} codas after / before [ 78. 443.]
+{'UNDECIDED': '92%', 'AS PREDICTED': '8%'}
+READING: UNDECIDED

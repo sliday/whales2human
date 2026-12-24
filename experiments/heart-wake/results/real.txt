@@ -1,0 +1,4 @@
+rests on accepted tags 22, with room for false wakings 19; change at false wakings -0.8%, spread 4.5%
+before waking +0.8%, above false wakings +1.6% (-0.5 to +3.7), up in 13 of 19 rests, one-sided p 0.0754
+   by whale: SOPH +6.3% (1), FORK -0.6% (5), NALGENE +1.8% (3), PINCHY +1.9% (4), LAIUS +2.4% (6)
+   by rest: 114a +6, 078a -7, 078a +10, 078a +1, 078b +5, 078b +2, 078b -1, 085a -2, 085a -4, 090a +2, 090a +2, 090a +6, 090a -1, 100a +4, 100a +0, 100a +0, 100a +8, 100a +8, 100a -7

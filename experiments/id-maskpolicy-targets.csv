@@ -1,0 +1,809 @@
+panel,direction,file,day,block,removed,before,remaining,sample,was_hit,post_timing,post_keep,minimum_keep,prototype_timing,prototype_keep,reason
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,4,2,1,194449,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,4,2,1,205048,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,4,2,1,205467,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,4,2,1,215791,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,4,2,1,225345,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,4,2,1,245592,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,4,2,1,246723,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,4,2,1,255543,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,6,2,1,194022,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,6,2,1,202414,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,6,2,1,224750,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,0,6,2,1,252787,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,1,3,2,1,518685,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,1,3,2,1,530374,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,1,3,2,1,539441,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,1,3,2,1,558475,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,1,3,2,1,568363,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,1,4,2,1,515459,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,1,4,2,1,548692,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,1,4,2,1,556274,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,3,2,1,833073,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,3,2,1,841376,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,3,2,1,851165,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,3,2,1,863857,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,3,2,1,877175,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,3,2,1,887070,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,6,2,1,834877,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,6,2,1,845450,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,6,2,1,858673,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,6,2,1,868666,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,6,2,1,877622,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T100618Z.flac,20191030,2,6,2,1,892649,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,1,2,1,5811315,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,1,2,1,5829983,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,1,2,1,5838601,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,1,2,1,5846678,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,1,2,1,5854600,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,1,2,1,5862310,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,1,2,1,5870358,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,3,2,1,5814068,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,3,2,1,5825755,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,3,2,1,5834822,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,3,2,1,5853854,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,1,3,2,1,5863740,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,1,2,1,6131860,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,1,2,1,6142444,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,1,2,1,6155660,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,1,2,1,6165655,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,1,2,1,6174613,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,1,2,1,6189652,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6131640,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6138712,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6140259,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6145266,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6150264,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6151907,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6153338,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6158571,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6160180,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6165427,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6170173,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6171888,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6175177,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6178419,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6180439,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6185068,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6185359,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6190427,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,2,5,2,1,6191684,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6459191,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6468770,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6469011,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6481225,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6488632,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6488973,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6494368,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6498101,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6501866,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6507599,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,3,5,2,1,6510064,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,5,1,2,1,7092899,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,5,1,2,1,7100996,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,5,1,2,1,7109127,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,5,1,2,1,7119256,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,5,1,2,1,7127305,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,5,1,2,1,7135282,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,5,1,2,1,7143193,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,1,2,1,7409721,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,1,2,1,7418047,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,1,2,1,7425768,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,1,2,1,7433419,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,1,2,1,7440868,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,1,2,1,7448584,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,1,2,1,7456299,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,1,2,1,7463712,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,6,2,1,7420600,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,6,2,1,7427867,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,6,2,1,7434677,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,6,2,1,7449712,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,6,2,1,7461191,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,6,6,2,1,7469362,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,1,2,1,7736341,0,1,1,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,1,2,1,7744483,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,1,2,1,7761320,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,1,2,1,7770946,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,6,2,1,7731028,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,6,2,1,7737893,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,6,2,1,7749352,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,6,2,1,7758951,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,6,2,1,7766837,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,6,2,1,7774194,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,7,6,2,1,7783199,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,1,2,1,8054112,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,1,2,1,8061524,0,1,1,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,1,2,1,8071471,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,1,2,1,8080650,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,1,2,1,8089603,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,1,2,1,8098011,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,1,2,1,8105888,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,6,2,1,8072538,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,6,2,1,8084453,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,6,2,1,8100038,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T095956Z.flac,20191030,8,6,2,1,8107351,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1475339,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1487075,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1487275,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1501976,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1506112,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1510986,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1515516,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1519838,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,4,0,2,1,1529188,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2754930,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2758220,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2777720,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2782125,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2786491,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2791302,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2798947,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2802104,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2809680,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2814309,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,0,2,1,2815772,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,2,2,1,2755458,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,2,2,1,2767178,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,2,2,1,2779832,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191030T104618Z.flac,20191030,8,2,2,1,2800995,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T103956Z.flac,20191030,4,4,2,1,6775356,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T103956Z.flac,20191030,4,4,2,1,6781804,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T103956Z.flac,20191030,4,4,2,1,6787092,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T103956Z.flac,20191030,4,4,2,1,6790650,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T103956Z.flac,20191030,4,4,2,1,6796819,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T103956Z.flac,20191030,4,4,2,1,6801925,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191030T103956Z.flac,20191030,4,4,2,1,6815533,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,0,2,1,195886,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,0,2,1,206920,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,0,2,1,216085,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,0,2,1,224287,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,0,2,1,235957,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,0,2,1,255522,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,2,2,1,192951,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,2,2,1,205073,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,2,2,1,227527,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,2,2,1,237599,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,0,2,2,1,247504,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,0,2,1,545485,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,0,2,1,558775,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,0,2,1,568821,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,513282,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,523690,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,525689,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,534058,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,538151,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,542570,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,550115,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,550873,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,557408,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,572879,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,1,2,2,1,575645,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,0,2,1,842854,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,0,2,1,853044,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,0,2,1,863089,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,0,2,1,872756,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,0,2,1,882750,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,0,2,1,892304,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,837808,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,838040,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,847195,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,849143,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,855559,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,860236,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,863841,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,871395,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,872308,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,881560,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,882526,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,891802,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,2,2,2,1,893542,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1793530,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1803925,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1811032,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1817506,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1824297,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1830957,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1837491,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1846053,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,0,2,1,1852762,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1795437,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1797218,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1805962,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1808475,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1816387,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1819333,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1829735,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1836164,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1840059,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1845691,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1850707,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,5,2,2,1,1854907,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,0,3,2,2436397,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,0,3,2,2444271,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,0,3,2,2455748,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,0,3,2,2463538,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,0,3,2,2470348,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,0,3,2,2477542,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,0,3,2,2484606,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,0,3,2,2491350,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2432619,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2434692,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2442946,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2444884,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2454497,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2455276,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2466316,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2466562,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2475995,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2477743,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,2,3,2,2488913,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,5,3,2,2441503,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,5,3,2,2452226,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,5,3,2,2462317,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,5,3,2,2472756,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,5,3,2,2483863,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191031T094618Z.flac,20191031,7,5,3,2,2494128,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,3,2,1,5467362,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,3,2,1,5478247,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,3,2,1,5489819,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,3,2,1,5499892,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,3,2,1,5509769,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,3,2,1,5519886,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,4,2,1,5461748,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,4,2,1,5472746,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,4,2,1,5481925,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,4,2,1,5490125,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,0,4,2,1,5501794,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5785930,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5788017,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5796302,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5800477,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5804818,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5812362,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5813241,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5819649,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5835109,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,3,2,1,5837972,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,4,2,1,5811286,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,4,2,1,5824575,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,1,4,2,1,5834620,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,0,2,1,7057492,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,0,2,1,7065664,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,0,2,1,7089191,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,0,2,1,7102207,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,0,2,1,7113968,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7059110,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7069502,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7076608,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7083080,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7089869,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7096528,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7103061,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7111621,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,5,4,2,1,7118329,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,4,2,1,7701836,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,4,2,1,7709709,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,4,2,1,7721172,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,4,2,1,7728972,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,4,2,1,7735799,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,4,2,1,7742953,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,4,2,1,7756795,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,5,2,1,7707546,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,5,2,1,7718270,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,5,2,1,7728361,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,5,2,1,7738800,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,7,5,2,1,7749907,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8022786,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8029926,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8036614,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8043090,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8049519,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8056075,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8062784,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8069577,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,4,2,1,8076320,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,5,2,1,8017349,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,5,2,1,8026654,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,5,2,1,8036043,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,5,2,1,8045666,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,5,2,1,8055313,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,5,2,1,8064875,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T093958Z.flac,20191031,8,5,2,1,8073815,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,1,2,1,1158004,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,1,2,1,1159446,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,1,2,1,1166335,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,1,2,1,1174477,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,1,2,1,1175776,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,1,2,1,1183195,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,1,2,1,1201944,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,3,2,1,1162737,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,3,2,1,1172421,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,3,2,1,1181057,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,3,2,1,1189530,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,3,2,1,1200923,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191031T100618Z.flac,20191031,3,3,2,1,1209193,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T095958Z.flac,20191031,7,7,2,1,7697388,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T095958Z.flac,20191031,7,7,2,1,7712335,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T095958Z.flac,20191031,7,7,2,1,7712543,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T095958Z.flac,20191031,7,7,2,1,7712741,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T095958Z.flac,20191031,7,7,2,1,7727099,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T095958Z.flac,20191031,7,7,2,1,7741811,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T095958Z.flac,20191031,7,7,2,1,7756568,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191031T095958Z.flac,20191031,7,7,2,1,7756782,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,196905,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,202095,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,212139,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,216808,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,221109,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,236790,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,240448,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,247765,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,251299,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,1,2,1,254702,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,3,2,1,199375,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,3,2,1,210593,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,3,2,1,222069,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,0,3,2,1,233850,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,1,3,2,515336,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,1,3,2,528372,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,1,3,2,538559,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,1,3,2,552594,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,1,3,2,561498,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,1,3,2,570097,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,3,3,2,534661,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,3,3,2,547870,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,3,3,2,561920,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,3,3,2,572282,0,0,0,0,0,0,ambiguous delay
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,514989,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,519013,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,522889,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,527641,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,530690,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,536797,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,538118,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,545263,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,552116,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,552789,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,559580,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,559938,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,566928,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,567283,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,1,5,3,2,574688,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,1,2,1,839746,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,1,2,1,847762,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,1,2,1,855667,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,1,2,1,863639,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,1,2,1,872964,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,1,2,1,881120,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,1,2,1,889170,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,3,2,1,833028,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,3,2,1,841870,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,3,2,1,849767,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,3,2,1,858154,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,3,2,1,868459,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,3,2,1,880005,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,2,3,2,1,889701,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,1,2,1,1155534,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,1,2,1,1170868,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,1,2,1,1177230,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,1,2,1,1184265,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,1,2,1,1191566,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,1,2,1,1198857,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,1,2,1,1206197,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,1,2,1,1215904,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,3,2,1,1156844,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,3,2,1,1182035,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,3,2,1,1194756,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,3,3,2,1,1207922,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,1,3,2,1481686,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,1,3,2,1489850,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,1,3,2,1498067,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,1,3,2,1506222,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,1,3,2,1514116,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,1,3,2,1524005,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,1,3,2,1532289,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,3,3,2,1487201,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,3,3,2,1498407,1,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,3,3,2,1510285,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,3,3,2,1524243,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,5,3,2,1473300,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,5,3,2,1486122,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,5,3,2,1499142,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,5,3,2,1512064,0,0,0,0,0,0,no coincidence
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,4,5,3,2,1524961,0,1,0,0,1,0,below batch cutoff
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,1,2,1,1795643,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,1,2,1,1805074,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,1,2,1,1813370,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,1,2,1,1822037,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,1,2,1,1830908,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,1,2,1,1840030,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,1,2,1,1849343,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,5,2,1,1799191,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,5,2,1,1808794,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,5,2,1,1820868,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,5,2,1,1831565,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,5,2,1,1842712,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,5,5,2,1,1855383,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,1,2,1,2117457,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,1,2,1,2125423,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,1,2,1,2135674,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,1,2,1,2144310,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,1,2,1,2152524,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,1,2,1,2160328,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,1,2,1,2168586,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,5,2,1,2131926,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,6,5,2,1,2147333,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,1,2,1,2752503,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,1,2,1,2753534,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,1,2,1,2754019,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,1,2,1,2757821,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,1,2,1,2758443,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,1,2,1,2762214,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2753294,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2757137,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2760966,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2764750,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2767269,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2772476,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2775383,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2776319,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2783827,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2784038,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2791744,0,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2792575,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2795666,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2799600,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2801250,0,1,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2803515,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2807490,1,0,0,0,0,0,insufficient early tracks
+transfer,forward,AMAR384.20191105T174618Z.flac,20191105,8,5,2,1,2811619,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,1,2,1,5466139,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,1,2,1,5477614,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,1,2,1,5489354,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5463593,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5468190,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5472859,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5477162,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5481293,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5485280,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5507351,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5510756,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,0,2,2,1,5517662,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5781327,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5790483,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5791916,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5798952,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5805913,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5806478,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5813376,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5813628,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5820723,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5820974,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5827892,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5828379,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5834446,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,0,3,2,5835743,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,1,3,2,5803447,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,1,3,2,5837375,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,2,3,2,5784434,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,2,3,2,5794622,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,2,3,2,5808667,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,2,3,2,5817572,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,2,3,2,5826170,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,1,2,3,2,5834649,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,0,3,2,6107721,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,0,3,2,6144931,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,1,3,2,6105304,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,1,3,2,6113690,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,1,3,2,6123994,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,1,3,2,6135541,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,2,3,2,6103829,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,2,3,2,6111734,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,2,3,2,6119705,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,2,3,2,6129031,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,2,3,2,6137187,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,2,2,3,2,6153262,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,0,3,2,6423222,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,0,3,2,6435141,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,0,3,2,6459368,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,0,3,2,6470629,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,0,3,2,6471838,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,1,3,2,6424892,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,1,3,2,6437570,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,1,3,2,6450289,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,1,3,2,6463455,0,1,0,0,1,0,below batch cutoff
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,1,3,2,6477826,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,2,3,2,6419948,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,2,3,2,6426931,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,2,3,2,6433293,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,2,3,2,6440327,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,2,3,2,6447628,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,2,3,2,6454919,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,2,3,2,6462259,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,3,2,3,2,6479196,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,0,3,2,6739828,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,0,3,2,6752847,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,0,3,2,6778664,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,0,3,2,6791451,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,1,3,2,6742736,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,1,3,2,6753942,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,1,3,2,6779778,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,1,3,2,6793527,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,2,3,2,6737740,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,2,3,2,6745904,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,2,3,2,6754140,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,2,3,2,6762275,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,2,3,2,6770169,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,2,3,2,6780078,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,2,3,2,6788341,1,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,4,2,3,2,6796263,0,0,0,0,0,0,no coincidence
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,0,2,1,7062485,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,0,2,1,7074290,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,0,2,1,7074559,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,0,2,1,7085254,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,0,2,1,7096401,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,0,2,1,7109073,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,0,2,1,7117319,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,2,2,1,7061115,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,2,2,1,7069411,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,2,2,1,7078077,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,2,2,1,7086948,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,2,2,1,7096070,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,5,2,2,1,7114014,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,0,2,1,7385595,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,0,2,1,7401001,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,0,2,1,7413645,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,0,2,1,7421702,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,0,2,1,7434767,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,2,2,1,7381454,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,2,2,1,7391705,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,2,2,1,7400340,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,2,2,1,7408553,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,6,2,2,1,7424615,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8018417,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8021037,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8022319,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8026142,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8029149,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8029988,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8033880,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8037593,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8041604,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8046341,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8049335,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8053268,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8055016,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8057185,0,1,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8061159,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8065083,0,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8065386,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8073493,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8076258,1,0,0,0,0,0,insufficient early tracks
+transfer,reverse,AMAR705.20191105T173958Z.flac,20191105,8,0,2,1,8077776,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,0,2,1,839224,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,0,2,1,852906,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,0,2,1,863806,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,0,2,1,874218,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,0,2,1,885965,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,0,2,1,892983,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,2,2,1,836133,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,2,2,1,844271,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,2,2,1,852702,0,1,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,2,2,1,862890,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,2,2,1,871556,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T194618Z.flac,20191101,2,2,2,1,881881,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6768982,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6775064,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6781713,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6782432,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6789371,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6794246,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6796191,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6804454,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6810741,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6812135,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6819482,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,1,2,1,6826723,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,3,2,1,6776232,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,3,2,1,6784338,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,3,2,1,6791876,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,3,2,1,6799154,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,3,2,1,6806516,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,3,2,1,6814659,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,3,2,1,6823379,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,4,3,2,1,6831812,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7092137,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7099789,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7107427,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7119108,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7122021,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7130039,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7133223,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7137184,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7140435,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7144980,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T193956Z.flac,20191101,5,1,2,1,7147525,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,1,2,1,5496617,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,1,2,1,5505455,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,1,2,1,5518938,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,1,2,1,5526233,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,1,2,1,5534979,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,1,2,1,5545312,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,4,2,1,5527031,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,4,2,1,5537097,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,0,4,2,1,5547073,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,1,2,1,6455487,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,1,2,1,6462873,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,1,2,1,6470289,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,1,2,1,6478164,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,1,2,1,6491876,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,1,2,1,6498444,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,1,2,1,6505572,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,4,2,1,6450040,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,4,2,1,6458379,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,4,2,1,6466759,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,4,2,1,6475300,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,4,2,1,6484294,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,4,2,1,6493072,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T203956Z.flac,20191101,3,4,2,1,6502088,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,2,2,1,515967,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,2,2,1,526517,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,2,2,1,537882,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,2,2,1,550198,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,2,2,1,571958,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,3,2,1,518234,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,3,2,1,525866,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,3,2,1,536132,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,3,2,1,544525,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,3,2,1,552032,0,1,1,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,3,2,1,559565,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,1,3,2,1,567328,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,836253,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,845009,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,852257,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,853865,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,860774,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,864203,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,873680,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,882878,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,2,2,1,894352,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,3,2,1,837497,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,3,2,1,846190,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,3,2,1,854917,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,3,2,1,868359,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,3,2,1,881179,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T210618Z.flac,20191101,2,3,2,1,891721,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,1,2,1,5495428,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,1,2,1,5505593,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,1,2,1,5515307,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,1,2,1,5524562,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,1,2,1,5533107,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,1,2,1,5541660,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5493234,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5499449,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5506780,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5514509,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5522837,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5523063,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5531105,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5538794,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5539420,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,0,2,2,1,5546784,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,0,2,1,5813371,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,0,2,1,5821004,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,0,2,1,5831269,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,0,2,1,5847171,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,0,2,1,5854704,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,0,2,1,5862467,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,2,2,1,5811437,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,2,2,1,5821978,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,2,2,1,5833336,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,2,2,1,5845658,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,1,2,2,1,5859375,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,0,2,1,6132649,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,0,2,1,6141340,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,0,2,1,6150068,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,0,2,1,6176331,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,0,2,1,6186873,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6130961,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6131690,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6139595,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6140445,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6147727,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6149301,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6159640,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6164958,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6169117,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6173770,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6178314,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6185485,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,2,2,2,1,6189788,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,7,2,2,1,7731336,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,7,2,2,1,7739675,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,7,2,2,1,7749093,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,7,2,2,1,7757828,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,7,2,2,1,7765860,0,1,1,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,7,2,2,1,7773922,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,7,2,2,1,7781871,0,1,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T205956Z.flac,20191101,7,2,2,1,7789467,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,1,3,2,238690,0,1,0,0,1,0,below batch cutoff
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,1,3,2,246450,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,1,3,2,254226,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,4,3,2,192826,0,1,0,0,1,0,below batch cutoff
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,4,3,2,201155,1,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,4,3,2,211655,0,1,0,0,1,0,below batch cutoff
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,4,3,2,220498,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,4,3,2,229150,1,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,4,3,2,237732,1,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,4,3,2,246246,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,197577,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,199618,1,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,207230,1,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,207902,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,214915,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,216477,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,223543,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,225043,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,231766,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,234153,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,239861,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,242248,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,247820,1,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,250332,0,0,0,0,0,0,no coincidence
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,0,5,3,2,255766,0,1,0,0,1,0,below batch cutoff
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,512736,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,517340,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,520557,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,525265,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,528049,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,533124,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,535625,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,543449,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,549469,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,551621,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,560787,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,567506,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,569304,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191101T220618Z.flac,20191101,1,5,2,1,575992,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,1,2,1,5462991,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,1,2,1,5474382,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,1,2,1,5493833,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,1,2,1,5517016,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,2,2,1,5461297,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,2,2,1,5471797,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,2,2,1,5480640,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,2,2,1,5489291,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,2,2,1,5497873,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,2,2,1,5506381,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,0,2,2,1,5516003,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5776561,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5779698,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5784486,0,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5787192,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5794765,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5802590,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5810762,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5819928,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5828445,1,0,0,0,0,0,insufficient early tracks
+interior,reverse,AMAR705.20191101T215958Z.flac,20191101,1,3,2,1,5836435,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191104T074618Z.flac,20191104,0,2,2,1,216930,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191104T074618Z.flac,20191104,0,2,2,1,223766,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191104T074618Z.flac,20191104,0,2,2,1,231453,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191104T074618Z.flac,20191104,0,2,2,1,238681,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191104T074618Z.flac,20191104,0,2,2,1,246449,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191104T074618Z.flac,20191104,0,2,2,1,253979,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,7,0,2,1,2442447,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,7,0,2,1,2452420,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,7,0,2,1,2464354,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,7,0,2,1,2475651,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,7,0,2,1,2484195,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,7,2,2,1,2472083,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,7,2,2,1,2480642,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,7,2,2,1,2489490,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,8,2,2,1,2758020,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,8,2,2,1,2766503,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,8,2,2,1,2774464,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,8,2,2,1,2782181,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,8,2,2,1,2790912,1,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,8,2,2,1,2805914,0,0,0,0,0,0,insufficient early tracks
+interior,forward,AMAR384.20191111T150618Z.flac,20191111,8,2,2,1,2813821,1,0,0,0,0,0,insufficient early tracks

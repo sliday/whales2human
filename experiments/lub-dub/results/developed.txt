@@ -1,0 +1,6 @@
+sw15_078a   4039: beats 165, period  5.4 s, push 2.23 s | second part over trough x1.24 | after over before x4.23 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 3.79 1.95 0.92 1.20 1.21 0.96 0.45
+     likeness along the body to the other two rests, as it is and turned over: 0.98 0.59
+sw15_078a   5667: beats 161, period  5.4 s, push 2.23 s | second part over trough x1.31 | after over before x4.87 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 3.86 1.69 0.98 1.37 1.41 0.88 0.32
+     likeness along the body to the other two rests, as it is and turned over: 0.99 0.60
+sw15_078a   7292: beats 144, period  5.4 s, push 2.23 s | second part over trough x1.68 | after over before x5.22 | median power at 0, .4, .8, 1.2, 1.4, 1.6, 2 s: 3.67 1.30 0.83 1.49 1.70 0.96 0.28
+     likeness along the body to the other two rests, as it is and turned over: 0.98 0.60

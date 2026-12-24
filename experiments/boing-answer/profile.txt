@@ -1,0 +1,6 @@
+seconds after arrival: ratio of observed to due, slow listener and slow neighbour
+  10-20 km  0:0.84 5:0.67 10:0.59 15:0.50 20:0.50 25:0.50 30:0.56 35:0.59 40:0.73 45:0.77 50:0.82 55:0.88 60:0.82 65:0.87 70:0.87 75:0.85 80:0.87 85:0.84
+  20-30 km  0:0.88 5:0.75 10:0.64 15:0.54 20:0.58 25:0.58 30:0.67 35:0.75 40:0.84 45:0.91 50:1.00 55:1.00 60:1.04 65:1.05 70:0.98 75:1.00 80:1.00 85:0.99
+  30-45 km  0:0.98 5:0.92 10:0.79 15:0.70 20:0.73 25:0.76 30:0.85 35:0.96 40:0.99 45:1.06 50:1.09 55:1.10 60:1.07 65:1.04 70:1.05 75:1.04 80:1.02 85:1.03
+both tracks centred inside the field of recorders, 10-45 km, 10-30 s: 1263 / 2104 = 0.60 (0.55 to 0.65), 157 days
+listeners with 5 or more calls due: 908, fewer than due in 783; half of all missing calls come from 171 listeners

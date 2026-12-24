@@ -1,0 +1,6 @@
+11 tags on 10 dates, 2248 trains at the bottom; gap 0.59 s, pitch from -33 to 26 degrees in 80% of them
+THE VOTE: from level to straight up the gap changes by +6.6% (95% over dates -0.4 to +13.5), below zero on 4 of 11 tags and 3 of 10 dates; one-sided p 0.9975 with gaps moved round, 0.9473 by sign flips over dates
+   16_126a +0 (270), 16_131a +14 (127), 16_135a +19 (159), 16_136a +23 (70), 17_180a -5 (114), 17_182a +19 (95), 17_184a -3 (152), 17_186a -14 (438), 17_186b -12 (284), 17_188a +10 (226), 17_191a +4 (313)
+   nose down 20 degrees or more: gap -1.9% against the mean of the dive (11 tags)
+   within 20 degrees of level: gap +1.5% against the mean of the dive (11 tags)
+   nose up 20 degrees or more: gap +5.2% against the mean of the dive (10 tags)

@@ -1,0 +1,9 @@
+200 made-up seas each, 99 moved copies, seeds not used in the review; a whale answers a companion's departure if it has rested 3 minutes, and never a return
+answers   0%, all cases together: gain  +0.0% (middle 90% -0.6 to +0.6), help seen   0%; HELPS 0%, HELPS, BUT LITTLE 0%, TOO SMALL TO MATTER 100%, UNDECIDED 0%
+answers   0%, departures alone  : gain  -0.0% (middle 90% -1.0 to +0.9), help seen   0%; HELPS 0%, HELPS, BUT LITTLE 0%, TOO SMALL TO MATTER 100%, UNDECIDED 0%
+answers  25%, all cases together: gain  +0.7% (middle 90% -0.2 to +1.9), help seen   9%; HELPS 0%, HELPS, BUT LITTLE 8%, TOO SMALL TO MATTER 91%, UNDECIDED 1%
+answers  25%, departures alone  : gain  +2.4% (middle 90% -0.2 to +6.7), help seen  12%; HELPS 8%, HELPS, BUT LITTLE 0%, TOO SMALL TO MATTER 46%, UNDECIDED 47%
+answers  50%, all cases together: gain  +1.2% (middle 90% +0.2 to +2.3), help seen  38%; HELPS 0%, HELPS, BUT LITTLE 36%, TOO SMALL TO MATTER 62%, UNDECIDED 2%
+answers  50%, departures alone  : gain  +6.3% (middle 90% +1.3 to +13.0), help seen  48%; HELPS 43%, HELPS, BUT LITTLE 0%, TOO SMALL TO MATTER 4%, UNDECIDED 52%
+answers 100%, all cases together: gain  +1.6% (middle 90% +0.4 to +2.9), help seen  70%; HELPS 0%, HELPS, BUT LITTLE 49%, TOO SMALL TO MATTER 30%, UNDECIDED 21%
+answers 100%, departures alone  : gain +22.1% (middle 90% +6.6 to +44.1), help seen  84%; HELPS 84%, HELPS, BUT LITTLE 0%, TOO SMALL TO MATTER 0%, UNDECIDED 16%

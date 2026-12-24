@@ -1,0 +1,4 @@
+  0% of the stops are followed by a start: +0.0 in 100, found in 2% of trials
+  1% of the stops are followed by a start: +0.8 in 100, found in 78% of trials
+  2% of the stops are followed by a start: +1.6 in 100, found in 100% of trials
+  3% of the stops are followed by a start: +2.4 in 100, found in 100% of trials

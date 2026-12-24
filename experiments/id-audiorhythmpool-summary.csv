@@ -1,0 +1,10 @@
+panel,day,clips,raw_full,spacing_full,raw_guard_full,spacing_guard_full,retained_full,top15,guard15,guard_full,lost_raw,lost_suppression,lost_cap,lost_guard,recoverable,impossible
+original,all,43,43,43,43,43,16,16,16,16,0,27,0,0,0,27
+original,2005-02-01,9,9,9,9,9,3,3,3,3,0,6,0,0,0,6
+original,2005-02-02,9,9,9,9,9,5,5,5,5,0,4,0,0,0,4
+original,2005-02-03,19,19,19,19,19,2,2,2,2,0,17,0,0,0,17
+original,2005-02-07,5,5,5,5,5,5,5,5,5,0,0,0,0,0,0
+original,2005-02-18,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0
+transfer,all,15,15,15,8,8,9,8,5,5,0,6,1,3,0,10
+transfer,2005-01-26,7,7,7,5,5,7,7,5,5,0,0,0,2,0,2
+transfer,2005-02-17,8,8,8,3,3,2,1,0,0,0,6,1,1,0,8

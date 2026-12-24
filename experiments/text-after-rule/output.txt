@@ -1,0 +1,56 @@
+plan  1  A  12 of 12 numbers equal
+   plan  2  windows / tags / dates (without sw15_090c): published 711, reader 314
+   plan  2  windows / tags / dates (without sw15_090c): published 17, reader 9
+   plan  2  windows / tags / dates (without sw15_090c): published 13, reader 8
+   plan  2  slope of the turning on the speed (without sw15_090c): published -0.2, reader -0.438445
+plan  2  B  0 of 4 numbers equal
+plan  3  A  7 of 7 numbers equal
+plan  4  A  6 of 6 numbers equal
+plan  5  C  14 of 14 numbers equal
+plan  6  A  8 of 8 numbers equal
+plan  7  A  12 of 12 numbers equal
+plan  8  A  10 of 10 numbers equal
+   plan  9  joint stretches / near dates: published 86, reader 100
+   plan  9  seconds with both silent: published 3711, reader 4480
+   plan  9  seconds expected: published 3258, reader not given
+   plan  9  ratio (mean over dates): published 1.09, reader 1.10461
+plan  9  B  1 of 5 numbers equal
+plan 10  A  8 of 8 numbers equal
+   plan 11  errors development: pace / marginal / full: published 0.855685, reader 0.855783
+   plan 11  errors development: pace / marginal / full: published 0.780812, reader 0.804103
+   plan 11  errors development: pace / marginal / full: published 0.78989, reader 0.813138
+   plan 11  errors later: pace / marginal / full: published 0.856234, reader 0.881018
+   plan 11  errors later: pace / marginal / full: published 0.802679, reader 0.832249
+   plan 11  errors later: pace / marginal / full: published 0.803452, reader 0.832825
+plan 11  B  2 of 8 numbers equal
+plan 14  A  18 of 18 numbers equal
+   plan 15  SIZE: codas / near pairs: published 236, reader 241
+   plan 15  SIZE: codas / near pairs: published 506, reader not given
+   plan 15  step ALL / OVERLAP / SIZE: published 0.066, reader 0.0625023
+plan 15  B  7 of 10 numbers equal
+   plan 16  correlation over all pairs: published -0.023, reader -0.0494007
+   plan 16  joint changes / share at the same kind (percent): published 414, reader 447
+   plan 16  joint changes / share at the same kind (percent): published 16.9, reader 15.66
+plan 16  B  3 of 6 numbers equal
+   plan 17  external marks of A / usable queries: published 103, reader 104
+   plan 17  any start / same count / full match among the usable: published 103, reader 104
+   plan 17  any start / same count / full match among the usable: published 102, reader not given
+   plan 17  comparisons / contributing queries / groups: published 230, reader 231
+   plan 17  comparisons / contributing queries / groups: published 80, reader 81
+   plan 17  comparisons / contributing queries / groups: published 14, reader not given
+   plan 17  primary contrast (points): published -8.14, reader -8.27533
+plan 17  B  2 of 9 numbers equal
+   plan 20  cases on the four near dates: published 823, reader 824
+   plan 20  score toward the buzz (m): published 1.26, reader 1.36254
+   plan 20  score of the minute before (m): published -0.63, reader -0.883355
+   plan 20  score by date 2003 / 2018 / 2019 / 2021 (m): published 1.9, reader 2.0033
+   plan 20  score by date 2003 / 2018 / 2019 / 2021 (m): published 3, reader 2.90867
+   plan 20  score by date 2003 / 2018 / 2019 / 2021 (m): published 0.2, reader 0.34273
+   plan 20  score by date 2003 / 2018 / 2019 / 2021 (m): published -2.83, reader -3.11195
+plan 20  B  0 of 7 numbers equal
+grades {'A': 8, 'B': 7, 'C': 1}
+P1 the text sufficed: 8 of 16, 50% (28 to 72%)
+P2 the verdict agreed: 15 of 16, 94% (72 to 99%)
+P3 causes named before the count: 15 of 16, 94% (72 to 99%) | plans with every cause named: 6 of 7
+   of these marked as moving a number: 12 | closed by the plan's owner since: 4 of all 21
+causes by kind: {'two readings': 7, 'missing': 9, 'contrary': 5}

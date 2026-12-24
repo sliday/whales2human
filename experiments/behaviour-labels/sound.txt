@@ -1,0 +1,29 @@
+P6a codas at surface: 327 listed, 326 expected by time
+P6b codas in descent < 150 m: 306 listed, 39 expected by time
+P6c codas in bottom: 0 listed, 562 expected by time
+codas in drift_rest, 10 tags: wearer 0 listed, 70 expected by time (tags with 5 or more), others 0
+deep dives 161, with fewer than 100 listed clicks 6
+P8 clicks and codas listed before attachment: 0. Codas after release (all, wearer): {'sw14_106a': (61, 27), 'sw16_133b': (6, 0)}
+
+median tag, chance = sound moved by 5 to 20 min, tags and dates on the predicted side, sign test over dates, then over encounters (codas: log2 of the rate ratio)
+P1 clicking in surface           tags 24 median    0.00 chance    0.35 side 24/24 dates 13/13 p 0.0002 PASS | encounters 10/10 p 0.0020
+P2 clicking in drift_rest        tags 10 median    0.00 chance    0.00 side 6/10 dates 5/5 p 0.0625 UNCLEAR | encounters 5/5 p 0.0625
+P2b rest minus same depth        tags 10 median    0.00 chance   -0.04 side 2/10 dates 2/6 p 0.6875 FAIL | encounters 2/6 p 0.6875
+P3a first run in descent         tags 25 median    1.00 chance    0.64 side 25/25 dates 14/14 p 0.0001 PASS | encounters 11/11 p 0.0010
+P3b depth of first run, m        tags 25 median  286.57 chance  275.91 limit NOT met
+P4a ascent minus bottom          tags 24 median   -0.63 chance   -0.11 side 24/24 dates 13/13 p 0.0002 PASS | encounters 10/10 p 0.0020
+P4b last click to ascent, s      tags 24 median  104.00 chance  475.02 side 24/24 dates 13/13 p 0.0002 PASS | encounters 10/10 p 0.0020
+P6a codas at surface             tags 20 median   -1.17 chance   -0.57 side 7/20 dates 3/13 p 0.0923 FAIL | encounters 3/10 p 0.3438
+P6b codas in descent < 150 m     tags 21 median    3.97 chance   -2.40 side 19/21 dates 13/14 p 0.0018 PASS | encounters 10/11 p 0.0117
+P6c codas in bottom              tags 21 median   -4.49 chance   -0.86 side 21/21 dates 14/14 p 0.0001 PASS | encounters 11/11 p 0.0010
+-- clicking in ascent            tags 24 median    0.22 chance    0.49
+-- clicking in bottom            tags 25 median    0.87 chance    0.64
+-- clicking in descent           tags 25 median    0.59 chance    0.47
+-- clicking in level_at_surface  tags 24 median    0.00 chance    0.36
+-- clicking in shallow           tags 16 median    0.00 chance    0.03
+-- the same with phase_b, s      tags 24 median  688.25 chance  848.84
+
+P5 buzz starts, depth only (method B): 3489 in 32 deployments, median in bottom 0.833, chance 0.567, higher in 32, all: bottom 0.82 descent 0.10 ascent 0.07, limit .90 NOT met
+P5 buzz starts, path slope for pitch (method A): 3489 in 32 deployments, median in bottom 0.896, chance 0.602, higher in 32, all: bottom 0.89 descent 0.05 ascent 0.06, limit .90 NOT met
+P7 noise at 100-500 Hz and strokes in 30 s: one tag, 41 moments, rank correlation 0.22, as large in 5 of 22 shifts
+P7 noise at 100-500 Hz and vertical speed: one tag, 41 moments, rank correlation 0.61, as large in 0 of 22 shifts

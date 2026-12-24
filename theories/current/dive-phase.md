@@ -26,6 +26,18 @@ Revised after review by @siriusfreak, @vezmenov and @DenisSergeevitch.
 Their points and what changed are in the
 [decision log](../../experiments/dive-phase-plan.md#decision-log), entry 6.
 
+## Session-boundary sensitivity
+
+[A frozen reanalysis](../../discoveries/dive-phase-session.md) restricted
+the same seven dates to cycles and histories contained in one supplied
+baseline episode per tag. The 106 ordered-pair cases represented 78
+recipient cycles; equal-date skill was −0.140, and 52 of 199 within-episode
+phase rotations matched or exceeded it (add-one fraction .265). Two of four
+supported dates had positive skill. This does not support a partner-phase improvement within
+the retained episodes, but the analysis is exploratory and cannot exclude
+small effects. For S160W, “episode” means a contiguous baseline-mask run,
+not an official session identifier. See [#1957](https://github.com/DenisSergeevitch/whales2human/pull/1957).
+
 [Plan and decision log](../../experiments/dive-phase-plan.md) ·
 [replay](../../experiments/README.md#dive-rhythm) ·
 [scorer](../../experiments/dive_phase.py) ·

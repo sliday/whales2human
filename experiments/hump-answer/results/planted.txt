@@ -1,0 +1,6 @@
+0% of the runs begun as answers: vote passes in 3% of 100 sets
+5% of the runs begun as answers: vote passes in 96% of 100 sets
+10% of the runs begun as answers: vote passes in 100% of 100 sets
+15% of the runs begun as answers: vote passes in 100% of 100 sets
+20% of the runs begun as answers: vote passes in 100% of 100 sets
+30% of the runs begun as answers: vote passes in 100% of 100 sets

@@ -1,0 +1,8 @@
+$ python3 timing.py TABLES
+113 of 150 recordings without a whale have a peak at the same lag after most shots, if the lags may lie 60 ms apart
+  lags up to 12 ms apart: 44% of the shots, middle recording
+  lags up to 20 ms apart: 62% of the shots, middle recording
+  lags up to 30 ms apart: 84% of the shots, middle recording
+  lags up to 45 ms apart: 97% of the shots, middle recording
+  lags up to 60 ms apart: 100% of the shots, middle recording
+100 whales with the shots of other days: step 1 takes 0.06% of their clicks, in 4% of the recordings. With its first limit alone it would take 13.3%

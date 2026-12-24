@@ -1,0 +1,61 @@
+rank,plan,page,first commit,author,taken
+1,experiments/stroke-clock-plan.md,theories/failed/stroke-clock.md,7599f2321,weals-theater,yes
+2,experiments/shallow-search/plan.md,theories/current/shallow-search.md,3d75778d0,Waland2,yes
+3,experiments/onset-isolation-plan.md,theories/current/onset-direction.md,e7b9467fa,weals-theater,
+4,experiments/gulf-presence-plan.md,theories/failed/gulf-presence.md,fe6d81a9c,vezmenov,yes
+5,experiments/acoustic-id-plan.md,theories/failed/acoustic-id.md,8ab6021d3,ildarshidullin-png,yes
+6,experiments/order-arrow-plan.md,theories/failed/order-arrow.md,582fbed86,makifag,
+7,experiments/earlier-minimum-plan.md,theories/failed/coda-1518.md,6a8f46db0,weals-theater,
+8,experiments/irregular-count-repeat/plan.md,theories/failed/irregular-count-repeat.md,314051aca,SeiOkami,yes
+9,experiments/hydrotime-plan.md,theories/failed/hydrotime.md,49f4d4588,weals-theater,
+10,experiments/spectral-imitation-plan.md,theories/current/spectral-imitation.md,74428e237,alitsvin,yes
+11,experiments/wearer-pace-persistence-plan.md,theories/current/wearer-pace-persistence.md,c4ae4d97d,SeiOkami,
+12,experiments/ship-noise-plan.md,theories/current/ship-noise.md,24fcf39e7,gulldan,yes
+13,experiments/superposed-lead-plan.md,theories/current/superposed-lead.md,ce17f4823,weals-theater,
+14,experiments/backtrack-plan.md,theories/failed/backtrack.md,32e0591dd,SergeyRolich,yes
+15,experiments/pulse-swap-plan.md,theories/failed/pulse-swap.md,62ff3839a,ZabelinK,yes
+16,experiments/code-spread-plan.md,theories/failed/code-spread.md,2ef3b000e,weals-theater,
+17,experiments/five-brackets/plan.md,theories/failed/five-brackets.md,ef382f8a5,Ilya Lubenets,yes
+18,experiments/join-order-plan.md,theories/current/join-order.md,03be538e8,Taras Khakhulin,yes
+19,experiments/heart-wake/plan.md,theories/current/heart-turn.md,204aaef59,Boris Timofeenko,yes
+20,experiments/buzz-advance-plan.md,theories/failed/buzz-advance.md,e8bc76121,Александр,yes
+21,experiments/previous-cue-plan.md,theories/current/previous-cue.md,cb2caf033,felixjkee,yes
+22,experiments/count-direction-plan.md,theories/failed/count-direction.md,47d95a83f,Yesset Sissenov,yes
+23,experiments/id-outsiders-plan.md,theories/failed/id-outsiders.md,a27985bba,alitsvin,
+24,experiments/double-jolt/plan.md,theories/current/double-jolt.md,a0868ec62,weals-theater,
+25,experiments/lead-placebo-plan.md,theories/current/lead-placebo.md,f36bff674,YevgeniyMovsesov,yes
+26,experiments/calf-gap-plan.md,theories/failed/calf-gap.md,66b97642a,Waland2,
+27,experiments/click-vowel-plan.md,theories/failed/click-vowel.md,4a517c6fe,sandbox-agent,yes
+28,experiments/w02-before-crossing/plan.md,theories/current/w02-before-crossing.md,c97acb35f,SeiOkami,
+29,experiments/stroke-dip-plan.md,theories/failed/stroke-dip.md,c1d68caea,ildarshidullin-png,
+30,experiments/overlap-turn-plan.md,theories/failed/overlap-turn.md,3d4eb0c2e,whales2human-contributor,yes
+31,experiments/shoreline-plan.md,theories/failed/shoreline.md,ee6776052,weals-theater,
+32,experiments/axis-order-plan.md,theories/failed/axis-order.md,e61f871bb,weals-theater,
+33,experiments/human-control-plan.md,theories/current/human-control.md,d3e6c49bf,whales2human contributor,
+34,experiments/next-turn-plan.md,theories/failed/next-turn.md,2115a4b67,TeaOwl,yes
+35,experiments/extra-peaks-plan.md,theories/failed/extra-peaks.md,7243aed4f,Kolya,yes
+36,experiments/content-test-plan.md,theories/failed/content-test.md,bd7884e6d,Yesset Sissenov,
+37,experiments/both-return-plan.md,theories/failed/both-return.md,4282fd42d,weals-theater,
+38,experiments/change-following-plan.md,theories/failed/change-following.md,ee4de1a9b,Yesset Sissenov,
+39,experiments/neighbour-style-plan.md,theories/current/neighbour-style.md,1f701f6b3,whales2human contributor,
+40,experiments/next-approach/plan.md,theories/current/next-approach.md,ef2a83d65,lemonleks,
+41,experiments/complement-rhythm-plan.md,theories/failed/complement-rhythm.md,3a089e0b9,Sirius Ivliev,
+42,experiments/second-call-plan.md,theories/failed/second-call.md,01fb6e9e5,oyshoboy,
+43,experiments/blind-audio-w01-plan.md,theories/current/blind-audio-w01.md,30a27c788,meowfield,
+44,experiments/hidden-beat-plan.md,theories/current/hidden-beat.md,766cb7f47,lemonleks,
+45,experiments/remote-peaks-forecast-plan.md,theories/current/remote-peaks.md,cb941cb16,weals-theater,
+46,experiments/prefix-mix-plan.md,theories/failed/prefix-mix.md,38251d518,weals-theater,
+47,experiments/id-window-plan.md,theories/failed/id-window.md,0e2b4e27b,alitsvin,
+48,experiments/buzz-side/plan.md,theories/failed/buzz-side.md,355367cd5,vadym storozhuk,
+49,experiments/next-role-agreement-plan.md,theories/failed/next-role-agreement.md,6b8ade9c5,weals-theater,
+50,experiments/remote-shortage-plan.md,theories/current/remote-shortage.md,a08bccc10,lemonleks,
+51,experiments/call-memory-plan.md,theories/failed/call-memory.md,6ceba7298,makifag,
+52,experiments/follower-age-plan.md,theories/current/follower-age.md,55570f30b,rtalyutin,
+53,experiments/name-or-abstain-plan.md,theories/failed/name-or-abstain.md,548a57165,alitsvin,
+54,experiments/caribbean-orders/plan.md,theories/current/caribbean-orders.md,ef053dbef,weals-theater,
+55,experiments/vowel-length-plan.md,theories/current/vowel-length.md,9e0fd145d,whales2human contributor,
+56,experiments/buzz-pulse-plan.md,theories/failed/buzz-pulse.md,417117cb0,the-big-clack,
+57,experiments/depthreach-plan.md,theories/failed/depthreach.md,e5cfebec5,weals-theater,
+58,experiments/asleep/plan.md,theories/current/asleep.md,8a3476a78,Boris Timofeenko,
+59,experiments/island-returns/plan.md,theories/current/island-returns.md,e20718b10,weals-theater,
+60,experiments/paired-coverage-plan.md,theories/current/paired-descent.md,9ff453789,yes-i-like-pina-coladas,

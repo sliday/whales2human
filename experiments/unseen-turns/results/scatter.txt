@@ -1,0 +1,6 @@
+2017-2018, windows of 60 s, bearings smoothed: mean square 1.35, next window 0.37, 2 to 4 minutes 0.39, scatter 0.96 m2/s2
+2017-2018, windows of 60 s, bearings not smoothed: mean square 1.48, next window 0.42, 2 to 4 minutes 0.43, scatter 1.06 m2/s2
+2018-2019, windows of 30 s, bearings smoothed: mean square 1.30, next window 0.18, 2 to 4 minutes 0.26, scatter 1.03 m2/s2
+2018-2019, windows of 30 s, bearings not smoothed: mean square 1.67, next window 0.15, 2 to 4 minutes 0.24, scatter 1.42 m2/s2
+2019-2020, windows of 30 s, bearings smoothed: mean square 1.45, next window 0.07, 2 to 4 minutes 0.24, scatter 1.21 m2/s2
+2019-2020, windows of 30 s, bearings not smoothed: mean square 1.80, next window 0.15, 2 to 4 minutes 0.24, scatter 1.57 m2/s2

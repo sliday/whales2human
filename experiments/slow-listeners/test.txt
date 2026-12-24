@@ -1,0 +1,16 @@
+6349 recordings, 737 bouts in 615 recordings on 206 days
+  1. listeners, clicking after minus before      -0.010  95% [-0.027, +0.005]  1047 listeners at 512 beginnings, 54 weeks. Before: 0.271 of the time
+     random moments of the same recordings       +0.000, 95% of them between -0.018 and +0.013
+    -> THEY GO ON HUNTING, no change of more than 0.04
+  2. another slow clicker, same minus next recording -0.012  95% [-0.049, +0.026]  0.132 against 0.143, 737 bouts, 63 weeks
+    -> NOT ANSWERED, at most half as often again
+Without a vote
+  the caller's own usual clicks, after minus before -0.042  95% [-0.056, -0.028]  a whale that does change
+  30 s before and after                          -0.020  95% [-0.041, +0.001]  1196 listeners
+  120 s before and after                         +0.001  95% [-0.015, +0.016]  697 listeners
+  listeners that clicked a quarter of the time   -0.145  95% [-0.165, -0.122]  488. Random moments -0.127
+  the louder half of the callers                 -0.012  95% [-0.034, +0.009]  522 listeners
+  pace of the listeners, change of its logarithm -0.008  95% [-0.033, +0.017]  145 listeners
+  hunting whales 1 to 2 hours after a bout       +0.118  95% [-0.005, +0.242]  1.11 whales on average
+  hunting whales 3 to 7 hours after a bout       +0.084  95% [-0.018, +0.194]  0.89 whales on average
+  hunting whales 8 to 24 hours after a bout      -0.002  95% [-0.069, +0.072]  0.71 whales on average

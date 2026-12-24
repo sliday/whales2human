@@ -1,0 +1,5 @@
+S01 rows 3083 cropped 2681 issued 182 scored 182 both 181 correct/movable 148 49
+S19A rows 3051 cropped 2649 issued 176 scored 175 both 170 correct/movable 140 45
+May rows 311 cropped 272 issued 12 scored 12 both 11 correct/movable 9 1
+May-alt rows 228 cropped 192 issued 7 scored 7 both 7 correct/movable 5 0
+OK: marks, windows, cutoffs, reasons, reservations, scores, slopes, cyclic averages

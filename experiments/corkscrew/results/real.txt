@@ -1,0 +1,7 @@
+tags 22, ways down 139, ways up 125, minutes 1030 and 797; spin against the change of roll while level: r 0.98 (lowest 0.91)
+   turning on the way down, both ways added: 2.87 turns in the median
+   turning on the way up, both ways added: 1.19 turns in the median
+way down: net spin +0.24 turns to the left (95% -0.01 to +0.51), left in 12 of 17 whales, two-sided p 0.1061; ways with a net spin to the left 52%
+   FRUIT +1.80, SOPH +0.30, SALLY -0.00, ATWOOD +0.14, FORK +0.40, NALGENE +0.01, TWEAK +0.65, PINCHY +0.54, 15_090c -0.66, TBB +0.49, SAM -0.50, LAIUS +0.35, UNID +0.67, JOCASTA +0.21, 15_061a -0.42, 15_061c +0.39, 16_115a -0.40
+way up: net spin +0.01 turns to the left (95% -0.09 to +0.10), left in 10 of 17 whales, two-sided p 0.8398; ways with a net spin to the left 52%
+   FRUIT -0.02, SOPH -0.00, SALLY -0.18, ATWOOD +0.36, FORK +0.11, NALGENE -0.21, TWEAK +0.04, PINCHY +0.12, 15_090c +0.22, TBB +0.03, SAM +0.11, LAIUS +0.06, UNID +0.29, JOCASTA -0.24, 15_061a +0.07, 15_061c -0.03, 16_115a -0.54

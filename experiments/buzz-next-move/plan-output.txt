@@ -1,0 +1,16 @@
+29 Aug: 241a and 241b, 1254 shared minutes
+1-2 Sep: 244a and 245a, 632 shared minutes
+12 Sep: 255b and 255c, 492 shared minutes
+12 Sep: 255b and 255d, 260 shared minutes
+12 Sep: 255c and 255d, 260 shared minutes
+16 Sep: 259a and 259b, 300 shared minutes
+Surface: 991 minutes at risk, 104 times it leaves the surface
+Descent: 1302 minutes at risk, 124 times it ends the way down
+LRS: 1446 minutes at risk, 146 times it ends the search at depth
+Ascent: 1199 minutes at risk, 138 times it ends the way up
+power
+   odds x1.0 or /1.0 for each buzz minute in all four states -> found 6%
+   odds x1.1 or /1.1 for each buzz minute in all four states -> found 55%
+   odds x1.2 or /1.2 for each buzz minute in all four states -> found 100%
+   odds x1.3 or /1.3 for each buzz minute in all four states -> found 100%
+   odds x1.5 or /1.5 for each buzz minute in all four states -> found 100%

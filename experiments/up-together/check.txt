@@ -1,0 +1,34 @@
+PART 1. Dives made again from the archive, against dives.csv, up to 30 March 03:00
+  4400837: 85 and 85 dives, largest difference 0.0 s
+  4405841: 85 and 85 dives, largest difference 0.0 s
+  4405843: 26 and 26 dives, largest difference 0.0 s
+  4405963: 65 and 65 dives, largest difference 0.0 s
+
+PART 2. The planned score
+dives begun within 5 min                                            21 by chance 13.05 (7 to 20) p 0.0152
+dives begun more than 5 min apart (decides, limit .025)             30 by chance 19.40 (12 to 28) p 0.0083
+all                                                                 51 by chance 32.45 (23 to 43) p 0.0009
+set of T-1434: 102 pairs, 7.72 min between ends, by chance 9.27, p 0.0438 (limit .05)
+
+PART 3. After the result
+planned dealing: 14% of dealt dives outlast the whale's own next start
+apart > 5, no dive outlasts the next start (all orders listed)      30 by chance 23.60 (16 to 32) p 0.0658
+apart > 10, the same                                                22 by chance 18.46 (12 to 25) p 0.1902
+within 5, the same                                                  21 by chance 15.50 (9 to 22) p 0.0664
+apart > 5, dive and following rest dealt as one                     30 by chance 21.04 (13 to 29) p 0.0249
+all, the same                                                       51 by chance 30.63 (21 to 41) p 0.0003
+dealings whose total is 50 or more, as was known before the plan: 28 of 19999; of these 82% have 28 or more cases begun apart, 64% have 30 or more
+time between two deep dives, min: median 7.7, middle half 6.5 to 9.4
+begun > 5 apart, later whale not on a deep dive as the first left    9 by chance  4.62 (1 to 9) p 0.0264
+begun > 5 apart, later whale still below on its dive before         21 by chance 14.72 (8 to 22) p 0.0564
+  the first, no dive outlasts the next start                         9 by chance  4.59 (1 to 8) p 0.0184
+  the second, no dive outlasts the next start                       21 by chance 19.03 (12 to 26) p 0.3272
+apart > 5, only 4400837 and 4405841                                  4 by chance  4.96 (1 to 9) p 0.7555
+apart > 5, only 4400837 and 4405843                                  4 by chance  1.35 (0 to 4) p 0.0270
+apart > 5, only 4400837 and 4405963                                 10 by chance  5.86 (2 to 10) p 0.0605
+apart > 5, only 4405841 and 4405843                                  2 by chance  1.75 (0 to 4) p 0.5520
+apart > 5, only 4405841 and 4405963                                 10 by chance  4.12 (1 to 8) p 0.0045
+apart > 5, only 4405843 and 4405963                                  0 by chance  1.53 (0 to 4) p 1.0000
+
+false alarms of the planned test in whales with no link that keep their starts and never dive past their own next start
+  apart 23.4, planned chance 19.4, stricter chance 22.7; 'they meet' at .025 in 10.5% by the planned chance, 3.0% by the stricter one, 400 worlds

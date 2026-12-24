@@ -1,0 +1,23 @@
+test 1: 1966 whales, 1693 pairs, 31 station-days. Score +0.244, with noise, loudness, gaps and clock taken out +0.069
+    bell           s 0.25, 1313 worlds: middle fall +0.01, as large as the real +0.18 or larger in   0.0%. Likeness left: 0.08, allowed 0.00 to 0.31   does not count
+    long tails     s 0.25, 1211 worlds: middle fall +0.01, as large as the real +0.18 or larger in   0.0%. Likeness left: 0.09, allowed 0.00 to 0.36   does not count
+    days in a row  s 0.30, 1243 worlds: middle fall +0.01, as large as the real +0.18 or larger in   0.0%. Likeness left: 0.10, allowed 0.00 to 0.37   does not count
+    uneven days    s 0.25, 1051 worlds: middle fall +0.01, as large as the real +0.18 or larger in   0.0%. Likeness left: 0.09, allowed 0.00 to 0.43   does not count
+    very uneven    s 0.25, 845 worlds: middle fall +0.01, as large as the real +0.18 or larger in   0.0%. Likeness left: 0.08, allowed 0.00 to 0.54   does not count
+    noise makes it s 0.25, 1382 worlds: middle fall +0.23, as large as the real +0.18 or larger in  83.4%. Likeness left: 0.46, allowed 0.00 to 0.78   does not count
+test 2: 422 whales, 54 pairs, 15 station-days. Score +0.630, with noise, loudness, gaps and clock taken out +0.249
+    bell           s 0.70, 1087 worlds: middle fall +0.04, as large as the real +0.38 or larger in   0.2%. Likeness left: 0.36, allowed 0.00 to 0.73
+    long tails     s 0.70, 898 worlds: middle fall +0.04, as large as the real +0.38 or larger in   0.0%. Likeness left: 0.36, allowed 0.00 to 0.77
+    days in a row  s 0.75, 953 worlds: middle fall +0.04, as large as the real +0.38 or larger in   0.3%. Likeness left: 0.41, allowed 0.00 to 0.81
+    uneven days    s 0.70, 854 worlds: middle fall +0.04, as large as the real +0.38 or larger in   0.4%. Likeness left: 0.35, allowed 0.00 to 0.80
+    very uneven    s 0.70, 671 worlds: middle fall +0.04, as large as the real +0.38 or larger in   0.4%. Likeness left: 0.37, allowed 0.00 to 0.84
+    noise makes it s 0.90, 1243 worlds: middle fall +0.16, as large as the real +0.38 or larger in   0.1%. Likeness left: 0.82, allowed 0.00 to 0.93   does not count
+    ALL KINDS THAT COUNT: fall as large in 0.0 to 0.4%, likeness left 0.00 to 0.84
+test 3: 869 whales, 160 pairs, 30 station-days. Score +0.594, with noise, loudness, gaps and clock taken out +0.408
+    bell           s 0.65, 1310 worlds: middle fall +0.01, as large as the real +0.19 or larger in   0.1%. Likeness left: 0.49, allowed 0.23 to 0.72
+    long tails     s 0.65, 1182 worlds: middle fall +0.01, as large as the real +0.19 or larger in   0.0%. Likeness left: 0.49, allowed 0.21 to 0.76
+    days in a row  s 0.65, 1314 worlds: middle fall +0.01, as large as the real +0.19 or larger in   0.0%. Likeness left: 0.51, allowed 0.23 to 0.72
+    uneven days    s 0.65, 1048 worlds: middle fall +0.01, as large as the real +0.19 or larger in   0.0%. Likeness left: 0.50, allowed 0.13 to 0.76
+    very uneven    s 0.65, 808 worlds: middle fall +0.01, as large as the real +0.19 or larger in   0.1%. Likeness left: 0.48, allowed 0.00 to 0.83
+    noise makes it s 0.75, 1625 worlds: middle fall +0.53, as large as the real +0.19 or larger in 100.0%. Likeness left: 0.93, allowed 0.85 to 1.00   does not count
+    ALL KINDS THAT COUNT: fall as large in 0.0 to 0.1%, likeness left 0.00 to 0.83

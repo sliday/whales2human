@@ -1,0 +1,12 @@
+first and last 60 s left out: 74 jolts, place 0.374, two-sided p 0.0020
+first and last 120 s left out: 64 jolts, place 0.382, two-sided p 0.0032
+first and last 180 s left out: 54 jolts, place 0.375, two-sided p 0.0012
+first and last 240 s left out: 40 jolts, place 0.378, two-sided p 0.0095
+jolts an hour by two minutes from the start of the rest: 15, 16, 15, 11, 4, 7, 6, 6
+median turn in 20 s by fifth of the rest, degrees: 2.7 3.2 2.3 1.4 1.3 | speed up or down, m/s: 0.011 0.008 0.009 0.004 0.005
+jolts out of a posture as steady as in the second half of the rest: 23, place 0.568, in the first half 10
+rests with jolts 25, mean place in the first half in 18
+steady body: first half 22 jolts, 15 an hour; second half 13 jolts, 6 an hour
+drifting body: first half 30 jolts, 13 an hour; second half 9 jolts, 6 an hour
+early to late with steadiness held: 2.38 times, chance 0.57 to 1.79, two-sided p 0.0020
+steady to drifting with the half held: 1.09 times, chance 0.62 to 1.63

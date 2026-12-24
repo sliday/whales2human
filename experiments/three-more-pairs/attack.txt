@@ -1,0 +1,25 @@
+each case: listener, start after the companion's (min), age when it fell silent, went on for, own other hunts that got as old | companion's hunt against its own others
+  14_106a hunt 2 of 5: +7.8, 25.8, 17.6, [41.7, 45.4, 45.9, 50.7] | +0.5
+  14_106a hunt 3 of 5: -4.3, 34.2, 7.6, [43.4, 45.4, 45.9, 50.7] | -3.8
+  14_114b hunt 2 of 6: +10.9, 27.3, 17.1, [38.4, 45.5, 46.0, 46.6, 51.7] | +1.7
+  15_100a hunt 2 of 3: +12.2, 19.6, 13.8, [31.5, 36.9] | -0.3
+  15_100a hunt 3 of 3: +11.6, 23.0, 8.5, [33.3, 36.9] | +3.1
+  sw14_106: 120 by 5040 orders that fit
+  sw14_114: 720 by 600 orders that fit
+  sw15_100: 6 by 5040 orders that fit
+p from the orders of each date, 400,000 draws: 0.0375
+other choices
+  SILENT 360                                    5 cases   -2.6 min  chance  +0.1  effect  -2.7  p 0.0335
+  SILENT 600                                    5 cases   -2.6 min  chance  +0.0  effect  -2.6  p 0.0420
+  DEEP 100                                      5 cases   -2.6 min  chance  +0.0  effect  -2.6  p 0.0350
+  DEEP 400                                      5 cases   -2.6 min  chance  +0.1  effect  -2.6  p 0.0360
+  LAST 0                                        5 cases   -2.6 min  chance  +0.0  effect  -2.6  p 0.0400
+  LAST 200                                      5 cases   -2.6 min  chance  +0.1  effect  -2.6  p 0.0370
+  0 to 3 min apart: no case
+  1 to 15 min apart                             5 cases   -2.6 min  chance  +0.0  effect  -2.6  p 0.0350
+  2 to 15 min apart                             5 cases   -2.6 min  chance  +0.1  effect  -2.7  p 0.0335
+  5 to 15 min apart                             4 cases   -2.1 min  chance  +0.1  effect  -2.1  p 0.1090
+  3 to 10 min apart                             2 cases   -3.6 min  chance  +0.1  effect  -3.7  p 0.0990
+  3 to 20 min apart                             6 cases   -1.9 min  chance  +0.1  effect  -2.0  p 0.0765
+  3 to 30 min apart                             9 cases   -1.4 min  chance  -0.0  effect  -1.4  p 0.0530
+  15 to 30 min apart                            4 cases   +0.1 min  chance  -0.2  effect  +0.3  p 0.6275

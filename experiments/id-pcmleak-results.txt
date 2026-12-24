@@ -1,0 +1,14 @@
+clock partition difference 0
+threshold links before after bridged added split mixed_dates linked_labels linked_extras history original projected train_overlap query_overlap excluded_link reinstated bridge_purge joined_train_pairs split_train_pairs
+1102 116 172 172 0 0 0 0 45 35 3176 2414 2414 0 0 0 0 0 0 0
+2205 114 173 173 0 0 2 0 45 35 3176 2414 2417 0 0 0 3 0 0 32
+4096 109 174 174 0 0 4 0 42 34 3176 2414 2424 0 0 0 10 0 0 64
+thresholds 119
+bridged maximum across thresholds 3
+added maximum across thresholds 0
+mixed_dates maximum across thresholds 0
+train_overlap maximum across thresholds 0
+query_overlap maximum across thresholds 0
+excluded_link maximum across thresholds 0
+bridge_purge maximum across thresholds 5
+joined_train_pairs maximum across thresholds 0

@@ -1,0 +1,28 @@
+1. S3 by the round before: had B's previous coda started within 1 s of A's current one?
+   yes: S2                         n  288  share 0.899  decoupled 0.630  excess +0.269  p 0.001  without 2 March 0.001  dates up 6/6  mean +0.242 [+0.197, +0.286]  excess
+   yes: S3                         n  301  share 0.884  decoupled 0.788  excess +0.096  p 0.004  without 2 March 0.004  dates up 5/5  mean +0.098 [+0.067, +0.130]  excess
+   no: S2                          n  255  share 0.337  decoupled 0.148  excess +0.189  p 0.001  without 2 March 0.001  dates up 7/7  mean +0.203 [+0.115, +0.297]  excess
+   no: S3                          n  249  share 0.329  decoupled 0.284  excess +0.046  p 0.025  without 2 March 0.018  dates up 5/6  mean +0.099 [+0.033, +0.166]  unclear
+
+1b. B's previous start before A's current one, asked for by the reviewer
+   1 to 2 s: S2                    n   76  share 0.474  decoupled 0.215  excess +0.259  p 0.001  without 2 March 0.001  dates up 1/1  mean +0.086 [+0.086, +0.086]  excess
+   2 to 3 s: S2                    n   47  share 0.128  decoupled 0.071  excess +0.056  p 0.008  without 2 March 0.122  dates up 1/1  mean +0.075 [+0.075, +0.075]  unclear
+   3 to 7 s: S2                    n  132  share 0.333  decoupled 0.152  excess +0.181  p 0.001  without 2 March 0.001  dates up 5/5  mean +0.223 [+0.176, +0.279]  excess
+
+1c. S3 where B's own beat is known, and where it is not
+   known: S3                       n  454  share 0.665  decoupled 0.399  excess +0.266  p 0.001  without 2 March 0.001  dates up 9/9  mean +0.266 [+0.188, +0.345]  excess
+   not known: S3                   n  178  share 0.416  decoupled 0.376  excess +0.039  p 0.110  without 2 March 0.175  dates up 4/6  mean +0.056 [-0.018, +0.128]  unclear
+
+2. Does A's previous gap help once B's own beat is known? 454 rows, each date predicted from the others
+   constant             error 1.040 s, dates equal 1.107
+   A's gap              error 0.980 s, dates equal 1.034
+   B's own              error 0.822 s, dates equal 0.789
+   B's own + A's gap    error 0.809 s, dates equal 0.777
+   gain from A's gap +0.015 s [-0.020, +0.048], better on 7 of 9 dates
+
+3. How much does a small test set move the error of 'CB = CI minus a constant' in cluster 1?
+   length 2: rows 381, test about 58, error 0.092, range over random test sets [0.070, 0.116], printed 0.128, at or below it 1.00
+   length 3: rows 283, test about 43, error 0.090, range over random test sets [0.065, 0.118], printed 0.115, at or below it 0.96
+   length 4: rows 218, test about 34, error 0.090, range over random test sets [0.061, 0.123], printed 0.067, at or below it 0.07
+   length 5: rows 170, test about 26, error 0.100, range over random test sets [0.065, 0.140], printed 0.058, at or below it 0.01
+   length 6: rows 130, test about 20, error 0.105, range over random test sets [0.065, 0.149], printed 0.145, at or below it 0.97

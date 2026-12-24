@@ -1,0 +1,11 @@
+Off Virginia to Florida, interval for each doubling of the whales in the recording, 98.33% intervals
+ all tracks: 5013 of 8459 whales come from the six recorders
+  as scored                                                  -2.32% (-3.64 to -1.19), 8459 whales, 714 days, 22 recorders
+  the six recorders alone                                    -2.34% (-4.11 to -0.69), 5013 whales, 384 days, 6 recorders
+  without them                                               -2.29% (-4.64 to -0.60), 3446 whales, 330 days, 16 recorders
+  without them and the two of the first look                 -2.25% (-4.60 to -0.55), 3257 whales, 285 days, 14 recorders
+ only even tracks: 4410 of 7193 whales come from the six recorders
+  as scored                                                  -2.56% (-3.96 to -1.26), 7193 whales, 694 days, 22 recorders
+  the six recorders alone                                    -2.34% (-4.14 to -0.69), 4410 whales, 374 days, 6 recorders
+  without them                                               -2.90% (-5.20 to -1.22), 2783 whales, 320 days, 16 recorders
+  without them and the two of the first look                 -2.85% (-5.17 to -1.03), 2612 whales, 277 days, 14 recorders

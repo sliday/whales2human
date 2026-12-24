@@ -30,6 +30,7 @@ WINDOW, HISTORY, RECENT, HORIZON = 2.0, 60.0, 4.0, 60.0
 LATE = 1.6  # s; at longer lags almost no coda is still running
 DELAYS = (0, 0.15, 0.3)  # s a listener may need to notice that a coda is over
 BLOCK, SHUFFLES, RIDGE, SEED = 10, 4999, 0.01, 20261222
+JUST = 1e-6  # s; "strictly before" for times kept as floats
 JOINING = 1.9  # #548's hazard ratio for starting within 1 s of the wearer's coda onset, one baseline per voice
 EDGE_NAMES = ("end edge", "release edge")
 WEARER, OTHERS = "wearer listens", "others listen"
@@ -190,7 +191,7 @@ def risk_rows(d, L=None, event=None):
                     "lag": lag,
                     "cue": np.where(k >= 0, k + v["slice"].start, -1),
                     "cues": np.log1p(recent(begun, t, HISTORY, RECENT)),
-                    "own": np.log1p(recent(own, t, HISTORY, 0)),
+                    "own": np.log1p(recent(own, t, HISTORY, JUST)),  # without a start at t, which is what we predict
                     "third_on": recent(third, t, 1.0, 0) > 0,
                     "third": np.log1p(recent(third, t, HISTORY, 0)),
                 }

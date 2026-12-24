@@ -1,0 +1,6 @@
+panel,support,issued,hit,known_wrong,open_wrong,stable_issued,stable_hits,common,stable_only_hits,score_only_hits,advantage
+all,129,70,46,19,5,73,55,55,14,5,9
+post_start,124,70,46,19,5,73,55,55,14,5,9
+early,114,64,46,16,2,71,55,54,14,5,9
+late,15,6,0,3,3,2,0,1,0,0,0
+without_id,88,40,16,19,5,39,21,26,9,4,5

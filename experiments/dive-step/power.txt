@@ -1,0 +1,7 @@
+  1002 whales on their way down, 379 pairs in one file
+  habit 0%: score -0.0, interval above 0 in 1%, upper end in the middle +2.8
+  habit 5%: score +1.6, interval above 0 in 14%, upper end in the middle +4.8
+  habit 10%: score +3.3, interval above 0 in 48%, upper end in the middle +6.6
+  habit 15%: score +4.7, interval above 0 in 76%, upper end in the middle +8.1
+  habit 20%: score +6.3, interval above 0 in 90%, upper end in the middle +10.1
+  habit 30%: score +9.0, interval above 0 in 100%, upper end in the middle +12.7

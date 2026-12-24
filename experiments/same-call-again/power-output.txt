@@ -1,0 +1,12 @@
+sd of the effect by chance 0.0207
+planted +0.00  same again 0.022  another form 0.015  not told from shared phases 0.018  no 0.946  undecided 0.000
+planted +0.03  same again 0.136  another form 0.000  not told from shared phases 0.102  no 0.761  undecided 0.000
+planted +0.05  same again 0.333  another form 0.000  not told from shared phases 0.214  no 0.453  undecided 0.000
+planted +0.08  same again 0.701  another form 0.000  not told from shared phases 0.223  no 0.076  undecided 0.000
+planted +0.10  same again 0.891  another form 0.000  not told from shared phases 0.099  no 0.009  undecided 0.000
+planted +0.12  same again 0.961  another form 0.000  not told from shared phases 0.037  no 0.003  undecided 0.000
+planted +0.15  same again 0.997  another form 0.000  not told from shared phases 0.004  no 0.000  undecided 0.000
+planted -0.05  same again 0.000  another form 0.342  not told from shared phases 0.194  no 0.449  undecided 0.015
+planted -0.08  same again 0.000  another form 0.711  not told from shared phases 0.189  no 0.082  undecided 0.019
+planted -0.10  same again 0.000  another form 0.881  not told from shared phases 0.099  no 0.011  undecided 0.009
+planted -0.15  same again 0.000  another form 0.999  not told from shared phases 0.002  no 0.000  undecided 0.000

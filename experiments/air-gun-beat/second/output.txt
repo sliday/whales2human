@@ -1,0 +1,18 @@
+Hourly test: 24,881 recordings; 5,513 with shots, 5,991 with a whale, 997 with both (385 station-days). Excluded 0 short and 4921 leaky (10,434 shot detections before leakage exclusion).
+Development (before bidirectional leakage exclusion): 65/300 shots (21.7%); 44/300 whale (14.7%); no shot–click comparisons.
+Controls: 4293 recovered deaf, 4296 delay plants, 4238 pause plants, 997 other-whale anchors, 4346 injections per variant.
+Delay: heard 0.059084, matched 0.059084, deaf 0.024756, planted 0.11696, heard_planted 0.14984, other 0.03292. heard minus deaf 0.034328 ± 0.045169; heard minus other 0.026165 ± 0.051787; planted minus heard 0.057873 ± 0.045055; added minus real 0.056426 ± 0.052361. 2/4 eligible stations positive. Rule: undecided.
+Pause: heard 0.039736, matched 0.039736, deaf 0.039463, planted 0.20586, heard_planted 0.11637, other 0.011042. heard minus deaf 0.00027358 ± 0.050945; heard minus other 0.028695 ± 0.056258; planted minus heard 0.16612 ± 0.047996; added minus real 0.076363 ± 0.067918. 2/4 eligible stations positive. Rule: undecided.
+Verdict: undecided. Older rule: undecided. Delay by loudness third: faint -0.055223, middle 0.091605, loud 0.14122.
+Exploratory exclusions (ms, %): delay_30, pause_20.
+Synthetic checks passed: three shot periods, noise, random peaks, two-sided leakage, explicit day deletions and four 3,000-recording studies.
+SHA-256: f188a0a9b265efa1f5f115c103f321193267b5d812e3bbe0ac8af4d42157fa43; unchanged after freeze.
+Decisions:
+- Select the first UTC file per deployment/hour before excluding 4,218 basenames; no replacements. Combine station 19 lists; omit one undated positive at 17. Seed 241223. Any cross-program rescore comes after this independent result.
+- Fit fractionally aligned full cycles, then match from the steepest rise; check a trailing half-cycle separately. Use the largest folded rise within 0.3 s. Ambiguous shots qualify for neither exposure nor deaf donation.
+- Use an oversampled, frequency-shifted analytic envelope and integrate at native window boundaries. Use nonoverlapping blocks and derive 1 ms power from 0.25 ms power. Use the final step’s background-subtracted contrast rather than the development table’s potentially different raw contrast.
+- Missed clicks halve a permissible gap; a pause starts a new stretch at cost 5. Wobble uses effective intervals within stretches. Compare against the strongest of five independent scrambles.
+- Rescale unwrapped phase for wrong periods. Use occupied delay bins; time a pause from the click before the gap, using the same local neighbours. Pool pause pairs.
+- Refit injected variants independently, sharing donor/stage/arrival offset. For heard plants use 20 uniform offsets, shift subsequent clicks cumulatively, cut at 63.8 s and pool scores with 1/20 weight.
+- Require 20 distinct other-date donors for both sides of that comparison only. Keep draws fixed for day deletion. Count contributing station-days across both roles, once per date/station; use the shot station for sign checks and exposed recordings for minimums.
+- Report the older rule using today’s groups and errors but without the within-heard no gate and 40-day group gate. Exploratory grid: 5,10,15,20,25,30 ms and 2,5,10,15,20%.

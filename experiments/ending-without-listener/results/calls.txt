@@ -1,0 +1,5 @@
+Dominica: eligible 115, forecasts 74, right 71, matched 52/54 against 32.67
+Pacific: eligible 354, forecasts 285, right 268, matched 123/129 against 105.17
+in units of the pace: fires 74/115, right 95.9%, counting alone 62.4%, skill 0.892
+clicks left 0/1/2/3+: [8, 46, 17, 3]
+last gap over the five before it, median call: +117.9%

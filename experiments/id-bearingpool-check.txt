@@ -1,0 +1,12 @@
+1 111 5 gain % 1.208 omissions 0.18 0.499 -2.084 1.252 5.877
+single lag recent level profile random cap
+0.167998 0.165969 0.217171 0.16231 0.156677 0.213291 0.170032
+1 41 4 gain % -21.655 omissions -38.237 -15.566 -28.086 -10.857
+single lag recent level profile random cap
+0.223246 0.27159 0.299215 0.258808 0.247174 0.296364 0.261113
+2 111 5 gain % 4.199 omissions 3.802 2.593 0.308 4.254 9.596
+single lag recent level profile random cap
+0.173512 0.166226 0.216661 0.160163 0.167078 0.213766 0.170491
+2 41 4 gain % -17.535 omissions -34.295 -12.0 -22.248 -7.839
+single lag recent level profile random cap
+0.226282 0.26596 0.286722 0.24391 0.248667 0.286964 0.257721

@@ -1,0 +1,8 @@
+rests with both postures for more than a minute: 17 of 31; net turn within one posture, median 67 degrees in 10 minutes, quartiles 32 and 192
+compass, head up: 8 tags, one way 0.40 toward 346, one axis 0.38, p 0.493
+compass, head down: 4 tags, one way 0.88 toward 352, one axis 0.59, p 0.058
+PINCHY and FORK, both head down: angles [258, 337, 13, 308, 352], likeness 0.78, other matchings 0.66, p 0.22
+PINCHY and FORK, both head up: angles [325, 343, 182, 233, 144], likeness 0.26, other matchings 0.30, p 0.72
+companion at a constant angle, spread 20 degrees, real directions of one whale: found 0.94
+companion at a constant angle, spread 40 degrees, real directions of one whale: found 0.44
+companion at a constant angle, spread 60 degrees, real directions of one whale: found 0.22

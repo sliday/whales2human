@@ -1,0 +1,20 @@
+sw078a (19-03): 3 rests, 49 min of 93 shallow; calls between 2 and 40 m 173, in rests 0 (of others 0), on average after moving round 91, none in 1.0% of the moves
+     3 rests from 4039 to 8195 s: last call 12 min before, first 7 min after, 0 calls at the breaths between rests (20 min)
+sw078b (19-מר): 3 rests, 46 min of 80 shallow; calls between 2 and 40 m 5, in rests 0 (of others 0), on average after moving round 3, none in 40.4% of the moves
+     3 rests from 4506 to 9164 s: last call 42 min before, first 55 min after, 0 calls at the breaths between rests (31 min)
+sw085a (26-מר): 4 rests, 46 min of 132 shallow; calls between 2 and 40 m 393, in rests 0 (of others 0), on average after moving round 136, none in 4.2% of the moves
+     2 rests from 5839 to 7976 s: last call 50 min before, first 23 min after, 0 calls at the breaths between rests (9 min)
+     2 rests from 15190 to 16794 s: last call 77 min before, first 63 min after, 0 calls at the breaths between rests (8 min)
+sw090a (31-מר): 5 rests, 84 min of 126 shallow; calls between 2 and 40 m 213, in rests 0 (of others 0), on average after moving round 141, none in 0.1% of the moves
+     5 rests from 13494 to 20537 s: last call 5 min before, first 13 min after, 8 calls at the breaths between rests (34 min)
+sw090b (31-03): 5 rests, 81 min of 104 shallow; calls between 2 and 40 m 120, in rests 0 (of others 0), on average after moving round 93, none in 0.6% of the moves
+     5 rests from 12053 to 19068 s: last call 5 min before, first 14 min after, 11 calls at the breaths between rests (36 min)
+sw100a (10-04): 6 rests, 113 min of 137 shallow; calls between 2 and 40 m 5, in rests 0 (of others 0), on average after moving round 4, none in 16.5% of the moves
+     2 rests from 4065 to 6523 s: last call nan min before, first 50 min after, 0 calls at the breaths between rests (8 min)
+     4 rests from 13440 to 20172 s: last call 53 min before, first nan min after, 0 calls at the breaths between rests (32 min)
+sw100b (10-04): 4 rests, 81 min of 117 shallow; calls between 2 and 40 m 85, in rests 0 (of others 0), on average after moving round 59, none in 9.1% of the moves
+     4 rests from 10683 to 17408 s: last call 9 min before, first 16 min after, 0 calls at the breaths between rests (31 min)
+sw114a (24-04): 1 rests, 17 min of 50 shallow; calls between 2 and 40 m 0, in rests 0 (of others 0), on average after moving round 0, none in 100.0% of the moves
+     1 rests from 6263 to 7291 s: last call nan min before, first 279 min after, 0 calls at the breaths between rests (0 min)
+all tags: 517 min of rest, 0 calls in it, 528 expected
+one value for each date with 20 calls or more, the weaker tag of a pair: sw078 0.010, sw085 0.042, sw090 0.006, sw100 0.091 | together by Fisher's method p 1.7e-04

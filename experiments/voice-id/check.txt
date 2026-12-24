@@ -1,0 +1,23 @@
+extra views 898 extra triples 388 share any old A/B with old marks 0 same A,B as an old scored triple 0
+join / windows / links / local / extra verified 2739 1568 335 1019 388
+DP known local 174 153 159
+DP known truth 174 150 158
+DP correct local 160 143 148
+DP correct truth 160 143 148
+DP strict-clean local 132 119 121
+DP strict-clean truth 132 115 121
+DP post-hoc-retained local 155 152 155
+day 078 decisions/links 1 1 changed decisions/links 0 0 both ways 0 sub2 decisions/links 0 0
+post hoc 078 sub2/total other wearer unknown 0/1 0/1 0/0 | low:high | kept decisions/links, raw changes/links, local label hits 1 1 0 0 1
+day 090 decisions/links 99 54 changed decisions/links 8 5 both ways 3 sub2 decisions/links 4 2
+post hoc 090 sub2/total other wearer unknown 2/76 0/32 0/0 | low:high other:wearer=2 | kept decisions/links, raw changes/links, local label hits 95 52 4 3 89
+day 091 decisions/links 56 28 changed decisions/links 12 6 both ways 6 sub2 decisions/links 12 6
+post hoc 091 sub2/total other wearer unknown 6/28 0/28 0/0 | low:high other:wearer=6 | kept decisions/links, raw changes/links, local label hits 44 22 0 0 42
+day 119 decisions/links 18 10 changed decisions/links 3 2 both ways 1 sub2 decisions/links 3 2
+post hoc 119 sub2/total other wearer unknown 2/13 0/7 0/0 | low:high other:other=2 | kept decisions/links, raw changes/links, local label hits 15 8 0 0 14
+day None decisions/links 174 93 changed decisions/links 23 13 both ways 10 sub2 decisions/links 19 10
+post hoc None sub2/total other wearer unknown 10/118 0/68 0/0 | low:high other:other=2 other:wearer=8 | kept decisions/links, raw changes/links, local label hits 155 83 4 3 146
+example (2212, 2213, 2214, 2502) target A alternate ms 1.875 cut ms 3.35
+example (2074, 2075, 2076, 2362) target A alternate ms 3.35 cut ms 3.3041665
+direct lag and level measurements 399 May decisions and donor checks 174
+verified

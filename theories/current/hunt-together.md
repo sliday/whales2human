@@ -1,7 +1,7 @@
 # T-1351 · Whales tagged side by side mostly hunt at the same time
 
 **On nine dates, whales tagged near each other clicked for prey in the same minutes far more than their own rhythms give by chance** (correlation +.39, chance .00, p = .0002).
-Whales 5 to 54 km apart on two dates did not (-.06).
+Whales 5 to 54 km apart on two dates did not (-.06), but all four of them were exposed to sonar ([below](#sonar)).
 **Not every pair does.** Of 14 pairs 12 score above zero, six of them clearly on their own. Two of 19 March 2015, both with whale 078b, score below zero ([below](#which-pairs)).
 
 This is coordination of when they hunt and rest. Coordination of single dives is not shown, and it is not yet a signal. It says there is something for a listener test to explain. Several tests here took it for granted:
@@ -76,13 +76,15 @@ The trio hunts together (+.45 to +.74) without any sign of shared clicks. Its cl
 
 ## Sonar
 
+*Corrected 2026-12-23 in [#2373](https://github.com/DenisSergeevitch/whales2human/pull/2373), after [#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953) by @boris-timofeenko:* **both far pairs, 182a/b and 186a/b, are exposed too.** So the -.06 for whales 5 to 54 km apart does not tell what undisturbed whales do. The control without exposure is that of @tutaf in [#1363](https://github.com/DenisSergeevitch/whales2human/pull/1363): three pairs of other dates (106, 114, 100) that share almost no sounds, -.05, p = .64. The main score does not use them. Of its 14 pairs only 241a/b is exposed.
+
 241a/b were in a naval sonar experiment on 29 August 2019 ([S164F](../../SOURCES.md#s164f-double-deployments), Table 3.4, first run at 16:43 UTC). Our first version did not say so.
 Of their 172 minutes away from shared clicks 127 precede that run, and 241a hunts in none of them, so no unexposed score exists for this pair in the stricter form. Without the pair the result holds (table above).
 
 ## What it does not say
 
 - **Not who leads, or how.** Sight, touch, habit, prey and sound would all do this. T-373 found no pull of one whale's dive cycle on the next dive of another, on some of the same days.
-- **The far pairs are a thin control.** Two dates, both in Norway, where males hunt alone. They argue against a shared time of day there, not in the Caribbean.
+- **The far pairs are a thin control.** Two dates, both in Norway, where males hunt alone, and all four whales were exposed to sonar. They argue against a shared time of day there, not in the Caribbean.
 - "Side by side" is known from tagging and shared clicks, not from positions. For 078b, tagging on the same day did not mean it.
 
 ## What would settle it

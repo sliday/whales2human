@@ -1,0 +1,10 @@
+2023
+  same recording as the slow clicks            +0.15  95% [-0.04, +0.34]  169 cases, 22 weeks
+  whales of other days                         -0.02  95% of draws -0.20 to +0.16, two-sided p 0.0615
+    -> OPEN
+Without a vote
+  clear bouts only                             +0.14  95% [-0.08, +0.49]  56 cases, 17 weeks
+  15 to 45 minutes before                      -0.02  95% [-0.17, +0.16]  300 cases, 20 weeks
+  15 to 45 minutes after                       +0.05  95% [-0.18, +0.19]  257 cases, 23 weeks
+  1 to 3 hours before                          +0.01  95% [-0.12, +0.18]  651 cases, 21 weeks
+  1 to 3 hours after                           -0.02  95% [-0.13, +0.10]  693 cases, 24 weeks

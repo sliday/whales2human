@@ -1,0 +1,25 @@
+Second scorer, development tables (1 August 2015 to 10 December 2018)
+tables 1197 marks 20810726 first-stage trains 148687 max off-grid 2.384185791015625e-07 latest mark h 23.999979991319442
+trains that count 8798 machine trains out 94 on dates 7
+hours 1920 visits 146
+next   pairs 1090 visits 117 closer 113 gain 0.23832 r 0.7382 p 0.00005
+2-6    pairs 3480 visits 111 closer 99 gain 0.17941 r 0.5814 p 0.00005
+7-12   pairs 2642 visits 91 closer 77 gain 0.10952 r 0.3332 p 0.00005
+18-30  pairs 3096 visits 71 closer 44 gain 0.04399 r 0.1334 p 0.05175
+42-54  pairs 2719 visits 52 closer 35 gain 0.01403 r 0.1095 p 0.30018
+noise  pairs 3249 visits 108 closer 92 gain 0.14386 r 0.5722 p 0.00005
+decay  larger in 46 of 67 mean 0.10945 p 0.00005
+verdict: all pass
+
+Second scorer, held-out tables, visits from 1 January 2019
+tables 1443 marks 17755712 first-stage trains 101088 max off-grid 2.384185791015625e-07 latest mark h 23.999980616319444
+trains that count 6844 machine trains out 5 on dates 1
+hours 1579 visits 155
+next   pairs 896 visits 113 closer 108 gain 0.27349 r 0.7925 p 0.00005
+2-6    pairs 2756 visits 114 closer 101 gain 0.19716 r 0.6242 p 0.00005
+7-12   pairs 1890 visits 86 closer 74 gain 0.17686 r 0.5607 p 0.00005
+18-30  pairs 1634 visits 68 closer 51 gain 0.10298 r 0.3135 p 0.00030
+42-54  pairs 1243 visits 50 closer 32 gain 0.08299 r 0.2754 p 0.00545
+noise  pairs 2399 visits 111 closer 95 gain 0.15786 r 0.6287 p 0.00005
+decay  larger in 39 of 68 mean 0.10238 p 0.00030
+verdict: all pass

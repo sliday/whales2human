@@ -1,0 +1,7 @@
+XML IPI exact matches 7363 differences 14646 availability discrepancies 0 both unavailable 342
+XML max abs difference ms 7/10000000000000000 CSV row 69 book row 76 IPI5 8.45 vs 8.4499999999999993
+XML matched rows, slots, absent, beyond header, missing rows 3933 22351 342 14 110
+XML A3-B2 us 357/10 both target rows all Inf True
+crosswalk sensors ['sw061b'] 218
+legacy 10 bands match; disjoint, equal, exclusive, attempts, links, splits 133 131 47 64 8 0
+corrected 10 bands match; disjoint, equal, exclusive, attempts, links, splits 126 124 45 62 8 0

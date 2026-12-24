@@ -1,0 +1,8 @@
+nothing: 2.41 h a day before, after/before 0.99, found in 6% +- 1%; middle interval 0.74 to 1.30; 168 episodes, 122 weeks
+visits after it cut by 30%: 2.34 h a day before, after/before 0.71, found in 52% +- 2%; middle interval 0.50 to 0.98; 168 episodes, 122 weeks
+visits after it cut by 40%: 2.32 h a day before, after/before 0.62, found in 76% +- 2%; middle interval 0.42 to 0.87; 168 episodes, 122 weeks
+visits after it cut by 50%: 2.30 h a day before, after/before 0.52, found in 93% +- 1%; middle interval 0.33 to 0.74; 168 episodes, 122 weeks
+a day laid over 30% of the days after: 2.59 h a day before, after/before 1.42, found in 75% +- 2%; middle interval 1.11 to 1.85; 168 episodes, 122 weeks
+a day laid over 40% of the days after: 2.67 h a day before, after/before 1.53, found in 93% +- 1%; middle interval 1.20 to 1.98; 168 episodes, 122 weeks
+a day laid over 60% of the days after: 2.78 h a day before, after/before 1.77, found in 100% +- 0%; middle interval 1.42 to 2.27; 168 episodes, 122 weeks
+visits after it cut by 50%, only from 2014 on: 1.88 h a day before, after/before 0.53, found in 57% +- 2%; middle interval 0.27 to 0.92; 84 episodes, 54 weeks

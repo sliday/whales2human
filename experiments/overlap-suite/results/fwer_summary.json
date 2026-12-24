@@ -1,0 +1,1631 @@
+{
+  "task_id": "T50",
+  "name": "fwer_meta_audit",
+  "verdict": "NEEDS_ADVERSARIAL_DISPROOF (1)",
+  "n_prior_tests": 16,
+  "n_new_tasks": 49,
+  "n_scored_hypotheses": 62,
+  "counts_t01_t49": {
+    "FAILED": 38,
+    "INCONCLUSIVE": 8,
+    "OPEN_LEAD": 0,
+    "POWER_BOUND": 3
+  },
+  "counts_combined": {
+    "FAILED": 52,
+    "INCONCLUSIVE": 9,
+    "OPEN_LEAD": 1,
+    "POWER_BOUND": 3
+  },
+  "nominal_p_lt_05": [
+    {
+      "task_id": "T36",
+      "p_raw": 4e-05,
+      "p_holm": 0.00248,
+      "q_bh": 0.00248,
+      "survives_fwer_05": true,
+      "survives_fdr_05": true,
+      "name": "next_voice_is_other",
+      "verdict": "FAILED",
+      "direction": "forward",
+      "dev_gain": 0.01182,
+      "placebo_gain": null,
+      "later_gain": 0.027188
+    },
+    {
+      "task_id": "T22",
+      "p_raw": 0.00092,
+      "p_holm": 0.05612,
+      "q_bh": 0.02852,
+      "survives_fwer_05": false,
+      "survives_fdr_05": true,
+      "name": "deep_dz_10s",
+      "verdict": "FAILED",
+      "direction": "forward",
+      "dev_gain": 0.33294,
+      "placebo_gain": 0.041027,
+      "later_gain": 0.171889
+    },
+    {
+      "task_id": "Iter02b",
+      "p_raw": 0.0018,
+      "p_holm": 0.108,
+      "q_bh": 0.03286,
+      "survives_fwer_05": false,
+      "survives_fdr_05": true,
+      "name": "turn_15s",
+      "verdict": "FAILED",
+      "direction": "forward",
+      "dev_gain": 0.044376,
+      "placebo_gain": -0.002532,
+      "later_gain": 0.050795
+    },
+    {
+      "task_id": "T18",
+      "p_raw": 0.00212,
+      "p_holm": 0.12508,
+      "q_bh": 0.03286,
+      "survives_fwer_05": false,
+      "survives_fdr_05": true,
+      "name": "straightness_10s",
+      "verdict": "FAILED",
+      "direction": "forward",
+      "dev_gain": 0.002841,
+      "placebo_gain": -0.000432,
+      "later_gain": -0.003449
+    },
+    {
+      "task_id": "Iter08",
+      "p_raw": 0.024399,
+      "p_holm": 1.0,
+      "q_bh": 0.2918,
+      "survives_fwer_05": false,
+      "survives_fdr_05": false,
+      "name": "rev_prior_turn_5s",
+      "verdict": "OPEN LEAD (exploratory)",
+      "direction": "reverse",
+      "dev_gain": 0.004477,
+      "placebo_gain": -0.008443,
+      "later_gain": 0.003276
+    },
+    {
+      "task_id": "T43",
+      "p_raw": 0.028239,
+      "p_holm": 1.0,
+      "q_bh": 0.2918,
+      "survives_fwer_05": false,
+      "survives_fdr_05": false,
+      "name": "pair_yaw_conv_5s",
+      "verdict": "INCONCLUSIVE (underpowered)",
+      "direction": "forward",
+      "dev_gain": 58.365951,
+      "placebo_gain": -17.744155,
+      "later_gain": null
+    },
+    {
+      "task_id": "T41",
+      "p_raw": 0.038918,
+      "p_holm": 1.0,
+      "q_bh": 0.3447,
+      "survives_fwer_05": false,
+      "survives_fdr_05": false,
+      "name": "pair_align_2s",
+      "verdict": "FAILED",
+      "direction": "forward",
+      "dev_gain": 4.670367,
+      "placebo_gain": -8.349706,
+      "later_gain": null
+    }
+  ],
+  "fdr_q_lt_05_t01_t46": [
+    {
+      "task_id": "T36",
+      "p_raw": 4e-05,
+      "p_holm": 0.00184,
+      "q_bh": 0.00184,
+      "survives_fwer_05": true,
+      "survives_fdr_05": true
+    },
+    {
+      "task_id": "T22",
+      "p_raw": 0.00092,
+      "p_holm": 0.0414,
+      "q_bh": 0.02116,
+      "survives_fwer_05": true,
+      "survives_fdr_05": true
+    },
+    {
+      "task_id": "T18",
+      "p_raw": 0.00212,
+      "p_holm": 0.09328,
+      "q_bh": 0.03251,
+      "survives_fwer_05": false,
+      "survives_fdr_05": true
+    }
+  ],
+  "fdr_q_lt_05_combined": [
+    {
+      "task_id": "T36",
+      "p_raw": 4e-05,
+      "p_holm": 0.00248,
+      "q_bh": 0.00248,
+      "survives_fwer_05": true,
+      "survives_fdr_05": true
+    },
+    {
+      "task_id": "T22",
+      "p_raw": 0.00092,
+      "p_holm": 0.05612,
+      "q_bh": 0.02852,
+      "survives_fwer_05": false,
+      "survives_fdr_05": true
+    },
+    {
+      "task_id": "Iter02b",
+      "p_raw": 0.0018,
+      "p_holm": 0.108,
+      "q_bh": 0.03286,
+      "survives_fwer_05": false,
+      "survives_fdr_05": true
+    },
+    {
+      "task_id": "T18",
+      "p_raw": 0.00212,
+      "p_holm": 0.12508,
+      "q_bh": 0.03286,
+      "survives_fwer_05": false,
+      "survives_fdr_05": true
+    }
+  ],
+  "fwer_p_lt_05_t01_t46": [
+    {
+      "task_id": "T36",
+      "p_raw": 4e-05,
+      "p_holm": 0.00184,
+      "q_bh": 0.00184,
+      "survives_fwer_05": true,
+      "survives_fdr_05": true
+    },
+    {
+      "task_id": "T22",
+      "p_raw": 0.00092,
+      "p_holm": 0.0414,
+      "q_bh": 0.02116,
+      "survives_fwer_05": true,
+      "survives_fdr_05": true
+    }
+  ],
+  "fwer_p_lt_05_combined": [
+    {
+      "task_id": "T36",
+      "p_raw": 4e-05,
+      "p_holm": 0.00248,
+      "q_bh": 0.00248,
+      "survives_fwer_05": true,
+      "survives_fdr_05": true
+    }
+  ],
+  "fwer_p_lt_05_forward": [
+    {
+      "task_id": "T36",
+      "p_raw": 4e-05,
+      "p_holm": 0.00232,
+      "q_bh": 0.00232,
+      "survives_fwer_05": true,
+      "survives_fdr_05": true
+    }
+  ],
+  "fwer_p_lt_05_reverse": [],
+  "power_bounds": {
+    "T47_mde_turn_5s": {
+      "n_dev": 427,
+      "mde_80_deg": 3.263
+    },
+    "T48_mde_odba_5s": {
+      "n_dev": 427,
+      "mde_80_g": 0.0295
+    },
+    "T49_mde_dz_10s": {
+      "n_dev": 293,
+      "mde_80_m": 1.2333
+    }
+  },
+  "families": {
+    "t01_t46": {
+      "m": 46,
+      "min_p_holm": 0.00184,
+      "min_q_bh": 0.00184,
+      "results": [
+        {
+          "task_id": "T36",
+          "p_raw": 4e-05,
+          "p_holm": 0.00184,
+          "q_bh": 0.00184,
+          "survives_fwer_05": true,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "T22",
+          "p_raw": 0.00092,
+          "p_holm": 0.0414,
+          "q_bh": 0.02116,
+          "survives_fwer_05": true,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "T18",
+          "p_raw": 0.00212,
+          "p_holm": 0.09328,
+          "q_bh": 0.03251,
+          "survives_fwer_05": false,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "T43",
+          "p_raw": 0.028239,
+          "p_holm": 1.0,
+          "q_bh": 0.32475,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T41",
+          "p_raw": 0.038918,
+          "p_holm": 1.0,
+          "q_bh": 0.35805,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T21",
+          "p_raw": 0.0949,
+          "p_holm": 1.0,
+          "q_bh": 0.58374,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T09",
+          "p_raw": 0.1059,
+          "p_holm": 1.0,
+          "q_bh": 0.58374,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T46",
+          "p_raw": 0.1149,
+          "p_holm": 1.0,
+          "q_bh": 0.58374,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T20",
+          "p_raw": 0.1159,
+          "p_holm": 1.0,
+          "q_bh": 0.58374,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T04",
+          "p_raw": 0.1269,
+          "p_holm": 1.0,
+          "q_bh": 0.58374,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T38",
+          "p_raw": 0.164835,
+          "p_holm": 1.0,
+          "q_bh": 0.67868,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T34",
+          "p_raw": 0.1918,
+          "p_holm": 1.0,
+          "q_bh": 0.67868,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T35",
+          "p_raw": 0.1918,
+          "p_holm": 1.0,
+          "q_bh": 0.67868,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T40",
+          "p_raw": 0.224775,
+          "p_holm": 1.0,
+          "q_bh": 0.73248,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T42",
+          "p_raw": 0.2677,
+          "p_holm": 1.0,
+          "q_bh": 0.73248,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T45",
+          "p_raw": 0.2687,
+          "p_holm": 1.0,
+          "q_bh": 0.73248,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T30",
+          "p_raw": 0.2707,
+          "p_holm": 1.0,
+          "q_bh": 0.73248,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T25",
+          "p_raw": 0.3506,
+          "p_holm": 1.0,
+          "q_bh": 0.8775,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T26",
+          "p_raw": 0.3686,
+          "p_holm": 1.0,
+          "q_bh": 0.8775,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T14",
+          "p_raw": 0.3966,
+          "p_holm": 1.0,
+          "q_bh": 0.8775,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T07",
+          "p_raw": 0.4006,
+          "p_holm": 1.0,
+          "q_bh": 0.8775,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T11",
+          "p_raw": 0.4675,
+          "p_holm": 1.0,
+          "q_bh": 0.88264,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T24",
+          "p_raw": 0.4925,
+          "p_holm": 1.0,
+          "q_bh": 0.88264,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T12",
+          "p_raw": 0.5075,
+          "p_holm": 1.0,
+          "q_bh": 0.88264,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T31",
+          "p_raw": 0.5195,
+          "p_holm": 1.0,
+          "q_bh": 0.88264,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T06",
+          "p_raw": 0.5215,
+          "p_holm": 1.0,
+          "q_bh": 0.88264,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T10",
+          "p_raw": 0.5534,
+          "p_holm": 1.0,
+          "q_bh": 0.88264,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T33",
+          "p_raw": 0.5564,
+          "p_holm": 1.0,
+          "q_bh": 0.88264,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T39",
+          "p_raw": 0.556444,
+          "p_holm": 1.0,
+          "q_bh": 0.88264,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T29",
+          "p_raw": 0.6094,
+          "p_holm": 1.0,
+          "q_bh": 0.90872,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T03",
+          "p_raw": 0.6124,
+          "p_holm": 1.0,
+          "q_bh": 0.90872,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T15",
+          "p_raw": 0.6434,
+          "p_holm": 1.0,
+          "q_bh": 0.92489,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T17",
+          "p_raw": 0.6763,
+          "p_holm": 1.0,
+          "q_bh": 0.92582,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T28",
+          "p_raw": 0.6843,
+          "p_holm": 1.0,
+          "q_bh": 0.92582,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T05",
+          "p_raw": 0.7183,
+          "p_holm": 1.0,
+          "q_bh": 0.94405,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T37",
+          "p_raw": 0.762238,
+          "p_holm": 1.0,
+          "q_bh": 0.95755,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T19",
+          "p_raw": 0.7702,
+          "p_holm": 1.0,
+          "q_bh": 0.95755,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T27",
+          "p_raw": 0.8332,
+          "p_holm": 1.0,
+          "q_bh": 0.99218,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T44",
+          "p_raw": 0.8412,
+          "p_holm": 1.0,
+          "q_bh": 0.99218,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T13",
+          "p_raw": 0.8641,
+          "p_holm": 1.0,
+          "q_bh": 0.99371,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T08",
+          "p_raw": 0.8971,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T32",
+          "p_raw": 0.925075,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T23",
+          "p_raw": 0.954,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T02",
+          "p_raw": 0.96,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T16",
+          "p_raw": 0.999,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T01",
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        }
+      ]
+    },
+    "combined_all": {
+      "m": 62,
+      "min_p_holm": 0.00248,
+      "min_q_bh": 0.00248,
+      "results": [
+        {
+          "task_id": "T36",
+          "p_raw": 4e-05,
+          "p_holm": 0.00248,
+          "q_bh": 0.00248,
+          "survives_fwer_05": true,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "T22",
+          "p_raw": 0.00092,
+          "p_holm": 0.05612,
+          "q_bh": 0.02852,
+          "survives_fwer_05": false,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "Iter02b",
+          "p_raw": 0.0018,
+          "p_holm": 0.108,
+          "q_bh": 0.03286,
+          "survives_fwer_05": false,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "T18",
+          "p_raw": 0.00212,
+          "p_holm": 0.12508,
+          "q_bh": 0.03286,
+          "survives_fwer_05": false,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "Iter08",
+          "p_raw": 0.024399,
+          "p_holm": 1.0,
+          "q_bh": 0.2918,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T43",
+          "p_raw": 0.028239,
+          "p_holm": 1.0,
+          "q_bh": 0.2918,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T41",
+          "p_raw": 0.038918,
+          "p_holm": 1.0,
+          "q_bh": 0.3447,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter02a",
+          "p_raw": 0.0939,
+          "p_holm": 1.0,
+          "q_bh": 0.59882,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T21",
+          "p_raw": 0.0949,
+          "p_holm": 1.0,
+          "q_bh": 0.59882,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T09",
+          "p_raw": 0.1059,
+          "p_holm": 1.0,
+          "q_bh": 0.59882,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T46",
+          "p_raw": 0.1149,
+          "p_holm": 1.0,
+          "q_bh": 0.59882,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T20",
+          "p_raw": 0.1159,
+          "p_holm": 1.0,
+          "q_bh": 0.59882,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T04",
+          "p_raw": 0.1269,
+          "p_holm": 1.0,
+          "q_bh": 0.60522,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T38",
+          "p_raw": 0.164835,
+          "p_holm": 1.0,
+          "q_bh": 0.72998,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T34",
+          "p_raw": 0.1918,
+          "p_holm": 1.0,
+          "q_bh": 0.74323,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T35",
+          "p_raw": 0.1918,
+          "p_holm": 1.0,
+          "q_bh": 0.74323,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T40",
+          "p_raw": 0.224775,
+          "p_holm": 1.0,
+          "q_bh": 0.81977,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T42",
+          "p_raw": 0.2677,
+          "p_holm": 1.0,
+          "q_bh": 0.81988,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T45",
+          "p_raw": 0.2687,
+          "p_holm": 1.0,
+          "q_bh": 0.81988,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T30",
+          "p_raw": 0.2707,
+          "p_holm": 1.0,
+          "q_bh": 0.81988,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter03",
+          "p_raw": 0.2777,
+          "p_holm": 1.0,
+          "q_bh": 0.81988,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T25",
+          "p_raw": 0.3506,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T26",
+          "p_raw": 0.3686,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T14",
+          "p_raw": 0.3966,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T07",
+          "p_raw": 0.4006,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter11a",
+          "p_raw": 0.4276,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T11",
+          "p_raw": 0.4675,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T24",
+          "p_raw": 0.4925,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T12",
+          "p_raw": 0.5075,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T31",
+          "p_raw": 0.5195,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T06",
+          "p_raw": 0.5215,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter09a",
+          "p_raw": 0.5485,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T10",
+          "p_raw": 0.5534,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T33",
+          "p_raw": 0.5564,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T39",
+          "p_raw": 0.556444,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter01",
+          "p_raw": 0.5684,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter10",
+          "p_raw": 0.5904,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter04a",
+          "p_raw": 0.5954,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T29",
+          "p_raw": 0.6094,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T03",
+          "p_raw": 0.6124,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter09b",
+          "p_raw": 0.6404,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T15",
+          "p_raw": 0.6434,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter04b",
+          "p_raw": 0.6533,
+          "p_holm": 1.0,
+          "q_bh": 0.94197,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T17",
+          "p_raw": 0.6763,
+          "p_holm": 1.0,
+          "q_bh": 0.94281,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T28",
+          "p_raw": 0.6843,
+          "p_holm": 1.0,
+          "q_bh": 0.94281,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T05",
+          "p_raw": 0.7183,
+          "p_holm": 1.0,
+          "q_bh": 0.95505,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter07b",
+          "p_raw": 0.7343,
+          "p_holm": 1.0,
+          "q_bh": 0.95505,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T37",
+          "p_raw": 0.762238,
+          "p_holm": 1.0,
+          "q_bh": 0.95505,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter11b",
+          "p_raw": 0.7692,
+          "p_holm": 1.0,
+          "q_bh": 0.95505,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T19",
+          "p_raw": 0.7702,
+          "p_holm": 1.0,
+          "q_bh": 0.95505,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T27",
+          "p_raw": 0.8332,
+          "p_holm": 1.0,
+          "q_bh": 0.96443,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter07a",
+          "p_raw": 0.8412,
+          "p_holm": 1.0,
+          "q_bh": 0.96443,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T44",
+          "p_raw": 0.8412,
+          "p_holm": 1.0,
+          "q_bh": 0.96443,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter05",
+          "p_raw": 0.8432,
+          "p_holm": 1.0,
+          "q_bh": 0.96443,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T13",
+          "p_raw": 0.8641,
+          "p_holm": 1.0,
+          "q_bh": 0.96443,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter06",
+          "p_raw": 0.8711,
+          "p_holm": 1.0,
+          "q_bh": 0.96443,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T08",
+          "p_raw": 0.8971,
+          "p_holm": 1.0,
+          "q_bh": 0.97579,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T32",
+          "p_raw": 0.925075,
+          "p_holm": 1.0,
+          "q_bh": 0.98887,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T23",
+          "p_raw": 0.954,
+          "p_holm": 1.0,
+          "q_bh": 0.992,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T02",
+          "p_raw": 0.96,
+          "p_holm": 1.0,
+          "q_bh": 0.992,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T16",
+          "p_raw": 0.999,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T01",
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        }
+      ]
+    },
+    "forward_only": {
+      "m": 58,
+      "min_p_holm": 0.00232,
+      "min_q_bh": 0.00232,
+      "results": [
+        {
+          "task_id": "T36",
+          "p_raw": 4e-05,
+          "p_holm": 0.00232,
+          "q_bh": 0.00232,
+          "survives_fwer_05": true,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "T22",
+          "p_raw": 0.00092,
+          "p_holm": 0.05244,
+          "q_bh": 0.02668,
+          "survives_fwer_05": false,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "Iter02b",
+          "p_raw": 0.0018,
+          "p_holm": 0.1008,
+          "q_bh": 0.03074,
+          "survives_fwer_05": false,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "T18",
+          "p_raw": 0.00212,
+          "p_holm": 0.1166,
+          "q_bh": 0.03074,
+          "survives_fwer_05": false,
+          "survives_fdr_05": true
+        },
+        {
+          "task_id": "T43",
+          "p_raw": 0.028239,
+          "p_holm": 1.0,
+          "q_bh": 0.32757,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T41",
+          "p_raw": 0.038918,
+          "p_holm": 1.0,
+          "q_bh": 0.37621,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter02a",
+          "p_raw": 0.0939,
+          "p_holm": 1.0,
+          "q_bh": 0.61111,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T21",
+          "p_raw": 0.0949,
+          "p_holm": 1.0,
+          "q_bh": 0.61111,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T09",
+          "p_raw": 0.1059,
+          "p_holm": 1.0,
+          "q_bh": 0.61111,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T46",
+          "p_raw": 0.1149,
+          "p_holm": 1.0,
+          "q_bh": 0.61111,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T20",
+          "p_raw": 0.1159,
+          "p_holm": 1.0,
+          "q_bh": 0.61111,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T04",
+          "p_raw": 0.1269,
+          "p_holm": 1.0,
+          "q_bh": 0.61335,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T34",
+          "p_raw": 0.1918,
+          "p_holm": 1.0,
+          "q_bh": 0.7946,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T35",
+          "p_raw": 0.1918,
+          "p_holm": 1.0,
+          "q_bh": 0.7946,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T42",
+          "p_raw": 0.2677,
+          "p_holm": 1.0,
+          "q_bh": 0.89481,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T45",
+          "p_raw": 0.2687,
+          "p_holm": 1.0,
+          "q_bh": 0.89481,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T30",
+          "p_raw": 0.2707,
+          "p_holm": 1.0,
+          "q_bh": 0.89481,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter03",
+          "p_raw": 0.2777,
+          "p_holm": 1.0,
+          "q_bh": 0.89481,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T25",
+          "p_raw": 0.3506,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T26",
+          "p_raw": 0.3686,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T14",
+          "p_raw": 0.3966,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T07",
+          "p_raw": 0.4006,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter11a",
+          "p_raw": 0.4276,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T11",
+          "p_raw": 0.4675,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T24",
+          "p_raw": 0.4925,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T12",
+          "p_raw": 0.5075,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T31",
+          "p_raw": 0.5195,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T06",
+          "p_raw": 0.5215,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter09a",
+          "p_raw": 0.5485,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T10",
+          "p_raw": 0.5534,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T33",
+          "p_raw": 0.5564,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter01",
+          "p_raw": 0.5684,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter10",
+          "p_raw": 0.5904,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter04a",
+          "p_raw": 0.5954,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T29",
+          "p_raw": 0.6094,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T03",
+          "p_raw": 0.6124,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter09b",
+          "p_raw": 0.6404,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T15",
+          "p_raw": 0.6434,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter04b",
+          "p_raw": 0.6533,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T17",
+          "p_raw": 0.6763,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T28",
+          "p_raw": 0.6843,
+          "p_holm": 1.0,
+          "q_bh": 0.96803,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T05",
+          "p_raw": 0.7183,
+          "p_holm": 1.0,
+          "q_bh": 0.97112,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter07b",
+          "p_raw": 0.7343,
+          "p_holm": 1.0,
+          "q_bh": 0.97112,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T37",
+          "p_raw": 0.762238,
+          "p_holm": 1.0,
+          "q_bh": 0.97112,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter11b",
+          "p_raw": 0.7692,
+          "p_holm": 1.0,
+          "q_bh": 0.97112,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T19",
+          "p_raw": 0.7702,
+          "p_holm": 1.0,
+          "q_bh": 0.97112,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T27",
+          "p_raw": 0.8332,
+          "p_holm": 1.0,
+          "q_bh": 0.97161,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter07a",
+          "p_raw": 0.8412,
+          "p_holm": 1.0,
+          "q_bh": 0.97161,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T44",
+          "p_raw": 0.8412,
+          "p_holm": 1.0,
+          "q_bh": 0.97161,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter05",
+          "p_raw": 0.8432,
+          "p_holm": 1.0,
+          "q_bh": 0.97161,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T13",
+          "p_raw": 0.8641,
+          "p_holm": 1.0,
+          "q_bh": 0.97161,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "Iter06",
+          "p_raw": 0.8711,
+          "p_holm": 1.0,
+          "q_bh": 0.97161,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T08",
+          "p_raw": 0.8971,
+          "p_holm": 1.0,
+          "q_bh": 0.98173,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T32",
+          "p_raw": 0.925075,
+          "p_holm": 1.0,
+          "q_bh": 0.9936,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T23",
+          "p_raw": 0.954,
+          "p_holm": 1.0,
+          "q_bh": 0.99429,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T02",
+          "p_raw": 0.96,
+          "p_holm": 1.0,
+          "q_bh": 0.99429,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T16",
+          "p_raw": 0.999,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T01",
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "q_bh": 1.0,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        }
+      ]
+    },
+    "reverse_causality": {
+      "m": 4,
+      "min_p_holm": 0.0976,
+      "min_q_bh": 0.0976,
+      "results": [
+        {
+          "task_id": "Iter08",
+          "p_raw": 0.024399,
+          "p_holm": 0.0976,
+          "q_bh": 0.0976,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T38",
+          "p_raw": 0.164835,
+          "p_holm": 0.49451,
+          "q_bh": 0.2997,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T40",
+          "p_raw": 0.224775,
+          "p_holm": 0.49451,
+          "q_bh": 0.2997,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        },
+        {
+          "task_id": "T39",
+          "p_raw": 0.556444,
+          "p_holm": 0.55644,
+          "q_bh": 0.55644,
+          "survives_fwer_05": false,
+          "survives_fdr_05": false
+        }
+      ]
+    }
+  },
+  "iter08_combined_audit": {
+    "task_id": "Iter08",
+    "p_raw": 0.024399,
+    "p_holm": 1.0,
+    "q_bh": 0.2918,
+    "survives_fwer_05": false,
+    "survives_fdr_05": false
+  }
+}

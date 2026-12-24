@@ -1,0 +1,4 @@
+1 to 4.6 Hz: asleep, windows of 240 s, the usual rate found in 72 of 100 (72%), strength 0.97 mg | off the whale a beat in 4 of 89 (4%), strength 1.90 mg | sleep added to it, usual rate found in 2 of 89 (2%)
+1.5 to 4.6 Hz: asleep, windows of 240 s, the usual rate found in 65 of 100 (65%), strength 0.79 mg | off the whale a beat in 0 of 89 (0%), strength 0.60 mg | sleep added to it, usual rate found in 42 of 89 (47%)
+2 to 4.6 Hz: asleep, windows of 240 s, the usual rate found in 61 of 100 (61%), strength 0.58 mg | off the whale a beat in 1 of 89 (1%), strength 0.43 mg | sleep added to it, usual rate found in 36 of 89 (40%)
+2.5 to 4.6 Hz: asleep, windows of 240 s, the usual rate found in 57 of 100 (57%), strength 0.41 mg | off the whale a beat in 1 of 89 (1%), strength 0.34 mg | sleep added to it, usual rate found in 38 of 89 (43%)

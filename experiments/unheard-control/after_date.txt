@@ -1,0 +1,4 @@
+2015-03-02: 13 hunts, 10 with a cue. Without it: pull +0.193
+  made-up pull 0.0: mean +0.08, sd 0.11, at or above the real one 17%, at or below 83%
+  made-up pull 0.2: mean +0.27, sd 0.12, at or above the real one 77%, at or below 23%
+  made-up pull 0.4: mean +0.50, sd 0.13, at or above the real one 97%, at or below 3%

@@ -1,0 +1,66 @@
+with the filter, as published
+   canyon2018    355 tracks,   3% uneven (10% or more), middle of the even ones 3.2%
+   rest2018      873 tracks,   4% uneven (10% or more), middle of the even ones 3.1%
+   canyon2019     90 tracks,  42% uneven (10% or more), middle of the even ones 2.9%
+   slope2019      47 tracks,  36% uneven (10% or more), middle of the even ones 3.2%
+without the filter
+   canyon2018    494 tracks,  20% uneven (10% or more), middle of the even ones 3.2%
+   rest2018     1144 tracks,  14% uneven (10% or more), middle of the even ones 3.2%
+   canyon2019    174 tracks,  47% uneven (10% or more), middle of the even ones 3.7%
+   slope2019      63 tracks,  52% uneven (10% or more), middle of the even ones 3.7%
+   clicks at random, 3 a second: 16.9%
+1. as published
+   new hours
+     A +0.52 (+0.30 to +0.69), 1598 pairs, 662 whales, 30 days
+       without the heaviest day +0.55 (+0.33 to +0.72), 1391 pairs, 580 whales, 29 days
+     B +0.09 (-0.02 to +0.19), 393 steps, 211 whales, 15 days
+     C +0.30 (+0.06 to +0.44), 527 moments, 149 whales, 19 days, 7.5% of the squared error
+     A without the 10 days with fewer than 5 pairs (19 pairs) +0.50 (+0.28 to +0.69), 1579 pairs, 631 whales, 20 days
+   new days
+     A +0.62 (+0.37 to +0.87), 109 pairs, 99 whales, 12 days
+       without the heaviest day +0.62 (+0.36 to +0.87), 85 pairs, 81 whales, 11 days
+     C +0.03 (-1.22 to +1.14), 12 moments, 8 whales, 5 days
+2. filter, and only even tracks
+   new hours
+     A +0.48 (+0.22 to +0.68), 1577 pairs, 655 whales, 30 days
+       without the heaviest day +0.51 (+0.25 to +0.71), 1372 pairs, 574 whales, 29 days
+     B +0.09 (-0.02 to +0.19), 393 steps, 211 whales, 15 days
+     C +0.30 (+0.02 to +0.44), 527 moments, 149 whales, 19 days, 7.7% of the squared error
+     A without the 10 days with fewer than 5 pairs (18 pairs) +0.44 (+0.19 to +0.66), 1559 pairs, 626 whales, 20 days
+   new days
+     A +0.61 (+0.18 to +0.87), 105 pairs, 98 whales, 12 days
+       without the heaviest day +0.62 (+0.18 to +0.88), 81 pairs, 80 whales, 11 days
+     C +0.19 (-1.22 to +1.16), 12 moments, 8 whales, 5 days
+3. no filter
+   new hours
+     A +0.80 (+0.73 to +0.89), 2114 pairs, 830 whales, 37 days
+       without the heaviest day +0.80 (+0.74 to +0.90), 1724 pairs, 731 whales, 36 days
+     B -0.07 (-0.22 to +0.10), 632 steps, 282 whales, 21 days
+     C +0.29 (+0.10 to +0.41), 719 moments, 198 whales, 23 days, 7.9% of the squared error
+     A without the 12 days with fewer than 5 pairs (25 pairs) +0.77 (+0.71 to +0.87), 2089 pairs, 789 whales, 25 days
+   new days
+     A +0.96 (+0.90 to +0.98), 150 pairs, 127 whales, 16 days
+       without the heaviest day +0.96 (+0.89 to +0.98), 117 pairs, 104 whales, 15 days
+     C +0.53 (+0.35 to +1.92), 24 moments, 17 whales, 6 days
+4. no filter, only even tracks
+   new hours
+     A +0.78 (+0.56 to +0.89), 1967 pairs, 753 whales, 34 days
+       without the heaviest day +0.80 (+0.59 to +0.90), 1599 pairs, 656 whales, 33 days
+     B +0.02 (-0.09 to +0.14), 620 steps, 269 whales, 20 days
+     C +0.22 (-0.00 to +0.37), 710 moments, 194 whales, 22 days, 2.8% of the squared error
+     A without the 11 days with fewer than 5 pairs (20 pairs) +0.60 (+0.35 to +0.78), 1947 pairs, 718 whales, 23 days
+   new days
+     A +0.95 (+0.84 to +0.98), 150 pairs, 127 whales, 16 days
+       without the heaviest day +0.95 (+0.84 to +0.98), 117 pairs, 104 whales, 15 days
+     C +0.37 (+0.13 to +1.67), 24 moments, 17 whales, 6 days
+The limit for even tracks, with the filter, new hours
+   6%: A +0.51 (+0.22 to +0.71), 1471 pairs, 631 whales, 30 days
+        C +0.21 (-0.09 to +0.40), 512 moments, 143 whales, 19 days
+   8%: A +0.47 (+0.21 to +0.68), 1556 pairs, 650 whales, 30 days
+        C +0.30 (+0.03 to +0.45), 526 moments, 149 whales, 19 days
+   10%: A +0.48 (+0.22 to +0.68), 1577 pairs, 655 whales, 30 days
+        C +0.30 (+0.02 to +0.44), 527 moments, 149 whales, 19 days
+   12%: A +0.47 (+0.22 to +0.67), 1586 pairs, 657 whales, 30 days
+        C +0.30 (+0.02 to +0.44), 527 moments, 149 whales, 19 days
+   15%: A +0.44 (+0.21 to +0.65), 1596 pairs, 659 whales, 30 days
+        C +0.30 (+0.03 to +0.44), 527 moments, 149 whales, 19 days

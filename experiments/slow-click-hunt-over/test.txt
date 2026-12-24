@@ -1,0 +1,20 @@
+                                                            cases whales  seen expected   chance    whales    signs
+THE RULE                                                       35      6     4      6.5   0.0404     4 to 0   0.0625
+2005                                                           21      4     3      4.4   0.0718     2 to 0   0.2500
+2010                                                           14      2     1      2.1   0.1387     2 to 0   0.2500
+without sw05_196a                                              17      5     1      2.3   0.1249     3 to 0   0.1250
+only going down again by more than 10 m                        35      6     1      2.0   0.1053     3 to 0   0.1250
+only a buzz                                                    35      6     4      6.4   0.0473     4 to 0   0.0625
+and clicking regularly or not in that minute                   33      5     4      3.1   0.3771     1 to 2   0.5000
+and as long after the last buzz                                33      6     4      6.0   0.0618     3 to 0   0.1250
+and as long into the dive, within 10 min                       33      6     4      5.2   0.1983     3 to 0   0.1250
+and climbed as far, within 100 m                               33      6     4      5.5   0.0771     3 to 0   0.1250
+and the same pitch the minute before, within 20 degrees        33      5     4      5.9   0.0819     4 to 0   0.0625
+and the same pitch in that minute, within 20 degrees           33      6     4      4.6   0.2957     2 to 0   0.2500
+only climbs without a sound session                            35      6     4      6.5   0.0401     4 to 0   0.0625
+
+whale, cases, seen, expected: sw05_196a 18 3 4.2, sw05_199a 1 0 0.2, sw05_199b 1 0 0.0, sw05_199c 1 0 0.0, sw10_147a 11 1 1.7, sw10_149a 3 0 0.4
+expected minus seen without any one whale: at least 1.3
+circles placed by the clock alone                              32      6     4      5.6   0.0652     4 to 0   0.0625
+
+HELD

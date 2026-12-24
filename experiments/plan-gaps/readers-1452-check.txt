@@ -1,0 +1,39 @@
+133b at 200 m or deeper, start and length in s of its own time: 3 (0.08), 2588 (212.08), 4928 (157.60), 11931 (58.40), 20461 (0.08)
+133b from 20460 to 20463 s: least -4025 m, most 291 m
+  accelerometer: length of the vector 3.61 in the fault, median 1.01 and most 2.22 in the 15 min on either side
+  magnetometer: length of the vector 210.66 in the fault, median 50.50 and most 70.83 in the 15 min on either side
+  depth in the 15 min on either side: -0.4 to 3.2 m
+
+pressure       stay from  stays  joint  coda before  coda after  minutes between departures
+raw               10 m      2      0            0           0  17.6, 21.8
+raw               15 m      4      0            0           1  17.6, 21.8, 58.0, 6.2
+raw               25 m      4      0            0           1  17.6, 21.8, 58.0, 6.2
+raw               50 m      4      0            0           1  17.6, 21.8, 58.0, 6.2   (program)
+raw              100 m      4      0            0           1  17.6, 21.8, 58.0, 6.2
+raw              200 m      6      0            0           1  17.6, 77.9, 21.8, 114.4, 58.0, 6.2
+median 1 s        10 m      2      0            0           0  17.6, 21.8
+median 1 s        15 m      2      0            0           0  17.6, 21.8
+median 1 s        25 m      2      0            0           0  17.6, 21.8
+median 1 s        50 m      2      0            0           0  17.6, 21.8
+median 1 s       100 m      2      0            0           0  17.6, 21.8
+median 1 s       200 m      3      0            0           0  17.6, 77.9, 21.8
+median 5 s        50 m      2      0            0           0  17.6, 21.8
+median 5 s       200 m      3      0            0           0  17.6, 77.9, 21.8
+median 11 s       50 m      2      0            0           0  17.6, 21.8
+median 11 s      200 m      3      0            0           0  17.6, 77.9, 21.8
+
+checks.py of #1452 on the pressure with a 1 s median:
+dives below 200 m that follow a stay: 133a 6, 133b 2
+stays with both up: 2; minutes between the two departures: least 17.6, median 19.7, most 21.8
+133a: 0 of 6 departures within 1 min of one by 133b, 0 within 5 min
+  together = within 2 min: 0 of 2 stays
+  together = within 5 min: 0 of 2 stays
+  together = within 10 min: 0 of 2 stays
+  surface = above 5 m: 2 stays, 0 together
+  surface = above 25 m: 2 stays, 0 together
+  133a alone, own codas list: 6 departures, a coda in the 2 min before 0, after 1
+    depth when a coda is listed: above 10 m 4%, median 124 m
+  133b alone, own codas list: 2 departures, a coda in the 2 min before 0, after 0
+    depth when a coda is listed: above 10 m 20%, median 58 m
+the departures within 1 min of each other that the rule leaves out:
+single departures within the hours with listed codas: 8; a coda in the 2 min after 1, at random times 0.5

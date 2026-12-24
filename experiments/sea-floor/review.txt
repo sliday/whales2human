@@ -1,0 +1,54 @@
+1. ONE DATE LEFT OUT, AND EACH DATE ALONE. One slope for the hunts that are scored. 1,999 shifted floors, so p moves by about .01 between runs
+all three dates                                follow +0.45 (chance +0.00) p 0.0220 | slope +0.45 | agreement +0.57, floor out +0.47, drop +0.10 (chance +0.02) p 0.0320
+                                               takes out  17% | alone the rule would say NOT THE SEA FLOOR
+without 03-27                                  follow +0.44 (chance -0.00) p 0.0385 | slope +0.46 | agreement +0.56, floor out +0.46, drop +0.10 (chance +0.02) p 0.0450
+                                               takes out  18% | alone the rule would say NOT THE SEA FLOOR
+without 03-28                                  follow +0.11 (chance +0.01) p 0.3000 | slope +0.13 | agreement +0.52, floor out +0.51, drop +0.00 (chance +0.02) p 0.5790
+                                               takes out   1% | alone the rule would say NOT THE SEA FLOOR
+without 03-29                                  follow +0.69 (chance +0.00) p 0.0005 | slope +0.60 | agreement +0.64, floor out +0.36, drop +0.28 (chance +0.04) p 0.0025
+                                               takes out  44% | alone the rule would say UNDECIDED
+only 03-27                                     follow +0.58 (chance -0.01) p 0.0480 | slope +0.36 | agreement +0.68, floor out +0.63, drop +0.05 (chance +0.05) p 0.3865
+                                               takes out   7% | alone the rule would say NOT THE SEA FLOOR
+only 03-28                                     follow +0.71 (chance +0.02) p 0.0035 | slope +0.64 | agreement +0.63, floor out +0.30, drop +0.33 (chance +0.06) p 0.0020
+                                               takes out  53% | alone the rule would say THE SEA FLOOR
+only 03-29                                     follow -0.00 (chance +0.01) p 0.5220 | slope -0.00 | agreement +0.50, floor out +0.50, drop -0.00 (chance +0.03) p 0.7340
+                                               takes out  -0% | alone the rule would say NOT THE SEA FLOOR
+only 03-28, without the hunts at the floor     follow +0.85 (chance -0.01) p 0.0005 | slope +0.66 | agreement +0.85, floor out +0.53, drop +0.32 (chance +0.05) p 0.0160
+                                               takes out  38% | alone the rule would say UNDECIDED
+only 03-28, a straight line in time taken out of depth and floor of each whale: follow +0.69, agreement +0.62, floor out +0.35, takes out 44% (no chance drawn)
+
+2. THE DATE TABLE WITH THE ONE SLOPE OF THE SCORE. The table on the page fits a slope for each date
+03-27: slope of the date +0.36: +0.68 to +0.63, takes out   7% | slope of the score +0.45: +0.68 to +0.62, takes out   8%
+03-28: slope of the date +0.64: +0.63 to +0.30, takes out  53% | slope of the score +0.45: +0.63 to +0.35, takes out  44%
+03-29: slope of the date -0.00: +0.50 to +0.50, takes out  -0% | slope of the score +0.45: +0.50 to +0.52, takes out  -3%
+
+3. HOW MANY HUNTS ARE AT THE FLOOR?
+of 219 hunts the greatest depth of the dive ends: more than 100 m below the chart 11, 0 to 100 m below 42, 0 to 100 m above 53, more than 100 m above 113
+within 100 m of the charted floor, above or below: 95. The 106 of the page also count the 11 that end more than 100 m below the chart
+
+4. THE SAME PLACE AT ANOTHER HOUR: WHICH DATES, WHICH HUNTS, HOW SURE
+under 0.5 km, same time, two whales          45 pairs of hunts:  81 m in the median (pairs drawn again: 95%  50 to 121 m), chance 138 m, p 0.0340
+                                           dates of the two hunts: 03-27 and 03-27 11, 03-28 and 03-28 22, 03-29 and 03-29 12 | 74 hunts in all, the two most used: one of 4400837 in 2 pairs, one of 4400837 in 2 pairs
+under 0.5 km, 1 to 6 h apart, two whales     19 pairs of hunts: 214 m in the median (pairs drawn again: 95%  93 to 375 m), chance 196 m, p 0.6230
+                                           dates of the two hunts: 03-28 and 03-28 2, 03-29 and 03-29 17 | 19 hunts in all, the two most used: one of 4405841 in 5 pairs, one of 4400837 in 4 pairs
+over 3 km, same time, two whales             17 pairs of hunts: 114 m in the median (pairs drawn again: 95%  67 to 197 m), chance 138 m, p 0.3830
+                                           dates of the two hunts: 03-27 and 03-27 6, 03-29 and 03-29 11 | 26 hunts in all, the two most used: one of 4400837 in 3 pairs, one of 4400837 in 2 pairs
+over 3 km, 1 to 6 h apart, two whales      2385 pairs of hunts: 109 m in the median (pairs drawn again: 95% 102 to 119 m), chance 130 m, p 0.0135
+over 3 km, 1 to 6 h apart, any whales      3450 pairs of hunts: 109 m in the median (pairs drawn again: 95% 104 to 118 m), chance 128 m, p 0.0085
+
+5. HOW GOOD ARE THE PLACES? Fixes of the four whales from the start of their records to the end of the last scored date
+394 fixes: HDOP median 12.9, over 10 in 251, over 20 in 94. Satellites: 4 in 44, 5 in 85, 6 or more in 265. None is marked as an outlier in the file and none is left out by the plan
+a fix left out and found again on the line between its neighbours, 386 fixes: off by 0.26 km in the median, a tenth by more than 1.06 km. The charted floor there differs by 7 m in the median, a tenth by more than 44 m
+only fixes with HDOP up to 10: 99 matches      follow +0.35 (chance -0.00) p 0.0310 | slope +0.34 | agreement +0.47, floor out +0.41, drop +0.07 (chance +0.02) p 0.0800
+                                               takes out  14% | alone the rule would say NOT THE SEA FLOOR
+only fixes with HDOP up to 20: 182 matches     follow +0.44 (chance +0.00) p 0.0230 | slope +0.45 | agreement +0.57, floor out +0.47, drop +0.09 (chance +0.02) p 0.0325
+                                               takes out  17% | alone the rule would say NOT THE SEA FLOOR
+
+6. CAN THE RULE TELL HALF A FLOOR FROM NO FLOOR? Made-up seas as in the plan, 200 each, 199 shifted floors, memory 1 h
+real result for comparison: agreement +0.57, follow +0.45, the floor takes out 17%
+company place off 0.0 km, chart wrong   0 m: agreement +0.53, follow +0.01, floor takes out   2% (17% or less in 99% of seas) | rule: NOT THE SEA FLOOR 100%
+both    place off 0.5 km, chart wrong   0 m: agreement +0.54, follow +0.58, floor takes out  34% (17% or less in  8% of seas) | rule: UNDECIDED 60%, NOT THE SEA FLOOR 25%, THE SEA FLOOR 15%
+both    place off 1.0 km, chart wrong 100 m: agreement +0.51, follow +0.46, floor takes out  23% (17% or less in 36% of seas) | rule: NOT THE SEA FLOOR 62%, UNDECIDED 34%, THE SEA FLOOR 3%
+both    place off 1.0 km, chart wrong 150 m: agreement +0.52, follow +0.41, floor takes out  16% (17% or less in 58% of seas) | rule: NOT THE SEA FLOOR 80%, UNDECIDED 18%, THE SEA FLOOR 2%
+floor   place off 1.0 km, chart wrong 100 m: agreement +0.50, follow +0.63, floor takes out  58% (17% or less in  0% of seas) | rule: THE SEA FLOOR 66%, UNDECIDED 32%, NOT THE SEA FLOOR 2%
+floor   place off 1.0 km, chart wrong 150 m: agreement +0.52, follow +0.56, floor takes out  37% (17% or less in  9% of seas) | rule: UNDECIDED 56%, NOT THE SEA FLOOR 25%, THE SEA FLOOR 18%

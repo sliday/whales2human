@@ -1,0 +1,19 @@
+S19A, where the lead was found
+   wearer: joint 157/72.2, clean 88/69.5, RR 1.72 (95% 1.33 to 2.45)
+      by date: 061 88/23.1 x1.18 078 10/4.7 x2.05 085 27/16.1 x2.02 090 7/8.3 x2.12 091 3/4.3 x1.75 097 1/1.1 x0.71 100 8/4.0 x1.91 103 0/3.6 106 4/2.4 x7.33 114 2/1.2 x1.97 115 0/0.5 119 3/1.1 134 4/1.8 x0.98
+   non-wearer: joint 133/123.0, clean 260/207.4, RR 0.86 (95% 0.68 to 1.48)
+      by date: 061 85/41.8 x0.92 078 6/7.6 x0.70 085 14/24.1 x0.76 090 6/14.1 x0.81 091 2/7.7 x0.65 097 2/2.1 x0.97 100 4/7.6 x2.01 103 2/6.1 x0.39 106 2/3.8 x1.83 114 1/1.8 x0.51 115 0/1.2 119 6/1.9 x2.25 134 3/3.2 x1.99
+
+Whose are the early returns? Pulse interval within 0.15 ms of the tag's median
+   early returns: 150/157 = 0.955, no pulse interval 0
+   other wearer codas: 931/991 = 0.939, no pulse interval 0
+   early returns that are disputed codas: 0 of 157
+
+May 2018 (S04), 76 joint starts
+   wearer codas disputed: 9
+   early returns that are disputed codas: 0 of 26
+   wearer: joint 26/11.7, clean 28/20.3, RR 1.61 (95% 0.77 to 3.03)
+      by date: 140 26/9.8 x1.66 143 0/1.9
+READING: undecided
+   non-wearer: joint 30/30.0, clean 17/30.6, RR 1.80 (95% 1.15 to 5.06)
+      by date: 140 26/24.7 x1.48 143 4/5.3 x3.57

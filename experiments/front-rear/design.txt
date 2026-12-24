@@ -1,0 +1,13 @@
+468 pair-minutes with both depths, 255 usable, 90 pairs, 43 recordings, 13 station-days
+  2019-2020: 116 pair-minutes, 9 station-days
+  2017-2018: 139 pair-minutes, 4 station-days
+  largest days: ble20180910 35%, ble20200626 17%, ble20180911 13%, ble20200706 8%
+random front label for each pair, 200 worlds. Share of the front's movement copied: mean index, seen, seen the wrong way, true index inside
+  0.0: -0.001 (sd 0.082), seen 5.0%, wrong way 4.0%, inside 91.0%
+  0.1: +0.088 (sd 0.081), seen 15.0%, wrong way 0.0%, inside 91.5%
+  0.2: +0.177 (sd 0.082), seen 31.5%, wrong way 0.0%, inside 93.5%
+  0.3: +0.266 (sd 0.085), seen 65.5%, wrong way 0.0%, inside 93.0%
+  0.4: +0.355 (sd 0.088), seen 81.0%, wrong way 0.0%, inside 93.0%
+  0.5: +0.444 (sd 0.093), seen 90.0%, wrong way 0.0%, inside 93.5%
+  0.7: +0.622 (sd 0.106), seen 100.0%, wrong way 0.0%, inside 93.5%
+  1.0: +0.889 (sd 0.130), seen 100.0%, wrong way 0.0%, inside 95.0%

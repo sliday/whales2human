@@ -1,0 +1,105 @@
+# T-1429 · A whale's 6-second click-rate shift did not positively predict another whale's next click-rate shift on California Current vertical stereo arrays
+
+[#1429](https://github.com/DenisSergeevitch/whales2human/pull/1429) · Stage 4 (`LISTENER`) · `@meowfield` with Google Antigravity · 2026-12-22 · Pre-registered test · [Frozen plan](../../experiments/california-rate-coupling-plan.md) · [Manifest](../../experiments/california-rate-coupling-manifest.tsv) · [Primary scorer](../../experiments/california_rate_coupling.py) · [Independent checker](../../experiments/california_rate_coupling_check.py) · [Derived pairs](../../experiments/california-rate-coupling-pairs.jsonl) · [Derived table](../../experiments/california-rate-coupling-rows.tsv) · [File counts](../../experiments/california-rate-coupling-files.tsv) · [Archive SHA-256](../../experiments/california-rate-coupling-archives.sha256) · [Offline replay](../../experiments/california_rate_coupling_replay_table.py)
+
+**Overall verdict: `FAIL` (not supported), resting on `Δ_r` (circular-shift partial correlation) and held-out LODO forecast gain (`M0` vs `M1`).** Across `64` streamed 2-channel vertical-stereo FLAC recordings (`2.79 GB`, `27` calendar dates across `PASCAL 2016` [S285P](../../SOURCES.md#s285p-pascal-recordings) and `CCES 2018` [S279A](../../SOURCES.md#s279a-california-current-audio)), a vertically separated click train `A`'s recent 6-second log click-rate shift `u_A(t0)` did **not** positively predict a second vertically separated train `B`'s post-guard (`[t0 + 1.0, t0 + 7.0) s`) log click-rate shift beyond `B`'s own prior pace persistence, broadband noise-floor slope, and `999` within-file click-timestamp circular-shift permutations. **Important gate limitation:** because every eligible pair is scored in both orders (`A->B` and `B->A`), reversing time simply swaps the roles (`A` leading `B` forward becomes `B` leading `A` in reverse), so the pre-registered reverse-time gate cannot detect a planted directed lead and is **not** counted as independent evidence here (see [Methodological disclosures](#methodological-disclosures-and-review-revisions) below; no new audio run is needed because `P2_DISJOINT_DENSE` already fails on both `Δ_r` and held-out forecast gain, with or without the dev-hour overlap date `2018-08-01`). No discovery changed and the progress bar stays unchanged.
+
+- **`P1_UNTOUCHED` (4 scored strictly untouched dates, 490 windows, 18 ordered pairs; `< 5` dates -> `INCONCLUSIVE` underpowered per frozen plan):** `r_obs = −0.0739`, `Δ_r = −0.0619` (`95%` Student-t CI `[−0.1670, +0.0432]`, `p_shift = 0.4910`, `p_date = 0.1575`), `LODO MSE_gain = +0.00794` (`1.05054 → 1.04260`, negative-slope fit on 4 dates), secondary `A_BURST` contrast `−0.1065` (`4` dates).
+- **`P2_DISJOINT_DENSE` (7 scored file-disjoint high-density dates across `CCES 2018` [5 d] and `PASCAL 2016` [2 d], 3,518 windows, 130 ordered pairs -> `FAIL`):** `r_obs = −0.0250`, `Δ_r = −0.0230` (`95%` Student-t CI `[−0.1189, +0.0728]`, `p_shift = 0.7000`, `p_date = 0.5776`), `LODO MSE_gain = −0.00050` (`1.02144 → 1.02193`, loses to recipient persistence `M0`), secondary `A_BURST` contrast `−0.1611` (`7` dates).
+- **`P2_DISJOINT_DENSE` without dev-hour overlap date `2018-08-01` (6 scored dates, 3,440 windows, 126 ordered pairs -> `FAIL` stands):** `r_obs = −0.0060` (`−0.005973`), `Δ_r = +0.0015` (`+0.001460`, `95%` Student-t CI `[−0.1244, +0.1273]`, `p_shift = 0.9780`, `p_date = 0.9774`), `LODO MSE_gain = −0.00051` (`0.99662 → 0.99713`, still loses to `M0`), secondary `A_BURST` contrast `−0.0775` (`6` dates).
+- **`+1.037 s` channel-shift decoy control (all 64 FLACs):** Matched stereo clicks fell **`16,212 → 1,701` (`89.51%` collapse)**, yielding **`0` decoy tracks and `0` decoy eligible pairs on all `64/64` files**. We disclose explicitly that `89.51%` is below the frozen `98%` numeric click-collapse threshold because dense multi-whale choruses produce ~10% chance coincidences inside `±7 ms` (for example, `1,887 → 205` on `2016-09-09`), even though zero coherent tracks or pairs survive.
+
+## Pre-registration and archive survey
+
+Plan commit `51eec8e10` froze [california-rate-coupling-plan.md](../../experiments/california-rate-coupling-plan.md) and [california_rate_coupling.py](../../experiments/california_rate_coupling.py) before downloading any held-out audio; PR [#1429](https://github.com/DenisSergeevitch/whales2human/pull/1429) was opened as a draft to claim Track `T-1429`. Both frozen files remain unchanged. Two pure mechanical fixes preceded any scored outcome and are disclosed openly:
+1. Commit `000bce82a` restored the exact 64-file [manifest](../../experiments/california-rate-coupling-manifest.tsv) after an in-place CRLF-to-LF shell one-liner truncated it to `0` bytes prior to any download.
+2. Commit `54fddb842` replaced an exact-divisible `reshape` in the decimated clipping mask with padding (`(-len) % step`) after file #4 crashed in preprocessing. The exact four files opened before that crash and their observed outputs were:
+   - File #1 `SM3-3_0_1_20180819_021800.flac` (`P1_UNTOUCHED`, `cces d4`, `2018-08-19`, `256 kHz`): `0` clicks, `0` tracks, `0` pairs.
+   - File #2 `SM3-3_0_1_20180819_023800.flac` (`P1_UNTOUCHED`, `cces d4`, `2018-08-19`, `256 kHz`): `67` clicks, `1` track, `0` pairs.
+   - File #3 `SM3-3_0_1_20180819_025800.flac` (`P1_UNTOUCHED`, `cces d4`, `2018-08-19`, `256 kHz`): `26` clicks, `0` tracks, `0` pairs.
+   - File #4 `1678016538.180917151804.flac` (`P1_UNTOUCHED`, `cces d8`, `2018-09-17`, `288 kHz`): raised `ValueError` inside `preprocess_stereo` because its frame count was not divisible by decimation step `3` (crashed before click detection). Zero pairs had been scored, and zero scientific thresholds, windows, filters, or verdict gates changed.
+
+Why `S279A` + `S285P`: [SMBARC](../../SOURCES.md#smbarc-mbarc-flip-raw-audio) was retired in `T-1207` (timing violations and `0` confirmed sperm whale encounters in `196.76 s`), [S2BM](../../SOURCES.md#s2bm-bombyx) has only two short supplementary WAVs from one encounter, [S365O](../../SOURCES.md#s365o-azores-arrival-angles) holds PDF figures only, [S744A](../../SOURCES.md#s744a-azores-click-trains) is a single tagged whale, and [SADEON](../../SOURCES.md#sadeon-adeon-4-channel-bottom-lander-acoustic-archive) has already been extensively mined across `T-1060`, `T-1152`, `#1255`, and `#1302`. In contrast, `S279A` (`CCES 2018`, `47,235` unused GCS FLACs) and `S285P` (`PASCAL 2016`, `51,857` unused GCS FLACs) provide openly downloadable `192–576 kHz` 2-channel vertical-stereo drifter audio (`~23–58 MB` per 120 s FLAC, streamed one file at a time with `< 65 MB` peak disk). All `585` filenames appearing in `shared-drift.sha256`, `shared-repeat.sha256`, `late-arrivals.sha256`, `late-cces.sha256`, `beam-cces.sha256`, and open PR manifests `#279`, `#285`, and `#410` were excluded; `P1_UNTOUCHED` additionally excluded every calendar date appearing in those manifests.
+
+## Methodological disclosures and review revisions
+
+Following maintainer review on [#1429](https://github.com/DenisSergeevitch/whales2human/pull/1429), four limitations of the frozen design are stated explicitly (the frozen plan and primary scorer remain unmodified):
+
+1. **Reverse-time gate cannot detect a planted directed lead under both-order scoring:** `california_rate_coupling.py` (line 839) scores every eligible undirected pair in both orders (`A->B` and `B->A`). If `A` genuinely leads `B` forward in time, reversing time makes `B` lead `A`, which is picked up by the `B->A` row; forward and reverse averages cancel. As verified by the maintainer's independent simulation of planted directed leads across 12 dates and 12 repeats, scoring `A->B` only gave `0.243` forward vs `0.061` reversed, whereas scoring both orders gave `0.138` forward vs `0.141` reversed and passed the reverse-time gate `0/12` times. Accordingly, the reverse-time placebo is **non-diagnostic** here and is **excluded from the verdict basis**. The `FAIL` verdict rests strictly on `Δ_r` (within-file click-timestamp circular-shift null and across-date t-test) and held-out LODO Ridge forecast gain (`M0` vs `M1`), both of which remain valid under both-order scoring and fail decisively.
+2. **Self-test discrepancy vs Plan section 5.5:** Frozen plan section 5.5 stated that `--selftest` would test planted coupling in synthetic two-channel waveforms. In the frozen script `california_rate_coupling.py`, `--selftest` tested synthetic two-channel waveform detection, echo veto, and channel-shift decoy separately, then injected the coupled-burst positive control directly as single-order (`0->1` only) click-time records rather than two-channel waveforms scored in both orders. Because only `"0->1"` was planted, `--selftest` missed the both-order reverse-time cancellation noted above.
+3. **Development-hour overlap in `P2_DISJOINT_DENSE` (`2018-08-01` and `2016-09-04`):** Although all 64 manifest filenames are disjoint from all prior and development files, two `P2_DISJOINT_DENSE` dates share a drift and UTC hour with recordings inspected during development (plan section 2):
+   - **`2018-08-01` (`CCES d4`, hour `01:00` UTC):** Development files `SM3-3_0_1_20180801_012000.flac` and `SM3-3_0_1_20180801_012400.flac` (`beam-cces.sha256`) share the drift and hour with `P2` manifest files `SM3-3_0_1_20180801_010000.flac` (`4` ordered pairs, `78` windows) and `SM3-3_0_1_20180801_015600.flac` (`0` pairs). Dropping `2018-08-01` leaves **`6` non-overlapping `P2` dates (`126` ordered pairs, `3,440` windows)** with `r_obs = −0.0060`, `Δ_r = +0.0015` (`95%` CI `[−0.1244, +0.1273]`, `p_shift = 0.9780`, `p_date = 0.9774`), and `LODO MSE_gain = −0.00051` (`0.99662 → 0.99713`), so the `FAIL` verdict stands unchanged.
+   - **`2016-09-04` (`PASCAL d18`, hour `22:00` UTC):** Development file `DASBR4_20160904_224000.flac` (`late-arrivals.sha256`) shares the drift and hour with `P2` manifest files `DASBR4_20160904_220000.flac` and `DASBR4_20160904_223600.flac`. Both yielded `0` eligible pairs (`0` windows) and therefore never entered any scored `P2` statistic.
+4. **Low expected yield on `P1_UNTOUCHED`:** The `12` untouched `P1` hours held only `10–89` `S285A` `Pm` marks per hour (versus `121–7,947` in `P2`), explaining why only `6/36` files (`4/12` dates) yielded eligible simultaneous pairs and leaving `P1` underpowered (`< 5` dates -> `INCONCLUSIVE`).
+
+## Funnel and coverage
+
+| Panel | Files | Dates | Files w/ clicks | Files w/ ≥2 tracks | Files w/ eligible pairs | Real clicks | Decoy clicks | Real / decoy tracks | Vetoed pairs | Ordered pairs | Windows | `A_BURST` / ord / `rapid≥2` |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `P1_UNTOUCHED` | 36 | 12 | 29 | 12 | 6 | 7,389 | 625 | 43 / 0 | 24 | 18 | 490 | 196 / 150 / 146 |
+| `P2_DISJOINT_DENSE` | 28 | 15 | 24 | 16 | 10 | 8,823 | 1,076 | 74 / 0 | 96 | 130 | 3,518 | 1,536 / 1,203 / 1,130 |
+| `P2` excl. `2018-08-01` (dev-hr) | 26 | 14 | 22 | 14 | 9 | 8,440 | 1,056 | 69 / 0 | 94 | 126 | 3,440 | 1,524 / 1,180 / 1,119 |
+| **Total (manifest)** | **64** | **27** | **53** | **28** | **16** | **16,212** | **1,701** | **117 / 0** | **120** | **148** | **4,008** | **1,732 / 1,353 / 1,276** |
+
+Dates with `0` eligible pairs (kept visible, no replacement):
+- `P1_UNTOUCHED` (`8/12` unscored): `2016-08-28`, `2016-09-02`, `2016-09-03`, `2018-08-19`, `2018-09-17`, `2018-10-07`, `2018-11-01`, `2018-11-08`.
+- `P2_DISJOINT_DENSE` (`8/15` unscored): `2016-09-04` *(also shares dev hour `22:00` on `d18`)*, `2016-09-10`, `2016-09-14`, `2016-09-25`, `2016-09-28`, `2018-08-10`, `2018-08-18`, `2018-11-14`.
+
+Full per-file click, track, veto, pair, and decoy counts live in [california-rate-coupling-files.tsv](../../experiments/california-rate-coupling-files.tsv), all `148` ordered pairs (derived click times and 1-s noise bins, `516 KiB`, SHA-256 `40291ddf2435fb0deb6cd982533eb6c6e04b085472b2b05023b17beb770ad8ad`) live in [california-rate-coupling-pairs.jsonl](../../experiments/california-rate-coupling-pairs.jsonl), and all `64` 64-character SHA-256 archive checksums live in [california-rate-coupling-archives.sha256](../../experiments/california-rate-coupling-archives.sha256).
+
+## Date-level results
+
+| Panel | Date (UTC) | Windows | `A_BURST` / ord | `r_obs` | `r_shift_eq` | `Δ_d` (fwd) | `LODO M0` | `LODO M1` | Burst diff | Note |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| `P1_UNTOUCHED` | `2018-09-28` | 306 | 124 / 108 | −0.0467 | +0.0151 | −0.0618 | 0.84272 | 0.83462 | +0.1639 | |
+| `P1_UNTOUCHED` | `2018-09-29` | 46 | 19 / 14 | −0.1188 | −0.0256 | −0.0932 | 0.90261 | 0.91398 | +0.6525 | |
+| `P1_UNTOUCHED` | `2018-10-04` | 70 | 38 / 14 | +0.0184 | −0.0115 | +0.0299 | 1.43460 | 1.41208 | −0.4450 | |
+| `P1_UNTOUCHED` | `2018-11-02` | 68 | 15 / 14 | −0.1486 | −0.0260 | −0.1226 | 1.02224 | 1.00972 | −0.7972 | |
+| `P2_DISJOINT_DENSE` | `2016-09-09` | 2,092 | 1,112 / 830 | +0.0030 | −0.0007 | +0.0037 | 0.86323 | 0.86339 | +0.0369 | |
+| `P2_DISJOINT_DENSE` | `2016-09-27` | 64 | 29 / 11 | +0.1290 | −0.0220 | +0.1509 | 1.56205 | 1.56276 | +0.0393 | |
+| `P2_DISJOINT_DENSE` | `2018-08-01` | 78 | 12 / 23 | −0.1389 | −0.0292 | −0.1097 | 1.17731 | 1.17742 | −0.6627 | shares dev drift 4 / hr 01 |
+| `P2_DISJOINT_DENSE` | `2018-10-19` | 74 | 47 / 36 | −0.1657 | +0.0082 | −0.1739 | 0.66069 | 0.66196 | −0.0004 | |
+| `P2_DISJOINT_DENSE` | `2018-11-10` | 934 | 229 / 245 | −0.0376 | +0.0071 | −0.0447 | 0.78626 | 0.78621 | +0.0114 | |
+| `P2_DISJOINT_DENSE` | `2018-11-12` | 102 | 31 / 18 | +0.0090 | +0.0249 | −0.0159 | 0.86343 | 0.86357 | −0.6220 | |
+| `P2_DISJOINT_DENSE` | `2018-11-20` | 174 | 76 / 40 | +0.0264 | −0.0018 | +0.0282 | 1.23709 | 1.23824 | +0.0696 | |
+
+*(Non-diagnostic descriptive reverse-time values computed by the frozen primary scorer are preserved in the run archive for completeness only — `P1 Δ_rev = +0.0714`, `P2 Δ_rev = +0.0202`, `P2` excl. `2018-08-01 Δ_rev = +0.0293` — and carry no verdict weight under both-order scoring.)*
+
+## Panels, dev-overlap exclusion, and subgroups
+
+| Subset | Dates | Windows | `r_obs` | `Δ_r` (`95%` t-CI) | `p_shift` | `p_date` | `LODO gain` | Burst diff | Role |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| `P1_UNTOUCHED` (frozen) | 4 | 490 | −0.0739 | −0.0619 (`[−0.1670, +0.0432]`) | 0.4910 | 0.1575 | +0.00794 | −0.1065 | Primary (`INCONCLUSIVE`, `< 5` d) |
+| `P2_DISJOINT_DENSE` (frozen) | 7 | 3,518 | −0.0250 | −0.0230 (`[−0.1189, +0.0728]`) | 0.7000 | 0.5776 | −0.00050 | −0.1611 | Frozen (`FAIL`; includes `2018-08-01`) |
+| `P2_WITHOUT_2018_08_01` | 6 | 3,440 | −0.0060 | +0.0015 (`[−0.1244, +0.1273]`) | 0.9780 | 0.9774 | −0.00051 | −0.0775 | Dev-hour overlap removed (`FAIL`) |
+| `ALL_POOLED` | 11 | 4,008 | −0.0428 | −0.0356 (`[−0.0979, +0.0268]`) | 0.4930 | 0.2325 | −0.00059 | −0.1412 | Descriptive |
+| `ALL_WITHOUT_2018_08_01` | 10 | 3,930 | −0.0332 | −0.0259 (`[−0.0932, +0.0415]`) | 0.6300 | 0.4077 | −0.00068 | −0.0891 | Descriptive (no dev-hr overlap) |
+| `CCES_2018` | 9 | 1,852 | −0.0669 | −0.0609 (`[−0.1171, −0.0047]`) | 0.2240 | 0.0371 | −0.00039 | −0.1811 | Descriptive subgroup |
+| `PASCAL_2016` | 2 | 2,156 | +0.0660 | +0.0965 (`[−1.0944, +1.2874]`) | 0.4140 | 0.4908 | −0.05709 | +0.0381 | Descriptive subgroup |
+| `SM3_ONLY` | 6 | 3,450 | −0.0199 | −0.0167 (`[−0.0745, +0.0410]`) | 0.7300 | 0.4897 | −0.00089 | −0.2686 | Descriptive subgroup |
+| `SOUNDTRAP_ONLY` | 5 | 558 | −0.0702 | −0.0574 (`[−0.2200, +0.1051]`) | 0.5800 | 0.3823 | −0.00998 | +0.0116 | Descriptive subgroup |
+| `SEP_GE_1p5MS` | 7 | 2,018 | −0.0648 | −0.0823 (`[−0.1652, +0.0007]`) | 0.2070 | 0.0514 | −0.00093 | −0.1373 | Descriptive sensitivity |
+| `P1_UNTOUCHED` (`+3 s` guard) | 4 | 484 | −0.0468 | −0.0386 (`[−0.2315, +0.1543]`) | 0.6890 | 0.5693 | +0.00056 | −0.0473 | Descriptive sensitivity |
+| `P2_DISJOINT_DENSE` (`+3 s` guard) | 7 | 3,436 | −0.0130 | −0.0159 (`[−0.0594, +0.0277]`) | 0.7940 | 0.4070 | −0.00036 | −0.0352 | Descriptive sensitivity |
+
+In both `P2_DISJOINT_DENSE` and `ALL_POOLED`, raising the vertical separation threshold to `≥ 1.5 ms` moved `Δ_r` further negative (`−0.0823`) and flipped the single positive small date (`2016-09-27`, `n = 64` → `32`) from `+0.1509` to **`−0.1481`**. The two densest dates in the entire study (`2016-09-09`, `2,092` windows; `2018-11-10`, `934` windows) yielded `Δ_d = +0.0037` and `−0.0447` respectively, both consistent with zero under the circular-shift null.
+
+## Independent verification and offline replay
+
+1. **Exact offline click-shift replay (`~12.3 s`, zero downloads):** `california_rate_coupling_replay_table.py` reads the committed derived click times and 1-s noise bins in [california-rate-coupling-pairs.jsonl](../../experiments/california-rate-coupling-pairs.jsonl) (`148` ordered pairs), cross-checks all `4,008` windows against [california-rate-coupling-rows.tsv](../../experiments/california-rate-coupling-rows.tsv), and verifies all `64` 64-character checksums in [california-rate-coupling-archives.sha256](../../experiments/california-rate-coupling-archives.sha256). Using the exact same `999` click-timestamp circular shifts (`seed = 20261222`), it reproduces all reported primary statistics to `< 1e-4` (from 3-decimal `noise_db` and 5-decimal click times in the JSONL):
+   - `P1_UNTOUCHED`: `4` dates, `490` windows, `r_obs = −0.073948`, `Δ_r = −0.061946` (`[−0.1670, +0.0432]`, `p_shift = 0.4910`, `p_date = 0.1573`), `LODO MSE_gain = +0.007942`, `burst_diff = −0.1065`.
+   - `P2_DISJOINT_DENSE`: `7` dates, `3,518` windows, `r_obs = −0.024965`, `Δ_r = −0.023050` (`[−0.1189, +0.0728]`, `p_shift = 0.7000`, `p_date = 0.5776`), `LODO MSE_gain = −0.000497`, `burst_diff = −0.1611`.
+   - `P2_WITHOUT_2018_08_01`: `6` dates, `3,440` windows, `r_obs = −0.005973`, `Δ_r = +0.001460` (`[−0.1244, +0.1273]`, `p_shift = 0.9780`, `p_date = 0.9774`), `LODO MSE_gain = −0.000513`, `burst_diff = −0.0775`.
+   - `ALL_POOLED_DESCRIPTIVE`: `11` dates, `4,008` windows, `r_obs = −0.042777`, `Δ_r = −0.035585` (`p_shift = 0.4930`), `LODO MSE_gain = −0.000586`.
+   - `ALL_WITHOUT_2018_08_01`: `10` dates, `3,930` windows, `r_obs = −0.033163`, `Δ_r = −0.025862` (`p_shift = 0.6300`), `LODO MSE_gain = −0.000679`.
+2. **Independent zero-shared-code checker ([california_rate_coupling_check.py](../../experiments/california_rate_coupling_check.py)):** Uses FFT raised-cosine bandpass (vs Butterworth `sosfiltfilt`), FFT cross-correlation (vs `scipy.signal.correlate`), greedy NMS peak picking (vs `find_peaks`), and pure-NumPy normal-equations/pseudo-inverse regression (zero `scipy` imports).
+   - **6-file raw-audio FFT-detector audit:** `6/6` SHA-256 hashes verified; `0` decoy tracks on `6/6` files (`clicks`: `0` vs `0`, `1,021` vs `998`, `231` vs `230`, `0` vs `2`, `56` vs `88`, `708` vs `624`); `tracks`/`pairs` matched exactly on `5/6` files, while on the densest chorus file `SM3-3_0_1_20181120_015600.flac` the independent FFT checker found `6` tracks / `6` ordered pairs vs `8` tracks / `12` ordered pairs in the primary Butterworth scorer (boundary sensitivity between FFT and Butterworth filtering).
+   - **Full statistical replay (`--verify-stats` on [california-rate-coupling-pairs.jsonl](../../experiments/california-rate-coupling-pairs.jsonl)):** Both panels matched the primary scorer to `< 1e-4`: `P1_UNTOUCHED` (`dates 4/4`, `win 490/490`, `r_obs −0.073948` vs `−0.073924`, `Δ_r −0.061946` vs `−0.061925`, `LODO_gain +0.007942` vs `+0.007943`) and `P2_DISJOINT_DENSE` (`dates 7/7`, `win 3,518/3,518`, `r_obs −0.024965` vs `−0.024964`, `Δ_r −0.023050` vs `−0.023045`, `LODO_gain −0.000497` vs `−0.000497`).
+
+## Limits and what we do not claim
+
+- **No negative biological effect is claimed:** Every panel and subgroup fails the within-file circular-shift null (`p_shift = 0.2070–0.9780`), and dropping the dev-hour overlap date `2018-08-01` moves `P2` from `Δ_r = −0.0230` to `+0.0015` (`p_shift = 0.9780`).
+- **Reverse-time gate is non-diagnostic under both-order scoring:** As detailed above, time reversal swaps `A->B` and `B->A` roles and cannot isolate directionality; any future directed-coupling design must either fix a caller/recipient ordering in advance or use a control that survives symmetric pairing.
+- **2-channel vertical array limits:** Vertical elevation delay `tau` provides no azimuth, no range, no acoustic travel time between whales, no individual/species verification beyond band/spacing filters, and cannot prove that `B` heard `A`.
+- **Short 120 s duty-cycled clips:** Longer continuous multi-channel recordings with true 3D/calibrated localization, verified direct paths, and prey/noise monitoring remain necessary to rule out weaker (`|r| < 0.05`) or slower (`> 10 s`) rate coupling.
+- **No overlap with Dominica:** These results come exclusively from the Eastern North Pacific (`PASCAL 2016` and `CCES 2018`) and complement the negative foraging-click coupling results from Atlantic `ADEON` landers (`T-1060`, `T-1152`, `#1255`).

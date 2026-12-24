@@ -1,0 +1,2 @@
+15 tags, 2271 rows; Dominica 14, not named 1
+Dominica, where the method was built: 15 tags, 13 dates, slope +0.071 spreads (95% +0.025 to +0.108), plus on 11, gaps moved round -0.016, one-sided p 0.0020

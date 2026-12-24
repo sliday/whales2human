@@ -1,0 +1,78 @@
+S19A first views: 3016 valid codas, 12 invalid, 142 recordings, 13 dates
+Wearer codas dropped: {'no other voice in 15 s': 236, 'tie or unlabelled': 9, 'only copies': 6, 'disputed': 51}
+Anchors 846, with a next start within 15 s 806
+
+The published T36 sample
+ development: 427 anchors, 410 with a next start
+  companion joined: other next 39/116 = 0.336, clocks expect 62.8 = 0.542
+  nobody joined: other next 175/294 = 0.595, clocks expect 189.4 = 0.644
+ later: 93 anchors, 83 with a next start
+  companion joined: other next 9/26 = 0.346, clocks expect 12.7 = 0.489
+  nobody joined: other next 33/57 = 0.579, clocks expect 36.2 = 0.635
+
+Test 1. Main sample
+  companion joined: other next 98/262 = 0.374, clocks expect 138.5 = 0.529
+  nobody joined: other next 323/544 = 0.594, clocks expect 346.3 = 0.637
+raw log odds ratio: -0.894  95% -1.402 to -0.386  (recordings -1.322 to -0.605, dates -1.402 to -0.386, one-sided low -1.310)
+beta, beyond the clocks: -0.520  95% -0.913 to -0.241  (recordings -0.913 to -0.241, dates -0.851 to -0.189, one-sided low -0.861)
+  beta without one date: 061 -0.51 078 -0.41 085 -0.47 090 -0.53 091 -0.58 097 -0.48 100 -0.54 103 -0.58 106 -0.55 114 -0.51 115 -0.49 119 -0.51 134 -0.53
+
+Test 2. Who joined whom
+  dropped: {'joiner silent for 15 s': 50, 'tie or unlabelled': 4} no next start: 15
+  companion joined the wearer: other next 86/246 = 0.350, clocks expect 126.0 = 0.512
+  wearer joined the companion: other next 150/237 = 0.633, clocks expect 160.4 = 0.677
+raw: -1.166  95% -1.591 to -0.747  (recordings -1.591 to -0.747, dates -1.521 to -0.810, one-sided low -1.523)
+rho, beyond the clocks: -0.548  95% -1.020 to -0.076  (recordings -0.998 to -0.164, dates -1.020 to -0.076, one-sided low -0.934)
+
+VERDICT: 2 something is left, turn rule supported
+
+By date: joined, clocks | not joined, clocks | wearer joined, clocks
+  061  52/103 63.0 | 156/235 166.3 | 88/120 87.9
+  078  6/13 8.1 | 31/43 26.1 | 11/17 12.3
+  085  9/59 24.9 | 39/87 50.0 | 9/29 17.4
+  090  7/24 11.5 | 29/62 33.2 | 13/18 10.5
+  091  6/16 7.7 | 11/18 11.6 | 5/8 4.7
+  097  1/4 2.2 | 6/6 3.6 | 4/4 2.5
+  100  3/10 4.5 | 17/32 18.9 | 6/14 8.0
+  103  7/13 6.4 | 7/17 10.7 | 3/8 5.0
+  106  3/9 4.5 | 3/13 6.9 | 2/6 3.9
+  114  1/5 2.2 | 7/10 5.9 | 0/0 0.0
+  115  0/2 1.2 | 5/5 3.2 | 1/1 0.5
+  119  2/2 1.2 | 6/6 4.0 | 5/5 3.2
+  134  1/2 1.0 | 6/10 6.0 | 3/7 4.5
+
+Forecast error (Brier, dates equal)
+  training rate: 0.2518
+  training rate by overlap (T36): 0.2347
+  clocks, nothing fitted to outcomes: 0.2255
+  clocks + intercept + overlap: 0.2248
+  clocks beat the overlap rate on 8 of 13 dates
+
+Time since the companion's last start, at the forecast
+  0-1 s: 98/262 = 0.374, clocks 0.529
+  1-2 s: 164/258 = 0.636, clocks 0.673
+  2-3 s: 40/53 = 0.755, clocks 0.806
+  3-4 s: 24/31 = 0.774, clocks 0.786
+  4-5 s: 30/56 = 0.536, clocks 0.682
+  5-7 s: 38/73 = 0.521, clocks 0.561
+  7-16 s: 27/73 = 0.370, clocks 0.362
+
+Named checks
+ exact T36 sample: -0.683  95% -1.236 to -0.129  (recordings -1.261 to -0.336, dates -1.236 to -0.129, one-sided low -1.154)
+ clocks without pace: -0.542  95% -0.916 to -0.169  (recordings -0.929 to -0.262, dates -0.916 to -0.169, one-sided low -0.870)
+ one non-wearer voice: -0.555  95% -0.973 to -0.136  (recordings -0.979 to -0.197, dates -0.973 to -0.136, one-sided low -0.918)
+ without 2 March 2015: -0.660  95% -1.199 to -0.120  (recordings -1.072 to -0.259, dates -1.199 to -0.120, one-sided low -1.100)
+ pulse intervals differ: -0.454  95% -0.943 to +0.036  (recordings -0.886 to -0.136, dates -0.943 to +0.036, one-sided low -0.854)
+ clocks that see overlaps: -0.456  95% -0.846 to -0.170  (recordings -0.846 to -0.170, dates -0.780 to -0.132, one-sided low -0.780)
+ free slope: logit(p) x 0.849, beta -0.571
+ second tag views: -0.279  95% -1.026 to +0.469  (recordings -0.655 to -0.009, dates -1.026 to +0.469, one-sided low -0.892)
+ non-wearers on one clock: -0.275  95% -0.764 to +0.035  (recordings -0.764 to +0.035, dates -0.663 to +0.113, one-sided low -0.701)
+
+May 2018 (S04), clocks from S19A, non-wearers on one clock
+  399 valid codas, dropped {'disputed': 9, 'no other voice in 15 s': 75}, 139 anchors with a next start
+  companion joined: other next 14/33 = 0.424, clocks expect 18.1 = 0.548
+  nobody joined: other next 68/106 = 0.642, clocks expect 71.0 = 0.669
+  companion joined the wearer: other next 12/30 = 0.400, clocks expect 16.0 = 0.533
+  wearer joined the companion: other next 31/44 = 0.705, clocks expect 31.7 = 0.720
+  beta -0.402, raw -0.887, 140 -0.15, 143 -1.75
+  rho -0.503, raw -1.275, 140 -0.07, 143 -2.91

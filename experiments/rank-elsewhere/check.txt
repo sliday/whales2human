@@ -1,0 +1,27 @@
+spike worst = faster leg | whales 26 fixes 4506 spikes 0 moments 347
+spike worst = faster leg | whales 17 fixes 7118 spikes 33 moments 245
+   2007-03-27 to 2007-03-30 whales 5 pairs 9 moments 155 kept 155 days 4 score -0.0249
+   2007-04-03 to 2007-04-10 whales 7 pairs 9 moments 101 kept 100 days 6 score -0.1593
+   2008-04-20 to 2008-04-28 whales 4 pairs 5 moments 73 kept 72 days 6 score +0.0473
+   2008-04-30 to 2008-05-01 whales 4 pairs 5 moments 6 kept 4 days 1 score +0.3209
+   2008-06-29 to 2008-06-29 whales 3 pairs 3 moments 12 kept 12 days 1 score +0.3993
+   2011-07-18 to 2011-08-04 whales 5 pairs 4 moments 7 kept 0 days 0 score -
+   2013-07-14 to 2013-08-08 whales 2 pairs 1 moments 212 kept 207 days 17 score -0.2060
+   2013-08-04 to 2013-08-21 whales 2 pairs 1 moments 26 kept 9 days 3 score +0.0596
+  moments 592 kept 559 whales in scored groups 27
+PLANNED SCORE                                -0.0237 (-0.129 to +0.153)  p 0.368  7 groups 38 days
+spike worst = slower leg | whales 26 fixes 4506 spikes 0 moments 347
+spike worst = slower leg | whales 17 fixes 7118 spikes 33 moments 245
+   2007-03-27 to 2007-03-30 whales 5 pairs 9 moments 155 kept 155 days 4 score -0.0249
+   2007-04-03 to 2007-04-10 whales 7 pairs 9 moments 101 kept 100 days 6 score -0.1593
+   2008-04-20 to 2008-04-28 whales 4 pairs 5 moments 73 kept 72 days 6 score +0.0473
+   2008-04-30 to 2008-05-01 whales 4 pairs 5 moments 6 kept 4 days 1 score +0.3209
+   2008-06-29 to 2008-06-29 whales 3 pairs 3 moments 12 kept 12 days 1 score +0.3993
+   2011-07-18 to 2011-08-04 whales 5 pairs 4 moments 7 kept 0 days 0 score -
+   2013-07-14 to 2013-08-08 whales 2 pairs 1 moments 212 kept 207 days 17 score -0.2060
+   2013-08-04 to 2013-08-21 whales 2 pairs 1 moments 26 kept 9 days 3 score +0.0596
+  moments 592 kept 559 whales in scored groups 27
+PLANNED SCORE                                -0.0237 (-0.129 to +0.153)  p 0.368  7 groups 38 days
+without the largest group                    +0.0470 (-0.064 to +0.203)  p 0.736  6 groups 21 days
+each day alike                               -0.0888 (-0.167 to +0.101)  p 0.159  7 groups 38 days
+each group alike                             +0.0624 (-0.086 to +0.227)  p 0.756  7 groups 38 days

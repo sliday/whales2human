@@ -1,0 +1,27 @@
+21901 rows with a time and a number, 3514 clusters, left out: {'no adult counted': 368, 'number used on two days': 5}
+  family A 9 grown: 5586 5710 5712 5714 5719 5720 5723 6088 6196
+  family C 1 grown: 5757
+  family D 4 grown: 5973* 6026 6059 6069*
+  family F 7 grown: 5130 5560 5561 5563 5722 5727 6070
+  family J 4 grown: 5978 5979 5981 5987
+  family N 7 grown: 5121* 5133 5147 5148 5739* 5877 6090*
+  family P 1 grown: 6028
+  family R 6 grown: 5729 5730 5731 5732 5733 6033
+  family S 3 grown: 5726 5759 6052
+  family T 6 grown: 5163 5585* 5698 5699* 5701 5946
+  family U 4 grown: 5151 5562 6035 6058
+  family V 3 grown: 5548* 6084 6154
+   A calf 55861 mother 5586 2010 days first season 7 other years 26 clusters 38 63
+   A calf 57232 mother 5723 2010 days first season 8 other years 8 clusters 25 25
+   A calf 57123 mother 5712 2016 days first season 15 other years 19 clusters 32 55
+   J calf 59871 mother 5987 2010 days first season 11 other years 35 clusters 24 112
+   J calf 59791 mother 5979 2016 days first season 5 other years 28 clusters 23 82
+   N calf 57391 mother 5739 2010 days first season 6 other years 9 clusters 14 22
+   R calf 57321 mother 5732 2015 days first season 12 other years 13 clusters 23 36
+   R calf 57332 mother 5733 2015 days first season 10 other years 13 clusters 25 36
+   T calf 56981 mother 5698 2010 days first season 14 other years 8 clusters 33 25
+   F calf 6068 mother 5561 2006 days first season 5 other years 68 clusters 9 187
+   F calf 6070 mother 5560 2008 days first season 11 other years 76 clusters 20 233
+family F, known from the paper and used to set the size:
+  F mother 5561 calf 6068 2006: -0.17  (5 days in the first season, 68 in other years)
+  F mother 5560 calf 6070 2008: -0.45  (11 days in the first season, 76 in other years)

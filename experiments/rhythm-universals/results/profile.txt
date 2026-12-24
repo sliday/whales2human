@@ -1,0 +1,27 @@
+calls | in place: nothing                                                   +10.6 sd, p 0.0020, excess +1.038
+one smooth heap for each sea | in place: nothing                             +9.9 sd, p 0.0020, excess +1.220
+calls | in place: trend                                                      +6.5 sd, p 0.0020, excess +0.205
+one smooth heap for each sea | in place: trend                               +3.5 sd, p 0.0020, excess +0.133
+calls | in place: trend, last                                                +5.4 sd, p 0.0020, excess +0.125
+one smooth heap for each sea | in place: trend, last                         +2.8 sd, p 0.0080, excess +0.071
+calls | in place: last, first                                                +6.3 sd, p 0.0020, excess +0.593
+one smooth heap for each sea | in place: last, first                         +6.3 sd, p 0.0020, excess +0.674
+calls | in place: trend, last, first                                         +3.4 sd, p 0.0020, excess +0.073
+one smooth heap for each sea | in place: trend, last, first                  +3.2 sd, p 0.0020, excess +0.066
+calls | in place: trend, last, first, bow                                    +1.9 sd, p 0.0100, excess +0.012
+one smooth heap for each sea | in place: trend, last, first, bow             +2.0 sd, p 0.0180, excess +0.014
+mean outline of a call, gaps against their mean in %, groups and days equal; share of calls whose last gap is the longest (chance)
+   5 clicks Caribbean       +4  +10   -7   -6 | 39% (25%)
+   5 clicks Mediterranean  -28  -17  +11  +49 | 77% (25%)
+   5 clicks Pacific        -22  -10   +3  +39 | 66% (25%)
+   6 clicks Caribbean      +17   +3   -9  -10   +1 | 38% (20%)
+   6 clicks Mediterranean  -39  -28   -2  +31  +77 | 92% (20%)
+   6 clicks Pacific        -26  -16   -6  +16  +47 | 69% (20%)
+   7 clicks Caribbean       +2   -2   -6   -3   +0  +11 | 54% (17%)
+   7 clicks Mediterranean  -53  -38   -2  +30  +50  +81 | 73% (17%)
+   7 clicks Pacific        -23  -20  -10   +4  +18  +48 | 64% (17%)
+   8 clicks Caribbean       +1   -4   -5   -5   -3   +1  +16 | 58% (14%)
+   8 clicks Mediterranean  -59  -42   -8  +17  +34  +57  +87 | 81% (14%)
+   8 clicks Pacific        -26  -20  -13   -4   +4  +25  +55 | 69% (14%)
+last gap the longest, by group (5 to 8 clicks, days equal, groups with 20 calls of a length):
+   Caribbean EC1: 2.1 times chance;   Caribbean EC2: 1.9 times chance;   Caribbean unit 1: 2.0 times chance;   Caribbean unit 12: 2.3 times chance;   Caribbean unit 14: 0.0 times chance;   Caribbean unit 15: 4.7 times chance;   Caribbean unit 16: 5.2 times chance;   Caribbean unit 18: 0.0 times chance;   Caribbean unit 2: 0.6 times chance;   Caribbean unit 21: 2.0 times chance;   Caribbean unit 22: 1.5 times chance;   Caribbean unit 23: 0.4 times chance;   Caribbean unit 3: 1.7 times chance;   Caribbean unit 4: 2.3 times chance;   Caribbean unit 5: 2.6 times chance;   Caribbean unit 6: 1.9 times chance;   Caribbean unit 7: 0.5 times chance;   Caribbean unit 8: 0.4 times chance;   Caribbean unit DD: 0.2 times chance;   Caribbean unit EE: 2.3 times chance;   Caribbean unit H: 2.0 times chance;   Caribbean unit L: 0.0 times chance;   Caribbean unit X: 2.3 times chance;   Mediterranean fast: 4.6 times chance;   Mediterranean slow: 3.9 times chance;   Pacific FP: 4.5 times chance;   Pacific PALI: 2.2 times chance;   Pacific PO: 4.3 times chance;   Pacific REG: 2.2 times chance;   Pacific RI: 4.8 times chance;   Pacific SH: 4.2 times chance;   Pacific SI: 3.9 times chance;

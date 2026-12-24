@@ -271,6 +271,33 @@ case `k` = 1 of line 2605, where the 1.4 µs gap is the outcome itself.
 Such a case stays in and is clipped, because screening on the outcome
 is not allowed.
 
+## May 2018 transfer of the attraction lead
+
+@vezmenov's [#452](https://github.com/DenisSergeevitch/whales2human/pull/452),
+published as [T-451 / #452](approach-click.md), had already frozen the same
+post-hoc attraction direction and strict S19A fit (4,053 opportunities, raw
+`x` coefficient −6.6118 ms per unit) and scored May 2018. Its strict M0/M1
+squared errors were **388.290/388.536** on 819 clicks, so a May outcome from
+this model was already public. [T-1792](../../experiments/click-attraction-results.md)
+excludes sw140a, leaving **678 opportunities**, and adds **equal-date scoring
+and exact sign-flip enumeration by coda**. The frozen plan's contrary novelty
+statement is preserved but corrected here. Only **14 near opportunities**
+qualified: 11 on 20 May and 3 on 23 May, below the planned 30 total and 10 per
+date.
+
+The lead did not transfer. The overall sign contrast was **−1.644 ms**
+(attraction requires positive); fixed M0/M1 squared errors were
+**394.420/394.915**, and the exact coda-level attraction tail was **p = .641**.
+The sign was positive on 20 May but negative on 23 May. All four transfer
+gates failed; with the frozen coverage shortfall the verdict is
+**inconclusive**, not a powered refutation and not partial confirmation.
+A post-hoc scale-matched check clips the common local-pace shift to ±40 ms,
+like the outcome: M0/M1 are **439.899/440.418**, so the cue still loses. The
+original unbounded shifts (153 of 383 beyond ±40 ms, down to −284 ms) explain
+the otherwise huge frozen-control errors 4994.635/4995.021. The simpler T-22
+toward result and #452's May result were already known, so this remains
+exploratory reuse, not blind biological replication.
+
 ## Commands
 
 ```sh
@@ -298,3 +325,8 @@ shared-click count and solver, and its numbers match to six decimals.
 The P7 prefix-only rerun of rule 5 was added after the automated review.
 The scorer prints it as P7 under `--posthoc`, and the checker prints it
 as three `prefix rule 5` lines.
+
+The [paired interruption audit](paired-interruption.md) uses two views
+to check whether an apparent missing click could be an annotation gap.
+Its 64 paired prefixes on five spent dates include no qualifying
+near-beat entry, so it leaves this result unchanged.

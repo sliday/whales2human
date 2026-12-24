@@ -1,0 +1,33 @@
+{
+  "task_id": "T35",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 387,
+  "n_cue1": 113,
+  "n_cue0": 274,
+  "mixed_dates": 5,
+  "dev_base": 0.156975,
+  "dev_cue": 0.156618,
+  "dev_gain": 0.000357,
+  "dev_rel_pct": 0.228,
+  "full_beta": -0.02481,
+  "sign_folds": "7/7",
+  "jk_min": -0.000582,
+  "jk_max": 0.001228,
+  "p_rot": 0.1918,
+  "placebo_gain": null,
+  "placebo_beta": null,
+  "later_n": 76,
+  "later_c1": 24,
+  "later_mixed": 6,
+  "later_gain": -0.000238,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": true,
+    "g5b": false
+  },
+  "name": "next_b_gap1_shift"
+}

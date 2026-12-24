@@ -1,0 +1,20 @@
+new hours
+A  two whales at once: +0.52 (+0.30 to +0.69), 1598 pairs, 662 whales, 30 days
+   without the heaviest day: +0.55 (+0.33 to +0.72), 1391 pairs, 580 whales, 29 days   HELD
+B  changes of five minutes: +0.09 (-0.02 to +0.19), 393 steps, 211 whales, 15 days, has to stay below +0.15   NOT CONFIRMED
+C  the others beside the own past, 15 minutes ahead: +0.30 (+0.06 to +0.44), 527 moments, 149 whales, 19 days, 7.5% of the squared error   HELD
+   5 minutes ahead: +0.18 (+0.09 to +0.25), 979 moments, 274 whales, 25 days, 4.0% of the squared error
+   10 minutes ahead: +0.18 (-0.04 to +0.27), 738 moments, 218 whales, 21 days, 2.6% of the squared error
+   20 minutes ahead: +0.29 (+0.09 to +0.40), 357 moments, 104 whales, 17 days, 7.2% of the squared error
+   a change of the other, then mine, steps of 2 minutes: -0.05 (-0.15 to +0.03), 799 moments, 151 whales, 15 days, -0.3% of the squared error
+   a change of the other, then mine, steps of 5 minutes: -0.01 (-0.08 to +0.13), 338 moments, 103 whales, 13 days, -0.8% of the squared error
+new days
+A  two whales at once: +0.62 (+0.37 to +0.87), 109 pairs, 99 whales, 12 days
+   without the heaviest day: +0.62 (+0.36 to +0.87), 85 pairs, 81 whales, 11 days   too few days, no vote
+B  changes of five minutes: +0.19 (-0.61 to +0.82), 9 steps, 10 whales, 3 days, has to stay below +0.15   too few days, no vote
+C  the others beside the own past, 15 minutes ahead: +0.03 (-1.22 to +1.14), 12 moments, 8 whales, 5 days, -165.0% of the squared error   too few days, no vote
+   5 minutes ahead: +0.26 (+0.01 to +0.43), 42 moments, 24 whales, 9 days, 6.0% of the squared error
+   10 minutes ahead: +0.01 (-0.24 to +0.16), 30 moments, 19 whales, 6 days, -4.4% of the squared error
+   20 minutes ahead: -2.03 (-2.37 to +0.58), 6 moments, 5 whales, 5 days, 85.1% of the squared error
+   a change of the other, then mine, steps of 2 minutes: +0.48 (-0.32 to +0.64), 9 moments, 5 whales, 3 days, -130.7% of the squared error
+   a change of the other, then mine, steps of 5 minutes: -0.28 (-1.44 to -0.05), 8 moments, 6 whales, 2 days, 59.7% of the squared error

@@ -1,0 +1,52 @@
+1. Same-date clocks: offset of the second tag's clock (s)
+  sw106a/sw106b 2014-04-16: TagOnTime +12898; shared codas no shared codas
+  sw119a/sw119b 2014-04-29: TagOnTime +1870; shared codas densest +1870.2 (n=76 of 80 matches)
+  sw078a/sw078b 2015-03-19: TagOnTime +4883; shared codas no shared codas
+  sw078a/sw078c 2015-03-19: TagOnTime +6066; shared codas densest +2466.8 (n=9 of 9 matches)
+  sw078b/sw078c 2015-03-19: TagOnTime +1183; shared codas densest +1242.6 (n=4 of 4 matches)
+  sw090a/sw090b 2015-03-31: TagOnTime -2150; shared codas densest +1449.7 (n=189 of 218 matches)
+  sw091a/sw091b 2015-04-01: TagOnTime +2010; shared codas densest +2000.2 (n=63 of 161 matches)
+  sw100a/sw100b 2015-04-10: TagOnTime +2751; shared codas densest +123.0 (n=1 of 5 matches)
+
+2. planned TagOnTime clock
+  rule (b) flags: 119a 37, 119b 37, 091a 6, 091b 7
+  funnel: eligible (>=5 clicks, fifth click deeper than 10 m, in window) 947; excluded: conflict or cross-tag double credit 173
+  development: 574 codas, 46 excursions; fitted fast weight +1.027
+
+  held-out (planned TagOnTime clock): 200 codas, 20 excursions, 6 dates, away 168, fast 106
+  excursion-weighted log loss: rival 0.07427  full 0.10011  gain -0.02584
+    2015-04-01: 7 excursions, 71 codas, gain +0.04142
+    2015-04-07: 1 excursions, 12 codas, gain +0.03170
+    2015-04-10: 4 excursions, 45 codas, gain -0.07383
+    2016-04-12: 4 excursions, 40 codas, gain -0.07822
+    2016-05-12: 3 excursions, 27 codas, gain +0.02273
+    2016-05-13: 1 excursions, 5 codas, gain -0.29854
+  clusters 18; bootstrap 95% interval -0.07717 .. +0.01431
+  verdict rule would give: FAILED
+3. bootstrap over 6 whole dates: 95% interval -0.10075 .. +0.02298
+
+2. shared-click clock for 078a/b/c and 090a/b
+  rule (b) flags: 119a 37, 119b 37, 090a 8, 090b 8, 091a 6, 091b 7
+  funnel: eligible (>=5 clicks, fifth click deeper than 10 m, in window) 947; excluded: conflict or cross-tag double credit 179
+  development: 568 codas, 45 excursions; fitted fast weight +0.992
+
+  held-out (shared-click clock for 078a/b/c and 090a/b): 200 codas, 20 excursions, 6 dates, away 168, fast 106
+  excursion-weighted log loss: rival 0.07527  full 0.10052  gain -0.02526
+    2015-04-01: 7 excursions, 71 codas, gain +0.04136
+    2015-04-07: 1 excursions, 12 codas, gain +0.03195
+    2015-04-10: 4 excursions, 45 codas, gain -0.07017
+    2016-04-12: 4 excursions, 40 codas, gain -0.07853
+    2016-05-12: 3 excursions, 27 codas, gain +0.02252
+    2016-05-13: 1 excursions, 5 codas, gain -0.29939
+  clusters 18; bootstrap 95% interval -0.07542 .. +0.01435
+  verdict rule would give: FAILED
+3. bootstrap over 6 whole dates: 95% interval -0.09946 .. +0.02332
+
+4. Movement and the held-out outcomes (planned clock)
+  away codas 168: lowest vertical speed +0.77 m/s
+  returning codas 32: highest vertical speed -1.00 m/s
+  fast codas 106: away 106, lowest vertical speed +0.80 m/s
+  movement, held-out: 0 of 200 codas on the wrong side of 0.5; lowest probability of the observed outcome 0.759
+  movement, development (in sample): 3 of 574 codas on the wrong side of 0.5; lowest probability of the observed outcome 0.405
+  with the opening, held-out: 0 of 200 codas on the wrong side of 0.5; lowest probability of the observed outcome 0.535
+  with the opening, development (in sample): 1 of 574 codas on the wrong side of 0.5; lowest probability of the observed outcome 0.210

@@ -1,0 +1,15 @@
+published, COUNT: 15 sequences on 10 dates, 376 steps, 204 of them the wearers'
+   100 made-up tables, seed 20261223: 5% 4%, 10% 11%, 15% 14%, 20% 37%, 25% 49%, 30% 83%
+   400 made-up tables, seed 1: 10% 7.2%, 15% 20.2%, 20% 34.5%, 25% 54.5%, 30% 77.5%
+published, RHYTHM_DET: 23 sequences on 13 dates, 774 steps, 429 of them the wearers'
+   100 made-up tables, seed 20261223: 5% 4%, 10% 20%, 15% 46%, 20% 64%, 25% 93%, 30% 99%
+   400 made-up tables, seed 1: 10% 12.2%, 15% 33.8%, 20% 67.2%, 25% 91.5%, 30% 98.8%
+renamed, COUNT: 12 sequences on 7 dates, 257 steps, 204 of them the wearers'
+   100 made-up tables, seed 20261223: 5% 2%, 10% 2%, 15% 4%, 20% 13%, 25% 19%, 30% 30%
+   400 made-up tables, seed 1: 10% 4.5%, 15% 6.8%, 20% 13.0%, 25% 24.2%, 30% 28.7%
+renamed, RHYTHM_DET: 20 sequences on 9 dates, 553 steps, 429 of them the wearers'
+   100 made-up tables, seed 20261223: 5% 1%, 10% 2%, 15% 18%, 20% 38%, 25% 66%, 30% 96%
+   400 made-up tables, seed 1: 10% 8.8%, 15% 25.5%, 20% 43.8%, 25% 69.2%, 30% 82.8%
+T-1752, 0% of changes shared, 200 made-up tables, link found: nobody cut 14.5%, only the others cut 5.5%, only the wearer cut 10.5%, everybody cut 5.0%
+T-1752, 10% of changes shared, 200 made-up tables, link found: nobody cut 66.0%, only the others cut 76.0%, only the wearer cut 68.0%, everybody cut 75.5%
+T-1752, 13% of changes shared, 200 made-up tables, link found: nobody cut 82.0%, only the others cut 90.5%, only the wearer cut 86.0%, everybody cut 91.0%

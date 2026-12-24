@@ -1,0 +1,29 @@
+groups with sonar ['2019_01', '2019_07', '2019_08', '2021_08', '2021_09', '2021_10', '2021_12', '2021_13'] without ['2019_02', '2019_04', '2019_06', '2019_09', '2021_01', '2021_02', '2021_03', '2021_04']
+{'past': array([0.31 , 0.223, 0.174]), 'usual': array([0.403, 0.218, 0.165]), 'slope': np.float64(0.42), 'n': np.int64(17763)}
+one extra whistle adds later, seconds 1, 3, 7, 14, 25: [0.316 0.15  0.12  0.088 0.068] sum of weights 0.89
+real quiet counts, burst 0.00 SD, kept 0.0: carries on 0.000  part 0.000  dies out 0.000  undecided 0.003  undecided: no push 0.998  middle share +0.13
+real quiet counts, burst 0.25 SD, kept 0.0: carries on 0.000  part 0.000  dies out 0.305  undecided 0.270  undecided: no push 0.425  middle share -0.13
+real quiet counts, burst 0.25 SD, kept 0.5: carries on 0.058  part 0.018  dies out 0.233  undecided 0.370  undecided: no push 0.323  middle share +0.42
+real quiet counts, burst 0.25 SD, kept 1.0: carries on 0.245  part 0.005  dies out 0.050  undecided 0.405  undecided: no push 0.295  middle share +0.92
+real quiet counts, burst 0.36 SD, kept 0.0: carries on 0.000  part 0.000  dies out 0.482  undecided 0.265  undecided: no push 0.253  middle share -0.09
+real quiet counts, burst 0.36 SD, kept 0.5: carries on 0.083  part 0.065  dies out 0.270  undecided 0.305  undecided: no push 0.278  middle share +0.47
+real quiet counts, burst 0.36 SD, kept 1.0: carries on 0.390  part 0.022  dies out 0.040  undecided 0.352  undecided: no push 0.195  middle share +0.90
+real quiet counts, burst 0.50 SD, kept 0.0: carries on 0.003  part 0.000  dies out 0.552  undecided 0.247  undecided: no push 0.198  middle share -0.13
+real quiet counts, burst 0.50 SD, kept 0.5: carries on 0.115  part 0.155  dies out 0.347  undecided 0.245  undecided: no push 0.138  middle share +0.48
+real quiet counts, burst 0.50 SD, kept 1.0: carries on 0.525  part 0.040  dies out 0.037  undecided 0.268  undecided: no push 0.130  middle share +0.93
+real quiet counts, burst 0.75 SD, kept 0.0: carries on 0.000  part 0.000  dies out 0.730  undecided 0.138  undecided: no push 0.133  middle share -0.11
+real quiet counts, burst 0.75 SD, kept 0.5: carries on 0.125  part 0.270  dies out 0.350  undecided 0.155  undecided: no push 0.100  middle share +0.51
+real quiet counts, burst 0.75 SD, kept 1.0: carries on 0.670  part 0.048  dies out 0.018  undecided 0.168  undecided: no push 0.098  middle share +0.94
+false whistles in seconds 0-2, +2 SD, burst 0.50 SD, kept 0.0: carries on 0.000  part 0.000  dies out 0.623  undecided 0.210  undecided: no push 0.168  middle share -0.14
+false whistles in seconds 0-2, +2 SD, burst 0.50 SD, kept 1.0: carries on 0.540  part 0.028  dies out 0.040  undecided 0.270  undecided: no push 0.122  middle share +0.91
+no whistle heard in seconds 0-2, burst 0.50 SD, kept 0.0: carries on 0.000  part 0.000  dies out 0.610  undecided 0.185  undecided: no push 0.205  middle share -0.13
+no whistle heard in seconds 0-2, burst 0.50 SD, kept 1.0: carries on 0.460  part 0.058  dies out 0.045  undecided 0.282  undecided: no push 0.155  middle share +0.91
+ping clock 2 s late, burst 0.50 SD, kept 0.0: carries on 0.107  part 0.000  dies out 0.025  undecided 0.420  undecided: no push 0.448  middle share +0.84
+ping clock 2 s late, burst 0.50 SD, kept 1.0: carries on 0.542  part 0.000  dies out 0.000  undecided 0.045  undecided: no push 0.412  middle share +3.48
+ping clock 2 s early, burst 0.50 SD, kept 0.0: carries on 0.003  part 0.000  dies out 0.328  undecided 0.245  undecided: no push 0.425  middle share -0.17
+ping clock 2 s early, burst 0.50 SD, kept 1.0: carries on 0.480  part 0.015  dies out 0.033  undecided 0.328  undecided: no push 0.145  middle share +0.94
+false whistles in seconds 0-2 and no burst at all: carries on 0.000  part 0.000  dies out 0.000  undecided 0.000  undecided: no push 1.000  middle share +nan
+grown from "calls": mean 3.7 SD 2.5, likeness at 1, 5, 10 s [0.56 0.34 0.26] slope 0.45
+   verdicts: carries on 1.000  part 0.000  dies out 0.000  undecided 0.000  undecided: no push 0.000  middle share +1.33
+grown from "mood": mean 3.6 SD 3.1, likeness at 1, 5, 10 s [0.49 0.31 0.22] slope 0.46
+   verdicts: carries on 0.000  part 0.040  dies out 0.955  undecided 0.005  undecided: no push 0.000  middle share +0.01

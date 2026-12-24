@@ -1,0 +1,15 @@
+as published
+   the vote: right 63.7% of 303 joint dives, one-sided p 0.0004, 68 pairs, 120 days
+   without Knife: right 59.6% of 260 joint dives, one-sided p 0.0146, 63 pairs, 108 days
+   without Knife and without 2015: right 51.3% of 195 joint dives, one-sided p 0.4138, 44 pairs, 86 days
+   Knife first in 44 of 49 on 20 days
+without 3 to 11 February 2010 and 18 March 2009
+   the vote: right 64.1% of 241 joint dives, one-sided p 0.0016, 57 pairs, 111 days
+   without Knife: right 60.9% of 211 joint dives, one-sided p 0.0186, 53 pairs, 101 days
+   without Knife and without 2015: right 50.7% of 146 joint dives, one-sided p 0.4715, 34 pairs, 79 days
+   Knife first in 29 of 33 on 16 days
+without all of February 2010 and March 2009
+   the vote: right 66.1% of 233 joint dives, one-sided p 0.0003, 56 pairs, 106 days
+   without Knife: right 63.2% of 204 joint dives, one-sided p 0.0063, 52 pairs, 97 days
+   without Knife and without 2015: right 53.6% of 139 joint dives, one-sided p 0.2822, 33 pairs, 75 days
+   Knife first in 28 of 32 on 15 days

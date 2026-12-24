@@ -1,0 +1,39 @@
+1. Other ways to measure the day link
+   0.5^days as planned              -0.042 -0.045 -0.041   (distance curves 40+120, 60, 30+60+150 km)
+   0.8^days                         -0.064 -0.064 -0.064   (distance curves 40+120, 60, 30+60+150 km)
+   0.8^days, lost after 4 or more   -0.022 -0.024 -0.022   (distance curves 40+120, 60, 30+60+150 km)
+   only 1 day                       -0.002 -0.001 -0.000   (distance curves 40+120, 60, 30+60+150 km)
+   1 or 2 days                      -0.056 -0.056 -0.055   (distance curves 40+120, 60, 30+60+150 km)
+   neighbours only, 1 day minus 3 or more: -0.159; 87-86, long gap without a port: 0.16
+2. Parts of the survey (day link; mean product 1 day apart)
+   1998-2006  -0.097  0.170
+   2007-2015   0.090  0.200
+   2016-2025  -0.118  0.015
+   stations 108-97          0.067 (229 pairs)
+   stations 96-89           0.257 (141 pairs)
+   stations 88-82           0.266 (101 pairs)
+   stations 81-76           0.010 (120 pairs)
+   2007, the year of the two tagged followers, whales by day from 8 July: 10Jul:108+ 11Jul:107- 12Jul:106+ 13Jul:105+ 15Jul:104+ 16Jul:103+ 17Jul:102+ 18Jul:101+ 19Jul:100+ 21Jul:99+ 22Jul:98- 23Jul:97- 29Jul:96- 30Jul:95- 31Jul:94+ 01Aug:93+ 03Aug:92+ 04Aug:91+ 05Aug:90+ 06Aug:89+ 10Aug:88+ 11Aug:87- 14Aug:85- 15Aug:86+ 17Aug:84- 18Aug:83- 19Aug:82- 21Aug:81- 22Aug:80+ 23Aug:79- 24Aug:78- 25Aug:77- 26Aug:76-
+3. Station by station with place and year in a logistic model: extra odds after whales yesterday
+   any gap: log odds 0.93 (se 0.30); more if only 1 day passed: -0.21 (se 0.33); 816 steps
+4. How much following could still hide? Made-up surveys, 1000 a line. Real: day link -0.042, mean product 1 day apart 0.132
+   world                                             mean 1 day | share of surveys with day link as low | with 1-day likeness as low | both
+   no following, roam 60 km                         0.06 | 0.319 | 0.953 | 0.313
+   no following, groups of 3                        0.19 | 0.334 | 0.145 | 0.094
+   5% of whales, .9 a day, lost in port             0.17 | 0.083 | 0.275 | 0.052
+   10% of whales, .9 a day, lost in port            0.24 | 0.024 | 0.040 | 0.007
+   15% of whales, .9 a day, lost in port            0.30 | 0.012 | 0.006 | 0.000
+   20% of whales, .9 a day, lost in port            0.35 | 0.000 | 0.000 | 0.000
+   30% of whales, .9 a day, lost in port            0.42 | 0.000 | 0.000 | 0.000
+   40% of whales, .9 a day, lost in port            0.48 | 0.000 | 0.000 | 0.000
+   10% of whales, .9 a day, kept in port            0.27 | 0.039 | 0.012 | 0.002
+   20% of whales, .9 a day, kept in port            0.36 | 0.010 | 0.000 | 0.000
+   30% of whales, .9 a day, kept in port            0.43 | 0.005 | 0.000 | 0.000
+   40% of whales, .9 a day, kept in port            0.47 | 0.002 | 0.000 | 0.000
+   every whale, 0.1 a day                           0.12 | 0.135 | 0.610 | 0.115
+   every whale, 0.2 a day                           0.19 | 0.027 | 0.124 | 0.013
+   every whale, 0.3 a day                           0.25 | 0.008 | 0.008 | 0.002
+   every whale, 0.4 a day                           0.33 | 0.001 | 0.000 | 0.000
+   every whale, 0.5 a day                           0.40 | 0.000 | 0.000 | 0.000
+   30%, .9, port, a sixth of whale days missed      0.27 | 0.004 | 0.005 | 0.000
+5. Without stations 81-76 the day link is 0.128. Share of made-up surveys as low: no following, roam 60 km 0.949 (mean -0.02, sd 0.10); 30% of whales, .9 a day, lost in port 0.138 (mean 0.29, sd 0.15)

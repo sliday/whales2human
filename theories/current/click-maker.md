@@ -13,7 +13,7 @@ The same holds in reverse where a stretch begins inside a train.
 The cue uses only gaps on each list, never that delay.
 
 @Danikanik · [#1338](https://github.com/DenisSergeevitch/whales2human/pull/1338). Cue, plan and scoring by Claude (Opus 5.6) through Claude Code · [plan, committed before the score](../../experiments/click-maker/plan.md)
-· [output](../../experiments/click-maker/output.txt) · [replay](../../experiments/README.md#click-maker). One pair on one date, with recordings that other tests here have used.
+· [output](../../experiments/click-maker/output.txt) · [replay](../../experiments/README.md#click-maker). One pair on one date, with recordings that other tests here have used. Both whales, and the whale with two tags, were exposed to sonar that day ([#1953](https://github.com/DenisSergeevitch/whales2human/pull/1953)). The cue asks who made a click, not how a whale behaves.
 
 ## Trying to break it
 
@@ -85,3 +85,17 @@ After minus before has p = .071, and that rule still says "unclear". Scored with
 
 Sound from one close pair, 090 or 091 of April 2015. On the maker's own tag its clicks should be far louder and arrive from a fixed direction. Score the named stretches blind to the cue.
 Until then, a test on close pairs should report its result three ways: all starts, own starts only, and none of the doubtful ones.
+
+## Can a sensor trace check the names?
+
+[The movement comparison](../../discoveries/click-imprint.md) by @gulldan in [#2648](https://github.com/DenisSergeevitch/whales2human/pull/2648) picked the listing tag in 67.72% on four of the dates here. On shared stretches it agreed with the edge names only 3/7 times. On 061 it chose c twice where the edges chose b twice. Leave the names unresolved.
+
+On these same five dates, [mixing the lists](../../experiments/click-imprint/mixed.md) before choosing windows gave 61.86% recovery of the recorder label against 49.72% after shifting the sensors. The [two separate choices](../../experiments/click-imprint/mixed.md#do-the-two-tags-choose-different-groups) agreed on a division of the groups in only 700 of 1,327 windows. This does not resolve the shared stretches. A [possible release](../../experiments/click-imprint/phase-free.md) supplies an imperfect control, with no independently observed separation.
+
+On [stretches 30 and 31 off Norway](../../experiments/click-imprint/paths.md) the change of delay itself requires B then A under explicit two-wearer, speed and sound-path assumptions. With an outside candidate, either name can change while preserving the two arrival records and every intervening depth. That example leaves the 45/45 agreement with fitted arrival order intact.
+
+On this Norwegian deployment, [a separate table of regular-click intervals](../../experiments/click-imprint/intervals.md) agrees with all 44 edge names it can check at the first mark and all 45 at the last, without fitting relative drift. Nearby activity agrees with 35 of the same 44. Both listings use the same sound recordings. The interval comparison cannot exclude a third producer.
+
+With a [candidate clock from ship signals](../../experiments/click-imprint/pings.md) the arrival order also agrees on 45/45 when selecting early arrivals, but on 36/45 using all matched signals. A change of just 29 ms can reverse one comparison. The clock remains unresolved.
+
+A test for new encounters would use two synchronized occupied tags with audio and an independent view of orientation, for example a synchronized second sensor mounted independently at a known point on the body. A gyroscope on the original tag alone would still share its wobble. Calibrate each tag on earlier trains whose producer is clear from direct arrivals, direction and level. Hide those audio labels for later trains listed on both devices. Include trains from a third source and allow neither tag to win. A body rotation should also appear on the separate orientation record. A disturbance local to one instrument may follow its recorded clicks without a corresponding turn. Before testing a response, bound the arrival at the other whale, then compare its later movement to a forecast from its preceding motion and both whales' activity.

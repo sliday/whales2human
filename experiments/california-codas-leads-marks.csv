@@ -1,0 +1,55 @@
+number,mark,reason
+1,coda,four similar isolated evenly spaced clicks
+2,no,single click only
+3,no,piece of slow trains
+4,coda,four similar clicks alone at this height
+5,coda,four similar evenly spaced clicks apart from slow train
+6,no,chance mixture in dense clutter
+7,no,piece of long train
+8,no,nothing there
+9,no,chance mixture in dense clutter
+10,no,piece of dolphin train
+11,no,chance mixture; waveforms differ
+12,coda,four similar isolated evenly spaced clicks
+13,unsure,five even clicks but dolphin trains run at same time
+14,no,chance mixture among dolphins
+15,coda,seven weak evenly spaced clicks in short separate row
+16,no,piece of dense clutter; waveforms differ
+17,no,noise; single click
+18,coda,five similar even clicks; group repeats later at height
+19,no,chance mixture; waveforms differ
+20,coda,four similar evenly spaced clicks alone at height; busy scene
+21,no,three scattered clicks only
+22,no,piece of long dolphin train
+23,no,dolphin train
+24,unsure,four short clicks with irregular spacing near dolphin train
+25,unsure,nine very fast narrowband clicks; separate but buzz like
+26,unsure,four clicks in row but waveforms differ; dolphins around
+27,unsure,four clicks in row but waveforms differ and clutter
+28,unsure,seven fast even clicks; similar bursts near same height
+29,coda,four near identical loud clicks evenly spaced; cluttered
+30,coda,four similar evenly spaced clicks separate from dolphin row
+31,coda,five similar patterned clicks with same echo; cluttered
+32,coda,four similar isolated clicks with parallel echo row
+33,unsure,only three weak even clicks found; first may be masked
+34,unsure,only three similar clicks in row; clutter
+35,no,piece of longer irregular train
+36,no,piece of longer train at same height
+37,no,fast burst within longer dolphin sequence
+38,no,piece of longer train
+39,no,noise; two unlike clicks
+40,no,dolphin burst with fast clicks
+41,no,nothing there
+42,no,chance mixture around dolphin train
+43,no,piece of loud slow train
+44,no,piece of longer row in clutter
+45,no,dolphin trains
+46,no,piece of fast long train
+47,coda,ten similar evenly spaced isolated clicks
+48,no,dolphin buzz or call
+49,coda,four similar evenly spaced clicks; some earlier clicks near height
+50,unsure,only three weak even clicks found
+51,no,fast dolphin like train
+52,no,dolphin trains
+53,coda,five loud similar clicks in long-long-short-short pattern
+54,coda,four evenly spaced isolated clicks; one extra faint click

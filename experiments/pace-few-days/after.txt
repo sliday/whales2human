@@ -1,0 +1,7 @@
+Score of whales of other days: the real ones, then made-up ones by true s
+  test 1, Blake Escarpment            real -0.03   s 0: -0.00  s 0.3: -0.02  s 0.6: -0.05  s 0.7: -0.05
+  test 2, Hatteras and Jacksonville   real -0.33   s 0: -0.05  s 0.3: -0.08  s 0.6: -0.11  s 0.7: -0.13
+  test 3, Savannah and Wilmington     real -0.21   s 0: -0.05  s 0.3: -0.10  s 0.6: -0.16  s 0.7: -0.18
+Unrelated whales (s = 0) that score at least as high as the real ones, %, by how uneven the days are (0.8 is 'very uneven')
+  test 2, Hatteras and Jacksonville   0: 0.01  0.4: 0.05  0.8: 1.23  1.2: 3.79  1.6: 6.46  2: 8.79
+  test 3, Savannah and Wilmington     0: 0.00  0.4: 0.01  0.8: 0.41  1.2: 2.56  1.6: 5.61  2: 8.64

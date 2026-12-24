@@ -1,0 +1,9 @@
+test
+as planned                                   +0.165 (+0.067 to +0.323)  946 pairs, 45 station-days
+same recording, days with both               +0.145 (+0.057 to +0.289)  40 station-days
+other recordings of the hour                 +0.167 (+0.069 to +0.337)  40 station-days
+difference                                   -0.021 (-0.105 to +0.052)  40 station-days
+without ble20200706                          +0.177 (+0.068 to +0.348)  804 pairs, 44 station-days
+without ble20180911                          +0.180 (+0.069 to +0.351)  796 pairs, 44 station-days
+without ble20180910                          +0.190 (+0.076 to +0.357)  662 pairs, 44 station-days
+flat range                                   +0.179 (+0.070 to +0.346)  939 pairs, 45 station-days

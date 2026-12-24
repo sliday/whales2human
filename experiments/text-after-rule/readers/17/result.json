@@ -1,0 +1,662 @@
+{
+ "counts": {
+  "forward": {
+   "flow": {
+    "external: 0 complete 5-40 clicks": 294,
+    "external: 1 anchors on both sides": 262,
+    "external: 2 same REC on A": 241,
+    "external: 3 one partner per anchor": 104,
+    "external: 4 same REC and order on B": 104,
+    "external: 5 offsets within 100 ms": 104,
+    "external: 6 anchors outside window": 104,
+    "external: 7 motion on B": 104,
+    "external: 8 motion on A (query)": 104,
+    "wearer: 0 complete 5-40 clicks": 258,
+    "wearer: 1 anchors on both sides": 227,
+    "wearer: 2 same REC on A": 213,
+    "wearer: 3 one partner per anchor": 83,
+    "wearer: 4 same REC and order on B": 81,
+    "wearer: 5 offsets within 100 ms": 80,
+    "wearer: 6 anchors outside window": 80,
+    "wearer: 7 motion on B": 80,
+    "wearer: 8 motion on A (query)": 80
+   },
+   "external_flow_by_date": {
+    "2014-04-29": {
+     "0 complete 5-40 clicks": 36,
+     "1 anchors on both sides": 34,
+     "2 same REC on A": 33,
+     "3 one partner per anchor": 21,
+     "4 same REC and order on B": 21,
+     "5 offsets within 100 ms": 21,
+     "6 anchors outside window": 21,
+     "7 motion on B": 21,
+     "8 motion on A (query)": 21
+    },
+    "2015-03-19": {
+     "0 complete 5-40 clicks": 5,
+     "1 anchors on both sides": 3,
+     "2 same REC on A": 3,
+     "3 one partner per anchor": 2,
+     "4 same REC and order on B": 2,
+     "5 offsets within 100 ms": 2,
+     "6 anchors outside window": 2,
+     "7 motion on B": 2,
+     "8 motion on A (query)": 2
+    },
+    "2015-03-31": {
+     "0 complete 5-40 clicks": 191,
+     "1 anchors on both sides": 173,
+     "2 same REC on A": 162,
+     "3 one partner per anchor": 72,
+     "4 same REC and order on B": 72,
+     "5 offsets within 100 ms": 72,
+     "6 anchors outside window": 72,
+     "7 motion on B": 72,
+     "8 motion on A (query)": 72
+    },
+    "2015-04-01": {
+     "0 complete 5-40 clicks": 62,
+     "1 anchors on both sides": 52,
+     "2 same REC on A": 43,
+     "3 one partner per anchor": 9,
+     "4 same REC and order on B": 9,
+     "5 offsets within 100 ms": 9,
+     "6 anchors outside window": 9,
+     "7 motion on B": 9,
+     "8 motion on A (query)": 9
+    }
+   },
+   "queries_by_date": {
+    "2014-04-29": 21,
+    "2015-03-19": 2,
+    "2015-03-31": 72,
+    "2015-04-01": 9
+   },
+   "hits_by_date": {
+    "2014-04-29": 20,
+    "2015-03-19": 2,
+    "2015-03-31": 55,
+    "2015-04-01": 6
+   },
+   "external": {
+    "hit": 83,
+    "any": 104,
+    "ext": 59,
+    "m5": 0,
+    "p5": 0,
+    "queries": 104
+   },
+   "wearer": {
+    "hit": 72,
+    "any": 80,
+    "ext": 42,
+    "m5": 0,
+    "p5": 0,
+    "queries": 80
+   }
+  },
+  "reverse": {
+   "flow": {
+    "external: 0 complete 5-40 clicks": 400,
+    "external: 1 anchors on both sides": 363,
+    "external: 2 same REC on A": 326,
+    "external: 3 one partner per anchor": 123,
+    "external: 4 same REC and order on B": 123,
+    "external: 5 offsets within 100 ms": 122,
+    "external: 6 anchors outside window": 122,
+    "external: 7 motion on B": 122,
+    "external: 8 motion on A (query)": 122,
+    "wearer: 0 complete 5-40 clicks": 170,
+    "wearer: 1 anchors on both sides": 153,
+    "wearer: 2 same REC on A": 131,
+    "wearer: 3 one partner per anchor": 60,
+    "wearer: 4 same REC and order on B": 60,
+    "wearer: 5 offsets within 100 ms": 59,
+    "wearer: 6 anchors outside window": 59,
+    "wearer: 7 motion on B": 59,
+    "wearer: 8 motion on A (query)": 59
+   },
+   "external_flow_by_date": {
+    "2014-04-29": {
+     "0 complete 5-40 clicks": 37,
+     "1 anchors on both sides": 34,
+     "2 same REC on A": 34,
+     "3 one partner per anchor": 15,
+     "4 same REC and order on B": 15,
+     "5 offsets within 100 ms": 15,
+     "6 anchors outside window": 15,
+     "7 motion on B": 15,
+     "8 motion on A (query)": 15
+    },
+    "2015-03-19": {
+     "0 complete 5-40 clicks": 36,
+     "1 anchors on both sides": 34,
+     "2 same REC on A": 17,
+     "3 one partner per anchor": 1,
+     "4 same REC and order on B": 1,
+     "5 offsets within 100 ms": 1,
+     "6 anchors outside window": 1,
+     "7 motion on B": 1,
+     "8 motion on A (query)": 1
+    },
+    "2015-03-31": {
+     "0 complete 5-40 clicks": 253,
+     "1 anchors on both sides": 228,
+     "2 same REC on A": 216,
+     "3 one partner per anchor": 97,
+     "4 same REC and order on B": 97,
+     "5 offsets within 100 ms": 97,
+     "6 anchors outside window": 97,
+     "7 motion on B": 97,
+     "8 motion on A (query)": 97
+    },
+    "2015-04-01": {
+     "0 complete 5-40 clicks": 74,
+     "1 anchors on both sides": 67,
+     "2 same REC on A": 59,
+     "3 one partner per anchor": 10,
+     "4 same REC and order on B": 10,
+     "5 offsets within 100 ms": 9,
+     "6 anchors outside window": 9,
+     "7 motion on B": 9,
+     "8 motion on A (query)": 9
+    }
+   },
+   "queries_by_date": {
+    "2014-04-29": 15,
+    "2015-03-19": 1,
+    "2015-03-31": 97,
+    "2015-04-01": 9
+   },
+   "hits_by_date": {
+    "2014-04-29": 10,
+    "2015-03-19": 0,
+    "2015-03-31": 78,
+    "2015-04-01": 9
+   },
+   "external": {
+    "hit": 97,
+    "any": 121,
+    "ext": 57,
+    "m5": 0,
+    "p5": 0,
+    "queries": 122
+   },
+   "wearer": {
+    "hit": 55,
+    "any": 59,
+    "ext": 23,
+    "m5": 0,
+    "p5": 0,
+    "queries": 59
+   }
+  },
+  "primary": {
+   "contributing_queries": {
+    "2014-04-29": 21,
+    "2015-03-19": 2,
+    "2015-03-31": 56,
+    "2015-04-01": 2
+   },
+   "contributing_total": 81,
+   "pairs": {
+    "2014-04-29": 63,
+    "2015-03-19": 1,
+    "2015-03-31": 166,
+    "2015-04-01": 1
+   },
+   "strata": {
+    "2014-04-29": 2,
+    "2015-03-19": 1,
+    "2015-03-31": 10,
+    "2015-04-01": 1
+   },
+   "pair_outcomes": {
+    "quiet 1 moving 1": 173,
+    "quiet 1 moving 0": 16,
+    "quiet 0 moving 1": 34,
+    "quiet 0 moving 0": 8
+   }
+  }
+ },
+ "scores": {
+  "primary_mean": -0.0827532852464453,
+  "primary_by_date": {
+   "2014-04-29": -0.045454545454545456,
+   "2015-03-19": 0.0,
+   "2015-03-31": -0.28555859553123575,
+   "2015-04-01": 0.0
+  },
+  "primary_leave_one_out": {
+   "2014-04-29": -0.09518619851041192,
+   "2015-03-19": -0.11033771366192707,
+   "2015-03-31": -0.015151515151515152,
+   "2015-04-01": -0.11033771366192707
+  },
+  "reverse_primary": {
+   "mean": 0.10251566221393808,
+   "by_date": {
+    "2014-04-29": 0.34375,
+    "2015-03-31": -0.03620301335818576,
+    "2015-04-01": 0.0
+   },
+   "leave_one_out": {
+    "2014-04-29": -0.01810150667909288,
+    "2015-03-31": 0.171875,
+    "2015-04-01": 0.15377349332090712
+   },
+   "contributing_queries": {
+    "2014-04-29": 14,
+    "2015-03-31": 82,
+    "2015-04-01": 3
+   },
+   "contributing_total": 99,
+   "pairs": {
+    "2014-04-29": 34,
+    "2015-03-31": 199,
+    "2015-04-01": 2
+   },
+   "strata": {
+    "2014-04-29": 2,
+    "2015-03-31": 12,
+    "2015-04-01": 1
+   },
+   "pair_outcomes": {
+    "quiet 1 moving 0": 40,
+    "quiet 0 moving 1": 25,
+    "quiet 0 moving 0": 8,
+    "quiet 1 moving 1": 162
+   },
+   "support": false,
+   "verdict": "insufficient support"
+  },
+  "extras_forward": {
+   "by_A_motion": {
+    "mean": -0.059233405247898,
+    "by_date": {
+     "2014-04-29": -0.14814814814814814,
+     "2015-03-31": -0.029552067595545864,
+     "2015-04-01": 0.0
+    },
+    "leave_one_out": {
+     "2014-04-29": -0.014776033797772932,
+     "2015-03-31": -0.07407407407407407,
+     "2015-04-01": -0.088850107871847
+    },
+    "contributing_queries": {
+     "2014-04-29": 21,
+     "2015-03-31": 57,
+     "2015-04-01": 4
+    },
+    "contributing_total": 82,
+    "pairs": {
+     "2014-04-29": 57,
+     "2015-03-31": 139,
+     "2015-04-01": 5
+    },
+    "strata": {
+     "2014-04-29": 2,
+     "2015-03-31": 9,
+     "2015-04-01": 1
+    },
+    "pair_outcomes": {
+     "quiet 1 moving 1": 160,
+     "quiet 0 moving 1": 15,
+     "quiet 1 moving 0": 21,
+     "quiet 0 moving 0": 5
+    },
+    "support": false,
+    "verdict": "insufficient support"
+   },
+   "any_start": {
+    "mean": 0.0,
+    "by_date": {
+     "2014-04-29": 0.0,
+     "2015-03-19": 0.0,
+     "2015-03-31": 0.0,
+     "2015-04-01": 0.0
+    },
+    "leave_one_out": {
+     "2014-04-29": 0.0,
+     "2015-03-19": 0.0,
+     "2015-03-31": 0.0,
+     "2015-04-01": 0.0
+    },
+    "contributing_queries": {
+     "2014-04-29": 21,
+     "2015-03-19": 2,
+     "2015-03-31": 56,
+     "2015-04-01": 2
+    },
+    "contributing_total": 81,
+    "pairs": {
+     "2014-04-29": 63,
+     "2015-03-19": 1,
+     "2015-03-31": 166,
+     "2015-04-01": 1
+    },
+    "strata": {
+     "2014-04-29": 2,
+     "2015-03-19": 1,
+     "2015-03-31": 10,
+     "2015-04-01": 1
+    },
+    "pair_outcomes": {
+     "quiet 1 moving 1": 231
+    },
+    "support": false,
+    "verdict": "insufficient support"
+   },
+   "external_hit": {
+    "mean": -0.0827532852464453,
+    "by_date": {
+     "2014-04-29": -0.045454545454545456,
+     "2015-03-19": 0.0,
+     "2015-03-31": -0.28555859553123575,
+     "2015-04-01": 0.0
+    },
+    "leave_one_out": {
+     "2014-04-29": -0.09518619851041192,
+     "2015-03-19": -0.11033771366192707,
+     "2015-03-31": -0.015151515151515152,
+     "2015-04-01": -0.11033771366192707
+    },
+    "contributing_queries": {
+     "2014-04-29": 21,
+     "2015-03-19": 2,
+     "2015-03-31": 56,
+     "2015-04-01": 2
+    },
+    "contributing_total": 81,
+    "pairs": {
+     "2014-04-29": 63,
+     "2015-03-19": 1,
+     "2015-03-31": 166,
+     "2015-04-01": 1
+    },
+    "strata": {
+     "2014-04-29": 2,
+     "2015-03-19": 1,
+     "2015-03-31": 10,
+     "2015-04-01": 1
+    },
+    "pair_outcomes": {
+     "quiet 0 moving 0": 40,
+     "quiet 1 moving 1": 141,
+     "quiet 1 moving 0": 16,
+     "quiet 0 moving 1": 34
+    },
+    "support": false,
+    "verdict": "insufficient support"
+   },
+   "wearer_calls": {
+    "mean": 0.046464646464646465,
+    "by_date": {
+     "2014-04-29": 0.2,
+     "2015-03-31": -0.0606060606060606,
+     "2015-04-01": 0.0
+    },
+    "leave_one_out": {
+     "2014-04-29": -0.0303030303030303,
+     "2015-03-31": 0.1,
+     "2015-04-01": 0.0696969696969697
+    },
+    "contributing_queries": {
+     "2014-04-29": 25,
+     "2015-03-31": 36,
+     "2015-04-01": 3
+    },
+    "contributing_total": 64,
+    "pairs": {
+     "2014-04-29": 50,
+     "2015-03-31": 43,
+     "2015-04-01": 3
+    },
+    "strata": {
+     "2014-04-29": 5,
+     "2015-03-31": 11,
+     "2015-04-01": 1
+    },
+    "pair_outcomes": {
+     "quiet 1 moving 1": 90,
+     "quiet 1 moving 0": 3,
+     "quiet 0 moving 1": 3
+    },
+    "support": false,
+    "verdict": "insufficient support"
+   },
+   "all_roles": {
+    "mean": -0.009464046365551156,
+    "by_date": {
+     "2014-04-29": 0.12987012987012986,
+     "2015-03-19": 0.0,
+     "2015-03-31": -0.16772631533233448,
+     "2015-04-01": 0.0
+    },
+    "leave_one_out": {
+     "2014-04-29": -0.05590877177744483,
+     "2015-03-19": -0.01261872848740154,
+     "2015-03-31": 0.04329004329004329,
+     "2015-04-01": -0.01261872848740154
+    },
+    "contributing_queries": {
+     "2014-04-29": 46,
+     "2015-03-19": 2,
+     "2015-03-31": 92,
+     "2015-04-01": 5
+    },
+    "contributing_total": 145,
+    "pairs": {
+     "2014-04-29": 113,
+     "2015-03-19": 1,
+     "2015-03-31": 209,
+     "2015-04-01": 4
+    },
+    "strata": {
+     "2014-04-29": 7,
+     "2015-03-19": 1,
+     "2015-03-31": 21,
+     "2015-04-01": 2
+    },
+    "pair_outcomes": {
+     "quiet 1 moving 1": 263,
+     "quiet 1 moving 0": 19,
+     "quiet 0 moving 1": 37,
+     "quiet 0 moving 0": 8
+    },
+    "support": true,
+    "verdict": "retired"
+   }
+  },
+  "extras_reverse": {
+   "by_A_motion": {
+    "mean": 0.11104549572563864,
+    "by_date": {
+     "2014-04-29": 0.5487804878048781,
+     "2015-03-31": -0.21564400062796216,
+     "2015-04-01": 0.0
+    },
+    "leave_one_out": {
+     "2014-04-29": -0.10782200031398108,
+     "2015-03-31": 0.27439024390243905,
+     "2015-04-01": 0.16656824358845795
+    },
+    "contributing_queries": {
+     "2014-04-29": 14,
+     "2015-03-31": 83,
+     "2015-04-01": 2
+    },
+    "contributing_total": 99,
+    "pairs": {
+     "2014-04-29": 43,
+     "2015-03-31": 259,
+     "2015-04-01": 1
+    },
+    "strata": {
+     "2014-04-29": 2,
+     "2015-03-31": 12,
+     "2015-04-01": 1
+    },
+    "pair_outcomes": {
+     "quiet 1 moving 0": 38,
+     "quiet 0 moving 0": 11,
+     "quiet 1 moving 1": 205,
+     "quiet 0 moving 1": 49
+    },
+    "support": false,
+    "verdict": "insufficient support"
+   },
+   "any_start": {
+    "mean": 0.0,
+    "by_date": {
+     "2014-04-29": 0.0,
+     "2015-03-31": 0.0,
+     "2015-04-01": 0.0
+    },
+    "leave_one_out": {
+     "2014-04-29": 0.0,
+     "2015-03-31": 0.0,
+     "2015-04-01": 0.0
+    },
+    "contributing_queries": {
+     "2014-04-29": 14,
+     "2015-03-31": 82,
+     "2015-04-01": 3
+    },
+    "contributing_total": 99,
+    "pairs": {
+     "2014-04-29": 34,
+     "2015-03-31": 199,
+     "2015-04-01": 2
+    },
+    "strata": {
+     "2014-04-29": 2,
+     "2015-03-31": 12,
+     "2015-04-01": 1
+    },
+    "pair_outcomes": {
+     "quiet 1 moving 1": 235
+    },
+    "support": false,
+    "verdict": "insufficient support"
+   },
+   "external_hit": {
+    "mean": -0.04874551275413344,
+    "by_date": {
+     "2014-04-29": -0.15625,
+     "2015-03-31": 0.010013461737599677,
+     "2015-04-01": 0.0
+    },
+    "leave_one_out": {
+     "2014-04-29": 0.0050067308687998385,
+     "2015-03-31": -0.078125,
+     "2015-04-01": -0.07311826913120016
+    },
+    "contributing_queries": {
+     "2014-04-29": 14,
+     "2015-03-31": 82,
+     "2015-04-01": 3
+    },
+    "contributing_total": 99,
+    "pairs": {
+     "2014-04-29": 34,
+     "2015-03-31": 199,
+     "2015-04-01": 2
+    },
+    "strata": {
+     "2014-04-29": 2,
+     "2015-03-31": 12,
+     "2015-04-01": 1
+    },
+    "pair_outcomes": {
+     "quiet 0 moving 0": 56,
+     "quiet 0 moving 1": 27,
+     "quiet 1 moving 0": 40,
+     "quiet 1 moving 1": 112
+    },
+    "support": false,
+    "verdict": "insufficient support"
+   },
+   "wearer_calls": {
+    "mean": -0.1111111111111111,
+    "by_date": {
+     "2014-04-29": 0.0,
+     "2015-03-31": 0.0,
+     "2015-04-01": -0.3333333333333333
+    },
+    "leave_one_out": {
+     "2014-04-29": -0.16666666666666666,
+     "2015-03-31": -0.16666666666666666,
+     "2015-04-01": 0.0
+    },
+    "contributing_queries": {
+     "2014-04-29": 27,
+     "2015-03-31": 5,
+     "2015-04-01": 9
+    },
+    "contributing_total": 41,
+    "pairs": {
+     "2014-04-29": 69,
+     "2015-03-31": 4,
+     "2015-04-01": 9
+    },
+    "strata": {
+     "2014-04-29": 3,
+     "2015-03-31": 2,
+     "2015-04-01": 3
+    },
+    "pair_outcomes": {
+     "quiet 1 moving 1": 81,
+     "quiet 0 moving 1": 1
+    },
+    "support": true,
+    "verdict": "retired"
+   },
+   "all_roles": {
+    "mean": -0.047843718102338784,
+    "by_date": {
+     "2014-04-29": 0.1375,
+     "2015-03-31": -0.031031154307016362,
+     "2015-04-01": -0.25
+    },
+    "leave_one_out": {
+     "2014-04-29": -0.14051557715350818,
+     "2015-03-31": -0.056249999999999994,
+     "2015-04-01": 0.053234422846491825
+    },
+    "contributing_queries": {
+     "2014-04-29": 41,
+     "2015-03-31": 87,
+     "2015-04-01": 12
+    },
+    "contributing_total": 140,
+    "pairs": {
+     "2014-04-29": 103,
+     "2015-03-31": 203,
+     "2015-04-01": 11
+    },
+    "strata": {
+     "2014-04-29": 5,
+     "2015-03-31": 14,
+     "2015-04-01": 4
+    },
+    "pair_outcomes": {
+     "quiet 1 moving 1": 243,
+     "quiet 1 moving 0": 40,
+     "quiet 0 moving 1": 26,
+     "quiet 0 moving 0": 8
+    },
+    "support": true,
+    "verdict": "retired"
+   }
+  }
+ },
+ "verdict": "insufficient support",
+ "verdict_reason": "81 distinct contributing queries (30 needed), but only two dates have at least 5 (21 on 2014-04-29, 56 on 2015-03-31, 2 each on the other two); the plan needs three. The score is also of the wrong sign: -0.082753 against an expected +0.10, no date positive.",
+ "linked_used": [],
+ "linked_note": "linked/ is empty. The #1112 stop and break rules were replaced by the two record skips named in sources.md and a stand-in for the stop. The motion checks removed no query.",
+ "blocked": null,
+ "not_done": "S82R is unavailable: the 51-anchor audit, the URN counts and the secondary ship-noise analysis.",
+ "saw_published_result": false
+}

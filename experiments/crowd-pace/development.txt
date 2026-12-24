@@ -1,0 +1,13 @@
+MAIN  Gulf of Mexico, each doubling                  -3.3% (-4.9 to -1.8), 355 whales, 36 days
+CONTROL  whales with nobody else at the same time    -6.4% (-9.9 to -2.9), 37 whales, 29 days
+Without a vote
+  no other whale within 0.08 in angle                -6.1% (-8.6 to -3.6), 55 whales, 30 days
+  others at the same time instead of half an hour    -2.7% (-4.4 to -1.3), 355 whales, 36 days
+  intervals below 0.8 s                              -3.0% (-4.6 to -1.6), 354 whales, 36 days
+  three others or more                               -1.7% (-3.3 to +0.7), 307 whales, 16 days
+  every day once, correlation of its means -0.54 (-0.72 to -0.33)
+  0 to 0 others: middle interval 0.542 s, 25 whales on 22 days
+  1 to 2 others: middle interval 0.482 s, 23 whales on 10 days
+  3 to 5 others: middle interval 0.480 s, 38 whales on 10 days
+  6 to 10 others: middle interval 0.468 s, 100 whales on 12 days
+  11 to 999 others: middle interval 0.465 s, 169 whales on 7 days

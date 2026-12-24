@@ -1,0 +1,29 @@
+                                                 dives whales   seen  others   chance
+THE RULE                                            28      8   1.23    1.22  0.41596
+   never more than 5 m deeper again                 28      8   0.96    0.92  0.21558
+   no regular clicking after 30 s                   28      8   0.39    0.40  0.53116
+also as long into the dive and after a buzz         28      8   1.23    1.22  0.43088
+   never more than 5 m deeper again                 28      8   0.96    0.93  0.35529
+   no regular clicking after 30 s                   28      8   0.39    0.40  0.53116
+also clicking or not in the last 30 s               26      8   1.22    1.18  0.31928
+   never more than 5 m deeper again                 26      8   0.96    0.91  0.20339
+   no regular clicking after 30 s                   26      8   0.38    0.30  0.18184
+depth within 10%, speed within 0.2 m/s              26      8   1.24    1.21  0.35484
+   never more than 5 m deeper again                 26      8   0.96    0.94  0.36462
+   no regular clicking after 30 s                   26      8   0.38    0.37  0.43652
+dives outside sound sessions                        22      8   1.16    1.18  0.62815
+   never more than 5 m deeper again                 22      8   0.95    0.91  0.37876
+   no regular clicking after 30 s                   22      8   0.36    0.36  0.46342
+no slow click on another tag within 10 s            27      8   1.24    1.21  0.36242
+   never more than 5 m deeper again                 27      8   0.96    0.92  0.21587
+   no regular clicking after 30 s                   27      8   0.41    0.41  0.53251
+
+29 climbs with a slow click, 28 with two other dives to compare
+  depth, m                 317.07 others  321.08
+  climb speed, m/s           1.39 others    1.44
+  minutes into the dive     30.94 others   33.14
+  minutes since a buzz       3.91 others    4.08
+whale, dives, seen minus others: sw19_241a 8 +0.01, sw19_241b 4 -0.33, sw19_243a 2 +0.26, sw19_244a 1 -0.15, sw19_245a 1 +0.73, sw19_250ab 7 +0.14, sw19_254a 3 +0.06, sw19_255ab 2 -0.31
+smallest difference without one whale -0.03
+
+NOT HELD

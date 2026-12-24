@@ -1,0 +1,31 @@
+   sw061b: 7 dives, 0 with sonar on before the forecast
+   sw061c: left out, no clicks or no codas listed
+   sw078a: 8 dives, 0 with sonar on before the forecast
+   sw078b: 2 dives, 0 with sonar on before the forecast
+   sw078c: left out, clicks and depth disagree by 12.9 m
+   sw085a: 7 dives, 0 with sonar on before the forecast
+   sw090a: 7 dives, 0 with sonar on before the forecast
+   sw090b: 7 dives, 0 with sonar on before the forecast
+   sw091a: 9 dives, 0 with sonar on before the forecast
+   sw091b: 7 dives, 0 with sonar on before the forecast
+   sw097a: 7 dives, 0 with sonar on before the forecast
+   sw100a: 3 dives, 0 with sonar on before the forecast
+   sw100b: 8 dives, 0 with sonar on before the forecast
+   sw103a: 5 dives, 1 with sonar on before the forecast
+   sw106a: 5 dives, 1 with sonar on before the forecast
+   sw106b: 3 dives, 5 with sonar on before the forecast
+   sw114b: 6 dives, 1 with sonar on before the forecast
+   sw115b: left out, clicks and depth disagree by 8.3 m
+   sw119a: 8 dives, 1 with sonar on before the forecast
+   sw119b: 8 dives, 0 with sonar on before the forecast
+   sw133a: 7 dives, 0 with sonar on before the forecast
+   sw134a: left out, clicks and depth disagree by 200.5 m
+forecast at 60 s: 114 dives; another whale and the wearer called 10, only another 9, only the wearer 8
+   test 1: 82 dives in 12 strata, 19 after a call; found if the delay is 0 s 5%, 20 s 16%, 40 s 40%, 60 s 77%, 90 s 99%
+   test 2: 51 dives in 10 strata, 13 after a call; found if the delay is 0 s 4%, 20 s 26%, 40 s 55%, 60 s 88%, 90 s 100%
+forecast at 90 s: 112 dives; another whale and the wearer called 20, only another 6, only the wearer 6
+   test 1: 77 dives in 12 strata, 20 after a call; found if the delay is 0 s 6%, 20 s 17%, 40 s 46%, 60 s 86%, 90 s 100%
+   test 2: 20 dives in 4 strata, 7 after a call; found if the delay is 0 s 6%, 20 s 22%, 40 s 46%, 60 s 83%, 90 s 100%
+forecast at 120 s: 110 dives; another whale and the wearer called 25, only another 4, only the wearer 4
+   test 1: 77 dives in 12 strata, 23 after a call; found if the delay is 0 s 4%, 20 s 20%, 40 s 54%, 60 s 89%, 90 s 100%
+   test 2: 19 dives in 5 strata, 7 after a call; found if the delay is 0 s 6%, 20 s 20%, 40 s 55%, 60 s 80%, 90 s 100%

@@ -1,0 +1,16 @@
+dialogues.csv grouped candidates 3083 issued 3003 paired 64 scored 56
+entry gain_ms -679199/336000 recovery_rate 3/16
+control gain_ms -1604011/448000 recovery_rate 37/112
+slope max E ms common 0
+slope max E ms split 5990245127/14062944000
+retag.csv grouped candidates 3051 issued 2960 paired 62 scored 54
+entry gain_ms -20385353/9280000 recovery_rate 463/2784
+control gain_ms -102137059/27840000 recovery_rate 1871/4640
+slope max E ms common 0
+slope max E ms split 2426316629/7282596000
+dialogues.csv transfer candidates 592 issued 579 paired 4 scored 4
+entry gain_ms -17/20 recovery_rate 1/6
+control gain_ms -51683/6000 recovery_rate 1/6
+slope max E ms common 26032563/20927000
+slope max E ms split 48374319/20927000
+recount OK

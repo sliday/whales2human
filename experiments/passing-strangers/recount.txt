@@ -1,0 +1,2 @@
+strangers 66 steps, 21 days of 13 meetings, agreement +0.5910
+companions 401 steps, 130 days of 39 meetings, agreement +0.8566

@@ -1,0 +1,9 @@
+200 studies each. Every call time is made up, tracks are real.
+calls follow                     planted  cases expected  ratio mirror   p<.05  p_diff<.05   yes    no
+own movement and choruses              -    912    109.4   1.01   1.07    4.5%      1.0%    0.0% 100.0%
+the same                             1.5    912    109.4   1.43   1.07  100.0%     86.5%   85.5%   3.5%
+the same                             2.0    912    109.4   1.72   1.07  100.0%     99.5%   99.5%   0.0%
+restless minutes, both sides           -    828    112.9   1.06   1.15   13.5%      1.0%    0.0% 100.0%
+the same, strong                       -    685    109.4   1.09   1.26   20.5%      0.0%    0.0%  98.0%
+restless minutes, after only           -    849    121.7   1.10   1.13   36.0%      3.5%    3.0%  96.5%
+the same, strong                       -    772    141.8   1.23   1.19   89.0%      4.5%    3.5%  90.0%

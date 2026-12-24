@@ -69,3 +69,7 @@ All 22 tags of 2014 to 2016. *Worn* is the time between the first and the last m
 - Tables were compared, not sound.
 
 **Next.** Ask the Dominica Sperm Whale Project which stretches of each tag were annotated and whether sound exists for the rest. Only then is it worth listening for the calls that the second tag lists.
+
+**2026-12-23 follow-up.** The [coverage-gate audit](../../experiments/listing-disjoint/README.md) found 50/108 versus 29/79 confirmed listings under distinct coverage rules with a clock fitted outside the target window. Ambiguous source credit leaves the size of the rate difference unresolved. Continuous acoustic coverage still needs verification.
+
+**2026-12-24 source-credit follow-up.** The [post hoc recount](../../experiments/listing-disjoint/README.md#post-hoc-source-credit-breakdown) found one receiver-side candidate for each of the 48 ambiguous pooled targets, all credited to the receiver's own wearer. Only 10 of 108 pooled targets and nine of 79 separate targets had no candidate. Counting any candidate reduced the equal-date gap from +16.4 to +6.9 points (98/108 versus 70/79). Whether those candidates represent the sender's coda remains open.

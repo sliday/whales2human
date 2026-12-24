@@ -1,0 +1,14 @@
+rolls 1716
+   0 to 10% of the clicks missing: 644 rolls, 58.7% left over rolls, 60.3% over 17 whales
+   10 to 30% of the clicks missing: 437 rolls, 63.8% left over rolls, 65.5% over 17 whales
+   30 to 50% of the clicks missing: 443 rolls, 63.7% left over rolls, 64.1% over 17 whales
+   50 to 70% of the clicks missing: 125 rolls, 57.6% left over rolls, 54.6% over 17 whales
+   70 to 100% of the clicks missing: 67 rolls, 55.2% left over rolls, 61.9% over 14 whales
+   limit 30%, at least 1 rolls on each side: 17 whales, 635 at a catch, difference -0.3 points, p 0.934
+   limit 30%, at least 5 rolls on each side: 17 whales, 635 at a catch, difference -0.3 points, p 0.937
+   limit 40%, at least 1 rolls on each side: 17 whales, 356 at a catch, difference -2.0 points, p 0.469
+   limit 40%, at least 5 rolls on each side: 17 whales, 356 at a catch, difference -2.0 points, p 0.471
+   limit 50%, at least 1 rolls on each side: 17 whales, 192 at a catch, difference -11.0 points, p 0.069
+   limit 50%, at least 5 rolls on each side: 13 whales, 192 at a catch, difference -9.3 points, p 0.071
+   limit 60%, at least 1 rolls on each side: 16 whales, 114 at a catch, difference -10.5 points, p 0.245
+   limit 60%, at least 5 rolls on each side: 6 whales, 114 at a catch, difference +2.0 points, p 0.721

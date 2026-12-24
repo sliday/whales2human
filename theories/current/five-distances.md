@@ -89,3 +89,7 @@ effort, recording context or caller mix. The catalogue cannot here
 establish unique direct paths, independent encounters or listener
 responses. Test the shape result on new recordings with known callers,
 equal search effort and blind identification of repeated views.
+
+## Do click-count profiles recur at equal recording effort?
+
+A [2026-12-23 follow-up](../../experiments/unit-count-balance/results.md) by @SeiOkami compares complete-coda click-count composition on S28V across two encounters per unit. With equal recording and call budgets, the same-unit comparison scored .231232 against .370207 across 120 reassignments, with lower-tail counts of 26/120 overall and 10/36 among calendar-matched assignments. Without F the comparison reversed. The frozen count-composition test failed. [#2363](https://github.com/DenisSergeevitch/whales2human/pull/2363)

@@ -1,0 +1,15 @@
+georges2022 and georges2023 and georges2024 and jordan2023 and wilkinson2024 and basin2023 1699 whales, 48% with a clear spacing
+  pairs with one spacing
+    one recording, surely two whales   7.5% (2.2% to 15.3%) of 160
+    12 to 90 minutes apart             40.8% (33.7% to 54.6%) of 1896
+      more than in one recording: +33.3% (+28.4% to +45.2%)
+    1.5 to 3 hours                     37.3% (29.2% to 54.5%) of 1247
+    3 to 6 hours                       30.9% (23.1% to 50.0%) of 1425
+    6 to 12 hours                      21.9% (16.0% to 37.1%) of 1434
+    1 to 3 days                        22.3% (18.5% to 30.2%) of 4625
+  pace of a whale from pace heard 12 to 90 minutes earlier, 1 would be a perfect forecast
+    its own                                    +0.57 (+0.41 to +0.69)  408 whales, 44 weeks
+    another whale's                            -0.08 (-0.37 to +0.21)  309 whales, 29 weeks
+    own and another's together                 +0.73 (+0.57 to +0.84), -0.02 (-0.17 to +0.14), own less other's +0.75 (+0.51 to +0.89)  213 whales, 22 weeks
+    another's in the same recording            +0.04 (-0.34 to +0.36)  199 whales, 21 weeks
+    own, and another's in the same recording   +0.81 (+0.55 to +0.96), +0.09 (-0.11 to +0.29), own less other's +0.71 (+0.42 to +0.88)  120 whales, 14 weeks

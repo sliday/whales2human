@@ -1,0 +1,13 @@
+2022: 5400 rows of slow clicks planted, 90% found. By others in the recording: 0: 66% of 163, 1: 91% of 1546, 2: 91% of 1604, 3: 92% of 1155, 4: 88% of 581, 5: 90% of 252, 6+: 91% of 99
+2022
+  whales with usual clicks in the recording, and the share of recordings with slow clicks
+   1: 12.6% of 469  2: 12.8% of 600  3: 10.9% of 570  4: 11.0% of 353  5: 10.9% of 174  6+: 10.9% of 119
+  decides      odds for each other whale x0.91 (0.70 to 1.15), 283 recordings with 1.08 others, controls 1.12, 32 weeks  NO AUDIENCE EFFECT
+  60 degrees   odds for each other whale x0.86 (0.72 to 1.03), 283 recordings with 1.34 others, controls 1.44, 32 weeks
+  15 degrees   odds for each other whale x0.84 (0.71 to 0.97), 283 recordings with 2.07 others, controls 2.27, 32 weeks
+  1 hour only  odds for each other whale x0.88 (0.66 to 1.10), 233 recordings with 1.10 others, controls 1.18, 32 weeks
+  2 to 6 hours odds for each other whale x0.97 (0.85 to 1.10), 334 recordings with 1.02 others, controls 1.04, 32 weeks
+  true odds x1.00: found x1.02, called no effect in 59%, effect in 6%
+  true odds x1.15: found x1.14, called no effect in 17%, effect in 28%
+  true odds x1.25: found x1.24, called no effect in 2%, effect in 59%
+  true odds x1.50: found x1.51, called no effect in 0%, effect in 97%

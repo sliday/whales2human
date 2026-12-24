@@ -1,0 +1,22 @@
+second program against the first, printed rates
+   ('sw15_090a', 15104) first 14.7 second 14.7 p 0.02 agrees not detected
+   ('sw15_090b', 12053) first 12.4 second 9.7 p 0.975 DIFFERS not detected
+   ('sw15_090b', 13652) first 11.4 second 14.3 p 0.846 DIFFERS not detected
+   ('sw15_090b', 15099) first 11.6 second 11.2 p 0.851 agrees not detected
+   ('sw15_090b', 16636) first 11.3 second 5.4 p 0.896 DIFFERS not detected
+   ('sw15_090b', 18272) first 12.0 second 11.2 p 0.905 agrees not detected
+   ('sw15_100b', 10683) first 13.4 second 12.7 p 0.224 agrees not detected
+   ('sw15_100b', 12748) first 13.0 second 13.0 p 0.776 agrees not detected
+   ('sw15_100b', 14429) first 13.9 second 4.6 p 0.01 DIFFERS detected
+   ('sw15_100b', 16324) first 12.8 second 12.4 p 0.214 agrees not detected
+rests 28, rates within 1 a minute 24, detected 19, detected and within 1 a minute 18, detected at another rate 1
+windows of 240 s asleep, same grid as after.py, same rule as off the whale (higher than all 100 shuffled copies)
+   sw15_078a: 10 of 10, within 10% of the usual rate 9 | median depth of rests 17 to 19 m, time in rests 2929 s, peak of the mean push 1.85 to 2.31 mg
+   sw14_114a: 2 of 3, within 10% of the usual rate 2 | median depth of rests 7 to 7 m, time in rests 1028 s, peak of the mean push 0.85 to 0.85 mg
+   sw15_078b: 6 of 9, within 10% of the usual rate 6 | median depth of rests 9 to 12 m, time in rests 2784 s, peak of the mean push 2.11 to 2.24 mg
+   sw15_085a: 7 of 7, within 10% of the usual rate 7 | median depth of rests 10 to 14 m, time in rests 2745 s, peak of the mean push 1.23 to 1.71 mg
+   sw15_090a: 15 of 16, within 10% of the usual rate 14 | median depth of rests 15 to 17 m, time in rests 5017 s, peak of the mean push 0.99 to 1.21 mg
+   sw15_090b: 8 of 15, within 10% of the usual rate 5 | median depth of rests 12 to 17 m, time in rests 4869 s, peak of the mean push 0.71 to 1.22 mg
+   sw15_100a: 25 of 25, within 10% of the usual rate 23 | median depth of rests 9 to 11 m, time in rests 6799 s, peak of the mean push 1.54 to 2.10 mg
+   sw15_100b: 4 of 14, within 10% of the usual rate 4 | median depth of rests 8 to 11 m, time in rests 4857 s, peak of the mean push 0.52 to 0.89 mg
+   all: 77 of 99, within 10% 70

@@ -1,0 +1,3 @@
+days whose nearest clan by rhythm is the published one (clans equal): 0.71
+  published names   | rank r +0.39  one-sided p 0.094  groups 7
+  names from rhythm | rank r +0.23  one-sided p 0.131  groups 7

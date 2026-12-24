@@ -1,0 +1,28 @@
+rank,plan,author,decision,reason
+1,experiments/paired-coincidence-plan.md,loglapa,use,
+2,experiments/scan-or-gaze/plan.md,boris-timofeenko,use,
+3,experiments/clock-recovery/plan.md,ERuban,use,
+4,experiments/between-unit-overlap-plan.md,SeiOkami,use,
+5,experiments/tempo-agreement-windows/plan.md,lebedevilya,use,
+6,experiments/id-partialnames-plan.md,alitsvin,use,starts from two cost tables committed in the repository
+7,experiments/tempo-before-onset/plan.md,karasunokami,use,
+8,experiments/mirror-window/plan.md,weals-theater,use,
+9,experiments/one-sonar/plan.md,AndreyBobrov,use,
+10,experiments/before-joining/plan.md,ormeilu,use,
+11,experiments/second-gap-surprise/plan.md,danissimov,use,plan and page share a first commit
+12,experiments/come-closer/plan-2.md,whiterabbit74,out,input: distances read from a drawing (S344L)
+13,experiments/slow-click-hunt-over/plan.md,ponikarovskii,out,input: marks read from a drawing in a thesis and the minute table S148M
+14,experiments/pace-reset/plan.md,Nafarion,use,starts from a depth table committed in the repository
+15,experiments/two-animals-tempo/plan.md,maxim-k,use,
+16,experiments/joint-switch-plan.md,makifag,use,
+17,experiments/mark-quality/visibility-plan.md,eugeneasib,use,primary contrast only; the second needs S82R
+18,experiments/task-role-control-plan.md,SeiOkami,out,input: a human dialogue archive; the draw credits it to yesetsissenov
+19,experiments/buzz-boundary-plan.md,zelibobi4,out,input: the minute table S148M
+20,experiments/towards-buzz/plan.md,kateryna-che,use,the far pair needs S148M and never decides
+21,experiments/complement-rhythm-plan.md,siriusfreak,not reached,sixteen are found
+22,experiments/surface-event-latency-plan.md,,not reached,
+23,experiments/gesture/plan.md,,not reached,
+24,experiments/buzz-advance-plan.md,,not reached,
+25,experiments/two-kinds-follow-plan.md,,not reached,
+26,experiments/recipient-phase-plan.md,,not reached,
+27,experiments/overlap-packing/plan.md,,not reached,

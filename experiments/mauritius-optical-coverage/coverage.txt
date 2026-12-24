@@ -1,0 +1,25 @@
+All rows 1672 named 637 finite optical positions 637 strict qualifying 637
+session,scene,all,named,finite_xy,strict_Ali,strict_Daren,duplicates
+081356,no_scene,43,3,3,0,3,0
+081356,scene1,77,67,67,67,0,0
+081356,scene2,36,30,30,30,0,0
+081356,scene3,147,145,145,90,55,0
+081356,scene4,168,136,136,31,105,0
+085315,scene10,212,0,0,0,0,0
+085315,scene11,401,0,0,0,0,0
+085315,scene5,104,0,0,0,0,0
+085315,scene6,153,0,0,0,0,0
+085452,scene12,41,0,0,0,0,0
+085452,scene7,66,66,66,66,0,0
+085452,scene8,130,113,113,72,41,0
+085452,scene9,94,77,77,20,57,0
+session,scene,sender,eligible,other_within_33ms,other_within_100ms,other_within_250ms,other_in_both_1s_windows
+081356,scene3,Ali,90,25,46,76,77
+081356,scene3,Daren,55,25,38,46,44
+081356,scene4,Ali,31,10,16,18,22
+081356,scene4,Daren,105,9,21,28,26
+085452,scene8,Ali,72,6,16,29,30
+085452,scene8,Daren,41,6,9,10,10
+085452,scene9,Ali,20,7,13,16,14
+085452,scene9,Daren,57,7,17,21,20
+Independent SQL count agrees with bisect; conditional click-based coverage only.

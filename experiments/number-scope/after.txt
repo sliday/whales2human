@@ -1,0 +1,191 @@
+# after.py, on the table of make.py, with the published table where it says so. Links of .3, worlds whose gain is no better than the real one
+published    | regular_invites: link 0.3, next start shared: effect 1.71, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | regular_invites: link 0.3, next start shared: effect 1.59, gain no better than the real one 0 of 60, 0 of the first 60
+published    | regular_invites: link 0.3, next start ignored: effect 1.59, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | regular_invites: link 0.3, next start ignored: effect 1.67, gain no better than the real one 0 of 60, 0 of the first 60
+published    | fast_invites: link 0.3, next start shared: effect 1.02, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | fast_invites: link 0.3, next start shared: effect 1.03, gain no better than the real one 0 of 60, 0 of the first 60
+published    | fast_invites: link 0.3, next start ignored: effect 1.00, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | fast_invites: link 0.3, next start ignored: effect 0.98, gain no better than the real one 0 of 60, 0 of the first 60
+published    | rare_invites: link 0.3, next start shared: effect 0.69, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | rare_invites: link 0.3, next start shared: effect 0.67, gain no better than the real one 0 of 60, 0 of the first 60
+published    | rare_invites: link 0.3, next start ignored: effect 0.69, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | rare_invites: link 0.3, next start ignored: effect 0.64, gain no better than the real one 0 of 60, 0 of the first 60
+published    | quick_answer_quick_return: link 0.3, next start shared: effect 11.00, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | quick_answer_quick_return: link 0.3, next start shared: effect 11.00, gain no better than the real one 0 of 60, 0 of the first 60
+published    | quick_answer_quick_return: link 0.3, next start ignored: effect 11.00, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | quick_answer_quick_return: link 0.3, next start ignored: effect 11.00, gain no better than the real one 0 of 60, 0 of the first 60
+published    | speedup_invites: link 0.3, next start shared: effect 1.80, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | speedup_invites: link 0.3, next start shared: effect 1.96, gain no better than the real one 0 of 60, 0 of the first 60
+published    | speedup_invites: link 0.3, next start ignored: effect 1.93, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | speedup_invites: link 0.3, next start ignored: effect 1.87, gain no better than the real one 0 of 60, 0 of the first 60
+published    | opener_invites: link 0.3, next start shared: effect 0.69, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | opener_invites: link 0.3, next start shared: effect 1.25, gain no better than the real one 0 of 60, 0 of the first 60
+published    | opener_invites: link 0.3, next start ignored: effect 0.67, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | opener_invites: link 0.3, next start ignored: effect 0.75, gain no better than the real one 0 of 60, 0 of the first 60
+published    | opening_pause_invites: link 0.3, next start shared: effect 5.11, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | opening_pause_invites: link 0.3, next start shared: effect 5.35, gain no better than the real one 0 of 60, 0 of the first 60
+published    | opening_pause_invites: link 0.3, next start ignored: effect 5.62, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | opening_pause_invites: link 0.3, next start ignored: effect 5.39, gain no better than the real one 0 of 60, 0 of the first 60
+published    | floor_holding: link 0.3, next start shared: effect 0.88, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | floor_holding: link 0.3, next start shared: effect 0.90, gain no better than the real one 0 of 60, 0 of the first 60
+published    | floor_holding: link 0.3, next start ignored: effect 0.87, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | floor_holding: link 0.3, next start ignored: effect 0.90, gain no better than the real one 0 of 60, 0 of the first 60
+published    | stereotyped_run: link 0.3, next start shared: effect 1.20, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | stereotyped_run: link 0.3, next start shared: effect 1.34, gain no better than the real one 0 of 60, 0 of the first 60
+published    | stereotyped_run: link 0.3, next start ignored: effect 1.28, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | stereotyped_run: link 0.3, next start ignored: effect 1.34, gain no better than the real one 0 of 60, 0 of the first 60
+published    | interrupted_yields: link 0.3, next start shared: effect 1.78, gain no better than the real one 1 of 60, 1 of the first 60
+conversation | interrupted_yields: link 0.3, next start shared: effect 1.79, gain no better than the real one 0 of 60, 0 of the first 60
+published    | interrupted_yields: link 0.3, next start ignored: effect 1.87, gain no better than the real one 1 of 60, 1 of the first 60
+conversation | interrupted_yields: link 0.3, next start ignored: effect 1.93, gain no better than the real one 0 of 60, 0 of the first 60
+published    | switch_contagion: link 0.3, next start shared: effect 0.76, gain no better than the real one 7 of 60, 7 of the first 60
+conversation | switch_contagion: link 0.3, next start shared: effect 0.76, gain no better than the real one 1 of 60, 1 of the first 60
+published    | switch_contagion: link 0.3, next start ignored: effect 0.75, gain no better than the real one 3 of 60, 3 of the first 60
+conversation | switch_contagion: link 0.3, next start ignored: effect 0.79, gain no better than the real one 0 of 60, 0 of the first 60
+published    | matched_repeats: link 0.3, next start shared: effect 1.16, gain no better than the real one 3 of 60, 3 of the first 60
+conversation | matched_repeats: link 0.3, next start shared: effect 1.21, gain no better than the real one 1 of 60, 1 of the first 60
+published    | matched_repeats: link 0.3, next start ignored: effect 1.07, gain no better than the real one 2 of 60, 2 of the first 60
+conversation | matched_repeats: link 0.3, next start ignored: effect 1.25, gain no better than the real one 3 of 60, 3 of the first 60
+published    | long_coda_long_pause: link 0.3, next start shared: effect 0.36, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | long_coda_long_pause: link 0.3, next start shared: effect 0.38, gain no better than the real one 0 of 60, 0 of the first 60
+published    | long_coda_long_pause: link 0.3, next start ignored: effect 0.37, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | long_coda_long_pause: link 0.3, next start ignored: effect 0.36, gain no better than the real one 0 of 60, 0 of the first 60
+published    | rare_answers_rare: link 0.3, next start shared: effect 0.72, gain no better than the real one 7 of 60, 7 of the first 60
+conversation | rare_answers_rare: link 0.3, next start shared: effect 0.72, gain no better than the real one 2 of 60, 2 of the first 60
+published    | rare_answers_rare: link 0.3, next start ignored: effect 0.70, gain no better than the real one 2 of 60, 2 of the first 60
+conversation | rare_answers_rare: link 0.3, next start ignored: effect 0.77, gain no better than the real one 1 of 60, 1 of the first 60
+published    | count_direction: link 0.3, next start shared: effect 4.06, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | count_direction: link 0.3, next start shared: effect 3.70, gain no better than the real one 0 of 60, 0 of the first 60
+published    | count_direction: link 0.3, next start ignored: effect 4.04, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | count_direction: link 0.3, next start ignored: effect 4.51, gain no better than the real one 0 of 60, 0 of the first 60
+published    | cross_transition: link 0.3, next start shared: effect 1.50, gain no better than the real one 1 of 60, 1 of the first 60
+conversation | cross_transition: link 0.3, next start shared: effect 1.40, gain no better than the real one 1 of 60, 1 of the first 60
+published    | cross_transition: link 0.3, next start ignored: effect 1.47, gain no better than the real one 1 of 60, 1 of the first 60
+conversation | cross_transition: link 0.3, next start ignored: effect 1.56, gain no better than the real one 1 of 60, 1 of the first 60
+published    | tempo_following: link 0.3, next start shared: effect 0.40, gain no better than the real one 14 of 60, 14 of the first 60
+conversation | tempo_following: link 0.3, next start shared: effect 0.38, gain no better than the real one 13 of 60, 13 of the first 60
+published    | tempo_following: link 0.3, next start ignored: effect 0.36, gain no better than the real one 25 of 60, 25 of the first 60
+conversation | tempo_following: link 0.3, next start ignored: effect 0.37, gain no better than the real one 14 of 60, 14 of the first 60
+published    | regularity_following: link 0.3, next start shared: effect 0.30, gain no better than the real one 2 of 60, 2 of the first 60
+conversation | regularity_following: link 0.3, next start shared: effect 0.29, gain no better than the real one 6 of 60, 6 of the first 60
+published    | regularity_following: link 0.3, next start ignored: effect 0.30, gain no better than the real one 3 of 60, 3 of the first 60
+conversation | regularity_following: link 0.3, next start ignored: effect 0.31, gain no better than the real one 3 of 60, 3 of the first 60
+published    | ending_following: link 0.3, next start shared: effect 0.31, gain no better than the real one 3 of 60, 3 of the first 60
+conversation | ending_following: link 0.3, next start shared: effect 0.33, gain no better than the real one 0 of 60, 0 of the first 60
+published    | ending_following: link 0.3, next start ignored: effect 0.32, gain no better than the real one 6 of 60, 6 of the first 60
+conversation | ending_following: link 0.3, next start ignored: effect 0.35, gain no better than the real one 5 of 60, 5 of the first 60
+published    | change_following: link 0.3, next start shared: effect 0.30, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | change_following: link 0.3, next start shared: effect 0.34, gain no better than the real one 0 of 60, 0 of the first 60
+published    | change_following: link 0.3, next start ignored: effect 0.30, gain no better than the real one 0 of 60, 0 of the first 60
+conversation | change_following: link 0.3, next start ignored: effect 0.32, gain no better than the real one 0 of 60, 0 of the first 60
+
+# the same, 1,000 worlds, for the tests near the limit
+conversation | rare_answers_rare: link 0.3, next start shared: effect 0.72, gain no better than the real one 73 of 1000, 2 of the first 60
+conversation | rare_answers_rare: link 0.3, next start ignored: effect 0.77, gain no better than the real one 37 of 1000, 1 of the first 60
+conversation | switch_contagion: link 0.3, next start shared: effect 0.76, gain no better than the real one 43 of 1000, 1 of the first 60
+conversation | switch_contagion: link 0.3, next start ignored: effect 0.79, gain no better than the real one 15 of 1000, 0 of the first 60
+conversation | regularity_following: link 0.3, next start shared: effect 0.29, gain no better than the real one 76 of 1000, 6 of the first 60
+conversation | regularity_following: link 0.3, next start ignored: effect 0.31, gain no better than the real one 44 of 1000, 3 of the first 60
+conversation | ending_following: link 0.3, next start shared: effect 0.33, gain no better than the real one 55 of 1000, 0 of the first 60
+conversation | ending_following: link 0.3, next start ignored: effect 0.35, gain no better than the real one 42 of 1000, 5 of the first 60
+conversation | matched_repeats: link 0.3, next start shared: effect 1.21, gain no better than the real one 28 of 1000, 1 of the first 60
+conversation | numpy.linalg.LinAlgError: Singular matrix
+
+# coefficients of the cue, real replies against drawn ones with doubled odds, conversation
+regular_invites: fixed effect, next start shared: all dates, 1609 cases, real +0.268 (odds x1.31), drawn median +0.678, lowest +0.337, no higher than the real one 0 of 400
+regular_invites: fixed effect, next start shared: without 2015-03-02, 802 cases, real -0.009 (odds x0.99), drawn median +0.681, lowest +0.024, no higher than the real one 0 of 400
+regular_invites: fixed effect, next start ignored: all dates, 1609 cases, real +0.268 (odds x1.31), drawn median +0.692, lowest +0.334, no higher than the real one 0 of 400
+regular_invites: fixed effect, next start ignored: without 2015-03-02, 802 cases, real -0.009 (odds x0.99), drawn median +0.687, lowest +0.271, no higher than the real one 0 of 400
+fast_invites: fixed effect, next start shared: all dates, 1633 cases, real +0.142 (odds x1.15), drawn median +0.699, lowest +0.429, no higher than the real one 0 of 400
+fast_invites: fixed effect, next start shared: without 2015-03-02, 803 cases, real +0.261 (odds x1.30), drawn median +0.703, lowest +0.099, no higher than the real one 1 of 400
+fast_invites: fixed effect, next start ignored: all dates, 1633 cases, real +0.142 (odds x1.15), drawn median +0.690, lowest +0.456, no higher than the real one 0 of 400
+fast_invites: fixed effect, next start ignored: without 2015-03-02, 803 cases, real +0.261 (odds x1.30), drawn median +0.692, lowest +0.400, no higher than the real one 0 of 400
+rare_invites: fixed effect, next start shared: all dates, 1633 cases, real -0.030 (odds x0.97), drawn median +0.695, lowest +0.446, no higher than the real one 0 of 400
+rare_invites: fixed effect, next start shared: without 2015-03-02, 803 cases, real +0.212 (odds x1.24), drawn median +0.698, lowest +0.337, no higher than the real one 0 of 400
+rare_invites: fixed effect, next start ignored: all dates, 1633 cases, real -0.030 (odds x0.97), drawn median +0.697, lowest +0.545, no higher than the real one 0 of 400
+rare_invites: fixed effect, next start ignored: without 2015-03-02, 803 cases, real +0.212 (odds x1.24), drawn median +0.690, lowest +0.397, no higher than the real one 0 of 400
+quick_answer_quick_return: fixed effect, next start shared: all dates, 628 cases, real -0.617 (odds x0.54), drawn median +0.682, lowest -0.029, no higher than the real one 0 of 400
+quick_answer_quick_return: fixed effect, next start shared: without 2015-03-02, 265 cases, real -0.881 (odds x0.41), drawn median +0.659, lowest -0.171, no higher than the real one 0 of 400
+quick_answer_quick_return: fixed effect, next start ignored: all dates, 628 cases, real -0.617 (odds x0.54), drawn median +0.700, lowest -0.015, no higher than the real one 0 of 400
+quick_answer_quick_return: fixed effect, next start ignored: without 2015-03-02, 265 cases, real -0.881 (odds x0.41), drawn median +0.659, lowest -0.193, no higher than the real one 0 of 400
+speedup_invites: fixed effect, next start shared: all dates, 1239 cases, real -0.068 (odds x0.93), drawn median +0.691, lowest +0.418, no higher than the real one 0 of 400
+speedup_invites: fixed effect, next start shared: without 2015-03-02, 611 cases, real -0.126 (odds x0.88), drawn median +0.713, lowest +0.199, no higher than the real one 0 of 400
+speedup_invites: fixed effect, next start ignored: all dates, 1239 cases, real -0.068 (odds x0.93), drawn median +0.693, lowest +0.390, no higher than the real one 0 of 400
+speedup_invites: fixed effect, next start ignored: without 2015-03-02, 611 cases, real -0.126 (odds x0.88), drawn median +0.685, lowest +0.149, no higher than the real one 0 of 400
+opener_invites: fixed effect, next start shared: all dates, 1289 cases, real -0.010 (odds x0.99), drawn median +0.899, lowest +0.424, no higher than the real one 0 of 400
+opener_invites: fixed effect, next start shared: without 2015-03-02, 612 cases, real +0.003 (odds x1.00), drawn median +0.846, lowest +0.287, no higher than the real one 0 of 400
+opener_invites: fixed effect, next start ignored: all dates, 1289 cases, real -0.010 (odds x0.99), drawn median +0.688, lowest +0.461, no higher than the real one 0 of 400
+opener_invites: fixed effect, next start ignored: without 2015-03-02, 612 cases, real +0.003 (odds x1.00), drawn median +0.838, lowest +0.339, no higher than the real one 0 of 400
+opening_pause_invites: fixed effect, next start shared: all dates, 1609 cases, real -0.166 (odds x0.85), drawn median +0.677, lowest +0.075, no higher than the real one 0 of 400
+opening_pause_invites: fixed effect, next start shared: without 2015-03-02, 802 cases, real -0.052 (odds x0.95), drawn median +0.673, lowest -0.030, no higher than the real one 0 of 400
+opening_pause_invites: fixed effect, next start ignored: all dates, 1609 cases, real -0.166 (odds x0.85), drawn median +0.679, lowest +0.332, no higher than the real one 0 of 400
+opening_pause_invites: fixed effect, next start ignored: without 2015-03-02, 802 cases, real -0.052 (odds x0.95), drawn median +0.671, lowest +0.145, no higher than the real one 0 of 400
+floor_holding: fixed effect, next start shared: all dates, 1394 cases, real +0.218 (odds x1.24), drawn median +0.697, lowest +0.363, no higher than the real one 0 of 400
+floor_holding: fixed effect, next start shared: without 2015-03-02, 664 cases, real +0.197 (odds x1.22), drawn median +0.701, lowest +0.178, no higher than the real one 1 of 400
+floor_holding: fixed effect, next start ignored: all dates, 1394 cases, real +0.218 (odds x1.24), drawn median +0.694, lowest +0.452, no higher than the real one 0 of 400
+floor_holding: fixed effect, next start ignored: without 2015-03-02, 664 cases, real +0.197 (odds x1.22), drawn median +0.696, lowest +0.379, no higher than the real one 0 of 400
+stereotyped_run: fixed effect, next start shared: all dates, 1394 cases, real +0.206 (odds x1.23), drawn median +0.695, lowest +0.321, no higher than the real one 0 of 400
+stereotyped_run: fixed effect, next start shared: without 2015-03-02, 664 cases, real +0.384 (odds x1.47), drawn median +0.684, lowest +0.180, no higher than the real one 19 of 400
+stereotyped_run: fixed effect, next start ignored: all dates, 1394 cases, real +0.206 (odds x1.23), drawn median +0.690, lowest +0.437, no higher than the real one 0 of 400
+stereotyped_run: fixed effect, next start ignored: without 2015-03-02, 664 cases, real +0.384 (odds x1.47), drawn median +0.692, lowest +0.220, no higher than the real one 5 of 400
+interrupted_yields: fixed effect, next start shared: all dates, 856 cases, real +0.100 (odds x1.10), drawn median +0.674, lowest +0.185, no higher than the real one 0 of 400
+interrupted_yields: fixed effect, next start shared: without 2015-03-02, 337 cases, real +0.135 (odds x1.14), drawn median +0.609, lowest -0.446, no higher than the real one 37 of 400
+interrupted_yields: fixed effect, next start ignored: all dates, 856 cases, real +0.100 (odds x1.10), drawn median +0.682, lowest -0.104, no higher than the real one 1 of 400
+interrupted_yields: fixed effect, next start ignored: without 2015-03-02, 337 cases, real +0.135 (odds x1.14), drawn median +0.675, lowest -0.360, no higher than the real one 24 of 400
+switch_contagion: fixed effect, next start shared: all dates, 496 cases, real +0.022 (odds x1.02), drawn median +0.701, lowest +0.213, no higher than the real one 0 of 400
+switch_contagion: fixed effect, next start shared: without 2015-03-02, 206 cases, real +0.509 (odds x1.66), drawn median +0.682, lowest +0.025, no higher than the real one 79 of 400
+switch_contagion: fixed effect, next start ignored: all dates, 496 cases, real +0.022 (odds x1.02), drawn median +0.699, lowest +0.307, no higher than the real one 0 of 400
+switch_contagion: fixed effect, next start ignored: without 2015-03-02, 206 cases, real +0.509 (odds x1.66), drawn median +0.678, lowest -0.165, no higher than the real one 83 of 400
+matched_repeats: fixed effect, next start shared: all dates, 541 cases, real +0.171 (odds x1.19), drawn median +0.682, lowest +0.056, no higher than the real one 4 of 400
+matched_repeats: fixed effect, next start shared: without 2015-03-02, 225 cases, real +0.696 (odds x2.01), drawn median +0.697, lowest -0.218, no higher than the real one 199 of 400
+matched_repeats: fixed effect, next start ignored: all dates, 541 cases, real +0.171 (odds x1.19), drawn median +0.691, lowest +0.080, no higher than the real one 1 of 400
+matched_repeats: fixed effect, next start ignored: without 2015-03-02, 225 cases, real +0.696 (odds x2.01), drawn median +0.686, lowest -0.593, no higher than the real one 206 of 400
+rare_answers_rare: fixed effect, next start shared: all dates, 541 cases, real +0.130 (odds x1.14), drawn median +0.701, lowest +0.293, no higher than the real one 0 of 400
+rare_answers_rare: fixed effect, next start shared: without 2015-03-02, 225 cases, real +0.142 (odds x1.15), drawn median +0.697, lowest -0.048, no higher than the real one 3 of 400
+rare_answers_rare: fixed effect, next start ignored: all dates, 541 cases, real +0.130 (odds x1.14), drawn median +0.678, lowest +0.350, no higher than the real one 0 of 400
+rare_answers_rare: fixed effect, next start ignored: without 2015-03-02, 225 cases, real +0.142 (odds x1.15), drawn median +0.674, lowest +0.034, no higher than the real one 2 of 400
+count_direction: fixed effect, next start shared: all dates, 145 cases, real +0.474 (odds x1.61), drawn median +0.781, lowest -0.364, no higher than the real one 88 of 400
+count_direction: fixed effect, next start shared: without 2015-03-02, 54 cases, real -0.236 (odds x0.79), drawn median +0.844, lowest -0.373, no higher than the real one 2 of 400
+count_direction: fixed effect, next start ignored: all dates, 145 cases, real +0.474 (odds x1.61), drawn median +0.703, lowest -0.197, no higher than the real one 88 of 400
+count_direction: fixed effect, next start ignored: without 2015-03-02, 54 cases, real -0.236 (odds x0.79), drawn median +0.803, lowest -0.259, no higher than the real one 2 of 400
+
+# T-1002, second recount, conversation
+AFTER REVIEW. Written after the frozen run; the frozen numbers are unchanged.
+
+frozen run: 50 exchanges, mean D -0.221, p 0.0116, early 210 late 163, reading decay
+
+1. Eligible recordings that are two views of one exchange
+   sw090a001_5117 and sw090b001_3663: clock offset -1449.80 s, 29 of 29 onsets of the shorter view within 0.1 s; D -0.49 and -0.19
+   sw090a004_29065 and sw090b004_27614: clock offset -1449.67 s, 44 of 45 onsets of the shorter view within 0.1 s; D -0.45 and -0.63
+   sw090a005_33673 and sw090b005_32219: clock offset -1449.65 s, 22 of 22 onsets of the shorter view within 0.1 s; D -0.41 and -0.40
+   sw119a001_3559 and sw119b001_1690: clock offset -1870.16 s, 24 of 24 onsets of the shorter view within 0.1 s; D -0.72 and -0.82
+   4 groups among 50 eligible recordings
+
+2. Every way of keeping one view per group, frozen instrument
+   16 choices, 46 exchanges each
+   mean D -0.201 to -0.183; sign-flip p 0.0287 to 0.0466; p < 0.05 in 16 of 16
+   early co-onsets 194-194 against a null 97.5% value of 124-126; late 156-157 against 122-124
+   dates with a negative mean: 6 of 7 in 16
+   readings: decay 16
+
+3. Without the largest exchange (required by the plan, missing from the first report)
+   sw061b003_15466, 116 codas, 8% of all co-onsets: mean D -0.226, 32 of 49 negative, p 0.0112
+
+4. The role filter the scorer applied and the plan did not state
+   every role counted: early 219 late 176, mean D -0.226, p 0.0046, 6 of 7 dates negative, reading decay
+   as scored (roles with under 3 codas in a half dropped): early 210 late 163, mean D -0.221, p 0.0116
+
+   Both corrections together: one view per exchange and every role counted
+   seed 1002: 46 exchanges, early 203-203 late 169-169, mean D -0.205 to -0.194, p 0.0122 to 0.0169, without 2015-03-02 -0.318 to -0.298
+      dates with a negative mean: 6 of 7 in 16; readings: decay 16
+   seed 1003: 46 exchanges, early 203-203 late 169-169, mean D -0.212 to -0.202, p 0.0104 to 0.0143, without 2015-03-02 -0.324 to -0.304
+      dates with a negative mean: 6 of 7 in 16; readings: decay 16
+   seed 1004: 46 exchanges, early 203-203 late 169-169, mean D -0.206 to -0.195, p 0.0135 to 0.0180, without 2015-03-02 -0.315 to -0.295
+      dates with a negative mean: 6 of 7 in 16; readings: decay 16
+   The plan as worded (every role) reads decay; the scorer as run (sparse roles
+   dropped) reads standing. The early-late difference is unresolved.
+
+5. Exclusion counts depend on the order of the two checks
+   as scored (early half first): 57 lack two roles with three codas, 10 have a half under 20 s, 50 eligible
+   sparse in either half first: 61 lack two roles with three codas, 6 have a half under 20 s, 50 eligible

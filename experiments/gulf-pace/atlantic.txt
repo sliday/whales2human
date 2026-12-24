@@ -1,0 +1,16 @@
+2 minutes ahead
+  ble508: itself +0.34 (+0.22 to +0.59), companion +0.18 (-0.03 to +0.31), difference +0.15 (+0.03 to +0.50), 144 whales, 8 days
+  Gulf of Mexico: itself +0.59 (+0.40 to +0.73), companion +0.40 (+0.17 to +0.58), difference +0.19 (+0.10 to +0.34), 276 whales, 26 days
+  the difference here less the difference in the Gulf of Mexico: -0.04 (-0.24 to +0.33)
+5 minutes ahead
+  ble508: itself +0.42 (+0.15 to +0.58), companion +0.15 (-0.07 to +0.20), difference +0.27 (+0.10 to +0.55), 96 whales, 8 days
+  Gulf of Mexico: itself +0.57 (+0.36 to +0.74), companion +0.44 (+0.19 to +0.65), difference +0.13 (+0.05 to +0.26), 242 whales, 24 days
+  the difference here less the difference in the Gulf of Mexico: +0.15 (-0.07 to +0.44)
+8 minutes ahead
+  ble508: itself +0.47 (+0.18 to +0.60), companion +0.13 (-0.29 to +0.31), difference +0.34 (+0.12 to +0.76), 62 whales, 8 days
+  Gulf of Mexico: itself +0.46 (+0.13 to +0.67), companion +0.33 (-0.00 to +0.57), difference +0.13 (+0.03 to +0.25), 206 whales, 21 days
+  the difference here less the difference in the Gulf of Mexico: +0.21 (-0.05 to +0.67)
+10 minutes ahead
+  ble508: itself +0.62 (+0.18 to +0.74), companion +0.16 (-0.35 to +0.38), difference +0.45 (+0.08 to +0.92), 45 whales, 7 days
+  Gulf of Mexico: itself +0.46 (+0.19 to +0.68), companion +0.44 (+0.15 to +0.64), difference +0.02 (-0.07 to +0.16), 182 whales, 22 days
+  the difference here less the difference in the Gulf of Mexico: +0.43 (+0.03 to +0.90)

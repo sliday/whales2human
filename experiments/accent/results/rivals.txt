@@ -1,0 +1,12 @@
+1. inside 46 shared types, 11109 calls: FP, PALI, PO, REG, RI, SH, SI
+   speed  r +0.62 (band +0.13 to +1.10, renamed +0.00)  one-sided p 0.0010  | same length r +0.69
+   last   r +0.40 (band +0.04 to +0.76, renamed +0.00)  one-sided p 0.0107  | same length r +0.71
+   first  r +0.16 (band -0.02 to +0.35, renamed +0.00)  one-sided p 0.0466  | same length r +0.54
+2. up to 1995 against 1999 on, all calls: FP, PALI, REG, RI, SH, SI
+   speed  r +0.72 (band +0.06 to +1.37, renamed -0.00)  one-sided p 0.0042  | same length r +0.75
+   last   r +0.50 (band -0.10 to +1.09, renamed +0.00)  one-sided p 0.0778  | same length r +0.66
+   first  r +0.40 (band -0.05 to +0.86, renamed -0.00)  one-sided p 0.0694  | same length r +0.65
+   the same inside shared types: FP, PALI, REG, RI, SH, SI
+   speed  r +0.47 (band +0.01 to +0.94, renamed +0.00)  one-sided p 0.0097  | same length r +0.57
+   last   r +0.26 (band -0.13 to +0.65, renamed +0.00)  one-sided p 0.1333  | same length r +0.53
+   first  r +0.11 (band -0.05 to +0.27, renamed +0.00)  one-sided p 0.1653  | same length r +0.67

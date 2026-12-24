@@ -1,0 +1,15 @@
+
+F, kinds people follow: none, VOID
+people                             p <= .05 in   8/100, notices   0, full rule   4; on top [1 6 1 0]; median points [-1.5  0.9  0.7 -0.1]; median silences 24 of 460; median gain -0.0046
+strangers, same meeting            p <= .05 in   5/100, notices   0, full rule   3; on top [1 1 2 1]; median points [-0.5  0.4 -0.7  1.2]; median silences 27 of 460; median gain -0.0047
+strangers, another meeting         p <= .05 in   9/100, notices   0, full rule   3; on top [2 2 0 5]; median points [-0.6  0.2 -0.9  1.2]; median silences 26 of 460; median gain -0.0043
+
+S, kinds people follow: none, VOID
+people                             p <= .05 in   6/100, notices   0, full rule   3; on top [0 0 1 5]; median points [-0.5  0.  -0.9  1.2]; median silences 24 of 460; median gain -0.0055
+strangers, same meeting            p <= .05 in  10/100, notices   0, full rule   5; on top [2 3 1 4]; median points [-0.9 -0.6  0.7  1.5]; median silences 27 of 460; median gain -0.0045
+strangers, another meeting         p <= .05 in  17/100, notices   0, full rule   7; on top [ 0  0  1 16]; median points [-1.3 -1.4 -0.3  3.9]; median silences 26 of 460; median gain -0.0029
+
+A, kinds people follow: none, VOID
+people                             p <= .05 in  13/100, notices   0, full rule   9; on top [1 8 4 0]; median points [-1.8  1.7  0.1 -1.5]; median silences 24 of 460; median gain -0.0029
+strangers, same meeting            p <= .05 in   4/100, notices   0, full rule   4; on top [0 0 1 3]; median points [-1.1  1.  -0.4  0.9]; median silences 27 of 460; median gain -0.0045
+strangers, another meeting         p <= .05 in   8/100, notices   0, full rule   6; on top [1 2 2 3]; median points [-1.5  0.7 -0.3  0.9]; median silences 26 of 460; median gain -0.0038

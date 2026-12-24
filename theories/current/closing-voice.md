@@ -235,4 +235,8 @@ would not settle attribution: #914 found that two animals can share a delay,
 and 2.1 µs already exceeds its 2 µs bound for "same direction". The 17 focal
 events without audio would still need a multichannel recording.
 
+*Added 2026-12-24:* the shape of the clicks on both microphones agrees with
+this measurement in all 16 calls ([T-2698](ending-sound.md)). It also shows
+that the long gap of line 52 holds a click that nobody marked.
+
 [Reproduce](../../experiments/README.md#closing-gap-voice-check) · [T03](endings.md) · [W01](../../discoveries/closing.md)

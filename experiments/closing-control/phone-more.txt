@@ -1,0 +1,43 @@
+
+F silence of 30 s                  p <= .05 in  49/100, notices  48, full rule  37; on top [ 1  0 42  6]; median points [-1.4 -0.   5.6 -3.2]; median silences 21 of 460; median gain +0.0005
+F silence of 120 s                 p <= .05 in  78/100, notices  78, full rule  67; on top [ 0  0 78  0]; median points [-1.8 -1.6  6.3 -2.2]; median silences 9 of 460; median gain +0.0083
+F wait of 10 s                     p <= .05 in  72/100, notices  71, full rule  56; on top [ 0  0 70  2]; median points [-1.8 -1.4  5.7 -1.8]; median silences 10 of 460; median gain +0.0043
+F segments as they are             p <= .05 in  72/100, notices  69, full rule  49; on top [ 0  1 67  4]; median points [-2.  -1.1  5.7 -1.8]; median silences 10 of 460; median gain +0.0025
+
+S silence of 30 s                  p <= .05 in  57/100, notices  53, full rule  34; on top [25 12  4 16]; median points [ 3.6  3.2 -1.2 -4.2]; median silences 21 of 460; median gain -0.0008
+S silence of 120 s                 p <= .05 in  48/100, notices  48, full rule  37; on top [28 11  0  9]; median points [ 2.9  2.1 -1.1 -2.8]; median silences 9 of 460; median gain +0.0033
+S wait of 10 s                     p <= .05 in  54/100, notices  52, full rule  37; on top [32 12  2  8]; median points [ 2.9  2.  -0.9 -2.9]; median silences 10 of 460; median gain +0.0012
+S segments as they are             p <= .05 in  50/100, notices  49, full rule  31; on top [31 10  1  8]; median points [ 3.1  1.7 -1.  -2.3]; median silences 10 of 460; median gain -0.0007
+
+G silence of 30 s                  p <= .05 in  43/100, notices  31, full rule  24; on top [32  5  1  5]; median points [11.6 -0.8  0.7 -1.8]; median silences 21 of 460; median gain -0.0024
+G silence of 120 s                 p <= .05 in  72/100, notices  60, full rule  42; on top [62 10  0  0]; median points [13.1 -0.5 -0.5 -1.4]; median silences 9 of 460; median gain +0.0000
+G wait of 10 s                     p <= .05 in  68/100, notices  57, full rule  31; on top [58  9  0  1]; median points [13.2 -0.2 -0.7 -1.4]; median silences 10 of 460; median gain -0.0018
+G segments as they are             p <= .05 in  64/100, notices  53, full rule  33; on top [54 10  0  0]; median points [12.9 -0.9 -0.8 -1.3]; median silences 10 of 460; median gain -0.0004
+
+
+H: 35636 decisions, 775 silences, 67 circles. Points: silences after this kind minus after the others, same person and own kind
+   leave-taking             silent  481/ 1046 (46.0%)  halves +22.1 +18.3  people +20.2 (+16.2 to +24.4)  back -1.6 (-2.1 to -1.1)  start -0.2 (-0.7 to +0.5)  end +39.7 (+32.0 to +47.4)  PASSES
+   thanks                   silent   84/ 1722 ( 4.9%)  halves +0.5 +1.0  people +0.7 (-0.6 to +2.2)  back +11.4 (+8.5 to +14.6)  start +0.2 (-0.3 to +0.6)  end +1.0 (-1.0 to +3.1)  -
+   other, up to 5 words     silent  134/12580 ( 1.1%)  halves -0.1 -0.6  people -0.4 (-0.6 to -0.1)  back -0.8 (-1.3 to -0.2)  start +0.2 (-0.1 to +0.5)  end -1.6 (-2.2 to -0.8)  -
+   other, 6 words or more   silent   76/20288 ( 0.4%)  halves -1.7 -1.2  people -1.5 (-1.9 to -1.1)  back -1.7 (-2.4 to -1.0)  start -0.2 (-0.5 to +0.0)  end -2.4 (-3.0 to -1.8)  -
+without cheers, take care          p <= .05 in  63/100, notices  51, full rule  30; on top [52 10  0  1]; median points [12.1 -0.2 -0.4 -1.2]; median silences 10 of 460; median gain -0.0014
+
+M: 35636 decisions, 775 silences, 67 circles. Points: silences after this kind minus after the others, same person and own kind
+   leave-taking or thanks   silent  570/ 2826 (20.2%)  halves +12.6 +12.4  people +12.5 (+11.1 to +14.0)  back +8.3 (+6.0 to +10.8)  start -0.1 (-0.5 to +0.2)  end +19.7 (+16.3 to +23.4)  PASSES
+   other, up to 5 words     silent  130/12569 ( 1.0%)  halves -0.3 -1.0  people -0.7 (-1.0 to -0.3)  back -0.7 (-1.3 to -0.2)  start +0.2 (-0.1 to +0.5)  end -2.3 (-3.0 to -1.5)  -
+   other, 6 words or more   silent   75/20241 ( 0.4%)  halves -3.1 -2.6  people -2.9 (-3.4 to -2.4)  back -1.6 (-2.3 to -0.9)  start -0.1 (-0.4 to +0.1)  end -4.0 (-4.7 to -3.3)  PASSES
+leave-taking and thanks as one     p <= .05 in  87/100, notices  87, full rule  42; on top [84  0  0  3]; median points [10.9  nan -0.8 -2.6]; median silences 10 of 460; median gain +0.0074
+listener is the agent: after leave-taking +22.4 points (+15.8 to +29.6), after thanks -0.2 (-1.6 to +1.2)
+listener is the customer: after leave-taking +18.0 points (+13.4 to +22.8), after thanks +2.6 (+0.4 to +5.6)
+without en-CN: after leave-taking +19.6, after thanks +0.8
+without en-GB: after leave-taking +20.0, after thanks +1.0
+without en-GB_SCT: after leave-taking +19.9, after thanks +1.0
+without en-GB_WLS: after leave-taking +18.7, after thanks +0.9
+without en-IE: after leave-taking +18.6, after thanks +0.9
+without en-IN: after leave-taking +19.4, after thanks -0.1
+without en-MX: after leave-taking +19.9, after thanks +0.7
+without en-SG: after leave-taking +20.5, after thanks +1.0
+without en-US_Aave: after leave-taking +19.2, after thanks +1.0
+without en-US_General: after leave-taking +19.2, after thanks +0.9
+without en-US_Southern: after leave-taking +19.1, after thanks +1.2
+without en-ZA: after leave-taking +19.8, after thanks +0.8

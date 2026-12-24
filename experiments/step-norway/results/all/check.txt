@@ -1,0 +1,2 @@
+5 tags, 1338 pairs: the train with the longer gap goes with the slower turn in 52.9%, over half on 3, one-sided p over tags 0.2167
+   16_126a 52 (211), 16_135a 43 (83), 17_184a 47 (60), 17_186a 61 (881), 17_191a 61 (103)

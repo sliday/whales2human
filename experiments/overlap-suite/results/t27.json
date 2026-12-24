@@ -1,0 +1,33 @@
+{
+  "task_id": "T27",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 173,
+  "n_cue1": 61,
+  "n_cue0": 112,
+  "mixed_dates": 4,
+  "dev_base": 0.268858,
+  "dev_cue": 0.274924,
+  "dev_gain": -0.006066,
+  "dev_rel_pct": -2.256,
+  "full_beta": -0.060028,
+  "sign_folds": "6/6",
+  "jk_min": -0.019026,
+  "jk_max": -0.001686,
+  "p_rot": 0.8332,
+  "placebo_gain": -0.001625,
+  "placebo_beta": -0.053466,
+  "later_n": 35,
+  "later_c1": 11,
+  "later_mixed": 6,
+  "later_gain": -0.010413,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": false,
+    "g5b": false
+  },
+  "name": "gliding_turn_5s"
+}

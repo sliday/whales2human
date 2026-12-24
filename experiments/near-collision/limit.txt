@@ -1,0 +1,4 @@
+planted 15 ms: as low as the real -0.18 in 3 of 100, planted mean +0.43
+planted 20 ms: as low as the real -0.18 in 0 of 100, planted mean +0.80
+planted 30 ms: as low as the real -0.18 in 0 of 100, planted mean +1.88
+planted 50 ms: as low as the real -0.18 in 0 of 100, planted mean +4.98

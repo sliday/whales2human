@@ -1,0 +1,14 @@
+buzzes 3686, dives 243, deployments 34, whales 20
+with a type 2488, among them last of their dive 172
+last buzzes 243, no later click before surfacing 36 (such buzzes in all 36)
+clean dives 208, typed last buzzes in them 158
+dives with a gap in the buzz numbers 27
+share of last buzzes outside the 1st to 99th percentile of the other buzzes:
+  ln order                           0.09
+  time in dive                       0.17
+  depth                              0.05
+  depth below deepest earlier buzz   0.11
+  vertical velocity before           0.04
+  its square                         0.01
+  heading down before                0.00
+  on at least one                    0.35

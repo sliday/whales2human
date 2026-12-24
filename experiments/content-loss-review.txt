@@ -1,0 +1,29 @@
+Score, Gram-Schmidt 28.186682, separate 32.548714
+All dates
+Draw 10000: 75 files, 3227 calls, 866 pairs before loss
+1000 draws, 75 records, 897 requested pairs per draw
+75000 windows, 12073 short, 0 above request
+Total missing pairs 33047, surplus 0
+Pairs per draw 863.9530, MC SE 0.2924
+Without 2015-03-02
+Draw 10000: 62 files, 924 calls, 488 pairs before loss
+400 draws, 62 records, 518 requested pairs per draw
+24800 windows, 4278 short, 0 above request
+Total missing pairs 9617, surplus 0
+Pairs per draw 493.9575, MC SE 0.3957
+Without 2015-03-02, fresh seeds. Block differences in pp
+first index, Other - Random, Short - Targets, Both - Random
+20000 +1.00 -6.50 +0.75
+20400 -0.25 -9.00 +2.25
+20800 +0.25 -7.00 +3.00
+21200 -0.50 -3.00 +0.50
+21600 +0.75 -6.25 +0.75
+22000 +4.75 -9.00 +3.50
+22400 -1.25 -4.75 +1.75
+22800 -4.25 -0.75 -3.25
+23200 -0.25 -6.50 +1.00
+23600 -2.00 -13.50 -2.00
+Pooled, 4000 draws. Paired 95% Monte Carlo intervals
+Other - Random: 404 gains, 411 losses, -0.175 pp [-1.574, +1.224]
+Short - Targets: 477 gains, 742 losses, -6.625 pp [-8.324, -4.926]
+Both - Random: 424 gains, 391 losses, +0.825 pp [-0.574, +2.224]

@@ -1,0 +1,15 @@
+real records: 30 begun apart, planned chance 19.4 p 0.0088, stricter chance 23.5 p 0.0594, rise 4.1
+
+made-up worlds, 200 each                                begun apart  planned  passes  stricter  passes   rise (sd)   rise as large as the real one
+no link, real starts, no dive past the next start          23.6     19.3   11.0%      22.7    1.0%    3.3 (0.6)   14%
+no link, whole records slid                                19.8     20.3    1.5%      20.3    0.0%   -0.0 (1.6)   1%
+no link below, wait at the surface, 0.9                    18.1     18.7    0.5%      18.5    1.0%   -0.2 (1.5)   0%
+meet in 16%, later dives move along                        32.0     20.3   69.0%      22.0   64.0%    1.7 (1.7)   10%
+meet in 30%, later dives move along                        42.5     20.3  100.0%      23.6   99.0%    3.3 (1.8)   34%
+
+dives begun more than 5 min apart: where was the later whale when the first one left?
+  planned   chance: between deep dives 9 against 4.6, p 0.023; still below 21 against 14.7, p 0.050
+  stricter  chance: between deep dives 9 against 4.6, p 0.015; still below 21 against 19.0, p 0.318
+
+all comparisons: comings up of one whale set beside the nearest one of another
+  404, of which 291 while both records run, 51 joint

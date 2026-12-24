@@ -52,3 +52,7 @@ original rule despite opposite descriptive results by direction.
 The label extractor could have used the entire coda. No caller,
 recipient, echo or real-time cue is identified. A further test needs
 new recordings with codes assigned blind to spacing.
+
+## Reciprocal gaps in complete codas
+
+The [follow-up in #2393](../../experiments/reciprocal-spectral-gaps/README.md) measured both switch directions in each coda with equal endpoints. After adjusting for usual timing by slot, the comparison with reversed labels missed the planned sign threshold on reused S03 dates. This leaves the original switch-location result in place.

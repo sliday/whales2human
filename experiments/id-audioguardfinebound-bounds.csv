@@ -1,0 +1,7 @@
+panel,scope,slots,clips,hit_must,hit_may,wrong_must,wrong_may,outsider_must,outsider_may,error_must,error_may,issue_must,issue_may,hold_must,hold_may
+duration,all,1753,21,379,691,0,3,0,14,0,17,379,705,1048,1374
+duration,2005-02-03,1683,19,364,663,0,0,0,2,0,2,364,665,1018,1319
+duration,2005-02-07,70,2,15,28,0,3,0,12,0,15,15,40,30,55
+duration,283,35,1,12,19,0,3,0,12,0,15,12,31,4,23
+unmixed,all,34,6,13,13,0,0,3,7,3,7,16,20,14,18
+unmixed,2005-02-03,34,6,13,13,0,0,3,7,3,7,16,20,14,18

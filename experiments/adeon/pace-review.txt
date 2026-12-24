@@ -1,0 +1,85 @@
+Checks asked for in the review of #1978, 2026-12-23, after all scores
+
+== Two whales of one recording against two whales of the same day in different recordings
+pace-development.csv
+  one recording                            +0.49  95% [+0.37, +0.60]  3372 pairs, 113 station-days, 87 of them above 0
+  same day, other recording                +0.36  95% [+0.24, +0.47]  158670 pairs, 76 station-days, 61 of them above 0
+  one recording minus same day             +0.07  95% [-0.01, +0.16]  76 station-days that have both
+  whales of other days, middle of the draws -0.02
+  station-days with one pair 30 of 113. Without any one station-day +0.45 to +0.51
+  two whales of one recording differ in pace by 13%, whales of other days by 18%
+pace-test-ble.csv
+  one recording                            +0.24  95% [-0.17, +0.60]  1693 pairs, 31 station-days, 20 of them above 0
+  same day, other recording                +0.34  95% [+0.12, +0.54]  126142 pairs, 23 station-days, 18 of them above 0
+  one recording minus same day             -0.06  95% [-0.21, +0.10]  23 station-days that have both
+  whales of other days, middle of the draws -0.04
+  station-days with one pair 8 of 31. Without any one station-day +0.09 to +0.39
+  two whales of one recording differ in pace by 10%, whales of other days by 15%
+pace-test-other.csv
+  one recording                            +0.63  95% [+0.21, +0.88]  54 pairs, 15 station-days, 12 of them above 0
+  same day, other recording                +0.88  95% [+0.67, +0.95]  284 pairs, 8 station-days, 8 of them above 0
+  one recording minus same day             +0.01  95% [-0.11, +0.07]  8 station-days that have both
+  whales of other days, middle of the draws -0.34
+  station-days with one pair 6 of 15. Without any one station-day +0.55 to +0.74
+  two whales of one recording differ in pace by 10%, whales of other days by 38%
+pace-test-third.csv
+  one recording                            +0.59  95% [+0.36, +0.76]  160 pairs, 30 station-days, 26 of them above 0
+  same day, other recording                +0.43  95% [+0.08, +0.69]  2228 pairs, 14 station-days, 11 of them above 0
+  one recording minus same day             -0.04  95% [-0.20, +0.13]  14 station-days that have both
+  whales of other days, middle of the draws -0.21
+  station-days with one pair 13 of 30. Without any one station-day +0.54 to +0.66
+  two whales of one recording differ in pace by 14%, whales of other days by 28%
+pace-test-ble.csv, pace-test-other.csv, pace-test-third.csv
+  one recording                            +0.49  95% [+0.28, +0.65]  1907 pairs, 76 station-days, 58 of them above 0
+  same day, other recording                +0.48  95% [+0.28, +0.64]  128654 pairs, 45 station-days, 37 of them above 0
+  one recording minus same day             -0.04  95% [-0.13, +0.06]  45 station-days that have both
+  whales of other days, middle of the draws -0.19
+  station-days with one pair 27 of 76. Without any one station-day +0.46 to +0.54
+  two whales of one recording differ in pace by 11%, whales of other days by 16%
+
+== An interval is steady within a fifth of the one BEFORE, as the plan words it
+pace-wording-ble.csv
+  whales that hunt at the same time        +0.40  95% [+0.04, +0.66]  1693 pairs, 31 station-days, 21 of them above 0
+  whales of other days                     -0.04  95% below +0.17, p 0.0005
+  forecast, neighbours against the season's middle   -15.8% squared error less  95% [-41.2%, +3.2%]  683 whales, 29 station-days
+  forecast, neighbours beyond the own pace           +2.9% squared error less  95% [-6.3%, +9.2%]  683 whales, 29 station-days
+pace-wording-other.csv
+  whales that hunt at the same time        +0.62  95% [+0.20, +0.88]  54 pairs, 15 station-days, 12 of them above 0
+  whales of other days                     -0.33  95% below -0.02, p 0.0005
+  forecast, neighbours against the season's middle   +16.8% squared error less  95% [-59.7%, +65.8%]  45 whales, 12 station-days
+  forecast, neighbours beyond the own pace           +3.5% squared error less  95% [-40.3%, +42.3%]  45 whales, 12 station-days
+pace-wording-third.csv
+  whales that hunt at the same time        +0.59  95% [+0.35, +0.76]  159 pairs, 28 station-days, 25 of them above 0
+  whales of other days                     -0.22  95% below +0.01, p 0.0005
+  forecast, neighbours against the season's middle   +32.1% squared error less  95% [+12.8%, +47.6%]  136 whales, 23 station-days
+  forecast, neighbours beyond the own pace           +1.7% squared error less  95% [-8.9%, +11.9%]  136 whales, 23 station-days
+pace-wording-ble.csv pace-wording-other.csv pace-wording-third.csv
+  whales that hunt at the same time        +0.54  95% [+0.36, +0.68]  1906 pairs, 74 station-days, 58 of them above 0
+  whales of other days                     -0.19  95% below -0.05, p 0.0005
+  forecast, neighbours against the season's middle   +13.1% squared error less  95% [-7.4%, +29.2%]  864 whales, 64 station-days
+  forecast, neighbours beyond the own pace           +2.6% squared error less  95% [-6.4%, +9.6%]  864 whales, 64 station-days
+
+== Echoes and split trains in the first set
+3372 pairs, 3371 checked
+  one delay            middle 0.25, moved 0.25, 99% of the moved below 0.36, pairs above it 0.7%
+  one steady train     middle 0.29, moved 0.30, 99% of the moved below 0.62, pairs above it 1.3%
+  all pairs                                +0.49  95% [+0.37, +0.60]  3372 pairs, 113 station-days, 87 of them above 0
+  without unchecked and suspicious pairs   +0.45  95% [+0.34, +0.55]  3303 pairs, 111 station-days, 86 of them above 0
+  kept, 12 to 20 degrees apart             +0.46  95% [+0.32, +0.60]  685 pairs, 81 station-days, 66 of them above 0
+      paces within 1%: 7.6%, within 3%: 20.4%
+  kept, 20 to 45 degrees apart             +0.51  95% [+0.35, +0.64]  1213 pairs, 83 station-days, 59 of them above 0
+      paces within 1%: 6.9%, within 3%: 20.9%
+  kept, 45 to 90 degrees apart             +0.35  95% [+0.15, +0.53]  837 pairs, 57 station-days, 41 of them above 0
+      paces within 1%: 6.9%, within 3%: 18.5%
+  kept, 90 to 180 degrees apart            +0.32  95% [+0.13, +0.48]  568 pairs, 40 station-days, 30 of them above 0
+      paces within 1%: 4.4%, within 3%: 15.0%
+
+== Every station-day weighing the same
+pace-development.csv     as scored                    +0.49  95% [+0.37, +0.60]  113 station-days
+pace-development.csv     every station-day the same   +0.36  95% [+0.27, +0.44]  113 station-days
+pace-test-ble.csv        as scored                    +0.24  95% [-0.17, +0.60]  31 station-days
+pace-test-ble.csv        every station-day the same   +0.18  95% [-0.01, +0.37]  31 station-days
+pace-test-other.csv      as scored                    +0.63  95% [+0.21, +0.88]  15 station-days
+pace-test-other.csv      every station-day the same   +0.47  95% [+0.11, +0.75]  15 station-days
+pace-test-third.csv      as scored                    +0.59  95% [+0.36, +0.76]  30 station-days
+pace-test-third.csv      every station-day the same   +0.54  95% [+0.38, +0.69]  30 station-days

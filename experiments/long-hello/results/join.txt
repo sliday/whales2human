@@ -1,0 +1,8 @@
+126 exchanges after a silence of 60 s, 40 begin with 7 clicks or more; another whale calls within 60 s in 71%, after 11 s in the median; 8 dates have both kinds in one place
+THE VOTE: after a long first call another whale joins in 1.47 of the time (chance from 0.48 to 2.12); one-sided p for sooner 0.8504 with first calls dealt anew, 0.8203 by sign flips over dates; sooner on 3 of 8
+   surface, long first call: 15 exchanges, joined in 87%, median 5.5 s
+   surface, shorter first call: 42 exchanges, joined in 86%, median 6.3 s
+   down, long first call: 24 exchanges, joined in 58%, median 43.8 s
+   down, shorter first call: 18 exchanges, joined in 67%, median 17.9 s
+   up or level, long first call: 1 exchanges, joined in 0%, median 60.0 s
+   up or level, shorter first call: 26 exchanges, joined in 54%, median 15.1 s

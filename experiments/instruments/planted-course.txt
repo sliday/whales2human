@@ -1,0 +1,24 @@
+strength near the bottom         turns           one way  share 0.4   instruments -17% (-24% to -10%), interval below 0 in 19 of 20
+strength near the bottom         turns           one way  share 0.2   instruments -5% (-10% to +2%), interval below 0 in 6 of 20
+strength near the bottom         there and back  one way  share 0.4   instruments -30% (-38% to -22%), interval below 0 in 20 of 20
+strength near the bottom         there and back  one way  share 0.2   instruments -12% (-17% to -7%), interval below 0 in 19 of 20
+depth of the echo, three hours   turns           one way  share 0.4   instruments -19% (-35% to -4%), interval below 0 in 18 of 20
+depth of the echo, three hours   turns           one way  share 0.2   instruments -6% (-20% to +0%), interval below 0 in 10 of 20
+depth of the echo, three hours   there and back  one way  share 0.4   instruments -30% (-41% to -25%), interval below 0 in 20 of 20
+depth of the echo, three hours   there and back  one way  share 0.2   instruments -12% (-20% to -10%), interval below 0 in 20 of 20
+temperature                      turns           one way  share 0.4   instruments -16% (-26% to -7%), interval below 0 in 17 of 20
+temperature                      turns           one way  share 0.2   instruments -3% (-10% to +4%), interval below 0 in 3 of 20
+temperature                      there and back  one way  share 0.4   instruments -30% (-39% to -23%), interval below 0 in 20 of 20
+temperature                      there and back  one way  share 0.2   instruments -12% (-19% to -5%), interval below 0 in 16 of 20
+strength near the bottom         turns           own way  share 0.4   instruments -1% (-23% to +3%), interval below 0 in 2 of 20
+strength near the bottom         turns           own way  share 0.2   instruments +0% (-10% to +5%), interval below 0 in 1 of 20
+strength near the bottom         there and back  own way  share 0.4   instruments -6% (-23% to +1%), interval below 0 in 6 of 20
+strength near the bottom         there and back  own way  share 0.2   instruments -2% (-9% to +2%), interval below 0 in 4 of 20
+depth of the echo, three hours   turns           own way  share 0.4   instruments -3% (-14% to +2%), interval below 0 in 2 of 20
+depth of the echo, three hours   turns           own way  share 0.2   instruments -0% (-5% to +1%), interval below 0 in 0 of 20
+depth of the echo, three hours   there and back  own way  share 0.4   instruments -7% (-34% to +1%), interval below 0 in 8 of 20
+depth of the echo, three hours   there and back  own way  share 0.2   instruments -3% (-17% to +1%), interval below 0 in 6 of 20
+temperature                      turns           own way  share 0.4   instruments +0% (-18% to +5%), interval below 0 in 1 of 20
+temperature                      turns           own way  share 0.2   instruments +1% (-6% to +3%), interval below 0 in 0 of 20
+temperature                      there and back  own way  share 0.4   instruments -6% (-20% to +4%), interval below 0 in 5 of 20
+temperature                      there and back  own way  share 0.2   instruments -2% (-8% to +2%), interval below 0 in 0 of 20

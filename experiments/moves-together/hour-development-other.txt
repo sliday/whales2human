@@ -1,0 +1,13 @@
+course          same recording                         +0.398 (+0.128 to +0.757)  132 whales, 14 station-days
+course          0.2 to 1.5 hours                       +0.416 (+0.191 to +0.731)  231 whales, 16 station-days
+course          same recording less 0.2 to 1.5 hours   +0.104 (-0.121 to +0.415)   13 station-days
+depth           same recording                         +0.154 (-0.130 to +0.445)  123 whales, 14 station-days
+depth           0.2 to 1.5 hours                       +0.134 (-0.102 to +0.390)  211 whales, 16 station-days
+depth           same recording less 0.2 to 1.5 hours   -0.060 (-0.354 to +0.207)   13 station-days
+vertical speed  same recording                         -0.083 (-0.397 to +0.206)  123 whales, 14 station-days
+vertical speed  0.2 to 1.5 hours                       +0.147 (+0.021 to +0.289)  211 whales, 16 station-days
+vertical speed  same recording less 0.2 to 1.5 hours   -0.229 (-0.581 to +0.106)   13 station-days
+pace            same recording                         +0.185 (+0.081 to +0.292)  595 whales, 27 station-days
+pace            0.2 to 1.5 hours                       +0.129 (+0.034 to +0.235)  1083 whales, 33 station-days
+pace            1.5 to 6 hours                         +0.248 (+0.056 to +0.500)  293 whales, 15 station-days
+pace            same recording less 0.2 to 1.5 hours   +0.063 (-0.023 to +0.141)   26 station-days

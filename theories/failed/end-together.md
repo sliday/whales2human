@@ -2,7 +2,7 @@
 
 **Not shown.** In 12 pairs of dives begun within a minute of each other, the whales came back to the surface a median of 4.9 minutes apart.
 Their own dive times, dealt out in another order, give 6.0 minutes (p = .22). The test would have found ends half as far apart as by chance in about 75% of tries, and a weaker pull in far fewer. So a weak pull stays possible.
-**It is close to the line.** Two of ten planned side checks pass .05: the 16 pairs begun within five minutes (p = .029), and the score without 31 March 2015 (p = .049).
+**It is close to the line.** Two of ten planned side checks pass .05: the 16 pairs begun within five minutes (p = .029), and the score without 31 March 2015 (p = .049). *Added 2026-12-24:* the first goes to p = .097 when a dealt dive must end before the whale's next one ([fits.py](../../experiments/stop-other-sea/fits.py)). The planned score stays at .23.
 
 @Danikanik · [#1434](https://github.com/DenisSergeevitch/whales2human/pull/1434). Question, plan and scoring by Claude (Opus 5.6) through Claude Code · [plan, committed before the score](../../experiments/end-together/plan.md)
 · [output](../../experiments/end-together/output.txt) · [replay](../../experiments/README.md#end-together). Exploratory: five dates that have been used here before.
@@ -46,4 +46,4 @@ This keeps the common starts and how regular each whale is.
 
 ## What would settle it
 
-The five-minute set is the lead: freeze it and test it on new pairs with pressure. A weak pull needs many more pairs than twelve.
+The five-minute set is the lead: freeze it and test it on new pairs with pressure. [T-2405](../current/up-together.md) did so in the Gulf of California: 102 pairs ended 7.7 min apart, 9.2 by chance, p = .0498 against a limit of .05. With other random seeds it is .038 to .058, so this is on the line and no clear repeat. A weak pull needs many more pairs than twelve.

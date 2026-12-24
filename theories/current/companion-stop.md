@@ -9,9 +9,13 @@ dive, where our forecast runs too long. With the clock moved the stop falls earl
 We shuffled each whale's own dives over its real dive starts, so that nobody could respond, and the test still showed
 0.3 minutes. Two fairer comparisons leave 0.8 to 1.2 minutes, which could be chance (p = .08 to .15).
 
+*Added 2026-12-24:* [four whales of another sea](companion-done.md) also ended a hunt sooner once a near companion had finished, by 1.4 minutes in the band below (p = .004), 0.5 to 1.1 with stricter chances. The band was not special there, and there was no sound.
+
 **There is a lead for new recordings.** The gain sits in dives the two whales began 3 to 15 minutes apart. There the listener
 ended almost 6 minutes sooner than in its other dives. Closer or further apart we see nothing. We found this split after the score, in 12 cases,
 and whales that like to come up together would do the same without listening for a silence.
+
+*Added 2026-12-24:* [three more pairs](three-more-pairs.md) with this band named in advance ended a hunt 2.6 minutes sooner (p = .038), in five cases. Leave out one case and p runs from .03 to .12. No whale stopped within seven minutes of the silence.
 
 **Follow-up.** [Silence or a shared schedule?](silence-or-schedule.md) scored the 3 to 15 minute band before and after the stop, with one new date. Unclear. Some dive starts in the click table may be the other whale's clicks, and the answer depends on them.
 [Does a whale wait at the surface?](../failed/companion-wait.md) No. Its stay is not longer while the companion still clicks below.

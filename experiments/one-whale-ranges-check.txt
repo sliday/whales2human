@@ -1,0 +1,45 @@
+$ one_whale_ranges_check.py D T-548 --days --tau 0.6
+T-548: 1617 starts, 14 dates, 15 wearers, hazard ratio 1.9233, coefficient 0.654034
+  dates, 1.96    SE 0.3192  1.0288 to 3.5954
+  dates, t       SE 0.3192  0.9651 to 3.8329
+  wearers, 1.96  SE 0.3114  1.0446 to 3.5412
+  wearers, t     SE 0.3114  0.9862 to 3.7509
+  02-03-2015: 791 starts, 112 with the cue, alone 1.52, without it 2.65, share of the squared error 86%
+  26-03-2015: 201 starts,  62 with the cue, alone 2.92, without it 1.79, share of the squared error 6%
+  31-03-2015: 138 starts,  10 with the cue, alone 1.33, without it 1.94, share of the squared error 0%
+  10-04-2015: 111 starts,  23 with the cue, alone 3.27, without it 1.86, share of the squared error 2%
+  19-03-2015:  73 starts,   6 with the cue, alone 0.79, without it 1.98, share of the squared error 0%
+  12-04-2016:  72 starts,  13 with the cue, alone 2.96, without it 1.88, share of the squared error 1%
+  16-04-2014:  71 starts,  24 with the cue, alone 3.36, without it 1.84, share of the squared error 3%
+  01-04-2015:  40 starts,   4 with the cue, alone 1.90, without it 1.91, share of the squared error 0%
+  24-04-2016:  34 starts,   2 with the cue, alone 1.74, without it 1.92, share of the squared error 0%
+  07-04-2015:  25 starts,   4 with the cue, alone 1.57, without it 1.92, share of the squared error 0%
+  13-05-2016:  19 starts,   3 with the cue, alone 2.33, without it 1.91, share of the squared error 0%
+  24-04-2014:  19 starts,   5 with the cue, alone 1.08, without it 1.96, share of the squared error 0%
+  12-05-2016:  17 starts,   7 with the cue, alone 3.71, without it 1.89, share of the squared error 1%
+  29-04-2014:   6 starts,   0 with the cue, alone 1.00, without it 1.92, share of the squared error 0%
+no effect, dates differ, spread 0.6: published rule wrong in 8.90%, dates t 7.10%, wearers t 8.40%; calibrated p by date 0.0780, by wearer 0.0850
+no effect, wearers differ, spread 0.6: published rule wrong in 9.20%, dates t 8.00%, wearers t 7.40%; calibrated p by date 0.0870, by wearer 0.0760
+
+$ one_whale_ranges_check.py D T-465 --days --tau 0
+T-465: 959 starts, 14 dates, 15 wearers, hazard ratio 0.7809, coefficient -0.247254
+  dates, 1.96    SE 0.1070  0.6332 to 0.9632
+  dates, t       SE 0.1070  0.6198 to 0.9840
+  wearers, 1.96  SE 0.1255  0.6107 to 0.9986
+  wearers, t     SE 0.1255  0.5967 to 1.0220
+  02-03-2015: 378 starts,  82 with the cue, alone 0.81, without it 0.72, share of the squared error 46%
+  26-03-2015: 184 starts,  13 with the cue, alone 0.61, without it 0.81, share of the squared error 16%
+  16-04-2014:  73 starts,   3 with the cue, alone 0.50, without it 0.80, share of the squared error 5%
+  10-04-2015:  67 starts,  10 with the cue, alone 1.10, without it 0.76, share of the squared error 6%
+  19-03-2015:  60 starts,   8 with the cue, alone 0.86, without it 0.78, share of the squared error 0%
+  31-03-2015:  59 starts,   2 with the cue, alone 0.30, without it 0.81, share of the squared error 14%
+  12-04-2016:  40 starts,   1 with the cue, alone 0.50, without it 0.79, share of the squared error 2%
+  24-04-2014:  23 starts,   7 with the cue, alone 1.87, without it 0.76, share of the squared error 6%
+  01-04-2015:  21 starts,   2 with the cue, alone 0.54, without it 0.79, share of the squared error 1%
+  12-05-2016:  18 starts,   0 with the cue, alone 1.00, without it 0.78, share of the squared error 0%
+  13-05-2016:  15 starts,   3 with the cue, alone 3.12, without it 0.76, share of the squared error 3%
+  07-04-2015:  13 starts,   3 with the cue, alone 0.75, without it 0.78, share of the squared error 0%
+  24-04-2016:   6 starts,   1 with the cue, alone 0.95, without it 0.78, share of the squared error 0%
+  29-04-2014:   2 starts,   0 with the cue, alone 1.00, without it 0.78, share of the squared error 0%
+no effect, dates differ, spread 0.0: published rule wrong in 4.60%, dates t 4.30%, wearers t 4.10%; calibrated p by date 0.0360, by wearer 0.0460
+no effect, wearers differ, spread 0.0: published rule wrong in 4.70%, dates t 3.60%, wearers t 4.20%; calibrated p by date 0.0340, by wearer 0.0540

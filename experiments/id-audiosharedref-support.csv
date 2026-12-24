@@ -1,0 +1,11 @@
+step,trials,pairs,queries,days,names
+all,184295,3154,140,8,5
+spacing,181885,3154,138,8,5
+separate_query,181885,3154,138,8,5
+category,20710,751,108,7,5
+count,20710,751,108,7,5
+detected,20710,751,108,7,5
+duration,2765,292,43,5,4
+direct,109,13,28,5,4
+disjoint_original,84,9,28,5,4
+disjoint_all,71,8,28,5,4

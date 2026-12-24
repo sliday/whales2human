@@ -166,3 +166,46 @@ caller assignments, and both tempos within comparable activity on
 several dates. Freeze the linear comparison before scoring. Measure
 the recipient's own motion toward the caller's depth separately, so
 a caller continuing its rise cannot supply a listener effect.
+
+## Surface floor and sample-bracketing audit (#2062)
+
+The planned [audit](../../experiments/pair-depth-boundary-plan.md) rechecked all 127 retained pairs across the same three dates, without treating either tag as a known caller or recipient. In one 31 March pair (S01 lines 2151/2436; tags 090a/090b), the stored endpoint measurements move from 5.734/4.653 m to 0.102/−1.020 m. The unclipped absolute gap grows by 0.041 m; applying the T-49 zero floor changes this to 0.979 m of apparent closure. The floor therefore reverses the measured sign in 1 of 127 pairs. The exact symmetric decomposition assigns the unclipped change +1.081 m to the first tag and −1.122 m to the second; after flooring it is +1.081 and −0.102 m.
+
+Across all 25 offset combinations, unclipped gap-change signs varied in 26/127 pairs and floored signs in 25/127; unclipped A/B contribution signs varied in 12/9 pairs and floored A/B signs in 12/10. Floor clipping changed gap sign in 20 configurations of one pair, and B-share sign in five configurations of that pair; it never changed A-share sign. In 2151/2436, unclipped gap change ranged −0.089 to +0.047 m (5/25 offsets positive), while all 25 floored changes were positive. The raw B share was negative at all 25 offsets (−1.465 to −0.698 m). The floored B share was negative in 20 and zero in five offsets (−0.322 to 0 m). In 1350/1501, gap change stayed positive across all 25 offsets, but the raw and floored B shares took both signs. Signs use ±1e−12 m as the zero band. These are sample-bracketing sensitivities, not accuracy bounds. Processed 10 Hz traces provide no independent higher-rate truth. The test uses examined recordings and establishes no source, hearing, recipient or causal response. The [independent arithmetic check](../../experiments/pair_depth_boundary_check.py) recomputed unclipped and floored values across all offsets.
+
+### Review recount of the nominal and bracketing results
+
+The nominal calculation and floored offset grid were scored first. The expanded raw and floored grid, zero band and floor-induced sign counts were specified after those scores. The [dated plan note](../../experiments/pair-depth-boundary-plan.md#after-scoring-changes-2026-12-23-documented-after-review-2026-12-24) records the chronology and the 078c checksum correction. The following [review recount](https://github.com/DenisSergeevitch/whales2human/pull/2062#pullrequestreview-6490014626) uses the same 127 pairs and processed samples.
+
+Each sign triple gives positive, zero and negative counts. The middle dot separates the raw and floored triples. Means are in metres in the same raw/floored order. Counts in the final row pool pairs, and means in that row weight dates equally.
+
+| Date | Pairs | Gap signs | A-share signs | B-share signs | Mean gap | Mean A share | Mean B share |
+| --- | ---: | --- | --- | --- | ---: | ---: | ---: |
+| 2014-04-29 | 35 | 19/0/16 · 19/0/16 | 26/0/9 · 26/0/9 | 8/1/26 · 8/1/26 | −0.015 / −0.015 | +0.451 / +0.451 | −0.465 / −0.465 |
+| 2015-03-19 | 4 | 3/0/1 · 3/0/1 | 1/0/3 · 1/0/3 | 3/0/1 · 3/0/1 | +0.431 / +0.431 | −0.031 / −0.031 | +0.463 / +0.463 |
+| 2015-03-31 | 88 | 33/0/55 · 34/0/54 | 36/2/50 · 36/2/50 | 47/0/41 · 47/0/41 | −0.087 / −0.076 | +0.102 / +0.102 | −0.189 / −0.178 |
+| All dates | 127 | 55/0/72 · 56/0/71 | 63/2/62 · 63/2/62 | 58/1/68 · 58/1/68 | +0.110 / +0.114 | +0.174 / +0.174 | −0.064 / −0.060 |
+
+Leaving out 19 March, the date with four pairs, reverses the equal-date mean gap change. The original replay's omission output pools the remaining pairs. The final column gives that comparison.
+
+| Date omitted | Equal-date gap | Equal-date A share | Equal-date B share | Pair-pooled gap |
+| --- | ---: | ---: | ---: | ---: |
+| 2014-04-29 | +0.172 / +0.178 | +0.035 / +0.035 | +0.137 / +0.143 | −0.065 / −0.054 |
+| 2015-03-19 | −0.051 / −0.045 | +0.276 / +0.276 | −0.327 / −0.322 | −0.067 / −0.058 |
+| 2015-03-31 | +0.208 / +0.208 | +0.210 / +0.210 | −0.001 / −0.001 | +0.031 / +0.031 |
+
+For the date-level worst case, apply the same A/B offset configuration to all pairs on a date, then take the lowest date mean across the 25 configurations. The corresponding maxima and the interval across individual pairs and configurations show the scale of this sensitivity. All values are in metres.
+
+| Date | Raw mean range | Floored mean range | Raw individual range | Floored individual range |
+| --- | ---: | ---: | ---: | ---: |
+| 2014-04-29 | −0.039 to +0.007 | −0.039 to +0.007 | −1.426 to +0.883 | −1.426 to +0.883 |
+| 2015-03-19 | +0.405 to +0.459 | +0.405 to +0.459 | −1.355 to +1.496 | −1.355 to +1.496 |
+| 2015-03-31 | −0.090 to −0.083 | −0.080 to −0.070 | −1.515 to +1.178 | −1.515 to +1.191 |
+
+With the pinned S01/S06/S19A input directory, run the [replay and independent checker](../../experiments/README.md#paired-depth-boundary-audit-2062). The checker rebuilds the depth medians, all six outcomes per configuration, and the date summaries. Keep its pairwise inputs and outputs private.
+
+[Follow-up T-2571](../failed/gap-listener.md) kept both forecasts fixed
+on the 53 pairs with one corroborated focal label. Replacing only the
+possible listener's next depth with its current depth still saved
+5.26 cm against history, compared with 5.78 cm on the original outcomes.
+The single fast opening on 19 March earned full credit either way.

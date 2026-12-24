@@ -1,0 +1,15 @@
+everyone in the recording: 660 pair-minutes, 21 station-days
+   real -0.403 (-0.608 to -0.285) | strangers -0.120 (-0.169 to -0.022)
+   REAL LESS STRANGERS -0.282 (-0.547 to -0.134)
+   without the 1 heaviest (their weight 48%) -0.300 (-0.597 to -0.101)
+   without the 3 heaviest (their weight 85%) -0.330 (-0.624 to -0.026)
+   every day alike (16 with 3 or more) -0.218 (-0.435 to +0.036), 12 below 0
+   ble: 651 pair-minutes, 19 days -0.262 (-0.517 to -0.109)
+   wil: 9 pair-minutes, 2 days too few days
+other recordings only: 640 pair-minutes, 18 station-days
+   real -0.331 (-0.625 to -0.202) | strangers -0.051 (-0.085 to -0.019)
+   REAL LESS STRANGERS -0.279 (-0.576 to -0.131)
+   without the 1 heaviest (their weight 39%) -0.284 (-0.603 to -0.102)
+   without the 3 heaviest (their weight 86%) -0.406 (-0.572 to -0.066)
+   every day alike (15 with 3 or more) -0.204 (-0.505 to +0.114), 11 below 0
+   ble: 640 pair-minutes, 18 days -0.279 (-0.576 to -0.128)

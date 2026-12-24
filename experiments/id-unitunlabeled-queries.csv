@@ -1,0 +1,2578 @@
+row,day,unit,name,n,mode,status,prev_missing,missing,size,units,shape,duration,calls,dates
+645,2005-01-23,F,5703,4,named,absent,1,1,0,,,,,
+646,2005-01-23,F,5561,4,named,absent,1,1,0,,,,,
+645,2005-01-23,F,5703,4,all,absent,1,1,0,,,,,
+646,2005-01-23,F,5561,4,all,absent,1,1,0,,,,,
+645,2005-01-23,F,5703,4,single,absent,1,1,0,,,,,
+646,2005-01-23,F,5561,4,single,absent,1,1,0,,,,,
+628,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+629,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+630,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+631,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+632,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+633,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+634,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+635,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+636,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+637,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+638,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+639,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+640,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+641,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+642,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+643,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+662,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+663,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+664,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+665,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+666,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+667,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+668,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+669,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+670,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+671,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+672,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+673,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+674,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+675,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+676,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+677,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+678,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+679,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+680,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+681,2005-01-23,F,5727,5,named,absent,1,1,0,,,,,
+682,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+683,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+684,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+685,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+697,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+698,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+707,2005-01-23,F,5703,5,named,absent,1,1,0,,,,,
+708,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+709,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+710,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+711,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+712,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+713,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+714,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+715,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+716,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+717,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+718,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+719,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+720,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+721,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+722,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+723,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+724,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+725,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+726,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+727,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+728,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+729,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+755,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+756,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+757,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+758,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+759,2005-01-23,F,5561,5,named,absent,1,1,0,,,,,
+760,2005-01-23,F,5560,5,named,absent,1,1,0,,,,,
+628,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+629,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+630,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+631,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+632,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+633,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+634,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+635,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+636,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+637,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+638,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+639,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+640,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+641,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+642,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+643,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+662,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+663,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+664,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+665,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+666,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+667,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+668,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+669,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+670,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+671,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+672,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+673,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+674,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+675,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+676,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+677,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+678,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+679,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+680,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+681,2005-01-23,F,5727,5,all,absent,1,1,1,T,,,,
+682,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+683,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+684,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+685,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+697,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+698,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+707,2005-01-23,F,5703,5,all,absent,1,1,1,T,,,,
+708,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+709,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+710,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+711,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+712,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+713,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+714,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+715,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+716,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+717,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+718,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+719,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+720,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+721,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+722,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+723,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+724,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+725,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+726,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+727,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+728,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+729,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+755,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+756,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+757,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+758,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+759,2005-01-23,F,5561,5,all,absent,1,1,1,T,,,,
+760,2005-01-23,F,5560,5,all,absent,1,1,1,T,,,,
+628,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+629,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+630,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+631,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+632,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+633,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+634,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+635,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+636,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+637,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+638,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+639,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+640,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+641,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+642,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+643,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+662,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+663,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+664,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+665,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+666,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+667,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+668,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+669,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+670,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+671,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+672,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+673,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+674,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+675,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+676,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+677,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+678,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+679,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+680,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+681,2005-01-23,F,5727,5,single,absent,1,1,1,T,,,,
+682,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+683,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+684,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+685,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+697,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+698,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+707,2005-01-23,F,5703,5,single,absent,1,1,1,T,,,,
+708,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+709,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+710,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+711,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+712,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+713,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+714,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+715,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+716,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+717,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+718,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+719,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+720,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+721,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+722,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+723,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+724,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+725,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+726,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+727,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+728,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+729,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+755,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+756,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+757,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+758,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+759,2005-01-23,F,5561,5,single,absent,1,1,1,T,,,,
+760,2005-01-23,F,5560,5,single,absent,1,1,1,T,,,,
+686,2005-01-23,F,5703,6,named,absent,1,1,0,,,,,
+687,2005-01-23,F,5703,6,named,absent,1,1,0,,,,,
+688,2005-01-23,F,5703,6,named,absent,1,1,0,,,,,
+699,2005-01-23,F,5703,6,named,absent,1,1,0,,,,,
+731,2005-01-23,F,5703,6,named,absent,1,1,0,,,,,
+732,2005-01-23,F,5703,6,named,absent,1,1,0,,,,,
+733,2005-01-23,F,5703,6,named,absent,1,1,0,,,,,
+761,2005-01-23,F,5703,6,named,absent,1,1,0,,,,,
+686,2005-01-23,F,5703,6,all,absent,1,1,0,,,,,
+687,2005-01-23,F,5703,6,all,absent,1,1,0,,,,,
+688,2005-01-23,F,5703,6,all,absent,1,1,0,,,,,
+699,2005-01-23,F,5703,6,all,absent,1,1,0,,,,,
+731,2005-01-23,F,5703,6,all,absent,1,1,0,,,,,
+732,2005-01-23,F,5703,6,all,absent,1,1,0,,,,,
+733,2005-01-23,F,5703,6,all,absent,1,1,0,,,,,
+761,2005-01-23,F,5703,6,all,absent,1,1,0,,,,,
+686,2005-01-23,F,5703,6,single,absent,1,1,0,,,,,
+687,2005-01-23,F,5703,6,single,absent,1,1,0,,,,,
+688,2005-01-23,F,5703,6,single,absent,1,1,0,,,,,
+699,2005-01-23,F,5703,6,single,absent,1,1,0,,,,,
+731,2005-01-23,F,5703,6,single,absent,1,1,0,,,,,
+732,2005-01-23,F,5703,6,single,absent,1,1,0,,,,,
+733,2005-01-23,F,5703,6,single,absent,1,1,0,,,,,
+761,2005-01-23,F,5703,6,single,absent,1,1,0,,,,,
+690,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+691,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+735,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+736,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+737,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+738,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+739,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+740,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+741,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+742,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+743,2005-01-23,F,5703,7,named,absent,1,1,0,,,,,
+744,2005-01-23,F,5560,7,named,absent,1,1,0,,,,,
+745,2005-01-23,F,5560,7,named,absent,1,1,0,,,,,
+690,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+691,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+735,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+736,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+737,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+738,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+739,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+740,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+741,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+742,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+743,2005-01-23,F,5703,7,all,absent,1,1,0,,,,,
+744,2005-01-23,F,5560,7,all,absent,1,1,0,,,,,
+745,2005-01-23,F,5560,7,all,absent,1,1,0,,,,,
+690,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+691,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+735,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+736,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+737,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+738,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+739,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+740,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+741,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+742,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+743,2005-01-23,F,5703,7,single,absent,1,1,0,,,,,
+744,2005-01-23,F,5560,7,single,absent,1,1,0,,,,,
+745,2005-01-23,F,5560,7,single,absent,1,1,0,,,,,
+644,2005-01-23,F,5703,8,named,absent,1,1,0,,,,,
+692,2005-01-23,F,5703,8,named,absent,1,1,0,,,,,
+693,2005-01-23,F,5703,8,named,absent,1,1,0,,,,,
+748,2005-01-23,F,5703,8,named,absent,1,1,0,,,,,
+749,2005-01-23,F,5703,8,named,absent,1,1,0,,,,,
+750,2005-01-23,F,5560,8,named,absent,1,1,0,,,,,
+644,2005-01-23,F,5703,8,all,absent,1,1,0,,,,,
+692,2005-01-23,F,5703,8,all,absent,1,1,0,,,,,
+693,2005-01-23,F,5703,8,all,absent,1,1,0,,,,,
+748,2005-01-23,F,5703,8,all,absent,1,1,0,,,,,
+749,2005-01-23,F,5703,8,all,absent,1,1,0,,,,,
+750,2005-01-23,F,5560,8,all,absent,1,1,0,,,,,
+644,2005-01-23,F,5703,8,single,absent,1,1,0,,,,,
+692,2005-01-23,F,5703,8,single,absent,1,1,0,,,,,
+693,2005-01-23,F,5703,8,single,absent,1,1,0,,,,,
+748,2005-01-23,F,5703,8,single,absent,1,1,0,,,,,
+749,2005-01-23,F,5703,8,single,absent,1,1,0,,,,,
+750,2005-01-23,F,5560,8,single,absent,1,1,0,,,,,
+694,2005-01-23,F,5703,9,named,absent,1,1,0,,,,,
+751,2005-01-23,F,5703,9,named,absent,1,1,0,,,,,
+752,2005-01-23,F,5560,9,named,absent,1,1,0,,,,,
+753,2005-01-23,F,5560,9,named,absent,1,1,0,,,,,
+694,2005-01-23,F,5703,9,all,absent,1,1,0,,,,,
+751,2005-01-23,F,5703,9,all,absent,1,1,0,,,,,
+752,2005-01-23,F,5560,9,all,absent,1,1,0,,,,,
+753,2005-01-23,F,5560,9,all,absent,1,1,0,,,,,
+694,2005-01-23,F,5703,9,single,absent,1,1,0,,,,,
+751,2005-01-23,F,5703,9,single,absent,1,1,0,,,,,
+752,2005-01-23,F,5560,9,single,absent,1,1,0,,,,,
+753,2005-01-23,F,5560,9,single,absent,1,1,0,,,,,
+695,2005-01-23,F,5703,10,named,absent,1,1,0,,,,,
+754,2005-01-23,F,5560,10,named,absent,1,1,0,,,,,
+762,2005-01-23,F,5560,10,named,absent,1,1,0,,,,,
+695,2005-01-23,F,5703,10,all,absent,1,1,1,T,,,,
+754,2005-01-23,F,5560,10,all,absent,1,1,1,T,,,,
+762,2005-01-23,F,5560,10,all,absent,1,1,1,T,,,,
+695,2005-01-23,F,5703,10,single,absent,1,1,1,T,,,,
+754,2005-01-23,F,5560,10,single,absent,1,1,1,T,,,,
+762,2005-01-23,F,5560,10,single,absent,1,1,1,T,,,,
+775,2005-02-01,F,5130,4,named,alone,0,0,1,F,,,,
+776,2005-02-01,F,5130,4,named,alone,0,0,1,F,,,,
+775,2005-02-01,F,5130,4,all,alone,0,0,1,F,,,,
+776,2005-02-01,F,5130,4,all,alone,0,0,1,F,,,,
+775,2005-02-01,F,5130,4,single,alone,0,0,1,F,,,,
+776,2005-02-01,F,5130,4,single,alone,0,0,1,F,,,,
+794,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+795,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+796,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+797,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+798,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+799,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+800,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+801,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+802,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+803,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+804,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+805,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+806,2005-02-01,F,5130,5,named,alone,0,0,1,F,,,,
+794,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+795,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+796,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+797,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+798,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+799,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+800,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+801,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+802,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+803,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+804,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+805,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+806,2005-02-01,F,5130,5,all,new_rival,0,0,2,F T,F,F,F,F
+794,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+795,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+796,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+797,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+798,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+799,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+800,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+801,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+802,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+803,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+804,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+805,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+806,2005-02-01,F,5130,5,single,new_rival,0,0,2,F T,F,F,F,F
+903,2005-02-11,F,5722,4,named,alone,0,0,1,F,,,,
+904,2005-02-11,F,5722,4,named,alone,0,0,1,F,,,,
+905,2005-02-11,F,5722,4,named,alone,0,0,1,F,,,,
+903,2005-02-11,F,5722,4,all,alone,0,0,1,F,,,,
+904,2005-02-11,F,5722,4,all,alone,0,0,1,F,,,,
+905,2005-02-11,F,5722,4,all,alone,0,0,1,F,,,,
+903,2005-02-11,F,5722,4,single,alone,0,0,1,F,,,,
+904,2005-02-11,F,5722,4,single,alone,0,0,1,F,,,,
+905,2005-02-11,F,5722,4,single,alone,0,0,1,F,,,,
+1818,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1819,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1820,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1821,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1822,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1823,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1824,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1825,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1826,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1827,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1828,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1829,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1830,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1831,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1832,2007-02-15,J,5987,5,named,absent,1,1,1,F,,,,
+1833,2007-02-15,J,5987,5,named,absent,1,1,1,F,,,,
+1834,2007-02-15,J,5987,5,named,absent,1,1,1,F,,,,
+1835,2007-02-15,J,5987,5,named,absent,1,1,1,F,,,,
+1836,2007-02-15,J,5987,5,named,absent,1,1,1,F,,,,
+1837,2007-02-15,J,5987,5,named,absent,1,1,1,F,,,,
+1838,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1839,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1840,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1841,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1842,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1843,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1844,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1845,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1846,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1847,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1848,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1849,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1850,2007-02-15,J,5981,5,named,absent,1,1,1,F,,,,
+1851,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1852,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1853,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1854,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1855,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1856,2007-02-15,J,5978,5,named,absent,1,1,1,F,,,,
+1818,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,A,F,F
+1819,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,A,F,F
+1820,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,A,F,F
+1821,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1822,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1823,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1824,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1825,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1826,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1827,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1828,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1829,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1830,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1831,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,A,F,F
+1832,2007-02-15,J,5987,5,all,absent,1,1,3,A F T,T,T,F,F
+1833,2007-02-15,J,5987,5,all,absent,1,1,3,A F T,T,T,F,F
+1834,2007-02-15,J,5987,5,all,absent,1,1,3,A F T,T,T,F,F
+1835,2007-02-15,J,5987,5,all,absent,1,1,3,A F T,T,T,F,F
+1836,2007-02-15,J,5987,5,all,absent,1,1,3,A F T,T,T,F,F
+1837,2007-02-15,J,5987,5,all,absent,1,1,3,A F T,T,T,F,F
+1838,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1839,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1840,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1841,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1842,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1843,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1844,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1845,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1846,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1847,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1848,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1849,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1850,2007-02-15,J,5981,5,all,absent,1,1,3,A F T,F,F,F,F
+1851,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,F,F,F
+1852,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,F,F,F
+1853,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,F,F,F
+1854,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,F,F,F
+1855,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,F,F,F
+1856,2007-02-15,J,5978,5,all,absent,1,1,3,A F T,F,F,F,F
+1818,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,A,F,F
+1819,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,A,F,F
+1820,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,A,F,F
+1821,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1822,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1823,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1824,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1825,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1826,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1827,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1828,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1829,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1830,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1831,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,A,F,F
+1832,2007-02-15,J,5987,5,single,absent,1,1,3,A F T,T,T,F,F
+1833,2007-02-15,J,5987,5,single,absent,1,1,3,A F T,T,T,F,F
+1834,2007-02-15,J,5987,5,single,absent,1,1,3,A F T,T,T,F,F
+1835,2007-02-15,J,5987,5,single,absent,1,1,3,A F T,T,T,F,F
+1836,2007-02-15,J,5987,5,single,absent,1,1,3,A F T,T,T,F,F
+1837,2007-02-15,J,5987,5,single,absent,1,1,3,A F T,T,T,F,F
+1838,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1839,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1840,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1841,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1842,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1843,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1844,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1845,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1846,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1847,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1848,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1849,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1850,2007-02-15,J,5981,5,single,absent,1,1,3,A F T,F,F,F,F
+1851,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,F,F,F
+1852,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,F,F,F
+1853,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,F,F,F
+1854,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,F,F,F
+1855,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,F,F,F
+1856,2007-02-15,J,5978,5,single,absent,1,1,3,A F T,F,F,F,F
+1857,2007-02-15,J,5981,6,named,absent,1,1,1,F,,,,
+1857,2007-02-15,J,5981,6,all,absent,1,1,1,F,,,,
+1857,2007-02-15,J,5981,6,single,absent,1,1,1,F,,,,
+3309,2008-02-13,U,5562,4,named,absent,1,1,1,F,,,,
+3309,2008-02-13,U,5562,4,all,absent,1,1,1,F,,,,
+3309,2008-02-13,U,5562,4,single,absent,1,1,1,F,,,,
+3310,2008-02-13,U,5562,5,named,absent,1,1,2,F J,F,F,F,F
+3311,2008-02-13,U,5562,5,named,absent,1,1,2,F J,F,F,F,F
+3312,2008-02-13,U,5562,5,named,absent,1,1,2,F J,F,F,F,F
+3313,2008-02-13,U,5562,5,named,absent,1,1,2,F J,F,F,F,F
+3314,2008-02-13,U,5562,5,named,absent,1,1,2,F J,F,F,F,F
+3315,2008-02-13,U,5562,5,named,absent,1,1,2,F J,F,F,F,F
+3316,2008-02-13,U,5562,5,named,absent,1,1,2,F J,F,F,F,F
+3310,2008-02-13,U,5562,5,all,absent,1,1,4,A F J T,F,T,F,F
+3311,2008-02-13,U,5562,5,all,absent,1,1,4,A F J T,T,T,F,F
+3312,2008-02-13,U,5562,5,all,absent,1,1,4,A F J T,F,T,F,F
+3313,2008-02-13,U,5562,5,all,absent,1,1,4,A F J T,F,T,F,F
+3314,2008-02-13,U,5562,5,all,absent,1,1,4,A F J T,F,T,F,F
+3315,2008-02-13,U,5562,5,all,absent,1,1,4,A F J T,T,T,F,F
+3316,2008-02-13,U,5562,5,all,absent,1,1,4,A F J T,F,T,F,F
+3310,2008-02-13,U,5562,5,single,absent,1,1,4,A F J T,F,T,F,F
+3311,2008-02-13,U,5562,5,single,absent,1,1,4,A F J T,T,T,F,F
+3312,2008-02-13,U,5562,5,single,absent,1,1,4,A F J T,F,T,F,F
+3313,2008-02-13,U,5562,5,single,absent,1,1,4,A F J T,F,T,F,F
+3314,2008-02-13,U,5562,5,single,absent,1,1,4,A F J T,F,T,F,F
+3315,2008-02-13,U,5562,5,single,absent,1,1,4,A F J T,T,T,F,F
+3316,2008-02-13,U,5562,5,single,absent,1,1,4,A F J T,F,T,F,F
+3317,2008-02-24,U,6058,5,named,common,0,0,3,F J U,F,U,F,F
+3318,2008-02-24,U,6058,5,named,common,0,0,3,F J U,U,U,F,F
+3319,2008-02-24,U,6058,5,named,common,0,0,3,F J U,U,U,F,F
+3317,2008-02-24,U,6058,5,all,common,0,0,5,A F J T U,A,U,F,F
+3318,2008-02-24,U,6058,5,all,common,0,0,5,A F J T U,A,T,F,F
+3319,2008-02-24,U,6058,5,all,common,0,0,5,A F J T U,A,T,F,F
+3317,2008-02-24,U,6058,5,single,common,0,0,5,A F J T U,A,U,F,F
+3318,2008-02-24,U,6058,5,single,common,0,0,5,A F J T U,A,T,F,F
+3319,2008-02-24,U,6058,5,single,common,0,0,5,A F J T U,A,T,F,F
+3328,2008-02-24,U,6058,6,named,absent,1,1,1,F,,,,
+3328,2008-02-24,U,6058,6,all,absent,1,1,1,F,,,,
+3328,2008-02-24,U,6058,6,single,absent,1,1,1,F,,,,
+1871,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1872,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,F,F,F
+1873,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,F,F,F
+1874,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1875,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,F,F,F
+1876,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1877,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1878,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1879,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1880,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1895,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1896,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1897,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1898,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1899,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1900,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1901,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1902,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1903,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1904,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1905,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1906,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1907,2008-05-03,J,5979,5,named,common,0,0,3,F J U,U,U,F,F
+1932,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1933,2008-05-03,J,5979,5,named,common,0,0,3,F J U,J,J,F,F
+1871,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1872,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,P,A,F,F
+1873,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,P,A,F,F
+1874,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1875,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,P,A,F,F
+1876,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1877,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1878,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1879,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1880,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1895,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,U,T,F,F
+1896,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,U,T,F,F
+1897,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,R,T,F,F
+1898,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,U,T,F,F
+1899,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,U,T,F,F
+1900,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,U,T,F,F
+1901,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,T,T,F,F
+1902,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,T,T,F,F
+1903,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,U,U,F,F
+1904,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,T,T,F,F
+1905,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,D,T,F,F
+1906,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,U,T,F,F
+1907,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,T,T,F,F
+1932,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1933,2008-05-03,J,5979,5,all,common,0,0,8,A D F J P R T U,J,P,F,F
+1871,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1872,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,A,F,F,F
+1873,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,A,F,F,F
+1874,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1875,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,A,F,F,F
+1876,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1877,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1878,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1879,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1880,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1895,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,U,T,F,F
+1896,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,U,T,F,F
+1897,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,D,T,F,F
+1898,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,U,T,F,F
+1899,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,U,T,F,F
+1900,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,D,T,F,F
+1901,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,T,T,F,F
+1902,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,T,T,F,F
+1903,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,D,U,F,F
+1904,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,T,T,F,F
+1905,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,U,T,F,F
+1906,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,U,T,F,F
+1907,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,T,T,F,F
+1932,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1933,2008-05-03,J,5979,5,single,common,0,0,8,A D F J P R T U,J,P,F,F
+1881,2008-05-03,J,5979,6,named,absent,1,1,2,F U,U,U,F,F
+1881,2008-05-03,J,5979,6,all,absent,1,1,6,A D F P R U,U,P,P,
+1881,2008-05-03,J,5979,6,single,absent,1,1,5,D F P R U,U,P,P,F
+1882,2008-05-03,J,5979,8,named,absent,1,1,1,F,,,,
+1908,2008-05-03,J,5979,8,named,absent,1,1,1,F,,,,
+1909,2008-05-03,J,5979,8,named,absent,1,1,1,F,,,,
+1882,2008-05-03,J,5979,8,all,absent,1,1,5,A D F P R,A,P,F,F
+1908,2008-05-03,J,5979,8,all,absent,1,1,5,A D F P R,P,R,F,F
+1909,2008-05-03,J,5979,8,all,absent,1,1,5,A D F P R,D,D,F,F
+1882,2008-05-03,J,5979,8,single,absent,1,1,3,F P R,P,P,F,F
+1908,2008-05-03,J,5979,8,single,absent,1,1,3,F P R,P,F,F,F
+1909,2008-05-03,J,5979,8,single,absent,1,1,3,F P R,F,F,F,F
+1883,2008-05-03,J,5979,9,named,absent,1,1,1,F,,,,
+1910,2008-05-03,J,5979,9,named,absent,1,1,1,F,,,,
+1911,2008-05-03,J,5979,9,named,absent,1,1,1,F,,,,
+1883,2008-05-03,J,5979,9,all,absent,1,1,5,A D F P R,P,P,,F
+1910,2008-05-03,J,5979,9,all,absent,1,1,5,A D F P R,P,R,,F
+1911,2008-05-03,J,5979,9,all,absent,1,1,5,A D F P R,P,R,,F
+1883,2008-05-03,J,5979,9,single,absent,1,1,4,D F P R,P,P,,F
+1910,2008-05-03,J,5979,9,single,absent,1,1,4,D F P R,P,R,,F
+1911,2008-05-03,J,5979,9,single,absent,1,1,4,D F P R,P,R,,F
+44,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+45,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+46,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+47,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+48,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+49,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+50,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+51,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+52,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+53,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+54,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+55,2009-02-05,A,5720,4,named,absent,1,1,3,F J U,J,J,F,F
+44,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+45,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+46,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+47,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+48,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+49,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+50,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+51,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+52,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+53,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+54,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+55,2009-02-05,A,5720,4,all,new_missing,1,0,7,A D F J P R U,P,P,F,F
+44,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+45,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+46,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+47,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+48,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+49,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+50,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+51,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+52,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+53,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+54,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+55,2009-02-05,A,5720,4,single,absent,1,1,6,D F J P R U,P,P,F,F
+58,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,F,J,F
+59,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,F,J,F
+60,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,F,J,J,F
+61,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,J,J,F
+62,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,J,J,F
+63,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,F,J,F
+64,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,J,J,F
+65,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,F,J,F
+66,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,J,J,F
+67,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,J,J,F
+68,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,F,J,J,F
+69,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,J,J,F
+70,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,F,J,F
+71,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,F,F,J,F
+72,2009-02-05,A,5719,5,named,absent,1,1,3,F J U,J,F,J,F
+58,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+59,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+60,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,F,J,J,F
+61,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+62,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+63,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+64,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+65,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+66,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+67,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+68,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,F,J,J,F
+69,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+70,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+71,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,F,J,J,F
+72,2009-02-05,A,5719,5,all,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+58,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+59,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+60,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,F,J,J,F
+61,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+62,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+63,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+64,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+65,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+66,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+67,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+68,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,R,J,J,F
+69,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,J,J,F
+70,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+71,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,F,J,J,F
+72,2009-02-05,A,5719,5,single,new_missing,1,0,8,A D F J P R T U,J,F,J,F
+3347,2009-02-16,U,5151,5,named,common,0,0,4,A F J U,U,U,J,F
+3348,2009-02-16,U,5151,5,named,common,0,0,4,A F J U,U,U,J,F
+3349,2009-02-16,U,5151,5,named,common,0,0,4,A F J U,U,U,J,F
+3350,2009-02-16,U,5151,5,named,common,0,0,4,A F J U,U,U,J,F
+3351,2009-02-16,U,5151,5,named,common,0,0,4,A F J U,U,U,J,F
+3347,2009-02-16,U,5151,5,all,common,0,0,8,A D F J P R T U,P,D,J,F
+3348,2009-02-16,U,5151,5,all,common,0,0,8,A D F J P R T U,P,D,J,F
+3349,2009-02-16,U,5151,5,all,common,0,0,8,A D F J P R T U,P,D,J,F
+3350,2009-02-16,U,5151,5,all,common,0,0,8,A D F J P R T U,P,D,J,F
+3351,2009-02-16,U,5151,5,all,common,0,0,8,A D F J P R T U,P,D,J,F
+3347,2009-02-16,U,5151,5,single,common,0,0,8,A D F J P R T U,P,R,J,F
+3348,2009-02-16,U,5151,5,single,common,0,0,8,A D F J P R T U,P,R,J,F
+3349,2009-02-16,U,5151,5,single,common,0,0,8,A D F J P R T U,P,R,J,F
+3350,2009-02-16,U,5151,5,single,common,0,0,8,A D F J P R T U,P,R,J,F
+3351,2009-02-16,U,5151,5,single,common,0,0,8,A D F J P R T U,P,R,J,F
+3355,2009-02-16,U,5151,6,named,common,0,0,3,F J U,F,U,F,F
+3355,2009-02-16,U,5151,6,all,common,0,0,7,A D F J P R U,R,J,P,
+3355,2009-02-16,U,5151,6,single,common,0,0,6,D F J P R U,R,J,P,F
+3330,2009-02-16,U,5151,8,named,absent,1,1,2,F J,J,F,F,F
+3331,2009-02-16,U,5151,8,named,absent,1,1,2,F J,J,F,F,F
+3332,2009-02-16,U,5151,8,named,absent,1,1,2,F J,J,F,F,F
+3330,2009-02-16,U,5151,8,all,absent,1,1,6,A D F J P R,R,R,F,F
+3331,2009-02-16,U,5151,8,all,absent,1,1,6,A D F J P R,R,R,F,F
+3332,2009-02-16,U,5151,8,all,absent,1,1,6,A D F J P R,R,R,F,F
+3330,2009-02-16,U,5151,8,single,absent,1,1,4,F J P R,P,F,F,F
+3331,2009-02-16,U,5151,8,single,absent,1,1,4,F J P R,P,F,F,F
+3332,2009-02-16,U,5151,8,single,absent,1,1,4,F J P R,R,R,F,F
+3333,2009-02-16,U,5151,9,named,absent,1,1,2,F J,F,F,F,F
+3333,2009-02-16,U,5151,9,all,absent,1,1,6,A D F J P R,P,R,,F
+3333,2009-02-16,U,5151,9,single,absent,1,1,5,D F J P R,P,R,,F
+3359,2009-02-18,U,6035,5,named,common,0,0,4,A F J U,A,J,J,F
+3360,2009-02-18,U,6035,5,named,common,0,0,4,A F J U,A,J,J,F
+3361,2009-02-18,U,6035,5,named,common,0,0,4,A F J U,A,J,J,F
+3362,2009-02-18,U,6035,5,named,common,0,0,4,A F J U,A,J,J,F
+3363,2009-02-18,U,6035,5,named,common,0,0,4,A F J U,F,U,J,F
+3364,2009-02-18,U,6035,5,named,common,0,0,4,A F J U,U,U,J,F
+3372,2009-02-18,U,6035,5,named,common,0,0,4,A F J U,U,U,J,F
+3359,2009-02-18,U,6035,5,all,common,0,0,8,A D F J P R T U,J,J,J,F
+3360,2009-02-18,U,6035,5,all,common,0,0,8,A D F J P R T U,J,P,J,F
+3361,2009-02-18,U,6035,5,all,common,0,0,8,A D F J P R T U,J,P,J,F
+3362,2009-02-18,U,6035,5,all,common,0,0,8,A D F J P R T U,J,P,J,F
+3363,2009-02-18,U,6035,5,all,common,0,0,8,A D F J P R T U,R,U,J,F
+3364,2009-02-18,U,6035,5,all,common,0,0,8,A D F J P R T U,P,T,J,F
+3372,2009-02-18,U,6035,5,all,common,0,0,8,A D F J P R T U,A,U,J,F
+3359,2009-02-18,U,6035,5,single,common,0,0,8,A D F J P R T U,J,A,J,F
+3360,2009-02-18,U,6035,5,single,common,0,0,8,A D F J P R T U,J,P,J,F
+3361,2009-02-18,U,6035,5,single,common,0,0,8,A D F J P R T U,J,P,J,F
+3362,2009-02-18,U,6035,5,single,common,0,0,8,A D F J P R T U,J,P,J,F
+3363,2009-02-18,U,6035,5,single,common,0,0,8,A D F J P R T U,D,U,J,F
+3364,2009-02-18,U,6035,5,single,common,0,0,8,A D F J P R T U,P,T,J,F
+3372,2009-02-18,U,6035,5,single,common,0,0,8,A D F J P R T U,U,U,J,F
+3369,2009-02-18,U,6035,6,named,common,0,0,3,F J U,J,U,F,F
+3370,2009-02-18,U,6035,6,named,common,0,0,3,F J U,U,U,F,F
+3369,2009-02-18,U,6035,6,all,common,0,0,7,A D F J P R U,A,U,P,
+3370,2009-02-18,U,6035,6,all,common,0,0,7,A D F J P R U,D,D,P,
+3369,2009-02-18,U,6035,6,single,common,0,0,6,D F J P R U,J,U,P,F
+3370,2009-02-18,U,6035,6,single,common,0,0,6,D F J P R U,D,D,P,F
+3371,2009-02-18,U,6035,7,named,absent,1,1,1,F,,,,
+3371,2009-02-18,U,6035,7,all,new_missing,1,0,7,A D F J P R U,R,F,F,F
+3371,2009-02-18,U,6035,7,single,new_missing,1,0,6,D F J P R U,R,F,F,F
+3956,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3981,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3982,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,U,U,J,F
+3983,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3984,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3985,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3986,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3987,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3988,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,U,U,J,F
+3989,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3990,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3991,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,U,U,J,F
+4007,2010-01-26,V,5589,5,named,absent,1,1,4,A F J U,A,U,J,F
+4008,2010-01-26,V,5589,5,named,absent,1,1,4,A F J U,U,U,J,F
+4009,2010-01-26,V,5589,5,named,absent,1,1,4,A F J U,U,U,J,F
+4010,2010-01-26,V,5589,5,named,absent,1,1,4,A F J U,U,U,J,F
+4011,2010-01-26,V,5589,5,named,absent,1,1,4,A F J U,F,U,J,F
+4012,2010-01-26,V,5589,5,named,absent,1,1,4,A F J U,U,U,J,F
+4013,2010-01-26,V,5589,5,named,absent,1,1,4,A F J U,F,U,J,F
+4014,2010-01-26,V,5589,5,named,absent,1,1,4,A F J U,U,U,J,F
+4112,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+4113,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+4114,2010-01-26,V,5126,5,named,absent,1,1,4,A F J U,F,U,J,F
+3956,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,D,T,J,F
+3981,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+3982,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3983,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,D,T,J,F
+3984,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3985,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3986,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,D,T,J,F
+3987,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3988,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3989,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+3990,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,F,T,J,F
+3991,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+4007,2010-01-26,V,5589,5,all,new_missing,1,0,10,A D F J N P R T U V,N,T,J,F
+4008,2010-01-26,V,5589,5,all,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+4009,2010-01-26,V,5589,5,all,new_missing,1,0,10,A D F J N P R T U V,U,T,J,F
+4010,2010-01-26,V,5589,5,all,new_missing,1,0,10,A D F J N P R T U V,U,T,J,F
+4011,2010-01-26,V,5589,5,all,new_missing,1,0,10,A D F J N P R T U V,R,T,J,F
+4012,2010-01-26,V,5589,5,all,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+4013,2010-01-26,V,5589,5,all,new_missing,1,0,10,A D F J N P R T U V,N,T,J,F
+4014,2010-01-26,V,5589,5,all,new_missing,1,0,10,A D F J N P R T U V,U,T,J,F
+4112,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,F,T,J,F
+4113,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,D,T,J,F
+4114,2010-01-26,V,5126,5,all,new_missing,1,0,10,A D F J N P R T U V,D,T,J,F
+3956,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,R,T,J,F
+3981,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+3982,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3983,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,A,T,J,F
+3984,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3985,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,A,T,J,F
+3986,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,A,T,J,F
+3987,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3988,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+3989,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+3990,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,F,T,J,F
+3991,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+4007,2010-01-26,V,5589,5,single,new_missing,1,0,10,A D F J N P R T U V,N,T,J,F
+4008,2010-01-26,V,5589,5,single,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+4009,2010-01-26,V,5589,5,single,new_missing,1,0,10,A D F J N P R T U V,U,T,J,F
+4010,2010-01-26,V,5589,5,single,new_missing,1,0,10,A D F J N P R T U V,U,T,J,F
+4011,2010-01-26,V,5589,5,single,new_missing,1,0,10,A D F J N P R T U V,R,T,J,F
+4012,2010-01-26,V,5589,5,single,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+4013,2010-01-26,V,5589,5,single,new_missing,1,0,10,A D F J N P R T U V,N,T,J,F
+4014,2010-01-26,V,5589,5,single,new_missing,1,0,10,A D F J N P R T U V,U,T,J,F
+4112,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,F,T,J,F
+4113,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,A,T,J,F
+4114,2010-01-26,V,5126,5,single,new_missing,1,0,10,A D F J N P R T U V,A,T,J,F
+3966,2010-01-26,V,5126,8,named,absent,1,1,3,F J U,J,F,F,F
+3967,2010-01-26,V,5126,8,named,absent,1,1,3,F J U,J,F,F,F
+3968,2010-01-26,V,5126,8,named,absent,1,1,3,F J U,J,F,F,F
+3969,2010-01-26,V,5126,8,named,absent,1,1,3,F J U,U,F,F,F
+3970,2010-01-26,V,5126,8,named,absent,1,1,3,F J U,J,F,F,F
+3996,2010-01-26,V,5126,8,named,absent,1,1,3,F J U,J,F,F,F
+3966,2010-01-26,V,5126,8,all,new_missing,1,0,10,A D F J N P R T U V,V,V,F,F
+3967,2010-01-26,V,5126,8,all,new_missing,1,0,10,A D F J N P R T U V,N,V,F,F
+3968,2010-01-26,V,5126,8,all,new_missing,1,0,10,A D F J N P R T U V,J,V,F,F
+3969,2010-01-26,V,5126,8,all,new_missing,1,0,10,A D F J N P R T U V,U,F,F,F
+3970,2010-01-26,V,5126,8,all,new_missing,1,0,10,A D F J N P R T U V,V,V,F,F
+3996,2010-01-26,V,5126,8,all,new_missing,1,0,10,A D F J N P R T U V,P,V,F,F
+3966,2010-01-26,V,5126,8,single,new_missing,1,0,9,D F J N P R T U V,V,V,F,F
+3967,2010-01-26,V,5126,8,single,new_missing,1,0,9,D F J N P R T U V,N,V,F,F
+3968,2010-01-26,V,5126,8,single,new_missing,1,0,9,D F J N P R T U V,J,V,F,F
+3969,2010-01-26,V,5126,8,single,new_missing,1,0,9,D F J N P R T U V,U,F,F,F
+3970,2010-01-26,V,5126,8,single,new_missing,1,0,9,D F J N P R T U V,V,V,F,F
+3996,2010-01-26,V,5126,8,single,new_missing,1,0,9,D F J N P R T U V,P,V,F,F
+3972,2010-01-26,V,5126,9,named,absent,1,1,3,F J U,J,F,F,F
+3997,2010-01-26,V,5126,9,named,absent,1,1,3,F J U,U,F,F,F
+3972,2010-01-26,V,5126,9,all,new_missing,1,0,9,A D F J N P R U V,P,N,,F
+3997,2010-01-26,V,5126,9,all,new_missing,1,0,9,A D F J N P R U V,U,F,,F
+3972,2010-01-26,V,5126,9,single,new_missing,1,0,9,A D F J N P R U V,P,N,,F
+3997,2010-01-26,V,5126,9,single,new_missing,1,0,9,A D F J N P R U V,U,D,,F
+1152,2010-02-02,F,5563,5,named,common,0,0,5,A F J U V,V,V,J,F
+1165,2010-02-02,F,5563,5,named,common,0,0,5,A F J U V,V,V,J,F
+1166,2010-02-02,F,5563,5,named,common,0,0,5,A F J U V,A,J,J,F
+1167,2010-02-02,F,5563,5,named,common,0,0,5,A F J U V,A,J,J,F
+1168,2010-02-02,F,5563,5,named,common,0,0,5,A F J U V,A,J,J,F
+1169,2010-02-02,F,5563,5,named,common,0,0,5,A F J U V,A,J,J,F
+1170,2010-02-02,F,5563,5,named,common,0,0,5,A F J U V,U,V,J,F
+1152,2010-02-02,F,5563,5,all,common,0,0,10,A D F J N P R T U V,T,T,J,F
+1165,2010-02-02,F,5563,5,all,common,0,0,10,A D F J N P R T U V,D,T,J,F
+1166,2010-02-02,F,5563,5,all,common,0,0,10,A D F J N P R T U V,J,P,J,F
+1167,2010-02-02,F,5563,5,all,common,0,0,10,A D F J N P R T U V,J,P,J,F
+1168,2010-02-02,F,5563,5,all,common,0,0,10,A D F J N P R T U V,J,P,J,F
+1169,2010-02-02,F,5563,5,all,common,0,0,10,A D F J N P R T U V,J,P,J,F
+1170,2010-02-02,F,5563,5,all,common,0,0,10,A D F J N P R T U V,T,T,J,F
+1152,2010-02-02,F,5563,5,single,common,0,0,10,A D F J N P R T U V,T,T,J,F
+1165,2010-02-02,F,5563,5,single,common,0,0,10,A D F J N P R T U V,V,T,J,F
+1166,2010-02-02,F,5563,5,single,common,0,0,10,A D F J N P R T U V,J,P,J,F
+1167,2010-02-02,F,5563,5,single,common,0,0,10,A D F J N P R T U V,J,P,J,F
+1168,2010-02-02,F,5563,5,single,common,0,0,10,A D F J N P R T U V,J,P,J,F
+1169,2010-02-02,F,5563,5,single,common,0,0,10,A D F J N P R T U V,J,P,J,F
+1170,2010-02-02,F,5563,5,single,common,0,0,10,A D F J N P R T U V,T,T,J,F
+1153,2010-02-02,F,5563,7,named,common,0,0,2,F U,U,U,F,F
+1153,2010-02-02,F,5563,7,all,common,0,0,9,A D F J P R T U V,A,D,F,F
+1153,2010-02-02,F,5563,7,single,common,0,0,8,D F J P R T U V,P,D,F,F
+1184,2010-02-02,F,5563,8,named,common,0,0,4,F J U V,V,J,F,F
+1184,2010-02-02,F,5563,8,all,common,0,0,10,A D F J N P R T U V,A,P,F,F
+1184,2010-02-02,F,5563,8,single,common,0,0,9,D F J N P R T U V,P,P,F,F
+1185,2010-02-02,F,5563,9,named,common,0,0,4,F J U V,V,J,F,F
+1186,2010-02-02,F,5563,9,named,common,0,0,4,F J U V,V,J,F,F
+1187,2010-02-02,F,5563,9,named,common,0,0,4,F J U V,V,J,F,F
+1185,2010-02-02,F,5563,9,all,common,0,0,10,A D F J N P R T U V,P,P,,F
+1186,2010-02-02,F,5563,9,all,common,0,0,10,A D F J N P R T U V,P,P,,F
+1187,2010-02-02,F,5563,9,all,common,0,0,10,A D F J N P R T U V,P,P,,F
+1185,2010-02-02,F,5563,9,single,common,0,0,9,A D F J N P R U V,P,P,,F
+1186,2010-02-02,F,5563,9,single,common,0,0,9,A D F J N P R U V,P,P,,F
+1187,2010-02-02,F,5563,9,single,common,0,0,9,A D F J N P R U V,P,P,,F
+1188,2010-02-02,F,5563,10,named,common,0,0,2,F U,U,F,F,F
+1188,2010-02-02,F,5563,10,all,common,0,0,7,D F N P R T U,T,P,T,R
+1188,2010-02-02,F,5563,10,single,common,0,0,7,D F N P R T U,T,P,P,R
+3673,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,V,V,J,F
+3674,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,V,V,J,F
+3675,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,F,V,J,F
+3676,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,U,V,J,F
+3677,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,U,V,J,F
+3678,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,U,V,J,F
+3679,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,F,V,J,F
+3680,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,F,V,J,F
+3681,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,F,V,J,F
+3682,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,U,V,J,F
+3683,2010-02-03,V,5125,5,named,common,0,0,5,A F J U V,F,V,J,F
+3673,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,D,T,F,F
+3674,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,T,T,F,F
+3675,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3676,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,T,T,F,F
+3677,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3678,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3679,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,N,T,F,F
+3680,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3681,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3682,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3683,2010-02-03,V,5125,5,all,common,0,0,10,A D F J N P R T U V,N,T,F,F
+3673,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,A,T,F,F
+3674,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,A,T,F,F
+3675,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3676,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,U,T,F,F
+3677,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,D,T,F,F
+3678,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,U,T,F,F
+3679,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,N,T,F,F
+3680,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3681,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,R,T,F,F
+3682,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,D,T,F,F
+3683,2010-02-03,V,5125,5,single,common,0,0,10,A D F J N P R T U V,R,T,F,F
+509,2010-02-26,D,6069,4,named,absent,1,1,4,A F J U,A,U,F,F
+510,2010-02-26,D,6069,4,named,absent,1,1,4,A F J U,A,U,F,F
+509,2010-02-26,D,6069,4,all,new_missing,1,0,9,A D F J N P R U V,A,U,F,F
+510,2010-02-26,D,6069,4,all,new_missing,1,0,9,A D F J N P R U V,R,U,F,F
+509,2010-02-26,D,6069,4,single,new_missing,1,0,9,A D F J N P R U V,R,D,F,F
+510,2010-02-26,D,6069,4,single,new_missing,1,0,9,A D F J N P R U V,R,D,F,F
+518,2010-02-26,D,6069,5,named,absent,1,1,5,A F J U V,U,V,F,F
+519,2010-02-26,D,6069,5,named,absent,1,1,5,A F J U V,U,V,F,F
+520,2010-02-26,D,5973,5,named,absent,1,1,5,A F J U V,U,V,F,F
+521,2010-02-26,D,5973,5,named,absent,1,1,5,A F J U V,V,V,F,F
+522,2010-02-26,D,5973,5,named,absent,1,1,5,A F J U V,F,V,F,F
+523,2010-02-26,D,5973,5,named,absent,1,1,5,A F J U V,V,V,F,F
+524,2010-02-26,D,5973,5,named,absent,1,1,5,A F J U V,F,V,F,F
+518,2010-02-26,D,6069,5,all,new_missing,1,0,10,A D F J N P R T U V,P,T,J,F
+519,2010-02-26,D,6069,5,all,new_missing,1,0,10,A D F J N P R T U V,P,T,J,F
+520,2010-02-26,D,5973,5,all,new_missing,1,0,10,A D F J N P R T U V,T,T,J,F
+521,2010-02-26,D,5973,5,all,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+522,2010-02-26,D,5973,5,all,new_missing,1,0,10,A D F J N P R T U V,D,T,J,F
+523,2010-02-26,D,5973,5,all,new_missing,1,0,10,A D F J N P R T U V,V,T,J,F
+524,2010-02-26,D,5973,5,all,new_missing,1,0,10,A D F J N P R T U V,F,T,J,F
+518,2010-02-26,D,6069,5,single,new_missing,1,0,10,A D F J N P R T U V,P,T,F,F
+519,2010-02-26,D,6069,5,single,new_missing,1,0,10,A D F J N P R T U V,P,T,F,F
+520,2010-02-26,D,5973,5,single,new_missing,1,0,10,A D F J N P R T U V,T,T,F,F
+521,2010-02-26,D,5973,5,single,new_missing,1,0,10,A D F J N P R T U V,V,T,F,F
+522,2010-02-26,D,5973,5,single,new_missing,1,0,10,A D F J N P R T U V,A,T,F,F
+523,2010-02-26,D,5973,5,single,new_missing,1,0,10,A D F J N P R T U V,V,T,F,F
+524,2010-02-26,D,5973,5,single,new_missing,1,0,10,A D F J N P R T U V,F,T,F,F
+529,2010-02-26,D,6069,6,named,absent,1,1,3,F J U,J,U,F,
+530,2010-02-26,D,6069,6,named,absent,1,1,3,F J U,F,U,F,
+529,2010-02-26,D,6069,6,all,new_missing,1,0,9,A D F J P R T U V,A,R,F,U
+530,2010-02-26,D,6069,6,all,new_missing,1,0,9,A D F J P R T U V,F,R,F,U
+529,2010-02-26,D,6069,6,single,new_missing,1,0,9,A D F J P R T U V,J,U,F,U
+530,2010-02-26,D,6069,6,single,new_missing,1,0,9,A D F J P R T U V,F,U,F,U
+534,2010-03-09,D,6059,6,named,common,0,0,4,D F J U,D,J,F,F
+534,2010-03-09,D,6059,6,all,common,0,0,9,A D F J P R T U V,J,J,F,
+534,2010-03-09,D,6059,6,single,common,0,0,9,A D F J P R T U V,J,J,F,
+535,2010-03-09,D,6059,7,named,absent,1,1,2,F U,U,F,F,F
+535,2010-03-09,D,6059,7,all,new_missing,1,0,9,A D F J P R T U V,A,P,F,F
+535,2010-03-09,D,6059,7,single,new_missing,1,0,9,A D F J P R T U V,V,P,F,F
+8286,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8287,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8288,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8289,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8291,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8293,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8294,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8295,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8296,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8297,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8300,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8301,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8302,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8319,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8320,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8321,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8322,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8323,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8325,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8327,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,U,U,F,F
+8328,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,U,U,F,F
+8329,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,U,U,F,F
+8330,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,U,U,F,F
+8331,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,U,U,F,F
+8352,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8353,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8354,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8355,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8356,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8357,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8358,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8359,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8360,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8361,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8363,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8365,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8366,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8371,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8377,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8378,2014-04-29,S,6052,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8381,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8382,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8383,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8384,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8386,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8388,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8389,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8390,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8391,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8392,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8393,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8394,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8395,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8397,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8398,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8399,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8400,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8401,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8402,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8403,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8404,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8405,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8406,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8407,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8408,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8414,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8415,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8416,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8417,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8418,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8420,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,J,F,F
+8422,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,J,A,F,F
+8459,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8460,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8465,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8471,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8472,2014-04-29,S,5759,5,named,absent,1,1,6,A D F J U V,V,D,F,F
+8286,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8287,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8288,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8289,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8291,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8293,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8294,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8295,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8296,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8297,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8300,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,K,F,F
+8301,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,K,F,F
+8302,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,K,F,F
+8319,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8320,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8321,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8322,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8323,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8325,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8327,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,P,D,F,F
+8328,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,K,D,F,F
+8329,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,K,D,F,F
+8330,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,P,D,F,F
+8331,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,K,D,F,F
+8352,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8353,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8354,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8355,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8356,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8357,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8358,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8359,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8360,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8361,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8363,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8365,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8366,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8371,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,T,U,F,F
+8377,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8378,2014-04-29,S,6052,5,all,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8381,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8382,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8383,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8384,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8386,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8388,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8389,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8390,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8391,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8392,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8393,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,J,F,F
+8394,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,J,F,F
+8395,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,K,F,F
+8397,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8398,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8399,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8400,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8401,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8402,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8403,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8404,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8405,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8406,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8407,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8408,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8414,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8415,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8416,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8417,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8418,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8420,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8422,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,J,A,F,F
+8459,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8460,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8465,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,T,U,F,F
+8471,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8472,2014-04-29,S,5759,5,all,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8286,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8287,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8288,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8289,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8291,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8293,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8294,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8295,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8296,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8297,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8300,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,K,F,F
+8301,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,K,F,F
+8302,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,K,F,F
+8319,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8320,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8321,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8322,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8323,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8325,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8327,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,P,D,F,F
+8328,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,K,D,F,F
+8329,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,K,D,F,F
+8330,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,P,R,F,F
+8331,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,K,D,F,F
+8352,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8353,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8354,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8355,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8356,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8357,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8358,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8359,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8360,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8361,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8363,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8365,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8366,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,T,U,F,F
+8371,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,U,U,F,F
+8377,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8378,2014-04-29,S,6052,5,single,absent,1,1,11,A D F J K N P R T U V,U,U,F,F
+8381,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8382,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8383,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8384,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8386,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8388,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8389,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8390,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8391,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8392,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8393,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,J,F,F
+8394,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,J,F,F
+8395,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,K,F,F
+8397,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8398,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8399,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8400,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8401,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8402,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8403,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8404,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8405,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8406,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8407,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8408,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8414,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8415,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8416,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8417,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8418,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8420,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,P,F,F
+8422,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,J,F,F,F
+8459,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8460,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,T,U,F,F
+8465,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,U,U,F,F
+8471,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,R,U,F,F
+8472,2014-04-29,S,5759,5,single,absent,1,1,11,A D F J K N P R T U V,U,U,F,F
+8324,2014-04-29,S,6052,6,named,absent,1,1,5,A D F J U,U,J,F,F
+8419,2014-04-29,S,5759,6,named,absent,1,1,5,A D F J U,U,J,F,F
+8324,2014-04-29,S,6052,6,all,absent,1,1,11,A D F J K N P R T U V,A,P,P,D
+8419,2014-04-29,S,5759,6,all,absent,1,1,11,A D F J K N P R T U V,A,P,P,D
+8324,2014-04-29,S,6052,6,single,absent,1,1,11,A D F J K N P R T U V,A,P,P,
+8419,2014-04-29,S,5759,6,single,absent,1,1,11,A D F J K N P R T U V,A,P,P,
+8379,2014-04-29,S,6052,7,named,absent,1,1,4,A D F U,F,U,F,F
+8380,2014-04-29,S,6052,7,named,absent,1,1,4,A D F U,F,U,F,F
+8473,2014-04-29,S,5759,7,named,absent,1,1,4,A D F U,F,U,F,F
+8474,2014-04-29,S,5759,7,named,absent,1,1,4,A D F U,F,U,F,F
+8379,2014-04-29,S,6052,7,all,absent,1,1,11,A D F J K N P R T U V,V,D,F,F
+8380,2014-04-29,S,6052,7,all,absent,1,1,11,A D F J K N P R T U V,T,D,F,F
+8473,2014-04-29,S,5759,7,all,absent,1,1,11,A D F J K N P R T U V,V,D,F,F
+8474,2014-04-29,S,5759,7,all,absent,1,1,11,A D F J K N P R T U V,T,D,F,F
+8379,2014-04-29,S,6052,7,single,absent,1,1,11,A D F J K N P R T U V,P,D,F,F
+8380,2014-04-29,S,6052,7,single,absent,1,1,11,A D F J K N P R T U V,N,D,F,F
+8473,2014-04-29,S,5759,7,single,absent,1,1,11,A D F J K N P R T U V,P,D,F,F
+8474,2014-04-29,S,5759,7,single,absent,1,1,11,A D F J K N P R T U V,N,D,F,F
+8364,2014-04-29,S,6052,8,named,absent,1,1,5,A F J U V,V,U,F,F
+8458,2014-04-29,S,5759,8,named,absent,1,1,5,A F J U V,V,U,F,F
+8364,2014-04-29,S,6052,8,all,absent,1,1,11,A D F J K N P R T U V,K,U,F,F
+8458,2014-04-29,S,5759,8,all,absent,1,1,11,A D F J K N P R T U V,K,U,F,F
+8364,2014-04-29,S,6052,8,single,absent,1,1,11,A D F J K N P R T U V,K,U,F,F
+8458,2014-04-29,S,5759,8,single,absent,1,1,11,A D F J K N P R T U V,K,U,F,F
+5438,2015-03-02,A,5586,4,named,common,0,0,5,A D F J U,J,J,F,F
+5615,2015-03-02,A,5586,4,named,common,0,0,5,A D F J U,D,F,F,F
+5616,2015-03-02,A,5586,4,named,common,0,0,5,A D F J U,F,A,F,F
+5438,2015-03-02,A,5586,4,all,common,0,0,11,A D F J K N P R T U V,J,V,F,F
+5615,2015-03-02,A,5586,4,all,common,0,0,11,A D F J K N P R T U V,R,N,F,F
+5616,2015-03-02,A,5586,4,all,common,0,0,11,A D F J K N P R T U V,F,K,F,F
+5438,2015-03-02,A,5586,4,single,common,0,0,11,A D F J K N P R T U V,J,V,F,F
+5615,2015-03-02,A,5586,4,single,common,0,0,11,A D F J K N P R T U V,R,N,F,F
+5616,2015-03-02,A,5586,4,single,common,0,0,11,A D F J K N P R T U V,F,K,F,F
+4932,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+4933,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+4934,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+4935,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+4936,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,A,F,F
+4937,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+4938,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+4939,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+4940,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+4941,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+4942,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+4943,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+4944,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+4945,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+4946,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+4947,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+4948,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+4949,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+4950,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,J,F,F
+4977,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,D,F,F
+4978,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,V,F,F
+4980,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,V,F,F
+4981,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+4982,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,D,F,F
+4983,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,D,F,F
+4984,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+4986,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+4987,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,V,F,F
+4988,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,V,F,F
+5003,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,D,F,F
+5004,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,V,F,F
+5009,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5010,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5011,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5012,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5013,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5014,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5016,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5017,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5018,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5019,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5020,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5022,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5023,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5024,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5025,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5026,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5027,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5048,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,D,F,F
+5049,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,D,F,F
+5051,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,V,F,F
+5052,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,U,F,F
+5053,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+5054,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,A,V,F,F
+5055,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+5056,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+5058,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,U,F,F
+5073,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,J,F,F
+5074,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5075,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5077,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5078,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5079,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5103,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5104,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5105,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5106,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5107,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5108,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5109,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5110,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5142,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,D,F,F
+5143,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+5144,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+5145,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,F,F,F
+5146,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+5147,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+5148,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5149,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+5150,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+5152,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,A,V,F,F
+5153,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+5154,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,V,F,F
+5155,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,V,F,F
+5156,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+5157,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,D,F,F
+5172,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+5173,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,D,F,F
+5174,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+5175,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+5178,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5179,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5180,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5181,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5182,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5183,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5184,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5185,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5186,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5187,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5188,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5190,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5191,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5192,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5193,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5214,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5215,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5216,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5217,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5218,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5219,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5220,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5221,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5235,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5236,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5237,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5239,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5240,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5241,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5242,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5243,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5244,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5245,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5246,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5247,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5248,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5249,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5250,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5251,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5256,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5257,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5258,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5345,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5346,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5347,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5348,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5358,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5359,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5360,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5361,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5363,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,A,F,F
+5364,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,F,F,F
+5365,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+5366,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,F,F,F
+5367,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,A,F,F
+5368,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+5369,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,A,F,F
+5370,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5371,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,A,F,F
+5372,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,J,F,F
+5373,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,J,F,F
+5374,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5399,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,U,F,F
+5400,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,F,F,F
+5401,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,A,F,F
+5402,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,F,F,F
+5403,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,F,F,F
+5404,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5405,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5406,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5407,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5408,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5409,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5410,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5411,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5412,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5413,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5414,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5415,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5416,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5417,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5418,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5419,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5420,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5421,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5422,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5423,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5424,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,A,S,F,F
+5425,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5426,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5427,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5428,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5429,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5430,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5431,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5432,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5433,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5434,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5435,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5436,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5437,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5439,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5440,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5442,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5443,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5444,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5572,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5573,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5574,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5602,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5603,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5604,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5605,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5606,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5607,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5608,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5609,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5611,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5612,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5613,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5614,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5631,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,S,F,F
+5632,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5633,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5634,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5661,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5662,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5663,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5664,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5665,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5666,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+5667,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5668,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5669,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5670,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5671,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5672,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5673,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5674,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5675,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5676,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5677,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5678,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5679,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5680,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5681,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5682,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5683,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5685,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5687,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5688,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5742,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5743,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5744,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5745,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5746,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5747,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5759,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5760,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,J,F,F
+5761,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5762,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5769,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5770,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5797,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5798,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5799,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5800,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5801,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+5802,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5803,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5804,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,A,J,F,F
+5805,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5807,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5808,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5809,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+5836,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5837,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5838,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5839,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5840,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5841,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5842,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5843,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5844,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5845,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5876,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5877,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5878,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5879,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5880,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5881,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5882,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5883,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5884,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+5885,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6007,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,A,F,F
+6009,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,A,F,F
+6010,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+6011,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,F,F,F
+6012,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+6013,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+6014,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,A,F,F
+6044,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,D,F,F,F
+6045,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+6046,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+6047,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+6048,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+6049,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,J,F,F,F
+6083,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+6084,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,A,D,F,F
+6085,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,A,V,F,F
+6086,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,D,F,F
+6087,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+6088,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,V,F,F
+6089,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,V,D,F,F
+6090,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,U,D,F,F
+6097,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6098,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6099,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6103,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6105,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,J,F,F
+6106,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6107,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6116,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6117,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6118,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6123,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+6125,2015-03-02,A,5586,5,named,common,0,0,7,A D F J S U V,S,S,F,F
+4932,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+4933,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+4934,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+4935,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4936,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,N,A,F,F
+4937,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4938,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4939,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4940,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+4941,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+4942,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+4943,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+4944,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+4945,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+4946,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+4947,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+4948,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+4949,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+4950,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,J,F,F
+4977,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4978,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,A,U,F,F
+4980,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4981,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4982,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4983,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4984,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+4986,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,D,U,F,F
+4987,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+4988,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5003,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5004,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5009,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5010,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5011,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5012,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5013,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5014,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5016,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5017,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5018,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5019,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5020,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5022,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5023,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5024,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5025,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5026,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5027,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,J,F,F
+5048,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,A,U,F,F
+5049,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5051,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5052,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5053,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5054,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5055,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5056,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5058,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5073,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,N,J,F,F
+5074,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5075,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5077,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5078,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,K,F,F
+5079,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,P,F,F
+5103,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5104,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5105,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5106,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5107,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5108,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5109,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,P,F,F
+5110,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5142,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5143,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5144,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5145,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,N,F,F,F
+5146,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+5147,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+5148,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5149,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+5150,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+5152,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5153,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5154,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5155,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,N,U,F,F
+5156,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5157,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5172,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+5173,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5174,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5175,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5178,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5179,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5180,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5181,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5182,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5183,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5184,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5185,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5186,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,K,F,F
+5187,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5188,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5190,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5191,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5192,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5193,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5214,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5215,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5216,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5217,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5218,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5219,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5220,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5221,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5235,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5236,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5237,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5239,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5240,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5241,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5242,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5243,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5244,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5245,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5246,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5247,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5248,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5249,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5250,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5251,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5256,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5257,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5258,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5345,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5346,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5347,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5348,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5358,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5359,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5360,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5361,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5363,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,U,F,F,F
+5364,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5365,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5366,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,D,F,F,F
+5367,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,T,F,F,F
+5368,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+5369,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5370,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5371,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+5372,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+5373,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,N,J,F,F
+5374,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,J,F,F
+5399,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5400,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5401,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+5402,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5403,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5404,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5405,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5406,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5407,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5408,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5409,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5410,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5411,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5412,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5413,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5414,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5415,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5416,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5417,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5418,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5419,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5420,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5421,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5422,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5423,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5424,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5425,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5426,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5427,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5428,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5429,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5430,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5431,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5432,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5433,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5434,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5435,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5436,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5437,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5439,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5440,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5442,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5443,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5444,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5572,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5573,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5574,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5602,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5603,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5604,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5605,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5606,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5607,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5608,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5609,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5611,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5612,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5613,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5614,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5631,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,S,F,F
+5632,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5633,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5634,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5661,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5662,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5663,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5664,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5665,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5666,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5667,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5668,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5669,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5670,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5671,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5672,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5673,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5674,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5675,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5676,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5677,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5678,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5679,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5680,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5681,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5682,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5683,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5685,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5687,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5688,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,P,F,F
+5742,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5743,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5744,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5745,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5746,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5747,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5759,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5760,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5761,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5762,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5769,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5770,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5797,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5798,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5799,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5800,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5801,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5802,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5803,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5804,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,J,F,F
+5805,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5807,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5808,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5809,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5836,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5837,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5838,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,K,F,F
+5839,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5840,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5841,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,K,F,F
+5842,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,K,F,F
+5843,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5844,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5845,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5876,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5877,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,S,F,F
+5878,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5879,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5880,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5881,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5882,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5883,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5884,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5885,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6007,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,A,F,F
+6009,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+6010,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+6011,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,F,F,F
+6012,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,F,F,F
+6013,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+6014,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+6044,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+6045,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,V,F,F
+6046,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+6047,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+6048,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+6049,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+6083,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+6084,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,F,U,F,F
+6085,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+6086,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+6087,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+6088,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+6089,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+6090,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+6097,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,J,P,F,F
+6098,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6099,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6103,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+6105,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+6106,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+6107,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6116,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6117,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6118,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6123,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6125,2015-03-02,A,5586,5,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+4932,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+4933,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+4934,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4935,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4936,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,A,A,F,F
+4937,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4938,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4939,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4940,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+4941,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+4942,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+4943,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+4944,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+4945,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+4946,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+4947,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+4948,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+4949,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+4950,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+4977,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4978,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,D,U,F,F
+4980,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4981,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,D,U,F,F
+4982,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4983,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+4984,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+4986,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,D,U,F,F
+4987,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+4988,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,D,U,F,F
+5003,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5004,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5009,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5010,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5011,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5012,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5013,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5014,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5016,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5017,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5018,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5019,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5020,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5022,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5023,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5024,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5025,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5026,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5027,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5048,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+5049,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5051,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,D,U,F,F
+5052,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5053,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5054,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5055,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5056,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5058,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5073,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,A,J,F,F
+5074,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5075,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5077,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5078,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5079,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5103,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5104,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5105,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5106,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5107,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5108,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5109,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5110,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5142,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5143,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5144,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5145,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,A,F,F,F
+5146,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+5147,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+5148,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5149,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5150,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,A,F,F,F
+5152,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5153,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5154,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5155,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+5156,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5157,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5172,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,D,U,F,F
+5173,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+5174,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+5175,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+5178,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5179,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5180,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5181,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5182,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5183,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5184,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5185,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5186,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5187,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5188,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5190,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5191,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5192,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5193,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5214,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5215,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5216,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5217,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5218,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5219,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5220,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5221,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5235,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5236,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5237,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5239,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5240,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5241,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5242,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5243,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5244,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5245,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5246,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5247,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5248,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5249,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5250,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5251,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5256,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5257,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5258,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5345,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5346,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5347,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5348,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5358,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5359,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5360,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5361,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5363,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,F,F,F
+5364,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5365,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5366,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5367,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5368,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5369,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+5370,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5371,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+5372,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,A,F,F
+5373,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,A,A,F,F
+5374,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5399,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,F,F
+5400,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5401,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+5402,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5403,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5404,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5405,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5406,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5407,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5408,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5409,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5410,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5411,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5412,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5413,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5414,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5415,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5416,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5417,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5418,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5419,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5420,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5421,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5422,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5423,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5424,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5425,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5426,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5427,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5428,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5429,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5430,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5431,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5432,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5433,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5434,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5435,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5436,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5437,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5439,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5440,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5442,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5443,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5444,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5572,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5573,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5574,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5602,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5603,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5604,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5605,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5606,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5607,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5608,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5609,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5611,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5612,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5613,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5614,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5631,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,S,F,F
+5632,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5633,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5634,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5661,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5662,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5663,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5664,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,F,F,F
+5665,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5666,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+5667,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5668,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5669,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5670,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5671,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5672,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5673,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5674,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5675,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5676,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5677,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5678,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5679,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5680,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5681,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5682,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5683,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5685,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5687,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5688,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5742,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5743,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5744,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5745,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5746,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,F,F,F
+5747,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5759,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5760,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5761,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5762,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5769,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5770,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5797,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5798,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5799,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5800,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5801,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,A,F,F
+5802,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,J,F,F
+5803,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,A,F,F
+5804,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,J,F,F
+5805,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5807,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5808,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5809,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,F,F
+5836,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5837,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5838,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5839,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5840,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5841,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5842,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5843,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5844,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5845,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5876,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5877,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5878,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5879,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+5880,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5881,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5882,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5883,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5884,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+5885,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6007,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,A,F,F
+6009,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+6010,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+6011,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,F,F,F
+6012,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,F,F,F
+6013,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,F,F,F
+6014,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+6044,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+6045,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,V,F,F,F
+6046,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+6047,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+6048,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,F,F
+6049,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,F,F
+6083,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+6084,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+6085,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,F,F
+6086,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+6087,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+6088,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+6089,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+6090,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,F,F
+6097,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6098,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6099,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6103,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+6105,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+6106,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,S,F,F
+6107,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6116,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6117,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6118,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6123,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+6125,2015-03-02,A,5586,5,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+4951,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+4979,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,D,F,F
+4985,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,U,F,F
+4989,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,U,F,F
+5002,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,U,F,F
+5005,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,A,F,F
+5008,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5015,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5047,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,J,U,F,F
+5050,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,D,F,F
+5057,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,U,F,F
+5070,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5071,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5111,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5151,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,U,F,F
+5189,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5252,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5253,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5254,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5255,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5362,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5610,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5684,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5686,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+5806,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+6008,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,J,J,F,F
+6082,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,A,F,F
+6101,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+6102,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,U,J,F,F
+6104,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+6124,2015-03-02,A,5586,6,named,common,0,0,5,A D F J U,A,J,F,F
+4951,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+4979,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,R,P,D
+4985,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,N,P,D
+4989,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,D,P,D
+5002,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,V,P,D
+5005,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,U,P,D
+5008,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5015,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5047,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,N,D,P,D
+5050,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,T,P,D
+5057,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,N,P,D
+5070,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5071,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5111,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5151,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,D,P,D
+5189,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5252,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5253,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5254,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5255,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5362,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,N,K,P,D
+5610,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5684,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5686,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+5806,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+6008,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,P,J,P,D
+6082,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,U,P,D
+6101,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+6102,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,U,P,P,D
+6104,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+6124,2015-03-02,A,5586,6,all,common,0,0,11,A D F J K N P R T U V,V,K,P,D
+4951,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+4979,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,N,T,P,
+4985,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,N,N,P,
+4989,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,D,P,
+5002,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,N,V,P,
+5005,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,U,P,
+5008,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5015,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5047,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,D,P,
+5050,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,N,T,P,
+5057,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,U,N,P,
+5070,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5071,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5111,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,N,K,P,
+5151,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,D,P,
+5189,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5252,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5253,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5254,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5255,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5362,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,N,K,P,
+5610,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5684,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5686,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5806,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+6008,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,P,J,P,
+6082,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,N,U,P,
+6101,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+6102,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,U,P,P,
+6104,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+6124,2015-03-02,A,5586,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+5080,2015-03-02,A,5586,7,named,common,0,0,5,A D F S U,S,D,F,F
+5113,2015-03-02,A,5586,7,named,common,0,0,5,A D F S U,F,D,F,F
+5230,2015-03-02,A,5586,7,named,common,0,0,5,A D F S U,S,D,F,F
+5441,2015-03-02,A,5586,7,named,common,0,0,5,A D F S U,F,D,F,F
+5080,2015-03-02,A,5586,7,all,common,0,0,12,A D F J K N P R S T U V,V,K,F,F
+5113,2015-03-02,A,5586,7,all,common,0,0,12,A D F J K N P R S T U V,V,P,F,F
+5230,2015-03-02,A,5586,7,all,common,0,0,12,A D F J K N P R S T U V,V,P,F,F
+5441,2015-03-02,A,5586,7,all,common,0,0,12,A D F J K N P R S T U V,F,K,F,F
+5080,2015-03-02,A,5586,7,single,common,0,0,12,A D F J K N P R S T U V,F,K,F,F
+5113,2015-03-02,A,5586,7,single,common,0,0,12,A D F J K N P R S T U V,F,P,F,F
+5230,2015-03-02,A,5586,7,single,common,0,0,12,A D F J K N P R S T U V,F,P,F,F
+5441,2015-03-02,A,5586,7,single,common,0,0,12,A D F J K N P R S T U V,F,K,F,F
+4976,2015-03-02,A,5586,8,named,common,0,0,6,A F J S U V,U,A,F,F
+5021,2015-03-02,A,5586,8,named,common,0,0,6,A F J S U V,S,F,F,F
+5112,2015-03-02,A,5586,8,named,common,0,0,6,A F J S U V,S,F,F,F
+5231,2015-03-02,A,5586,8,named,common,0,0,6,A F J S U V,F,F,F,F
+6126,2015-03-02,A,5586,8,named,common,0,0,6,A F J S U V,S,F,F,F
+4976,2015-03-02,A,5586,8,all,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+5021,2015-03-02,A,5586,8,all,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5112,2015-03-02,A,5586,8,all,common,0,0,12,A D F J K N P R S T U V,F,P,F,F
+5231,2015-03-02,A,5586,8,all,common,0,0,12,A D F J K N P R S T U V,F,P,F,F
+6126,2015-03-02,A,5586,8,all,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+4976,2015-03-02,A,5586,8,single,common,0,0,12,A D F J K N P R S T U V,T,U,F,F
+5021,2015-03-02,A,5586,8,single,common,0,0,12,A D F J K N P R S T U V,S,K,F,F
+5112,2015-03-02,A,5586,8,single,common,0,0,12,A D F J K N P R S T U V,F,P,F,F
+5231,2015-03-02,A,5586,8,single,common,0,0,12,A D F J K N P R S T U V,F,P,F,F
+6126,2015-03-02,A,5586,8,single,common,0,0,12,A D F J K N P R S T U V,S,P,F,F
+4975,2015-03-02,A,5586,9,named,common,0,0,5,A F J U V,U,U,F,F
+5114,2015-03-02,A,5586,9,named,common,0,0,5,A F J U V,U,J,F,F
+5177,2015-03-02,A,5586,9,named,common,0,0,5,A F J U V,A,A,F,F
+5238,2015-03-02,A,5586,9,named,common,0,0,5,A F J U V,U,J,F,F
+6127,2015-03-02,A,5586,9,named,common,0,0,5,A F J U V,U,J,F,F
+6128,2015-03-02,A,5586,9,named,common,0,0,5,A F J U V,U,J,F,F
+4975,2015-03-02,A,5586,9,all,common,0,0,11,A D F J K N P R T U V,N,U,T,F
+5114,2015-03-02,A,5586,9,all,common,0,0,11,A D F J K N P R T U V,A,K,T,F
+5177,2015-03-02,A,5586,9,all,common,0,0,11,A D F J K N P R T U V,V,N,T,F
+5238,2015-03-02,A,5586,9,all,common,0,0,11,A D F J K N P R T U V,A,P,T,F
+6127,2015-03-02,A,5586,9,all,common,0,0,11,A D F J K N P R T U V,A,K,T,F
+6128,2015-03-02,A,5586,9,all,common,0,0,11,A D F J K N P R T U V,A,K,T,F
+4975,2015-03-02,A,5586,9,single,common,0,0,11,A D F J K N P R T U V,N,U,T,F
+5114,2015-03-02,A,5586,9,single,common,0,0,11,A D F J K N P R T U V,A,K,T,F
+5177,2015-03-02,A,5586,9,single,common,0,0,11,A D F J K N P R T U V,T,N,T,F
+5238,2015-03-02,A,5586,9,single,common,0,0,11,A D F J K N P R T U V,A,P,T,F
+6127,2015-03-02,A,5586,9,single,common,0,0,11,A D F J K N P R T U V,A,K,T,F
+6128,2015-03-02,A,5586,9,single,common,0,0,11,A D F J K N P R T U V,A,K,T,F
+5072,2015-03-02,A,5586,10,named,common,0,0,3,A F U,F,F,F,F
+5176,2015-03-02,A,5586,10,named,common,0,0,3,A F U,F,A,F,F
+6100,2015-03-02,A,5586,10,named,common,0,0,3,A F U,F,F,F,F
+5072,2015-03-02,A,5586,10,all,common,0,0,10,A D F K N P R T U V,V,K,T,T
+5176,2015-03-02,A,5586,10,all,common,0,0,10,A D F K N P R T U V,A,N,T,T
+6100,2015-03-02,A,5586,10,all,common,0,0,10,A D F K N P R T U V,V,K,T,T
+5072,2015-03-02,A,5586,10,single,common,0,0,10,A D F K N P R T U V,V,K,T,T
+5176,2015-03-02,A,5586,10,single,common,0,0,10,A D F K N P R T U V,A,N,T,T
+6100,2015-03-02,A,5586,10,single,common,0,0,10,A D F K N P R T U V,V,K,T,T
+6324,2015-03-19,N,5133,3,named,absent,1,1,0,,,,,
+6326,2015-03-19,N,5133,3,named,absent,1,1,0,,,,,
+6327,2015-03-19,N,5133,3,named,absent,1,1,0,,,,,
+6328,2015-03-19,N,5133,3,named,absent,1,1,0,,,,,
+6324,2015-03-19,N,5133,3,all,new_missing,1,0,5,A N R T V,N,V,A,
+6326,2015-03-19,N,5133,3,all,new_missing,1,0,5,A N R T V,N,A,A,
+6327,2015-03-19,N,5133,3,all,new_missing,1,0,5,A N R T V,N,N,A,
+6328,2015-03-19,N,5133,3,all,new_missing,1,0,5,A N R T V,N,A,A,
+6324,2015-03-19,N,5133,3,single,new_missing,1,0,5,A N R T V,N,V,A,
+6326,2015-03-19,N,5133,3,single,new_missing,1,0,5,A N R T V,N,A,A,
+6327,2015-03-19,N,5133,3,single,new_missing,1,0,5,A N R T V,N,N,A,
+6328,2015-03-19,N,5133,3,single,new_missing,1,0,5,A N R T V,N,A,A,
+6320,2015-03-19,N,5133,4,named,absent,1,1,5,A D F J U,J,A,F,F
+6320,2015-03-19,N,5133,4,all,new_missing,1,0,11,A D F J K N P R T U V,J,K,A,F
+6320,2015-03-19,N,5133,4,single,new_missing,1,0,11,A D F J K N P R T U V,J,K,A,F
+6319,2015-03-19,N,5133,5,named,absent,1,1,7,A D F J S U V,F,F,F,F
+6321,2015-03-19,N,5133,5,named,absent,1,1,7,A D F J S U V,U,S,F,F
+6332,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,J,F,F,F
+6333,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,V,F,F,F
+6357,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+6358,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+6359,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+6360,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,U,F,F,F
+6361,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,A,A,F,F
+6369,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,V,D,F,F
+6370,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+6371,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+6372,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,U,F,F,F
+6374,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,F,F,F,F
+6375,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,J,F,F,F
+6377,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,V,D,F,F
+6378,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,V,V,F,F
+6379,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+6380,2015-03-19,F,6070,5,named,common,0,0,7,A D F J S U V,U,V,F,F
+6319,2015-03-19,N,5133,5,all,new_missing,1,0,12,A D F J K N P R S T U V,R,F,A,F
+6321,2015-03-19,N,5133,5,all,new_missing,1,0,12,A D F J K N P R S T U V,U,S,A,F
+6332,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,J,F,A,F
+6333,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,A,F
+6357,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,A,F
+6358,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,F,F,A,F
+6359,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,S,F,A,F
+6360,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,R,V,A,F
+6361,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,F,A,A,F
+6369,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,A,F
+6370,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,A,F
+6371,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,P,U,A,F
+6372,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,R,F,A,F
+6374,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,F,V,A,F
+6375,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,J,V,A,F
+6377,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,D,U,A,F
+6378,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,R,U,A,F
+6379,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,P,U,A,F
+6380,2015-03-19,F,6070,5,all,common,0,0,12,A D F J K N P R S T U V,U,U,A,F
+6319,2015-03-19,N,5133,5,single,new_missing,1,0,12,A D F J K N P R S T U V,D,F,A,F
+6321,2015-03-19,N,5133,5,single,new_missing,1,0,12,A D F J K N P R S T U V,U,S,A,F
+6332,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,J,F,A,F
+6333,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,A,F
+6357,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,A,F
+6358,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,F,F,A,F
+6359,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,S,F,A,F
+6360,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,U,F,A,F
+6361,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,R,F,A,F
+6369,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,A,F
+6370,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,A,F
+6371,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,P,U,A,F
+6372,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,T,F,A,F
+6374,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,V,N,A,F
+6375,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,J,N,A,F
+6377,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,V,U,A,F
+6378,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,R,U,A,F
+6379,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,P,U,A,F
+6380,2015-03-19,F,6070,5,single,common,0,0,12,A D F J K N P R S T U V,U,U,A,F
+6368,2015-03-19,F,6070,6,named,common,0,0,5,A D F J U,A,F,F,F
+6373,2015-03-19,F,6070,6,named,common,0,0,5,A D F J U,A,J,F,F
+6384,2015-03-19,F,6070,6,named,common,0,0,5,A D F J U,D,F,F,F
+6368,2015-03-19,F,6070,6,all,common,0,0,11,A D F J K N P R T U V,V,F,A,D
+6373,2015-03-19,F,6070,6,all,common,0,0,11,A D F J K N P R T U V,V,K,A,D
+6384,2015-03-19,F,6070,6,all,common,0,0,11,A D F J K N P R T U V,J,F,A,D
+6368,2015-03-19,F,6070,6,single,common,0,0,11,A D F J K N P R T U V,N,R,P,
+6373,2015-03-19,F,6070,6,single,common,0,0,11,A D F J K N P R T U V,V,K,P,
+6384,2015-03-19,F,6070,6,single,common,0,0,11,A D F J K N P R T U V,T,F,P,
+6330,2015-03-19,N,5133,9,named,absent,1,1,5,A F J U V,A,F,F,F
+6385,2015-03-19,F,6070,9,named,common,0,0,5,A F J U V,F,V,F,F
+6330,2015-03-19,N,5133,9,all,new_missing,1,0,11,A D F J K N P R T U V,N,A,T,F
+6385,2015-03-19,F,6070,9,all,common,0,0,11,A D F J K N P R T U V,F,D,T,F
+6330,2015-03-19,N,5133,9,single,new_missing,1,0,11,A D F J K N P R T U V,N,F,T,F
+6385,2015-03-19,F,6070,9,single,common,0,0,11,A D F J K N P R T U V,F,T,T,F
+7510,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,U,D,F,F
+7512,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7513,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7523,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7526,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7527,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7531,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7532,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7541,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,U,D,F,F
+7542,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7543,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7546,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7547,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7548,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7549,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7557,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7558,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7559,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7560,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7562,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7563,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7564,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7565,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7566,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7567,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7568,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7580,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,S,J,F,F
+7581,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,S,J,F,F
+7582,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,U,F,F
+7583,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,U,F,F
+7584,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,S,S,F,F
+7598,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,U,D,F,F
+7599,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7600,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7601,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,U,D,F,F
+7602,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7603,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7604,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7605,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7606,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7607,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7608,2015-04-01,S,5726,5,named,common,0,0,8,A D F J N S U V,D,D,F,F
+7510,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,T,T,A,F
+7512,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7513,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7523,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7526,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7527,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,T,T,A,F
+7531,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7532,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7541,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,T,T,A,F
+7542,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7543,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,T,T,A,F
+7546,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7547,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7548,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7549,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7557,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7558,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7559,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7560,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7562,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7563,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7564,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7565,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7566,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7567,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7568,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7580,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,A,F
+7581,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,S,J,A,F
+7582,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,V,A,F
+7583,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,K,U,A,F
+7584,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,S,K,A,F
+7598,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,R,T,A,F
+7599,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7600,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7601,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,T,T,A,F
+7602,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,T,T,A,F
+7603,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7604,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7605,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7606,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7607,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7608,2015-04-01,S,5726,5,all,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7510,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7512,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7513,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7523,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7526,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7527,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7531,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7532,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7541,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7542,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7543,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7546,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7547,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7548,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7549,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7557,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7558,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7559,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7560,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7562,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7563,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7564,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7565,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7566,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7567,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7568,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7580,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,A,F
+7581,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,S,J,A,F
+7582,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,N,A,F
+7583,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,K,U,A,F
+7584,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,S,K,A,F
+7598,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,U,T,A,F
+7599,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7600,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,V,T,A,F
+7601,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7602,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7603,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7604,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7605,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7606,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7607,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,D,T,A,F
+7608,2015-04-01,S,5726,5,single,common,0,0,12,A D F J K N P R S T U V,P,T,A,F
+7539,2015-04-01,S,5726,7,named,common,0,0,5,A D F S U,S,S,F,F
+7540,2015-04-01,S,5726,7,named,common,0,0,5,A D F S U,S,S,F,F
+7539,2015-04-01,S,5726,7,all,common,0,0,12,A D F J K N P R S T U V,S,N,F,F
+7540,2015-04-01,S,5726,7,all,common,0,0,12,A D F J K N P R S T U V,S,N,F,F
+7539,2015-04-01,S,5726,7,single,common,0,0,12,A D F J K N P R S T U V,S,T,F,F
+7540,2015-04-01,S,5726,7,single,common,0,0,12,A D F J K N P R S T U V,S,T,F,F
+8241,2016-04-24,A,5712,3,named,absent,1,1,0,,,,,
+8242,2016-04-24,A,5712,3,named,absent,1,1,0,,,,,
+8243,2016-04-24,A,5712,3,named,absent,1,1,0,,,,,
+8244,2016-04-24,A,5712,3,named,absent,1,1,0,,,,,
+8245,2016-04-24,A,5712,3,named,absent,1,1,0,,,,,
+8246,2016-04-24,A,5712,3,named,absent,1,1,0,,,,,
+8247,2016-04-24,A,5712,3,named,absent,1,1,0,,,,,
+8241,2016-04-24,A,5712,3,all,new_missing,1,0,5,A N R T V,A,V,A,
+8242,2016-04-24,A,5712,3,all,new_missing,1,0,5,A N R T V,A,V,A,
+8243,2016-04-24,A,5712,3,all,new_missing,1,0,5,A N R T V,A,V,A,
+8244,2016-04-24,A,5712,3,all,new_missing,1,0,5,A N R T V,A,V,A,
+8245,2016-04-24,A,5712,3,all,new_missing,1,0,5,A N R T V,A,V,A,
+8246,2016-04-24,A,5712,3,all,new_missing,1,0,5,A N R T V,A,A,A,
+8247,2016-04-24,A,5712,3,all,new_missing,1,0,5,A N R T V,A,A,A,
+8241,2016-04-24,A,5712,3,single,new_missing,1,0,5,A N R T V,A,V,A,
+8242,2016-04-24,A,5712,3,single,new_missing,1,0,5,A N R T V,A,V,A,
+8243,2016-04-24,A,5712,3,single,new_missing,1,0,5,A N R T V,A,V,A,
+8244,2016-04-24,A,5712,3,single,new_missing,1,0,5,A N R T V,A,V,A,
+8245,2016-04-24,A,5712,3,single,new_missing,1,0,5,A N R T V,A,V,A,
+8246,2016-04-24,A,5712,3,single,new_missing,1,0,5,A N R T V,A,A,A,
+8247,2016-04-24,A,5712,3,single,new_missing,1,0,5,A N R T V,A,A,A,

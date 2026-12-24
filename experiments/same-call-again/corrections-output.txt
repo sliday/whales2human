@@ -1,0 +1,37 @@
+as planned
+    +0.9 points, 95% by dates -6.6 to +8.4 (Student t, 14 dates), with 1.96 -5.9 to +7.7; same type 459/568 unanswered, 492/615 answered
+    p 0.39; chance median -0.8, half width 3.9; neighbours +0.3 and -1.6; beyond them +1.5, p 0.46; without 2 March -1.2; leaving out one date -1.2 to +2.8; the planned rule says: no
+
+1. Was the tag on the whale?
+    sw106a: 24 of 44 pairs outside 9925 to 30598 s; unanswered 15; same type 14
+without these 24 pairs
+    +1.1 points, 95% by dates -6.2 to +8.5 (Student t, 14 dates), with 1.96 -5.5 to +7.8; same type 451/553 unanswered, 486/606 answered
+    p 0.33; chance median -0.8, half width 3.9; neighbours +0.7 and -1.5; beyond them +1.6, p 0.45; without 2 March -1.0; leaving out one date -1.0 to +2.8; the planned rule says: no
+
+2. What counts as an answer?
+    answered pairs in which every such call began before her first coda had ended: 184 of 615
+    unanswered pairs in which another whale's coda still sounds somewhere between her two starts: 213 of 568
+answer = starts after the end of her first coda
+    +0.1 points, 95% by dates -5.4 to +5.6 (Student t, 14 dates), with 1.96 -4.9 to +5.1; same type 604/752 unanswered, 347/431 answered
+    p 0.68; chance median -0.7, half width 3.9; neighbours -1.3 and -2.5; beyond them +2.0, p 0.38; without 2 March -0.1; leaving out one date -1.1 to +1.7; the planned rule says: no
+the same, without the pairs of a loose tag
+    +0.0 points, 95% by dates -5.7 to +5.7 (Student t, 14 dates), with 1.96 -5.2 to +5.2; same type 595/736 unanswered, 342/423 answered
+
+3. Where the 'no' does not hold
+only pairs without overlap
+    +4.6 points, 95% by dates -6.5 to +15.6 (Student t, 14 dates), with 1.96 -5.4 to +14.5; same type 243/300 unanswered, 88/104 answered
+    p 0.10; chance median -1.7, half width 7.5; neighbours +3.2 and -6.1; beyond them +6.0, p 0.16; without 2 March +1.9; leaving out one date +1.1 to +6.8; the planned rule says: undecided
+first coda not 1+1+3
+    +5.5 points, 95% by dates -4.0 to +15.0 (Student t, 14 dates), with 1.96 -3.1 to +14.2; same type 178/266 unanswered, 121/208 answered
+    p 0.13; chance median -0.5, half width 7.7; neighbours -5.5 and +1.8; beyond them +7.4, p 0.23; without 2 March +3.9; leaving out one date +3.8 to +8.3; the planned rule says: undecided
+
+4. Could the test see 10 points there? (others moved in time, 2,000 trials a row)
+    all pairs, true +0: same again 0.005  another form 0.022  not told from shared phases 0.033  no 0.940  undecided 0.000
+    all pairs, true +10: same again 0.879  another form 0.000  not told from shared phases 0.106  no 0.015  undecided 0.001
+    all pairs, true -10: same again 0.000  another form 0.904  not told from shared phases 0.085  no 0.008  undecided 0.003
+    only pairs without overlap, true +0: same again 0.011  another form 0.017  not told from shared phases 0.024  no 0.380  undecided 0.569
+    only pairs without overlap, true +10: same again 0.309  another form 0.000  not told from shared phases 0.210  no 0.032  undecided 0.449
+    only pairs without overlap, true -10: same again 0.000  another form 0.325  not told from shared phases 0.233  no 0.018  undecided 0.424
+    first coda not 1+1+3, true +0: same again 0.018  another form 0.008  not told from shared phases 0.029  no 0.397  undecided 0.548
+    first coda not 1+1+3, true +10: same again 0.567  another form 0.000  not told from shared phases 0.235  no 0.002  undecided 0.196
+    first coda not 1+1+3, true -10: same again 0.000  another form 0.568  not told from shared phases 0.236  no 0.002  undecided 0.194

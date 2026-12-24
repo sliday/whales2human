@@ -1,0 +1,9 @@
+THE VOTE, rest: 8 whales, along the field +0.28 (-1 across, +1 along), one-sided p 0.1362
+   mn09_127a 17 degrees (strength 0.21), mn09_148a 21 degrees (strength 0.25), mn09_152a 120 degrees (strength 0.09), mn10_132a 162 degrees (strength 0.16), mn10_133a 100 degrees (strength 0.14), mn10_139a 64 degrees (strength 0.31), mn10_144a 3 degrees (strength 0.23), mn10_151a 13 degrees (strength 0.14)
+travel: 8 whales, along the field +0.46 (-1 across, +1 along), one-sided p 0.0315
+   mn09_127a 8 degrees (strength 0.24), mn09_148a 12 degrees (strength 0.44), mn09_152a 3 degrees (strength 0.15), mn10_132a 118 degrees (strength 0.08), mn10_133a 21 degrees (strength 0.15), mn10_139a 69 degrees (strength 0.18), mn10_144a 26 degrees (strength 0.21), mn10_151a 20 degrees (strength 0.32)
+exploring: 8 whales, along the field +0.49 (-1 across, +1 along), one-sided p 0.0274
+   mn09_127a 162 degrees (strength 0.26), mn09_148a 8 degrees (strength 0.54), mn09_152a 80 degrees (strength 0.44), mn10_132a 154 degrees (strength 0.06), mn10_133a 136 degrees (strength 0.12), mn10_139a 148 degrees (strength 0.13), mn10_144a 0 degrees (strength 0.52), mn10_151a 7 degrees (strength 0.11)
+feeding: 8 whales, along the field +0.22 (-1 across, +1 along), one-sided p 0.1922
+   mn09_127a 171 degrees (strength 0.07), mn09_148a 175 degrees (strength 0.17), mn09_152a 88 degrees (strength 0.07), mn10_132a 66 degrees (strength 0.02), mn10_133a 158 degrees (strength 0.08), mn10_139a 56 degrees (strength 0.05), mn10_144a 36 degrees (strength 0.02), mn10_151a 163 degrees (strength 0.12)
+rest against travel of the same whale: +0.38 (+1 the same axis)

@@ -1,0 +1,50 @@
+1. Middle interval of each whale, all its files
+A [('6088', 2.755), ('5586', 2.98), ('5714', 2.992), ('5712', 3.035)] | spread (SD) 0.126 | pairs at least 0.1 ms apart 3 of 6 | whales at least 0.1 ms from every other 1 of 4
+F&U [('6058', 3.105), ('5151', 3.22), ('5722', 3.257), ('5560', 3.307), ('5562', 3.385)] | spread (SD) 0.104 | pairs at least 0.1 ms apart 6 of 10 | whales at least 0.1 ms from every other 1 of 5
+J [('5981', 3.137), ('5979', 3.195), ('5987', 3.255)] | spread (SD) 0.059 | pairs at least 0.1 ms apart 1 of 3 | whales at least 0.1 ms from every other 0 of 3
+R [('5732', 2.757), ('5759', 2.9), ('5731', 2.995)] | spread (SD) 0.120 | pairs at least 0.1 ms apart 2 of 3 | whales at least 0.1 ms from every other 1 of 3
+spread inside a family, all families together: 0.105 ms (the plan assumed 0.27)
+2. What the planned test does if whales are as alike as here
+tight, spread 0.27 as planned              named right 0.73 | at most 0.48 in 0.027 | MARK 0.880
+tight, spread 0.11                         named right 0.59 | at most 0.48 in 0.187 | MARK 0.630
+tight, no bad readings, spread 0.11        named right 0.67 | at most 0.48 in 0.080 | MARK 0.793
+loose 0.10, spread 0.27                    named right 0.57 | at most 0.48 in 0.227 | MARK 0.543
+3. Leave one whale out as a test case
+5151 share 0.478 of 23 whale-days
+5560 share 0.45 of 20 whale-days
+5562 share 0.478 of 23 whale-days
+5586 share 0.5 of 20 whale-days
+5712 share 0.476 of 21 whale-days
+5714 share 0.478 of 23 whale-days
+5722 share 0.5 of 20 whale-days
+5731 share 0.478 of 23 whale-days
+5732 share 0.429 of 21 whale-days
+5759 share 0.429 of 21 whale-days
+5979 share 0.5 of 20 whale-days
+5981 share 0.524 of 21 whale-days
+5987 share 0.5 of 20 whale-days
+6058 share 0.478 of 23 whale-days
+6088 share 0.478 of 23 whale-days
+4. Other ways to read a file or to choose files
+as planned                                           scored 32 right 0.48 shuffled 0.30 p 0.071 error 0.055 {'refused': 28, 'wrong': 3, 'right': 1}
+only files between 2.6 and 3.7 ms                    scored 31 right 0.43 shuffled 0.29 p 0.130 error 0.072 {'refused': 27, 'wrong': 3, 'right': 1}
+median instead of mode                               scored 32 right 0.63 shuffled 0.32 p 0.007 error 0.055 {'refused': 29, 'right': 1, 'wrong': 2}
+tail before the file starts                          scored 29 right 0.51 shuffled 0.34 p 0.133 error 0.055 {'refused': 26, 'wrong': 1, 'right': 2}
+tail after the file starts                           scored  0, too few
+no other tail photographed within 15 min             scored 10 right 0.11 shuffled 0.36 p 0.848 error 0.096 {'refused': 9, 'wrong': 1}
+5. How spread the halves of one file are against two days of one whale
+two halves of one file               n  39 middle 0.040 within .05 0.54 within .10 0.67
+two days, same whale                 n  38 middle 0.092 within .05 0.37 within .10 0.55
+two days, two whales of a family     n 104 middle 0.115 within .05 0.27 within .10 0.44
+6. The published rule, only against whales with a tail photographed on the same day
+{'refused': 26, 'wrong': 3}
+7. Right by family and year (dives)
+{('A', 2016): '4 of 7', ('F&U', 2015): '4.5 of 8', ('F&U', 2016): '1 of 2', ('J', 2015): '0 of 7', ('J', 2016): '2 of 3', ('R', 2015): '5 of 5'}
+8. Jocasta (5987): every named file, gate or not. Her codas on two tags: 3.46 ms (2014), 3.49 ms (2016)
+2015-03-21 D15_20150321_161709 mode 3.255 clicks 32 share near the mode 0.44
+2015-04-10 D15_20150410_145653 mode 3.250 clicks 30 share near the mode 0.77
+2016-05-12 67379224_160512133552 mode 3.280 clicks 109 share near the mode 0.32
+2016-05-13 67379224_160513142156 mode 3.540 clicks 22 share near the mode 0.45
+2016-05-14 67379224_160514131214 mode 3.010 clicks 26 share near the mode 0.19
+2016-05-15 67379224_160515134239 mode 3.315 clicks 96 share near the mode 0.33
+2016-05-15 67379224_160515154824 mode 3.510 clicks 98 share near the mode 0.28

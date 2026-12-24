@@ -1,0 +1,12 @@
+inside western groups
+  type 43                                            29 groups in 13 years: slope  0.31 (0.29 to 0.34), pause at 58 ms: 183 ms (173 to 190), 201 ms or more in 0.0% of draws
+  type 41                                            21 groups in 13 years: slope  0.45 (0.27 to 0.55), pause at 58 ms: 192 ms (155 to 285), 201 ms or more in 43.9% of draws
+  type 46                                            16 groups in  9 years: slope  0.80 (0.61 to 1.15), pause at 58 ms:  76 ms (50 to 101), 201 ms or more in 0.0% of draws
+  the three together                                 46 groups in 15 years: slope  0.68 (0.54 to 0.80), pause at 58 ms: 104 ms (83 to 132), 201 ms or more in 0.0% of draws
+  last gap at least 1.3 times the others             53 groups in 15 years: slope  0.48 (0.36 to 0.62), pause at 58 ms: 149 ms (116 to 187), 201 ms or more in 0.1% of draws
+between western groups
+  the three together                                 46 groups in 15 years: slope  0.87 (0.78 to 1.03), pause at 58 ms:  74 ms (54 to 87), 201 ms or more in 0.0% of draws
+inside eastern groups
+  opening over 200 ms, last gap longest              18 groups in 10 families: slope  0.76 (0.53 to 1.08), pause at 58 ms:  63 ms (34 to 99), 201 ms or more in 0.0% of draws
+  the same, last gap at least 1.3 times the others    8 groups in  7 families: slope  0.75 (0.61 to 1.24), pause at 58 ms:  78 ms (30 to 98), 201 ms or more in 0.0% of draws
+  opening under 100 ms, last gap longest             34 groups in 15 families: slope -0.09 (-0.31 to 0.18), pause at 58 ms: 181 ms (173 to 190), 201 ms or more in 0.0% of draws

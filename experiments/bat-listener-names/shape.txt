@@ -1,0 +1,22 @@
+3256 calls, 1271 pairs under two minutes, before same partners are dropped; 999 deals
+1. The four numbers of the whole call
+all four, all pairs                                  0.599 | free: chance 0.501, p 0.001, without 231 p 0.001 | neighbours different: chance 0.509, p 0.001, without 215 p 0.001
+     by caller 207:0.628 208:0.508 210:0.562 211:0.549 215:0.660 216:0.561 220:0.621 230:0.616 231:0.686
+all four, under 2 minutes                            0.600 | free: chance 0.500, p 0.001, without 220 p 0.001 | neighbours different: chance 0.513, p 0.001, without 220 p 0.005
+     by caller 207:0.598 208:0.511 210:0.558 211:0.563 215:0.586 216:0.610 220:0.691 230:0.653 231:0.633
+all four, 2 minutes or more                          0.597 | free: chance 0.501, p 0.001, without 231 p 0.001 | neighbours different: chance 0.510, p 0.001, without 215 p 0.001
+all four, under 1 minute                             0.609 | free: chance 0.499, p 0.001, without 220 p 0.001 | neighbours different: chance 0.510, p 0.001, without 220 p 0.002
+voice in all alone, under 2 minutes                  0.596 | free: chance 0.499, p 0.001, without 216 p 0.001 | neighbours different: chance 0.517, p 0.001, without 216 p 0.010
+number of pieces alone, under 2 minutes              0.592 | free: chance 0.500, p 0.001, without 210 p 0.001 | neighbours different: chance 0.512, p 0.001, without 210 p 0.001
+first piece alone, under 2 minutes                   0.545 | free: chance 0.500, p 0.041, without 220 p 0.135 | neighbours different: chance 0.503, p 0.064, without 220 p 0.190
+time before it alone, under 2 minutes                0.516 | free: chance 0.499, p 0.235, without 230 p 0.453 | neighbours different: chance 0.501, p 0.261, without 210 p 0.452
+2. Is it the place in the run or in the block?
+all four, place taken out, under 2 minutes           0.593 | free: chance 0.500, p 0.001, without 220 p 0.001 | neighbours different: chance 0.512, p 0.001, without 220 p 0.008
+3. The 80 sound measures of the first 200 ms, with and without the four numbers
+80 measures, all pairs (test 1)                      0.568 | free: chance 0.501, p 0.001, without 230 p 0.005 | neighbours different: chance 0.496, p 0.001, without 230 p 0.003
+80 measures, under 2 minutes                         0.519 | free: chance 0.501, p 0.263, without 211 p 0.485 | neighbours different: chance 0.495, p 0.183, without 211 p 0.348
+80 and 4 together, under 2 minutes                   0.567 | free: chance 0.501, p 0.008, without 207 p 0.064 | neighbours different: chance 0.497, p 0.003, without 207 p 0.045
+4. Tests 2 to 4 of the plan
+2 learned from other callers                         0.540 | free: chance 0.500, p 0.005, without 207 p 0.040 | neighbours different: chance 0.502, p 0.014, without 207 p 0.052
+3 learned in the sleeping cluster, tested elsewhere  0.582 | free: chance 0.502, p 0.036, without 211 p 0.240 | neighbours different: chance 0.500, p 0.025, without 211 p 0.235
+4 nearer to the partner's own voice                  0.587 | free: chance 0.501, p 0.001, without 207 p 0.004 | neighbours different: chance 0.505, p 0.001, without 208 p 0.001

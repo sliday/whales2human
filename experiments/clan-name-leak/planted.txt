@@ -1,0 +1,100 @@
+no clans at all, days differ in speed by 10%
+   names agree 0.50
+   T-1709 as it was, halves by day | r median +0.72 | p<.05 1.00
+   plain        | published names   | r median +0.71 (+0.54 to +0.83) | p<.05 1.00 | groups 7.0
+   plain        | names from rhythm | r median -0.01 (-0.14 to +0.22) | p<.05 0.10 | groups 7.0
+   plain        | tie +0.43 (+0.29 to +0.56)
+   given rhythm | published names   | r median +0.94 (+0.91 to +0.96) | p<.05 1.00 | groups 7.0
+   given rhythm | names from rhythm | r median -0.08 (-0.23 to +0.19) | p<.05 0.02 | groups 7.0
+   given rhythm | tie +0.05 (-0.08 to +0.18)
+   verdicts {'stands': 0.0, 'falls': 0.41, 'undecided': 0.59}
+no clans at all, days differ in speed by 20%
+   names agree 0.41
+   T-1709 as it was, halves by day | r median +0.89 | p<.05 1.00
+   plain        | published names   | r median +0.88 (+0.81 to +0.92) | p<.05 1.00 | groups 7.0
+   plain        | names from rhythm | r median -0.01 (-0.17 to +0.25) | p<.05 0.07 | groups 7.0
+   plain        | tie +0.29 (+0.12 to +0.41)
+   given rhythm | published names   | r median +0.97 (+0.95 to +0.97) | p<.05 1.00 | groups 7.0
+   given rhythm | names from rhythm | r median -0.00 (-0.27 to +0.27) | p<.05 0.07 | groups 7.0
+   given rhythm | tie +0.01 (-0.10 to +0.12)
+   verdicts {'stands': 0.0, 'falls': 0.02, 'undecided': 0.98}
+no clans at all, and days with even rhythms are fast (tie .3)
+   names agree 0.42
+   T-1709 as it was, halves by day | r median +0.89 | p<.05 1.00
+   plain        | published names   | r median +0.89 (+0.81 to +0.93) | p<.05 1.00 | groups 7.0
+   plain        | names from rhythm | r median +0.10 (-0.10 to +0.32) | p<.05 0.09 | groups 7.0
+   plain        | tie +0.30 (+0.11 to +0.45)
+   given rhythm | published names   | r median +0.97 (+0.95 to +0.97) | p<.05 1.00 | groups 7.0
+   given rhythm | names from rhythm | r median +0.13 (-0.09 to +0.37) | p<.05 0.11 | groups 7.0
+   given rhythm | tie +0.06 (-0.12 to +0.20)
+   verdicts {'stands': 0.0, 'falls': 0.01, 'undecided': 0.99}
+no clans at all, and days with even rhythms are fast (tie .6)
+   names agree 0.45
+   T-1709 as it was, halves by day | r median +0.89 | p<.05 1.00
+   plain        | published names   | r median +0.89 (+0.81 to +0.93) | p<.05 1.00 | groups 7.0
+   plain        | names from rhythm | r median +0.43 (+0.15 to +0.63) | p<.05 0.70 | groups 7.0
+   plain        | tie +0.30 (+0.12 to +0.45)
+   given rhythm | published names   | r median +0.96 (+0.94 to +0.97) | p<.05 1.00 | groups 7.0
+   given rhythm | names from rhythm | r median +0.43 (+0.29 to +0.61) | p<.05 0.64 | groups 7.0
+   given rhythm | tie +0.13 (-0.03 to +0.28)
+   verdicts {'stands': 0.05, 'falls': 0.0, 'undecided': 0.95}
+clans in rhythm only, names mix rhythm and speed
+   names agree 0.45
+   T-1709 as it was, halves by day | r median +0.83 | p<.05 1.00
+   plain        | published names   | r median +0.83 (+0.75 to +0.87) | p<.05 1.00 | groups 7.0
+   plain        | names from rhythm | r median -0.00 (-0.15 to +0.18) | p<.05 0.05 | groups 7.0
+   plain        | tie +0.33 (+0.19 to +0.46)
+   given rhythm | published names   | r median +0.94 (+0.91 to +0.95) | p<.05 1.00 | groups 7.0
+   given rhythm | names from rhythm | r median -0.01 (-0.18 to +0.21) | p<.05 0.03 | groups 7.0
+   given rhythm | tie +0.05 (-0.11 to +0.20)
+   verdicts {'stands': 0.0, 'falls': 0.18, 'undecided': 0.82}
+clans in rhythm only, true names
+   names agree 0.81
+   T-1709 as it was, halves by day | r median -0.02 | p<.05 0.01
+   plain        | published names   | r median -0.02 (-0.14 to +0.09) | p<.05 0.01 | groups 7.0
+   plain        | names from rhythm | r median -0.03 (-0.15 to +0.13) | p<.05 0.02 | groups 7.0
+   plain        | tie +0.13 (-0.03 to +0.30)
+   given rhythm | published names   | r median -0.06 (-0.19 to +0.13) | p<.05 0.00 | groups 7.0
+   given rhythm | names from rhythm | r median -0.06 (-0.21 to +0.10) | p<.05 0.02 | groups 7.0
+   given rhythm | tie -0.05 (-0.18 to +0.09)
+   verdicts {'stands': 0.02, 'falls': 0.17, 'undecided': 0.81}
+clans with an accent of 5%, true names
+   names agree 0.81
+   T-1709 as it was, halves by day | r median +0.17 | p<.05 0.19
+   plain        | published names   | r median +0.18 (-0.04 to +0.34) | p<.05 0.18 | groups 7.0
+   plain        | names from rhythm | r median +0.13 (-0.07 to +0.30) | p<.05 0.13 | groups 7.0
+   plain        | tie +0.14 (+0.02 to +0.33)
+   given rhythm | published names   | r median +0.22 (-0.06 to +0.42) | p<.05 0.30 | groups 7.0
+   given rhythm | names from rhythm | r median +0.12 (-0.08 to +0.34) | p<.05 0.15 | groups 7.0
+   given rhythm | tie -0.01 (-0.16 to +0.11)
+   verdicts {'stands': 0.15, 'falls': 0.09, 'undecided': 0.76}
+clans with an accent of 10%, true names
+   names agree 0.81
+   T-1709 as it was, halves by day | r median +0.46 | p<.05 0.86
+   plain        | published names   | r median +0.43 (+0.25 to +0.55) | p<.05 0.83 | groups 7.0
+   plain        | names from rhythm | r median +0.31 (+0.08 to +0.48) | p<.05 0.60 | groups 7.0
+   plain        | tie +0.14 (-0.04 to +0.34)
+   given rhythm | published names   | r median +0.53 (+0.37 to +0.63) | p<.05 0.89 | groups 7.0
+   given rhythm | names from rhythm | r median +0.40 (+0.10 to +0.57) | p<.05 0.61 | groups 7.0
+   given rhythm | tie -0.03 (-0.15 to +0.10)
+   verdicts {'stands': 0.52, 'falls': 0.04, 'undecided': 0.44}
+clans with an accent of 15%, true names
+   names agree 0.80
+   T-1709 as it was, halves by day | r median +0.66 | p<.05 0.96
+   plain        | published names   | r median +0.64 (+0.49 to +0.73) | p<.05 0.96 | groups 7.0
+   plain        | names from rhythm | r median +0.49 (+0.26 to +0.64) | p<.05 0.79 | groups 7.0
+   plain        | tie +0.16 (+0.01 to +0.33)
+   given rhythm | published names   | r median +0.72 (+0.60 to +0.80) | p<.05 0.99 | groups 7.0
+   given rhythm | names from rhythm | r median +0.55 (+0.35 to +0.69) | p<.05 0.86 | groups 7.0
+   given rhythm | tie -0.01 (-0.15 to +0.12)
+   verdicts {'stands': 0.69, 'falls': 0.01, 'undecided': 0.3}
+clans with an accent of 20%, true names
+   names agree 0.81
+   T-1709 as it was, halves by day | r median +0.77 | p<.05 0.99
+   plain        | published names   | r median +0.75 (+0.67 to +0.81) | p<.05 0.99 | groups 7.0
+   plain        | names from rhythm | r median +0.61 (+0.34 to +0.75) | p<.05 0.89 | groups 7.0
+   plain        | tie +0.14 (-0.03 to +0.32)
+   given rhythm | published names   | r median +0.81 (+0.73 to +0.86) | p<.05 0.99 | groups 7.0
+   given rhythm | names from rhythm | r median +0.67 (+0.40 to +0.76) | p<.05 0.86 | groups 7.0
+   given rhythm | tie +0.01 (-0.16 to +0.09)
+   verdicts {'stands': 0.79, 'falls': 0.01, 'undecided': 0.2}

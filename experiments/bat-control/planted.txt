@@ -1,0 +1,16 @@
+A planted reaction to the rate of the call, odds of leaving x1.65 (or as said) for one standard deviation. Share of tries in which it is found, with 95% error
+  alike in all situations, odds x1.65,   100 cases, 500 tries: average model over base   4% ±2% | model with situations over base   4% ±2% | over the average model   4% ±2%
+  alike in all situations, odds x1.65,   300 cases, 500 tries: average model over base   5% ±2% | model with situations over base   3% ±2% | over the average model   1% ±1%
+  alike in all situations, odds x1.65,  1000 cases, 500 tries: average model over base  28% ±4% | model with situations over base  10% ±3% | over the average model   1% ±1%
+  alike in all situations, odds x1.65,  3000 cases, 500 tries: average model over base  77% ±4% | model with situations over base  41% ±4% | over the average model   0% ±0%
+  alike in all situations, odds x1.65,  9000 cases, 200 tries: average model over base 100% ±1% | model with situations over base  94% ±3% | over the average model   0% ±1%
+  opposite in half of them, odds x1.65,   100 cases, 500 tries: average model over base   4% ±2% | model with situations over base   4% ±2% | over the average model   4% ±2%
+  opposite in half of them, odds x1.65,   300 cases, 500 tries: average model over base   1% ±1% | model with situations over base   2% ±1% | over the average model   6% ±2%
+  opposite in half of them, odds x1.65,  1000 cases, 500 tries: average model over base   4% ±2% | model with situations over base   9% ±3% | over the average model  15% ±3%
+  opposite in half of them, odds x1.65,  3000 cases, 500 tries: average model over base  13% ±3% | model with situations over base  38% ±4% | over the average model  41% ±4%
+  opposite in half of them, odds x1.65,  9000 cases, 200 tries: average model over base  55% ±7% | model with situations over base  98% ±2% | over the average model  93% ±4%
+  opposite in half of them, odds x1.35,  9000 cases, 200 tries: average model over base  15% ±5% | model with situations over base  21% ±6% | over the average model  18% ±5%
+  no reaction, odds x1.00,   100 cases, 500 tries: average model over base   3% ±2% | model with situations over base   3% ±1% | over the average model   2% ±1%
+  no reaction, odds x1.00,  1000 cases, 500 tries: average model over base   1% ±1% | model with situations over base   0% ±0% | over the average model   0% ±0%
+  no reaction, odds x1.00,  3000 cases, 500 tries: average model over base   1% ±1% | model with situations over base   0% ±0% | over the average model   0% ±0%
+  no reaction, odds x1.00,  9000 cases, 200 tries: average model over base   0% ±1% | model with situations over base   0% ±1% | over the average model   0% ±1%

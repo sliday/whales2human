@@ -1,0 +1,67 @@
+174 dates, 2005 eligible stops, 17 cases
+
+PLAIN, peers of step 7
+  matched                     17 cases, 12 dates, 4 yes (0.235), reference 0.202; by date 0.292 against 0.197, difference +0.0951; p signs 0.24237 (992 of 4096), p draws 0.18974, p 0.24237
+  same                        17 cases, 12 dates, 4 yes (0.235), reference 0.160; by date 0.292 against 0.185, difference +0.1065; p signs 0.14865 (608 of 4096), p draws 0.13594, p 0.14865
+  model                       17 cases, 12 dates, 4 yes (0.235), reference 0.239; by date 0.292 against 0.229, difference +0.0626; p signs 0.31511 (1290 of 4096), p draws 0.29669, p 0.31511
+  back in 10-35 min, matched  17 cases, 12 dates, 3 yes (0.176), reference 0.144; by date 0.250 against 0.137, difference +0.1135; p signs 0.17769 (727 of 4096), p draws 0.19584, p 0.19584
+
+POINT 2, peers under the quiet rule (the model has no peers)
+  matched                     17 cases, 12 dates, 4 yes (0.235), reference 0.267; by date 0.292 against 0.258, difference +0.0337; p signs 0.38907 (1593 of 4096), p draws 0.41988, p 0.41988
+  same                        16 cases, 12 dates, 4 yes (0.250), reference 0.201; by date 0.292 against 0.218, difference +0.0741; p signs 0.20332 (832 of 4096), p draws 0.20909, p 0.20909
+  model                       17 cases, 12 dates, 4 yes (0.235), reference 0.239; by date 0.292 against 0.229, difference +0.0626; p signs 0.31511 (1290 of 4096), p draws 0.29669, p 0.31511
+  back in 10-35 min, matched  17 cases, 12 dates, 3 yes (0.176), reference 0.195; by date 0.250 against 0.184, difference +0.0665; p signs 0.29461 (1206 of 4096), p draws 0.32453, p 0.32453
+
+POINT 3, 17 and 19 March 2017 in this set: ['20170319']
+
+plain, both dates taken out of cases and peers
+  matched                     17 cases, 12 dates, 4 yes (0.235), reference 0.201; by date 0.292 against 0.195, difference +0.0965; p signs 0.23920 (979 of 4096), p draws 0.18599, p 0.23920
+  same                        17 cases, 12 dates, 4 yes (0.235), reference 0.160; by date 0.292 against 0.185, difference +0.1065; p signs 0.14865 (608 of 4096), p draws 0.13594, p 0.14865
+  model                       17 cases, 12 dates, 4 yes (0.235), reference 0.239; by date 0.292 against 0.229, difference +0.0626; p signs 0.31511 (1290 of 4096), p draws 0.29669, p 0.31511
+  back in 10-35 min, matched  17 cases, 12 dates, 3 yes (0.176), reference 0.143; by date 0.250 against 0.136, difference +0.1141; p signs 0.17598 (720 of 4096), p draws 0.19414, p 0.19414
+
+quiet, both dates taken out of cases and peers
+  matched                     17 cases, 12 dates, 4 yes (0.235), reference 0.266; by date 0.292 against 0.256, difference +0.0356; p signs 0.38418 (1573 of 4096), p draws 0.41353, p 0.41353
+  same                        16 cases, 12 dates, 4 yes (0.250), reference 0.201; by date 0.292 against 0.218, difference +0.0741; p signs 0.20332 (832 of 4096), p draws 0.20909, p 0.20909
+  model                       17 cases, 12 dates, 4 yes (0.235), reference 0.239; by date 0.292 against 0.229, difference +0.0626; p signs 0.31511 (1290 of 4096), p draws 0.29669, p 0.31511
+  back in 10-35 min, matched  17 cases, 12 dates, 3 yes (0.176), reference 0.194; by date 0.250 against 0.183, difference +0.0673; p signs 0.29143 (1193 of 4096), p draws 0.32203, p 0.32203
+
+plain, taken out of the cases only
+  matched                     17 cases, 12 dates, 4 yes (0.235), reference 0.202; by date 0.292 against 0.197, difference +0.0951; p signs 0.24237 (992 of 4096), p draws 0.18974, p 0.24237
+  same                        17 cases, 12 dates, 4 yes (0.235), reference 0.160; by date 0.292 against 0.185, difference +0.1065; p signs 0.14865 (608 of 4096), p draws 0.13594, p 0.14865
+  model                       17 cases, 12 dates, 4 yes (0.235), reference 0.239; by date 0.292 against 0.229, difference +0.0626; p signs 0.31511 (1290 of 4096), p draws 0.29669, p 0.31511
+  back in 10-35 min, matched  17 cases, 12 dates, 3 yes (0.176), reference 0.144; by date 0.250 against 0.137, difference +0.1135; p signs 0.17769 (727 of 4096), p draws 0.19584, p 0.19584
+
+quiet, taken out of the cases only
+  matched                     17 cases, 12 dates, 4 yes (0.235), reference 0.267; by date 0.292 against 0.258, difference +0.0337; p signs 0.38907 (1593 of 4096), p draws 0.41988, p 0.41988
+  same                        16 cases, 12 dates, 4 yes (0.250), reference 0.201; by date 0.292 against 0.218, difference +0.0741; p signs 0.20332 (832 of 4096), p draws 0.20909, p 0.20909
+  model                       17 cases, 12 dates, 4 yes (0.235), reference 0.239; by date 0.292 against 0.229, difference +0.0626; p signs 0.31511 (1290 of 4096), p draws 0.29669, p 0.31511
+  back in 10-35 min, matched  17 cases, 12 dates, 3 yes (0.176), reference 0.195; by date 0.250 against 0.184, difference +0.0665; p signs 0.29461 (1206 of 4096), p draws 0.32453, p 0.32453
+
+plain, the 87 dates in dates-shared.txt
+  matched                     10 cases, 7 dates, 2 yes (0.200), reference 0.203; by date 0.286 against 0.208, difference +0.0781; p signs 0.34109 (43 of 128), p draws 0.41253, p 0.41253
+  same                        10 cases, 7 dates, 2 yes (0.200), reference 0.166; by date 0.286 against 0.212, difference +0.0737; p signs 0.37984 (48 of 128), p draws 0.47523, p 0.47523
+  model                       10 cases, 7 dates, 2 yes (0.200), reference 0.258; by date 0.286 against 0.257, difference +0.0290; p signs 0.45736 (58 of 128), p draws 0.52487, p 0.52487
+  back in 10-35 min, matched  10 cases, 7 dates, 2 yes (0.200), reference 0.143; by date 0.286 against 0.141, difference +0.1444; p signs 0.25581 (32 of 128), p draws 0.23474, p 0.25581
+
+plain, the 87 other dates
+  matched                     7 cases, 5 dates, 2 yes (0.286), reference 0.201; by date 0.300 against 0.181, difference +0.1189; p signs 0.39394 (12 of 32), p draws 0.23194, p 0.39394
+  same                        7 cases, 5 dates, 2 yes (0.286), reference 0.151; by date 0.300 against 0.148, difference +0.1524; p signs 0.27273 (8 of 32), p draws 0.14344, p 0.27273
+  model                       7 cases, 5 dates, 2 yes (0.286), reference 0.213; by date 0.300 against 0.190, difference +0.1097; p signs 0.39394 (12 of 32), p draws 0.25849, p 0.39394
+  back in 10-35 min, matched  7 cases, 5 dates, 1 yes (0.143), reference 0.145; by date 0.200 against 0.130, difference +0.0703; p signs 0.51515 (16 of 32), p draws 0.49573, p 0.51515
+
+POINT 1. 9 cases within 90 s, 2 with echoes in both on 1 dates; 49 stops on these dates, 41 with an echo
+against other dates (step 9): echoes in both 2 on 1 dates, matches 1, mean of dates 0.5000
+
+against all other stops of the date
+   2 cases, 1 dates, 1 yes (0.500), reference 0.412; by date 0.500 against 0.412, difference +0.0875; p signs 0.66667 (1 of 2), p draws 0.72456, p 0.72456
+
+against the other cases of the echo test on the date
+   2 cases, 1 dates, 1 yes (0.500), reference 0.000; by date 0.500 against 0.000, difference +0.5000; p signs 0.66667 (1 of 2), p draws 0.00005, p 0.66667
+
+against all other cases of the date, also with a run after 90 s
+   2 cases, 1 dates, 1 yes (0.500), reference 0.000; by date 0.500 against 0.000, difference +0.5000; p signs 0.66667 (1 of 2), p draws 0.00005, p 0.66667
+
+case | fits own | fits among other stops | among other cases
+2018-03-03 11:22:16 | 1 | 29/40 | 0/1
+2018-03-03 13:18:48 | 0 | 4/40 | 0/1

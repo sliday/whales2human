@@ -1,0 +1,56 @@
+
+w03-part5-date-split.py: 96 lines, 0 differ
+
+reply_direction.py: 90 lines, 0 differ
+
+moved_boundary.py: 116 lines, 1 differ
+  -   unmarked time after forecast calls, same label: n=74 min=0.326 median=3.147 under 0.6=3
+  +   unmarked time after forecast calls, same label: n=67 min=0.326 median=2.876 under 0.6=3
+
+uneven-return/run.py: 16 lines, 7 differ
+  - Counter({'rows': 3840, 'triples': 2292, 'roles': 1960, 'other tags': 1349, 'overlap': 156, 'issued': 140, 'scored': 90, 'no listed B in horizon': 50, 'loss to history': 43, 'loss to recent': 43, 'time
+  + Counter({'rows': 3840, 'triples': 2292, 'roles': 1951, 'other tags': 1349, 'overlap': 156, 'issued': 143, 'scored': 89, 'no listed B in horizon': 54, 'loss to history': 43, 'loss to recent': 42, 'time
+  - 2015-03-02 51 0.04885020 0.04448999 0.04750473 0.00436021 0.00301475
+  + 2015-03-02 50 0.04950522 0.04506344 0.04826459 0.00444177 0.00320115
+  - history 0.02722638 omit 0.02362242 0.02943852 positive 7 / 7
+  + history 0.02731996 omit 0.02362242 0.02954769 positive 7 / 7
+  - update 0.02557674 omit 0.02242454 0.02783376 positive 7 / 7
+  + update 0.02565866 omit 0.02242454 0.02792934 positive 7 / 7
+  - recent 0.02810117 omit 0.02486724 0.02944365 positive 7 / 7
+  + recent 0.02820972 omit 0.02486724 0.02957029 positive 7 / 7
+  - gain_history 0.00164964 omit 0.00099734 0.00299556 positive 5 / 7
+  + gain_history 0.00166129 omit 0.00101094 0.00300915 positive 5 / 7
+
+opening_memory.py: 79 lines, 29 differ
+  - 2491 103 Counter({'no switch': 953, 'same count': 637, 'unfinished': 594, 'short history': 161, 'scored': 61, 'other': 34, 'early': 25, 'late': 12, 'no next': 8, 'missing gap': 6})
+  + 2491 103 Counter({'no switch': 939, 'same count': 639, 'unfinished': 590, 'short history': 172, 'scored': 60, 'other': 39, 'early': 25, 'late': 13, 'no next': 8, 'missing gap': 6})
+  - 061b 1132 1133 1134 1135 counts 5 6 5 5
+  + 061b 1158 1159 1160 1161 counts 7 4 4 4
+  - 061b 1158 1159 1160 1161 counts 7 4 4 4
+  + 061b 1166 1168 1169 1170 counts 4 5 5 5
+  - 061b 1166 1168 1169 1170 counts 4 5 5 5
+  + 061b 1171 1172 1173 1174 counts 6 5 5 5
+  - 061b 1171 1172 1173 1174 counts 6 5 5 5
+  + 061b 1193 1194 1195 1196 counts 6 5 6 5
+  - 061b 1193 1194 1195 1196 counts 6 5 6 5
+  + 061b 1212 1214 1215 1216 counts 5 6 5 5
+
+copy_verdict.py: 147 lines, 2 differ
+  - rows, valid, parts, triples, flow 3933 3863 233 3485 {'role': 2064, 'train': 561, 'gap': 18, 'overlap': 590, 'keep': 224, 'tie': 28}
+  + rows, valid, parts, triples, flow 3933 3863 233 3485 {'role': 2071, 'train': 561, 'gap': 12, 'overlap': 589, 'keep': 224, 'tie': 28}
+  - rows, valid, parts, triples, flow 3933 3862 233 3485 {'role': 2064, 'train': 563, 'gap': 18, 'overlap': 590, 'keep': 222, 'tie': 28}
+  + rows, valid, parts, triples, flow 3933 3862 233 3485 {'role': 2071, 'train': 563, 'gap': 12, 'overlap': 589, 'keep': 222, 'tie': 28}
+
+coda_1095.py: 497 lines, 444 differ
+  - case main dev sw061b conflict 986 988 989 991 0.09487270 0.01702865 0.04926005 0.03892203
+  + case main dev sw061b other 1179 1182 1183 1185 0.14314152 0.24010100 0.05020097 0.19162126
+  - case main dev sw061b other 1179 1182 1183 1185 0.14314152 0.24010100 0.05020097 0.19162126
+  + case main dev sw061b other 1198 1200 1201 1202 0.07195091 0.20078267 0.24115025 0.13636679
+  - case main dev sw061b other 1198 1200 1201 1202 0.07195091 0.20078267 0.24115025 0.13636679
+  + flow main dev sw061b 2015-03-02 21 1270 4 active=334 conflictDistantR=1 conflictInvalidR=1 conflictMissingR=2 conflictScored=8 invalidOrDistantP=5 invalidW=38 missingP=2 multiple=24 none=582 otherDist
+  - flow main dev sw061b 2015-03-02 21 1270 4 active=334 conflictDistantR=1 conflictInvalidR=1 conflictMissingR=1 conflictScored=9 invalidOrDistantP=6 invalidW=38 missingP=1 multiple=24 none=582 otherDist
+  + day main dev sw061b 2015-03-02 conflict 8 0.21364030 0.29219684 0.21137193 0.24188601
+  - day main dev sw061b 2015-03-02 conflict 9 0.20044390 0.26162259 0.19335950 0.21933446
+  + day main dev sw061b 2015-03-02 all 39 0.14904555 0.16436079 0.15526388 0.13947359
+  - day main dev sw061b 2015-03-02 all 40 0.14769123 0.16067748 0.15261378 0.13695980
+  + case main dev sw078a other 1279 1281 1282 1284 0.05127065 0.08263196 0.13058572 0.06695131

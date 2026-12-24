@@ -39,6 +39,8 @@ def dives(p, fs):
 
 def count(folder, table, register):
     from scipy.io import loadmat
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "listing-share"))
+    from listing import worn
     assert digest(table) == RETAG, "a different coda table"
     span = {}
     with open(table, newline="", encoding="utf-8-sig") as f:
@@ -55,11 +57,11 @@ def count(folder, table, register):
         tag = re.match(r"sw\d\d_(\d+[a-z])prh", f.name)[1]
         m = loadmat(f, variable_names=["p", "fs"])
         p, fs = m["p"].ravel().astype(float), float(m["fs"].ravel()[0])
-        worn = np.flatnonzero(p > 20)[0] / fs                    # before the first 20 m the tag may not be on a whale (T-1487)
+        first = worn(p, fs)[0]                                   # before the first dive below 20 m the tag may not be on a whale (T-1487)
         c, d = span.get("sw" + tag, []), dives(p, fs)
         use = [a for a, b in d if c and a >= min(c) - EDGE and b <= max(c) + EDGE]
         loose = sum(bool(c) and min(c) - EDGE <= a <= max(c) + EDGE for a, b in d)
-        early = sum(a - SPAN < worn for a in use)
+        early = sum(a - SPAN < first for a in use)
         old = [k for k, v in SCORED.items() if tag[:3] in v.split()]
         date, s = state.get(tag, ("-", "no codas"))
         print(f"{tag}  {date:10}  {s:11}  {len(c):5}  {len(d):5}  {loose:7}  {len(use):5}"

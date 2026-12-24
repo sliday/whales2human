@@ -1,0 +1,13 @@
+checked 179 decisions and 137 masked
+change ('211', '0') 5561 ('5561', '5561') ('5561', '')
+change ('362', '0') 5560 ('5561', '') ('5561', '5561')
+original known 137 109 99 17
+original before March 136 109 99 17
+original 5130 16 0 0 0
+original 1 13 0 0 8
+original 2 13 0 0 8
+removed known 137 109 98 18
+removed before March 136 109 98 17
+removed 5130 16 0 0 0
+removed 1 13 0 0 8
+removed 2 13 0 0 8

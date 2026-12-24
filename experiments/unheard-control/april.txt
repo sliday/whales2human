@@ -1,0 +1,1 @@
+April 2007, mostly far apart       hunts 522, with a cue 493 | pull -0.000, one-sided 95% bounds -0.08 and +0.08 | p 0.5030 | no listening: shared drift 1.78 over 2.4 h, own 115 over 2.6 h, noise 120

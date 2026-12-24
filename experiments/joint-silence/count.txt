@@ -1,0 +1,8 @@
+{'tracks': 1365, 'kept': 698, 'less than ten minutes of file after the end': 103, 'echo': 366, 'another track begins at that angle within ten minutes': 162, 'already clicking when the file begins': 36}
+580 tracks in 98 files with two or more, 48 days
+dealt hunts: 251 pairs, 65.5 with near ends, the heaviest day has 25% of the pairs
+0% follow: together 2%, upper end below 10 in 100 92%, middle -0.5, width 10.1
+5% follow: together 25%, upper end below 10 in 100 52%, middle +4.1, width 10.9
+10% follow: together 65%, upper end below 10 in 100 15%, middle +7.7, width 12.0
+20% follow: together 96%, upper end below 10 in 100 0%, middle +15.3, width 13.6
+30% follow: together 100%, upper end below 10 in 100 0%, middle +22.0, width 14.4

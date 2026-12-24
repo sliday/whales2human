@@ -1,0 +1,80 @@
+1. Seven families of clan EC2
+   as planned                                     speed r +0.51  p 0.0286  (5040 orders)
+   the 144 orders with the highest links: 144 keep 5, 15 and 16 together. Lowest of them +0.51, next order +0.44
+   names dealt only inside the two sets           speed r +0.51  p 1.0000  (144 orders)
+   each set against its own mean                  speed r -0.13  p 0.9861  (144 orders)
+   only 15, 16, 5                                 speed r -0.05  p 0.8333  (6 orders)
+   only 4, K, P, X                                speed r -0.15  p 1.0000  (24 orders)
+   without 15                                     speed r +0.48  p 0.0653  (720 orders)
+   without 16                                     speed r +0.52  p 0.0667  (720 orders)
+   without 4                                      speed r +0.52  p 0.0500  (720 orders)
+   without 5                                      speed r +0.48  p 0.0653  (720 orders)
+   without K                                      speed r +0.56  p 0.0500  (720 orders)
+   without P                                      speed r +0.56  p 0.0500  (720 orders)
+   without X                                      speed r +0.49  p 0.0500  (720 orders)
+   ten other random starts: r +0.51 to +0.54, p 0.0286 to 0.0286
+   planted inside the two sets: names dealt anew there, then each family moved toward its namesake by its own manner in half A at other numbers
+      moved by 0 times: found 0.05, mean link +0.00
+      moved by 1 times: found 0.96, mean link +0.23
+      moved by 2 times: found 1.00, mean link +0.36
+      moved by 3 times: found 1.00, mean link +0.42
+2. Nine groups of T-1709
+   as published, random orders                    speed r +0.75  p 0.0022  (5001 orders)
+   names dealt only inside the two sets           speed r +0.75  p 1.0000  (144 orders)
+   four sets: EC1, 12, fast, slow                 speed r +0.80  p 0.0417  (24 orders)
+   three clans: EC1, EC2, EC3                     speed r +0.82  p 0.3333  (6 orders)
+3. Gaps longer (+) or shorter (-) than the mean of the seven, in %, by number of clicks
+n        4     5     6     7     8     9    10
+group
+15    -21.0 -21.0 -17.0 -10.0  -9.0  -3.0  2.0
+16      NaN -15.0 -21.0 -10.0 -13.0  -0.0  NaN
+5      -3.0 -23.0 -17.0 -20.0 -18.0  -9.0 -7.0
+4      26.0   9.0  11.0   8.0  14.0  15.0  5.0
+K       7.0  24.0  13.0  -1.0  10.0   5.0 -6.0
+P      -2.0  19.0  32.0  25.0  23.0  -6.0  8.0
+X       NaN  19.0  11.0  15.0   NaN   NaN  NaN
+   by date, mean over the numbers of clicks, own family left out of the mean it is compared with
+       -23%  5   2019-02-20
+       -22%  16  2020-03-12
+       -19%  15  2020-02-01
+       -17%  16  2020-03-01
+       -13%  5   2019-04-03
+       -13%  15  2020-01-22
+       -12%  16  2020-01-29
+        -1%  K   2012-06-03
+        +6%  P   2008-04-25
+       +11%  4   2019-02-19
+       +15%  K   2012-06-02
+       +16%  X   2018-03-30
+       +16%  K   2020-01-21
+       +17%  4   2020-02-14
+       +17%  K   2020-02-13
+       +20%  K   2020-01-27
+       +20%  X   2019-03-19
+       +22%  4   2019-04-02
+       +26%  P   2008-04-24
+       +27%  P   2011-03-05
+       +28%  K   2019-03-27
+4. Islands
+FVUnit  LocName
+15      SLU          2
+16      SLU          3
+4       MAR          1
+        SLU          2
+5       SLU          1
+        STV          1
+K       CAR          2
+        DOM          2
+        MAR          4
+P       CAR          3
+        DOM          3
+X       SLU          1
+        not given    1
+5. The same rhythm made faster, or other rhythms? Gaps of the fast families against the slow ones, in %
+   4 clicks: all calls -30% (30 against 27); 8 calls have five slow calls of the same rhythm, -29%, faster on 2 of 2 dates
+   5 clicks: all calls -32% (425 against 1432); 260 calls have five slow calls of the same rhythm, -21%, faster on 7 of 7 dates
+   6 clicks: all calls -32% (117 against 125); 82 calls have five slow calls of the same rhythm, -25%, faster on 6 of 6 dates
+   7 clicks: all calls -29% (99 against 79); 54 calls have five slow calls of the same rhythm, -25%, faster on 5 of 5 dates
+   8 clicks: all calls -18% (69 against 37); 26 calls have five slow calls of the same rhythm, -17%, faster on 3 of 3 dates
+   9 clicks: all calls -12% (41 against 46); 22 calls have five slow calls of the same rhythm, -12%, faster on 4 of 4 dates
+   10 clicks: all calls +3% (20 against 32); 11 calls have five slow calls of the same rhythm, -9%, faster on 2 of 2 dates

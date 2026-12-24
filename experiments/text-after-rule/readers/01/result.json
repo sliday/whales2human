@@ -1,0 +1,113 @@
+{
+ "counts": {
+  "matched_edges": 245,
+  "ambiguous_edges": 0,
+  "role_ok": 138,
+  "rejected_double_wearer": 4,
+  "linked_all_counts": 134,
+  "excluded_not_five_clicks": 11,
+  "linked_five_clicks": 123,
+  "excluded_window": 0,
+  "excluded_spacing": 42,
+  "kept": 81,
+  "missing_outcome": 0,
+  "scored": 81,
+  "slow": 37,
+  "regular": 44,
+  "per_date": {
+   "2015-03-19": {
+    "slow": 3,
+    "regular": 1
+   },
+   "2015-03-31": {
+    "slow": 21,
+    "regular": 29
+   },
+   "2015-04-01": {
+    "slow": 13,
+    "regular": 14
+   }
+  },
+  "directions": {
+   "sw078c>sw078a": 1,
+   "sw078a>sw078c": 3,
+   "sw090b>sw090a": 6,
+   "sw090a>sw090b": 44,
+   "sw091b>sw091a": 14,
+   "sw091a>sw091b": 13
+  },
+  "wins": 14,
+  "ties": 44,
+  "losses": 23,
+  "assigned_cases": 50,
+  "assigned_runs": 10,
+  "assigned_runs_with_slow": 8,
+  "largest_run": [
+   "2015-04-01",
+   "sw091a",
+   150373
+  ],
+  "largest_run_cases": 11
+ },
+ "scores": {
+  "gain": -0.0031656997552521123,
+  "error_baseline": 0.07631426741075516,
+  "error_cue": 0.07947996716600726,
+  "error_pure_b": 0.08498769030111236,
+  "error_always_add": 0.08111229739005536,
+  "error_rhythm_rotation": 0.07898198775604992,
+  "gain_one_window_earlier": -0.0008858019141097144,
+  "error_earlier_baseline": 0.07161845247418568,
+  "error_earlier_cue": 0.07250425438829539,
+  "gain_O1_control": -0.0028002928020272283,
+  "error_O1_baseline": 0.054549200921355866,
+  "error_O1_cue": 0.057349493723383105,
+  "gain_assigned": -0.0014955373495828864,
+  "gain_by_date": {
+   "2015-03-19": -0.004999999999999994,
+   "2015-03-31": -0.001783572246292687,
+   "2015-04-01": -0.002713527019463657
+  },
+  "gain_omissions": {
+   "without 2015-03-19": -0.002248549632878172,
+   "without 2015-03-31": -0.0038567635097318254,
+   "without 2015-04-01": -0.0033917861231463403,
+   "without largest run": -0.0026778574154308933
+  },
+  "stress": {
+   "minus5": {
+    "scored": 81,
+    "missing": 0,
+    "gain": -0.0016263209996202736,
+    "added": 0,
+    "dropped": 0,
+    "gain_sign_flips": 11
+   },
+   "plus5": {
+    "scored": 81,
+    "missing": 0,
+    "gain": -0.00256484901595617,
+    "added": 0,
+    "dropped": 0,
+    "gain_sign_flips": 12
+   },
+   "tight": {
+    "scored": 81,
+    "missing": 0,
+    "gain": -0.0031656997552521123,
+    "added": 0,
+    "dropped": 0,
+    "gain_sign_flips": 0
+   }
+  },
+  "sign_flip_fraction": 1.0,
+  "pre_call_C_date_mean": 0.08766659141493503
+ },
+ "verdict": "retire",
+ "verdict_reason": "Support holds (81 scored, both classes at least 5 on two dates, slow calls in 8 assigned runs). Gain is not above 0. The cue error is below always adding, so only the first retirement condition applies.",
+ "linked_used": {
+  "experiments__paired-swing-plan.md": "linkage copied by the plan: valid series of all roles, .5 s clock window applied before the ambiguity check, double wearer rejection at any time, both directions, A sensors end at the last click without the extra second"
+ },
+ "blocked": null,
+ "saw_published_result": false
+}

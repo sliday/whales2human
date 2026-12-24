@@ -1,0 +1,2 @@
+49 bouts of 16 tags, 989 calls, 18 types; median turn of the body from call to call 7 degrees
+THE VOTE: posture changes by +2% more when the type changes, types moved round +0% (97.5% below +14%), one-sided p 0.3837

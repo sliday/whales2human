@@ -1,0 +1,24 @@
+all 27 years: station-days 888, with whales 396, verdict NO
+   day link -0.042; without one more year -0.068 (2008) to -0.005 (2007)
+   without one section, east to west -0.006 -0.183 -0.014 0.128 ; only pairs inside a section 0.076
+   damaged fish (296): day link -0.032, inside -0.002; likeness 1 day 0.132, 2 days 0.034, 3 or more 0.291
+      nobody follows, roam 60 km           link -0.01, as low as real 0.362 | inside -0.01 sd 0.10, as high as real 0.208, as low 0.792 | 1-day likeness as low 0.954
+      nobody follows, groups of 3          link -0.00, as low as real 0.346 | inside  0.00 sd 0.11, as high as real 0.268, as low 0.732 | 1-day likeness as low 0.138
+      20% follow, .9 a day, lost in port   link  0.28, as low as real 0.003 | inside  0.25 sd 0.14, as high as real 0.911, as low 0.089 | 1-day likeness as low 0.000
+      30% follow, .9 a day, lost in port   link  0.36, as low as real 0.001 | inside  0.31 sd 0.15, as high as real 0.952, as low 0.048 | 1-day likeness as low 0.000
+without 2025: station-days 858, with whales 384, verdict NO
+   day link -0.007; without one more year -0.040 (2012) to 0.038 (2007)
+   without one section, east to west 0.087 -0.149 0.101 0.107 ; only pairs inside a section 0.172
+   damaged fish (290): day link 0.100, inside 0.241; likeness 1 day 0.134, 2 days 0.026, 3 or more 0.198
+without 2023: station-days 855, with whales 377, verdict NO
+   day link -0.017; without one more year -0.041 (2012) to 0.022 (2025)
+   without one section, east to west 0.023 -0.143 0.012 0.150 ; only pairs inside a section 0.120
+   damaged fish (284): day link -0.013, inside 0.014; likeness 1 day 0.136, 2 days 0.034, 3 or more 0.257
+without 2023 and 2025: station-days 825, with whales 365, verdict NO
+   day link 0.023; without one more year -0.008 (2012) to 0.069 (2007)
+   without one section, east to west 0.122 -0.102 0.134 0.136 ; only pairs inside a section 0.227
+   damaged fish (278): day link 0.122, inside 0.262; likeness 1 day 0.140, 2 days 0.024, 3 or more 0.160
+      nobody follows, roam 60 km           link -0.01, as low as real 0.621 | inside -0.01 sd 0.12, as high as real 0.023, as low 0.977 | 1-day likeness as low 0.966
+      nobody follows, groups of 3          link  0.00, as low as real 0.566 | inside  0.01 sd 0.13, as high as real 0.050, as low 0.950 | 1-day likeness as low 0.189
+      20% follow, .9 a day, lost in port   link  0.27, as low as real 0.018 | inside  0.21 sd 0.15, as high as real 0.433, as low 0.567 | 1-day likeness as low 0.001
+      30% follow, .9 a day, lost in port   link  0.34, as low as real 0.007 | inside  0.26 sd 0.15, as high as real 0.586, as low 0.414 | 1-day likeness as low 0.000

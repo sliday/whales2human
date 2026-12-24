@@ -1,0 +1,54 @@
+S04 verified 391 original probabilities and decisions
+Remote verified 146 original probabilities and decisions
+Each method shows issued exact singleton_calls precision
+all 67 matches full at 44/88/176 [(298, 16), (318, 17), (345, 19)] extra linked clip 151 11 0
+S04 oracle 26 23.0 2 0.88462 search 29 4.0 2 0.13793 shift 25 22.0 2 0.88 composition timing retained new 19.0 0.0 4.0 0.0
+Remote oracle 18 16.0 1 0.88889 search 23 3.0 2 0.13043 shift 16 14.0 1 0.875 composition timing retained new 13.0 0.0 3.0 0.0
+common 62 matches full at 44/88/176 [(281, 16), (300, 17), (327, 19)] extra linked clip 134 9 0
+S04 oracle 24 22.0 2 0.91667 search 25 4.0 2 0.16 shift 24 22.0 2 0.91667 composition timing retained new 18.0 0.0 4.0 0.0
+Remote oracle 16 15.0 1 0.9375 search 19 3.0 2 0.15789 shift 15 14.0 1 0.93333 composition timing retained new 12.0 0.0 3.0 0.0
+doubles 35 matches full at 44/88/176 [(128, 4), (146, 5), (161, 6)] extra linked clip 99 5 0
+S04 oracle 23 23.0 0 1.0 search 26 4.0 0 0.15385 shift 22 22.0 0 1.0 composition timing retained new 19.0 0.0 4.0 0.0
+Remote oracle 16 16.0 0 1.0 search 20 3.0 0 0.15 shift 14 14.0 0 1.0 composition timing retained new 13.0 0.0 3.0 0.0
+day 2005-01-23 26 matches full at 44/88/176 [(112, 7), (113, 7), (120, 8)] extra linked clip 69 3 0
+S04 oracle 6 6.0 0 1.0 search 8 0.0 1 0.0 shift 6 6.0 0 1.0 composition timing retained new 6.0 0.0 0.0 0.0
+Remote oracle 4 4.0 0 1.0 search 7 0.0 1 0.0 shift 4 4.0 0 1.0 composition timing retained new 4.0 0.0 0.0 0.0
+omit 2005-01-23 41 matches full at 44/88/176 [(186, 9), (205, 10), (225, 11)] extra linked clip 82 8 0
+S04 oracle 20 17.0 2 0.85 search 21 4.0 1 0.19048 shift 19 16.0 2 0.84211 composition timing retained new 13.0 0.0 4.0 0.0
+Remote oracle 14 12.0 1 0.85714 search 16 3.0 1 0.1875 shift 12 10.0 1 0.83333 composition timing retained new 9.0 0.0 3.0 0.0
+day 2005-02-01 6 matches full at 44/88/176 [(19, 0), (28, 1), (31, 1)] extra linked clip 14 1 0
+S04 oracle 5 5.0 0 1.0 search 6 1.0 0 0.16667 shift 4 4.0 0 1.0 composition timing retained new 4.0 0.0 1.0 0.0
+Remote oracle 5 5.0 0 1.0 search 6 1.0 0 0.16667 shift 3 3.0 0 1.0 composition timing retained new 4.0 0.0 1.0 0.0
+omit 2005-02-01 61 matches full at 44/88/176 [(279, 16), (290, 16), (314, 18)] extra linked clip 137 10 0
+S04 oracle 21 18.0 2 0.85714 search 23 3.0 2 0.13043 shift 21 18.0 2 0.85714 composition timing retained new 15.0 0.0 3.0 0.0
+Remote oracle 13 11.0 1 0.84615 search 17 2.0 2 0.11765 shift 13 11.0 1 0.84615 composition timing retained new 9.0 0.0 2.0 0.0
+day 2005-02-02 2 matches full at 44/88/176 [(7, 0), (7, 0), (7, 0)] extra linked clip 7 0 0
+S04 oracle 1 1.0 0 1.0 search 1 0.0 0 0.0 shift 1 1.0 0 1.0 composition timing retained new 1.0 0.0 0.0 0.0
+Remote oracle 0 0 0 None search 1 0.0 0 0.0 shift 0 0 0 None composition timing retained new 0.0 0.0 0.0 0.0
+omit 2005-02-02 65 matches full at 44/88/176 [(291, 16), (311, 17), (338, 19)] extra linked clip 144 11 0
+S04 oracle 25 22.0 2 0.88 search 28 4.0 2 0.14286 shift 24 21.0 2 0.875 composition timing retained new 18.0 0.0 4.0 0.0
+Remote oracle 18 16.0 1 0.88889 search 22 3.0 2 0.13636 shift 16 14.0 1 0.875 composition timing retained new 13.0 0.0 3.0 0.0
+day 2005-02-03 13 matches full at 44/88/176 [(51, 2), (60, 2), (67, 3)] extra linked clip 31 4 0
+S04 oracle 11 10.0 0 0.90909 search 12 2.0 0 0.16667 shift 11 10.0 0 0.90909 composition timing retained new 8.0 0.0 2.0 0.0
+Remote oracle 7 6.0 0 0.85714 search 7 1.0 0 0.14286 shift 7 6.0 0 0.85714 composition timing retained new 5.0 0.0 1.0 0.0
+omit 2005-02-03 54 matches full at 44/88/176 [(247, 14), (258, 15), (278, 16)] extra linked clip 120 7 0
+S04 oracle 15 13.0 2 0.86667 search 17 2.0 2 0.11765 shift 14 12.0 2 0.85714 composition timing retained new 11.0 0.0 2.0 0.0
+Remote oracle 11 10.0 1 0.90909 search 16 2.0 2 0.125 shift 9 8.0 1 0.88889 composition timing retained new 8.0 0.0 2.0 0.0
+day 2005-02-07 7 matches full at 44/88/176 [(32, 2), (32, 2), (42, 2)] extra linked clip 17 0 0
+S04 oracle 0 0 0 None search 1 0.0 1 0.0 shift 0 0 0 None composition timing retained new 0.0 0.0 0.0 0.0
+Remote oracle 0 0 0 None search 1 0.0 1 0.0 shift 0 0 0 None composition timing retained new 0.0 0.0 0.0 0.0
+omit 2005-02-07 60 matches full at 44/88/176 [(266, 14), (286, 15), (303, 17)] extra linked clip 134 11 0
+S04 oracle 26 23.0 2 0.88462 search 28 4.0 1 0.14286 shift 25 22.0 2 0.88 composition timing retained new 19.0 0.0 4.0 0.0
+Remote oracle 18 16.0 1 0.88889 search 22 3.0 1 0.13636 shift 16 14.0 1 0.875 composition timing retained new 13.0 0.0 3.0 0.0
+day 2005-02-17 4 matches full at 44/88/176 [(20, 2), (21, 2), (21, 2)] extra linked clip 7 0 0
+S04 oracle 2 1.0 1 0.5 search 1 1.0 0 1.0 shift 2 1.0 1 0.5 composition timing retained new 0.0 0.0 1.0 0.0
+Remote oracle 2 1.0 1 0.5 search 1 1.0 0 1.0 shift 2 1.0 1 0.5 composition timing retained new 0.0 0.0 1.0 0.0
+omit 2005-02-17 63 matches full at 44/88/176 [(278, 14), (297, 15), (324, 17)] extra linked clip 144 11 0
+S04 oracle 24 22.0 1 0.91667 search 28 3.0 2 0.10714 shift 23 21.0 1 0.91304 composition timing retained new 19.0 0.0 3.0 0.0
+Remote oracle 16 15.0 0 0.9375 search 22 2.0 2 0.09091 shift 14 13.0 0 0.92857 composition timing retained new 13.0 0.0 2.0 0.0
+day 2005-02-18 9 matches full at 44/88/176 [(57, 3), (57, 3), (57, 3)] extra linked clip 6 3 0
+S04 oracle 1 0.0 1 0.0 search 0 0 0 None shift 1 0.0 1 0.0 composition timing retained new 0.0 0.0 0.0 0.0
+Remote oracle 0 0 0 None search 0 0 0 None shift 0 0 0 None composition timing retained new 0.0 0.0 0.0 0.0
+omit 2005-02-18 58 matches full at 44/88/176 [(241, 13), (261, 14), (288, 16)] extra linked clip 145 8 0
+S04 oracle 25 23.0 1 0.92 search 29 4.0 2 0.13793 shift 24 22.0 1 0.91667 composition timing retained new 19.0 0.0 4.0 0.0
+Remote oracle 18 16.0 1 0.88889 search 23 3.0 2 0.13043 shift 16 14.0 1 0.875 composition timing retained new 13.0 0.0 3.0 0.0

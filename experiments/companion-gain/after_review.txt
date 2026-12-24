@@ -1,0 +1,45 @@
+1. Minutes of all whales on one clock, forecast trained on all other dates, 999 moved copies
+                                                      cases days  wrong/100  gain, % of squared error        wrong forecasts fewer per 100     encounters redrawn
+all                                                    1183   24   16.1    +1.2 ( -1.0 to  +3.6)  p 0.039   +0.22 (-0.82 to +1.17)   TOO SMALL TO MATTER
+                                                     11 encounters redrawn: -0.4 to +8.6
+companion came up                                       838   24   15.9    -0.4 ( -1.2 to  +0.4)  p 0.739   +0.22 (-0.69 to +0.96)   TOO SMALL TO MATTER
+                                                     11 encounters redrawn: -1.0 to +2.9
+companion went down                                     345   22   16.5    +4.4 ( -1.3 to +11.7)  p 0.007   +0.23 (-1.74 to +2.17)   UNDECIDED
+                                                     11 encounters redrawn: -0.0 to +19.5
+all, outside the Gulf                                   143   13    8.4    +6.5 ( +1.2 to +13.2)  p 0.009   +1.95 (+0.37 to +3.96)   HELPS
+                                                     9 encounters redrawn: +0.2 to +13.6
+companion came up, outside the Gulf                     120   13    5.8    +2.2 ( -2.4 to  +7.2)  p 0.154   +1.03 (-0.04 to +2.14)   UNDECIDED
+                                                     9 encounters redrawn: -1.6 to +4.6
+companion went down, outside the Gulf                    23   12   21.7   +12.5 ( -1.8 to +35.0)  p 0.016   +6.17 (+0.06 to +14.09)   UNDECIDED
+                                                     9 encounters redrawn: -2.9 to +33.7
+all, Gulf                                              1040   11   17.1    +0.9 ( -1.6 to  +3.2)  p 0.083   -0.01 (-1.37 to +0.95)   TOO SMALL TO MATTER
+                                                     2 encounters redrawn: -0.6 to +2.4
+companion came up, Gulf                                 718   11   17.5    -0.5 ( -1.5 to  +0.2)  p 0.796   +0.13 (-1.05 to +0.94)   TOO SMALL TO MATTER
+                                                     2 encounters redrawn: -1.0 to +0.0
+companion went down, Gulf                               322   10   16.1    +3.7 ( -2.4 to +11.3)  p 0.012   -0.20 (-2.47 to +1.59)   UNDECIDED
+                                                     2 encounters redrawn: -0.1 to +8.6
+2. Who went after whom, to the second (Gulf and Dominica)
+  companion went down, 0 to 10 s: 14 times, by 10 different whales; most by one pair: sw15_090a after sw15_090b 2, sw15_091b after sw15_091a 2
+      by place: Gulf 8, Dominica, clock from shared sounds 6 | chances: Gulf 306, Dominica, clock from shared sounds 17, Dominica, clock from the log only 6
+      without the pair 4405841 and 4405963: 13 times, moved companions 3.8 (1 to 8)
+  companion went down, 10 to 60 s: 24 times, by 7 different whales; most by one pair: 4405883 after 4405910 4, 4405963 after 4405841 4
+      by place: Gulf 23, Dominica, clock from shared sounds 1 | chances: Gulf 306, Dominica, clock from shared sounds 17, Dominica, clock from the log only 6
+      without the pair 4405841 and 4405963: 19 times, moved companions 18.5 (11 to 27)
+  companion went down, 60 to 120 s: 44 times, by 8 different whales; most by one pair: 4405963 after 4405841 10, 4405841 after 4400837 7
+      by place: Gulf 44 | chances: Gulf 306, Dominica, clock from shared sounds 17, Dominica, clock from the log only 6
+      without the pair 4405841 and 4405963: 31 times, moved companions 21.3 (13 to 30)
+  companion went down, 120 to 300 s: 84 times, by 11 different whales; most by one pair: 4405883 after 4405910 16, 4405910 after 4405883 14
+      by place: Gulf 81, Dominica, clock from shared sounds 2, Dominica, clock from the log only 1 | chances: Gulf 306, Dominica, clock from shared sounds 17, Dominica, clock from the log only 6
+      without the pair 4405841 and 4405963: 75 times, moved companions 66.5 (53 to 79)
+  companion came up, 0 to 10 s: 11 times, by 6 different whales; most by one pair: 4405841 after 4400837 2, 4405910 after 4405883 2
+      by place: Gulf 9, Dominica, clock from shared sounds 2 | chances: Gulf 721, Dominica, clock from shared sounds 36, Dominica, clock from the log only 17
+      without the pair 4405841 and 4405963: 10 times, moved companions 4.0 (1 to 8)
+  companion came up, 10 to 60 s: 19 times, by 6 different whales; most by one pair: 4405963 after 4405841 4, 4405841 after 4405963 3
+      by place: Gulf 19 | chances: Gulf 721, Dominica, clock from shared sounds 36, Dominica, clock from the log only 17
+      without the pair 4405841 and 4405963: 12 times, moved companions 19.3 (12 to 28)
+  companion came up, 60 to 120 s: 30 times, by 8 different whales; most by one pair: 4405963 after 4405841 7, 4405883 after 4405910 5
+      by place: Gulf 29, Dominica, clock from shared sounds 1 | chances: Gulf 721, Dominica, clock from shared sounds 36, Dominica, clock from the log only 17
+      without the pair 4405841 and 4405963: 22 times, moved companions 23.1 (12 to 34)
+  companion came up, 120 to 300 s: 101 times, by 12 different whales; most by one pair: 4405883 after 4405910 23, 4405910 after 4405883 18
+      by place: Gulf 95, Dominica, clock from shared sounds 6 | chances: Gulf 721, Dominica, clock from shared sounds 36, Dominica, clock from the log only 17
+      without the pair 4405841 and 4405963: 87 times, moved companions 71.3 (58 to 88)

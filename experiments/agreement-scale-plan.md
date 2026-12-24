@@ -61,3 +61,7 @@ Added on 22 December 2026, after scoring and after the recount by @YevgeniyMovse
 - **X** is the caller's own latest earlier call in the episode. **Y**, the call just heard, is the latest call another caller started in the 5 s before. Only calls with Y different from X count.
 - **Kinds from elsewhere** are those of other callers' calls in the episode more than 15 s away on either side, leaving out kind X. The chance level is the share of them that has the kind the caller then made.
 - **Calls for the switching test** also need all four comparisons. A date needs at least 5 such calls.
+
+## Added 24 December, after the result
+
+A rule of the program that this plan left out ([#2602](https://github.com/DenisSergeevitch/whales2human/pull/2602)). **Calls of more than 10 clicks are all one kind**, whatever their rhythm: 152 of the 3,472 calls. @Danikanik found the gap in [#2598](https://github.com/DenisSergeevitch/whales2human/pull/2598). No result changes.

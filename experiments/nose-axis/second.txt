@@ -1,0 +1,44 @@
+27 files, 165 dives; 10 files with a turn that moves inside a dive, 64 dives in them
+
+published frame moves by   dives  tags  nose fixed on the tag fits better  mean miss: on the tag, in the file (m/s)
+   0 to 5    degrees            22     9                   11 of 22                             0.111 0.111
+   5 to 10   degrees            14     8                   11 of 14                             0.104 0.106
+  10 to 20   degrees            13     7                   12 of 13                             0.105 0.112
+  20 to 181  degrees            15     9                   15 of 15                             0.142 0.202
+
+control, slides planted in the other files: the frame that knows of the slide fits better
+   5 degrees   68 of 101
+  10 degrees   75 of 101
+  20 degrees   92 of 101
+  40 degrees   98 of 101
+
+dives in which the published frame moves by 10 degrees or more
+tag          start    end  moves  miss on the tag  in the file
+sw14_106b    14250  16740     37            0.102        0.134
+sw14_106b    17210  19380    127            0.325        0.488
+sw14_106b    19910  22195     37            0.126        0.137
+sw14_114b      120   3770     19            0.086        0.106
+sw14_114b    18850  21950     59            0.148        0.212
+sw15_061b      495   3320     11            0.126        0.131
+sw15_061b     4270   7310     39            0.155        0.176
+sw15_061b     7980  10490     21            0.121        0.151
+sw15_061b    11090  13975     16            0.116        0.123
+sw15_061b    18790  21490     25            0.154        0.158
+sw15_061c      435   3155     16            0.118        0.118   the file fits better
+sw15_061c     7260  10140     15            0.127        0.130
+sw15_061c    11560  14140     36            0.115        0.143
+sw15_061c    18280  21055     18            0.118        0.125
+sw15_090a     5770   9130     25            0.130        0.142
+sw15_090a     9760  12510     14            0.113        0.118
+sw15_090a    21320  24500     16            0.091        0.100
+sw15_090a    29785  33065     46            0.088        0.157
+sw15_090a    33605  36560     22            0.098        0.115
+sw15_091a     7815  10360     61            0.158        0.183
+sw15_100a     6835   9640     23            0.116        0.136
+sw15_100a    10165  12660     16            0.096        0.102
+sw16_103a      250   3605     29            0.084        0.116
+sw16_103a    11750  14500     10            0.105        0.111
+sw16_103a    15430  18380     19            0.099        0.113
+sw16_103a    19095  21950     11            0.078        0.085
+sw16_133a    17100  19510    166            0.206        0.576
+sw16_134a      310   3420     14            0.097        0.101

@@ -1,0 +1,14 @@
+two whales of one recording          +0.43 (+0.27 to +0.58), 344 pairs on 45 days
+  bearings 15 to 60 degrees apart    +0.44 (+0.29 to +0.61), 257 pairs on 41 days
+  bearings 60 degrees apart or more  +0.39 (-0.02 to +0.68), 87 pairs on 20 days
+  less than 1 km apart               +0.50 (+0.28 to +0.68), 201 pairs on 39 days
+  1 km apart or more                 +0.32 (+0.15 to +0.53), 143 pairs on 27 days
+  without the heaviest day (8%)   +0.43 (+0.26 to +0.59), 291 pairs on 44 days
+  without the three heaviest days    +0.47 (+0.29 to +0.63), 255 pairs on 42 days
+  days alike in sign: 34 of 45 above 0
+  other recordings of the day        +0.12 (+0.05 to +0.22), 3223 pairs on 66 days
+  whales three days or more apart    -0.01 (-0.02 to -0.00), 106893 pairs on 131 days
+  depth named from the other whale with the coefficient of the Escarpment, 0.44: 19% less squared error (4% to 32%)
+  sav: depth 358 m in the middle, spread 164 m, two whales of one recording differ by 92 m
+  wil: depth 239 m in the middle, spread 87 m, two whales of one recording differ by 58 m
+with echoes that do not fit left in    +0.34 (+0.17 to +0.50), 413 pairs on 54 days

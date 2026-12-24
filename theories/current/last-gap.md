@@ -39,6 +39,8 @@ We asked this after L5, on the same Dominica calls. If each whale had its own wa
 
 So in these call types it is a passing state and not a signature. A whale keeps the length of its last gap for some seconds and then lets it go.
 
+*Added 24 December 2026 ([T-2618](number-two.md)):* on the tag of 2 March 2015 the caller numbers start again in each conversation, so in four of five pairs of the last row "same caller" compared a number in one conversation with the same number in another, where it need not be the same whale. With each number read inside one conversation, the first three rows keep their answer (difference +.34, +.22, +.10). In the last row 5,880 of 30,575 pairs of one caller are left, and the difference between one caller and another is +.085, p .04, in place of +.056, p .12. Cuts at wrong moments do the same. So "not a signature" **cannot be told** from this row. The likeness still fades from +.34 to +.09. On that date the wearer, who is one whale for sure, stays alike at 100 to 1,000 s (+.27 in 4,780 pairs). That is one whale, seen after the run.
+
 The opening behaves differently. Calls of *different* whales in one recording share opening speed to some degree at every distance (+.10 to +.30), as if the setting had a tempo. They do not share endings.
 
 ## Where the variation goes

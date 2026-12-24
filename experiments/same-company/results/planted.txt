@@ -1,0 +1,3 @@
+groups 1: types 27, comparisons 932. Shared companions in 0, 5, 10, 20% of places: found 0, 1, 6, 8 of 8
+groups 2: types 38, comparisons 1499. Shared companions in 0, 5, 10, 20% of places: found 0, 2, 6, 8 of 8
+groups 3: types 48, comparisons 1750. Shared companions in 0, 5% of places: found 0, 1 of 8, stopped there

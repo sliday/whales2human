@@ -1,0 +1,33 @@
+PLANNED: interval by day against evening     +1.0% (-1.4% to +3.5%)  by day 228, evening 199, weeks 264
+VERDICT: 4% or more faster by day is excluded
+
+without a vote
+all paces, large males too                   -3.5% (-7.7% to +1.3%)  by day 281, evening 277, weeks 338
+intervals 0.8 s and more only                -2.0% (-6.6% to +2.9%)  by day 68, evening 89, weeks 137
+only wake                                    +0.6% (-5.0% to +6.4%)  by day 46, evening 37, weeks 55
+without wake                                 +1.2% (-1.5% to +3.8%)  by day 182, evening 162, weeks 209
+only saipan                                  +2.1% (-1.1% to +5.0%)  by day 99, evening 97, weeks 105
+without saipan                               +0.2% (-3.5% to +3.9%)  by day 129, evening 102, weeks 159
+only phr                                     -0.3% (-5.2% to +4.8%)  by day 80, evening 59, weeks 96
+without phr                                  +1.7% (-1.2% to +4.3%)  by day 148, evening 140, weeks 168
+only kauai                                   +5.2% (-9.3% to +25.7%)  by day 3, evening 6, weeks 8
+without kauai                                +1.0% (-1.4% to +3.4%)  by day 225, evening 193, weeks 256
+quieter half of the pieces                   +2.2% (-1.9% to +5.7%)  by day 136, evening 91, weeks 145
+noisier half                                 +0.5% (-3.3% to +4.0%)  by day 98, evening 117, weeks 155
+fewer sounds in the piece (alone or nearly)  +1.3% (-2.5% to +4.9%)  by day 100, evening 108, weeks 169
+more sounds                                  +0.8% (-2.3% to +3.7%)  by day 150, evening 112, weeks 178
+false split: 6 to 10.5 h against 10.5 to 15 h -0.2% (-3.7% to +3.4%)  by day 128, evening 115, weeks 176
+false split: 18 to 21 h against 21 to 24 h   -3.2% (-6.7% to -0.1%)  by day 108, evening 108, weeks 156
+
+mean interval by solar hour, below 0.8 s, against the deployment
+   6 to  9 h  -0.3%  (99 pieces)
+   9 to 12 h  +0.4%  (112 pieces)
+  12 to 15 h  +1.6%  (83 pieces)
+  18 to 20 h  -1.6%  (98 pieces)
+  20 to 22 h  -0.8%  (84 pieces)
+  22 to 24 h  +0.8%  (100 pieces)
+
+are two whales of one day alike, and does the clock explain it? 1 the same, 0 as strangers
+  1 to 3 hours apart                 +0.16 (-0.08 to +0.41), without the clock +0.17 (-0.05 to +0.42), 48 pairs in 33 weeks
+  3 to 18 hours apart                -0.09 (-0.25 to +0.14), without the clock -0.07 (-0.24 to +0.16), 150 pairs in 54 weeks
+  1 to 7 days apart, hour within 2   -0.06 (-0.19 to +0.06), without the clock -0.07 (-0.20 to +0.05), 245 pairs in 77 weeks

@@ -1,0 +1,6 @@
+187 pair-hours within 5 km, 14 pairs, 45 blocks, by encounter {'27 Mar 2007': 83, '2 Apr 2007': 43, '7 Apr 2007': 18, '20 Apr 2008': 34, '29 Apr 2008': 0, '28 Jun 2008': 9}
+own past foretells the next hour with weights [ 0.94 -0.25] ; pair-hours by ring {'0-1': 69, '1-2': 47, '2-5': 71, '5-10': 87, '10-20': 27, '20-80': 115, '80-300': 66}
+  shared part 0% of the news: found in 3% of 300 seas
+  shared part 10% of the news: found in 23% of 300 seas
+  shared part 20% of the news: found in 68% of 300 seas
+  shared part 30% of the news: found in 99% of 300 seas

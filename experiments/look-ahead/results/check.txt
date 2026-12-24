@@ -1,0 +1,2 @@
+Dominica: 22 tags, 1681 pairs, the one with the longer gap goes deeper in 55.0%, over half on 17, one-sided p 0.0056
+other seas: 44 tags, 11467 pairs, the one with the longer gap goes deeper in 50.1%, over half on 19, one-sided p 0.4642

@@ -1,0 +1,1336 @@
+{
+  "sha256": "96bbf264286eadc94c3d2d68229b133fa135733f759c0bad915c66ccd7a84acf",
+  "eligible_stream_keys": 196,
+  "continuous_sequence_runs": 919,
+  "raw_stream_keys": 196,
+  "duplicate_suffix_streams": 0,
+  "scoreable_dates": 184,
+  "scoreable_transitions": 9651,
+  "scoreable_streams": 185,
+  "primary_gain_bits": 0.25043032414568644,
+  "primary_ci95_bits": [
+    0.1937781128092184,
+    0.3069181332158927
+  ],
+  "primary_largest_date_omitted": "2000-04-09",
+  "primary_without_largest_date_bits": 0.2461479079296859,
+  "fair_gain_bits": -0.285914723882616,
+  "fair_ci95_bits": [
+    -0.32493723822137144,
+    -0.2480191033348401
+  ],
+  "fair_largest_date_omitted": "2000-04-09",
+  "fair_without_largest_date_bits": -0.2894913507970642,
+  "primary_negative_transition_gains": 3533,
+  "fair_negative_transition_gains": 5911,
+  "scoreable_dates_by_clan": {
+    "FP": 26,
+    "PALI": 13,
+    "PO": 15,
+    "REG": 49,
+    "RI": 19,
+    "SH": 46,
+    "SI": 16
+  },
+  "scoreable_transitions_by_clan": {
+    "FP": 1117,
+    "PALI": 848,
+    "PO": 613,
+    "REG": 3543,
+    "RI": 880,
+    "SH": 2245,
+    "SI": 405
+  },
+  "bootstrap_seed": 180514,
+  "bootstrap_draws": 10000,
+  "date_scores": [
+    {
+      "date": "1978-02-28",
+      "primary_bits": 0.4783718637298788,
+      "fair_bits": -0.42463128948774553,
+      "streams": 1,
+      "transitions": 16
+    },
+    {
+      "date": "1985-02-15",
+      "primary_bits": -0.39756740264537893,
+      "fair_bits": -0.34369579598245387,
+      "streams": 1,
+      "transitions": 8
+    },
+    {
+      "date": "1985-02-23",
+      "primary_bits": 0.6129721730075571,
+      "fair_bits": -0.15228409287230663,
+      "streams": 1,
+      "transitions": 60
+    },
+    {
+      "date": "1985-02-24",
+      "primary_bits": 0.294941185678517,
+      "fair_bits": -0.36212146643683474,
+      "streams": 1,
+      "transitions": 8
+    },
+    {
+      "date": "1985-03-08",
+      "primary_bits": 0.44090155821230564,
+      "fair_bits": -0.22833008583416908,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "1985-03-09",
+      "primary_bits": 0.6505625475495733,
+      "fair_bits": -0.24010792566009256,
+      "streams": 1,
+      "transitions": 23
+    },
+    {
+      "date": "1985-03-10",
+      "primary_bits": -0.19697790238094776,
+      "fair_bits": -0.7781477023079721,
+      "streams": 1,
+      "transitions": 5
+    },
+    {
+      "date": "1985-03-11",
+      "primary_bits": 0.2736958098028526,
+      "fair_bits": -0.35765680143865675,
+      "streams": 1,
+      "transitions": 73
+    },
+    {
+      "date": "1985-03-21",
+      "primary_bits": 0.8495836336990018,
+      "fair_bits": -0.45751208610318267,
+      "streams": 1,
+      "transitions": 11
+    },
+    {
+      "date": "1985-03-23",
+      "primary_bits": 0.8124370847022696,
+      "fair_bits": -0.31375785507884546,
+      "streams": 1,
+      "transitions": 35
+    },
+    {
+      "date": "1985-03-24",
+      "primary_bits": 0.6394060589349648,
+      "fair_bits": -0.30087229995098796,
+      "streams": 1,
+      "transitions": 45
+    },
+    {
+      "date": "1985-03-25",
+      "primary_bits": 0.4950776159028477,
+      "fair_bits": -0.3014732188016662,
+      "streams": 1,
+      "transitions": 10
+    },
+    {
+      "date": "1985-03-29",
+      "primary_bits": 0.722017283779436,
+      "fair_bits": -0.23917266011220628,
+      "streams": 1,
+      "transitions": 75
+    },
+    {
+      "date": "1985-03-30",
+      "primary_bits": 1.1428722361671177,
+      "fair_bits": -0.03548892221605729,
+      "streams": 1,
+      "transitions": 15
+    },
+    {
+      "date": "1985-03-31",
+      "primary_bits": 0.9848753091144138,
+      "fair_bits": -0.16891398096579,
+      "streams": 1,
+      "transitions": 34
+    },
+    {
+      "date": "1985-04-12",
+      "primary_bits": 0.5723950316347088,
+      "fair_bits": -0.13142300771487292,
+      "streams": 1,
+      "transitions": 4
+    },
+    {
+      "date": "1985-04-14",
+      "primary_bits": 0.5552348653069087,
+      "fair_bits": -0.35496614510823904,
+      "streams": 1,
+      "transitions": 107
+    },
+    {
+      "date": "1985-04-16",
+      "primary_bits": -0.15291173174556588,
+      "fair_bits": -0.20641060958990795,
+      "streams": 1,
+      "transitions": 31
+    },
+    {
+      "date": "1985-04-17",
+      "primary_bits": 0.44434517092637904,
+      "fair_bits": -0.13717663874074026,
+      "streams": 1,
+      "transitions": 16
+    },
+    {
+      "date": "1985-04-19",
+      "primary_bits": 0.22823968575817238,
+      "fair_bits": -0.4014657690907484,
+      "streams": 1,
+      "transitions": 5
+    },
+    {
+      "date": "1985-04-20",
+      "primary_bits": 0.26734858069424855,
+      "fair_bits": -0.3793546764546807,
+      "streams": 1,
+      "transitions": 57
+    },
+    {
+      "date": "1987-01-06",
+      "primary_bits": 0.812374302547156,
+      "fair_bits": -0.275251436875179,
+      "streams": 1,
+      "transitions": 111
+    },
+    {
+      "date": "1987-01-07",
+      "primary_bits": 0.6964057406403543,
+      "fair_bits": -0.16580811138830542,
+      "streams": 1,
+      "transitions": 35
+    },
+    {
+      "date": "1987-01-09",
+      "primary_bits": 0.986291849384047,
+      "fair_bits": -0.27119154022257347,
+      "streams": 1,
+      "transitions": 62
+    },
+    {
+      "date": "1987-01-23",
+      "primary_bits": 0.8163763335166577,
+      "fair_bits": -0.35466851207401734,
+      "streams": 1,
+      "transitions": 12
+    },
+    {
+      "date": "1987-01-24",
+      "primary_bits": 0.6716912294161635,
+      "fair_bits": -0.21512384561489395,
+      "streams": 1,
+      "transitions": 32
+    },
+    {
+      "date": "1987-02-07",
+      "primary_bits": 0.46519703855306727,
+      "fair_bits": -0.5348584485832538,
+      "streams": 1,
+      "transitions": 45
+    },
+    {
+      "date": "1987-02-11",
+      "primary_bits": 0.8720397588823939,
+      "fair_bits": -0.22568962168410658,
+      "streams": 1,
+      "transitions": 32
+    },
+    {
+      "date": "1987-02-13",
+      "primary_bits": 1.0460063959631338,
+      "fair_bits": -0.28925806201407855,
+      "streams": 1,
+      "transitions": 1
+    },
+    {
+      "date": "1987-03-22",
+      "primary_bits": 0.46324834276801763,
+      "fair_bits": -0.45698032353564455,
+      "streams": 1,
+      "transitions": 44
+    },
+    {
+      "date": "1987-04-16",
+      "primary_bits": 0.09776514951770116,
+      "fair_bits": -0.3454771252875491,
+      "streams": 1,
+      "transitions": 184
+    },
+    {
+      "date": "1987-04-17",
+      "primary_bits": 0.6137098262246532,
+      "fair_bits": -0.48952169954603636,
+      "streams": 1,
+      "transitions": 5
+    },
+    {
+      "date": "1987-04-18",
+      "primary_bits": 0.29058020465167206,
+      "fair_bits": -0.4600565174351039,
+      "streams": 1,
+      "transitions": 97
+    },
+    {
+      "date": "1987-04-19",
+      "primary_bits": 0.6977051926953278,
+      "fair_bits": -0.4345907395698512,
+      "streams": 1,
+      "transitions": 7
+    },
+    {
+      "date": "1987-04-20",
+      "primary_bits": -0.10764724330099297,
+      "fair_bits": -0.18920845609424142,
+      "streams": 1,
+      "transitions": 23
+    },
+    {
+      "date": "1987-04-26",
+      "primary_bits": 0.37045256970736845,
+      "fair_bits": -0.09035753399603502,
+      "streams": 1,
+      "transitions": 51
+    },
+    {
+      "date": "1987-04-28",
+      "primary_bits": 0.12037732490491172,
+      "fair_bits": -0.5330521494812654,
+      "streams": 1,
+      "transitions": 32
+    },
+    {
+      "date": "1987-05-02",
+      "primary_bits": 0.8468518975905662,
+      "fair_bits": -0.2091750057304547,
+      "streams": 1,
+      "transitions": 22
+    },
+    {
+      "date": "1987-05-12",
+      "primary_bits": 0.6299024642372318,
+      "fair_bits": -0.34856746047866793,
+      "streams": 1,
+      "transitions": 24
+    },
+    {
+      "date": "1987-05-13",
+      "primary_bits": 0.5964471829464648,
+      "fair_bits": -0.3208844637027896,
+      "streams": 1,
+      "transitions": 29
+    },
+    {
+      "date": "1987-05-30",
+      "primary_bits": -0.635624700854143,
+      "fair_bits": -0.9429041061889621,
+      "streams": 1,
+      "transitions": 3
+    },
+    {
+      "date": "1987-06-03",
+      "primary_bits": 0.4034305146847354,
+      "fair_bits": -0.42354216603550704,
+      "streams": 1,
+      "transitions": 26
+    },
+    {
+      "date": "1987-06-04",
+      "primary_bits": 0.3884464782559456,
+      "fair_bits": -0.3871771642842426,
+      "streams": 1,
+      "transitions": 61
+    },
+    {
+      "date": "1987-06-17",
+      "primary_bits": -0.04526568144135565,
+      "fair_bits": -0.10726294936213854,
+      "streams": 1,
+      "transitions": 4
+    },
+    {
+      "date": "1987-06-27",
+      "primary_bits": 0.10838399621774247,
+      "fair_bits": -0.5267180229401541,
+      "streams": 1,
+      "transitions": 16
+    },
+    {
+      "date": "1989-04-17",
+      "primary_bits": 0.6213656722148572,
+      "fair_bits": -0.2257688498298224,
+      "streams": 1,
+      "transitions": 11
+    },
+    {
+      "date": "1989-04-20",
+      "primary_bits": -0.2583840953752761,
+      "fair_bits": -0.00927892709994997,
+      "streams": 1,
+      "transitions": 39
+    },
+    {
+      "date": "1989-04-21",
+      "primary_bits": 0.12222611913270096,
+      "fair_bits": -0.4464930352984514,
+      "streams": 1,
+      "transitions": 43
+    },
+    {
+      "date": "1989-04-22",
+      "primary_bits": 0.03553775879358368,
+      "fair_bits": -0.41451344250323124,
+      "streams": 1,
+      "transitions": 57
+    },
+    {
+      "date": "1989-04-27",
+      "primary_bits": 0.1925386265907912,
+      "fair_bits": -0.2408323854388458,
+      "streams": 1,
+      "transitions": 55
+    },
+    {
+      "date": "1989-04-29",
+      "primary_bits": 0.6543402944522578,
+      "fair_bits": -0.37679103056608443,
+      "streams": 1,
+      "transitions": 75
+    },
+    {
+      "date": "1989-05-01",
+      "primary_bits": 0.9285619424560643,
+      "fair_bits": -0.13512056376193557,
+      "streams": 1,
+      "transitions": 66
+    },
+    {
+      "date": "1989-05-02",
+      "primary_bits": -0.6934958155028901,
+      "fair_bits": -2.1453537686734734,
+      "streams": 1,
+      "transitions": 1
+    },
+    {
+      "date": "1989-05-04",
+      "primary_bits": 0.7585310308986518,
+      "fair_bits": -0.019460556287097253,
+      "streams": 1,
+      "transitions": 16
+    },
+    {
+      "date": "1989-05-05",
+      "primary_bits": 0.8586368406143023,
+      "fair_bits": -0.10618212065083449,
+      "streams": 1,
+      "transitions": 48
+    },
+    {
+      "date": "1991-01-30",
+      "primary_bits": 0.11263985711766185,
+      "fair_bits": -0.3018654667156676,
+      "streams": 1,
+      "transitions": 86
+    },
+    {
+      "date": "1991-02-03",
+      "primary_bits": 0.5330841142087539,
+      "fair_bits": -0.06278661097310848,
+      "streams": 1,
+      "transitions": 28
+    },
+    {
+      "date": "1991-02-15",
+      "primary_bits": 0.6555403522838114,
+      "fair_bits": -0.1268232153038474,
+      "streams": 1,
+      "transitions": 57
+    },
+    {
+      "date": "1991-02-22",
+      "primary_bits": 0.036958060815453234,
+      "fair_bits": -0.35603243967055676,
+      "streams": 1,
+      "transitions": 29
+    },
+    {
+      "date": "1991-03-08",
+      "primary_bits": 0.5357652168965851,
+      "fair_bits": -0.2661426567042274,
+      "streams": 1,
+      "transitions": 23
+    },
+    {
+      "date": "1991-04-05",
+      "primary_bits": 0.8348185115989243,
+      "fair_bits": -0.19694933479554053,
+      "streams": 1,
+      "transitions": 170
+    },
+    {
+      "date": "1991-04-06",
+      "primary_bits": 0.6149246895378833,
+      "fair_bits": 0.09948772427157666,
+      "streams": 1,
+      "transitions": 3
+    },
+    {
+      "date": "1991-04-13",
+      "primary_bits": 0.04304845380261986,
+      "fair_bits": -0.4558415874756759,
+      "streams": 1,
+      "transitions": 28
+    },
+    {
+      "date": "1992-06-24",
+      "primary_bits": 0.18337090424257538,
+      "fair_bits": -0.3099003485920106,
+      "streams": 1,
+      "transitions": 122
+    },
+    {
+      "date": "1992-09-11",
+      "primary_bits": 0.6287974384086218,
+      "fair_bits": 0.035930520296251496,
+      "streams": 1,
+      "transitions": 123
+    },
+    {
+      "date": "1992-09-12",
+      "primary_bits": 0.1991323007615725,
+      "fair_bits": -0.26894247557276957,
+      "streams": 1,
+      "transitions": 86
+    },
+    {
+      "date": "1992-09-14",
+      "primary_bits": -0.5528385067435193,
+      "fair_bits": -0.5207623511819758,
+      "streams": 1,
+      "transitions": 35
+    },
+    {
+      "date": "1992-10-02",
+      "primary_bits": 0.10402700745941103,
+      "fair_bits": -0.3877242707406791,
+      "streams": 1,
+      "transitions": 62
+    },
+    {
+      "date": "1992-10-03",
+      "primary_bits": 0.08390187102701227,
+      "fair_bits": 0.002772248346509886,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "1992-10-04",
+      "primary_bits": 0.17650885896425256,
+      "fair_bits": -0.014404418845245015,
+      "streams": 1,
+      "transitions": 27
+    },
+    {
+      "date": "1992-10-22",
+      "primary_bits": -0.20183781922372385,
+      "fair_bits": -0.24364259008896227,
+      "streams": 1,
+      "transitions": 58
+    },
+    {
+      "date": "1993-01-11",
+      "primary_bits": 0.10776394614968858,
+      "fair_bits": -0.3444515008371807,
+      "streams": 1,
+      "transitions": 26
+    },
+    {
+      "date": "1993-02-04",
+      "primary_bits": -0.4962654812939863,
+      "fair_bits": -0.5970799046858,
+      "streams": 1,
+      "transitions": 27
+    },
+    {
+      "date": "1993-02-26",
+      "primary_bits": -0.3926682805428241,
+      "fair_bits": -0.982093056221442,
+      "streams": 1,
+      "transitions": 3
+    },
+    {
+      "date": "1993-03-28",
+      "primary_bits": 0.041077372215983586,
+      "fair_bits": -0.34951201070873267,
+      "streams": 1,
+      "transitions": 94
+    },
+    {
+      "date": "1993-04-13",
+      "primary_bits": 0.15563081861144126,
+      "fair_bits": -0.3496837863138225,
+      "streams": 1,
+      "transitions": 54
+    },
+    {
+      "date": "1993-04-15",
+      "primary_bits": -0.184610623761139,
+      "fair_bits": -0.526249736344017,
+      "streams": 1,
+      "transitions": 83
+    },
+    {
+      "date": "1993-04-16",
+      "primary_bits": 0.7419604147249933,
+      "fair_bits": -0.06529046656975035,
+      "streams": 1,
+      "transitions": 50
+    },
+    {
+      "date": "1993-04-19",
+      "primary_bits": -0.07342098292262109,
+      "fair_bits": -0.18078276259202644,
+      "streams": 1,
+      "transitions": 10
+    },
+    {
+      "date": "1993-04-23",
+      "primary_bits": 0.04979316864106357,
+      "fair_bits": 0.15853246414509564,
+      "streams": 1,
+      "transitions": 5
+    },
+    {
+      "date": "1993-04-24",
+      "primary_bits": 0.7725942141069037,
+      "fair_bits": 0.19264914357775645,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "1993-04-26",
+      "primary_bits": 0.20856451892100178,
+      "fair_bits": -0.6133777711678112,
+      "streams": 1,
+      "transitions": 43
+    },
+    {
+      "date": "1993-04-27",
+      "primary_bits": 0.4881891762537682,
+      "fair_bits": -0.3720324617777279,
+      "streams": 1,
+      "transitions": 42
+    },
+    {
+      "date": "1993-04-28",
+      "primary_bits": 0.09357124715991683,
+      "fair_bits": -0.5402375437518933,
+      "streams": 1,
+      "transitions": 48
+    },
+    {
+      "date": "1995-04-27",
+      "primary_bits": 0.9328970049203659,
+      "fair_bits": -0.16085520825615243,
+      "streams": 1,
+      "transitions": 45
+    },
+    {
+      "date": "1995-04-28",
+      "primary_bits": 0.5364706267916263,
+      "fair_bits": -0.008487787570887376,
+      "streams": 1,
+      "transitions": 25
+    },
+    {
+      "date": "1995-04-29",
+      "primary_bits": -0.13286182539471947,
+      "fair_bits": -0.30739246777793255,
+      "streams": 1,
+      "transitions": 22
+    },
+    {
+      "date": "1995-04-30",
+      "primary_bits": -0.08162480507210726,
+      "fair_bits": -0.4667835354732793,
+      "streams": 1,
+      "transitions": 10
+    },
+    {
+      "date": "1995-05-28",
+      "primary_bits": 0.8367981334646565,
+      "fair_bits": -0.150998062086786,
+      "streams": 1,
+      "transitions": 81
+    },
+    {
+      "date": "1995-05-30",
+      "primary_bits": 0.7190494800555706,
+      "fair_bits": -0.083272596740737,
+      "streams": 1,
+      "transitions": 72
+    },
+    {
+      "date": "1995-06-01",
+      "primary_bits": 0.5879976142836797,
+      "fair_bits": -0.25253086231751753,
+      "streams": 1,
+      "transitions": 27
+    },
+    {
+      "date": "1995-06-02",
+      "primary_bits": 0.8844505795847813,
+      "fair_bits": -0.14809556201554175,
+      "streams": 1,
+      "transitions": 41
+    },
+    {
+      "date": "1999-03-10",
+      "primary_bits": 0.3822026596376152,
+      "fair_bits": -0.39547664242791264,
+      "streams": 1,
+      "transitions": 41
+    },
+    {
+      "date": "1999-03-13",
+      "primary_bits": 0.5975235883616782,
+      "fair_bits": 0.1834664429056648,
+      "streams": 1,
+      "transitions": 37
+    },
+    {
+      "date": "1999-03-14",
+      "primary_bits": -0.13303187080579035,
+      "fair_bits": -0.6911987130934615,
+      "streams": 1,
+      "transitions": 24
+    },
+    {
+      "date": "1999-03-15",
+      "primary_bits": 0.09491002257298164,
+      "fair_bits": -0.5491360046183739,
+      "streams": 1,
+      "transitions": 55
+    },
+    {
+      "date": "1999-03-16",
+      "primary_bits": -0.04638145544646055,
+      "fair_bits": -0.4748225586309149,
+      "streams": 1,
+      "transitions": 9
+    },
+    {
+      "date": "1999-03-18",
+      "primary_bits": 0.02800475930120811,
+      "fair_bits": -0.5476774762333428,
+      "streams": 1,
+      "transitions": 25
+    },
+    {
+      "date": "1999-03-19",
+      "primary_bits": 0.2844711489696361,
+      "fair_bits": -0.3804886129696199,
+      "streams": 1,
+      "transitions": 53
+    },
+    {
+      "date": "1999-03-20",
+      "primary_bits": 0.4647671345193031,
+      "fair_bits": -0.3856475521661715,
+      "streams": 1,
+      "transitions": 21
+    },
+    {
+      "date": "1999-03-28",
+      "primary_bits": 0.1332037916490982,
+      "fair_bits": -0.4293122591860205,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "1999-04-06",
+      "primary_bits": 0.1773460723695426,
+      "fair_bits": -0.19829704197041642,
+      "streams": 1,
+      "transitions": 7
+    },
+    {
+      "date": "1999-10-23",
+      "primary_bits": -0.20148288840962764,
+      "fair_bits": -0.08142899695087873,
+      "streams": 1,
+      "transitions": 106
+    },
+    {
+      "date": "2000-03-31",
+      "primary_bits": 0.6859415023547282,
+      "fair_bits": -0.1883825082960761,
+      "streams": 1,
+      "transitions": 7
+    },
+    {
+      "date": "2000-04-09",
+      "primary_bits": 1.0341124916737776,
+      "fair_bits": 0.36860800146140044,
+      "streams": 1,
+      "transitions": 829
+    },
+    {
+      "date": "2000-04-10",
+      "primary_bits": 1.0336899265920416,
+      "fair_bits": 0.11250524604972638,
+      "streams": 1,
+      "transitions": 285
+    },
+    {
+      "date": "2000-05-19",
+      "primary_bits": 0.0630003921829593,
+      "fair_bits": -0.34332128844287585,
+      "streams": 1,
+      "transitions": 18
+    },
+    {
+      "date": "2000-06-26",
+      "primary_bits": -0.2284544151355079,
+      "fair_bits": -0.04550416728561018,
+      "streams": 1,
+      "transitions": 90
+    },
+    {
+      "date": "2000-07-02",
+      "primary_bits": -0.011086728040511216,
+      "fair_bits": -0.6451650447098759,
+      "streams": 1,
+      "transitions": 41
+    },
+    {
+      "date": "2000-07-06",
+      "primary_bits": 0.29286615512096204,
+      "fair_bits": -0.37257722022517636,
+      "streams": 1,
+      "transitions": 40
+    },
+    {
+      "date": "2000-07-21",
+      "primary_bits": 1.2667718198030369,
+      "fair_bits": 0.20436331752159315,
+      "streams": 1,
+      "transitions": 299
+    },
+    {
+      "date": "2000-08-05",
+      "primary_bits": 0.5342370084548484,
+      "fair_bits": -0.1335886010535543,
+      "streams": 1,
+      "transitions": 3
+    },
+    {
+      "date": "2000-08-07",
+      "primary_bits": -0.21772328735003338,
+      "fair_bits": -0.5121721161345182,
+      "streams": 1,
+      "transitions": 4
+    },
+    {
+      "date": "2000-08-24",
+      "primary_bits": 0.2164939466806015,
+      "fair_bits": -0.0862589006427075,
+      "streams": 2,
+      "transitions": 97
+    },
+    {
+      "date": "2000-08-25",
+      "primary_bits": 0.06398282037643421,
+      "fair_bits": 0.04968604365983781,
+      "streams": 1,
+      "transitions": 2
+    },
+    {
+      "date": "2000-10-03",
+      "primary_bits": 0.09410764349094843,
+      "fair_bits": -0.15433769201450095,
+      "streams": 1,
+      "transitions": 488
+    },
+    {
+      "date": "2000-11-07",
+      "primary_bits": -0.46176147754168767,
+      "fair_bits": -0.10661383493581285,
+      "streams": 1,
+      "transitions": 305
+    },
+    {
+      "date": "2000-11-28",
+      "primary_bits": 0.033321229019385154,
+      "fair_bits": -0.3813713853405749,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "2001-02-09",
+      "primary_bits": -0.1315254985096707,
+      "fair_bits": -0.01030809336562738,
+      "streams": 1,
+      "transitions": 8
+    },
+    {
+      "date": "2001-02-11",
+      "primary_bits": -0.18545913246051896,
+      "fair_bits": 0.043000106403163825,
+      "streams": 1,
+      "transitions": 14
+    },
+    {
+      "date": "2001-03-07",
+      "primary_bits": 0.07492170614455786,
+      "fair_bits": -0.3424030656170804,
+      "streams": 1,
+      "transitions": 7
+    },
+    {
+      "date": "2001-03-12",
+      "primary_bits": 0.2449119007242576,
+      "fair_bits": -0.2264727343062216,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "2001-03-15",
+      "primary_bits": 0.7137020300243889,
+      "fair_bits": -0.2509207369390764,
+      "streams": 1,
+      "transitions": 39
+    },
+    {
+      "date": "2001-05-04",
+      "primary_bits": 0.588935711841644,
+      "fair_bits": -0.3114890099518076,
+      "streams": 1,
+      "transitions": 29
+    },
+    {
+      "date": "2001-05-05",
+      "primary_bits": 0.8522933798578975,
+      "fair_bits": 0.015180376150262439,
+      "streams": 1,
+      "transitions": 13
+    },
+    {
+      "date": "2001-05-20",
+      "primary_bits": -0.2535838690450432,
+      "fair_bits": -0.2940779970932907,
+      "streams": 1,
+      "transitions": 6
+    },
+    {
+      "date": "2001-05-30",
+      "primary_bits": -0.001979061197209356,
+      "fair_bits": 0.019376831174820114,
+      "streams": 1,
+      "transitions": 10
+    },
+    {
+      "date": "2003-07-01",
+      "primary_bits": -0.07306531573916017,
+      "fair_bits": -0.3101483361801686,
+      "streams": 1,
+      "transitions": 136
+    },
+    {
+      "date": "2003-07-02",
+      "primary_bits": -0.07395616803375475,
+      "fair_bits": -0.35539798281072515,
+      "streams": 1,
+      "transitions": 47
+    },
+    {
+      "date": "2003-07-29",
+      "primary_bits": -0.002671064132784831,
+      "fair_bits": -0.520885490818661,
+      "streams": 1,
+      "transitions": 62
+    },
+    {
+      "date": "2003-08-09",
+      "primary_bits": -0.5196801578594735,
+      "fair_bits": -0.27547224144774035,
+      "streams": 1,
+      "transitions": 113
+    },
+    {
+      "date": "2003-08-23",
+      "primary_bits": -0.026520964276457757,
+      "fair_bits": -0.49691562758379826,
+      "streams": 1,
+      "transitions": 12
+    },
+    {
+      "date": "2003-09-02",
+      "primary_bits": 0.010570278557309791,
+      "fair_bits": -0.10341446564100983,
+      "streams": 1,
+      "transitions": 126
+    },
+    {
+      "date": "2003-09-03",
+      "primary_bits": 0.1497522072041921,
+      "fair_bits": -0.2910852242725148,
+      "streams": 1,
+      "transitions": 175
+    },
+    {
+      "date": "2006-09-08",
+      "primary_bits": -0.23357756072264235,
+      "fair_bits": -0.15741464165768285,
+      "streams": 1,
+      "transitions": 13
+    },
+    {
+      "date": "2007-02-09",
+      "primary_bits": -0.13648864555792697,
+      "fair_bits": 0.07904668682968924,
+      "streams": 1,
+      "transitions": 46
+    },
+    {
+      "date": "2007-02-17",
+      "primary_bits": -0.6782648191393195,
+      "fair_bits": -0.5674106442086193,
+      "streams": 1,
+      "transitions": 2
+    },
+    {
+      "date": "2007-04-29",
+      "primary_bits": 0.44894374582875013,
+      "fair_bits": -0.4767585079215211,
+      "streams": 1,
+      "transitions": 24
+    },
+    {
+      "date": "2007-05-04",
+      "primary_bits": 0.3638620987657542,
+      "fair_bits": -0.3635581515459558,
+      "streams": 1,
+      "transitions": 64
+    },
+    {
+      "date": "2007-05-07",
+      "primary_bits": 0.18425848068062545,
+      "fair_bits": -0.3950710923682858,
+      "streams": 1,
+      "transitions": 58
+    },
+    {
+      "date": "2007-05-21",
+      "primary_bits": 0.3439847679491641,
+      "fair_bits": -0.4309984559353461,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "2007-05-24",
+      "primary_bits": 0.30277320275932956,
+      "fair_bits": -0.44171955110035926,
+      "streams": 1,
+      "transitions": 64
+    },
+    {
+      "date": "2007-05-26",
+      "primary_bits": 0.10732590073433791,
+      "fair_bits": -0.472206979082494,
+      "streams": 1,
+      "transitions": 127
+    },
+    {
+      "date": "2007-10-11",
+      "primary_bits": 0.0008099358476119444,
+      "fair_bits": -0.2801967143884375,
+      "streams": 1,
+      "transitions": 47
+    },
+    {
+      "date": "2007-10-15",
+      "primary_bits": 0.5858218276336152,
+      "fair_bits": 0.45446967964810575,
+      "streams": 1,
+      "transitions": 7
+    },
+    {
+      "date": "2008-05-16",
+      "primary_bits": 0.20630357909984232,
+      "fair_bits": -0.43836917911035034,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "2008-05-18",
+      "primary_bits": 0.3437326804654257,
+      "fair_bits": -0.4413849383226728,
+      "streams": 1,
+      "transitions": 22
+    },
+    {
+      "date": "2008-06-13",
+      "primary_bits": 0.30606080866127183,
+      "fair_bits": -0.498797185171656,
+      "streams": 1,
+      "transitions": 41
+    },
+    {
+      "date": "2008-09-20",
+      "primary_bits": -0.17937328650131748,
+      "fair_bits": -0.17648380112645037,
+      "streams": 1,
+      "transitions": 15
+    },
+    {
+      "date": "2008-09-22",
+      "primary_bits": 0.12640809707161135,
+      "fair_bits": -0.10099621647334317,
+      "streams": 1,
+      "transitions": 25
+    },
+    {
+      "date": "2008-09-25",
+      "primary_bits": -0.24257298767867372,
+      "fair_bits": -0.904287665817239,
+      "streams": 1,
+      "transitions": 1
+    },
+    {
+      "date": "2010-09-11",
+      "primary_bits": 0.31125308821971526,
+      "fair_bits": -0.6907308778367693,
+      "streams": 1,
+      "transitions": 5
+    },
+    {
+      "date": "2010-09-16",
+      "primary_bits": 0.09392085794871777,
+      "fair_bits": -0.637864915638229,
+      "streams": 1,
+      "transitions": 4
+    },
+    {
+      "date": "2011-10-03",
+      "primary_bits": -0.15493751248396626,
+      "fair_bits": 0.4835430887841159,
+      "streams": 1,
+      "transitions": 6
+    },
+    {
+      "date": "2012-01-30",
+      "primary_bits": 0.15003073312647552,
+      "fair_bits": 0.0022722172912444105,
+      "streams": 1,
+      "transitions": 2
+    },
+    {
+      "date": "2013-02-11",
+      "primary_bits": 0.11775166100753241,
+      "fair_bits": -0.49989734088745713,
+      "streams": 1,
+      "transitions": 120
+    },
+    {
+      "date": "2013-02-12",
+      "primary_bits": 0.1491838457179537,
+      "fair_bits": -0.443414034912874,
+      "streams": 1,
+      "transitions": 63
+    },
+    {
+      "date": "2013-02-13",
+      "primary_bits": 0.05670623288337063,
+      "fair_bits": -0.4322433431602297,
+      "streams": 1,
+      "transitions": 118
+    },
+    {
+      "date": "2013-02-14",
+      "primary_bits": 0.2723967379301163,
+      "fair_bits": -0.27406591949777354,
+      "streams": 1,
+      "transitions": 19
+    },
+    {
+      "date": "2013-02-15",
+      "primary_bits": 0.06130158281996276,
+      "fair_bits": -0.35109309738168326,
+      "streams": 1,
+      "transitions": 170
+    },
+    {
+      "date": "2013-02-16",
+      "primary_bits": -0.09055336861145472,
+      "fair_bits": -0.48016340390468076,
+      "streams": 1,
+      "transitions": 150
+    },
+    {
+      "date": "2013-02-17",
+      "primary_bits": 0.05121342043574588,
+      "fair_bits": -0.1539866792756284,
+      "streams": 1,
+      "transitions": 39
+    },
+    {
+      "date": "2013-02-18",
+      "primary_bits": 0.03220674359733244,
+      "fair_bits": -0.25430739550135756,
+      "streams": 1,
+      "transitions": 57
+    },
+    {
+      "date": "2013-02-19",
+      "primary_bits": 0.02783595232819143,
+      "fair_bits": -0.13385053933138916,
+      "streams": 1,
+      "transitions": 48
+    },
+    {
+      "date": "2013-04-05",
+      "primary_bits": -0.0826912490322207,
+      "fair_bits": -0.32698930518138086,
+      "streams": 1,
+      "transitions": 23
+    },
+    {
+      "date": "2013-04-09",
+      "primary_bits": -0.25875800540664157,
+      "fair_bits": -0.03969030612030003,
+      "streams": 1,
+      "transitions": 4
+    },
+    {
+      "date": "2013-04-10",
+      "primary_bits": 0.10765225803532302,
+      "fair_bits": -0.0628269494413485,
+      "streams": 1,
+      "transitions": 22
+    },
+    {
+      "date": "2013-04-11",
+      "primary_bits": 0.07269581232423517,
+      "fair_bits": -0.2301498197190785,
+      "streams": 1,
+      "transitions": 75
+    },
+    {
+      "date": "2013-04-12",
+      "primary_bits": 0.005256752952050564,
+      "fair_bits": -0.05023508000753087,
+      "streams": 1,
+      "transitions": 40
+    },
+    {
+      "date": "2013-05-22",
+      "primary_bits": -0.05158628642523491,
+      "fair_bits": -0.10527742906561567,
+      "streams": 1,
+      "transitions": 93
+    },
+    {
+      "date": "2014-01-18",
+      "primary_bits": -0.09685299520561255,
+      "fair_bits": -0.27359070531407004,
+      "streams": 1,
+      "transitions": 57
+    },
+    {
+      "date": "2014-01-19",
+      "primary_bits": 0.001065779929803222,
+      "fair_bits": -0.3698595903761629,
+      "streams": 1,
+      "transitions": 21
+    },
+    {
+      "date": "2014-03-21",
+      "primary_bits": 0.190531406630143,
+      "fair_bits": -0.31029535870373826,
+      "streams": 1,
+      "transitions": 23
+    },
+    {
+      "date": "2014-03-30",
+      "primary_bits": 0.15043448614455332,
+      "fair_bits": -0.41578552061342755,
+      "streams": 1,
+      "transitions": 64
+    },
+    {
+      "date": "2014-03-31",
+      "primary_bits": 0.28679665788936304,
+      "fair_bits": -0.356596886682251,
+      "streams": 1,
+      "transitions": 31
+    },
+    {
+      "date": "2014-05-08",
+      "primary_bits": 0.04447562347718486,
+      "fair_bits": -0.14682948394260933,
+      "streams": 1,
+      "transitions": 14
+    },
+    {
+      "date": "2014-05-11",
+      "primary_bits": 0.23242675977200455,
+      "fair_bits": -0.12324550201842384,
+      "streams": 1,
+      "transitions": 17
+    },
+    {
+      "date": "2014-05-12",
+      "primary_bits": 0.3723271369294824,
+      "fair_bits": -0.36639104971639963,
+      "streams": 1,
+      "transitions": 13
+    },
+    {
+      "date": "2014-05-14",
+      "primary_bits": -0.1897446219490662,
+      "fair_bits": -0.22401263431185442,
+      "streams": 1,
+      "transitions": 33
+    },
+    {
+      "date": "2014-05-15",
+      "primary_bits": 0.3376324486689815,
+      "fair_bits": -0.33237157495570635,
+      "streams": 1,
+      "transitions": 26
+    },
+    {
+      "date": "2014-05-16",
+      "primary_bits": 0.09595586706774796,
+      "fair_bits": -0.411963693676648,
+      "streams": 1,
+      "transitions": 101
+    },
+    {
+      "date": "2014-05-17",
+      "primary_bits": 0.04517480337994018,
+      "fair_bits": -0.13211333054912175,
+      "streams": 1,
+      "transitions": 23
+    },
+    {
+      "date": "2014-05-18",
+      "primary_bits": 0.26948847391423913,
+      "fair_bits": -0.39248720898050243,
+      "streams": 1,
+      "transitions": 22
+    },
+    {
+      "date": "2017-10-28",
+      "primary_bits": 0.14487993152246664,
+      "fair_bits": -0.010338986575146045,
+      "streams": 1,
+      "transitions": 21
+    }
+  ]
+}

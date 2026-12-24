@@ -1,0 +1,278 @@
+clip,judged_call,start,state,depth_m,rate_m_per_s,mean_contrast
+sw140a_Coda_2,1,slower,not deeper,210.21,-1.176,1.375
+sw140a_Coda_2,2,slower,not deeper,204.05,-1.189,1.375
+sw140a_Coda_2,3,slower,not deeper,194.81,-1.177,1.375
+sw140a_Coda_2,4,slower,not deeper,191.73,-1.262,1.375
+sw140a_Coda_2,5,slower,not deeper,185.19,-1.153,1.375
+sw140a_Coda_2,6,slower,not deeper,180.18,-1.299,1.391
+sw140a_Coda_2,7,slower,not deeper,176.72,-1.287,1.414
+sw140a_Coda_2,8,slower,not deeper,172.87,-1.302,1.438
+sw140a_Coda_2,9,slower,not deeper,167.86,-1.283,1.488
+sw140a_Coda_2,10,slower,few calls,,,
+sw140a_Coda_2,11,slower,few calls,,,
+sw140a_Coda_2,12,slower,few calls,,,
+sw140a_Coda_3,1,slower,no echo,,,0.905
+sw140a_Coda_3,2,slower,no echo,,,0.905
+sw140a_Coda_3,3,slower,no echo,,,0.905
+sw140a_Coda_3,4,slower,few calls,,,
+sw140a_Coda_3,5,slower,few calls,,,
+sw140a_Coda_15,1,slower,few calls,,,
+sw140a_Coda_15,2,slower,few calls,,,
+sw140a_Coda_15,3,slower,few calls,,,
+sw140a_Coda_15,4,slower,no echo,,,0.690
+sw140a_Coda_15,5,slower,no echo,,,0.690
+sw140a_Coda_15,6,slower,no echo,,,0.690
+sw140a_Coda_15,7,slower,no echo,,,0.690
+sw140a_Coda_15,8,slower,no later call,,,
+sw140a_Coda_15,9,slower,no later call,,,
+sw140a_Coda_16,1,fast,deeper,55.44,1.588,1.369
+sw140a_Coda_16,2,fast,deeper,63.52,1.572,1.369
+sw140a_Coda_16,3,fast,deeper,71.23,1.371,1.414
+sw140a_Coda_16,4,fast,deeper,80.08,1.363,1.444
+sw140a_Coda_16,5,fast,deeper,87.78,1.343,1.444
+sw140a_Coda_16,6,slower,deeper,185.96,1.476,1.366
+sw140a_Coda_16,7,slower,no later call,,,
+sw140a_Coda_16,8,slower,no later call,,,
+sw140b_Coda_11,1,slower,not deeper,166.71,-1.243,1.376
+sw140b_Coda_11,2,slower,not deeper,177.10,-1.581,1.376
+sw140b_Coda_11,3,slower,not deeper,172.48,-1.594,1.376
+sw140b_Coda_11,4,slower,not deeper,167.86,-1.610,1.376
+sw140b_Coda_11,5,slower,not deeper,162.47,-1.624,1.376
+sw140b_Coda_11,6,slower,not deeper,136.29,-1.516,1.469
+sw140b_Coda_11,7,slower,not deeper,132.06,-1.528,1.449
+sw140b_Coda_11,8,slower,not deeper,125.51,-1.489,1.407
+sw140b_Coda_11,9,slower,not deeper,119.35,-1.487,1.419
+sw140b_Coda_11,10,slower,not deeper,111.27,-1.439,1.432
+sw140b_Coda_11,11,slower,not deeper,104.72,-1.426,1.432
+sw140b_Coda_11,12,slower,not deeper,59.29,-0.967,1.203
+sw140b_Coda_11,13,slower,not deeper,53.90,-0.930,1.203
+sw140b_Coda_11,14,slower,not deeper,48.51,-0.885,1.203
+sw140b_Coda_11,15,slower,not deeper,43.89,-0.827,1.203
+sw140b_Coda_11,16,slower,not deeper,36.58,-0.673,1.203
+sw140b_Coda_11,17,slower,no later call,,,
+sw140b_Coda_11,18,slower,no later call,,,
+sw140b_Coda_13,1,slower,not deeper,88.17,-1.273,1.152
+sw140b_Coda_13,2,slower,not deeper,79.70,-1.319,1.152
+sw140b_Coda_13,3,slower,not deeper,74.69,-1.357,1.152
+sw140b_Coda_13,4,slower,not deeper,65.06,-1.359,1.152
+sw140b_Coda_13,5,slower,not deeper,56.21,-1.276,1.152
+sw140b_Coda_13,6,slower,not deeper,54.29,-1.410,1.152
+sw140b_Coda_13,7,slower,not deeper,49.28,-1.414,1.115
+sw140b_Coda_13,8,slower,not deeper,43.89,-1.397,1.115
+sw140b_Coda_13,9,slower,no later call,,,
+sw140b_Coda_13,10,slower,no later call,,,
+sw140b_Coda_13,11,slower,no later call,,,
+sw140b_Coda_19,1,slower,few calls,,,
+sw140b_Coda_19,2,slower,few calls,,,
+sw140b_Coda_19,3,slower,few calls,,,
+sw140b_Coda_19,4,slower,no echo,,,0.920
+sw140b_Coda_19,5,slower,no echo,,,0.920
+sw140b_Coda_19,6,slower,no echo,,,0.920
+sw140b_Coda_19,7,slower,no later call,,,
+sw140b_Coda_19,8,slower,no later call,,,
+sw140b_Coda_21,1,slower,deeper,188.65,1.139,1.354
+sw140b_Coda_25,1,slower,no echo,,,0.501
+sw140b_Coda_25,2,slower,no echo,,,0.481
+sw140b_Coda_25,3,slower,no echo,,,0.468
+sw140b_Coda_25,4,slower,no echo,,,0.483
+sw140b_Coda_25,5,slower,no echo,,,0.492
+sw140b_Coda_25,6,slower,no echo,,,0.492
+sw140b_Coda_25,7,slower,no echo,,,0.479
+sw140b_Coda_25,8,slower,no echo,,,0.479
+sw140b_Coda_25,9,slower,no echo,,,0.485
+sw140b_Coda_25,10,slower,no echo,,,0.466
+sw140b_Coda_25,11,slower,no echo,,,0.483
+sw140b_Coda_25,12,slower,no echo,,,0.494
+sw140b_Coda_25,13,slower,no echo,,,0.489
+sw140b_Coda_25,14,slower,no echo,,,0.471
+sw140b_Coda_25,15,slower,no echo,,,0.449
+sw140b_Coda_25,16,slower,no echo,,,0.476
+sw140b_Coda_25,17,slower,no echo,,,0.443
+sw140b_Coda_25,18,slower,no echo,,,0.458
+sw140b_Coda_25,19,slower,no echo,,,0.468
+sw140b_Coda_25,20,slower,no echo,,,0.448
+sw140b_Coda_25,21,slower,no echo,,,0.476
+sw140b_Coda_25,22,slower,no echo,,,0.496
+sw140b_Coda_25,23,slower,no echo,,,0.499
+sw140b_Coda_25,24,slower,no echo,,,0.499
+sw140b_Coda_25,25,slower,no echo,,,0.499
+sw140b_Coda_25,26,slower,no echo,,,0.499
+sw140b_Coda_25,27,slower,no echo,,,0.499
+sw140b_Coda_25,28,slower,no echo,,,0.456
+sw140b_Coda_25,29,slower,no echo,,,0.456
+sw140b_Coda_25,30,slower,no echo,,,0.417
+sw140b_Coda_25,31,slower,no echo,,,0.417
+sw140b_Coda_25,32,slower,no echo,,,0.334
+sw140b_Coda_25,33,slower,no echo,,,0.288
+sw140b_Coda_25,34,slower,no later call,,,
+sw140b_Coda_25,35,slower,no later call,,,
+sw140b_Coda_26,1,slower,no echo,,,0.244
+sw140b_Coda_26,2,slower,no echo,,,0.244
+sw140b_Coda_26,3,slower,no echo,,,0.244
+sw140b_Coda_26,4,slower,no echo,,,0.244
+sw140b_Coda_26,5,slower,no echo,,,0.244
+sw140b_Coda_26,6,slower,no echo,,,0.244
+sw140b_Coda_26,7,slower,no echo,,,0.244
+sw140b_Coda_26,8,slower,no echo,,,0.213
+sw140b_Coda_26,9,slower,no echo,,,0.227
+sw140b_Coda_26,10,slower,no echo,,,0.341
+sw140b_Coda_26,11,slower,no echo,,,0.461
+sw140b_Coda_26,12,slower,no echo,,,0.521
+sw140b_Coda_26,13,slower,not deeper,16.94,0.048,0.786
+sw140b_Coda_26,14,slower,not deeper,16.55,0.020,0.736
+sw140b_Coda_26,15,slower,not deeper,17.32,-0.033,0.736
+sw140b_Coda_26,16,slower,not deeper,17.71,-0.039,0.731
+sw140b_Coda_26,17,slower,not deeper,18.09,-0.046,0.723
+sw140b_Coda_26,18,slower,no echo,,,0.690
+sw140b_Coda_26,19,slower,no echo,,,0.690
+sw140b_Coda_26,20,slower,no echo,,,0.651
+sw140b_Coda_26,21,slower,no echo,,,0.628
+sw140b_Coda_26,22,slower,no echo,,,0.628
+sw140b_Coda_26,23,slower,no echo,,,0.565
+sw140b_Coda_26,24,slower,no echo,,,0.514
+sw140b_Coda_26,25,slower,no echo,,,0.514
+sw140b_Coda_26,26,slower,no echo,,,0.477
+sw140b_Coda_26,27,slower,no echo,,,0.475
+sw140b_Coda_26,28,slower,no echo,,,0.482
+sw140b_Coda_26,29,slower,no echo,,,0.493
+sw140b_Coda_26,30,slower,no later call,,,
+sw140b_Coda_26,31,slower,no later call,,,
+sw140b_Coda_26,32,slower,no later call,,,
+sw140b_Coda_27,1,slower,no echo,,,0.161
+sw140b_Coda_27,2,slower,no echo,,,0.161
+sw140b_Coda_27,3,slower,no echo,,,0.161
+sw140b_Coda_27,4,slower,no echo,,,0.161
+sw140b_Coda_27,5,slower,no echo,,,0.161
+sw140b_Coda_27,6,slower,no echo,,,0.161
+sw140b_Coda_27,7,slower,no echo,,,0.161
+sw140b_Coda_27,8,slower,no echo,,,0.163
+sw140b_Coda_27,9,slower,no echo,,,0.159
+sw140b_Coda_27,10,slower,no echo,,,0.164
+sw140b_Coda_27,11,slower,no echo,,,0.164
+sw140b_Coda_27,12,slower,no later call,,,
+sw140b_Coda_27,13,slower,no later call,,,
+sw140b_Coda_27,14,slower,no later call,,,
+sw140b_Coda_27,15,slower,no echo,,,0.272
+sw140b_Coda_27,16,slower,no echo,,,0.272
+sw140b_Coda_27,17,slower,no echo,,,0.272
+sw140b_Coda_27,18,slower,no echo,,,0.272
+sw140b_Coda_27,19,slower,no echo,,,0.272
+sw140b_Coda_27,20,slower,no echo,,,0.272
+sw140b_Coda_27,21,slower,no echo,,,0.272
+sw140b_Coda_27,22,slower,no echo,,,0.272
+sw140b_Coda_27,23,slower,no echo,,,0.272
+sw140b_Coda_27,24,slower,no later call,,,
+sw140b_Coda_27,25,slower,no later call,,,
+sw140b_Coda_27,26,slower,no later call,,,
+sw143a_Coda_1,1,fast,deeper,157.47,1.145,1.022
+sw143a_Coda_1,2,fast,deeper,148.22,1.733,1.022
+sw143a_Coda_1,3,slower,deeper,138.99,2.538,1.022
+sw143a_Coda_1,4,slower,deeper,149.00,2.546,1.022
+sw143a_Coda_1,5,slower,deeper,158.24,2.550,1.022
+sw143a_Coda_1,6,slower,no later call,,,
+sw143a_Coda_1,7,slower,no later call,,,
+sw143a_Coda_1,8,slower,no later call,,,
+sw143a_Coda_2,1,slower,few calls,,,
+sw143a_Coda_2,2,slower,few calls,,,
+sw143a_Coda_2,3,slower,not deeper,156.69,-1.162,1.387
+sw143a_Coda_2,4,slower,not deeper,150.15,-1.150,1.387
+sw143a_Coda_2,5,slower,not deeper,142.45,-1.175,1.387
+sw143a_Coda_2,6,slower,not deeper,137.44,-1.194,1.387
+sw143a_Coda_2,7,slower,not deeper,129.36,-1.192,1.368
+sw143a_Coda_2,8,slower,not deeper,118.97,-1.168,1.392
+sw143a_Coda_2,9,slower,not deeper,111.65,-1.155,1.440
+sw143a_Coda_2,10,slower,not deeper,108.19,-1.159,1.489
+sw143a_Coda_2,11,slower,not deeper,101.25,-1.114,1.536
+sw143a_Coda_2,12,slower,not deeper,65.84,-0.293,1.253
+sw143a_Coda_2,13,slower,not deeper,51.98,-0.055,1.253
+sw143a_Coda_2,14,slower,not deeper,36.58,0.470,1.253
+sw143a_Coda_2,15,slower,no echo,,,1.267
+sw143a_Coda_2,16,slower,few calls,,,
+sw143a_Coda_3,1,fast,deeper,30.41,0.787,1.320
+sw143a_Coda_3,2,fast,deeper,35.80,0.736,1.265
+sw143a_Coda_3,3,slower,deeper,42.35,0.675,1.265
+sw143a_Coda_3,4,slower,not deeper,48.12,0.223,1.226
+sw143a_Coda_3,5,slower,not deeper,54.29,0.458,1.161
+sw143a_Coda_3,6,fast,deeper,75.46,1.100,1.048
+sw143a_Coda_3,7,fast,deeper,80.47,1.105,0.926
+sw143a_Coda_3,8,fast,deeper,86.24,1.110,0.762
+sw143a_Coda_3,9,fast,deeper,87.39,0.962,0.729
+sw143a_Coda_3,10,fast,deeper,100.10,0.812,0.729
+sw143a_Coda_3,11,fast,deeper,104.34,0.803,0.729
+sw143a_Coda_3,12,fast,no echo,,,0.673
+sw143a_Coda_3,13,fast,no echo,,,0.626
+sw143a_Coda_3,14,fast,no echo,,,0.636
+sw143a_Coda_3,15,fast,no echo,,,0.564
+sw143a_Coda_3,16,fast,no echo,,,0.564
+sw143a_Coda_3,17,fast,no later call,,,
+sw143a_Coda_3,18,fast,no later call,,,
+sw143a_Coda_3,19,fast,no later call,,,
+sw143a_Coda_4,1,fast,no echo,,,0.263
+sw143a_Coda_4,2,fast,no echo,,,0.263
+sw143a_Coda_4,3,slower,no later call,,,
+sw143a_Coda_4,4,slower,no later call,,,
+sw143a_Coda_5,1,fast,deeper,81.23,1.082,1.199
+sw143a_Coda_5,2,fast,deeper,86.62,1.097,1.198
+sw143a_Coda_5,3,fast,deeper,91.63,1.115,1.198
+sw143a_Coda_5,4,fast,deeper,109.73,1.207,1.198
+sw143a_Coda_5,5,fast,deeper,110.50,1.221,1.138
+sw143a_Coda_5,6,fast,deeper,117.81,1.164,1.127
+sw143a_Coda_5,7,fast,deeper,121.66,1.245,1.127
+sw143a_Coda_5,8,fast,deeper,127.05,1.237,1.147
+sw143a_Coda_5,9,fast,no later call,,,
+sw143a_Coda_5,10,fast,no later call,,,
+sw143a_Coda_6,1,fast,deeper,50.82,1.862,1.656
+sw143a_Coda_6,2,fast,no later call,,,
+sw143a_Coda_6,3,fast,no later call,,,
+sw143a_Coda_6,4,fast,no echo,,,0.648
+sw143a_Coda_6,5,fast,no echo,,,0.648
+sw143a_Coda_6,6,fast,no later call,,,
+sw143a_Coda_6,7,slower,no later call,,,
+sw143a_Coda_7,1,slower,no echo,,,0.210
+sw143a_Coda_7,2,slower,no echo,,,0.227
+sw143a_Coda_7,3,slower,no echo,,,0.228
+sw143a_Coda_7,4,slower,no echo,,,0.238
+sw143a_Coda_7,5,slower,no echo,,,0.243
+sw143a_Coda_7,6,slower,no echo,,,0.252
+sw143a_Coda_7,7,slower,no echo,,,0.251
+sw143a_Coda_7,8,slower,no echo,,,0.251
+sw143a_Coda_7,9,slower,no echo,,,0.254
+sw143a_Coda_7,10,slower,no echo,,,0.252
+sw143a_Coda_7,11,slower,no echo,,,0.247
+sw143a_Coda_7,12,slower,no echo,,,0.258
+sw143a_Coda_7,13,slower,no echo,,,0.271
+sw143a_Coda_7,14,slower,no echo,,,0.262
+sw143a_Coda_7,15,slower,no echo,,,0.257
+sw143a_Coda_7,16,slower,no echo,,,0.241
+sw143a_Coda_7,17,slower,no echo,,,0.235
+sw143a_Coda_7,18,slower,no echo,,,0.235
+sw143a_Coda_7,19,slower,no echo,,,0.224
+sw143a_Coda_7,20,slower,no echo,,,0.198
+sw143a_Coda_7,21,slower,no echo,,,0.180
+sw143a_Coda_7,22,slower,no later call,,,
+sw143a_Coda_7,23,slower,no later call,,,
+sw143a_Coda_7,24,slower,no later call,,,
+sw143a_Coda_8,1,slower,no echo,,,0.384
+sw143a_Coda_8,2,slower,no echo,,,0.364
+sw143a_Coda_8,3,slower,no echo,,,0.351
+sw143a_Coda_8,4,slower,no echo,,,0.342
+sw143a_Coda_8,5,slower,no echo,,,0.328
+sw143a_Coda_8,6,slower,no echo,,,0.317
+sw143a_Coda_8,7,slower,no echo,,,0.323
+sw143a_Coda_8,8,slower,no echo,,,0.314
+sw143a_Coda_8,9,slower,no echo,,,0.273
+sw143a_Coda_8,10,slower,no echo,,,0.260
+sw143a_Coda_8,11,slower,no echo,,,0.243
+sw143a_Coda_8,12,slower,no echo,,,0.242
+sw143a_Coda_8,13,slower,no echo,,,0.211
+sw143a_Coda_8,14,slower,no echo,,,0.212
+sw143a_Coda_8,15,slower,no echo,,,0.212
+sw143a_Coda_8,16,slower,no echo,,,0.219
+sw143a_Coda_8,17,slower,no echo,,,0.235
+sw143a_Coda_8,18,slower,no later call,,,
+sw143a_Coda_8,19,slower,no later call,,,
+sw143a_Coda_9,1,slower,few calls,,,
+sw143a_Coda_9,2,slower,few calls,,,
+sw143a_Coda_9,3,slower,few calls,,,
+sw143a_Coda_9,4,slower,few calls,,,
+sw143a_Coda_9,5,slower,few calls,,,

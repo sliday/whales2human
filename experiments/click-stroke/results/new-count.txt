@@ -1,0 +1,2 @@
+A. Norway, one whale: records 27, gaps in strokes 17747, chance limit 97.5% once 0.54%, twice 0.36%
+B. Dominica, four tags: records 4, gaps in strokes 3959, chance limit 97.5% once 1.05%, twice 0.86%

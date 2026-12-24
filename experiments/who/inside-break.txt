@@ -1,0 +1,10 @@
+georges2022 and georges2023 and georges2024 and jordan2023 and wilkinson2024 and basin2023
+  the same whales: its own pace alone                        +0.73 (+0.58 to +0.84)  213 whales, 22 weeks
+  the same whales: another's pace alone                      -0.09 (-0.45 to +0.32)  213 whales, 22 weeks
+  both                                                       +0.73 (+0.57 to +0.84), -0.02 (-0.17 to +0.14)  213 whales, 22 weeks
+  if another whale added 0.25, the test would see it in 97% of 400 trials
+  another whale only from 25 degrees away or more, both      +0.79 (+0.56 to +0.91), -0.03 (-0.23 to +0.20)  159 whales, 16 weeks
+  the same, another whale alone                              -0.14 (-0.48 to +0.26)  210 whales, 18 weeks
+  both from one and the same earlier recording               +0.68 (+0.37 to +0.81), +0.04 (-0.24 to +0.18)  158 whales, 18 weeks
+    another whale alone                                      +0.01 (-0.44 to +0.38)  158 whales, 18 weeks
+  hours between, middle: its own 0.67, another's 0.78

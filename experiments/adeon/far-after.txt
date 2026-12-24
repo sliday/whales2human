@@ -1,0 +1,28 @@
+Score
+  control, BLE AMAR384                                 +0.36 (+0.30 to +0.44), 2866 pairs, 49 station-days, 43 above 0
+    plain product, same side                           +0.36 (+0.30 to +0.43), 1988 pairs, 47 station-days, 42 above 0
+    plain product, opposite sides                      -0.45 (-0.61 to -0.28), 274 pairs, 14 station-days, 4 above 0
+  control, BLE AMAR705                                 +0.33 (+0.21 to +0.44), 2281 pairs, 38 station-days, 33 above 0
+    plain product, same side                           +0.33 (+0.21 to +0.46), 1503 pairs, 37 station-days, 34 above 0
+    plain product, opposite sides                      -0.38 (-0.67 to -0.09), 244 pairs, 17 station-days, 5 above 0
+  four sites, 2019-2020 (development)                  +0.61 (+0.46 to +0.74), 132 pairs, 44 station-days, 32 above 0
+  four sites, 2018-2019, the planned test              +0.06 (-0.12 to +0.32), 112 pairs, 29 station-days, 19 above 0
+    its days that #1524 used                           +0.34 (+0.07 to +0.62), 28 pairs, 11 station-days, 8 above 0
+    its days that nobody used                          -0.00 (-0.24 to +0.28), 84 pairs, 18 station-days, 11 above 0
+  days left out by the plan                            +0.54 (+0.31 to +0.69), 99 pairs, 15 station-days, 12 above 0
+  all days of 2018-2019                                +0.27 (+0.07 to +0.48), 211 pairs, 44 station-days, 31 above 0
+    strangers for all days: 95% below +0.15
+Difference between groups of station-days, two-sided p from 20,000 shuffles of the days
+  left out minus test                                  +0.48, p 0.0268
+  2019-2020 minus test                                 +0.55, p 0.0004
+  2019-2020 minus all days of 2018-2019                +0.34, p 0.0217
+Could the test have passed? Days and pairs drawn from BLE, as many as in the test
+  92% of 1,000 draws pass, median score +0.49, 0.1% at or below +0.06
+Do single whales give a firm drift? First half of a track against the second
+  2019-2020    agreement +0.55 in 582 whales, 60% of 1191 whales drift by two errors or more
+  test         agreement +0.60 in 385 whales, 61% of 835 whales drift by two errors or more
+  left out     agreement +0.57 in 210 whales, 57% of 417 whales drift by two errors or more
+Same animals? Median (10% to 90%) of whales heard with another one
+  2019-2020    interval s 0.52 (0.38 to 0.74), centre kHz 3.4 (2.9 to 4.1), SNR dB 17 (15 to 22), 458 whales
+  test         interval s 0.54 (0.40 to 0.77), centre kHz 3.4 (3.0 to 4.1), SNR dB 18 (15 to 22), 332 whales
+  left out     interval s 0.47 (0.37 to 0.64), centre kHz 3.5 (3.0 to 4.1), SNR dB 18 (15 to 23), 258 whales

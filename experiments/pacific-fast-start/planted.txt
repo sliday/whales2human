@@ -1,0 +1,90 @@
+# Calls with a made-up depth line planted in real sea noise (planted.py). 'read' means a line of score 6 or more.
+# Ladd: python3 planted.py 200 with recordings of the development set. The others: python3 planted.py 60 with one stretch of up to 37.5 min
+# from each recording named, from the second given, drawn at random before any direction was counted.
+
+== Ladd Seamount, 2009 (development set)
+18 quiet stretches
+fast   planted -1.5 ms/s: read 45 of 200, within 0.2 of the truth 45, called sinking 0
+fast   planted -1.0 ms/s: read 42 of 200, within 0.2 of the truth 42, called sinking 0
+fast   planted -0.5 ms/s: read 38 of 200, within 0.2 of the truth 38, called sinking 0
+fast   planted +0.0 ms/s: read 48 of 200, within 0.2 of the truth 48, called sinking 0
+fast   planted +0.5 ms/s: read 39 of 200, within 0.2 of the truth 39, called sinking 39
+fast   planted +1.0 ms/s: read 30 of 200, within 0.2 of the truth 30, called sinking 30
+fast   planted +1.5 ms/s: read 37 of 200, within 0.2 of the truth 37, called sinking 37
+slower planted -1.5 ms/s: read 49 of 200, within 0.2 of the truth 49, called sinking 0
+slower planted -1.0 ms/s: read 50 of 200, within 0.2 of the truth 50, called sinking 0
+slower planted -0.5 ms/s: read 55 of 200, within 0.2 of the truth 55, called sinking 0
+slower planted +0.0 ms/s: read 54 of 200, within 0.2 of the truth 54, called sinking 0
+slower planted +0.5 ms/s: read 54 of 200, within 0.2 of the truth 54, called sinking 54
+slower planted +1.0 ms/s: read 49 of 200, within 0.2 of the truth 49, called sinking 49
+slower planted +1.5 ms/s: read 64 of 200, within 0.2 of the truth 64, called sinking 64
+
+== Pearl and Hermes, PHR_B_08 and PHR_B_11
+25 quiet stretches
+fast   planted -1.5 ms/s: read 2 of 60, within 0.2 of the truth 2, called sinking 0
+fast   planted -1.0 ms/s: read 10 of 60, within 0.2 of the truth 10, called sinking 0
+fast   planted -0.5 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 0
+fast   planted +0.0 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 0
+fast   planted +0.5 ms/s: read 9 of 60, within 0.2 of the truth 9, called sinking 9
+fast   planted +1.0 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 7
+fast   planted +1.5 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 7
+slower planted -1.5 ms/s: read 8 of 60, within 0.2 of the truth 8, called sinking 0
+slower planted -1.0 ms/s: read 9 of 60, within 0.2 of the truth 9, called sinking 0
+slower planted -0.5 ms/s: read 13 of 60, within 0.2 of the truth 13, called sinking 0
+slower planted +0.0 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 0
+slower planted +0.5 ms/s: read 9 of 60, within 0.2 of the truth 9, called sinking 9
+slower planted +1.0 ms/s: read 18 of 60, within 0.2 of the truth 18, called sinking 18
+slower planted +1.5 ms/s: read 15 of 60, within 0.2 of the truth 15, called sinking 15
+
+== Wake, Wake_S_07
+7 quiet stretches
+fast   planted -1.5 ms/s: read 2 of 60, within 0.2 of the truth 2, called sinking 0
+fast   planted -1.0 ms/s: read 2 of 60, within 0.2 of the truth 2, called sinking 0
+fast   planted -0.5 ms/s: read 2 of 60, within 0.2 of the truth 2, called sinking 0
+fast   planted +0.0 ms/s: read 2 of 60, within 0.2 of the truth 2, called sinking 0
+fast   planted +0.5 ms/s: read 4 of 60, within 0.2 of the truth 4, called sinking 4
+fast   planted +1.0 ms/s: read 1 of 60, within 0.2 of the truth 1, called sinking 1
+fast   planted +1.5 ms/s: read 2 of 60, within 0.2 of the truth 2, called sinking 2
+slower planted -1.5 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 0
+slower planted -1.0 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 0
+slower planted -0.5 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 0
+slower planted +0.0 ms/s: read 9 of 60, within 0.2 of the truth 9, called sinking 0
+slower planted +0.5 ms/s: read 3 of 60, within 0.2 of the truth 3, called sinking 3
+slower planted +1.0 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 7
+slower planted +1.5 ms/s: read 9 of 60, within 0.2 of the truth 9, called sinking 9
+
+== Cross Seamount, Cross_A_02
+38 quiet stretches
+fast   planted -1.5 ms/s: read 7 of 60, within 0.2 of the truth 7, called sinking 0
+fast   planted -1.0 ms/s: read 11 of 60, within 0.2 of the truth 11, called sinking 0
+fast   planted -0.5 ms/s: read 12 of 60, within 0.2 of the truth 12, called sinking 0
+fast   planted +0.0 ms/s: read 13 of 60, within 0.2 of the truth 13, called sinking 0
+fast   planted +0.5 ms/s: read 14 of 60, within 0.2 of the truth 14, called sinking 14
+fast   planted +1.0 ms/s: read 6 of 60, within 0.2 of the truth 6, called sinking 6
+fast   planted +1.5 ms/s: read 11 of 60, within 0.2 of the truth 11, called sinking 11
+slower planted -1.5 ms/s: read 13 of 60, within 0.2 of the truth 13, called sinking 0
+slower planted -1.0 ms/s: read 15 of 60, within 0.2 of the truth 15, called sinking 0
+slower planted -0.5 ms/s: read 13 of 60, within 0.2 of the truth 13, called sinking 0
+slower planted +0.0 ms/s: read 16 of 60, within 0.2 of the truth 16, called sinking 0
+slower planted +0.5 ms/s: read 8 of 60, within 0.2 of the truth 8, called sinking 8
+slower planted +1.0 ms/s: read 16 of 60, within 0.2 of the truth 16, called sinking 16
+slower planted +1.5 ms/s: read 16 of 60, within 0.2 of the truth 16, called sinking 16
+== Stretches used outside Ladd: recording and second of its start
+Cross_A_02_060101_112933 0
+Cross_A_02_060217_120813 0
+Cross_A_02_060226_083428 0
+Cross_A_02_060309_234543 0
+Cross_A_02_060328_065543 0
+Cross_A_02_060408_131928 0
+Cross_A_02_060420_131428 0
+Cross_A_02_060429_130543 0
+PHR_B_08_150308_220000 0
+PHR_B_08_150323_020000 0
+PHR_B_08_150410_100000 0
+PHR_B_08_150614_234230 0
+PHR_B_08_150629_072345 0
+PHR_B_11_171219_163000_df20 44239
+PHR_B_11_180220_220345_df20 68636
+Wake_S_07_160914_130000 17616
+Wake_S_07_160927_063345 4343
+Wake_S_07_161123_173345 65212

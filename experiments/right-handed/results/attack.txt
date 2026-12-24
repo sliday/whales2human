@@ -1,0 +1,18 @@
+from within 45 to beyond 135 degrees: 1769 rolls, 62.3% positive, 16 of 18 whales, p 0.0000
+from within 45 to beyond 90 degrees: 2230 rolls, 58.7% positive, 16 of 18 whales, p 0.0002
+from within 45 to beyond 120 degrees: 1884 rolls, 61.1% positive, 16 of 18 whales, p 0.0000
+from within 45 to beyond 150 degrees: 1656 rolls, 62.1% positive, 15 of 18 whales, p 0.0001
+from within 45 to beyond 170 degrees: 1511 rolls, 62.6% positive, 15 of 17 whales, p 0.0000
+from within 30 to beyond 150 degrees: 1572 rolls, 62.7% positive, 16 of 18 whales, p 0.0001
+zero of the roll at the surface: median +0.1 degrees, from -93 to +177
+zero set by the surface: 1797 rolls, 61.5% positive, 16 of 18 whales, p 0.0005
+zero moved by -30 degrees: 1764 rolls, 59.2% positive, 16 of 18 whales, p 0.0001
+zero moved by -20 degrees: 1748 rolls, 61.1% positive, 15 of 17 whales, p 0.0003
+zero moved by -10 degrees: 1762 rolls, 61.1% positive, 16 of 18 whales, p 0.0001
+zero moved by +10 degrees: 1760 rolls, 62.3% positive, 16 of 18 whales, p 0.0000
+zero moved by +20 degrees: 1769 rolls, 62.7% positive, 17 of 18 whales, p 0.0000
+zero moved by +30 degrees: 1769 rolls, 63.3% positive, 17 of 18 whales, p 0.0000
+full turns of 300 degrees one way: 1175 rolls, 66.2% positive, 15 of 17 whales, p 0.0000
+deeper than 400 m: 1722 rolls, 61.9% positive, 16 of 18 whales, p 0.0001
+100 to 400 m: 28 rolls, 69.3% positive, 2 of 3 whales, p 0.5007
+roll against turning (heading grows clockwise, to the right): correlation +0.07, positive in 22 of 25 tags

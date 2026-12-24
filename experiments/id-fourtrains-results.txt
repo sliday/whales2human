@@ -1,0 +1,83 @@
+overall files, sets, unsupported, target multiplicity 362 2686 3 Counter({0: 342, 2: 8, 5: 4, 1: 3, 3: 3, 4: 2})
+shape set hits, row claims, row hits, masked claims 3 193 8 190
+level set hits, row claims, row hits, masked claims 3 194 7 191
+overall contested 1 shape 1 0 1.0 level 1 0 1.0
+short files, sets, unsupported, target multiplicity 28 284 0 Counter({2: 8, 0: 8, 5: 4, 1: 3, 3: 3, 4: 2})
+shape set hits, row claims, row hits, masked claims 3 8 8 5
+level set hits, row claims, row hits, masked claims 3 8 7 5
+short contested 1 shape 1 0 1.0 level 1 0 1.0
+seven files, sets, unsupported, target multiplicity 7 98 0 Counter({3: 2, 5: 2, 2: 2, 1: 1})
+shape set hits, row claims, row hits, masked claims 1 1 1 2
+level set hits, row claims, row hits, masked claims 1 2 1 2
+seven contested 1 shape 1 0 1.0 level 1 0 1.0
+single uncontested 2
+clip,sets,target_rows,shape,level 35 1 1 1 1
+clip,sets,target_rows,shape,level 36 1 1 1 1
+clip,sets,target_rows,shape,level 165 6 0 0 0
+clip,sets,target_rows,shape,level 166 4 0 0 0
+clip,sets,target_rows,shape,level 263 0 0 0 0
+clip,sets,target_rows,shape,level 264 0 0 0 0
+clip,sets,target_rows,shape,level 265 0 0 0 0
+clip,sets,target_rows,shape,level 266 0 0 0 0
+clip,sets,target_rows,shape,level 273 17 0 0 0
+clip,sets,target_rows,shape,level 274 3 0 0 0
+clip,sets,target_rows,shape,level 275 14 0 0 0
+clip,sets,target_rows,shape,level 293 0 0 0 0
+clip,sets,target_rows,shape,level 294 0 0 0 0
+clip,sets,target_rows,shape,level 295 0 0 0 0
+clip,sets,target_rows,shape,level 296 19 0 0 0
+clip,sets,target_rows,shape,level 297 18 0 0 0
+clip,sets,target_rows,shape,level 298 21 0 0 0
+clip,sets,target_rows,shape,level 299 13 0 0 0
+clip,sets,target_rows,shape,level 300 7 4 1 1
+clip,sets,target_rows,shape,level 301 12 0 0 0
+clip,sets,target_rows,shape,level 302 24 0 0 0
+clip,sets,target_rows,shape,level 352 13 0 0 0
+clip,sets,target_rows,shape,level 353 16 0 0 0
+clip,sets,target_rows,shape,level 354 19 0 0 0
+clip,sets,target_rows,shape,level 355 25 0 0 0
+clip,sets,target_rows,shape,level 356 29 0 0 0
+clip,sets,target_rows,shape,level 357 15 0 0 0
+clip,sets,target_rows,shape,level 358 7 0 0 0
+components 1
+2005-02-15 1 shape 1 0 1.0 level 1 0 1.0
+shared, comparisons, clips 0 0 0 -
+shared, comparisons, clips 1 1 1 [1.0, 1.0]
+shared, comparisons, clips 2 3 1 [1.0, 1.0]
+shared, comparisons, clips 3 2 1 [1.0, 1.0]
+post hoc: subset clips components uncontested expected shape-compat/extra level-compat/extra
+all 20 20 2 6.75 [(19, 37), (17, 35)]
+shared all 18 0.855 0.744
+shared 0 11 0.939 0.788
+shared 1 16 0.903 0.763
+shared 2 18 0.801 0.705
+shared 3 18 0.901 0.758
+seven 7 7 0 1.752 [(7, 24), (6, 22)]
+shared all 7 0.883 0.728
+shared 0 5 1.0 0.733
+shared 1 7 0.871 0.702
+shared 2 7 0.879 0.717
+shared 3 7 0.908 0.789
+2005-01-23 2 2 2 2.0 [(2, 0), (2, 0)]
+2005-02-01 2 2 0 0.833 [(2, 0), (2, 0)]
+shared all 2 0.688 0.5
+shared 1 1 1.0 0.5
+shared 2 2 0.375 0.25
+shared 3 2 1.0 0.75
+2005-02-07 2 2 0 0.784 [(2, 0), (1, 0)]
+shared all 2 0.933 0.833
+shared 1 1 1.0 0.778
+shared 2 2 0.906 0.844
+shared 3 2 0.9 0.7
+2005-02-15 7 7 0 1.22 [(6, 27), (5, 25)]
+shared all 7 0.857 0.719
+shared 0 5 0.9 0.533
+shared 1 7 0.879 0.71
+shared 2 7 0.803 0.714
+shared 3 7 0.923 0.774
+2005-02-27 7 7 0 1.912 [(7, 10), (7, 10)]
+shared all 7 0.878 0.813
+shared 0 6 0.972 1.0
+shared 1 7 0.899 0.852
+shared 2 7 0.891 0.787
+shared 3 7 0.851 0.761

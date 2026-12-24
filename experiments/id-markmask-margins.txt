@@ -1,0 +1,12 @@
+one at least as favorable as exact out of 99
+false_rate 34
+coverage 8
+precision 68
+pair at least as favorable as exact out of 99
+false_rate 99
+coverage 37
+precision 99
+forward at least as favorable as exact out of 99
+false_rate 99
+coverage 0
+precision 98

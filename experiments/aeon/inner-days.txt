@@ -1,0 +1,5 @@
+seen +0.374, 238 pairs
+a whale of the same day and another recording: mean +0.206, 95% below +0.337, as high as seen p 0.0230, 237 pairs can be replaced
+  the pairs that can be replaced, as they were: +0.370
+the two fullest days, aeon4-job20230623 and aeon4-job20230722, hold 42% of the pairs
+  without them +0.30 (+0.03 to +0.54), 137 pairs

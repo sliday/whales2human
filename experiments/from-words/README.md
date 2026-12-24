@@ -56,6 +56,8 @@ The other three samples, and the matched comparison in five of six, are the same
 
 This PR changes none of these pages. The owner of the launch analysis can say which rows were meant.
 
+*Update, 22 December 2026:* the rules are now on the [W01](../../discoveries/closing.md#could-a-listener-just-count-clicks), [W02](../../discoveries/dive.md#how-we-read-the-tag) and [W04](../../discoveries/fourth-click.md#how-the-conclusion-could-change) pages ([#1745](https://github.com/DenisSergeevitch/whales2human/pull/1745)). No published number changed.
+
 ## Limits
 
 - I wrote the packets and knew the published figures. Four points marked "added here" are mine: the list of development tags, that number 1 is the wearer, that a role is a number within one recording, and that more tag files were supplied than needed.
@@ -73,3 +75,18 @@ python3 -I experiments/from-words/trace.py "$D/S01/sperm-whale-dialogues.csv"
 ```
 
 Expect copies on another tag for all six extra excursions and for rows 2259 and 2547.
+
+**Two tag views in W04** ([#1745](https://github.com/DenisSergeevitch/whales2human/pull/1745)). [two_views.py](two_views.py) counts the Dominica part on [S19A](../../SOURCES.md#s19a-retagged-deployment), a later annotation of the same tags, in under a second. It prints the SHA-256 of the file and stops before counting if it is not the pinned release:
+
+```sh
+python3 -I experiments/from-words/two_views.py "$D/S19A/dswp-2014-2016-retagged-maor-2025.csv"
+```
+
+| Call seen on two tags | Sharp | Mild | Matched |
+| --- | ---: | ---: | ---: |
+| Keep both views | 35/68 | 21/378 | 34/67 vs 9.00 |
+| **Keep the first** | **30/63** | 20/365 | 29/62 vs 7.67 |
+| Drop both | 25/58 | 19/352 | 24/57 vs 7.00 |
+| Published | 30/63 | 18/368 | 30/63 vs 7.67 |
+
+The one sharp call without a match is row 110, which the W04 page rebuilds from audio. The small difference in mild calls is not traced; S19A is not the table that was scored.

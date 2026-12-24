@@ -1,0 +1,33 @@
+{
+  "task_id": "T12",
+  "verdict": "FAILED",
+  "support_ok": true,
+  "n_dev": 427,
+  "n_cue1": 121,
+  "n_cue0": 306,
+  "mixed_dates": 5,
+  "dev_base": 0.194743,
+  "dev_cue": 0.195858,
+  "dev_gain": -0.001115,
+  "dev_rel_pct": -0.572,
+  "full_beta": -0.003656,
+  "sign_folds": "4/7",
+  "jk_min": -0.002458,
+  "jk_max": 0.000295,
+  "p_rot": 0.5075,
+  "placebo_gain": -0.006616,
+  "placebo_beta": 0.059371,
+  "later_n": 93,
+  "later_c1": 28,
+  "later_mixed": 6,
+  "later_gain": 6.5e-05,
+  "gates": {
+    "g1": false,
+    "g2": false,
+    "g3": false,
+    "g4": false,
+    "g5a": true,
+    "g5b": true
+  },
+  "task_name": "pitch_rms_5s"
+}

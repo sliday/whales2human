@@ -1,0 +1,27 @@
+1. one whale in the table twice: "Physty", pushed off at Coney Island on 15 April 1981, ashore again at Oak Beach on 16 April
+   counted once: strandings 339 near 18 chance 15.0 p 0.229 reference 58 R 1.23 extra 0.009 (-0.011 to 0.031), verdict NO
+   Mediterranean and US: [('north-west Europe', 187, np.int64(16), 1.49), ('Mediterranean and US', 152, np.int64(2), 0.61)]
+2. near pairs and further strandings (series, members minus one) against two chance models, 4000 tables each
+   sperm               dates moved by 30 days (planned)    near 19, chance 15.3, p 0.1712 | further strandings 18, chance 15.0, p 0.2187, surplus 0.009
+   sperm               years shuffled in coast and decade  near 19, chance 12.1, p 0.0247 | further strandings 18, chance 11.9, p 0.0375, surplus 0.018
+   sperm, Physty once  dates moved by 30 days (planned)    near 18, chance 15.0, p 0.2297 | further strandings 17, chance 14.8, p 0.2922, surplus 0.007
+   sperm, Physty once  years shuffled in coast and decade  near 18, chance 11.9, p 0.0460 | further strandings 17, chance 11.7, p 0.0637, surplus 0.016
+   baleen              dates moved by 30 days (planned)    near 110, chance 100.7, p 0.1537 | further strandings 99, chance 94.0, p 0.2679, surplus 0.004
+   baleen              years shuffled in coast and decade  near 110, chance 85.2, p 0.0042 | further strandings 99, chance 80.2, p 0.0067, surplus 0.017
+3. the whole planned rule at other limits
+   50-300 km, near 0-10, reference to 60: near 19 chance 15.3 p 0.1784, extra 0.012 (-0.009 to 0.034), minus baleen -0.025 to 0.019, verdict NO
+   50-200 km, near 0-10, reference to 60: near 11 chance 8.7 p 0.2456, extra 0.007 (-0.008 to 0.022), minus baleen -0.027 to 0.014, verdict NO
+   50-400 km, near 0-10, reference to 60: near 32 chance 22.7 p 0.0220, extra 0.035 (-0.005 to 0.081), minus baleen -0.018 to 0.068, verdict UNDECIDED
+   50-500 km, near 0-10, reference to 60: near 36 chance 26.9 p 0.0360, extra 0.037 (-0.007 to 0.084), minus baleen -0.032 to 0.056, verdict UNDECIDED
+   50-1000 km, near 0-10, reference to 60: near 55 chance 42.7 p 0.0266, extra 0.057 (0.002 to 0.116), minus baleen -0.032 to 0.081, verdict UNDECIDED
+   50-300 km, near 0-14, reference to 60: near 28 chance 20.9 p 0.0420, extra 0.027 (-0.005 to 0.060), minus baleen -0.024 to 0.040, verdict NO
+   50-300 km, near 0-10, reference to 90: near 19 chance 15.3 p 0.1736, extra 0.021 (-0.000 to 0.042), minus baleen -0.018 to 0.030, verdict NO
+   50-300 km, near 0-10, reference to 120: near 19 chance 15.3 p 0.1710, extra 0.021 (0.001 to 0.042), minus baleen -0.019 to 0.029, verdict NO
+4. planted long series (one stranding draws others 50-300 km away to the 10 days after it), 400 tables a row
+    0 series of 0: further strandings made 0 (0.000 each) | yes 0.01 no 0.99 undecided 0.01 | median extra 0.001 | as low as real 0.820
+   12 series of 2: further strandings made 12 (0.035 each) | yes 0.61 no 0.31 undecided 0.07 | median extra 0.035 | as low as real 0.018
+    1 series of 7: further strandings made 6 (0.018 each) | yes 0.10 no 0.10 undecided 0.81 | median extra 0.045 | as low as real 0.005
+    2 series of 7: further strandings made 12 (0.035 each) | yes 0.58 no 0.00 undecided 0.41 | median extra 0.089 | as low as real 0.000
+    3 series of 5: further strandings made 12 (0.035 each) | yes 0.72 no 0.00 undecided 0.28 | median extra 0.067 | as low as real 0.000
+    4 series of 4: further strandings made 12 (0.035 each) | yes 0.72 no 0.01 undecided 0.27 | median extra 0.057 | as low as real 0.000
+    3 series of 7: further strandings made 18 (0.053 each) | yes 0.84 no 0.00 undecided 0.15 | median extra 0.133 | as low as real 0.000

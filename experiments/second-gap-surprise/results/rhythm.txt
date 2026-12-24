@@ -1,0 +1,67 @@
+106a series 105 marks 710 segments 8 nonfocal 55 {'bad_prefix': 1, 'no_A_history': 10, 'scored': 5, 'B_active': 7, 'missing_or_late': 5, 'repeat_B': 5, 'no_recent_B': 22}
+114b series 50 marks 252 segments 6 nonfocal 22 {'no_A_history': 3, 'scored': 4, 'B_active': 8, 'missing_or_late': 1, 'repeat_B': 1, 'no_recent_B': 5}
+119a series 95 marks 479 segments 8 nonfocal 36 {'no_A_history': 6, 'B_active': 5, 'scored': 3, 'repeat_B': 2, 'missing_or_late': 1, 'no_recent_B': 18, 'early': 1}
+061b series 1270 marks 7160 segments 21 nonfocal 863 {'no_A_history': 30, 'B_active': 187, 'scored': 90, 'repeat_B': 62, 'early': 10, 'missing_or_late': 36, 'no_recent_B': 395, 'bad_prefix': 10, 'collision': 41, 'echo': 2}
+078a series 182 marks 1060 segments 8 nonfocal 112 {'no_A_history': 17, 'no_recent_B': 35, 'collision': 8, 'B_active': 23, 'scored': 13, 'repeat_B': 10, 'missing_or_late': 6}
+085a series 427 marks 2429 segments 27 nonfocal 228 {'no_A_history': 24, 'B_active': 74, 'missing_or_late': 12, 'no_recent_B': 77, 'scored': 23, 'repeat_B': 12, 'collision': 4, 'bad_prefix': 1, 'early': 1}
+090a series 333 marks 1840 segments 23 nonfocal 191 {'collision': 12, 'no_A_history': 28, 'B_active': 40, 'missing_or_late': 9, 'repeat_B': 5, 'no_recent_B': 88, 'scored': 7, 'early': 1, 'history_dispute': 1}
+091a series 119 marks 798 segments 13 nonfocal 63 {'no_A_history': 13, 'no_recent_B': 16, 'B_active': 6, 'scored': 19, 'missing_or_late': 1, 'collision': 4, 'early': 2, 'target_dispute': 1, 'history_dispute': 1}
+097a series 44 marks 236 segments 3 nonfocal 29 {'collision': 1, 'bad_prefix': 2, 'no_A_history': 3, 'scored': 4, 'B_active': 4, 'missing_or_late': 2, 'repeat_B': 1, 'no_recent_B': 12}
+100b series 173 marks 973 segments 7 nonfocal 118 {'no_A_history': 11, 'no_recent_B': 65, 'collision': 9, 'scored': 7, 'B_active': 21, 'missing_or_late': 3, 'repeat_B': 2}
+103a series 134 marks 655 segments 14 nonfocal 87 {'no_A_history': 15, 'no_recent_B': 45, 'scored': 3, 'missing_or_late': 3, 'B_active': 17, 'collision': 2, 'bad_prefix': 1, 'repeat_B': 1}
+115b series 45 marks 226 segments 2 nonfocal 38 {'bad_prefix': 1, 'no_A_history': 4, 'no_recent_B': 26, 'scored': 3, 'B_active': 1, 'missing_or_late': 1, 'collision': 2}
+133a series 52 marks 266 segments 8 nonfocal 21 {'no_A_history': 4, 'collision': 3, 'B_active': 9, 'scored': 1, 'no_recent_B': 4}
+134a series 42 marks 269 segments 5 nonfocal 25 {'collision': 2, 'no_A_history': 6, 'B_active': 2, 'scored': 4, 'missing_or_late': 2, 'repeat_B': 2, 'no_recent_B': 7}
+H03 screening {'development': Counter({'included': 140, 'late prior': 5}), 'later': Counter({'included': 38, 'late prior': 2, 'invalid prior': 1})}
+development slope per bit 0.0011962581011904778 without 061b 0.0
+development frequency / pace+history / raw / marginal / conditional
+106a n 5 switches 0 dates 1 Brier 0.009273 0.017878 0.011414 0.016371 0.016912 gain -0.0005412 gain % -3.30608
+114b n 4 switches 0 dates 1 Brier 0.009137 0.001683 0.001734 0.001788 0.001773 gain 1.52e-05 gain % 0.85055
+119a n 3 switches 0 dates 1 Brier 0.009004 0.018920 0.017174 0.017179 0.017152 gain 2.77e-05 gain % 0.1611
+061b n 90 switches 13 dates 1 Brier 0.144444 0.144444 0.144444 0.144444 0.144444 gain 0.0 gain % 0.0
+078a n 11 switches 0 dates 1 Brier 0.014224 0.012568 0.012246 0.011688 0.011731 gain -4.31e-05 gain % -0.36892
+085a n 20 switches 0 dates 1 Brier 0.014224 0.009285 0.008403 0.008755 0.008697 gain 5.76e-05 gain % 0.65824
+090a n 7 switches 0 dates 1 Brier 0.009554 0.008242 0.008347 0.008409 0.008426 gain -1.73e-05 gain % -0.20618
+development n 140 switches 13 dates 7 Brier 0.029980 0.030432 0.029109 0.029805 0.029877 gain -7.16e-05 gain % -0.24022
+improved dates 3 / 7 deletion gain range -0.000093 0.000007
+movable 125 dates 7 aligned vs rotations 0.031770 0.031568
+lead>300ms n 124 switches 13 dates 7 Brier 0.032853 0.033032 0.031881 0.032524 0.032586 gain -6.23e-05 gain % -0.19166
+concordant n 138 switches 13 dates 7 Brier 0.029980 0.030159 0.028789 0.029487 0.029560 gain -7.3e-05 gain % -0.24773
+B collision n 20 switches 2 dates 4 Brier 0.047962 0.049795 0.048462 0.048096 0.048120 gain -2.41e-05 gain % -0.05016
+no B collision n 120 switches 11 dates 7 Brier 0.029753 0.029844 0.028682 0.029421 0.029489 gain -6.81e-05 gain % -0.23135
+absolute log change, mean and two MSEs 0.073081 0.009765 0.009796
+refit without 061b n 50 switches 0 dates 6 Brier 0.000000 0.000000 0.000000 0.000000 0.000000 gain 0.0 gain % undefined
+later frequency / pace+history / raw / marginal / conditional
+091a n 17 switches 0 dates 1 Brier 0.008622 0.019272 0.014788 0.014788 0.014785 gain 4e-06 gain % 0.02678
+097a n 4 switches 1 dates 1 Brier 0.212194 0.212460 0.216480 0.216170 0.216243 gain -7.27e-05 gain % -0.03362
+100b n 7 switches 0 dates 1 Brier 0.008622 0.006109 0.009732 0.012110 0.012134 gain -2.35e-05 gain % -0.19434
+103a n 3 switches 0 dates 1 Brier 0.008622 0.006042 0.006760 0.007364 0.007368 gain -3.8e-06 gain % -0.0513
+115b n 3 switches 0 dates 1 Brier 0.008622 0.231047 0.233624 0.233245 0.232499 gain 0.000746 gain % 0.31982
+133a n 1 switches 1 dates 1 Brier 0.817961 0.683207 0.688163 0.677594 0.677501 gain 9.33e-05 gain % 0.01377
+134a n 3 switches 0 dates 1 Brier 0.008622 0.002681 0.001621 0.001595 0.001605 gain -1.04e-05 gain % -0.65328
+later n 38 switches 2 dates 7 Brier 0.153324 0.165831 0.167310 0.166124 0.166019 gain 0.0001047 gain % 0.06302
+improved dates 3 / 7 deletion gain range -0.000002 0.000134
+movable 30 dates 5 aligned vs rotations 0.095461 0.095596
+lead>300ms n 33 switches 2 dates 7 Brier 0.153324 0.163135 0.164848 0.163626 0.163526 gain 0.0001 gain % 0.06109
+concordant n 34 switches 1 dates 5 Brier 0.049337 0.094314 0.095249 0.095582 0.095453 gain 0.0001287 gain % 0.13461
+B collision n 4 switches 0 dates 3 Brier 0.008622 0.047854 0.041417 0.043449 0.043370 gain 7.85e-05 gain % 0.18072
+no B collision n 34 switches 2 dates 7 Brier 0.163018 0.171555 0.173544 0.172048 0.171959 gain 8.95e-05 gain % 0.05204
+absolute log change, mean and two MSEs 0.093646 0.049060 0.050597
+refit without 061b n 38 switches 2 dates 7 Brier 0.178571 0.178571 0.178571 0.178571 0.178571 gain 0.0 gain % 0.0
+S01 recount
+106a series 107 marks 717 segments 8 nonfocal 57 {'bad_prefix': 1, 'no_A_history': 10, 'scored': 6, 'repeat_B': 6, 'B_active': 7, 'missing_or_late': 5, 'no_recent_B': 22}
+114b series 50 marks 251 segments 6 nonfocal 22 {'no_A_history': 3, 'scored': 4, 'B_active': 8, 'missing_or_late': 1, 'repeat_B': 1, 'no_recent_B': 5}
+119a series 95 marks 479 segments 8 nonfocal 36 {'no_A_history': 6, 'B_active': 5, 'scored': 3, 'repeat_B': 2, 'missing_or_late': 1, 'no_recent_B': 18, 'early': 1}
+061b series 1284 marks 7164 segments 23 nonfocal 871 {'no_A_history': 36, 'B_active': 187, 'scored': 88, 'repeat_B': 62, 'early': 10, 'missing_or_late': 36, 'no_recent_B': 401, 'bad_prefix': 7, 'collision': 42, 'echo': 2}
+078a series 185 marks 1058 segments 8 nonfocal 114 {'no_A_history': 17, 'no_recent_B': 35, 'collision': 10, 'B_active': 23, 'scored': 13, 'repeat_B': 10, 'missing_or_late': 6}
+085a series 436 marks 2449 segments 27 nonfocal 233 {'no_A_history': 24, 'B_active': 75, 'missing_or_late': 12, 'no_recent_B': 77, 'scored': 22, 'repeat_B': 12, 'collision': 4, 'bad_prefix': 5, 'early': 2}
+090a series 334 marks 1838 segments 23 nonfocal 192 {'collision': 12, 'no_A_history': 28, 'B_active': 40, 'missing_or_late': 9, 'repeat_B': 5, 'no_recent_B': 88, 'scored': 7, 'early': 1, 'bad_prefix': 1, 'history_dispute': 1}
+091a series 119 marks 798 segments 13 nonfocal 63 {'no_A_history': 13, 'no_recent_B': 16, 'B_active': 6, 'scored': 19, 'missing_or_late': 1, 'collision': 4, 'early': 2, 'target_dispute': 1, 'history_dispute': 1}
+097a series 44 marks 238 segments 3 nonfocal 29 {'collision': 1, 'no_A_history': 3, 'scored': 4, 'B_active': 5, 'missing_or_late': 2, 'repeat_B': 1, 'no_recent_B': 13}
+100b series 173 marks 973 segments 5 nonfocal 118 {'no_A_history': 9, 'no_recent_B': 66, 'collision': 9, 'scored': 8, 'B_active': 21, 'missing_or_late': 3, 'repeat_B': 2}
+115b series 45 marks 229 segments 2 nonfocal 38 {'no_A_history': 4, 'no_recent_B': 26, 'scored': 3, 'B_active': 2, 'missing_or_late': 1, 'collision': 2}
+133a series 52 marks 266 segments 8 nonfocal 21 {'no_A_history': 4, 'collision': 3, 'B_active': 9, 'scored': 1, 'no_recent_B': 4}
+134a series 42 marks 269 segments 5 nonfocal 25 {'collision': 2, 'no_A_history': 6, 'B_active': 2, 'scored': 4, 'missing_or_late': 2, 'repeat_B': 2, 'no_recent_B': 7}
+H03 screening {'development': Counter({'included': 137, 'late prior': 6}), 'later': Counter({'included': 36, 'late prior': 2, 'invalid prior': 1})}
+S01 development n 137 switches 12 dates 7 Brier 0.028023 0.028811 0.028231 0.028652 0.028795 gain -0.0001428 gain % -0.49852
+S01 later n 36 switches 2 dates 6 Brier 0.178709 0.197200 0.198793 0.198254 0.199848 gain -0.0015935 gain % -0.80379

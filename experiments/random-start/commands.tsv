@@ -1,0 +1,375 @@
+Where click three falls	experiments/pair_voice_check.py	{D}
+Level-invariant physical wearer-vs-other attribution	experiments/wearer_physics_replay_table.py	--tsv experiments/wearer-physics-rows.tsv --sha experiments/wearer-physics-archives.sha256
+Level-invariant physical wearer-vs-other attribution	experiments/wearer_physics.py	--work-dir {D} --ffmpeg $(command -v ffmpeg) --out-tsv {D}/rows.tsv --out-sha {D}/archives.sha256
+T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling.py	--selftest
+T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling.py	--manifest experiments/california-rate-coupling-manifest.tsv --out-dir {D}/run1
+T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling_check.py	--selftest
+T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling_check.py	--verify-stats experiments/california-rate-coupling-pairs.jsonl --compare-summary {D}/run1/summary.json
+T-1429 · Vertical-stereo click-rate coupling (PASCAL 2016 + CCES 2018)	experiments/california_rate_coupling_check.py	--check-raw experiments/california-rate-coupling-manifest.tsv --ref-stats experiments/california-rate-coupling-files.tsv --max-files 6
+Non-wearer pulse-interval clusters before descent (T-1416)	experiments/quorum_descent.py	--s19a {D}/S19A.csv --stream-s06 --tmp-dir {D}/tmp-s06 --out-tsv experiments/quorum-descent-rows.tsv --out-sha experiments/quorum-descent-archives.sha256
+Caller regular-click deceleration and ascent onset	experiments/caller_ascent.py	--selftest
+Caller regular-click deceleration and ascent onset	experiments/caller_ascent.py	--s429c-dir {D}/S429C --s744a-dir {D}/S744A --out-rows /tmp/caller-ascent-rows.tsv --out-json /tmp/caller-ascent-report.json
+W01 next-gap persistence	experiments/w01_pause_recovery.py	{D}/pacific_coda_data.csv --details {D}/continuations.csv
+W01 ninth-click prefix order	experiments/w01_prefix_rise.py	{D}/pacific_coda_data.csv --audit-output {D}/prefix-audit.csv
+IDcall W04 broad-group sensitivity	experiments/idcall_w04.py	{D}/idcall/IDcallR_SpermWhaleCodas.csv --csv experiments/idcall-w04-cases.csv
+IDcall W04 broad-group sensitivity	experiments/idcall_w04.py	{D}/idcall/IDcallR_SpermWhaleCodas.csv --group --csv experiments/idcall-w04-group-cases.csv
+Blind endings (T03)	experiments/blind_endings.py	{D}
+W02 by whale	experiments/w02_whale.py	--retag {D}/S01/retag.csv --drop-disputed
+W02 by whale	experiments/w02_whale_check.py	--retag {D}/S01/retag.csv
+Inside the opening	experiments/inside_opening.py	{D} --details
+T-250	experiments/change_following.py	{D}/S01/sperm-whale-dialogues.csv
+W01 clan ceiling	experiments/w01_clan_ceiling.py	--pacific {D}/S02/pacific_coda_data.csv --csv experiments/w01-clan-ceiling-by-date.csv --boot 10000 --seed 193
+W04 tail transfer	experiments/w04_tail_transfer.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --calibrate
+W04 tail transfer	experiments/w04_tail_transfer.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --vachon {D}/S28V/rsos211737_si_002.xlsx --older {D}/S01/DominicaCodas.csv --birth {D}/S05/Haifa_annotations.csv
+W04 birth robustness	experiments/w04_birth_robust.py	--birth {D}/S05/Haifa_annotations.csv --csv experiments/w04-birth-robust-by-date.csv --boot 10000 --seed 197
+Recipient latency (T-80)	experiments/recipient_latency.py	{D}/S01/sperm-whale-dialogues.csv --rows
+Recipient latency (T-80)	experiments/recipient_latency.py	{D}/S01/sperm-whale-dialogues.csv --rows --exclude-disputed
+Recipient latency (T-80)	experiments/recipient_latency.py	--self-check
+Galapagos clan mixture	experiments/galapagos_clan_mixture.py	--pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv --csv experiments/galapagos-clan-mixture.csv --pboot 300 --dboot 300 --seed 202
+Galapagos clan mixture	experiments/clan_mixture_gate.py	--pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv --posthoc
+Galapagos clan mixture	experiments/clan_mixture_gate_check.py	--pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv
+Galapagos clan mixture	experiments/clan_mixture_gate_posthoc.py	--pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv
+S03 misfit diagnosis	experiments/s03_misfit_diagnosis.py	--pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv --csv experiments/s03-misfit-diagnosis.csv --boot 300 --seed 229
+Historical IDcall fourth-click check	experiments/idcall_w04.py	{D}/idcall/IDcallR_SpermWhaleCodas.csv --csv experiments/idcall-w04-cases.csv --details
+Retagged Dominica ending reproduction	experiments/retagged_closing.py	{D}/S19A/dswp-2014-2016-retagged-maor-2025.csv --csv experiments/retagged-closing-cases.csv --details
+Recent source coverage	experiments/recent_source.py
+Recent source coverage	experiments/recent_source.py	{D} --output {D}/comparisons.json
+Historical coda pace	experiments/watkins/within_coda.py	{D}/S01/sperm-whale-dialogues.csv --train-only
+Historical coda pace	experiments/watkins/within_coda.py	{D}/S01/sperm-whale-dialogues.csv {D}/IDcall/IDcallR_SpermWhaleCodas.csv --csv {D}/watkins-aggregate.csv
+Balearic coda pace	experiments/balearic/balearic.py	{D}/S01/sperm-whale-dialogues.csv --train-only
+Balearic coda pace	experiments/balearic/balearic.py	{D}/S01/sperm-whale-dialogues.csv {D}/IDcall/IDcallR_SpermWhaleCodas.csv --csv {D}/balearic-aggregate.csv
+Fourth click extension	experiments/fourth_extension.py	--self-test
+Fourth click extension	experiments/fourth_extension.py	--inputs-dir {D}/whales2human-inputs
+Fourth click extension	experiments/fourth_extension.py	--by-date
+T-251	experiments/count_direction.py	{D}/S01/sperm-whale-dialogues.csv
+Two-tag stretch	experiments/stretch.py	{D} --details
+Overlapping return forecasts	experiments/floor_windows.py	{D} --details --retag {D}/S19A/dswp-2014-2016-retagged-maor-2025.csv
+T-252	experiments/cross_transition.py	{D}/S01/sperm-whale-dialogues.csv
+Count order	experiments/count_order.py	{D}/S01/sperm-whale-dialogues.csv {D}/S19A/retagged.csv --out {D}/count-run
+T-253	experiments/ending_following.py	{D}/S01/sperm-whale-dialogues.csv
+Rhythm reciprocity	experiments/reciprocity.py	{D}/S01/sperm-whale-dialogues.csv {D}/S19A/retagged.csv --out {D}/turns-run
+Positive control	experiments/positive_control.py	{D}/S23/spermwhale_sonar_state_series.csv --explore
+Continuous positive control	experiments/continuous_pos_control_replay_table.py
+Continuous positive control	experiments/continuous_pos_control.py	--selftest
+Continuous positive control	experiments/continuous_pos_control.py	{D}
+Positive rate control	experiments/positive_rate_check.py	--self-test
+Positive rate control	experiments/positive_rate.py	{D}/S23/spermwhale_sonar_state_series.csv --episodes
+Positive rate control	experiments/positive_rate_check.py	{D}/S23/spermwhale_sonar_state_series.csv --episodes
+Identity coda reply	experiments/identity_reply.py	{D}
+Listener identity	experiments/listener_identity.py	{D}/S01/sperm-whale-dialogues.csv {D}/S01/DominicaCodas.csv --no-reply-yet
+Pitch on the same calls	experiments/pitch_labels.py	{D} --details --exhaustive
+Clan timing	experiments/clan_timing.py	--pacific {D}/S02/pacific_coda_data.csv --dominica {D}/S01/DominicaCodas.csv --by-date experiments/clan-timing-by-date.csv
+Clan timing	experiments/clan_timing_check.py	{D}/S02/pacific_coda_data.csv
+Companion-date intake gate and arrival-gap separation floor	experiments/companion_power.py	--self-test
+Companion-date intake gate and arrival-gap separation floor	experiments/companion_power.py	{D}/S82R
+T-254	experiments/fast_invites.py	{D}/S01/sperm-whale-dialogues.csv
+T-52 · Uneven spacing	experiments/regularity.py	{D} --details --roles {D}/Assayag/roles.csv
+Timing within a coda	experiments/syntax.py	{D} --details
+T-255	experiments/floor_holding.py	{D}/S01/sperm-whale-dialogues.csv
+Shared sound in WhAM clips	experiments/waveforms.py	{D} --groups
+Two tags	experiments/role_arrival.py	{D}/S01/sperm-whale-dialogues.csv
+Size and reply	experiments/size_reply.py	--self-test
+Size and reply	experiments/size_reply.py	{D}
+Size and reply	experiments/size_reply.py	{D} --strict
+Size and reply	experiments/size_reply.py	{D} --ipi float
+Size and reply	experiments/size_reply.py	{D} --ipi decimal
+Size and reply	experiments/size_reply.py	{D} --end-rule columns
+Size and reply	experiments/size_reply.py	{D} --coverage any
+Size and reply	experiments/size_reply.py	{D} --wearer-ipi all
+Off-beat starts	experiments/off-beat/score.py	{D}
+Off-beat starts	experiments/off-beat/simulate.py	{D} --runs 300
+T-865 lead placebo for wearer joining	experiments/lead_placebo_may.py	{D}
+Reverse pace	experiments/reply_direction.py	{D}/S19A/dswp-2014-2016-retagged-maor-2025.csv
+T-417 Quiet-wearer recruitment	experiments/quiet_recruit.py	--self-test
+T-417 Quiet-wearer recruitment	experiments/quiet_recruit.py	{D} --dump main.csv
+T-417 Quiet-wearer recruitment	experiments/quiet_recruit.py	{D} --as-released --dump main-raw.csv
+T-416 Chorus join	experiments/chorus_join.py	--self-test
+T-416 Chorus join	experiments/chorus_join.py	{D} --details --cases cases.tsv
+T-416 Chorus join	experiments/chorus_join_check.py	{D} --cases check.tsv --shuffles 0
+T-416 Chorus join	experiments/chorus_join_check.py	--self-test
+T-416 Chorus join	experiments/chorus_join.py	{D} --details --diagnostics --positive-gaps --cases cases_pg.tsv
+T-416 Chorus join	experiments/chorus_join_check.py	{D} --cases check_pg.tsv --positive-gaps
+Voice and reply	experiments/voice_reply.py	--self-test
+Voice and reply	experiments/voice_reply.py	{D} --details
+Voice and reply	experiments/voice_reply.py	{D} --ipi tick
+Voice and reply	experiments/voice_reply.py	{D} --ipi tolerance
+Voice and reply	experiments/voice_reply.py	{D} --strict
+Voice and reply	experiments/voice_reply.py	{D} --zero-ici gap
+Voice and reply	experiments/voice_reply.py	{D} --coverage any
+Voice and reply	experiments/voice_reply.py	{D} --zero-ici gap --coverage any
+Rare coda and turning	experiments/rare_turn.py	{D} --details
+Rare coda and turning	experiments/rare_turn.py	{D} --grid
+Rare coda and turning	experiments/rare_turn.py	{D} --tags original
+Rare coda and turning	experiments/rare_turn.py	{D} --tags original --rarity as-scored
+Rare coda and turning	experiments/rare_turn.py	{D} --collision mark
+Rare coda and turning	experiments/rare_turn.py	{D} --s19a-dates
+Rare coda and turning	experiments/rare_turn.py	{D} --by-end
+Rare coda and turning	experiments/rare_turn.py	{D} --log-depth
+Rare coda and turning	experiments/rare_turn.py	--selftest
+Reply direction on 2018 tags	experiments/reply_direction_2018.py	{D}/S04
+Third pulse energy	experiments/pace_following.py	{D}
+Third pulse energy	experiments/pace_following.py	{D} --no-screen
+T-218 Fixed starts	experiments/reverse_pace.py	{D}
+T-218 Fixed starts	experiments/reverse_pace.py	{D} --details
+T-218 Fixed starts	experiments/reverse_pace.py	{D} --as-scored
+T-218 Fixed starts	experiments/reverse_pace.py	{D} --drop-one-click
+Heard coda	experiments/heard_coda.py	{D}/S01/sperm-whale-dialogues.csv
+Heard coda	experiments/heard_coda.py	{D}/S01/sperm-whale-dialogues.csv --challenge --details
+Paired stay-down	experiments/paired_stay.py	{D}
+Paired stay-down	experiments/paired_stay_check.py	{D}
+Wearer joining beyond its own cycle	experiments/wearer_join.py	--test
+Wearer joining beyond its own cycle	experiments/wearer_join.py	{D} --procs 2 --cases scorer.tsv
+Wearer joining beyond its own cycle	experiments/wearer_join.py	{D} --posthoc
+Wearer joining beyond its own cycle	experiments/wearer_join_check.py	{D} --procs 3 --cases check.tsv
+Range of wearer joining	experiments/wearer_join_interval.py	{D} --procs 8
+Range of wearer joining	experiments/wearer_join_interval_check.py	{D} --ranges
+Range of wearer joining	experiments/wearer_join_interval_check.py	{D} --coverage --studies 300 --procs 5
+Range of wearer joining	experiments/wearer_join_interval.py	{D} --recheck 5000 --procs 6
+Range of wearer joining	experiments/wearer_join_coverage.py	{D} --procs 12
+Range of wearer joining	experiments/wearer_join_interval_check.py	{D} --wearers --studies 240 --procs 12
+Range of wearer joining	experiments/wearer_join_interval_check.py	{D} --selftest
+Range of the lead placebo	experiments/lead_placebo_interval.py	{D} --procs 12
+Two ranges close to 1	experiments/one_whale_ranges.py	{D} T-465 --ranges
+Two ranges close to 1	experiments/one_whale_ranges.py	{D} T-548 --ranges
+Two ranges close to 1	experiments/one_whale_ranges.py	{D} T-465 --procs 5
+Two ranges close to 1	experiments/one_whale_ranges.py	{D} T-548 --procs 5
+Two ranges close to 1	experiments/one_whale_ranges.py	{D} T-548 --null --studies 1000 --drop 2015-03-02
+May wearer joining	experiments/may_wearer_join.py	--test
+May wearer joining	experiments/may_wearer_join.py	{D} --rotations 0
+May wearer joining	experiments/may_wearer_join.py	{D} --procs 2
+May wearer joining	experiments/may_wearer_join.py	{D} --posthoc
+May wearer joining	experiments/may_wearer_join_check.py	{D}
+Sudden movement after a coda	experiments/sudden_move.py	{D} --details
+T-256	experiments/interrupted_yields.py	{D}/S01/sperm-whale-dialogues.csv
+T-362 Deep rise	experiments/deep_rise.py	{D}
+Surface codas and the next dive's depth	experiments/dive_depth.py	{D} --test --details
+Stroke pause after a coda	experiments/stroke_pause.py	{D} --test
+Stroke pause after a coda	experiments/stroke_pause.py	{D} --details
+Stroke pause after a coda	experiments/stroke_pause.py	{D} --zero-ici-unknown
+Stroke pause after a coda	experiments/stroke_pause.py	{D} --diagnostics --perms 0
+Overlap and the wearer's tempo	experiments/overlap_tempo.py	{D} --test --cases scorer.tsv
+Audience size and the identity coda	experiments/audience_identity.py	{D} --test --cases scorer.tsv
+Sonar rate control	experiments/sonar-rate/rate.py	{D}/S160W/Supplementary_data.Rdata --episodes
+T-257	experiments/matched_repeats.py	{D}/S01/sperm-whale-dialogues.csv
+Surface calls and departure (T-514)	experiments/surface_chorus.py	{D} --details
+May own-cycle shortage	experiments/may_own_cycle.py	--test
+May own-cycle shortage	experiments/may_own_cycle.py	{D} --rotations 0
+May own-cycle shortage	experiments/may_own_cycle.py	{D}
+May own-cycle shortage	experiments/may_own_cycle_check.py	{D} --cases-tsv cases.tsv
+Prolonging an entered coda	experiments/prolong.py	--test
+Prolonging an entered coda	experiments/prolong.py	{D} --rotations 199 --jobs 3
+Prolonging an entered coda	experiments/prolong_check.py	{D} --steps /tmp/prolong-steps.csv
+T-1286 Which tag starts a feeding buzz?	experiments/buzz-side/score.py	{D} --details {D}/cases.csv
+T-258	experiments/opener_invites.py	{D}/S01/sperm-whale-dialogues.csv
+W04 tail by opening	experiments/w04_tail_opening.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --pacific {D}/S02/pacific_coda_data.csv --vachon {D}/S28V/rsos211737_si_002.xlsx --older {D}/S01/DominicaCodas.csv
+W04 repeated tails	experiments/w04_tail_repeat.py	{D}/S01/sperm-whale-dialogues.csv --calibrate
+W04 repeated tails	experiments/w04_tail_repeat.py	{D}/S01/sperm-whale-dialogues.csv
+W04 repeated tails	experiments/w04_tail_repeat_check.py	{D}/S01/sperm-whale-dialogues.csv
+W04 fifth click	experiments/w04_fifth_click.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --vachon {D}/S28V/rsos211737_si_002.xlsx --older {D}/S01/DominicaCodas.csv --birth {D}/S05/Haifa_annotations.csv --pacific {D}/S02/pacific_coda_data.csv
+W04 recent coda lengths	experiments/w04_recent_lengths.py	{D}/S01/sperm-whale-dialogues.csv --cases
+Click vowel after an incoming click	experiments/click_vowel.py	--test
+Click vowel after an incoming click	experiments/click_vowel.py	{D} --rotations 199 --jobs 3 --steps /tmp/click-vowel-steps.csv
+Click vowel after an incoming click	experiments/click_vowel_check.py	{D} --rotations 199 --workers 3 --steps /tmp/click-vowel-check.csv
+Two matching minutes	experiments/buzz_clustering.py	{D}
+Two matching minutes	experiments/buzz_clustering.py	{D} --events
+T-259	experiments/opening_pause_invites.py	{D}/S01/sperm-whale-dialogues.csv
+T-260	experiments/quick_answer_quick_return.py	{D}/S01/sperm-whale-dialogues.csv
+Steady pulses and reply	experiments/ipi_clarity.py	--test
+Steady pulses and reply	experiments/ipi_clarity.py	{D} --permutations 499 --procs 3 --cases /tmp/ipi-clarity-cases.tsv
+Steady pulses and reply	experiments/ipi_clarity.py	{D} --permutations 499 --procs 3 --earlier
+Steady pulses and reply	experiments/ipi_clarity_check.py	{D} --permutations 499
+Turning in heading versus pitch	experiments/turn-allocation/score.py	{D} --rows {D}/allocation-early.csv
+Turning in heading versus pitch	experiments/turn-allocation/score.py	{D} --later --rows {D}/allocation-later.csv
+T-261	experiments/rare_answers_rare.py	{D}/S01/sperm-whale-dialogues.csv
+Pulse intervals of other whales	experiments/audio_ipi_errors.py	{D}/views.csv {D}/adjudication {D}/census --out {D}/error-model.json --reach {D}/S19A/dswp-2014-2016-retagged-maor-2025.csv
+Pulse intervals of other whales	experiments/audio_ipi_bound_t176.py	--s01 {D}/S01/sperm-whale-dialogues.csv --s19a {D}/S19A/dswp-2014-2016-retagged-maor-2025.csv --model {D}/error-model.json
+Pulse intervals of other whales	experiments/audio_ipi_bound_t297.py	--code experiments --data {D} --model {D}/error-model.json
+T-262	experiments/rare_invites.py	{D}/S01/sperm-whale-dialogues.csv
+T-789 May coda transfer	experiments/quietjoin_may.py	{D} --details {D}/may.tsv
+T-789 intact rhythm substitution	experiments/quietjoin_may.py	{D} --details {D}/selected.tsv --marks {D}/marks.tsv
+T-263	experiments/regular_invites.py	{D}/S01/sperm-whale-dialogues.csv
+Adjacency of the two longest gaps	experiments/peak_runner.py	{D}/S02/pacific_coda_data.csv {D}/S01/DominicaCodas.csv --details {D}/peak.tsv
+T-264	experiments/regularity_following.py	{D}/S01/sperm-whale-dialogues.csv
+Reply gap anchor	experiments/reply_gap_anchor.py	{D} --sample s01 --details
+Reply gap anchor	experiments/reply_gap_anchor.py	{D} --sample s01 --v1
+Reply gap anchor	experiments/reply_gap_anchor.py	{D} --sample birth
+Reply gap anchor	experiments/reply_peak.py	{D} --details
+Reply gap anchor	experiments/reply_peak.py	{D} --skip sw140b_Coda_27 sw143a_Coda_8
+Reply gap anchor	experiments/reply_peak.py	{D} --sample may --skip sw140b_Coda_27 sw143a_Coda_8
+Phase response	experiments/phase_response.py	{D} --sample dev --details
+Phase response	experiments/phase_response.py	{D} --sample confirm
+Phase response	experiments/phase_response.py	{D} --sample dev --contrast
+Phase response	experiments/phase_response.py	{D} --sample confirm --skip sw140b_Coda_27 sw143a_Coda_8
+Motion links	experiments/motion_links.py	{D}
+Motion links	experiments/motion_links.py	{D} --omit-maximum
+Path rivals	experiments/path_rivals.py	{D}
+T-265	experiments/speedup_invites.py	{D}/S01/sperm-whale-dialogues.csv
+Fifth click error and roll	experiments/fifth_rank.py	{D} --details
+Two recent roles	experiments/trio_replies.py	{D} --details
+Ornaments and chorus change	experiments/ornament_change.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --ornaments {D}/S01/ornaments.p
+Ornaments and chorus change	experiments/ornament_change.py	--self-test --calibrate 200
+Dependence between voices	experiments/voice_dependence.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --power
+Dependence between voices	experiments/voice_dependence.py	--calibrate
+Synchrony build-up	experiments/sync_buildup.py	--dialogues {D}/S01/sperm-whale-dialogues.csv
+T-267	experiments/stereotyped_run.py	{D}/S01/sperm-whale-dialogues.csv
+Third interval ratio	experiments/pair_ratio.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv
+Third interval ratio	experiments/pair_ratio.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv --floor
+Four endings tests	experiments/pair_tests.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv
+Four endings tests	experiments/pair_tests.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv --floor
+Majority above the first gap	experiments/trio_majority.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv
+Majority above the first gap	experiments/trio_majority.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv --floor
+Four timing patterns across regions	experiments/trio_shape.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv
+Four timing patterns across regions	experiments/trio_shape.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv --floor
+Two clocks at mark four	experiments/clock_choice.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv
+Two clocks at mark four	experiments/clock_choice.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv --floor
+Choosing two future marks	experiments/choice_pairs.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv
+Choosing two future marks	experiments/choice_pairs.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv {D}/out.tsv --floor
+Another record gap	experiments/escape_window.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv
+T-268	experiments/switch_contagion.py	{D}/S01/sperm-whale-dialogues.csv
+Three gap assignments	experiments/order_cost.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S782M/codas.csv {D}/S03/codasp.galapagos.20260423.csv --workbook {D}/S28V/rsos211737_si_002.xlsx
+Gulf second clock	experiments/second_clock.py	{D}/depth.rda {D}/clall.txt
+Unit presence and identity codas	experiments/unit_arrival.py	--presence {D}/Unit_presence_absence.csv --codas {D}/DominicaCodas.csv --train-only
+Unit presence and identity codas	experiments/unit_arrival.py	--presence {D}/Unit_presence_absence.csv --codas {D}/DominicaCodas.csv --posthoc
+Turn displacement	experiments/turn_displacement.py	{D}/S19A/retag.csv {D}
+T-269	experiments/tempo_following.py	{D}/S01/sperm-whale-dialogues.csv
+Tempo midpoints	experiments/tempo_midpoint.py	{D}/S19A/retag.csv {D}
+Projected beats	experiments/phase_landing.py	{D}/S19A/retag.csv {D}
+Older wearer call	experiments/older_call.py	{D}/S19A/retag.csv {D}
+Deviations from running pace	experiments/online_pace.py	{D}/S19A/retag.csv {D}
+Rounding and order	experiments/round_order.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv --dates
+Intervals outside the usual range	experiments/gap_domains.py	{D}/S19A/retag.csv {D}
+Exact interval repeats	experiments/repeat_grid.py	{D}/S01/DominicaCodas.csv {D}/S02/pacific_coda_data.csv {D}/S28V/rsos211737_si_002.xlsx
+T-1133	experiments/long_partner.py	{D}/slides.pdf
+T-274	experiments/long_coda_long_pause.py	{D}/S01/sperm-whale-dialogues.csv
+Coda 1220	experiments/coda_1220.py	/path/to/S04
+Passing an earlier depth	experiments/layer_pass.py	{D}
+Echo delay and click pace	experiments/echo_pace.py	{D}
+Final slowdown	experiments/final_slowdown.py	{D}/S01/sperm-whale-dialogues.csv
+Coda 1107	experiments/coda_1107.py	{D}/S01/DominicaCodas.csv
+Coda 1107	experiments/coda_1107_check.py	{D}/S01/DominicaCodas.csv
+May onset join	experiments/may_join.py	--selftest
+May onset join	experiments/may_join.py	{D}
+May onset join	experiments/may_join.py	{D} --posthoc
+May onset join	experiments/may_join.py	{D} --details
+May onset join	experiments/may_join_check.py	{D}
+Vowel switch after another voice	experiments/vowel_switch.py	{D} --test --cases scorer.tsv
+Rubato pull	experiments/rubato.py	--self-check
+Rubato pull	experiments/rubato.py	{D}/S19A/retag.csv
+Rubato pull	experiments/rubato.py	{D}/S19A/retag.csv --details
+Joining tempo	experiments/joiner_tempo.py	--self-check
+Joining tempo	experiments/joiner_tempo.py	{D}/S19A/retag.csv --details
+W01 threshold against a continuous gap	experiments/w01_count_hazard.py	--dominica {D}/S01/sperm-whale-dialogues.csv --pacific {D}/S02/pacific_coda_data.csv --galapagos {D}/S03/codasp.galapagos.20260423.csv --dates
+W01 threshold against a continuous gap	experiments/w01_count_hazard_check.py	{D}/S01/sperm-whale-dialogues.csv {D}/S02/pacific_coda_data.csv {D}/S03/codasp.galapagos.20260423.csv
+W01 threshold against a continuous gap	experiments/w01_count_hazard_review.py	{D}/S01/sperm-whale-dialogues.csv {D}/S02/pacific_coda_data.csv
+ADEON 3D foraging listener	experiments/adeon_listener.py	--selftest
+ADEON 3D foraging listener	experiments/adeon_listener.py	--power-check
+ADEON 3D foraging listener	experiments/adeon_listener.py	--dev {D} --sha256 experiments/adeon-listener.sha256 --placebo --details
+ADEON 3D foraging listener	experiments/adeon_listener.py	--holdout {D} --sha256 experiments/adeon-listener.sha256 --placebo --details
+ADEON 3D foraging listener	experiments/adeon_listener_check.py	--selftest
+ADEON 3D foraging listener	experiments/adeon_listener_check.py	--holdout {D} --sha256 experiments/adeon-listener.sha256 --placebo
+Heard coda and next count	experiments/omnibus_form.py	{D}/S19A/retag.csv --nulls 200 --details --sensitivity --reused
+Heard coda and next count	experiments/omnibus_form.py	{D}/S19A/retag.csv --lam 1000
+Heard coda and next count	experiments/omnibus_form.py	{D}/S19A/retag.csv --drop-disputed --nulls 200 --sensitivity --reused
+Arrival order on the wearer's tag	experiments/arrival_order.py	{D}/S19A/retag.csv --reps 1000 --reused --splits
+Arrival order on the wearer's tag	experiments/arrival_order.py	{D}/S19A/retag.csv --per-tag
+Chorus before a dive	experiments/chorus_dive.py	{D}/retagged/codas.csv {D}/S06 --details
+Ship noise and two callers	experiments/ship_noise.py	{D}/retagged/codas.csv {D}/S82R/codasp_w_urn.csv --details
+Omnibus other voices	experiments/omnibus_granger.py	{D}/S19A/retag.csv --nulls 200 --details --sensitivity --reused
+Omnibus other voices	experiments/omnibus_granger.py	{D}/S19A/retag.csv --review --nulls 200
+Forecasting the second half	experiments/past-phase/score.py	{D}
+Forecasting the second half	experiments/past-phase/moved.py	{D}
+Fourth click outside the launch comparison	experiments/w04_transfer.py	--med {D}/downloads/hersh2026-med/data_MedSpermWhales_RawCodas.csv --dominica {D}/S01/DominicaCodas.csv --vachon {D}/downloads/vachon2022-figshare/rsos211737_si_002.xlsx --cases experiments/w04-transfer-cases.csv --by-date experiments/w04-transfer-by-date.csv --followups --units
+Thirty checks	experiments/thirty/e6.py	{D} --selftest
+Thirty checks	experiments/thirty/e6.py	{D} --calibrate OUT/e2.txt OUT/e4.txt
+Thirty checks	experiments/thirty/e6.py	{D} --score OUT/e2.txt OUT/e4.txt
+Rhythm and movement bursts	experiments/rhythm-bursts/score.py	{D} --rows {D}/bursts.csv --check-prefixes
+Moving whole call sequences	experiments/pause_phase.py	{D} --details
+Who calls next after a pause (T-1268)	experiments/shared_pause.py	{D} --details
+Who calls next after a pause (T-1268)	experiments/shared_pause_check.py	{D}
+T02 · Three-click acceleration	experiments/three_click_acceleration.py	{D}/dialogues.csv --details {D}/details.csv
+Longer, faster	experiments/longer_faster.py	{D}/DominicaCodas.csv {D}/pacific_coda_data.csv {D}/data_MedSpermWhales_RawCodas.csv --control
+Longer, faster	experiments/longer_faster.py	{D}/DominicaCodas.csv {D}/pacific_coda_data.csv {D}/data_MedSpermWhales_RawCodas.csv --score
+T-1489 · Longer codas off three Caribbean islands	experiments/longer_faster_transfer.py	{D}/rsos211737_si_002.xlsx {D}/DominicaCodas.csv --count
+T-1489 · Longer codas off three Caribbean islands	experiments/longer_faster_transfer.py	{D}/rsos211737_si_002.xlsx {D}/DominicaCodas.csv --develop
+T-1489 · Longer codas off three Caribbean islands	experiments/longer_faster_transfer.py	{D}/rsos211737_si_002.xlsx {D}/DominicaCodas.csv --control
+T-1489 · Longer codas off three Caribbean islands	experiments/longer_faster_transfer.py	{D}/rsos211737_si_002.xlsx {D}/DominicaCodas.csv --score
+T-1554 · Missed clicks and faster long codas	experiments/missed_click_slope.py	--rates {D}/sperm-whale-dialogues.csv {D}/dswp-2014-2016-retagged-maor-2025.csv {D}/DominicaCodas.csv
+T-1554 · Missed clicks and faster long codas	experiments/missed_click_slope.py	{D}/DominicaCodas.csv {D}/pacific_coda_data.csv {D}/S782M/codas.csv --count
+T-1554 · Missed clicks and faster long codas	experiments/missed_click_slope.py	{D}/DominicaCodas.csv {D}/pacific_coda_data.csv {D}/S782M/codas.csv --control 6
+T-1554 · Missed clicks and faster long codas	experiments/missed_click_slope.py	{D}/DominicaCodas.csv {D}/pacific_coda_data.csv {D}/S782M/codas.csv --score
+T-1290 · Final-gap slowdown and turn latency	experiments/final-gap-latency/score.py	{D}/S19A/dswp-2014-2016-retagged-maor-2025.csv
+Turn speed	experiments/turn_speed.py	{D}/S01/sperm-whale-dialogues.csv --control normal
+Turn speed	experiments/turn_speed.py	{D}/S01/sperm-whale-dialogues.csv --score
+T02 · External prefix opportunity calibration (Kogia)	experiments/prefix_opportunity_calibration.py	{D} --details {D}/strict.csv
+T02 · External prefix opportunity calibration (Kogia)	experiments/prefix_opportunity_calibration.py	{D} --coalesce --details {D}/coalesced.csv
+Opening-matched wearer joining	experiments/join_opening_match.py	--test
+Opening-matched wearer joining	experiments/join_opening_match.py	{D} --all --perms 499 --procs 6
+Opening-matched wearer joining	experiments/join_opening_match_check.py	{D} --all --perms 499 --procs 4
+Coherent donor buzz shifts (T01, [#1366](https://github.com/DenisSergeevitch/whales2human/pull/1366))	experiments/buzz_coherent_shifts.py	{D} --details {D}/coherent-details.csv --decoys {D}/coherent-decoys.csv
+Cross-ocean buzz-tempo transfer and online causal detector	experiments/buzz_tempo_transfer.py	--test
+Cross-ocean buzz-tempo transfer and online causal detector	experiments/buzz_tempo_transfer.py	{D} --all
+Cross-ocean buzz-tempo transfer and online causal detector	experiments/buzz_tempo_transfer_check.py	{D}
+Roll after five clicks	experiments/coda-roll/score.py	{D} --rows {D}
+Roll after five clicks	experiments/coda-roll/score.py	{D} --rows {D}/review-replay-release.csv --release-only
+The 2.5-second cutoff after both roles' recent pace	experiments/personal_pause.py	{D}/S01/sperm-whale-dialogues.csv
+Pacific form tempo across clans	experiments/pacific_form_tempo.py	{D}/S02/pacific_coda_data.csv
+T-785 Returning callers	experiments/duet_pulse.py	{D} --details
+ADEON single-hydrophone click attribution	experiments/adeon_attribution.py	--selftest
+ADEON single-hydrophone click attribution	experiments/adeon_attribution.py	--power-check
+ADEON single-hydrophone click attribution	experiments/adeon_attribution.py	--dev {D} --sha256 experiments/adeon-listener.sha256 --details
+ADEON single-hydrophone click attribution	experiments/adeon_attribution.py	--eval {D} --sha256 experiments/adeon-listener.sha256 --details
+ADEON single-hydrophone click attribution	experiments/adeon_attribution_check.py	--selftest
+ADEON single-hydrophone click attribution	experiments/adeon_attribution_check.py	--power-check
+ADEON single-hydrophone click attribution	experiments/adeon_attribution_check.py	--eval {D} --sha256 experiments/adeon-listener.sha256 --details
+ADEON single-hydrophone click attribution	experiments/adeon_attribution_check.py	--eval {D} --sha256 experiments/adeon-listener.sha256 --tracker checker1060
+T-1443	experiments/wearer_heard_type.py	{D}/retagged.csv
+T-1443	experiments/wearer_heard_type.py	{D}/retagged.csv --power --runs 400
+T-1443	experiments/wearer_heard_type.py	{D}/retagged.csv --posthoc
+Call memory	experiments/call_memory.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --turns 400
+Call memory	experiments/call_memory.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --turns 200 --kinds count
+Call memory	experiments/call_memory.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --turns 200 --kinds fine
+Call memory	experiments/call_memory.py	--dialogues {D}/S01/sperm-whale-dialogues.csv --simulate 12 --turns 40 --part 8
+T-1419 Human control	experiments/human_control.py	whales --retag {D}/retag.csv
+T-1419 Human control	experiments/human_control.py	people --retag {D}/retag.csv --ami {D}/ami --draws 3
+T-1419 Human control	experiments/human_control.py	planted --plant what --tests size,act --draws 5 --retag {D}/retag.csv --ami {D}/ami
+Hawaii within-group onset joining	experiments/hawaii_within_group_join.py	--selftest
+Hawaii within-group onset joining	experiments/hawaii_within_group_join.py	--extract-ipi {D}/S08_FLAC --out experiments/hawaii-within-group-ipis.csv
+Hawaii within-group onset joining	experiments/hawaii_within_group_join.py	--ipi-csv experiments/hawaii-within-group-ipis.csv --shifts 2000
+Hawaii within-group onset joining	experiments/hawaii_within_group_join_check.py	--ipi-csv experiments/hawaii-within-group-ipis.csv --shifts 2000
+Surface opening and the wearer's departure	experiments/surface_opening.py	{D}
+W01 against a rhythm template	experiments/w01_rhythm_template.py	--pacific {D}/S02/pacific_coda_data.csv --groups
+W01 against a rhythm template	experiments/w01_rhythm_template.py	--dominica {D}/S01/sperm-whale-dialogues.csv --groups
+W01 against a rhythm template	experiments/w01_rhythm_template_check.py	{D}/S02/pacific_coda_data.csv
+One descent after a restart	experiments/restart-dose/audit.py	{D} --trials
+Matched-rate test	experiments/matched_rate.py	{D}/S23/spermwhale_sonar_state_series.csv {D}/S19A/dswp-2014-2016-retagged-maor-2025.csv {D}/S06
+Other-voice strokes	experiments/other_voice_strokes.py	{D}/S19A/dswp-2014-2016-retagged-maor-2025.csv {D}/S06
+Overlapping companion codas and body turns	experiments/overlap_turn.py	--selftest
+Overlapping companion codas and body turns	experiments/overlap_turn.py	{D}
+Overlapping companion codas and body turns	experiments/overlap-suite/core.py	--selftest
+T-1747 Vowel length	experiments/vowel_length.py	{D} control
+T-1747 Vowel length	experiments/vowel_length.py	{D} score1
+T-1747 Vowel length	experiments/vowel_length.py	{D} score2
+Voice quorum	experiments/voice_quorum.py	{D}/S19A/dswp-2014-2016-retagged-maor-2025.csv {D}/S06
+Who calls after a joint start	experiments/after-overlap/score.py	{D} --cases {D}/cases.csv
+Who calls after a joint start	experiments/after-overlap/score.py	--synthetic
+Dive-anchored voices	experiments/dive_anchored.py	{D}/S19A/dswp-2014-2016-retagged-maor-2025.csv {D}/S06
+T-335 Caller acceleration	experiments/caller_acceleration.py	{D} --details
+T-335 Caller acceleration	experiments/caller_acceleration.py	{D} --shuffles 0 --power
+T-1291 · Opening tempo and closing slowdown across Pacific clans	experiments/opening-tempo-closing/score.py	{D}/S01/sperm-whale-dialogues.csv {D}/S02/pacific_coda_data.csv
+ADEON single-hydrophone click attribution timescale decay	experiments/adeon_timescale_decay.py	--selftest
+ADEON single-hydrophone click attribution timescale decay	experiments/adeon_timescale_decay.py	--adeon-dir {D} --sha256 experiments/adeon-listener.sha256 --out-json experiments/adeon-timescale-decay.json
+W01 closing cue and the next start	experiments/w01_listener_start.py	{D}/S01/sperm-whale-dialogues.csv
+T-1377 · Raw final-gap scaling within Pacific coda types	experiments/raw-final-gap-within-type/score.py	{D}/S02/pacific_coda_data.csv
+W01 previous-coda template against the counting rival	experiments/w01_previous_template.py	--dominica {D}/S01/sperm-whale-dialogues.csv --pacific {D}/S02/pacific_coda_data.csv
+W01 previous-coda template against the counting rival	experiments/w01_previous_template_check.py	{D}/S01/sperm-whale-dialogues.csv {D}/S02/pacific_coda_data.csv 50
+W01 previous-coda template against the counting rival	experiments/w01_previous_template_check.py	{D}/S01/sperm-whale-dialogues.csv {D}/S02/pacific_coda_data.csv 50 --extra
+No reply within 3 s and the listener's turn	experiments/unanswered_turn.py	{D}/S19A/dswp-2014-2016-retagged-maor-2025.csv {D}/S06
+No reply within 3 s and the listener's turn	experiments/unanswered_turn_check.py	{D}/S19A/dswp-2014-2016-retagged-maor-2025.csv {D}/S06
+Turning after one's own coda	experiments/caller_own_turn.py	--retag {D}/S01/retag.csv --tags {D}/S06 --dev
+Turning after one's own coda	experiments/caller_own_turn.py	--retag {D}/S01/retag.csv --tags {D}/S06 --held
+Turning after one's own coda	experiments/caller_own_turn_check.py	{D}/S01/retag.csv {D}/S06
+Fast opening at every deep coda	experiments/caller_dive.py	{D}/S01/retag.csv {D}/S06 experiments/w02-later.sha256 --dev
+Fast opening at every deep coda	experiments/caller_dive.py	{D}/S01/retag.csv {D}/S06 experiments/w02-later.sha256 --held
+Fast opening at every deep coda	experiments/caller_dive.py	{D}/S01/retag.csv {D}/S06 experiments/w02-later.sha256 --held --no-exclusions
+Fast opening at every deep coda	experiments/caller_dive_recount.py	{D}/S01/retag.csv {D}/S06
+Fast opening at every deep coda	experiments/caller_dive_review.py	{D}/S01/retag.csv {D}/S06 experiments/w02-later.sha256

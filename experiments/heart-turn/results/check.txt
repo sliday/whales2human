@@ -1,0 +1,2 @@
+turns: 078a +3%, 078a -1%, 078a +11%, 085a +5%, 085a +14%, 085a +12%, 085a +20%, 090a +15%, 090a -7%, 090a +33%, 090a +14%, 090a +28%
+median change at the turn +12.7%, rests without a turn -1.7%, two-sided p 0.0003

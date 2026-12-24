@@ -1,0 +1,31 @@
+
+main / block: fifths in date order, 75 pairs in the last
+  fifth 1  2004-03-03 to 2008-03-06 n 75: empty 7 (0.093) one 57 (0.760) LAST 25 (0.333) LAST_k 32 (0.427) MARKOV_k 33 (0.440) PAIR_k 31 (0.413)
+  fifth 2  2008-03-07 to 2010-02-27 n 76: empty 23 (0.303) one 31 (0.408) LAST 15 (0.197) LAST_k 38 (0.500) MARKOV_k 38 (0.500) PAIR_k 35 (0.461)
+  fifth 3  2010-02-28 to 2015-04-02 n 75: empty 19 (0.253) one 40 (0.533) LAST 17 (0.227) LAST_k 32 (0.427) MARKOV_k 34 (0.453) PAIR_k 26 (0.347)
+  fifth 4  2015-04-06 to 2018-05-19 n 76: empty 28 (0.368) one 34 (0.447) LAST 25 (0.329) LAST_k 37 (0.487) MARKOV_k 37 (0.487) PAIR_k 36 (0.474)
+  last 20% 2018-05-20 to 2024-03-20 n 75: empty 23 (0.307) one 38 (0.507) LAST 27 (0.360) LAST_k 40 (0.533) MARKOV_k 40 (0.533) PAIR_k 37 (0.493)
+
+main / all: fifths in date order, 134 pairs in the last
+  fifth 1  2004-03-03 to 2008-03-15 n 134: empty 18 (0.134) one 94 (0.701) LAST 48 (0.358) LAST_k 65 (0.485) MARKOV_k 64 (0.478) PAIR_k 65 (0.485)
+  fifth 2  2008-03-15 to 2010-03-08 n 134: empty 37 (0.276) one 52 (0.388) LAST 32 (0.239) LAST_k 64 (0.478) MARKOV_k 66 (0.493) PAIR_k 59 (0.440)
+  fifth 3  2010-03-08 to 2015-04-08 n 133: empty 32 (0.241) one 61 (0.459) LAST 29 (0.218) LAST_k 52 (0.391) MARKOV_k 53 (0.398) PAIR_k 42 (0.316)
+  fifth 4  2015-04-08 to 2018-05-14 n 134: empty 59 (0.440) one 59 (0.440) LAST 47 (0.351) LAST_k 79 (0.590) MARKOV_k 83 (0.619) PAIR_k 74 (0.552)
+  last 20% 2018-05-14 to 2024-03-20 n 134: empty 35 (0.261) one 70 (0.522) LAST 42 (0.313) LAST_k 63 (0.470) MARKOV_k 65 (0.485) PAIR_k 57 (0.425)
+
+UNK column only / block: fifths in date order, 75 pairs in the last
+  fifth 1  2004-03-03 to 2008-03-06 n 75: empty 11 (0.147) one 54 (0.720) LAST 27 (0.360) LAST_k 35 (0.467) MARKOV_k 36 (0.480) PAIR_k 33 (0.440)
+  fifth 2  2008-03-07 to 2010-02-27 n 76: empty 26 (0.342) one 28 (0.368) LAST 20 (0.263) LAST_k 41 (0.539) MARKOV_k 41 (0.539) PAIR_k 37 (0.487)
+  fifth 3  2010-02-28 to 2015-04-02 n 75: empty 21 (0.280) one 39 (0.520) LAST 19 (0.253) LAST_k 33 (0.440) MARKOV_k 35 (0.467) PAIR_k 29 (0.387)
+  fifth 4  2015-04-06 to 2018-05-19 n 76: empty 33 (0.434) one 29 (0.382) LAST 31 (0.408) LAST_k 43 (0.566) MARKOV_k 43 (0.566) PAIR_k 41 (0.539)
+  last 20% 2018-05-20 to 2024-03-20 n 75: empty 23 (0.307) one 39 (0.520) LAST 27 (0.360) LAST_k 40 (0.533) MARKOV_k 40 (0.533) PAIR_k 37 (0.493)
+
+UNK column only / all: fifths in date order, 134 pairs in the last
+  fifth 1  2004-03-03 to 2008-03-15 n 134: empty 25 (0.187) one 89 (0.664) LAST 53 (0.396) LAST_k 69 (0.515) MARKOV_k 69 (0.515) PAIR_k 69 (0.515)
+  fifth 2  2008-03-15 to 2010-03-08 n 134: empty 42 (0.313) one 47 (0.351) LAST 36 (0.269) LAST_k 67 (0.500) MARKOV_k 69 (0.515) PAIR_k 61 (0.455)
+  fifth 3  2010-03-08 to 2015-04-08 n 133: empty 34 (0.256) one 61 (0.459) LAST 29 (0.218) LAST_k 52 (0.391) MARKOV_k 53 (0.398) PAIR_k 42 (0.316)
+  fifth 4  2015-04-08 to 2018-05-14 n 134: empty 67 (0.500) one 52 (0.388) LAST 59 (0.440) LAST_k 89 (0.664) MARKOV_k 95 (0.709) PAIR_k 85 (0.634)
+  last 20% 2018-05-14 to 2024-03-20 n 134: empty 36 (0.269) one 70 (0.522) LAST 43 (0.321) LAST_k 64 (0.478) MARKOV_k 66 (0.493) PAIR_k 57 (0.425)
+
+block pairs by (today not empty, tomorrow not empty, same): {(True, True, False): 158, (True, True, True): 64, (False, True, False): 55, (True, False, False): 55, (False, False, True): 45}
+binomial chance of 49+ of 72 at .521: 0.0044  at .553: 0.0187

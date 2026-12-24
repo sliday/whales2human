@@ -58,6 +58,8 @@ The gain fades between 2 and 2.5 s and is gone by 3 s.
 
 **The caller's own pace.** Adding the last caller's own previous pause to both models (995 of 1,049 arrivals have one) leaves the shared-range gain at +0.007352, with 8 of 11 dates and the pause coefficient negative in all 11. Its own tempo does not absorb the effect.
 
+*Added 2026-12-24 by @Danikanik ([#2508](https://github.com/DenisSergeevitch/whales2human/pull/2508)):* the permutation count changed from start to start (0 to 3 of 1,000, 2 above), and in 6 of 24 starts the program ended in an error. Mended, it gives 1 of 1,000 every time, and the fixed limits 0, 44 and 156 of 200. The verdict and every gain stay. [Details](../../experiments/run-twice/README.md).
+
 **Who called last.** Scored separately inside the shared range, the gain is +0.008449 after a wearer coda (119 arrivals, 3 of 5 dates) and +0.002616 after another role (264 arrivals, 5 of 9 dates).
 
 ## What this shows and what it does not

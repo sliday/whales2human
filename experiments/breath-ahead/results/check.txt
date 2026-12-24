@@ -1,0 +1,5 @@
+clicks, rest with next length: 68 tags, 787 rests, mean rank correlation +0.020, positive on 32, one-sided p 0.3619
+clicks, rest with next depth: 68 tags, 787 rests, mean rank correlation +0.058, positive on 33, one-sided p 0.1384
+stays at the surface: 124 on 27 tags, median 10.1 min
+depth records, rest with next length: 10 tags, 67 rests, mean rank correlation +0.153, positive on 5, one-sided p 0.2361
+depth records, rest with next depth: 10 tags, 67 rests, mean rank correlation +0.068, positive on 7, one-sided p 0.3770

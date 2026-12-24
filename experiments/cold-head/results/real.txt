@@ -1,0 +1,4 @@
+1 depth, per 100 m   tags 5, dates 5: +0.10% (-1.23 to +1.43)  p 0.6703  dates below zero 3
+    sw061b -1.01, sw078a +0.63, sw085a -0.34, sw090b +1.70, sw106a -0.48
+2 after a deep dive  tags 5, dates 5: +0.14% (-0.92 to +1.20)  p 0.6571  dates below zero 2
+    sw061b +0.42, sw085a -0.40, sw090a +0.63, sw091b -1.04, sw106a +1.09

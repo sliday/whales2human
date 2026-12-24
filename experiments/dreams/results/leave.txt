@@ -1,0 +1,11 @@
+without FORK: 34 jolts in 13 rests, place 0.388, first half 22, two-sided p 0.0150
+   FORK alone: 40 jolts in 12 rests, place 0.361, first half 30, two-sided p 0.0132
+without LAIUS: 68 jolts in 22 rests, place 0.382, first half 47, two-sided p 0.0030
+   LAIUS alone: 6 jolts in 3 rests, place 0.278, first half 5, two-sided p 0.0617
+without NALGENE: 69 jolts in 23 rests, place 0.380, first half 48, two-sided p 0.0022
+   NALGENE alone: 5 jolts in 2 rests, place 0.290, first half 4, two-sided p 0.0580
+without PINCHY: 71 jolts in 22 rests, place 0.385, first half 49, two-sided p 0.0022
+   PINCHY alone: 3 jolts in 3 rests, place 0.112, first half 3, two-sided p 0.0187
+without SOPH: 54 jolts in 20 rests, place 0.332, first half 42, two-sided p 0.0002
+   SOPH alone: 20 jolts in 5 rests, place 0.487, first half 10, two-sided p 0.8425
+each rest the same weight: place 0.378, two-sided p 0.0050

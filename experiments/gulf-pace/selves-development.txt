@@ -1,0 +1,16 @@
+likeness of a whale's pace with its own pace some minutes before, and with that of a companion then
+  5 minutes: itself +0.37 (+0.02 to +0.60), companion +0.34 (+0.01 to +0.54), difference +0.04 (-0.12 to +0.14), 86 whales, 12 days
+  10 minutes: itself +0.34 (-0.15 to +0.50), companion +0.25 (+0.01 to +0.36), difference +0.09 (-0.17 to +0.22), 68 whales, 10 days
+  15 minutes: itself +0.35 (-0.02 to +0.46), companion +0.33 (-0.03 to +0.49), difference +0.02 (-0.14 to +0.30), 51 whales, 9 days
+  20 minutes: itself +0.35 (+0.14 to +0.59), companion +0.31 (+0.02 to +0.54), difference +0.04 (-0.28 to +0.54), 34 whales, 8 days
+10 minutes, tried to break
+  angles never nearer than 0.03: itself +0.39 (-0.10 to +0.54), companion +0.35 (+0.05 to +0.47), difference +0.04 (-0.19 to +0.18), 63 whales, 10 days
+  angles never nearer than 0.05: itself +0.38 (-0.15 to +0.54), companion +0.37 (+0.02 to +0.49), difference +0.02 (-0.25 to +0.18), 58 whales, 10 days
+  angles never nearer than 0.08: itself +0.45 (-0.16 to +0.66), companion +0.35 (-0.02 to +0.47), difference +0.10 (-0.27 to +0.28), 42 whales, 8 days
+  without the day with most whales: itself +0.21 (-0.28 to +0.52), companion +0.19 (-0.06 to +0.38), difference +0.02 (-0.29 to +0.26), 48 whales, 9 days
+  without the three days with most whales: itself +0.41 (-0.36 to +0.73), companion +0.31 (-0.11 to +0.45), difference +0.10 (-0.38 to +0.50), 23 whales, 7 days
+  paces cut off at 0.41 and 0.67 s: itself +0.32 (-0.17 to +0.48), companion +0.24 (+0.03 to +0.38), difference +0.07 (-0.21 to +0.20), 68 whales, 10 days
+drawn paces, no whale minds another, 200 draws: likeness at once | itself and companion after 5, 10, 15 minutes | coefficient of the forecast
+  seen: +0.40 +0.37 +0.34 +0.34 +0.25 +0.35 +0.33 +0.20
+  a pace of the hour and one of the whale: +0.44 +0.90 +0.40 +0.88 +0.39 +0.87 +0.40 +0.07 (-0.05 to +0.19)
+  a pace of the hour, own changes over ten minutes, no pace of the whale: +0.63 +0.74 +0.50 +0.66 +0.50 +0.62 +0.51 +0.29 (+0.08 to +0.48)

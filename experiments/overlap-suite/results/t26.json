@@ -1,0 +1,33 @@
+{
+  "task_id": "T26",
+  "verdict": "INCONCLUSIVE (underpowered)",
+  "support_ok": false,
+  "n_dev": 87,
+  "n_cue1": 27,
+  "n_cue0": 60,
+  "mixed_dates": 2,
+  "dev_base": 0.420416,
+  "dev_cue": 0.424158,
+  "dev_gain": -0.003742,
+  "dev_rel_pct": -0.89,
+  "full_beta": -0.035493,
+  "sign_folds": "4/5",
+  "jk_min": -0.017243,
+  "jk_max": 0.004126,
+  "p_rot": 0.3686,
+  "placebo_gain": -0.024426,
+  "placebo_beta": -0.053504,
+  "later_n": 10,
+  "later_c1": 1,
+  "later_mixed": 1,
+  "later_gain": 0.005586,
+  "gates": {
+    "g1": false,
+    "g2": true,
+    "g3": false,
+    "g4": false,
+    "g5a": true,
+    "g5b": true
+  },
+  "name": "ascending_turn_5s"
+}

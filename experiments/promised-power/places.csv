@@ -1,0 +1,49 @@
+id,seen,tested
+M01,Blake Escarpment,Blake Escarpment
+M02,Dominica; Azores; Gulf of Mexico,Gulf of California
+M03,Dominica; Azores; Gulf of Mexico,Dominica; Azores; Mediterranean
+M04,Dominica; Gulf of Mexico,Dominica; Gulf of Mexico; Azores; Mediterranean; Delaware; Kaikoura; Norway
+M05,Dominica; Azores; Gulf of Mexico; Norway,Gulf of California
+M06,Dominica; Azores; Gulf of Mexico; Norway,Gulf of California
+M07,Dominica; Azores; Mediterranean; Norway,Dominica; Azores; Mediterranean; Norway; Kaikoura
+M09,Dominica,Dominica
+M10,Dominica,Norway
+M11,Dominica,Dominica; Martinique; Saint Lucia
+M12,Monterey,Monterey
+M13,Monterey,Monterey
+M14,killer whales of the northeast Pacific,killer whales of the northeast Pacific
+M15,Dominica,killer whales of the northeast Pacific
+M16,Dominica,Dominica
+M20,Dominica,Dominica
+M22,Dominica,Azores
+M23,Gulf of Mexico,Gulf of Mexico
+M24,Gulf of Mexico,Gulf of Mexico
+M25,Dominica,Norway
+M26,Dominica,Azores; Gulf of Mexico; Mediterranean; Norway; Kaikoura
+M27,Dominica,Gulf of California
+M28,Dominica; Azores; Mediterranean,Norway
+M29,Dominica,Dominica; other Caribbean islands
+M31,Gulf of Mexico,Dominica
+M32,Norway,Norway
+M33,Dominica,Hawaii
+M34,Gulf of California,Dominica
+M35,Dominica; Azores; Gulf of Mexico,Gulf of California
+M36,Dominica,Hawaii
+M38,Dominica,Gulf of Mexico
+M39,Blake Escarpment,Blake Escarpment
+P01,Dominica,Dominica
+P02,Hawaii,Norway
+P03,Gulf of California,Dominica; Azores; Gulf of Mexico
+P05,Norway,Dominica; Azores; Mediterranean
+P06,Northeast Channel,Northeast Channel; second AEON site
+P07,Northeast Channel,ADEON stations; Wilmington; second AEON site
+P08,Blake Escarpment,Blake Escarpment; Savannah Deep; Wilmington
+P09,ADEON stations,ADEON stations
+P10,Blake Escarpment,inner Gulf of Maine
+P13,inner Gulf of Maine,inner Gulf of Maine
+P15,inner Gulf of Maine,inner Gulf of Maine
+P16,Dominica,Dominica
+P17,Dominica,Dominica
+P18,Dominica; Azores; Gulf of Mexico,Dominica
+P19,blue whales; killer whales; Dominica,humpback whales of the Antarctic Peninsula
+P20,killer whales,humpback whales of the Antarctic Peninsula

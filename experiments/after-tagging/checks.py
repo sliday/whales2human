@@ -57,7 +57,7 @@ def main():
     d = near[hour < 3].mean() - near[hour >= 3].mean(); null = []
     for _ in range(9999):
         n = near.copy()
-        for q in set(pair):
+        for q in sorted(set(pair)):
             n[pair == q] = rng.permutation(n[pair == q])
         null.append(n[hour < 3].mean() - n[hour >= 3].mean())
     print(f"early minus late share {d:+.2f}, joint marks shuffled within pairs: p two-sided {min(1, 2 * min((1 + (np.array(null) >= d - 1e-9).sum()) / 10000, (1 + (np.array(null) <= d + 1e-9).sum()) / 10000)):.3f}")

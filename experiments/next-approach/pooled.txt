@@ -1,0 +1,17 @@
+truth                                          yes: first log  first two  all three  at any step | no: all three
+nothing links them                                         1%         0%         0%           1% |           37%
+lively half minutes, calls and moves x3                    0%         1%         1%           2% |           16%
+lively half minutes, calls and moves x5                    1%         3%         3%           5% |            6%
+lively half minutes, calls x10, moves x3                   0%         3%         1%           4% |            3%
+lively quarter minutes, calls x10, moves x3                1%         2%         3%           5% |            1%
+calls x4 during touch                                      0%         0%         0%           0% |           31%
+calls and moves x3 for 15 s after a move                   0%         0%         0%           1% |           37%
+calls x4 on approach, noted 0-4 s late                     0%         0%         0%           0% |            0%
+the same, and lively half minutes x3                       0%         2%         2%           3% |            0%
+calls x4 on approach, noted 0-10 s late                    5%        16%        19%          26% |            0%
+something prompts a coda, then an approach                 8%        13%        12%          23% |            1%
+a coda doubles new approaches                             10%        19%        25%          31% |            0%
+doubles, lively, calls x10, moves x2                      10%        31%        45%          52% |            0%
+doubles, calls x4 on approach, 0-4 s late                 16%        36%        50%          57% |            0%
+a coda triples new approaches                             38%        70%        83%          85% |            0%
+triples them, but only for 3 s                             0%         0%         0%           1% |            0%

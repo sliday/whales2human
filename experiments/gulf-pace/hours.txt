@@ -1,0 +1,19 @@
+1. Two whales of one array, by the time from the last click of the one to the first of the other
+  heard at once, by the plan: +0.52 (+0.29 to +0.69), 1598 pairs, 662 whales, 30 days
+  0 to 10 min after it, from another angle: +0.42 (+0.11 to +0.65), 383 pairs, 393 whales, 22 days
+  0 to 10 min after it: +0.57 (+0.37 to +0.74), 1056 pairs, 669 whales, 39 days
+  10 to 30 min after it: +0.56 (+0.37 to +0.72), 1852 pairs, 772 whales, 41 days
+  30 to 60 min after it: +0.53 (+0.31 to +0.72), 2191 pairs, 750 whales, 39 days
+  60 to 90 min after it: +0.44 (+0.21 to +0.65), 1791 pairs, 645 whales, 31 days
+  90 to 150 min after it: +0.33 (+0.09 to +0.59), 2885 pairs, 647 whales, 26 days
+  150 to 240 min after it: +0.12 (-0.01 to +0.28), 3366 pairs, 638 whales, 29 days
+  4 to 8 h after it: +0.16 (+0.02 to +0.31), 7215 pairs, 677 whales, 29 days
+  8 to 20 h after it: +0.04 (-0.14 to +0.22), 9207 pairs, 832 whales, 46 days
+  20 to 28 h after it: +0.06 (-0.11 to +0.23), 7525 pairs, 784 whales, 37 days
+2. The forecast 15 minutes ahead from whales that fell silent before this one was heard
+  without the one whose pace is nearest to its own, which could be itself on its last dive: +0.59 (+0.18 to +0.78), 540 moments, 137 whales, 22 days, 24.3%
+  both in one forecast, those heard now and those silent: +0.18 (-0.03 to +0.37), +0.34 (+0.12 to +0.57), 372 moments, 107 whales, 16 days
+3. Is a pace of the hour enough? Drawn paces, no whale minds another. Seen: likeness +0.52, coefficient +0.30
+  the hour has 60% of the spread and drifts over 2 h: likeness +0.49 (+0.34 to +0.59), coefficient +0.05 (-0.04 to +0.13), squared error -0.5%
+  the hour has 80% of the spread and drifts over 2 h: likeness +0.66 (+0.53 to +0.74), coefficient +0.09 (-0.00 to +0.17), squared error 0.3%
+  the hour has 80% of the spread and drifts over 6 h: likeness +0.68 (+0.53 to +0.80), coefficient +0.10 (+0.00 to +0.19), squared error 0.7%

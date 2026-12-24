@@ -1,0 +1,180 @@
+panel date direction backmask filter category issued unsupported refused different exact_but_wave_dropped retained
+transfer all F 0 0 hit 216 58 34 5 0 119
+transfer all F 0 0 wrong 4 3 1 0 0 0
+transfer all F 0 0 outside 24 4 9 2 0 9
+transfer all F 0 0 mask 33 12 6 4 0 11
+transfer all F 0 1 hit 120 28 13 3 1 75
+transfer all F 0 1 wrong 0 0 0 0 0 0
+transfer all F 0 1 outside 0 0 0 0 0 0
+transfer all F 0 1 mask 0 0 0 0 0 0
+transfer all F 1 0 mask 33 27 2 1 0 3
+transfer all F 1 1 mask 0 0 0 0 0 0
+transfer all R 0 0 hit 225 75 27 5 0 118
+transfer all R 0 0 wrong 8 4 2 0 0 2
+transfer all R 0 0 outside 69 35 19 7 0 8
+transfer all R 0 0 mask 30 8 11 2 0 9
+transfer all R 0 1 hit 150 49 16 3 7 75
+transfer all R 0 1 wrong 0 0 0 0 0 0
+transfer all R 0 1 outside 0 0 0 0 0 0
+transfer all R 0 1 mask 2 2 0 0 0 0
+transfer all R 1 0 mask 30 18 8 1 0 3
+transfer all R 1 1 mask 2 2 0 0 0 0
+transfer 20191030 F 0 0 hit 35 16 5 1 0 13
+transfer 20191030 F 0 0 wrong 0 0 0 0 0 0
+transfer 20191030 F 0 0 outside 7 2 2 1 0 2
+transfer 20191030 F 0 0 mask 9 4 1 2 0 2
+transfer 20191030 F 0 1 hit 20 9 2 1 0 8
+transfer 20191030 F 0 1 wrong 0 0 0 0 0 0
+transfer 20191030 F 0 1 outside 0 0 0 0 0 0
+transfer 20191030 F 0 1 mask 0 0 0 0 0 0
+transfer 20191030 F 1 0 mask 9 7 0 1 0 1
+transfer 20191030 F 1 1 mask 0 0 0 0 0 0
+transfer 20191030 R 0 0 hit 68 40 13 3 0 12
+transfer 20191030 R 0 0 wrong 5 3 1 0 0 1
+transfer 20191030 R 0 0 outside 33 27 4 0 0 2
+transfer 20191030 R 0 0 mask 13 7 4 1 0 1
+transfer 20191030 R 0 1 hit 53 32 8 3 2 8
+transfer 20191030 R 0 1 wrong 0 0 0 0 0 0
+transfer 20191030 R 0 1 outside 0 0 0 0 0 0
+transfer 20191030 R 0 1 mask 2 2 0 0 0 0
+transfer 20191030 R 1 0 mask 13 10 1 1 0 1
+transfer 20191030 R 1 1 mask 2 2 0 0 0 0
+transfer 20191031 F 0 0 hit 82 27 16 4 0 35
+transfer 20191031 F 0 0 wrong 3 3 0 0 0 0
+transfer 20191031 F 0 0 outside 7 2 3 1 0 1
+transfer 20191031 F 0 0 mask 15 7 3 1 0 4
+transfer 20191031 F 0 1 hit 45 13 5 2 1 24
+transfer 20191031 F 0 1 wrong 0 0 0 0 0 0
+transfer 20191031 F 0 1 outside 0 0 0 0 0 0
+transfer 20191031 F 0 1 mask 0 0 0 0 0 0
+transfer 20191031 F 1 0 mask 15 13 1 0 0 1
+transfer 20191031 F 1 1 mask 0 0 0 0 0 0
+transfer 20191031 R 0 0 hit 61 19 6 1 0 35
+transfer 20191031 R 0 0 wrong 1 1 0 0 0 0
+transfer 20191031 R 0 0 outside 21 7 9 4 0 1
+transfer 20191031 R 0 0 mask 4 1 2 0 0 1
+transfer 20191031 R 0 1 hit 41 11 3 0 3 24
+transfer 20191031 R 0 1 wrong 0 0 0 0 0 0
+transfer 20191031 R 0 1 outside 0 0 0 0 0 0
+transfer 20191031 R 0 1 mask 0 0 0 0 0 0
+transfer 20191031 R 1 0 mask 4 2 1 0 0 1
+transfer 20191031 R 1 1 mask 0 0 0 0 0 0
+transfer 20191105 F 0 0 hit 99 15 13 0 0 71
+transfer 20191105 F 0 0 wrong 1 0 1 0 0 0
+transfer 20191105 F 0 0 outside 10 0 4 0 0 6
+transfer 20191105 F 0 0 mask 9 1 2 1 0 5
+transfer 20191105 F 0 1 hit 55 6 6 0 0 43
+transfer 20191105 F 0 1 wrong 0 0 0 0 0 0
+transfer 20191105 F 0 1 outside 0 0 0 0 0 0
+transfer 20191105 F 0 1 mask 0 0 0 0 0 0
+transfer 20191105 F 1 0 mask 9 7 1 0 0 1
+transfer 20191105 F 1 1 mask 0 0 0 0 0 0
+transfer 20191105 R 0 0 hit 96 16 8 1 0 71
+transfer 20191105 R 0 0 wrong 2 0 1 0 0 1
+transfer 20191105 R 0 0 outside 15 1 6 3 0 5
+transfer 20191105 R 0 0 mask 13 0 5 1 0 7
+transfer 20191105 R 0 1 hit 56 6 5 0 2 43
+transfer 20191105 R 0 1 wrong 0 0 0 0 0 0
+transfer 20191105 R 0 1 outside 0 0 0 0 0 0
+transfer 20191105 R 0 1 mask 0 0 0 0 0 0
+transfer 20191105 R 1 0 mask 13 6 6 0 0 1
+transfer 20191105 R 1 1 mask 0 0 0 0 0 0
+pairs transfer 0 hit hit 116
+pairs transfer 0 hit mask 4
+pairs transfer 0 hit outside 3
+pairs transfer 0 mask mask 3
+pairs transfer 0 mask outside 10
+pairs transfer 0 mask wrong 1
+pairs transfer 0 outside hit 2
+pairs transfer 0 outside mask 5
+pairs transfer 0 outside outside 5
+pairs transfer 0 outside wrong 2
+pairs transfer 1 hit hit 75
+interior all F 0 0 hit 75 29 7 0 0 39
+interior all F 0 0 wrong 1 0 0 1 0 0
+interior all F 0 0 outside 2 1 0 0 0 1
+interior all F 0 0 mask 6 2 0 1 0 3
+interior all F 0 1 hit 38 14 3 0 1 20
+interior all F 0 1 wrong 0 0 0 0 0 0
+interior all F 0 1 outside 0 0 0 0 0 0
+interior all F 0 1 mask 1 0 0 0 0 1
+interior all F 1 0 mask 6 3 3 0 0 0
+interior all F 1 1 mask 1 1 0 0 0 0
+interior all R 0 0 hit 105 64 4 0 0 37
+interior all R 0 0 wrong 0 0 0 0 0 0
+interior all R 0 0 outside 15 11 1 0 0 3
+interior all R 0 0 mask 10 10 0 0 0 0
+interior all R 0 1 hit 55 33 2 0 1 19
+interior all R 0 1 wrong 0 0 0 0 0 0
+interior all R 0 1 outside 4 2 1 0 0 1
+interior all R 0 1 mask 1 1 0 0 0 0
+interior all R 1 0 mask 10 10 0 0 0 0
+interior all R 1 1 mask 1 1 0 0 0 0
+interior 20191101 F 0 0 hit 56 10 7 0 0 39
+interior 20191101 F 0 0 wrong 1 0 0 1 0 0
+interior 20191101 F 0 0 outside 2 1 0 0 0 1
+interior 20191101 F 0 0 mask 6 2 0 1 0 3
+interior 20191101 F 0 1 hit 29 5 3 0 1 20
+interior 20191101 F 0 1 wrong 0 0 0 0 0 0
+interior 20191101 F 0 1 outside 0 0 0 0 0 0
+interior 20191101 F 0 1 mask 1 0 0 0 0 1
+interior 20191101 F 1 0 mask 6 3 3 0 0 0
+interior 20191101 F 1 1 mask 1 1 0 0 0 0
+interior 20191101 R 0 0 hit 105 64 4 0 0 37
+interior 20191101 R 0 0 wrong 0 0 0 0 0 0
+interior 20191101 R 0 0 outside 15 11 1 0 0 3
+interior 20191101 R 0 0 mask 10 10 0 0 0 0
+interior 20191101 R 0 1 hit 55 33 2 0 1 19
+interior 20191101 R 0 1 wrong 0 0 0 0 0 0
+interior 20191101 R 0 1 outside 4 2 1 0 0 1
+interior 20191101 R 0 1 mask 1 1 0 0 0 0
+interior 20191101 R 1 0 mask 10 10 0 0 0 0
+interior 20191101 R 1 1 mask 1 1 0 0 0 0
+interior 20191104 F 0 0 hit 5 5 0 0 0 0
+interior 20191104 F 0 0 wrong 0 0 0 0 0 0
+interior 20191104 F 0 0 outside 0 0 0 0 0 0
+interior 20191104 F 0 0 mask 0 0 0 0 0 0
+interior 20191104 F 0 1 hit 2 2 0 0 0 0
+interior 20191104 F 0 1 wrong 0 0 0 0 0 0
+interior 20191104 F 0 1 outside 0 0 0 0 0 0
+interior 20191104 F 0 1 mask 0 0 0 0 0 0
+interior 20191104 F 1 0 mask 0 0 0 0 0 0
+interior 20191104 F 1 1 mask 0 0 0 0 0 0
+interior 20191104 R 0 0 hit 0 0 0 0 0 0
+interior 20191104 R 0 0 wrong 0 0 0 0 0 0
+interior 20191104 R 0 0 outside 0 0 0 0 0 0
+interior 20191104 R 0 0 mask 0 0 0 0 0 0
+interior 20191104 R 0 1 hit 0 0 0 0 0 0
+interior 20191104 R 0 1 wrong 0 0 0 0 0 0
+interior 20191104 R 0 1 outside 0 0 0 0 0 0
+interior 20191104 R 0 1 mask 0 0 0 0 0 0
+interior 20191104 R 1 0 mask 0 0 0 0 0 0
+interior 20191104 R 1 1 mask 0 0 0 0 0 0
+interior 20191111 F 0 0 hit 14 14 0 0 0 0
+interior 20191111 F 0 0 wrong 0 0 0 0 0 0
+interior 20191111 F 0 0 outside 0 0 0 0 0 0
+interior 20191111 F 0 0 mask 0 0 0 0 0 0
+interior 20191111 F 0 1 hit 7 7 0 0 0 0
+interior 20191111 F 0 1 wrong 0 0 0 0 0 0
+interior 20191111 F 0 1 outside 0 0 0 0 0 0
+interior 20191111 F 0 1 mask 0 0 0 0 0 0
+interior 20191111 F 1 0 mask 0 0 0 0 0 0
+interior 20191111 F 1 1 mask 0 0 0 0 0 0
+interior 20191111 R 0 0 hit 0 0 0 0 0 0
+interior 20191111 R 0 0 wrong 0 0 0 0 0 0
+interior 20191111 R 0 0 outside 0 0 0 0 0 0
+interior 20191111 R 0 0 mask 0 0 0 0 0 0
+interior 20191111 R 0 1 hit 0 0 0 0 0 0
+interior 20191111 R 0 1 wrong 0 0 0 0 0 0
+interior 20191111 R 0 1 outside 0 0 0 0 0 0
+interior 20191111 R 0 1 mask 0 0 0 0 0 0
+interior 20191111 R 1 0 mask 0 0 0 0 0 0
+interior 20191111 R 1 1 mask 0 0 0 0 0 0
+pairs interior 0 hit hit 37
+pairs interior 0 hit outside 2
+pairs interior 0 mask hit 2
+pairs interior 0 mask outside 1
+pairs interior 0 outside outside 1
+pairs interior 1 hit hit 19
+pairs interior 1 hit outside 1
+pairs interior 1 mask outside 1

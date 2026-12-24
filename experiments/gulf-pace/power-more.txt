@@ -1,0 +1,4 @@
+shared by the day 0.40, taken up from the other 0.0: A holds in 97%, B in 62%, C in 18% of 60 draws. Middle values +0.29, -0.01, +0.05
+shared by the day 0.25, taken up from the other 0.0: A holds in 85%, B in 62%, C in 8% of 60 draws. Middle values +0.18, -0.01, +0.03
+shared by the day 0.00, taken up from the other 0.0: A holds in 2%, B in 62%, C in 5% of 60 draws. Middle values -0.00, -0.01, +0.00
+shared by the day 0.40, taken up from the other 0.3: A holds in 100%, B in 2%, C in 2% of 60 draws. Middle values +0.32, +0.17, +0.01

@@ -1,0 +1,4 @@
+pauses below 100 m: announced 14429, abrupt 4238, tags 148, place-years 28, depth quartiles [497.0, 649.0, 789.0] m
+slope of ln clicks on ln pressure, announced               -0.308 (97.5% -0.597 to -0.187)  = -19% clicks at twice the pressure
+slope of ln clicks on ln pressure, abrupt                  -0.183 (97.5% -0.304 to -0.085)  = -12% clicks at twice the pressure
+slope of ln clicks on ln pressure, announced minus abrupt  -0.125 (97.5% -0.353 to -0.021)  = -8% clicks at twice the pressure

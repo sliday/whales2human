@@ -1,0 +1,13 @@
+source columns ['codaNUM2018', 'Date', 'nClicks', 'Duration', 'ICI1', 'ICI2', 'ICI3', 'ICI4', 'ICI5', 'ICI6', 'ICI7', 'ICI8', 'ICI9', 'CodaType', 'Clan', 'Unit', 'UnitNum', 'IDN']
+supported finalists 60 actual finalist 60
+all clips 136 local 60 shared type days {'1+1+3': 3, '5R2': 1} potential contrasts 23 final contrasts 12
+unshared clips 111 local 44 shared type days {'1+1+3': 3} potential contrasts 19 final contrasts 8
+singleton clips 66 local 27 shared type days {'1+1+3': 3} potential contrasts 9 final contrasts 4
+unique clips 35 local 17 shared type days {'1+1+3': 1} potential contrasts 1 final contrasts 0
+2005-01-23 mixed components and pairs 2141/2144 [(9, 9), (9, 9)] shared windows 4
+2005-02-01 mixed components and pairs 2141/2144 [(0, 0), (0, 0)] shared windows 0
+2005-02-02 mixed components and pairs 2141/2144 [(0, 0), (0, 0)] shared windows 0
+2005-02-03 mixed components and pairs 2141/2144 [(14, 19), (14, 19)] shared windows 10
+2005-02-07 mixed components and pairs 2141/2144 [(0, 0), (0, 0)] shared windows 0
+2005-02-17 mixed components and pairs 2141/2144 [(1, 1), (1, 1)] shared windows 0
+2005-03-02 mixed components and pairs 2141/2144 [(0, 0), (0, 0)] shared windows 0

@@ -1,0 +1,12 @@
+pace, new pairs: shared hunt +0.33, the one beside it +0.16, difference +0.17 (+0.05 to +0.32), above zero on 4 of 4 days, two-sided p 0.125; 6 pairs
+    the companion's hunt before: shared hunt +0.32, the one beside it +0.16, difference +0.16 (-0.00 to +0.58), above zero on 3 of 4 days, two-sided p 0.375; 6 pairs
+    the companion's hunt after: shared hunt +0.34, the one beside it +0.16, difference +0.18 (-0.08 to +0.41), above zero on 3 of 4 days, two-sided p 0.375; 6 pairs
+pace, first set: shared hunt +0.37, the one beside it +0.26, difference +0.10 (-0.12 to +0.34), above zero on 6 of 8 days, two-sided p 0.391; 10 pairs
+    the companion's hunt before: shared hunt +0.46, the one beside it +0.28, difference +0.17 (-0.08 to +0.39), above zero on 5 of 7 days, two-sided p 0.250; 8 pairs
+    the companion's hunt after: shared hunt +0.29, the one beside it +0.25, difference +0.04 (-0.19 to +0.35), above zero on 4 of 8 days, two-sided p 0.758; 10 pairs
+pace, all: shared hunt +0.35, the one beside it +0.22, difference +0.13 (-0.01 to +0.28), above zero on 10 of 12 days, two-sided p 0.090; 16 pairs
+    minutes between the two hunts of the companion, middle value 57
+depth, new pairs: shared hunt +0.79, the one beside it +0.32, difference +0.47 (+0.18 to +0.77), above zero on 4 of 4 days, two-sided p 0.125; 6 pairs
+depth, first set: shared hunt +0.50, the one beside it +0.36, difference +0.14 (-0.01 to +0.30), above zero on 6 of 8 days, two-sided p 0.141; 10 pairs
+depth, all: shared hunt +0.63, the one beside it +0.34, difference +0.28 (+0.10 to +0.49), above zero on 10 of 12 days, two-sided p 0.013; 16 pairs
+    minutes between the two hunts of the companion, middle value 57

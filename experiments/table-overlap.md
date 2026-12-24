@@ -62,3 +62,5 @@ Split by date across tables, not by table. Before calling a second table indepen
 - A coda whose clicks were marked again by hand would not match within 1 ms. The counts are therefore a lower bound for shared recordings.
 - Three- and four-click codas were compared only for the Balearic rows.
 - Different codas can still come from the same whales.
+
+[Follow-up to #1662](unit-split-annotations/README.md) compares unseen-unit exclusions on the matched Dominica recordings under alternate unit annotations.

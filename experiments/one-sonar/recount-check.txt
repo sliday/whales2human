@@ -1,0 +1,46 @@
+share of seconds silent, by time from the nearer end of the stretch (both whales), and both-silent seconds seen
+  buzz dates 0+ 21.6% (329)  60+ 24.8% (310)  120+ 22.4% (303)  180+ 18.0% (406)  300+ 14.5% (452)  600+ 15.1% (356)  900+ 12.0% (61)
+  other six  0+ 9.5% (47)  60+ 14.2% (95)  120+ 12.6% (101)  180+ 12.7% (158)  300+ 12.7% (372)  600+ 13.9% (391)  900+ 15.7% (347)
+  sw18_140   0+ 7.4% (7)  60+ 10.1% (1)  120+ 11.7% (26)  180+ 6.4% (15)  300+ 5.0% (3)  600+ 5.9% (6)  900+ 4.6% (0)
+  sw19_241   0+ 31.3% (277)  60+ 33.7% (249)  120+ 30.0% (250)  180+ 26.9% (386)  300+ 19.0% (440)  600+ 18.2% (335)  900+ 15.2% (57)
+  sw21_215   0+ 9.7% (45)  60+ 16.0% (60)  120+ 11.5% (27)  180+ 5.1% (5)  300+ 6.3% (9)  600+ 9.4% (15)  900+ 11.3% (4)
+without 0 s at each end            seen    3728  expected   3268.4  ratio 1.0894  sd 0.0429  95% 1.0015-1.1851  p low 0.9847  p high 0.0154
+                                   86 stretches, buzz dates 1.348 (p high 0.0002), without sw21_215 1.011, lowest without a date 1.011, reading: Silent together
+without 60 s at each end           seen    3352  expected   2972.6  ratio 1.0747  sd 0.0424  95% 0.9890-1.1679  p low 0.9711  p high 0.0290
+                                   86 stretches, buzz dates 1.296 (p high 0.0003), without sw21_215 1.011, lowest without a date 1.011, reading: No turn-taking of 20% or more
+without 120 s at each end          seen    2947  expected   2626.3  ratio 1.0576  sd 0.0423  95% 0.9734-1.1492  p low 0.9364  p high 0.0637
+                                   86 stretches, buzz dates 1.204 (p high 0.0045), without sw21_215 1.031, lowest without a date 1.031, reading: No turn-taking of 20% or more
+without 180 s at each end          seen    2543  expected   2340.3  ratio 1.0047  sd 0.0427  95% 0.9240-1.0924  p low 0.6167  p high 0.3834
+                                   86 stretches, buzz dates 1.057 (p high 0.1837), without sw21_215 0.996, lowest without a date 0.984, reading: No turn-taking of 20% or more
+without 300 s at each end          seen    1963  expected   1867.8  ratio 0.9832  sd 0.0428  95% 0.9041-1.0691  p low 0.4144  p high 0.5856
+                                   74 stretches, buzz dates 0.998 (p high 0.4683), without sw21_215 0.970, lowest without a date 0.968, reading: No turn-taking of 20% or more
+[three lines that locate single stretches are withheld here, because the click table has no licence; recount.py check prints them]
+lag profile, nine dates: ratio by lag of the second record
+    -300..-200 0.970    -200..-100 0.959    -100..-60  1.062     -60..-30  1.063     -30..-15  1.084     -15..-5   1.083      -5..-1   1.096       0..0    1.089       1..5    1.079       5..15   1.069      15..30   1.099      30..60   1.029      60..100  1.034     100..200  1.002     200..300  0.993
+   lowest within 60 s: 0.995 at 41 s, highest 1.137 at -59 s; share of the 482 rolls below lag 0: 0.959
+lag profile, buzz dates: ratio by lag of the second record
+    -300..-200 0.922    -200..-100 0.916    -100..-60  1.130     -60..-30  1.219     -30..-15  1.286     -15..-5   1.205      -5..-1   1.306       0..0    1.348       1..5    1.325       5..15   1.290      15..30   1.273      30..60   1.183      60..100  1.136     100..200  1.042     200..300  0.973
+   lowest within 60 s: 1.122 at 60 s, highest 1.362 at -26 s; share of the 482 rolls below lag 0: 1.000
+lag profile, other six: ratio by lag of the second record
+    -300..-200 0.996    -200..-100 0.981    -100..-60  1.030     -60..-30  0.992     -30..-15  0.995     -15..-5   1.026      -5..-1   1.005       0..0    0.979       1..5    0.974       5..15   0.973      15..30   1.022      30..60   0.960      60..100  0.987     100..200  0.982     200..300  1.003
+   lowest within 60 s: 0.924 at 41 s, highest 1.091 at -58 s; share of the 482 rolls below lag 0: 0.390
+as scored                          seen    3728  expected   3268.4  ratio 1.0894  sd 0.0429  95% 1.0015-1.1851  p low 0.9847  p high 0.0154
+                                   86 stretches, buzz dates 1.348, reading: Silent together
+silence from usual clicks only     seen    5111  expected   4587.3  ratio 1.0684  sd 0.0411  95% 0.9858-1.1580  p low 0.9633  p high 0.0368
+                                   86 stretches, buzz dates 1.265, reading: No turn-taking of 20% or more
+shared() on uncut lists            seen    3728  expected   3268.4  ratio 1.0894  sd 0.0429  95% 1.0015-1.1851  p low 0.9847  p high 0.0154
+                                   86 stretches, buzz dates 1.348, reading: Silent together
+shared() on usual clicks           seen    3777  expected   3290.2  ratio 1.0939  sd 0.0427  95% 1.0060-1.1894  p low 0.9885  p high 0.0115
+                                   86 stretches, buzz dates 1.365, reading: Silent together
+left out near any partner's        seen    3721  expected   3255.0  ratio 1.0898  sd 0.0430  95% 1.0017-1.1857  p low 0.9855  p high 0.0146
+                                   86 stretches, buzz dates 1.348, reading: Silent together
+dives of the whole record          seen    3699  expected   3224.2  ratio 1.0971  sd 0.0428  95% 1.0087-1.1932  p low 0.9902  p high 0.0098
+                                   83 stretches, buzz dates 1.348, reading: Silent together
+nothing left out                   seen    4105  expected   3509.3  ratio 1.1310  sd 0.0429  95% 1.0397-1.2303  p low 0.9987  p high 0.0014
+                                   86 stretches, buzz dates 1.398, reading: Silent together
+left out 60 s                      seen    3025  expected   2810.5  ratio 1.0712  sd 0.0413  95% 0.9880-1.1614  p low 0.9697  p high 0.0303
+                                   86 stretches, buzz dates 1.245, reading: No turn-taking of 20% or more
+gaps of 10 s or more               seen    1513  expected   1069.0  ratio 1.1411  sd 0.0556  95% 1.0234-1.2724  p low 0.9944  p high 0.0056
+                                   86 stretches, buzz dates 1.432, reading: Silent together
+gaps of 3 s or more                seen    4382  expected   3933.5  ratio 1.0667  sd 0.0381  95% 0.9900-1.1494  p low 0.9688  p high 0.0312
+                                   86 stretches, buzz dates 1.239, reading: No turn-taking of 20% or more

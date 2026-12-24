@@ -1,0 +1,15 @@
+tags 148, place-years 28, clicks 3310986, pauses 31321
+gain in log loss, thousandths of a nat per click     +0.42 (-0.52 to +1.20), above zero in 74% of tags
+   placebo, gap ten clicks earlier                   +0.01 (-0.00 to +0.01), above zero in 61% of tags
+rise of the area under the curve                     +0.019 (-0.002 to +0.039), above zero in 74% of tags
+   placebo                                           +0.000 (-0.000 to +0.000), above zero in 59% of tags
+area: baseline 0.713, with lateness 0.733
+one alarm for each pause, right: baseline 4.7%, with lateness 8.1%, by chance 1.0%
+   Azores         tags 29  area 0.708 to 0.708, right alarms 5% to 4%
+   Delaware       tags  7  area 0.655 to 0.596, right alarms 5% to 8%
+   Dominica       tags 32  area 0.745 to 0.768, right alarms 5% to 7%
+   GoM            tags 26  area 0.723 to 0.757, right alarms 4% to 8%
+   Kaikoura       tags  6  area 0.724 to 0.649, right alarms 7% to 22%
+   Mediterranean  tags  7  area 0.708 to 0.575, right alarms 6% to 4%
+   Norway         tags  9  area 0.693 to 0.770, right alarms 3% to 10%
+   not listed     tags 32  area 0.697 to 0.769, right alarms 4% to 11%

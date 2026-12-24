@@ -1,0 +1,56 @@
+20 made-up tables of each sort, 40 wrong cuts where the rule asks for them. Answers of the rule:
+
+number 2 is one whale in the whole tag, no link between whales
+  T-1752             middle effect by file +0.002, by conversation +0.002 | {'stands': 19, 'cannot be told': 1}
+  T-129              middle effect by file +0.233, by conversation +0.173 | {'no standing answer': 20}
+  T-548              middle effect by file +0.015, by conversation +0.011 | {'no standing answer': 18, 'stands': 2}
+  T-1027             middle effect by file +0.000, by conversation -0.017 | {'no standing answer': 19, 'stands': 1}
+  T-1389             middle effect by file +0.012, by conversation +0.013 | {'no standing answer': 17, 'stands': 3}
+  T-765 idle time    middle effect by file +0.386, by conversation +0.385 | {'stands': 20}
+  T-765 own rhythm   middle effect by file +0.432, by conversation +0.432 | {'stands': 20}
+  tempo windows      middle effect by file -0.001, by conversation -0.001 | {'no standing answer': 19, 'cannot be told': 1}
+number 2 is a new whale in each conversation, no link between whales
+  T-1752             middle effect by file +0.015, by conversation +0.002 | {'stands': 17, 'cannot be told': 3}
+  T-129              middle effect by file +0.244, by conversation +0.197 | {'no standing answer': 20}
+  T-548              middle effect by file +0.021, by conversation +0.016 | {'no standing answer': 19, 'cannot be told': 1}
+  T-1027             middle effect by file +0.004, by conversation +0.026 | {'no standing answer': 19, 'stands': 1}
+  T-1389             middle effect by file +0.019, by conversation +0.017 | {'no standing answer': 16, 'stands': 4}
+  T-765 idle time    middle effect by file +0.401, by conversation +0.401 | {'stands': 20}
+  T-765 own rhythm   middle effect by file +0.451, by conversation +0.453 | {'stands': 20}
+  tempo windows      middle effect by file +0.006, by conversation +0.005 | {'no standing answer': 20}
+number 2 is one whale in the whole tag, 30% of the calls of the others start with another whale
+  T-1752             middle effect by file +0.014, by conversation +0.036 | {'stands': 16, 'cannot be told': 4}
+  T-129              middle effect by file +0.790, by conversation +0.676 | {'stands': 20}
+  T-548              middle effect by file +0.912, by conversation +0.987 | {'stands': 20}
+  T-1027             middle effect by file +9.049, by conversation +8.894 | {'stands': 20}
+  T-1389             middle effect by file +0.007, by conversation +0.010 | {'no standing answer': 20}
+  T-765 idle time    middle effect by file +0.384, by conversation +0.383 | {'stands': 20}
+  T-765 own rhythm   middle effect by file +0.351, by conversation +0.351 | {'stands': 20}
+  tempo windows      middle effect by file +0.044, by conversation +0.045 | {'stands': 6, 'no standing answer': 14}
+number 2 is a new whale in each conversation, 30% of the calls of the others start with another whale
+  T-1752             middle effect by file +0.033, by conversation +0.049 | {'cannot be told': 11, 'stands': 9}
+  T-129              middle effect by file +0.808, by conversation +0.720 | {'stands': 20}
+  T-548              middle effect by file +0.937, by conversation +0.990 | {'stands': 20}
+  T-1027             middle effect by file +9.124, by conversation +8.997 | {'stands': 20}
+  T-1389             middle effect by file +0.025, by conversation +0.021 | {'no standing answer': 17, 'stands': 2, 'cannot be told': 1}
+  T-765 idle time    middle effect by file +0.391, by conversation +0.391 | {'stands': 20}
+  T-765 own rhythm   middle effect by file +0.401, by conversation +0.402 | {'stands': 20}
+  tempo windows      middle effect by file +0.049, by conversation +0.048 | {'no standing answer': 10, 'stands': 10}
+number 2 is a new whale in each conversation, whales change their habits together, 35%
+  T-1752             middle effect by file +0.077, by conversation +0.113 | {'stands': 18, 'cannot be told': 2}
+  T-129              middle effect by file +0.259, by conversation +0.207 | {'no standing answer': 20}
+  T-548              middle effect by file +0.029, by conversation -0.004 | {'stands': 1, 'no standing answer': 19}
+  T-1027             middle effect by file +0.022, by conversation +0.004 | {'stands': 1, 'no standing answer': 19}
+  T-1389             middle effect by file +0.056, by conversation +0.052 | {'stands': 10, 'no standing answer': 7, 'changes': 1, 'cannot be told': 2}
+  T-765 idle time    middle effect by file +0.400, by conversation +0.400 | {'stands': 20}
+  T-765 own rhythm   middle effect by file +0.396, by conversation +0.395 | {'stands': 20}
+  tempo windows      middle effect by file -0.008, by conversation -0.007 | {'no standing answer': 20}
+number 2 is a new whale in each conversation, every conversation has its own habits, no link
+  T-1752             middle effect by file +0.106, by conversation +0.010 | {'cannot be told': 7, 'stands': 4, 'changes': 9}
+  T-129              middle effect by file +0.219, by conversation +0.167 | {'no standing answer': 20}
+  T-548              middle effect by file +0.062, by conversation -0.009 | {'no standing answer': 20}
+  T-1027             middle effect by file -0.023, by conversation +0.021 | {'no standing answer': 19, 'cannot be told': 1}
+  T-1389             middle effect by file +0.069, by conversation +0.066 | {'stands': 8, 'no standing answer': 11, 'cannot be told': 1}
+  T-765 idle time    middle effect by file +0.505, by conversation +0.505 | {'stands': 20}
+  T-765 own rhythm   middle effect by file +0.027, by conversation +0.021 | {'no standing answer': 17, 'stands': 2, 'cannot be told': 1}
+  tempo windows      middle effect by file +0.026, by conversation +0.014 | {'no standing answer': 19, 'stands': 1}

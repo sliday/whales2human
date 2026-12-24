@@ -1,0 +1,193 @@
+{
+  "cases": 64,
+  "dives": 17,
+  "by_dive": {
+    "1": {
+      "native only": 2,
+      "swap only": 0,
+      "both": 6,
+      "neither": 0
+    },
+    "2": {
+      "native only": 4,
+      "swap only": 0,
+      "both": 2,
+      "neither": 0
+    },
+    "3": {
+      "native only": 5,
+      "swap only": 0,
+      "both": 3,
+      "neither": 0
+    },
+    "4": {
+      "native only": 1,
+      "swap only": 0,
+      "both": 6,
+      "neither": 0
+    },
+    "5": {
+      "native only": 0,
+      "swap only": 0,
+      "both": 3,
+      "neither": 0
+    },
+    "6": {
+      "native only": 1,
+      "swap only": 0,
+      "both": 3,
+      "neither": 0
+    },
+    "8": {
+      "native only": 0,
+      "swap only": 0,
+      "both": 1,
+      "neither": 0
+    },
+    "9": {
+      "native only": 0,
+      "swap only": 0,
+      "both": 3,
+      "neither": 0
+    },
+    "10": {
+      "native only": 1,
+      "swap only": 0,
+      "both": 5,
+      "neither": 0
+    },
+    "11": {
+      "native only": 0,
+      "swap only": 0,
+      "both": 3,
+      "neither": 0
+    },
+    "12": {
+      "native only": 1,
+      "swap only": 0,
+      "both": 0,
+      "neither": 0
+    },
+    "19": {
+      "native only": 0,
+      "swap only": 0,
+      "both": 1,
+      "neither": 0
+    },
+    "20": {
+      "native only": 2,
+      "swap only": 0,
+      "both": 2,
+      "neither": 0
+    },
+    "22": {
+      "native only": 3,
+      "swap only": 0,
+      "both": 2,
+      "neither": 0
+    },
+    "24": {
+      "native only": 0,
+      "swap only": 0,
+      "both": 2,
+      "neither": 0
+    },
+    "25": {
+      "native only": 0,
+      "swap only": 0,
+      "both": 1,
+      "neither": 0
+    },
+    "26": {
+      "native only": 1,
+      "swap only": 0,
+      "both": 0,
+      "neither": 0
+    }
+  },
+  "sensitivity": {
+    "1480_8": {
+      "native only": 28,
+      "swap only": 0,
+      "both": 36,
+      "neither": 0
+    },
+    "1480_12": {
+      "native only": 19,
+      "swap only": 0,
+      "both": 45,
+      "neither": 0
+    },
+    "1480_16": {
+      "native only": 14,
+      "swap only": 0,
+      "both": 50,
+      "neither": 0
+    },
+    "1500_8": {
+      "native only": 28,
+      "swap only": 0,
+      "both": 36,
+      "neither": 0
+    },
+    "1500_12": {
+      "native only": 21,
+      "swap only": 0,
+      "both": 43,
+      "neither": 0
+    },
+    "1500_16": {
+      "native only": 14,
+      "swap only": 0,
+      "both": 50,
+      "neither": 0
+    },
+    "1520_8": {
+      "native only": 28,
+      "swap only": 0,
+      "both": 36,
+      "neither": 0
+    },
+    "1520_12": {
+      "native only": 21,
+      "swap only": 0,
+      "both": 43,
+      "neither": 0
+    },
+    "1520_16": {
+      "native only": 14,
+      "swap only": 0,
+      "both": 50,
+      "neither": 0
+    }
+  },
+  "native_reverses_rank": {
+    "native only": 0,
+    "swap only": 0,
+    "both": 0,
+    "neither": 0
+  },
+  "screening": {
+    "dive coverage accepted": 26,
+    "native knot rows": 12198,
+    "linked windows": 5856,
+    "gap or regular screen": 503,
+    "two persistent traces screen": 5268,
+    "structural pairs": 85,
+    "planted early rejected": 64,
+    "planted jump rejected": 64,
+    "range separation screen": 21,
+    "dive coverage rejected": 1
+  },
+  "mean_native_pass": 1.0,
+  "mean_native_minus_swap": 0.3059523809523809,
+  "bootstrap_95": [
+    0.14915791316526608,
+    0.4764723389355743
+  ],
+  "deletion_range": [
+    0.26257440476190474,
+    0.32507440476190474
+  ],
+  "decision": "supports discrimination under the envelope"
+}

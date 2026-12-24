@@ -1,0 +1,29 @@
+date: directions, scored clicks x partners, minutes, clicks within 15 ms of an arrival at one assumed delay
+  sw14_119: 2, 24,964, 277, 1,547
+  sw15_061: 2, 26,670, 324, 1,485
+  sw15_078: 8, 57,940, 712, 3,373
+  sw15_090: 2, 33,203, 424, 1,700
+  sw15_091: 2, 26,447, 360, 1,459
+  sw18_140: 2, 37,949, 471, 2,203
+  sw19_241: 2, 58,291, 1,098, 2,778
+  sw21_215: 2, 18,387, 275, 991
+step: far clocks sd 0.23, 99th 0.51, highest 0.83. Clocks wrong by 10 to 110 s, where dive and pace still match: mean -0.15, sd 0.19, p<=.05 in 0.0%, p<=.01 in 0.0%
+skip: far clocks sd 0.26, 99th 0.53, highest 0.79. Clocks wrong by 10 to 110 s, where dive and pace still match: mean +0.13, sd 0.20, p<=.05 in 7.1%, p<=.01 in 2.4%
+before: far clocks sd 0.26, 99th 0.65, highest 0.77. Clocks wrong by 10 to 110 s, where dive and pace still match: mean -0.13, sd 0.21, p<=.05 in 0.0%, p<=.01 in 0.0%
+whole rule at clocks wrong by 10 to 110 s: yes in 0 of 42
+nothing planted: yes 1/120, near-collisions 2.7%, step p<=.025 7, skip p<=.05 8, median p step 0.576, step without one 0.783, skip 0.459, skip without one 0.650, before 0.495, before without one 0.673
+dodge 15 ms later: yes 9/40, near-collisions 2.7%, step p<=.025 19, skip p<=.05 18, median p step 0.028, step without one 0.122, skip 0.085, skip without one 0.198, before 0.263, before without one 0.406
+dodge 20 ms later: yes 19/40, near-collisions 2.7%, step p<=.025 35, skip p<=.05 24, median p step 0.009, step without one 0.016, skip 0.039, skip without one 0.145, before 0.242, before without one 0.376
+dodge 30 ms later: yes 39/40, near-collisions 2.8%, step p<=.025 40, skip p<=.05 39, median p step 0.005, step without one 0.005, skip 0.005, skip without one 0.009, before 0.035, before without one 0.205
+dodge 50 ms later: yes 40/40, near-collisions 2.9%, step p<=.025 40, skip p<=.05 40, median p step 0.005, step without one 0.005, skip 0.005, skip without one 0.005, before 0.005, before without one 0.005
+dodge 30 ms, away from the arrival: yes 0/40, near-collisions 2.8%, step p<=.025 1, skip p<=.05 1, median p step 0.380, step without one 0.576, skip 0.521, skip without one 0.717, before 0.643, before without one 0.795
+dodge 50 ms, away from the arrival: yes 2/40, near-collisions 2.8%, step p<=.025 39, skip p<=.05 3, median p step 0.005, step without one 0.009, skip 0.341, skip without one 0.544, before 0.044, before without one 0.242
+dodge 30 ms later, delay nearly fixed: yes 40/40, near-collisions 2.8%, step p<=.025 40, skip p<=.05 40, median p step 0.005, step without one 0.005, skip 0.005, skip without one 0.005, before 0.009, before without one 0.030
+dodge 50 ms in half of the cases: yes 8/40, near-collisions 2.7%, step p<=.025 36, skip p<=.05 10, median p step 0.009, step without one 0.009, skip 0.157, skip without one 0.339, before 0.797, before without one 0.938
+dodge 30 ms, within 8 ms only: yes 7/40, near-collisions 1.5%, step p<=.025 18, skip p<=.05 13, median p step 0.028, step without one 0.120, skip 0.164, skip without one 0.323, before 0.601, before without one 0.795
+dodge 80 ms within 40 ms, as in bats: yes 20/20, near-collisions 7.8%, step p<=.025 20, skip p<=.05 20, median p step 0.005, step without one 0.005, skip 0.005, skip without one 0.005, before 0.005, before without one 0.005
+fault: 30% listed at the arrival: yes 0/40, near-collisions 2.7%, step p<=.025 0, skip p<=.05 2, median p step 0.710, step without one 0.876, skip 0.484, skip without one 0.645, before 0.532, before without one 0.744
+fault: all listed at the arrival: yes 0/40, near-collisions 2.7%, step p<=.025 0, skip p<=.05 2, median p step 0.954, step without one 0.986, skip 0.502, skip without one 0.668, before 0.846, before without one 0.919
+fault: half not listed: yes 0/40, near-collisions 2.7%, step p<=.025 0, skip p<=.05 1, median p step 0.417, step without one 0.677, skip 0.541, skip without one 0.740, before 0.604, before without one 0.802
+fault: 2% of arrivals listed: yes 0/40, near-collisions 2.7%, step p<=.025 0, skip p<=.05 0, median p step 0.608, step without one 0.811, skip 0.758, skip without one 0.882, before 0.442, before without one 0.668
+fault: 10% of arrivals listed: yes 3/40, near-collisions 2.7%, step p<=.025 40, skip p<=.05 3, median p step 0.005, step without one 0.005, skip 0.521, skip without one 0.742, before 0.005, before without one 0.005

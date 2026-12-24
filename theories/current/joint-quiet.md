@@ -64,6 +64,11 @@ Seek repeated events on several new dates with verified source and
 wearer clocks. Match on prior pitch trend, swimming phase and activity
 before the call. Require the margin after removing any one date.
 
+**Follow-up.** In [the motion-matched comparison](../failed/matched-settling.md)
+([#1768](https://github.com/DenisSergeevitch/whales2human/pull/1768)), 41 of the 51 events had nearby controls. The equal-day gain fell from
+27.64 points to 3.52 without April 1, missing the ten-point requirement.
+These are the same four recording dates.
+
 ## Third-party check (@aklto, same dates)
 
 A [separately coded recheck](../../experiments/joint-quiet-recheck.md)

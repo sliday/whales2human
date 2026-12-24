@@ -1,0 +1,60 @@
+2023 and 2024 
+-- as planned
+  another whale alone                                        +0.25 (+0.02 to +0.45)  488 whales, 42 weeks
+  own and another's                                          +0.68 (+0.47 to +0.86), -0.05 (-0.21 to +0.15)  144 whales, 33 weeks
+-- without each week in turn, the lowest and the highest
+  another whale alone          without week 2024 388     (44 whales) +0.17 (-0.02 to +0.40)
+  another whale alone          without week 2024 389     (19 whales) +0.31 (+0.06 to +0.48)
+                               lower end above 0 in 35 of 42, upper end below 0.2 in 0
+  another's beside its own     without week 2024 397     (7 whales) -0.09 (-0.24 to +0.11)
+  another's beside its own     without week 2024 389     (3 whales) +0.01 (-0.12 to +0.20)
+                               lower end above 0 in 0 of 33, upper end below 0.2 in 32
+-- how often each verdict of rule 4 comes for a true share, others mixed among the foretold whales
+  true share 0.00: adds 4%, little or nothing 83%, open 13%
+  true share 0.05: adds 13%, little or nothing 65%, open 22%
+  true share 0.10: adds 39%, little or nothing 40%, open 21%
+  true share 0.15: adds 64%, little or nothing 13%, open 23%
+  true share 0.20: adds 82%, little or nothing 4%, open 13%
+  true share 0.25: adds 94%, little or nothing 0%, open 5%
+-- loudness taken out of every pace
+  2023: log pace rises by +0.0269 for 1 dB, correlation +0.30
+  2024: log pace rises by +0.0342 for 1 dB, correlation +0.30
+  another whale alone                                        +0.14 (-0.10 to +0.37)  488 whales, 42 weeks
+  own and another's                                          +0.61 (+0.36 to +0.82), -0.09 (-0.29 to +0.18)  144 whales, 33 weeks
+-- usual pace without the whale's own recording and its hour, the past only
+  another whale alone                                        +0.30 (+0.09 to +0.49)  468 whales, 39 weeks
+  own and another's                                          +0.67 (+0.43 to +0.86), -0.04 (-0.20 to +0.21)  132 whales, 30 weeks
+-- pairs with one spacing, one recording: every pair, as the words of the plan have it, and pairs more than 12 degrees apart, as scored
+  every pair                   14.9% of 208, 12 to 90 minutes apart more by +14.43 (+9.18 to +19.77) points
+  more than 12 degrees apart   7.9% of 139, 12 to 90 minutes apart more by +21.42 (+16.29 to +27.80) points
+
+2022 and 2023 and 2024 
+-- as planned
+  another whale alone                                        +0.30 (+0.14 to +0.44)  836 whales, 66 weeks
+  own and another's                                          +0.69 (+0.53 to +0.82), -0.02 (-0.12 to +0.11)  324 whales, 53 weeks
+-- without each week in turn, the lowest and the highest
+  another whale alone          without week 2024 388     (44 whales) +0.26 (+0.12 to +0.41)
+  another whale alone          without week 2024 389     (19 whales) +0.34 (+0.20 to +0.46)
+                               lower end above 0 in 66 of 66, upper end below 0.2 in 0
+  another's beside its own     without week 2024 397     (7 whales) -0.03 (-0.14 to +0.09)
+  another's beside its own     without week 2024 389     (3 whales) +0.02 (-0.08 to +0.13)
+                               lower end above 0 in 0 of 53, upper end below 0.2 in 53
+-- how often each verdict of rule 4 comes for a true share, others mixed among the foretold whales
+  true share 0.00: adds 3%, little or nothing 96%, open 2%
+  true share 0.05: adds 21%, little or nothing 77%, open 2%
+  true share 0.10: adds 57%, little or nothing 40%, open 3%
+  true share 0.15: adds 91%, little or nothing 8%, open 1%
+  true share 0.20: adds 99%, little or nothing 1%, open 0%
+  true share 0.25: adds 100%, little or nothing 0%, open 0%
+-- loudness taken out of every pace
+  2022: log pace rises by +0.0311 for 1 dB, correlation +0.31
+  2023: log pace rises by +0.0269 for 1 dB, correlation +0.30
+  2024: log pace rises by +0.0342 for 1 dB, correlation +0.30
+  another whale alone                                        +0.20 (+0.02 to +0.36)  836 whales, 66 weeks
+  own and another's                                          +0.64 (+0.44 to +0.81), +0.00 (-0.15 to +0.17)  324 whales, 53 weeks
+-- usual pace without the whale's own recording and its hour, the past only
+  another whale alone                                        +0.38 (+0.23 to +0.51)  816 whales, 63 weeks
+  own and another's                                          +0.70 (+0.54 to +0.84), +0.00 (-0.10 to +0.14)  312 whales, 50 weeks
+-- pairs with one spacing, one recording: every pair, as the words of the plan have it, and pairs more than 12 degrees apart, as scored
+  every pair                   19.6% of 496, 12 to 90 minutes apart more by +14.14 (+10.44 to +18.57) points
+  more than 12 degrees apart   12.1% of 348, 12 to 90 minutes apart more by +21.63 (+17.84 to +26.43) points

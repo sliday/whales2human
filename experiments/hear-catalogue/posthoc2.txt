@@ -1,0 +1,24 @@
+A. Denominator table, all post hoc. Columns: codas, accuracy, date-bootstrap 2.5th percentile, P1
+variant                                       | library-label rows             | all codas (other labels = miss)
+1 frozen rule (planned, scores library rows)  |  3874 0.9128 0.8968 pass |  3933 0.8991 0.8853 FAIL
+2 later views dropped (344 of all rows)       |  3537 0.9064 0.8920 pass |  3589 0.8933 0.8803 FAIL
+3 first tag per date only (alphabetical)      |  2856 0.9090 0.8925 pass |  2896 0.8964 0.8812 FAIL
+4 train 2005-2010 only (20 types)             |  3844 0.9165 0.9002 pass |  3933 0.8958 0.8818 FAIL
+4 train 2009-2012 only (21 types)             |  3844 0.9196 0.9046 pass |  3933 0.8988 0.8862 FAIL
+5 library >=10 training codas (23 types)      |  3879 0.9121 0.8960 pass |  3933 0.8996 0.8854 FAIL
+6 1-nearest neighbour, same features          |  3874 0.9259 0.9140 pass |  3933 0.9120 0.9023 pass
+7 5-nearest neighbours, same features         |  3874 0.9293 0.9174 pass |  3933 0.9153 0.9055 pass
+8 pooled full covariance (LDA-like)           |  3874 0.9246 0.9132 pass |  3933 0.9108 0.9014 pass
+9 codas with <=10 clicks only (160 dropped)   |  3714 0.9521 0.9432 pass |  3773 0.9372 0.9306 pass
+
+B. Label scheme
+guy_coda_type uses 23 names; not a DominicaCodas CodaType name: ['7C']
+guy 10i: 164 codas, clicks 10 to 54, 148 with more than 10; DominicaCodas 10i clicks: [10]
+guy 10R: 30 codas, clicks 10 to 21, 12 with more than 10; DominicaCodas 10R clicks: [10]
+DominicaCodas largest click count: 10
+frozen rule vs its own 2005-2012 training CodaType (in sample, library labels): 0.9775 n=4569
+frozen rule vs DominicaCodas 2014-2016 CodaType (out of sample, library labels): 0.9876 n=3474
+frozen rule vs S19A guy_coda_type (library labels): 0.9128 n=3874
+
+C. Pacific filter
+S02 labelled codas 23429; with fewer than 3 clicks 0; unlabelled rows 808

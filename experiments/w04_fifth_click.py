@@ -180,6 +180,7 @@ def main():
     for name in ("vachon", "older", "birth", "pacific"):
         p.add_argument("--" + name, type=Path)
     p.add_argument("--calibrate", action="store_true")
+    p.add_argument("--starts", type=int, help="post hoc: intervals with random starts 1 to N and the shortest fourth gaps, instead of the score")
     a = p.parse_args()
     rng = random.Random(20261222)
     dev = dialogues(a.dialogues)
@@ -219,6 +220,16 @@ def main():
     for name, rows, want in data:
         if counts(rows) != want:
             raise SystemExit(f"{name}: counts {counts(rows)} differ from the published {want}. Stop.")
+    if a.starts:
+        primary = [r for r in data[0][1] if len(r[1]) >= 4]
+        for name, rows in ("primary", primary), ("dates from 2005 on", [r for r in primary if r[0] >= "2005"]):
+            ends = [interval(rows, adjusted, random.Random(k), 2000) for k in range(1, a.starts + 1)]
+            low, high = sorted(lo for lo, _ in ends), sorted(hi for _, hi in ends if hi < math.inf)
+            print(f"{name}, odds ratio {adjusted(rows):.1f}, {a.starts} random starts: lower end {low[0]:.1f} to {low[-1]:.1f},"
+                  f" upper end infinite in {a.starts - len(high)}" + (f", otherwise {high[0]:.0f} to {high[-1]:.0f}" if high else ""))
+        for name, rows in ("Development", dev), *((n, r) for n, r, _ in data):
+            print(f"{name}: shortest fourth gap", " ".join(f"{t:.2f}" for t in sorted(g[3] for _, g in rows if len(g) >= 4)[:3]), "ms")
+        return
     for name, rows, _ in data:
         show(name, rows, f3, f4, rng)
 

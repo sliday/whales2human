@@ -1,0 +1,17 @@
+near, under 3 km     19 pair-days,  8 dates, 215 links: 883-910 4, 837-841 3, 837-963 3, 841-963 3, 829-910 2, 837-843 1, 841-843 1, 843-963 1, 829-883 1
+apart, 3 to 20 km    15 pair-days,  8 dates, 161 links: 883-910 7, 829-883 2, 837-841 1, 837-963 1, 829-910 1, 829-922 1, 883-922 1, 910-922 1
+far, over 20 km      13 pair-days,  5 dates, 134 links: 963-883 4, 963-910 4, 963-829 2, 883-910 2, 963-922 1
+
+POWER, 200 made-up seas each. Share is the part of the variance that whales have in common, in the near arm / in the others
+memory 1 h, share 0.00 / 0.00: passes near   6%, apart   5%, far   6%  | rule says UNDECIDED 93%, A WIDE LAYER 5%, BEING TOGETHER 2%
+memory 1 h, share 0.30 / 0.30: passes near  90%, apart  86%, far  73%  | rule says A WIDE LAYER 86%, UNDECIDED 10%, BEING TOGETHER 4%
+memory 1 h, share 0.50 / 0.50: passes near 100%, apart 100%, far 100%  | rule says A WIDE LAYER 100%
+memory 1 h, share 0.50 / 0.00: passes near 100%, apart   5%, far   6%  | rule says BEING TOGETHER 86%, UNDECIDED 8%, A WIDE LAYER 5%
+memory 1 h, share 0.70 / 0.00: passes near 100%, apart   5%, far   6%  | rule says BEING TOGETHER 95%, A WIDE LAYER 5%
+memory 1 h, share 0.50 / 0.25: passes near 100%, apart  72%, far  62%  | rule says A WIDE LAYER 72%, BEING TOGETHER 22%, UNDECIDED 6%
+memory 3 h, share 0.00 / 0.00: passes near   6%, apart   6%, far   7%  | rule says UNDECIDED 92%, A WIDE LAYER 6%, BEING TOGETHER 3%
+memory 3 h, share 0.30 / 0.30: passes near  70%, apart  70%, far  62%  | rule says A WIDE LAYER 70%, UNDECIDED 26%, BEING TOGETHER 4%
+memory 3 h, share 0.50 / 0.50: passes near  99%, apart  98%, far  92%  | rule says A WIDE LAYER 98%, UNDECIDED 2%, BEING TOGETHER 1%
+memory 3 h, share 0.50 / 0.00: passes near  99%, apart   6%, far   7%  | rule says BEING TOGETHER 72%, UNDECIDED 22%, A WIDE LAYER 6%
+memory 3 h, share 0.70 / 0.00: passes near 100%, apart   6%, far   7%  | rule says BEING TOGETHER 92%, A WIDE LAYER 6%, UNDECIDED 2%
+memory 3 h, share 0.50 / 0.25: passes near  99%, apart  55%, far  53%  | rule says A WIDE LAYER 55%, BEING TOGETHER 26%, UNDECIDED 18%

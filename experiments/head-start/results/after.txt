@@ -1,0 +1,12 @@
+slope seen +0.012. 2,000 planted worlds a line
+listeners that end 0 to 5 min after the companion   mean    sd   slope at or above the one seen   95% range wholly above -0.08
+  stop sooner only       0%                         -0.006  0.035    30.7%                            55.8%
+  stop sooner only      25%                         -0.044  0.063    18.9%                            12.3%
+  stop sooner only      50%                         -0.083  0.070     9.3%                             2.4%
+  stop sooner only      75%                         -0.122  0.068     2.2%                             0.2%
+  stop sooner only     100%                         -0.164  0.045     0.0%                             0.0%
+  stop sooner or go on   0%                         -0.005  0.036    30.8%                            59.2%
+  stop sooner or go on  25%                         -0.062  0.064    12.0%                             8.2%
+  stop sooner or go on  50%                         -0.115  0.073     3.8%                             1.0%
+  stop sooner or go on  75%                         -0.166  0.068     0.3%                             0.0%
+  stop sooner or go on 100%                         -0.220  0.044     0.0%                             0.0%

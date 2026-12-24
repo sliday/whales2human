@@ -1,0 +1,85 @@
+
+unit in the field log: 630 dates
+     1 to 1    days     354 pairs  0.60 (0.52 to 0.67)
+     2 to 3    days     634 pairs  0.53 (0.45 to 0.62)
+     4 to 7    days    1132 pairs  0.45 (0.37 to 0.55)
+     8 to 14   days    1564 pairs  0.39 (0.30 to 0.50)
+    15 to 30   days    2655 pairs  0.31 (0.19 to 0.47)
+    31 to 75   days    4151 pairs  0.22 (0.16 to 0.31)
+   300 to 9999 days  179024 pairs  0.21 (0.17 to 0.24)
+
+unit of the recorded codas: 96 dates
+     1 to 1    days      32 pairs  0.66 (0.54 to 1.00)
+     2 to 3    days      48 pairs  0.35 (0.23 to 0.78)
+     4 to 7    days      78 pairs  0.33 (0.16 to 0.73)
+     8 to 14   days     146 pairs  0.36 (0.20 to 0.73)
+    15 to 30   days     255 pairs  0.25 (0.00 to 0.66)
+    31 to 75   days     396 pairs  0.17 (0.00 to 0.47)
+   300 to 9999 days    3528 pairs  0.16 (0.08 to 0.25)
+
+photographed whale: 371 dates
+     1 to 1    days     247 pairs  0.56 (0.45 to 0.63)
+     2 to 3    days     427 pairs  0.49 (0.37 to 0.60)
+     4 to 7    days     784 pairs  0.42 (0.28 to 0.55)
+     8 to 14   days    1186 pairs  0.37 (0.23 to 0.51)
+    15 to 30   days    2042 pairs  0.30 (0.14 to 0.47)
+    31 to 75   days    2427 pairs  0.18 (0.09 to 0.28)
+   300 to 9999 days   60436 pairs  0.16 (0.12 to 0.20)
+
+date, unit (of the recorded codas, else from the field log), units in the field log, whales photographed, also photographed on an earlier listed date
+  2014-04-16 A / A+D / 7 0
+  2014-04-24 J / A+D+J / 8 5
+  2014-04-29 S / S / 3 0
+  2015-03-02 A / A+F+U / 14 3
+  2015-03-19 F+U+N / F+U / 8 6
+  2015-03-26 F+U / F+U / 7 7
+  2015-03-31 F+U / F+U / 7 7
+  2015-04-01 S / S / 3 3
+  2015-04-07 S / R+S / 4 3
+  2015-04-10 J / J+S / 4 4
+  2016-04-24 A / A / 5 4
+  2016-05-12 J / J / 4 3
+  2016-05-13 J / J / 4 4
+  2016-04-12 not named / none / 0 0
+  2018-05-20 A+F+U / A+F+U / 0 0
+  2018-05-23 A / A / 0 0
+  2023-03-04 A / A / 0 0
+  2023-03-07 A / A / 0 0
+  2023-03-10 A / A / 0 0
+  2023-03-13 R / none / 0 0
+  2023-03-15 F+U / F+U / 0 0
+seven development dates: 7 encounters at 3 days, 4 by recorded unit, 2 by any unit in the field log, 2 by photographed whale
+thirteen dates of S01: 10 encounters at 3 days, 4 by recorded unit, 1 by any unit in the field log, 1 by photographed whale
+seven development dates, one left out: 6 of 7 share a unit of the field log with another
+six later dates: 13 different whales photographed, 10 of them also on a development date
+
+page, design, held-out dates, of them with a unit that training holds, unit not named
+   endings.md | none | - open question and sensitivity checks
+   latest-gap.md | transfer | 2 2 0
+   deep-rise.md | leave one date out | 10 10 0
+   repeated-buzz.md | Norway | - 2019 tag pairs; whale identities not looked up
+   buzz-ffi.md | Norway | - 2019 pairs then two of 2017; identities not looked up
+   buzz-level.md | Norway | - 2005 and 2017 pairs then 2019; identities not looked up
+   closing.md | transfer | 3 3 0
+   return-clock.md | transfer | 3 2 1
+   overlap-audit.md | none | - audit of known results
+   identity-reply.md | leave one date out | 7 5 0
+   floor-holding.md | leave one date out | 7 5 0
+   floor-holding.md | later dates | 6 6 0
+   duration.md | Norway | - two dates four days apart; identities not looked up
+   reply-gap.md | transfer | 2 2 0
+   buzz-within.md | Norway | - seven tag pairs of 2005 to 2019; identities not looked up
+   recipient-pace.md | leave one date out | 7 5 0
+   recipient-pace.md | later dates | 6 6 0
+   dive.md | later dates | 7 6 1
+   buzz-mean.md | Norway | - 2005 and 2017 pairs; identities not looked up
+   two-tags.md | none | - one whale with two tags
+   remote-shortage.md | transfer | 5 4 0
+   stroke-pause.md | leave one date out | 7 5 0
+
+share of tests that say 'found' at .05 with nothing there, by how much of a date's score its unit sets
+  14 separate dates: 10%: 0.053, 30%: 0.048, 60%: 0.050, 100%: 0.047
+  14 dates, 4 repeat one other date each: 10%: 0.059, 30%: 0.072, 60%: 0.091, 100%: 0.126
+  14 dates, 4 repeat the same date: 10%: 0.062, 30%: 0.096, 60%: 0.139, 100%: 0.204
+  seven dates as recorded: units 3, 2, 1, 1: 10%: 0.060, 30%: 0.080, 60%: 0.121, 100%: 0.208
+  thirteen dates as recorded: units 4, 3, 3, 3: 10%: 0.077, 30%: 0.134, 60%: 0.220, 100%: 0.351

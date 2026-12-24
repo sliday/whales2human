@@ -1,0 +1,6 @@
+CB before the first call {'all': 162, 'sperm whales': 85, 'none around': 76, 'uncovered': 1} | after the last call {'all': 162, 'sperm whales': 81, 'none around': 78, 'uncovered': 3} | length median 2.0 h, 6 h or more 47
+KOA before the first call {'all': 17, 'none around': 14, 'sperm whales': 3} | after the last call {'all': 17, 'none around': 12, 'sperm whales': 4, 'uncovered': 1} | length median 2.6 h, 6 h or more 3
+PT before the first call {'all': 30, 'none around': 29, 'sperm whales': 1} | after the last call {'all': 30, 'none around': 29, 'uncovered': 1} | length median 0.5 h, 6 h or more 4
+QN before the first call {'all': 40, 'uncovered': 6, 'sperm whales': 2, 'none around': 32} | after the last call {'all': 40, 'uncovered': 6, 'sperm whales': 3, 'none around': 31} | length median 0.4 h, 6 h or more 2
+AB before the first call {'all': 3, 'none around': 3} | after the last call {'all': 3, 'none around': 3} | length median 0.1 h, 6 h or more 0
+QC before the first call {'all': 40, 'none around': 40} | after the last call {'all': 40, 'none around': 40} | length median 0.7 h, 6 h or more 4

@@ -1,0 +1,32 @@
+# shares
+credited to the listener: 64% of the clicks due; 0.6 ms aside: 30%, not the listener's own 26%
+so foreign among the credited: up to 41%, or 47% with the listener's own clicks counted
+0% foreign | 1 in 10, 1 in 5, 3 in 10 10 dB fainter, 1 in 5 silent: -0.52 dB 31% | -1.05 dB 86% | -1.57 dB 100% | -1.57 dB 100%
+7% foreign | 1 in 10, 1 in 5, 3 in 10 10 dB fainter, 1 in 5 silent: -0.48 dB 27% | -0.97 dB 82% | -1.46 dB 100% | -1.45 dB 99%
+30% foreign | 1 in 10, 1 in 5, 3 in 10 10 dB fainter, 1 in 5 silent: -0.36 dB 14% | -0.72 dB 55% | -1.08 dB 90% | -1.07 dB 89%
+41% foreign | 1 in 10, 1 in 5, 3 in 10 10 dB fainter, 1 in 5 silent: -0.30 dB 10% | -0.60 dB 41% | -0.90 dB 79% | -0.88 dB 76%
+47% foreign | 1 in 10, 1 in 5, 3 in 10 10 dB fainter, 1 in 5 silent: -0.26 dB 9% | -0.53 dB 31% | -0.81 dB 66% | -0.78 dB 63%
+# power
+0% of listeners 0 dB fainter: found signed 1%, size 2%
+10% of listeners 10 dB fainter: found signed 35%, size 8%
+20% of listeners 10 dB fainter: found signed 90%, size 34%
+30% of listeners 10 dB fainter: found signed 99%, size 72%
+30% of listeners 5 dB fainter: found signed 75%, size 1%
+50% of listeners 3 dB fainter: found signed 77%, size 1%
+20% of listeners 10 dB either way: found signed 4%, size 71%
+30% of listeners 10 dB either way: found signed 9%, size 94%
+50% of listeners 5 dB either way: found signed 2%, size 42%
+# literal
+132 codas, 375 listeners
+after the coda, louder (+) or fainter (-): +0.27 dB (-0.39 to +0.92), p 0.357
+after the coda, size of the change, either way: +0.17 dB (-0.22 to +0.56), p 0.313
+before the coda, louder (+) or fainter (-): +0.14 dB (-0.52 to +0.79), p 0.637
+before the coda, size of the change, either way: +0.01 dB (-0.36 to +0.38), p 0.947
+READING: ['not shown', 'not shown']
+# floor
+132 codas, 375 listeners
+after the coda, louder (+) or fainter (-): +0.24 dB (-0.34 to +0.82), p 0.358
+after the coda, size of the change, either way: +0.13 dB (-0.23 to +0.48), p 0.426
+before the coda, louder (+) or fainter (-): +0.09 dB (-0.51 to +0.69), p 0.741
+before the coda, size of the change, either way: +0.03 dB (-0.32 to +0.37), p 0.878
+READING: ['not shown', 'not shown']

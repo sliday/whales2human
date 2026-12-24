@@ -1,0 +1,2 @@
+tags with a clear beat: 19 rests, above false wakings mean +2.6%, median +2.2%, up in 10, one-sided p 0.2003
+all tags: 28 rests, above false wakings mean +1.6%, median -0.1%, up in 14, one-sided p 0.2323
