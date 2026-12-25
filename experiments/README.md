@@ -56191,3 +56191,15 @@ python3 -I $E/synthetic.py "$D" 200        # the trials of the plan, about 45 mi
 ```
 
 Expect `lift  1.43  (1.23 to 1.66)` for near, `1.23  (1.05 to 1.45)` for far and `VERDICT  width: no answer | lasting: short`. The first four take one to four minutes each. Fixed seeds, no manual step. `synthetic.py` also prints its running time, which is left out of the committed file. Only the main table's checksum is enforced by the programs.
+
+## Dive stage next length
+
+[Plan](dive-stage-next-length/plan.md) · [Result](../theories/current/dive-stage-next-length.md) · branch `research/dive-stage-next-length`. Tests whether depth (`z_e`) and bottom-phase dive stage (`bot_frac`, `rem_bot`, truncation) explain the shorter next series and slower post-pause pace after announced vs. abrupt bottom-of-dive pauses on [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `clall.txt` (SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`), with a directional out-of-archive check on `sw17_196a` ([S744A](../SOURCES.md#s744a-azores-click-trains), [S-AZORES-ECHO](../SOURCES.md#s-azores-echo-surface-returns-and-pressure): `sw17_196a_data.mat` `8cd541c1...`, `sw17_196a_dive.mat` `64d3215e...`).
+
+```sh
+python3 -IB experiments/dive-stage-next-length/test_score.py -v
+python3 -IB experiments/dive-stage-next-length/score.py /path/to/clall.txt --azores /path/to/sw17_196a_dir
+python3 -IB experiments/dive-stage-next-length/check.py /path/to/clall.txt
+```
+
+Expect `4/4 OK`, `S429C: raw_rows=7559858, tags=150, dup_sss=10425, announced=4774, abrupt=1288`, Primary 1 `3D matched` `-13.76%` (`-19.98%` to `-4.99%`, `59` tags, `12` blocks, `773` pairs), interior-bottom `3D matched` `-12.64%` (`-18.66%` to `-4.31%`, `755` pairs), Primary 2 `clean_pace_shift` `+0.0222` (`-0.0082` to `+0.0632`, `59` tags, `768` pairs), and exact agreement from `check.py`. Needs Python 3.12+, NumPy, and SciPy (only for `--azores`). No manual step.
