@@ -56515,3 +56515,15 @@ python3 -I $E/hunt_pairs.py "$D/clall.txt" experiments/behaviour-labels/deployme
 
 Under a minute each. Expect `tags with a wearer in S19A that the rule names: 12, as in S19A: 12` and `new: 1 of 5 bouts at the surface fall in a dive of the tag`. Fixed seeds, no manual step.
 
+## Buzz or pause after
+
+[Plan](buzz-or-pause-after/plan.md) · [Result](../theories/current/buzz-or-pause-after.md) · branch `research/buzz-or-pause-after`. Separates next-series endings into short-gap buzz proxies (`g < 0.2 s`) vs. pauses (`g > 2.5 s`) and estimates within-tag `d log(next_run) / d log(g_pause)` on [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `clall.txt` (`26606776...`), plus directional `sw17_196a` ([S744A](../SOURCES.md#s744a-azores-click-trains), [S-AZORES-ECHO](../SOURCES.md#s-azores-echo-surface-returns-and-pressure)).
+
+```sh
+python3 -IB experiments/buzz-or-pause-after/test_score.py -v
+python3 -IB experiments/buzz-or-pause-after/score.py /path/to/clall.txt --azores /path/to/sw17_196a_dir
+python3 -IB experiments/buzz-or-pause-after/check.py /path/to/clall.txt
+```
+
+Expect `4/4 OK`, `P1 delta_p_buzz +0.0132 (-0.0220 to +0.0465)`, `P2 next_len pause-end -14.07% (-21.20% to -3.47%, 969 pairs)`, `P3 slope_dur_ann +0.3104 (+0.2037 to +0.4471, 111 tags)`, and exact agreement from `check.py`. Needs Python 3.12+, NumPy, and SciPy (only for `--azores`). No manual step.
+
