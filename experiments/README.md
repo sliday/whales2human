@@ -1,5 +1,18 @@
 # Reproduce the findings
 
+## Next length matched
+
+[Evidence](../theories/current/next-length-matched.md) · [Frozen plan](next-length-matched/plan.md).
+Uses [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `clall.txt` outside the checkout. Both scripts verify its SHA-256 digest before reading.
+
+```sh
+python3 -IB experiments/next-length-matched/test_score.py
+python3 -IB experiments/next-length-matched/score.py "$INPUT/clall.txt"
+python3 -IB experiments/next-length-matched/check.py "$INPUT/clall.txt"
+```
+
+Expect 3 unit tests passing, `next_length` run-matched `−16.86%` (`−21.77%` to `−9.27%`, 70 tags, 1,046 pairs), run+duration matched `−9.28%` (`−15.16%` to `−2.52%`, 58 tags, 787 pairs), `clean_pace_shift` `+0.0325` (`+0.0116` to `+0.0674`, 75 tags), `denom_bias` `−0.0103`, and identical numbers from `check.py`.
+
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
 
 [T-2873 · Peak spacing in paired recordings](../theories/failed/peak-spacing.md#replay) · [Plan](peak-spacing/plan.md) · [Results](peak-spacing/results.txt). Recount the 46 pairs with NumPy. Expect +0.2178 points and `retire`.
