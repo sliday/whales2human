@@ -56956,3 +56956,15 @@ with the linked commands. Expect 386 forecasts, 165 matched outcomes
 and −0.273 points per check versus local history. Each date weighted
 equally gives +0.431. Neither interval excludes zero.
 
+## Irregularity IMU
+
+[Plan](irregularity-imu/plan.md) · [Result](../theories/current/irregularity-imu.md) · branch `research/irregularity-imu`. Tests whether symmetric pre-pause irregularity `|ll_last|` tracks compass-free `tilt_rate` and `jerk` on the 21 paired [S06](../SOURCES.md#s06-depth-and-posture)/[S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) tags (all SHA-256 verified against `experiments/inputs.sha256`), plus directional `sw17_196a` ([S744A](../SOURCES.md#s744a-azores-click-trains), [S-AZORES-ECHO](../SOURCES.md#s-azores-echo-surface-returns-and-pressure)).
+
+```sh
+python3 -IB experiments/irregularity-imu/test_score.py -v
+python3 -IB experiments/irregularity-imu/score.py /path/to/clall.txt /path/to/S06_dir --azores /path/to/sw17_196a_dir
+python3 -IB experiments/irregularity-imu/check.py /path/to/clall.txt /path/to/S06_dir
+```
+
+Expect `3/3 OK`, `events=1569`, `pause_end=1549`, `P1 slope_tilt_pre: +0.1867 (-0.3227 to +0.8564)`, `P2 slope_jerk_pre: +0.3385 (-0.2081 to +1.0827)`, `P3 next_len |ll_last| after IMU ctrl: -0.9126 (-1.5071 to -0.4464)`, and exact agreement from `check.py` on `P1` and `P2`. Needs Python 3.12+, NumPy, and SciPy. No manual step.
+
