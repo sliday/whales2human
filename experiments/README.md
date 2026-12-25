@@ -57567,4 +57567,13 @@ python3 -I $E/corrections.py gales $P $I
 
 All of it takes some hours. Seeds are fixed, and there is no manual step.
 
+## T-1229 feasible-null calibration and power (`experiments/t1229-feasible-null`)
+
+Replay the schedule-calibrated feasible-null replacement for [T-1229](../theories/current/companion-stop.md)'s `same_minute()` test (zero real-date rescoring; uses [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `clall.txt`, SHA-256 `266067769bb2265945480ff9ab85028fa4ed2055f4a096410525f5f87a808eb2`, strictly as schedule templates). See [plan.md](t1229-feasible-null/plan.md) and [report](../theories/current/t1229-feasible-null.md).
+
+```sh
+python3 -IB experiments/t1229-feasible-null/test_score.py -v
+python3 -IB experiments/t1229-feasible-null/score.py /path/to/clall.txt
+python3 -IB experiments/t1229-feasible-null/check.py /path/to/clall.txt
+```
 
