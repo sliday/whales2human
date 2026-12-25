@@ -78,3 +78,7 @@ Only field names, array shapes, and `depth_fs` were inspected before freezing th
 - `experiments/azores-two-pauses/check.py`: independent second implementation written without sharing helper functions with `score.py` (plain Python lists, explicit loop run counter, explicit sorted-list median, matching quantiles and SHA-256 verification).
 - `experiments/azores-two-pauses/test_score.py`: stdlib unit tests verifying run counts, bottom filter, ratio boundaries, pitch-rate windows, prey-echo shift controls, buzz overlap, and bootstrap edge cases.
 - Report the full dive-by-dive table and explicit counterexamples (shortest announced series, longest abrupt series, calmest abrupt pause, most active announced pause, and any abrupt pause with immediate prey echo or buzz).
+
+## Dated coding note (before any outcomes viewed)
+
+- 2026-12-25: While running schema validation, `echo_per_click` and `prey_midtime` were scalar missing values (`NaN`, shape `(1,)`) on dives 17, 21 and 23. Rather than treating missing echogram annotations as zero echoes, dives 17, 21 and 23 are marked `None` (excluded from all echo comparisons and from the no-echo subset) while remaining eligible for the click-time and pitch-rate metrics (`length`, `pitch_move`, `pause`). Zero pause counts or outcomes had been viewed.
