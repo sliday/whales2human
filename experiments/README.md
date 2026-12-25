@@ -56697,3 +56697,15 @@ python3 -I $E/second.py $P
 
 About a minute in all. Expect `left  23, expected  28.6, ratio 0.81, p 0.426` and `VERDICT NOT SHOWN`. Without `--score` the first program prints the counts and the power. Fixed seeds, no manual step.
 
+## Lateness dose response
+
+[Plan](lateness-dose-response/plan.md) · [Result](../theories/current/lateness-dose-response.md) · branch `research/lateness-dose-response`. Tests continuous final-gap lateness `ll_last` vs. penultimate gap `ll_prev` and symmetric jitter `|ll_last|` for pause-terminated `next_len` on [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `clall.txt` (`26606776...`), plus directional `sw17_196a` ([S744A](../SOURCES.md#s744a-azores-click-trains), [S-AZORES-ECHO](../SOURCES.md#s-azores-echo-surface-returns-and-pressure)).
+
+```sh
+python3 -IB experiments/lateness-dose-response/test_score.py -v
+python3 -IB experiments/lateness-dose-response/score.py /path/to/clall.txt --azores /path/to/sw17_196a_dir
+python3 -IB experiments/lateness-dose-response/check.py /path/to/clall.txt
+```
+
+Expect `3/3 OK`, `pause_end=7999`, `P1 beta_last_adj: -0.2860 (-0.4897 to -0.0637)`, `P2 beta_last - beta_prev: +0.3223 (-0.3116 to +1.0286)`, `jitter-model beta_|ll_last|: -0.6140 (-1.1179 to -0.0836)` vs `beta_ll_last: -0.0018`, and exact agreement from `check.py`. Needs Python 3.12+, NumPy, and SciPy (only for `--azores`). No manual step.
+
