@@ -57067,3 +57067,15 @@ with the linked commands. Expect 386 forecasts, 165 matched outcomes
 and −0.273 points per check versus local history. Each date weighted
 equally gives +0.431. Neither interval excludes zero.
 
+## T-1229 feasible power
+
+[Plan](t1229-feasible-power/plan.md) · [Result](../theories/current/t1229-feasible-power.md) · branch `research/t1229-feasible-power`. Calibrates the false-alarm rate and required new paired-tag dates for [T-1229](../theories/current/companion-stop.md)'s `same_minute()` own-dive test under feasible 480 s-gap schedules (`fitted()`), using the seven [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `MEASURED` templates (`clall.txt` `26606776...`). Zero real-date rescoring.
+
+```sh
+python3 -IB experiments/t1229-feasible-power/test_score.py -v
+python3 -IB experiments/t1229-feasible-power/score.py /path/to/clall.txt
+python3 -IB experiments/t1229-feasible-power/check.py /path/to/clall.txt
+```
+
+Expect `4/4 OK`, `matched-7 all forecast_adj: FA=0.043 (mean_eff=-0.415 min)`, `matched-7 3_15m forecast_adj: FA=0.094 (mean_eff=-0.830 min) [anti-conservative]`, `N=40 3_15m FA=0.205`, and independent `check.py` `all FA=0.052`, `3_15m FA=0.102`, `N=20 A_20% power=0.965`. Needs Python 3.12+ and NumPy. Runtime ~1 min. No manual step.
+
