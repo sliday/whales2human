@@ -57869,3 +57869,13 @@ python3 gate.py $C/minutes.csv 600 ND     # 45 min on 4 cores, expected: gate.tx
 ```
 
 `score-first.txt`, `gate-first.txt` and `after-first.txt` keep the first round. Its programs are in commit `81605a2b5`.
+
+## Transit pause buzz decomposition (`experiments/transit-pause-buzz-decomp`)
+
+Decompose [T-2960](../theories/current/s429c-ascent-descent-pause-asymmetry.md) ascent transit pauses (`> 2.50 s`) into `BUZZ`, `SC_CODA`, `RC_OMISSION`, and `PURE_SILENT` using [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) (`clall.txt`), [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals) (`experiment_clean.RData` v1, primitive XDR vectors only), and out-of-archive Azores `sw17_196a` ([S744A](../SOURCES.md#s744a-azores-click-trains)). See [plan.md](transit-pause-buzz-decomp/plan.md) and [report](../theories/current/transit-pause-buzz-decomp.md).
+
+```sh
+python3 -IB experiments/transit-pause-buzz-decomp/test_score.py -v
+python3 -IB experiments/transit-pause-buzz-decomp/score.py /path/to/clall.txt /path/to/experiment_clean.RData /path/to/sw17_196a
+python3 -IB experiments/transit-pause-buzz-decomp/check.py /path/to/clall.txt /path/to/experiment_clean.RData
+```
