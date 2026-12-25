@@ -39,9 +39,10 @@
 - `bot_frac = (t[e] - t_bot_start) / max(t_bot_end - t_bot_start, 1.0)` (in `[0, 1]`; **non-causal rival variable only**).
 - `z_norm = z[e] / dmax`.
 - Forward usual run `next_run` = count of consecutive usual gaps starting at `e + 1` (requiring `next_run >= 1`, `next_len = log(next_run)`).
-- Let `end_click = e + 1 + next_run` (index of the click ending the next series).
+- Let `end_click = e + 1 + nr` (index of the click ending the next series).
   - `next_in_bottom = (end_click < bottom_idx[-1])` (true if the entire next series finishes strictly inside the bottom phase).
   - `next_truncated_by_dive = (end_click >= len(t)) or (did[min(end_click, len(t) - 1)] != did[e])`.
+  - *Pre-scoring coding note (2026-12-25, caught by unit test before any real data scored):* because `end_click` is the final click *before* the gap terminating the next series, a series ending right before a `> 300 s` surface gap or shallow ascent click has `did[end_click] == did[e]` and `did[end_click + 1] != did[e]`. `score.py` therefore evaluates `next_trunc_dive = (end_click >= len(g)) or (did[end_click + 1] != did[e])` so dive-ending series are properly flagged as truncated. (`next_in_bottom` is unchanged.)
 - `clean_shift = log(median(g[e+1:e+6]) / median(g[e-16:e-11]))` when `e >= 16`, `e + 5 < len(g)`, and all five gaps in `g[e-16:e-11]` and all five in `g[e+1:e+6]` lie in `[0.2, 2.5] s`. Also compute `denom_bias = log(med_pre / med_early)` on the same events.
 
 ### 3. Primary matching tests (`S429C`, two-sided Bonferroni 97.5% block CIs)
