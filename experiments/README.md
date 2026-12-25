@@ -1,5 +1,18 @@
 # Reproduce the findings
 
+## Azores two pauses
+
+[Evidence](../theories/current/azores-two-pauses.md) · [Frozen plan](azores-two-pauses/plan.md).
+Download the four CC0 files from [Zenodo 3981161](https://zenodo.org/records/3981161) (`sw17_196a_data.mat`, `sw17_196a_dive.mat`, `sw17_196a_echo.mat`, `sw17_196a_buzz.mat`) into `$INPUT` outside the checkout. The scripts verify all four SHA-256 digests before reading. Requires NumPy and SciPy.
+
+```sh
+python3 -IB experiments/azores-two-pauses/test_score.py
+python3 -IB experiments/azores-two-pauses/score.py "$INPUT"
+python3 -IB experiments/azores-two-pauses/check.py "$INPUT"
+```
+
+Expect 6 unit tests passing, 120 announced vs 14 abrupt bottom pauses (25 wide abrupt) across 21 dives, series length −1.72% (−11.87% to +7.90%), pitch-rate move −8.49% (−27.94% to +23.22%), pause duration −7.36% (−17.75% to +4.78%), prey-echo `abrupt − announced` −0.0345 (−0.3333 to +0.2349), and identical numbers from `check.py`.
+
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
 
 [T-2717 · Mauritius optical-table eligibility](mauritius-optical-coverage/README.md) · [Report and independent review](../theories/current/mauritius-optical-coverage.md). Video review deferred pending specific permission; optical-only replay.
