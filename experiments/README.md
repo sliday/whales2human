@@ -1,5 +1,18 @@
 # Reproduce the findings
 
+## After two pauses
+
+[Evidence](../theories/current/after-two-pauses.md) · [Frozen plan](after-two-pauses/plan.md).
+Uses [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) `clall.txt` and optionally the CC0 `sw17_196a_data.mat` / `sw17_196a_dive.mat` from [Zenodo 3981161](https://zenodo.org/records/3981161) in `$AZORES` outside the checkout. Both scripts verify SHA-256 digests before reading.
+
+```sh
+python3 -IB experiments/after-two-pauses/test_score.py
+python3 -IB experiments/after-two-pauses/score.py "$INPUT/clall.txt" --azores "$AZORES"
+python3 -IB experiments/after-two-pauses/check.py "$INPUT/clall.txt"
+```
+
+Expect 4 unit tests passing, 4,774 announced vs 1,288 abrupt bottom pauses (2,032 wide abrupt), `pace_jump` −0.0003 (−0.0266 to +0.0124, 75 tags), `pause_vspeed` −8.08% (−16.86% to +4.64%, 76 tags), secondary `next_length` −12.02% (55/76 tags) and `signed_pace_shift` +0.0428 (55/75 tags), and identical numbers from `check.py`.
+
 [T-2846 · Watkins cross-pair ordinary track audit](watkins-track-crosscheck/README.md) · [Report](../theories/failed/watkins-track-crosscheck.md) · Full-match and [four-click prefix-only](watkins-track-crosscheck/README.md#four-click-prefix-follow-up) engineering gates failed on both main tapes; replay needs six pinned derived gzip tables only.
 
 [T-2873 · Peak spacing in paired recordings](../theories/failed/peak-spacing.md#replay) · [Plan](peak-spacing/plan.md) · [Results](peak-spacing/results.txt). Recount the 46 pairs with NumPy. Expect +0.2178 points and `retire`.
