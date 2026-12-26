@@ -60698,3 +60698,16 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## Azores male `sw17_196a` buzz phase transfer
+
+[Plan](azores-buzz-phase-transfer/plan.md) (`792a7f5ce7`) · [Results JSON](azores-buzz-phase-transfer/results.json) · [Result page](../theories/current/azores-buzz-phase-transfer.md). Reuses SHA-256 verified `S-AZORES-ECHO` (`sw17_196a_buzz.mat`, `sw17_196a_dive.mat`, `sw17_196a_data.mat`, Dryad v1 CC0 1.0).
+
+```sh
+cd experiments/azores-buzz-phase-transfer
+python3 -B -m unittest -v test_score.py
+python3 -IB score.py --buzz "$BUZZ" --dive "$DIVE" --data "$DATA" --out results.json
+python3 -IB check.py --buzz "$BUZZ" --dive "$DIVE" --data "$DATA" --results results.json
+```
+
+Expected: `3/3 OK`, `VERDICT: TRANSFERRED_TO_AZORES`, Test 1 `diff = −0.1283 m/s (p = 0.002)`, Test 3 `diff = −0.5293 (p = 0.039)`, `MAX ABS DIFF: 0.000e+00`.
+
