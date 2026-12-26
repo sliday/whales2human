@@ -61060,3 +61060,15 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Within-buzz `25 Hz` braking & prey-echo handoff range in Azores male `sw17_196a` (`azores-within-buzz-and-handoff/`)
+
+Tests strictly within-buzz `25 Hz` (`step = 10`, `0.40 s`) braking and pitch-rate maneuvering plus pre-buzz raw prey-echo `twtt_last` mediation on `S-AZORES-ECHO` / `S744A` (`N = 1` whale, `107` buzzes / `25` dives; `80` buzzes with pre-buzz raw prey traces; [plan](azores-within-buzz-and-handoff/plan.md) `2a3ac57999`, [report](../theories/current/azores-within-buzz-and-handoff.md)).
+
+```sh
+python3 -B -m unittest -v experiments/azores-within-buzz-and-handoff/test_score.py
+python3 -IB experiments/azores-within-buzz-and-handoff/score.py --sw-dir "$SW_DIR" --out experiments/azores-within-buzz-and-handoff/results.json
+python3 -IB experiments/azores-within-buzz-and-handoff/check.py --sw-dir "$SW_DIR" --results experiments/azores-within-buzz-and-handoff/results.json
+```
+
+Expected: `4/4 OK`; `WITHIN_BUZZ_BRAKING_TRANSFERRED | NO_HANDOFF_RANGE_EFFECT | SUBSET_UNDERPOWERED_FOR_MEDIATION`; `vz_pr = -0.1412 m/s (p_dive = 0.0054)`, `dp_pr = +5.3357 deg/s (p_dive = 0.0001)`, `2A ramp = -0.0326 (p = 0.3620)`, `2B speed base = -0.0884 -> med = -0.0816 (att = 7.6%)`; `check.py` `MAX ABS DIFF: 0.000e+00`.
+
