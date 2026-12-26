@@ -59241,3 +59241,15 @@ python3 $E/tags.py clall.txt $D
 
 The download takes a minute or two, `power.py` about three minutes with six processes, everything else under half a minute each. Expect `any silence       2109 listeners, 153 weeks: +0.0128 (95% -0.0173 to +0.0429), p 0.339`, and from `power.py` [this](silent-neighbour/results/power.txt), `any silence       kept to the end      0%: 1  2%: 9  4%: 25  6%: 61  8%: 85  10%: 96  15%: 100   adds 0.57`. What `silent.py gate` and the second part of `after.py` say about planted turns [is too good](../theories/failed/silent-neighbour.md#what-the-first-version-got-wrong).
 
+## Do short- vs. long-gap Dominica feeding buzzes explain `LONG_LESS_GLIDE`? (`S590Z`)
+
+Partition of `S590Z` DSWP `2014–2018` (`20` individuals, `3,077` buzzes) and out-of-time Project CETI `2024` (`9` units, `199` buzzes) by `total_gap = buzz_duration_s + post_buzz_pause_s` (`(5.0, 8.0] s` vs. `> 8.0 s`), testing vertical braking (`|v_post| − |v_pre|`), 3D/vertical speed, roll speed, direction flips, and depth (crosswalk boundary respected). See [plan](s590z-buzz-braking-regimes/plan.md), [score.py](s590z-buzz-braking-regimes/score.py), [check.py](s590z-buzz-braking-regimes/check.py), [test_score.py](s590z-buzz-braking-regimes/test_score.py), [results.json](s590z-buzz-braking-regimes/results.json), and [report](../theories/current/s590z-buzz-braking-regimes.md).
+
+```sh
+python3 -B -m unittest -v experiments/s590z-buzz-braking-regimes/test_score.py
+python3 -IB experiments/s590z-buzz-braking-regimes/score.py --s590z-dir /path/to/S590Z --out experiments/s590z-buzz-braking-regimes/results.json
+python3 -IB experiments/s590z-buzz-braking-regimes/check.py --s590z-dir /path/to/S590Z --results experiments/s590z-buzz-braking-regimes/results.json
+```
+
+Expect `4 / 4 OK`, `VERDICT_DSWP: BUZZ_REGIME_FLAT_OR_MIXED | VERDICT_CETI_TRANSFER: TRANSFERRED`, and `MAX ABS DIFF: 1.110e-16`.
+
