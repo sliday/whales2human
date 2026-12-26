@@ -59546,3 +59546,15 @@ python3 -I experiments/near-collision-cross-ocean/make_report.py \
 
 Both `score.py` and the independent `check.py` (zero imports from `score.py`) use Python standard library only and verify all three pinned SHA-256 checksums before parsing. Expect `VERDICT: REPLICATED_WITH_RESIDUAL (2/3 base replications)` and `CHECK PASS`. Fixed seed `20261225`, 999 permutations, no manual steps.
 
+## Opposing buzz-duration vs. post-buzz-pause speed effects in Norway (`S2648R` × `S429C`)
+
+Out-of-ocean Norwegian test (`38` tags, `30` dates, `7,906` buzzes; primitive XDR vectors only) using strictly pre-buzz vertical speed `v_pre` (`[a − 15.0, a]`, immune to chord attenuation). See [plan](norway-buzz-dur-vs-pause/plan.md), [score.py](norway-buzz-dur-vs-pause/score.py), [check.py](norway-buzz-dur-vs-pause/check.py), [test_score.py](norway-buzz-dur-vs-pause/test_score.py), [results.json](norway-buzz-dur-vs-pause/results.json), and [report](../theories/failed/norway-buzz-dur-vs-pause.md).
+
+```sh
+python3 -B -m unittest -v experiments/norway-buzz-dur-vs-pause/test_score.py
+python3 -IB experiments/norway-buzz-dur-vs-pause/score.py --clall /path/to/clall.txt --s2648r /path/to/experiment_clean.RData --out experiments/norway-buzz-dur-vs-pause/results.json
+python3 -IB experiments/norway-buzz-dur-vs-pause/check.py --clall /path/to/clall.txt --s2648r /path/to/experiment_clean.RData --results experiments/norway-buzz-dur-vs-pause/results.json
+```
+
+Expect `4 / 4 OK`, `VERDICT: NOT_CONFIRMED`, and `MAX ABS DIFF: 0.000e+00`.
+
