@@ -60061,3 +60061,15 @@ Under a minute each. Expect `linked call pairs: 77` and `verdict: NO VERDICT` on
 
 [Replay and commands](arrive-leave/README.md) · [Plan](arrive-leave/plan.md) · [Result page](../theories/failed/surface-activity-type.md). Reuses S19A (all tags, own codas) and S06 through `tools/s06.py` (`faults,end`). Development: Unit A (in practice sw061b, 2 March 2015). Test: units F, J, S, U. Expected: gate p 0.1574 for `10i`, not found, and in `posthoc.txt` that 0 of 15 is a perfect split that could not pass (part 3), and how many codas would have (part 10).
 
+## Norway sonar asymmetry & deployment-time placebo
+
+[Plan](norway-sonar-time-placebo/plan.md) (`5b1a83247`) · [Results JSON](norway-sonar-time-placebo/results.json) · [Result page](../theories/failed/norway-sonar-time-placebo.md). Reuses SHA-256 verified `S429C` `clall.txt` and `S2648R` v1 `experiment_clean.RData` (primitive XDR vectors only, no R code executed) with exact `#3146` `screen()` and `dtab` archive dive boundaries.
+
+```sh
+cd experiments/norway-sonar-time-placebo
+python3 -B -m unittest -v test_score.py
+python3 -IB score.py --clall "$CLICKS" --s2648r "$ARCHIVE" --out results.json
+python3 -IB check.py --clall "$CLICKS" --s2648r "$ARCHIVE" --results results.json
+```
+
+Expected: `4/4 OK`, `VERDICT: NO_ARCHIVE_SONAR_EFFECT`, Arm A `74t/422d −2.06 pp`, Arm B `8t/85d −2.39 pp`, Arm C `20t/123pre/175post −0.07 pp (p_tag=0.9851)`, `MAX ABS DIFF: 0.000e+00`.
