@@ -58984,3 +58984,15 @@ python3 -I $E/s6_years.py $Q
 
 Fixed seeds, no manual step. The made-up mornings take many minutes, the others seconds to a few minutes.
 
+## Global replication and acoustic content of short vs. long transit click pauses
+
+Out-of-sample `(5.0, 8.0] s` vs. `> 8.0 s` kinematic replication across `111` non-`S06` `S429C` tags (`90` dates, `11,512` pauses) plus `S2648R` human-annotated acoustic-content decomposition across `37` Norwegian tags (`30` dates; primitive XDR vectors only). See [plan](global-pause-duration-regimes/plan.md), [score.py](global-pause-duration-regimes/score.py), [check.py](global-pause-duration-regimes/check.py), [test_score.py](global-pause-duration-regimes/test_score.py), [results.json](global-pause-duration-regimes/results.json), and [report](../theories/current/global-pause-duration-regimes.md).
+
+```sh
+python3 -B -m unittest -v experiments/global-pause-duration-regimes/test_score.py
+python3 -IB experiments/global-pause-duration-regimes/score.py --clall /path/to/clall.txt --s2648r /path/to/experiment_clean.RData --out experiments/global-pause-duration-regimes/results.json
+python3 -IB experiments/global-pause-duration-regimes/check.py --clall /path/to/clall.txt --s2648r /path/to/experiment_clean.RData --results experiments/global-pause-duration-regimes/results.json
+```
+
+Expect `4 / 4 OK`, `VERDICT_KINEMATICS: PARTIAL_REPLICATION | VERDICT_ACOUSTIC: MIXED_ACOUSTIC`, and `MAX ABS DIFF: 0.000e+00`.
+
