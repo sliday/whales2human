@@ -59755,3 +59755,15 @@ python -I -B experiments/recheck-descent-pause-resumption/check.py /path/to/reta
 
 [Coverage, source links and replay](recheck-adeon-new-track-directional-pace/README.md). The minute-table control paired three scorable newcomers with a false source, below the planned minimum of 15 encounters.
 
+## Does sonar exposure (`SON`) create or amplify Norway's ascent transit-pause asymmetry? (`S2648R` × `S429C`)
+
+Paired non-straddling `post-SON − pre-SON` test of `T-2960`'s ascent-minus-descent transit-pause asymmetry (`d_total`) and 4-way `S2648R` acoustic decomposition (`buzz`, `sc_coda`, `rc_omit`, `pure_silent`) across `18` aligned Norwegian tags (`17` dates; primitive XDR vectors only). See [plan](norway-sonar-pause-asymmetry/plan.md), [score.py](norway-sonar-pause-asymmetry/score.py), [check.py](norway-sonar-pause-asymmetry/check.py), [test_score.py](norway-sonar-pause-asymmetry/test_score.py), [results.json](norway-sonar-pause-asymmetry/results.json), and [report](../theories/current/norway-sonar-pause-asymmetry.md).
+
+```sh
+python3 -B -m unittest -v experiments/norway-sonar-pause-asymmetry/test_score.py
+python3 -IB experiments/norway-sonar-pause-asymmetry/score.py --clall /path/to/clall.txt --s2648r /path/to/experiment_clean.RData --out experiments/norway-sonar-pause-asymmetry/results.json
+python3 -IB experiments/norway-sonar-pause-asymmetry/check.py --clall /path/to/clall.txt --s2648r /path/to/experiment_clean.RData --results experiments/norway-sonar-pause-asymmetry/results.json
+```
+
+Expect `3 / 3 OK`, `VERDICT: MIXED_OR_INCONCLUSIVE`, and `MAX ABS DIFF: 5.551e-17`.
+
