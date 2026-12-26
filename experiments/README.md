@@ -61060,3 +61060,15 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Within-buzz vertical speed, tortuosity & source-level profiles in Northern Norway males (`norway-within-buzz-profile/`)
+
+Joins `0.5 s` `S101B` `IsojunnoMiller_2018_ltab.csv` bins to `S243C` `C_table_*.mat` (`28/28` tags, `23` dates, `3,145` buzzes; [plan](norway-within-buzz-profile/plan.md) `6dad7f1102`, [report](../theories/current/norway-within-buzz-profile.md)). Primitive XDR `first_son` timestamps only from `S2648R`; no R objects loaded; derived summaries only.
+
+```sh
+python3 -B -m unittest -v experiments/norway-within-buzz-profile/test_score.py
+python3 -IB experiments/norway-within-buzz-profile/score.py --s243c-dir "$S243C_DIR" --s2648r "$S2648R_FILE" --out experiments/norway-within-buzz-profile/results.json
+python3 -IB experiments/norway-within-buzz-profile/check.py --s243c-dir "$S243C_DIR" --results experiments/norway-within-buzz-profile/results.json
+```
+
+Expected: `4/4 OK`; `VERDICT_CANCELLATION: NOT_CONFIRMED | VERDICT_WITHIN_BUZZ: WITHIN_BUZZ_BRAKING_CONFIRMED`; Test 1A `mean_abs_vz diff = -0.0249 (p = 0.402)`, Test 1B `v_tortuosity diff = +0.0416 (p = 0.000)`, Part 2 `vz_pr = -0.0727 m/s (p_tag = 0.0010, p_date = 0.0075)`, `vz_tp = -0.0818 m/s (p_tag = 0.0001)`, unclipped `pp_un_pr = -2.8705 dB (p_tag = 0.0001)`; `check.py` `MAX ABS DIFF: 0.000e+00`.
+
