@@ -59416,3 +59416,15 @@ python3 $E/figure.py
 
 Expect `all: 10,981 pair-minutes, +0.343 ms2, SD by chance 0.267, p 0.1038`. Each line of [gate.csv](heard-click/results/gate.csv) names its push, its seed and its set. A push of 2.2 ms made at the whale is planted as 2.06, because the sound keeps 0.88 of a squared push.
 
+## Out-of-time (`CETI 2024`) and out-of-ocean (`Azores`) buzz-duration vs. post-buzz-pause transfer
+
+Out-of-time confirmation of opposing `buzz_duration_s > 5.0 s` (faster) vs. `post_buzz_pause_s > 3.0 s` (slower) swimming-speed effects on `S590Z` Project CETI `2024` (`9` paired units, `227` buzzes) and out-of-ocean Azores `sw17_196a` (`24` dives, `100` buzzes), plus exploratory Azores leg-split causal phase check. See [plan](buzz-dur-vs-pause-transfer/plan.md), [score.py](buzz-dur-vs-pause-transfer/score.py), [check.py](buzz-dur-vs-pause-transfer/check.py), [test_score.py](buzz-dur-vs-pause-transfer/test_score.py), [results.json](buzz-dur-vs-pause-transfer/results.json), and [report](../theories/current/buzz-dur-vs-pause-transfer.md).
+
+```sh
+python3 -B -m unittest -v experiments/buzz-dur-vs-pause-transfer/test_score.py
+python3 -IB experiments/buzz-dur-vs-pause-transfer/score.py --ceti /path/to/ceti2024_buzz_features.csv --sw17-dir /path/to/sw17_196a --out experiments/buzz-dur-vs-pause-transfer/results.json
+python3 -IB experiments/buzz-dur-vs-pause-transfer/check.py --ceti /path/to/ceti2024_buzz_features.csv --sw17-dir /path/to/sw17_196a --results experiments/buzz-dur-vs-pause-transfer/results.json
+```
+
+Expect `3 / 3 OK`, `VERDICT: OPPOSING_EFFECTS_CONFIRMED`, and `MAX ABS DIFF: 0.000e+00`.
+
