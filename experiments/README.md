@@ -60575,3 +60575,16 @@ python3 experiments/adeon/hatteras-from-sound/check.py
 
 It makes the pairs again from our tracks, sets them beside the table of T-1976 and prints the numbers posted on [#2969](https://github.com/DenisSergeevitch/whales2human/pull/2969) beside the new ones. Expect **ALL AGREE: 36 of 36 posted lines**.
 
+## S590Z buzz phase kinematics
+
+[Plan](s590z-buzz-phase-kinematics/plan.md) (`aba27d2073`) · [Results JSON](s590z-buzz-phase-kinematics/results.json) · [Result page](../theories/current/s590z-buzz-phase-kinematics.md). Reuses SHA-256 verified `S590Z` (`buzz_events.csv`, `ceti2024_buzz_features.csv`, `trajectory_index.csv`; `D001..` never deanonymized).
+
+```sh
+cd experiments/s590z-buzz-phase-kinematics
+python3 -B -m unittest -v test_score.py
+python3 -IB score.py --dswp "$DSWP" --ceti "$CETI" --traj "$TRAJ" --out results.json
+python3 -IB check.py --dswp "$DSWP" --ceti "$CETI" --results results.json
+```
+
+Expected: `4/4 OK`, `VERDICT: RAMP_UP_APPROACH_TRANSFERRED`, DSWP `diff = −0.1095 m/s`, CETI `diff = −0.2607 m/s`, `MAX ABS DIFF: 0.000e+00`.
+
