@@ -61004,3 +61004,16 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Three-ocean buzz-phase transfer: Northern Norway males
+
+[Plan](norway-buzz-phase-transfer/plan.md) (`aaa1f7c62c`) · [Results JSON](norway-buzz-phase-transfer/results.json) · [Result page](../theories/current/norway-buzz-phase-transfer.md). Reuses SHA-256 verified `S101B` (`IsojunnoMiller_2018_btab.csv` only), `S243C` (`28` `C_table_*.mat` files), and `S2648R` v1 (`SON` timestamps only). No R objects loaded; derived summaries only.
+
+```sh
+cd experiments/norway-buzz-phase-transfer
+python3 -B -m unittest -v test_score.py
+python3 -IB score.py --s243c-dir "$S243C_DIR" --s2648r "$ARCHIVE" --out results.json
+python3 -IB check.py --s243c-dir "$S243C_DIR" --results results.json
+```
+
+Expected: `4/4 OK`, `SAME_SIGN_UNDERPOWERED` / `PAUSED_NOT_REPLICATED`, Test 2 `odba_rms +0.2838 (p < 0.001)`, `MAX ABS DIFF: 0.000e+00`.
+
