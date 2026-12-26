@@ -58452,3 +58452,15 @@ python3 -I $E/comeback.py worlds null 200 7   # also residents, place, names 200
 Expect `same file as in the plan`, then `near 0.332, far 0.126` with `VERDICT days: yes` and `near 0.222, far 0.092` with `VERDICT years: yes`. The score takes a minute or two, the made-up seas hours. No manual step.
 
 **One line changed after the score.** A loop over a set ran in another order each time, so `score.txt` cannot be repeated to the last digit. The program now sorts it and gives `score_again.txt`, which differs by at most 0.003 in some ranges and one mean. `worlds.txt` was made before that change and was not run again.
+
+## Does fluke-stroke slowing lead or follow transit click pauses?
+
+Zero-filter-leakage (`half_W = 1.0 s`, clearance `1.2 s` across `t = 0`) onset/resumption lead-lag IMU event study on `23` aligned Dominica `S06` × `S429C` tags (`745` onset / `731` resume `> 5.00 s` pauses, `S19A` coda-exclusion guard) plus out-of-archive Azores `sw17_196a` (`99` onset / `94` resume non-buzz pauses). See [plan](glide-pause-onset-order/plan.md), [score.py](glide-pause-onset-order/score.py), [check.py](glide-pause-onset-order/check.py), [test_score.py](glide-pause-onset-order/test_score.py), [results.json](glide-pause-onset-order/results.json), and [report](../theories/current/glide-pause-onset-order.md).
+
+```sh
+python3 -B -m unittest -v experiments/glide-pause-onset-order/test_score.py
+python3 -IB experiments/glide-pause-onset-order/score.py --clall /path/to/clall.txt --s06-dir /path/to/S06 --s19a /path/to/dswp-2014-2016-retagged-maor-2025.csv --sw17-dir /path/to/sw17_196a --out experiments/glide-pause-onset-order/results.json
+python3 -IB experiments/glide-pause-onset-order/check.py --clall /path/to/clall.txt --s06-dir /path/to/S06 --sw17-dir /path/to/sw17_196a --results experiments/glide-pause-onset-order/results.json
+```
+
+Expect `5 / 5 OK`, `VERDICT: PAUSE_LEADS_STROKE`, and `MAX ABS DIFF: 1.388e-15`.
