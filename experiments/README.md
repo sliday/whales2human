@@ -58306,3 +58306,13 @@ python3 gate.py $C/minutes.csv 600 ND     # 45 min on 4 cores, expected: gate.tx
 ```
 
 `score-first.txt`, `gate-first.txt` and `after-first.txt` keep the first round. Its programs are in commit `81605a2b5`.
+
+## Norway mid-water slow clicks vs. codas (`experiments/norway-midwater-sc-vs-coda`)
+
+Separate `SC` (slow clicks) from `CODA` across mid-water (`200..0.75 z_max`), shallow (`< 200 m`), and full transit (`0..0.75 z_max`) on aligned Norwegian tags using [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) (`clall.txt`) and [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals) (`experiment_clean.RData` v1, primitive XDR vectors only). See [plan.md](norway-midwater-sc-vs-coda/plan.md) and [report](../theories/current/norway-midwater-sc-vs-coda.md).
+
+```sh
+python3 -IB experiments/norway-midwater-sc-vs-coda/test_score.py -v
+python3 -IB experiments/norway-midwater-sc-vs-coda/score.py /path/to/clall.txt /path/to/experiment_clean.RData
+python3 -IB experiments/norway-midwater-sc-vs-coda/check.py /path/to/clall.txt /path/to/experiment_clean.RData
+```
