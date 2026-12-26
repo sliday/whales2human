@@ -61237,3 +61237,15 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Within-buzz biosonar gain control vs pneumatic depletion & phase-switch (`norway-buzz-agc-vs-depletion/`)
+
+Tests continuous `log10(ICI)` AGC vs elapsed time `u` vs discrete `plateau` step across `2,059,169` unclipped `S243C` buzz clicks (`28/28` tags, `23` dates, `3,694` segmented buzzes; [plan](norway-buzz-agc-vs-depletion/plan.md) `6c78a1c80a`, [report](../theories/current/norway-buzz-agc-vs-depletion.md)). Primitive XDR `first_son` timestamps only from `S2648R`; no R objects loaded; derived summaries only.
+
+```sh
+python3 -B -m unittest -v experiments/norway-buzz-agc-vs-depletion/test_score.py
+python3 -IB experiments/norway-buzz-agc-vs-depletion/score.py --s243c-dir "$S243C_DIR" --s2648r "$S2648R_FILE" --out experiments/norway-buzz-agc-vs-depletion/results.json
+python3 -IB experiments/norway-buzz-agc-vs-depletion/check.py --s243c-dir "$S243C_DIR" --results experiments/norway-buzz-agc-vs-depletion/results.json
+```
+
+Expected: `4/4 OK`; `PARTIAL_AGC_ONLY | PARTIAL_TIME_DRIFT | EXPLAINED_BY_CONTINUOUS_FACTORS`; `d_plat = -2.950 -> d_plat_adj = -0.189 dB (att = 93.6%, p_tag = 0.4289)`, `b_ici = +5.910 dB/dec`, `b_time = -2.693 dB`, `r(+1) = +0.2612` (jump-cleaned `+0.3663`); `check.py` `MAX ABS DIFF: 8.882e-16`.
+
