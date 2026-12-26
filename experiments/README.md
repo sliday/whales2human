@@ -60302,3 +60302,16 @@ Pre-registered plan: [`experiments/weber-galapagos/plan.md`](weber-galapagos/pla
 python3 -I experiments/weber-galapagos/score.py --s03 "$D/S03/codasp.galapagos.20260423.csv" --out experiments/weber-galapagos/results.json
 python3 -I experiments/weber-galapagos/check.py --s03 "$D/S03/codasp.galapagos.20260423.csv"
 ```
+
+## Acute post-sonar dive spike & decay test
+
+[Plan](norway-sonar-acute-decay/plan.md) (`bf7fdda0b6`) · [Results JSON](norway-sonar-acute-decay/results.json) · [Result page](../theories/failed/norway-sonar-acute-decay.md). Reuses SHA-256 verified `S429C` `clall.txt` and `S2648R` v1 `experiment_clean.RData` (primitive XDR vectors only) with exact `#3146` `screen()` and `dtab` archive dive boundaries.
+
+```sh
+cd experiments/norway-sonar-acute-decay
+python3 -B -m unittest -v test_score.py
+python3 -IB score.py --clall "$CLICKS" --s2648r "$ARCHIVE" --out results.json
+python3 -IB check.py --clall "$CLICKS" --s2648r "$ARCHIVE" --results results.json
+```
+
+Expected: `4/4 OK`, `VERDICT: NO_ACUTE_SONAR_SPIKE`, `first_post - pre = +3.91 pp (20t, p_tag=0.4125)`, `MAX ABS DIFF: 0.000e+00`.
