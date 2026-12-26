@@ -58103,3 +58103,13 @@ python3 gate.py $C/minutes.csv 600 ND     # 45 min on 4 cores, expected: gate.tx
 ```
 
 `score-first.txt`, `gate-first.txt` and `after-first.txt` keep the first round. Its programs are in commit `81605a2b5`.
+
+## Transit silent glides IMU (`experiments/transit-silent-glides-imu`)
+
+Test whether [T-2960](../theories/current/s429c-ascent-descent-pause-asymmetry.md) transit click pauses (`> 2.50 s`) coincide with passive buoyancy-driven gliding using compass-free `ODBA` and `dpitch_rms` on Dominica [S06](../SOURCES.md#s06-depth-and-posture) + [S429C](../SOURCES.md#s429c-click-times-of-tagged-sperm-whales) and Azores `sw17_196a` ([S744A](../SOURCES.md#s744a-azores-click-trains) + [S-AZORES-ECHO](../SOURCES.md#s-azores-echo-surface-returns-and-pressure)). See [plan.md](transit-silent-glides-imu/plan.md) and [report](../theories/current/transit-silent-glides-imu.md).
+
+```sh
+python3 -IB experiments/transit-silent-glides-imu/test_score.py -v
+python3 -IB experiments/transit-silent-glides-imu/score.py /path/to/clall.txt /path/to/S06 /path/to/sw17_196a
+python3 -IB experiments/transit-silent-glides-imu/check.py /path/to/clall.txt /path/to/S06 /path/to/sw17_196a
+```
