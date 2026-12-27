@@ -61717,3 +61717,18 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Echo/doublet candidate tag audit (`ECHO_4` vs `OTHER_24`)
+
+[Page](../theories/current/norway-echo-doublet-tag-audit.md) · [plan](norway-echo-doublet-tag-audit/plan.md) (`42208fa0d0`). Uses [S101B](../SOURCES.md#s101b-buzz-tables) (`Data_Sheet_1.ZIP` `2b11e1a8…`), [S243C](../SOURCES.md#s243c-individual-buzz-clicks) (`data_sheet_2.zip` `8570ec45…`, `data_sheet_3.zip` `dd62b9ca…`), and [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals) v1 (`22da2fa0…`, primitive XDR `first_son` only; no R objects loaded).
+
+```sh
+cd experiments/norway-echo-doublet-tag-audit && python3 -m unittest -v test_score.py
+python3 -I experiments/norway-echo-doublet-tag-audit/score.py \
+  --s243c-dir "$S243C_DIR" --s2648r "$EXPERIMENT_CLEAN_RDATA" \
+  --out experiments/norway-echo-doublet-tag-audit/results.json
+python3 -I experiments/norway-echo-doublet-tag-audit/check.py \
+  --s243c-dir "$S243C_DIR" --results experiments/norway-echo-doublet-tag-audit/results.json
+```
+
+Expected: `4/4 OK` unit tests; `VERDICT_ECHO4_MECHANISM: MIXED_ECHO4_MECHANISM`; `VERDICT_OTHER24_SURVIVAL: BOTH_SURVIVE_IN_OTHER24` (`ECHO_4` `raw=+0.03075`, `resid_both=+0.01074`, `dp_open=+0.2324`; `OTHER_24` `raw=+0.03067`, `resid_both=+0.02055`, `dp_open=-0.0942`, `g_sum=+3.5944`); `check.py` `MAX ABS DIFF: 2.220e-14`.
+
