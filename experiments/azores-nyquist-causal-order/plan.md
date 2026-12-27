@@ -33,7 +33,7 @@ At `τ = 0` (`[tm - 0.5, tm + 0.5]`):
 ## Part 3 — Diurnal, Bottom Proximity, & Prey Echo Context (`sw17_196a_echo.mat`)
 
 - `diurnal`: `'day'` vs `'night'` (from `buzz.diurnal`).
-- `bottom_bin`: `near_bottom` (`bottom_dist < 100 m`), `off_bottom` (`bottom_dist >= 100 m`), `unknown_bottom` (non-finite).
+- `bottom_bin`: `near_bottom` (`bottom_dist < 0.133 s`), `off_bottom` (`bottom_dist >= 0.133 s`), `unknown_bottom` (non-finite). *(Dated pre-scoring note 2026-12-27: `buzz.bottom_dist` is two-way acoustic travel time in seconds, range `0.014–0.544 s`, so `< 100 m` one-way at `1500 m/s` is `0.133 s`, not `100.0`; fixed before viewing any outcome.)*
 - `prey_echo`: for each window midpoint `tm`, find the nearest preceding `prey_midtime <= tm` in the same dive (`dt_prev_prey`), and within `<= 30 s` record `prey_dist_prev` (m; NaN if none within `30 s`). Report `log1p_prey_dist` within-dive slope and `nyq_spike` split by `dt_prev_prey <= 10 s` vs `> 10 s`.
 - Check that within-buzz `lpr_rel(0)` keeps its negative sign across `day` vs `night` and `near_bottom` vs `off_bottom`.
 
