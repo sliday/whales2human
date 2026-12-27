@@ -62192,3 +62192,16 @@ python3 -I experiments/hear_new_survey_posthoc3.py --dominica $D/S01/DominicaCod
 
 Expect coverage 0.7588 (0.6998–0.8131) on 6,181 codas and 57 dates, random rhythm 0.0218 and `VERDICT BROKEN`; the recount prints `P1 False P2 True P3 True -> BROKEN`. The three post hoc outputs do not change the verdict. The last one runs `coda_1386.py` unchanged and prints `T-1386 gate: 4441 inside` (0.8097 of 5,485 rows, 0.7185 of all 6,181), the split by file name (0.7604 and 0.7586), the 2018 rows (0.8012), other radii, and the misses in two parts: 721 on duration, 675 on rhythm.
 
+## Norway vs Azores `T-2513` even-lag contrast decomposition
+
+[`norway-azores-t2513-lag-decomposition/`](norway-azores-t2513-lag-decomposition/) decomposes [`T-2513`](../theories/current/buzz-phase-continuity.md)'s even-lag contrast, zero-dead-zone cross-half metrics, and `r1..r6` autocorrelation shapes across [`S243C`](../SOURCES.md#s243c-individual-buzz-clicks) amplitude strata/5-fold `6×6` CV controls and Azores `sw17_196a` ([`S-AZORES-ECHO`](../SOURCES.md#s-azores-echo-surface-returns-and-pressure) / [`S744A`](../SOURCES.md#s744a-azores-click-trains)). Plan frozen `4fe6bba954` + pre-scoring note `dd0301047f`. Report in [`theories/current/norway-azores-t2513-lag-decomposition.md`](../theories/current/norway-azores-t2513-lag-decomposition.md).
+
+```sh
+cd experiments/norway-azores-t2513-lag-decomposition
+python3 -I test_score.py
+python3 -I score.py --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --buzz-mat path/to/sw17_196a_buzz.mat --out results.json
+python3 -I check.py --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --buzz-mat path/to/sw17_196a_buzz.mat --results results.json
+```
+
+Expect `VERDICT_AXIS_A: LAG_PARTIAL_OR_MARGINAL | VERDICT_AXIS_B: PERIOD4_OR_NON_PERIOD2 (g4_pass=True)` and `check.py` `MAX ABS DIFF: 4.129e-16`.
+
