@@ -11513,6 +11513,8 @@ No hand labeling or fitted model files needed.
 
 [T-2513 within-run phase replay](../theories/current/buzz-phase-continuity.md#reproduce) compares separate click blocks using S243C Data Sheets 2 and 3. It includes a separately implemented recount.
 
+[Within-whale `~500 m` depth step & `m_amp` paradox](norway-nyquist-depth-paradox/plan.md) ([summary](../theories/current/norway-nyquist-depth-paradox.md)) tests within-deployment paired depth contrasts, quadratic-detrended Nyquist phasor polarity, short-vs-long scaling, and 7-predictor within-day OLS on `S101B` (`btab.csv` only) × `S243C` (`51,449` windows, `28` tags, `23` dates) with an independent zero-import `check.py` verifier (`MAX ABS DIFF: 6.756e-14`).
+
 [T-243 report](../theories/failed/quieter.md) · [Plan](quieter-plan.md)
 
 [Terminal-gap audit](buzz-terminal-gaps.md) compares gaps within each marked buzz before and after splitting intervals compatible with a missed detection.
