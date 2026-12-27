@@ -64782,3 +64782,15 @@ and calculated the average absolute error as the larger of the distance
 to the midpoint and half the prediction spread. All ten numeric contrasts
 agreed within 1e−10 m on every row.
 
+## Norway `S243C` terminal-mechanism test
+
+[`research/norway-s243c-terminal-mechanism`](https://github.com/sliday/whales2human/tree/research/norway-s243c-terminal-mechanism) · [Plan](norway-s243c-terminal-mechanism/plan.md) · [Result](../theories/current/norway-s243c-terminal-mechanism.md). Set `S101B_ZIP`, `S243C_DS2`, `S243C_DS3` to the pinned archives (`.Rd` never loaded) and run:
+
+```sh
+python3 -B experiments/norway-s243c-terminal-mechanism/test_score.py -v
+python3 -B experiments/norway-s243c-terminal-mechanism/score.py --ds1 "$S101B_ZIP" --ds2 "$S243C_DS2" --ds3 "$S243C_DS3" --out-json results.json
+python3 -B experiments/norway-s243c-terminal-mechanism/check.py --ds1 "$S101B_ZIP" --ds2 "$S243C_DS2" --ds3 "$S243C_DS3" --results-json results.json
+```
+
+Expect `4/4 OK`, `3,044` eligible pairs (`2,901` with `>= 2` terminal clicks), and `CHECKED 10 quantities | MAX ABS DIFF: 5.329e-15`.
+

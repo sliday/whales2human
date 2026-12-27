@@ -6709,3 +6709,5 @@ Corrected after two reviews: earlier revisions of this branch called the forecas
 
 2026-12-27 · @loglapa · [#3772](https://github.com/DenisSergeevitch/whales2human/pull/3772) · No discovery changed. T-3772 · [Averaging borrowed calls](theories/failed/donor-order.md) reversed an omission result under a different comparison.
 
+2026-12-27 · @sliday with Gemini · [branch `research/norway-s243c-terminal-mechanism`](https://github.com/sliday/whales2human/tree/research/norway-s243c-terminal-mechanism) · No discovery changed and the progress bar is unchanged. [Norway `S243C` terminal-mechanism test](theories/current/norway-s243c-terminal-mechanism.md) ([plan](experiments/norway-s243c-terminal-mechanism/plan.md)) adds `2,064,818` click-level `ppeak`/`sel90` values (`3,044` pairs / `28` deps): `TIMING_INDEPENDENT_OF_ENERGY` (`att = 8.7%`, `plat_pp` instead absorbs 65% of `depth_m`), `TAIL_POWERS_UP` (`log1p_term → dpp_term +7.1281 dB`, `dive +5.5393`), `STRATA_MIXED` (`deep -0.1125` matches Dominica `S590Z -0.1185`; `shallow-sparse -0.6874` / `mid-active -0.7688` drive Norway), and `ENDING_LEVEL_NULL`. Single-whale kinematics only; no listener claim.
+
