@@ -61897,3 +61897,16 @@ python3 -I $E/review_fixes.py "${A[@]}" --out $E/review_fixes.txt
 python3 -I $E/second_review_fixes.py "${A[@]}" --out $E/second_review_fixes.txt
 ```
 
+## Azores `T-2513` buzz phase transfer (`sw17_196a`)
+
+[`azores-t2513-phase-transfer/`](azores-t2513-phase-transfer/) tests exact [`T-2513`](../theories/current/buzz-phase-continuity.md) disjoint-half short–long phase continuity on the independent Azores deployment `sw17_196a` ([S-AZORES-ECHO](../SOURCES.md#s-azores-echo-surface-returns-and-pressure) / [S744A](../SOURCES.md#s744a-azores-click-trains), `1,608`w / `26`d in `CLbz`, `2,658`w in `CLbz60`, `N = 1`). Plan frozen in `79ce867d5f`. Derived summaries only; report in [`theories/failed/azores-t2513-phase-transfer.md`](../theories/failed/azores-t2513-phase-transfer.md).
+
+```sh
+cd experiments/azores-t2513-phase-transfer
+python3 -I -m unittest test_score.py
+python3 -I score.py --buzz-mat path/to/sw17_196a_buzz.mat --out results.json
+python3 -I check.py --buzz-mat path/to/sw17_196a_buzz.mat --results results.json
+```
+
+Expect `VERDICT: NOT_REPLICATED_IN_AZORES (below_s243c=False, g4_pass=True)`, `CLbz primary +0.032854`, `lag +0.049345`, `CLbz60 +0.054959`, and `check.py` `MAX ABS DIFF: 2.567e-16`.
+
