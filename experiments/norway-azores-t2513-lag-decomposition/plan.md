@@ -76,3 +76,7 @@ Credits: Isojunno & Miller (2018), *Front. Ecol. Evol.* (`S243C`); Tønnesen, Ol
 
 1. `test_score.py`: 4 synthetic unit tests (pure period-2 `alternating`, `local_reset` with `lag_contrast > 0` & `primary ~ 0`, `period4` with `r_4 > 0 & r_2 < 0`, and exact `6×6` CV residualization recovering null on planted amplitude-driven step while preserving flat-amplitude period-2).
 2. `check.py`: independent verifier (zero imports from `score.py`, `np.linalg.lstsq`, scalar loops) matching `s243c_all_primary`, `s243c_all_lag`, `s243c_flat_nwin`, `s243c_flat_primary`, `s243c_flat_lag`, `s243c_flat_cross_prod`, `s243c_cv_other24_lag`, `az_clbz_lag`, and `az_clbz_cross_prod` to `< 1e-9`.
+
+## Pre-Scoring Note (2026-12-27, before scoring real data)
+
+Because `d1 = (PARITY @ r1) / 8 = 2 * mean(PARITY * r1)` has amplitude `2 * sqrt(v1)`, dividing `(d1 * d2)` by `sqrt(v1 * v2)` scaled `cross_half_prod` to `[-4, +4]` (`+3.83` on the pure alternating plant and `SE = 4 / sqrt(1200) = 0.115` on `local_reset`). Normalizing by `4.0` fixes `cross_half_prod = (d1 * d2) / (4.0 * sqrt(v1 * v2)) = cos(r1, PARITY) * cos(r2, -PARITY)` cleanly in `[-1, +1]`. No real-data scores were computed before this note.
