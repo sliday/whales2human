@@ -65039,3 +65039,15 @@ diff -ru "$A/results" ../support-output
 ```
 
 Expect four tests, printed post hoc checks by date and speed tolerance, support.csv and ten 2,000-row tables. Slacks are in m/s. Contributions in metres add to L from #3772. The omit columns remove one score only. See the report for the post-score check.
+
+## Project CETI 2024 carryover, ramp, depth & 3-D path
+
+[`research/ceti2024-buzz-carryover-and-ramp`](https://github.com/sliday/whales2human/tree/research/ceti2024-buzz-carryover-and-ramp) · [Plan](ceti2024-buzz-carryover-and-ramp/plan.md) · [Result](../theories/current/ceti2024-buzz-carryover-and-ramp.md). Set `CETI2024_CSV` to the pinned `S590Z` `ceti2024_buzz_features.csv` (`1092f1b5…`) and run:
+
+```sh
+python3 -B experiments/ceti2024-buzz-carryover-and-ramp/test_score.py -v
+python3 -B experiments/ceti2024-buzz-carryover-and-ramp/score.py --ceti-csv "$CETI2024_CSV" --out results.json
+python3 -B experiments/ceti2024-buzz-carryover-and-ramp/check.py --ceti-csv "$CETI2024_CSV" --results results.json
+```
+
+Expect `4/4 OK`, `OK_ALL=312 (12u/23d) OK_KIN=212 (9u/18d) OK_PATH=137 (5u/12d)`, verdicts `C1=CARRYOVER_PERSISTS_OR_MIXED`, `C2=RAMP_NULL`, `C3=DEPTH_NULL`, and `CHECK 10/10 MAX ABS DIFF: 0.000e+00`.
