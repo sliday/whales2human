@@ -64349,3 +64349,15 @@ selected donors with Euclidean distances, fitted training slopes by
 summing case contributions and compared both candidate directions at
 each step. All indices matched. Distances squared and all nine score
 columns matched to 1e−10. This checks arithmetic on the same dates.
+
+## Dominica `S590Z` search-interval transfer
+
+[`research/s590z-search-interval-transfer`](https://github.com/sliday/whales2human/tree/research/s590z-search-interval-transfer) · [Plan](s590z-search-interval-transfer/plan.md) · [Result](../theories/current/s590z-search-interval-transfer.md). Point `S590Z_BUZZ_CSV` at `S590Z` `buzz_events.csv` (SHA-256 `69c6d1d6…`; `D001..` never deanonymized) and run:
+
+```sh
+python3 -B experiments/s590z-search-interval-transfer/test_score.py -v
+python3 -B experiments/s590z-search-interval-transfer/score.py --csv-path "$S590Z_BUZZ_CSV" --out-json results.json
+python3 -B experiments/s590z-search-interval-transfer/check.py --csv-path "$S590Z_BUZZ_CSV" --results-json results.json
+```
+
+Expect `4/4 OK`, `3,442` eligible pairs, and `CHECKED 10 quantities | MAX ABS DIFF: 6.099e-15`.
