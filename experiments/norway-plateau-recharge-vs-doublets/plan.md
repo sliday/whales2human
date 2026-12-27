@@ -73,3 +73,7 @@ With `sig_pos(d)` = `d.n_tags > 0 and d.mean > 0 and d.p_tag <= 0.01 and d.p_dat
 - `test_score.py`: 4 synthetic unit tests covering (1) pure detector time-walk cancellation, (2) pure forward pneumatic recharge, (3) hybrid recovery + exact `γ_prev + γ_next == γ_sum` identity, and (4) all 5 verdict branches.
 - `check.py` (zero imports from `score.py`): independent recomputation via `np.linalg.lstsq` of `γ_prev`, `γ_next`, `γ_sum`, `tw_est`, low-alt `γ_sum`, `γ_lag2`, and Part 3 `γ_sum_p` / `γ_sum_s`, asserting agreement to `< 1e−9`.
 - **Stage 3 limit:** Single-whale biosonar / detector timing audit; zero listener claim; derived summaries only; no discovery or progress-bar change.
+
+### Pre-scoring numerical conditioning note (2026-12-27, before any real outcome scored)
+
+Unit tests revealed that passing `ici_m2` and `ici_p2` in seconds alongside `ppeak` in dB inflates `cond(Xc.T @ Xc)` by `~1e6` purely from units mismatch, spuriously dropping `319/3,595` valid buzzes (blinded check: `3,276` in seconds vs **`3,595/3,595`** in milliseconds). Control columns `ici_m2`, `ici_p2` are therefore passed in **milliseconds** (`1000.0 * ici`) inside `X`, keeping all `ppeak` and `sel90` slopes mathematically identical (`ms / 10 dB`).
