@@ -63009,3 +63009,16 @@ Not checked: dataset_stats total_rows, excluded and duplicates; the parameters b
 
 The second line repeats the controls added after scoring, in a few minutes, and changes nothing in `controls.json`. A new `results.json` can differ from ours in the last digits, by less than 1e-13, with another version of Python. So compare it with `check.py` and not byte by byte.
 
+## Norway `S101B × S243C` Nyquist kinematics & amplitude mediation
+
+[`norway-nyquist-kinematics-amp-control/`](norway-nyquist-kinematics-amp-control/) tests whether Azores calm-gliding Nyquist (`f = 0.5`) coupling replicates across `28` Norwegian whales by matching [`S101B`](../SOURCES.md#s101b-buzz-tables) `IsojunnoMiller_2018_btab.csv` (CSV only; zero R objects) to [`S243C`](../SOURCES.md#s243c-individual-buzz-clicks) windows (`51,449 / 51,474 = 99.95%`). Plan frozen `29393751cd`. Report in [`theories/failed/norway-nyquist-kinematics-amp-control.md`](../theories/failed/norway-nyquist-kinematics-amp-control.md).
+
+```sh
+cd experiments/norway-nyquist-kinematics-amp-control
+python3 -I test_score.py
+python3 -I score.py --sheet1 path/to/Data_Sheet_1.ZIP --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --out results.json
+python3 -I check.py --sheet1 path/to/Data_Sheet_1.ZIP --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --results results.json
+```
+
+Expect `VERDICT_A: NOT_REPLICATED_IN_NORWAY | VERDICT_B: NOT_APPLICABLE_OR_MIXED (matched 51449/51474)`, `depth_km raw=-0.2801`, and `check.py` `MAX ABS DIFF: 1.443e-15`.
+
