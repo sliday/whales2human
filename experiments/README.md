@@ -64629,3 +64629,15 @@ rebuilt the cases from annotations and pressure, verified both candidate
 ray distances and matched all five mean gains, three strict date gains,
 worst two-date gains and incompatible counts to 1e−10 on every row.
 
+## Norway `S243C` click-level sub-phase split
+
+[`research/norway-s243c-click-subphases`](https://github.com/sliday/whales2human/tree/research/norway-s243c-click-subphases) · [Plan](norway-s243c-click-subphases/plan.md) · [Result](../theories/current/norway-s243c-click-subphases.md). Set `S101B_ZIP`, `S243C_DS2`, `S243C_DS3` to the pinned archives (`.Rd` never loaded) and run:
+
+```sh
+python3 -B experiments/norway-s243c-click-subphases/test_score.py -v
+python3 -B experiments/norway-s243c-click-subphases/score.py --ds1 "$S101B_ZIP" --ds2 "$S243C_DS2" --ds3 "$S243C_DS3" --out-json results.json
+python3 -B experiments/norway-s243c-click-subphases/check.py --ds1 "$S101B_ZIP" --ds2 "$S243C_DS2" --ds3 "$S243C_DS3" --results-json results.json
+```
+
+Expect `4/4 OK`, `3,044` eligible pairs, and `CHECKED 10 quantities | MAX ABS DIFF: 1.096e-15`.
+
