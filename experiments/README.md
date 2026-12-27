@@ -64927,3 +64927,15 @@ diff -ru "$A/results" ../support-output
 ```
 
 Expect four tests, printed post hoc checks by date and speed tolerance, support.csv and ten 2,000-row tables. Slacks are in m/s. Contributions in metres add to L from #3772. The omit columns remove one score only. See the report for the post-score check.
+
+## Azores `sw17_196a` click-level buzz sub-phases
+
+[`research/azores-sw17-196a-click-subphases`](https://github.com/sliday/whales2human/tree/research/azores-sw17-196a-click-subphases) · [Plan](azores-sw17-196a-click-subphases/plan.md) · [Result](../theories/current/azores-sw17-196a-click-subphases.md). Set `SW17_DIR` to the pinned `S-AZORES-ECHO` directory containing `sw17_196a_buzz.mat`, `sw17_196a_data.mat`, and `sw17_196a_echo.mat` (downloaded MATLAB scripts never executed) and run:
+
+```sh
+python3 -B experiments/azores-sw17-196a-click-subphases/test_score.py -v
+python3 -B experiments/azores-sw17-196a-click-subphases/score.py --data-dir "$SW17_DIR" --out results.json
+python3 -B experiments/azores-sw17-196a-click-subphases/check.py --data-dir "$SW17_DIR" --results results.json
+```
+
+Expect `4/4 OK`, `PAIRS=82 DIVES=20 LE600=78`, verdicts `A1=AZORES_UNDERPOWERED_OR_NULL`, `A2=RAMP_NULL`, `A4=DEPTH_NULL`, and `CHECK 10/10 MAX ABS DIFF: 0.000e+00`.
