@@ -61320,3 +61320,15 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Click-by-click pneumatic recharge vs detector time-walk inside Northern Norway buzz plateaus (`norway-plateau-recharge-vs-doublets/`)
+
+Uses the exact `span_2 = ICI_prev + ICI_next = t_{i+1} - t_{i-1}` cancellation invariant across `1,607,171` interior `plateau` click quintuples (`28/28` tags, `23` dates, `3,595` buzzes; [plan](norway-plateau-recharge-vs-doublets/plan.md) `a1fb79da47` + `4ce27500aa`, [report](../theories/current/norway-plateau-recharge-vs-doublets.md)). Primitive XDR `first_son` only from `S2648R`; no R objects loaded; derived summaries only.
+
+```sh
+python3 -B -m unittest -v experiments/norway-plateau-recharge-vs-doublets/test_score.py
+python3 -IB experiments/norway-plateau-recharge-vs-doublets/score.py --s243c-dir "$S243C_DIR" --s2648r "$S2648R_FILE" --out experiments/norway-plateau-recharge-vs-doublets/results.json
+python3 -IB experiments/norway-plateau-recharge-vs-doublets/check.py --s243c-dir "$S243C_DIR" --results experiments/norway-plateau-recharge-vs-doublets/results.json
+```
+
+Expected: `4/4 OK`; `VERDICT_MECHANISM: HYBRID_TIME_WALK_AND_RECHARGE`; `g_prev = -3.8889`, `g_next = +7.2523 (28/28 pos)`, `g_sum = +3.3634 (25/28 pos, frac_real = 0.464)`, `tw_est = +5.5706 (28/28 pos)`; `check.py` `MAX ABS DIFF: 2.007e-13`.
+
