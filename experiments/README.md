@@ -62407,3 +62407,16 @@ python3 -I experiments/hear_new_survey_posthoc3.py --dominica $D/S01/DominicaCod
 
 Expect coverage 0.7588 (0.6998–0.8131) on 6,181 codas and 57 dates, random rhythm 0.0218 and `VERDICT BROKEN`; the recount prints `P1 False P2 True P3 True -> BROKEN`. The three post hoc outputs do not change the verdict. The last one runs `coda_1386.py` unchanged and prints `T-1386 gate: 4441 inside` (0.8097 of 5,485 rows, 0.7185 of all 6,181), the split by file name (0.7604 and 0.7586), the 2018 rows (0.8012), other radii, and the misses in two parts: 721 on duration, 675 on rhythm.
 
+## Quadratic-detrended Nyquist (`f = 0.5`) spectrum (`S243C` & `sw17_196a`)
+
+[`norway-azores-t2513-nyquist-spectrum/`](norway-azores-t2513-nyquist-spectrum/) computes df-normalized 8-bin DFT spectra (`S_1..S_8`), neighbor-referenced Nyquist spikes (`S_8 - S_7` vs `G4` jitter null `+0.13327`), and quadratic-detrended `T-2513` metrics across [`S243C`](../SOURCES.md#s243c-individual-buzz-clicks) and Azores `sw17_196a` ([`S-AZORES-ECHO`](../SOURCES.md#s-azores-echo-surface-returns-and-pressure) / [`S744A`](../SOURCES.md#s744a-azores-click-trains)). Plan frozen `e23e2d43b2` + pre-scoring note `a88116331b`. Report in [`theories/current/norway-azores-t2513-nyquist-spectrum.md`](../theories/current/norway-azores-t2513-nyquist-spectrum.md).
+
+```sh
+cd experiments/norway-azores-t2513-nyquist-spectrum
+python3 -I test_score.py
+python3 -I score.py --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --buzz-mat path/to/sw17_196a_buzz.mat --out results.json
+python3 -I check.py --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --buzz-mat path/to/sw17_196a_buzz.mat --results results.json
+```
+
+Expect `VERDICT_A: NYQUIST_SPIKE_MARGINAL | VERDICT_B: AZ_NYQUIST_SPIKE_PRESENT (null_spike=+0.13327, g4_pass=True)` and `check.py` `MAX ABS DIFF: 7.883e-15`.
+
