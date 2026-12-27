@@ -64265,3 +64265,15 @@ extra matches, the best lower bound on the 386 issues was −0.419.
 ## T-3671 Minke whales and the arrival of a neighbour's call
 
 T-3671 · [#3671](https://github.com/DenisSergeevitch/whales2human/pull/3671) · [Plans](minke-arrival/plan.md) · [Replay](minke-arrival/README.md) · [Result](../theories/current/minke-arrival.md). Set `BOINGS` to the table of T-2687 and run `python3 -I score.py main` in `experiments/minke-arrival`. Expect `all 349447 cases, seen/due 0.835`.
+
+## Norway `S101B` cross-ocean buzz timing
+
+[`research/norway-s101b-cross-ocean-buzz-timing`](https://github.com/sliday/whales2human/tree/research/norway-s101b-cross-ocean-buzz-timing) · [Plan](norway-s101b-cross-ocean-buzz-timing/plan.md) · [Result](../theories/current/norway-s101b-cross-ocean-buzz-timing.md). Point `S101B_ZIP` at `S101B` `Data_Sheet_1.ZIP` (SHA-256 `2b11e1a8…`; reads `IsojunnoMiller_2018_btab.csv` only, never `.Rd`) and run:
+
+```sh
+python3 -B experiments/norway-s101b-cross-ocean-buzz-timing/test_score.py -v
+python3 -B experiments/norway-s101b-cross-ocean-buzz-timing/score.py --zip-path "$S101B_ZIP" --out-json results.json
+python3 -B experiments/norway-s101b-cross-ocean-buzz-timing/check.py --zip-path "$S101B_ZIP" --results-json results.json
+```
+
+Expect `4/4 OK`, `3,045` eligible pairs (`3,032` for `P4`), and `CHECKED 10 quantities | MAX ABS DIFF: 7.050e-15`.
