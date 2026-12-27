@@ -11757,6 +11757,8 @@ No hand labeling or fitted model files needed.
 
 [T-2513 within-run phase replay](../theories/current/buzz-phase-continuity.md#reproduce) compares separate click blocks using S243C Data Sheets 2 and 3. It includes a separately implemented recount.
 
+[`S590Z` buzz-phase reversal, `|Δdepth|` & `k → k+1` carryover](s590z-buzz-phase-carryover/plan.md) ([summary](../theories/current/s590z-buzz-phase-carryover.md)) tests `turn_around`, wait-controlled `log1p(|Δdepth|)`, and `k → k+1` phase carryover on `S590Z` (`D001..` never deanonymized) with an independent zero-import `check.py` verifier (`MAX ABS DIFF: 1.710e-15`).
+
 [T-243 report](../theories/failed/quieter.md) · [Plan](quieter-plan.md)
 
 [Terminal-gap audit](buzz-terminal-gaps.md) compares gaps within each marked buzz before and after splitting intervals compatible with a missed detection.
