@@ -63141,3 +63141,16 @@ The first two take about a minute of computing each. The third writes the result
 
 Expect `verdict=HETEROGENEOUS_OR_NULL` (`S19A` focal `T_bout = 10 s` `beta_pooled = -0.046220 [-0.056218, -0.037147]`, `p = 0.0262`, `T_bout = 20 s` `-0.021378` `p = 0.3017`; `S782M` coarse file-count proxy `-0.004919 [-0.020848, +0.006580]`, `p = 0.5601`; `S03` structurally ineligible) and `PASS` from `check.py`, which recounts every value in `results.json`. The planned Dominica conditions are met (`s19a_neg_clear` true) and the Mediterranean ones are not (`s782m_neg_clear` false).
 
+## Azores pitch scale & Norway joint depth × ICI decomposition
+
+[`nyquist-scale-and-depth-ici/`](nyquist-scale-and-depth-ici/) separates buzz-level vs within-buzz pitch coupling in Azores `sw17_196a` ([`S-AZORES-ECHO`](../SOURCES.md#s-azores-echo-surface-returns-and-pressure) / [`S744A`](../SOURCES.md#s744a-azores-click-trains)) and fits joint 4-predictor within-day OLS (`depth_km`, `log_ici`, `log_pitch_var`, `log_odba`) on Norway [`S101B`](../SOURCES.md#s101b-buzz-tables) (CSV only; zero `.Rd`) × [`S243C`](../SOURCES.md#s243c-individual-buzz-clicks). Plan frozen `5c921a4553`. Report in [`theories/current/nyquist-scale-and-depth-ici.md`](../theories/current/nyquist-scale-and-depth-ici.md).
+
+```sh
+cd experiments/nyquist-scale-and-depth-ici
+python3 -I test_score.py
+python3 -I score.py --buzz-mat path/to/sw17_196a_buzz.mat --dive-mat path/to/sw17_196a_dive.mat --sheet1 path/to/Data_Sheet_1.ZIP --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --out results.json
+python3 -I check.py --buzz-mat path/to/sw17_196a_buzz.mat --dive-mat path/to/sw17_196a_dive.mat --sheet1 path/to/Data_Sheet_1.ZIP --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --results results.json
+```
+
+Expect `VERDICT_SCALE: SCALE_MISMATCH_CONFIRMED | VERDICT_DEPTH: DEPTH_SURVIVES_JOINT_AND_CV` and `check.py` `MAX ABS DIFF: 1.465e-14`.
+
