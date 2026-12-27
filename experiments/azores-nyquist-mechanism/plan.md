@@ -24,7 +24,7 @@ Reused exploratory deployments (`N = 1` Azores whale, `26` dives; `S243C OTHER_2
 | Source ID | File | SHA-256 | Role |
 | --- | --- | --- | --- |
 | [S-AZORES-ECHO](../../SOURCES.md#s-azores-echo-surface-returns-and-pressure) / [S744A](../../SOURCES.md#s744a-azores-click-trains) | `sw17_196a_buzz.mat` | `d62e28bd05bfb7c9d1ede1f973c5716268e57d3ee0993db7f5824ea7428954a2` | `CLbz`, `CLbz60`, `dive_no`, `start`, `end`, `duration`, `bottom_dist` |
-| [S-AZORES-ECHO](../../SOURCES.md#s-azores-echo-surface-returns-and-pressure) | `sw17_196a_dive.mat` | `64d3215e9371f0be5f4d45cfd1ec08420a4d6ce36d41f40a360b8918383f7ce` | `25 Hz` `depth_data` (m), `pitch_data` (deg), `dive_start`, `dive_end`, `depth_fs` |
+| [S-AZORES-ECHO](../../SOURCES.md#s-azores-echo-surface-returns-and-pressure) | `sw17_196a_dive.mat` | `64d3215e9371f0be5f4d45cfd1ec08420a4d6ce36d41f40a360b8918383f7ce6` | `25 Hz` `depth_data` (m), `pitch_data` (deg), `dive_start`, `dive_end`, `depth_fs` |
 | [S243C](../../SOURCES.md#s243c-individual-buzz-clicks) | `data_sheet_2.zip` | `8570ec455897b00bd1295b0309d14320a253b2d0811f3d9b9708a76877c5a476` | Cross-ocean `med_ICI` & `u` comparison (`OTHER_24`) |
 | [S243C](../../SOURCES.md#s243c-individual-buzz-clicks) | `data_sheet_3.zip` | `dd62b9ca0150e62d8506d0577e5868fa3eeacadb4135265ca11557a28b17b9c4` | Cross-ocean `med_ICI` & `u` comparison (`OTHER_24`) |
 

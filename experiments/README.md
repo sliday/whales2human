@@ -62769,3 +62769,16 @@ Shared coda-type guard: delta_tempo=-0.00910 (p=0.5580), delta_rhythm=+0.00848 (
 ```
 
 `check.py` ends with a line that starts with **PASS**. It is a second implementation by the same agent, with the same seed and tie rule. `added.py` holds the runs added after scoring and takes about one minute. It first says that the planned scores, p values and null means of `results.json` come back, for the main score, the matched year gap and the run without the Galápagos. `added_check.py` takes seconds and ends with **PASS: all scores and counts of added.json come back**.
+
+## Azores `sw17_196a` Nyquist (`f = 0.5`) & `S_2` mechanism test
+
+[`azores-nyquist-mechanism/`](azores-nyquist-mechanism/) tests detector-extra, seabed-echo, `ICI`, `25 Hz` pitch-rate/vspeed kinematics, and within-buzz phase covariates of the quadratic-detrended Nyquist spike (`S_8 - S_7`) and `S_2` wave in [`S-AZORES-ECHO`](../SOURCES.md#s-azores-echo-surface-returns-and-pressure) / [`S744A`](../SOURCES.md#s744a-azores-click-trains), with cross-ocean `med_ICI`/`u_phase` comparison on [`S243C`](../SOURCES.md#s243c-individual-buzz-clicks) `OTHER_24`. Plan frozen `ad69978d85`. Report in [`theories/current/azores-nyquist-mechanism.md`](../theories/current/azores-nyquist-mechanism.md).
+
+```sh
+cd experiments/azores-nyquist-mechanism
+python3 -I test_score.py
+python3 -I score.py --buzz-mat path/to/sw17_196a_buzz.mat --dive-mat path/to/sw17_196a_dive.mat --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --out results.json
+python3 -I check.py --buzz-mat path/to/sw17_196a_buzz.mat --dive-mat path/to/sw17_196a_dive.mat --sheet2 path/to/data_sheet_2.zip --sheet3 path/to/data_sheet_3.zip --results results.json
+```
+
+Expect `pitch_rate: SUPPORTED`, `CLbz60 log_pitch_rate beta=-0.3096`, `abs_vspeed beta=-0.6191`, `S243C_OTHER24 ici beta=+0.2550`, and `check.py` `MAX ABS DIFF: 9.021e-15`.
