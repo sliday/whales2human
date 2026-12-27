@@ -23,7 +23,7 @@ Keep rows with finite non-negative `ramp_up_duration_s`, `plateau_duration_s`, `
 ## Part 2 — Acoustic Phase → `comeback_buzz` (`DSWP 2014–2018`)
 
 On all DSWP rows with finite acoustic & kinematic covariates (and `reference_comeback == False` sensitivity so the anchor buzz itself is excluded):
-- Fit within-`individual_id` FE weighted linear probability model predicting `comeback_buzz ∈ {0, 1}` from z-scored `log1p(ramp_up)`, `log1p(plateau)`, `log1p(terminal)`, `median_click_rate_hz`, `max_click_rate_hz`, controlling for `avg_depth_m`, `avg_speed_3d_m_s`, `avg_roll_speed_deg_s`, and `vertical_direction_before` (categorical indicators for `ascent`/`descent`/`level`). Also test `log(post_buzz_pause_s + 0.1)` separately.
+- Fit within-`individual_id` FE weighted linear probability model predicting `comeback_buzz ∈ {0, 1}` from z-scored `log1p(ramp_up)`, `log1p(plateau)`, `log1p(terminal)`, `median_click_rate_hz`, `max_click_rate_hz`, controlling for `avg_depth_m`, `avg_speed_3d_m_s`, `avg_roll_speed_deg_s`, and `vertical_direction_before` (binary `±1.0` indicator `vdb_pos = 1[val > 0]`; *dated pre-scoring note 2026-12-27: encoded as single indicator after confirming values are strictly `{'1.0', '-1.0'}` before viewing any outcome*). Also test `log(post_buzz_pause_s + 0.1)` separately.
 
 ## Part 3 — Zero-Tuning Out-of-Time Transfer to `CETI 2024`
 

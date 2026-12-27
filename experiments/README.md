@@ -11720,6 +11720,8 @@ No hand labeling or fitted model files needed.
 
 [T-2513 within-run phase replay](../theories/current/buzz-phase-continuity.md#reproduce) compares separate click blocks using S243C Data Sheets 2 and 3. It includes a separately implemented recount.
 
+[`S590Z` terminal-pause conservation, `comeback_buzz` & `CETI 2024` transfer](s590z-terminal-pause-and-comeback/plan.md) ([summary](../theories/current/s590z-terminal-pause-and-comeback.md)) tests raw-seconds `terminal_duration_s` conservation, `comeback_buzz` LPM, and out-of-time `CETI 2024` transfer on `S590Z` (`D001..` never deanonymized) with an independent zero-import `check.py` verifier (`MAX ABS DIFF: 6.661e-16`).
+
 [T-243 report](../theories/failed/quieter.md) · [Plan](quieter-plan.md)
 
 [Terminal-gap audit](buzz-terminal-gaps.md) compares gaps within each marked buzz before and after splitting intervals compatible with a missed detection.
