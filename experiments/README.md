@@ -64349,3 +64349,15 @@ selected donors with Euclidean distances, fitted training slopes by
 summing case contributions and compared both candidate directions at
 each step. All indices matched. Distances squared and all nine score
 columns matched to 1e−10. This checks arithmetic on the same dates.
+
+## Norway `S101B` `ltab.csv` sub-phase & dive-FE audit
+
+[`research/norway-s101b-ltab-subphases`](https://github.com/sliday/whales2human/tree/research/norway-s101b-ltab-subphases) · [Plan](norway-s101b-ltab-subphases/plan.md) · [Result](../theories/current/norway-s101b-ltab-subphases.md). Point `S101B_ZIP` at `S101B` `Data_Sheet_1.ZIP` (SHA-256 `2b11e1a8…`; reads `btab.csv` and `ltab.csv` only, never `.Rd`) and run:
+
+```sh
+python3 -B experiments/norway-s101b-ltab-subphases/test_score.py -v
+python3 -B experiments/norway-s101b-ltab-subphases/score.py --zip-path "$S101B_ZIP" --out-json results.json
+python3 -B experiments/norway-s101b-ltab-subphases/check.py --zip-path "$S101B_ZIP" --results-json results.json
+```
+
+Expect `4/4 OK`, `2,596` eligible pairs (`2,498` in `Q3`), and `CHECKED 10 quantities | MAX ABS DIFF: 6.141e-15`.
