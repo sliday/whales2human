@@ -61802,3 +61802,17 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## Out-of-run nonlinear & flat-amplitude audit of `T-2513`
+
+[Page](../theories/current/norway-t2513-nonlinear-amp-control.md) · [plan](norway-t2513-nonlinear-amp-control/plan.md) (`3fcd4dc3c1` + pre-scoring notes `12cf779dde`, `fa0b6b6402`). Uses [S243C](../SOURCES.md#s243c-individual-buzz-clicks) (`data_sheet_2.zip` `8570ec45…`, `data_sheet_3.zip` `dd62b9ca…`).
+
+```sh
+cd experiments/norway-t2513-nonlinear-amp-control && python3 -m unittest -v test_score.py
+python3 -I experiments/norway-t2513-nonlinear-amp-control/score.py \
+  --s243c-dir "$S243C_DIR" --out experiments/norway-t2513-nonlinear-amp-control/results.json
+python3 -I experiments/norway-t2513-nonlinear-amp-control/check.py \
+  --s243c-dir "$S243C_DIR" --results experiments/norway-t2513-nonlinear-amp-control/results.json
+```
+
+Expected: `4/4 OK` unit tests; `VERDICT_NONLINEAR_CONTROL: COLLAPSES_UNDER_NONLINEAR_CONTROL`; `VERDICT_FLAT_AMP_SUBSET: FLAT_AMP_NULL` (`ALL_28` `flat_amp_015=+0.00006`, `OTHER_24` `flat_amp_015=+0.00324`, `cv_linear=+0.01609`, `cv_bin=+0.01542`, `cv_abs_cubic=+0.01992`); `check.py` `MAX ABS DIFF: 3.469e-18`.
+
