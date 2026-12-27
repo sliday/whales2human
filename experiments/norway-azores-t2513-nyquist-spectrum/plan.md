@@ -66,3 +66,7 @@ Credits: Isojunno & Miller (2018), *Front. Ecol. Evol.* (`S243C`); Tønnesen, Ol
 
 1. `test_score.py`: 4 synthetic unit tests (`white_noise` flat `S_k ≈ 1.0`, `slow_curve` low-freq power without Nyquist spike, `alternating` `S_8 > 12`, `period4` `S_4 > 10` without Nyquist spike).
 2. `check.py`: independent verifier (zero imports from `score.py`, `np.linalg.lstsq`, explicit DFT cosine/sine sum without `rfft`, scalar loops) matching `s243c_all_lin_lag`, `s243c_all_quad_lag`, `s243c_all_nyq_spike`, `s243c_amp050_nyq_spike`, `s243c_other_cv_nyq_spike`, `az_clbz_quad_lag`, `az_clbz_s8`, and `az_clbz_nyq_spike` to `< 1e-9`.
+
+## Pre-Scoring Note (2026-12-27, before scoring real data)
+
+For interior DFT bins `k = 1..7` (`2` degrees of freedom in `denom = 2 * sum(P_1..7) + P_8`), the theoretical maximum power density is `15 / 2 = 7.5` (unlike Nyquist `k = 8`, which has `1` df and max `15.0`). Therefore the `period4` calibration gate for `S_4` is `>= 6.0` (observed `7.25` vs max `7.50`), and the `slow_curve` unit test checks `s1 > 1.0` after quadratic detrending removes most of the 1-cycle sweep. Zero real-data scores were computed before this note.
