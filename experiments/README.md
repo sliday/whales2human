@@ -61505,3 +61505,18 @@ python3 -I experiments/hear-who-copies/drift_check.py "$D/S429C/clall.txt"      
 
 Expected: shared blocks 14 (090a/b) and 12 (119a/b), 0 on 078a/c and 078b/c; 446 and 471 shared clicks; 0 decided; `OVERALL: insufficient`. Since 26 December 2026 the saved `output.txt` and `output-e2.txt` leave out the block rows, which locate clicks and which `score.py` prints. From `second_review.py`: 180 and 111 covered blocks before the 078c clock break, `at least 917 of 75007 = 1.22%`, and 0 of 458 blocks at 50 m or more by the chain screen. `second_review.py` takes about a minute, the others a few seconds.
 
+## `sel90 − ppeak` window-censoring & `T-2513` amplitude audit
+
+[Page](../theories/current/norway-sel90-window-censoring.md) · [plan](norway-sel90-window-censoring/plan.md) (`f5781528c5`). Uses [S101B](../SOURCES.md#s101b-buzz-tables) (`Data_Sheet_1.ZIP` `2b11e1a8…`), [S243C](../SOURCES.md#s243c-individual-buzz-clicks) (`data_sheet_2.zip` `8570ec45…`, `data_sheet_3.zip` `dd62b9ca…`), and [S2648R](../SOURCES.md#s2648r-norwegian-sound-intervals) v1 (`22da2fa0…`, primitive XDR `first_son` only; no R objects loaded).
+
+```sh
+cd experiments/norway-sel90-window-censoring && python3 -m unittest -v test_score.py
+python3 -I experiments/norway-sel90-window-censoring/score.py \
+  --s243c-dir "$S243C_DIR" --s2648r "$EXPERIMENT_CLEAN_RDATA" \
+  --out experiments/norway-sel90-window-censoring/results.json
+python3 -I experiments/norway-sel90-window-censoring/check.py \
+  --s243c-dir "$S243C_DIR" --results experiments/norway-sel90-window-censoring/results.json
+```
+
+Expected: `4/4 OK` unit tests; `VERDICT_CENSORING: SCALE_INVARIANT_DURATION_COUPLING` (`3,595`b/`28`t, `a_prev=-2.4272`, `a_next=+3.0061`, `a_asym=+5.4333`, `d_a_next_sl=+1.0575`); `VERDICT_T2513_AUDIT: T2513_MIXED_OR_INCONCLUSIVE` (`n_win=51474`, `days=23`, `score_raw=+0.030683`, `score_resid_ppeak=+0.021164`, `score_resid_both=+0.018845`, `r_gap_p=-0.2637`); `check.py` `MAX ABS DIFF: 3.419e-14`.
+
