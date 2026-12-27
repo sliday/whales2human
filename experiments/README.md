@@ -11623,6 +11623,8 @@ No hand labeling or fitted model files needed.
 
 [T-2513 within-run phase replay](../theories/current/buzz-phase-continuity.md#reproduce) compares separate click blocks using S243C Data Sheets 2 and 3. It includes a separately implemented recount.
 
+[Threshold-vs-linear depth shape & extreme-ICI tails](norway-nyquist-threshold-and-tails/plan.md) ([summary](../theories/current/norway-nyquist-threshold-and-tails.md)) tests LODO within-day linear-vs-step depth models, `100 m` depth bins, 6-year Pair A consistency, and high-Nyquist extreme-ICI `dp_start_lms` reversals on `S101B` (`btab.csv` only) × `S243C` (`51,449` windows, `28` tags, `23` dates) with an independent zero-import `check.py` verifier (`MAX ABS DIFF: 1.332e-15`).
+
 [T-243 report](../theories/failed/quieter.md) · [Plan](quieter-plan.md)
 
 [Terminal-gap audit](buzz-terminal-gaps.md) compares gaps within each marked buzz before and after splitting intervals compatible with a missed detection.
